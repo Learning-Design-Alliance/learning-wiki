@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections"
-description: "Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections"
+title: "A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant"
+description: "A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant"
 id: mesosystem-cross-course-connections-amplify-relevance-maria
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.15.020121"
     title: "Abhilash Nair and Vashti Sawtelle. (2019). Operationalizing relevance in physics education: using a systems view to expand our conception of making physics relevant. arXiv preprint. Originally published 2018. [doi:10.1103/physrevphyseducres.15.020121](https://doi.org/10.1103/physrevphyseducres.15.020121)"
     author: Abhilash Nair and Vashti Sawtelle
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.15.020121"
     title: "Abhilash Nair and Vashti Sawtelle. (2019). Operationalizing relevance in physics education: using a systems view to expand our conception of making physics relevant. arXiv preprint. Originally published 2018. [doi:10.1103/physrevphyseducres.15.020121](https://doi.org/10.1103/physrevphyseducres.15.020121)"
     author: Abhilash Nair and Vashti Sawtelle
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections
+# A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Case student Maria identified physics concepts recurring in her prokaryotic physiology course and came to see physics as a tool usable in microbiology, an amplification she attributed to taking the courses alongside each other. [→ Abhilash Nair and Vashti Sawtelle 2019](#abhilash-nair-and-vashti-sawtelle-2019)
-`q2 i?` Maria brought her microbiology expertise into a paramecium physics activity, offering an alternative density assumption that the professor validated and had her share with the class — described as an observable display of relevance. [→ Abhilash Nair and Vashti Sawtelle 2019 (2)](#abhilash-nair-and-vashti-sawtelle-2019-2)
+`q1 i?` Case student Maria identified physics concepts recurring in her prokaryotic physiology course and came to see physics as a tool usable in microbiology, which she put down to taking the two courses alongside each other. [→ Abhilash Nair and Vashti Sawtelle 2019](#abhilash-nair-and-vashti-sawtelle-2019)
+`q1 i?` Maria brought her microbiology expertise into a paramecium physics activity, offering an alternative density assumption that the professor validated and had her share with the class — described as an observable display of relevance. [→ Abhilash Nair and Vashti Sawtelle 2019 (2)](#abhilash-nair-and-vashti-sawtelle-2019-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Abhilash Nair and Vashti Sawtelle. (2019). Operationalizing relevance in physics education: using a systems view to expand our conception of making physics relevant. arXiv preprint. Originally published 2018. [doi:10.1103/physrevphyseducres.15.020121](https://doi.org/10.1103/physrevphyseducres.15.020121)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Interview data from case study of Maria, a microbiology major, in the BLiSS Physics course. She states that taking "the microbiology course alongside physics, where things like work and torque and force are coming up, in a field that I know about" helped her see physics as a tool for microbiology. Qualitative interview evidence; no effect size.
 
@@ -55,7 +55,7 @@ Interview data from case study of Maria, a microbiology major, in the BLiSS Phys
 
 Abhilash Nair and Vashti Sawtelle. (2019). Operationalizing relevance in physics education: using a systems view to expand our conception of making physics relevant. arXiv preprint. Originally published 2018. [doi:10.1103/physrevphyseducres.15.020121](https://doi.org/10.1103/physrevphyseducres.15.020121)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 In the paramecium resistive-force activity, Maria reasoned from osmosis that the paramecium's density could be approximated as water; the professor had not thought of it that way, validated the idea, and had her tell it to the class. The authors call this "an observable display of relevance." Qualitative case-study evidence.
 

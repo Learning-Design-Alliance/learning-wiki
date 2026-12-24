@@ -45,5 +45,5 @@ The review attributes this to Van Dyne & Braun's CS0 course, designed to prepare
 
 
 ## Related Claims
-- [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — related
+- [Most EFL learners taught through debate said it helped them increase their critical thinking skills](students-perceive-debate-effective-for-ct.md) — related
 - [Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations](genetics-tutor-18-percentage-point-gains.md) — related

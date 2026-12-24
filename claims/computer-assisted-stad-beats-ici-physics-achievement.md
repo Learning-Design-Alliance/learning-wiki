@@ -49,4 +49,4 @@ ANCOVA of post-test scores for 84 students in two intact classes (46 STAD, 38 IC
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](stad-highest-mean-gain-achievement.md) — related
 - Gender showed no significant difference in post-test performance among students taught physics with computer-assisted STAD — related
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
-- [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related
+- [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](caj2-achievement-gains-over-ici.md) — related

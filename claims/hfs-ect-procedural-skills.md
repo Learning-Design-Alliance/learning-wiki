@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence
-description: High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence
+title: "High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed"
+description: "High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed"
 id: hfs-ect-procedural-skills
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence
+# High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3` · `i3` large
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i3` In Rabheru's RCT, the HFS group scored significantly higher on the ECT-OSATS global rating (all 10 passing vs 1 of 9 controls; p < 0.001, Cohen d = 2.8), with no significant differences in knowledge (p = 0.36) or confidence (p = 0.21). [→ Mokhtari Saba 2026](#mokhtari-saba-2026)
-`q3 i?` In Raysin's block-RCT, the simulation group showed significantly greater improvements in ECT knowledge (51% to 69%, p = 0.02) and procedural skills (22% to 51%, p < 0.001) than didactic training. [→ Mokhtari Saba 2026 (2)](#mokhtari-saba-2026-2)
+`q3 i?` In Raysin's block-RCT, the simulation group showed significantly greater improvements in ECT knowledge (51% to 69%, p = 0.02) and procedural skills (22% to 51%, p < 0.001) than didactic training, and in confidence. [→ Mokhtari Saba 2026 (2)](#mokhtari-saba-2026-2)
 
 ## Evidence
 

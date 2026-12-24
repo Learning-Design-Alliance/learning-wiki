@@ -45,5 +45,5 @@ Feasibility outcome across three UK medical schools: "Recruitment was greater fo
 
 
 ## Related Claims
-- [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](ecrest-high-student-acceptability.md) — related
+- [Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams](ecrest-high-student-acceptability.md) — related
 - [A three-hour standardised patient scenario workshop is feasible to deliver to a full second-year physiotherapy cohort, with high recruitment, retention and survey response rates](sp-workshop-feasible-recruitment-retention.md) — related

@@ -46,5 +46,5 @@ Medical Anamnesis domain scores at 12-month follow-up compared between groups us
 
 ## Related Claims
 - [Dental students taught with anesthesiologist-led active learning scored higher 12 months later on basic medical history-taking, vital signs and safe anesthetic dose knowledge than the previous year's lecture cohort](anesthesiologist-led-active-learning-12-month-knowledge-retention.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [The PISG and PSGI script sequences showed no statistically significant differences on high- and low-level inquiry processes, with small effect sizes despite descriptive trends favoring PISG on high-level processes](pisg-psgi-no-significant-inquiry-process-difference.md) — related

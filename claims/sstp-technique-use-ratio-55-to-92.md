@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program"
-description: "The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program"
+title: "After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding"
+description: "After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding"
 id: sstp-technique-use-ratio-55-to-92
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program
+# After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In-class observations showed the ratio of teaching techniques used by teachers was 55% before training and increased to 92% after the program. [→ Elif SAZAK PINAR 2013](#elif-sazak-pinar-2013)
+`q2 i?` No teacher in either group used a social skills teaching technique in the observed lessons before training; afterwards trained teachers used rewarding, prompting and modeling with students with and without special needs, and untrained teachers used only rewarding, less often. [→ Elif SAZAK PINAR 2013](#elif-sazak-pinar-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teac
 
 `q2 · i?` · `causal · r1`
 
-Authors' discussion reporting in-class observation results: "the ratio of teaching techniques used by the teachers before training was 55%; whereas after the program, this ratio increased to 92%". No test statistic or effect size is printed for this ratio change.
+Twelve teachers who could attend the training were compared with 17 who wanted it later, so the groups were not randomised. Each teacher was observed in one class before, after and two months after the program, and the trained teachers were still using the techniques at follow-up. No statistical test is reported for the observations. The discussion also gives a rise in the ratio of techniques used from 55% to 92%, which does not fit the results section, where no technique was seen before training.
 
 > "In this study, the results of in-class observations showed that the ratio of teaching techniques used by the teachers before training was 55%; whereas after the program, this ratio increased to 92%."
 

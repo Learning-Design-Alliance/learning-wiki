@@ -64,7 +64,7 @@ Between-group ANOVA comparison at baseline and immediately after training found 
 
 
 ## Related Claims
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Mannequin-based and combined simulation produce higher non-technical skill scores than computer simulation alone after ACLS training](scenario-simulation-beats-computer-for-nontechnical-skills.md) — related
 - [Mannequin and combined simulation groups maintain consistently higher non-technical skill scores than the computer group across all five follow-up assessments](nontechnical-advantage-persists-across-timepoints.md) — related
 - [Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — reports the opposite

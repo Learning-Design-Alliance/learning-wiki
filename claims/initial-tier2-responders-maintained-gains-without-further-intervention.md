@@ -46,4 +46,4 @@ Descriptive within-treatment-group analysis of students who responded to Tier 2 
 
 ## Related Claims
 - [The treatment advantage in Grade 8 largely reflects maintained relative standing in treated students versus declining performance in comparison students, not accelerated growth](maintained-standing-versus-comparison-decline.md) — related
-- [Most adolescents with cochlear implants maintain their reading standing relative to hearing norms from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
+- [Most adolescents with cochlear implants kept the same reading standing relative to hearing peers, average or below average, from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related

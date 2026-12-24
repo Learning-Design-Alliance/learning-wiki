@@ -38,7 +38,7 @@ When delivering the LLMs Unplugged Fundamentals lessons, the author recommends t
 
 ## Claims
 
-- [Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive](../claims/shareback-inflection-point-engagement.md) [+W]
+- [A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards](../claims/shareback-inflection-point-engagement.md) [+W]
 
 ## Related Strategies
 - 

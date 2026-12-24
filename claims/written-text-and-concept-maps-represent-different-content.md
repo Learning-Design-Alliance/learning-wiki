@@ -45,4 +45,4 @@ Posttest comparison of written texts and concept maps from the same participants
 
 
 ## Related Claims
-- [Concept maps are structurally and semantically more similar to an expert solution than written texts](concept-maps-more-similar-to-expert-than-written-texts.md) — related
+- [Students' concept maps matched an expert solution more closely than their written texts on three of seven similarity measures, while the texts matched better on surface size](concept-maps-more-similar-to-expert-than-written-texts.md) — related

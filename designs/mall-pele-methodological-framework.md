@@ -42,7 +42,6 @@ A methodological framework for implementing the PeLe mobile testing system into 
 
 ### Claims
 - [Language classes using PeLe mobile testing with enquiry-based post-test activities improved final-test scores while a pen-and-paper control group's scores fell, though the gain is not attributable to PeLe specifically](../claims/pele-support-improves-final-test-performance.md) [+W]
-- [Pele Student Questionnaire Positive Attitudes](../claims/pele-student-questionnaire-positive-attitudes.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

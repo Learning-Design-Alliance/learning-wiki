@@ -24,7 +24,7 @@ Flipped classroom is the element in which initial content exposure happens befor
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom](../claims/flipped-models-higher-question-accuracy.md) [+W]
+- [International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort](../claims/flipped-models-higher-question-accuracy.md) [+W]
 - [In one reviewed study, flipped classrooms using AI tools raised cognitive and emotional engagement but behavioral engagement showed no significant difference from traditional methods](../claims/ai-flipped-classroom-behavioral-engagement-null.md) [~W]
 - [No significant difference between flipped and classroom-only groups in belonging or usability ratings](../claims/duda-flipped-classroom-no-difference.md) [~W]
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](../claims/flipped-classroom-higher-grades-than-traditional.md) [+W]
@@ -37,7 +37,7 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Testing student preparation is associated with slightly higher learning gains in flipped classroom implementations](../claims/test-of-preparation-moderates-flipped-learning.md) [+W]
 - [STEM education with 7E instruction, flipped learning, problem-based learning or technology-enhanced learning showed no significant effect on learning achievement](../claims/seitla-nonsignificant-approaches.md) [-W]
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](../claims/small-study-bias-inflates-flipped-classroom-effects.md) [~W]
-- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation](../claims/flipped-classroom-cognitive-suboutcome-effect-sizes.md) [+W]
+- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size](../claims/flipped-classroom-cognitive-suboutcome-effect-sizes.md) [+W]
 - [Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect](../claims/flipped-classroom-self-directed-learning-ability.md) [~W]
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](../claims/gamified-flipped-classroom-inconclusive-knowledge.md) [~W]
 - [Effect sizes do not differ significantly between selected-student and whole-class applications, with class-based applications slightly higher (g = 1.253 vs 1.245)](../claims/no-significant-difference-by-application-type.md) [~W]
@@ -60,14 +60,14 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](../claims/positive-questionnaire-feedback-flipped-activity.md) [+W] — attached 2026-11-02 from Faisal M. Almutairi et al. (2020), which proposed "Six-week flipped video-production workshop course at PAAET's College of Basic Education".
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](../claims/flipped-learning-no-posttest-advantage-video-production.md) [-W]
-- [Experimental-class students gave significantly higher course evaluation ratings than control students on all selected questions](../claims/discussion-week-higher-course-evaluations.md) [+W]
+- [Students in a class that spent a week learning about discussions rated the course higher than students in the previous semester's class](../claims/discussion-week-higher-course-evaluations.md) [+W]
 - [Observed lessons in four MathsFlip schools reflected a flipped learning approach, but the evaluators collected no objective fidelity data and could not say definitively how well it was implemented](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 - [No significant difference in teacher–student interaction ratings between the flipped and conventional OCW classroom groups](../claims/no-interaction-difference-flipped-conventional-ocw.md) [-W]
 - [Both flipped and nonflipped ESL/EFL students showed statistically significant increases in self-reported grammar confidence over the semester](../claims/grammar-confidence-increased-both-groups.md) [~W]
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](../claims/2010-posttest-means-experimental-vs-control.md) [+W]
 - [From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8](../claims/fcrs-effect-sizes-achievement-srls.md) [+W]
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](../claims/flipped-learning-significant-writing-gains-nfe-group.md) [+W]
-- [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](../claims/flipped-course-toeic-gain-exceeds-control.md) [+W]
+- [Students in a flipped TOEIC course with mobile courseware and self-evaluation scored higher on the post-test than students following the same course design on paper (d = .56)](../claims/flipped-course-toeic-gain-exceeds-control.md) [+W]
 - [Class size showed no significant relationship with TPR effect sizes in meta-regression](../claims/tpr-class-size-null-meta-regression.md) [~W]
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](../claims/flipped-translation-out-of-class-motivation-mixed.md) [+W]
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](../claims/flipped-translation-self-evaluation-higher.md) [+W]

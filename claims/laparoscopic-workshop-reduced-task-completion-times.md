@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05708-4"
     title: "Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I. (2024). Laparoscopic training workshop to assess medical students' skill acquisition and interest in surgical careers. BMC Medical Education. https://doi.org/10.1186/s12909-024-05708-4"
     author: Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05708-4"
     title: "Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I. (2024). Laparoscopic training workshop to assess medical students' skill acquisition and interest in surgical careers. BMC Medical Education. https://doi.org/10.1186/s12909-024-05708-4"
     author: Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Precision Bead Placement completion time decreased significantly from 283.6 s to 186.6 s (p = 0.0015). [→ Chen Pin-Chun 2024](#chen-pin-chun-2024)
-`q3 i?` Intracorporeal Suturing completion time decreased significantly from 516.4 s to 378.6 s (p < 0.0001). [→ Chen Pin-Chun 2024 (2)](#chen-pin-chun-2024-2)
+`q1 i?` Precision Bead Placement completion time decreased significantly from 283.6 s to 186.6 s (p = 0.0015). [→ Chen Pin-Chun 2024](#chen-pin-chun-2024)
+`q1 i?` Intracorporeal Suturing completion time decreased significantly from 516.4 s to 378.6 s (p < 0.0001). [→ Chen Pin-Chun 2024 (2)](#chen-pin-chun-2024-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I. (2024). Laparoscopic training workshop to assess medical students' skill acquisition and interest in surgical careers. BMC Medical Education. https://doi.org/10.1186/s12909-024-05708-4
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Prospective single-group experimental study of 44 medical students in Taiwan; paired t-tests compared pre- and post-workshop times. The article reports "The average decrease of 97 s was significant (p = 0.0015)" for Precision Bead Placement.
 
@@ -54,7 +54,7 @@ Prospective single-group experimental study of 44 medical students in Taiwan; pa
 
 Chen Pin-Chun, Yang Po-Wen, Kao Yi-Kai, Chen Chia-Hung, Tsai Chih-Jong, Chen Yi-Chieh, Song Ling-Chiao, Tsai Kai Lung, Wu Richard C., Chen Chih-I. (2024). Laparoscopic training workshop to assess medical students' skill acquisition and interest in surgical careers. BMC Medical Education. https://doi.org/10.1186/s12909-024-05708-4
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Same workshop study, Intracorporeal Suturing task: paired t-test showed the largest time reduction, "The average decrease of 137.8 s was significant (p < 0.0001)". Beads Transfer (88.5 s) and Precision Balloon Cutting (95 s) also decreased significantly.
 

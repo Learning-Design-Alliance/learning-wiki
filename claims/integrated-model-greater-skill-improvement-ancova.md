@@ -48,7 +48,7 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 ## Related Claims
 - [Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related

@@ -54,7 +54,7 @@ Meta-analysis of three studies (n = 112) on executive functions (inhibition, cog
 - [Effects of active classrooms on academic subjects vary, with language showing a clear increase and math and reading showing small imprecise effects](active-classrooms-subject-subgroups.md)
 - [Physical activity interventions in childhood show no overall benefit for executive functions or academic achievement](pa-interventions-no-overall-benefit-ef-achievement.md) — related
 - [Physical activity interventions in childhood improve fluid intelligence with a small summary effect, based on moderate-certainty evidence](pa-interventions-improve-fluid-intelligence-childhood.md) — related
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — related
 - [Non-verbal fluid intelligence (Raven matrices) declined in the standing desk intervention group while the control group increased slightly](raven-matrices-declined-intervention-group.md) — related
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — possibly the same claim (merge candidate)

@@ -51,7 +51,7 @@ Multilevel analysis of second-order judgements (confidence in the estimate, 1–
 ## Related Claims
 - [Bias scores did not improve over the school year, but school year level mattered: year 1 students became less overconfident while year 3 students improved their underconfidence](bias-no-change-year-level-effects.md) — reports the opposite
 - [The level of reflection support (practice-only, grade comparison, or reflection prompts) did not differentially affect the improvement of secondary students' calibration accuracy over time](reflection-support-no-differential-calibration-gain.md) — related
-- [Providing grade estimates after each exam improved secondary students' calibration accuracy over a school year, regardless of the level of reflection support](grade-estimates-improve-calibration-secondary.md) — related
+- [Secondary students who estimated their grade after each French exam became better calibrated over a school year, whatever the level of reflection support](grade-estimates-improve-calibration-secondary.md) — related
 - [Secondary students' French exam performance improved over the school year, but this improvement was not attributable to the intervention groups](exam-performance-improved-not-due-to-intervention.md) — related
 - [Among secondary school students, calibration accuracy is unrelated to confidence in performance estimates across French, Math, and German exams](secondary-students-soj-unrelated-to-calibration.md) — related
 - [Among university students, poorer calibration accuracy is accompanied by lower confidence in the performance estimate, independent of performance level](university-students-soj-tracks-calibration-accuracy.md) — related

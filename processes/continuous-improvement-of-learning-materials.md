@@ -89,7 +89,7 @@ This is a *design* process, not an analytics dashboard. Its precondition is a li
 - [Per-exercise analysis accuracy improved from 15 of 27 exercises above 80% to all 27 above 80% in the third version](../claims/php-its-per-exercise-accuracy-improvement.md) [+W]
 - [Feedback questionnaire wording affects LDA topic results, more for emotional value than content](../claims/questionnaire-wording-affects-lda-topics.md) [~W]
 - [Evidence on online activity as a predictor of learning outcomes is mixed: 54% of studies measuring activity found no relationship with outcomes](../claims/online-activity-outcome-correlations-mixed.md) [~W]
-- [Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions](../claims/story-friends-iterative-revision-findings.md) [~W]
+- [Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones](../claims/story-friends-iterative-revision-findings.md) [~W]
 - [Minutes spent using Khan Academy was strongly associated with topics mastered but unrelated to test scores](../claims/minutes-spent-topics-mastered-strong-correlation.md) [~W]
 - [Ambiguous rubric language prevented scoring of 3 tasks in round 1; language revision restored scorability, while testers overlooked telemedicine-specific tasks](../claims/rubric-language-revision-restored-scoring.md) [+W]
 - [iRAT scores vary significantly between curriculum themes, indicating that readiness data can function as a real-time curriculum signal for content difficulty and alignment.](../claims/tbl-irat-theme-variation-curriculum-signal.md) [~W]

@@ -48,6 +48,6 @@ MANCOVA in the experimental group found "No signiﬁcant multivariate eﬀects (
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students who worked with cooperative methodology for a full academic year showed greater social-skill gains than students who used it for one semester, in a comparison confounded with degree programme](cooperative-learning-duration-continuity-effect.md) — related
+- [Students who worked cooperatively for a full academic year reported greater gains in teamwork social skills than students who did so for one semester, in a comparison confounded with degree programme](cooperative-learning-duration-continuity-effect.md) — related
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](team-size-four-favors-self-assertion.md) — related
 - [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — related

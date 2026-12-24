@@ -44,7 +44,7 @@ Acute-effect analysis of salivary cortisol collected before and after the 1st an
 
 ## Related Claims
 - [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related
-- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
+- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both](iss-oss-stress-no-difference.md) — related
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
 - [Salivary cortisol measured before an OSCE was not associated with self-reported anxiety and did not differ from reference values](osce-cortisol-anxiety-not-associated.md) — related
 - [Residents playing nurse and physician roles in emergency simulations show no statistically significant differences in percent variation of six acute stress markers](similar-acute-stress-nurse-physician-roles-simulation.md) — related

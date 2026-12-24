@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reflection deepens over time as students move from describing observations to intuitive evaluation
-description: Reflection deepens over time as students move from describing observations to intuitive evaluation
+title: "In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation"
+description: "In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation"
 id: reflection-deepens-over-time-schmidt-brown
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reflection deepens over time as students move from describing observations to intuitive evaluation
+# In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on
 
 `q2 · i?` · `review · r2`
 
-The meta-synthesis reports on Schmidt and Brown's (2016) study of nursing students' reflective journals, where "students' reflections were seen to gain depth as time progressed". The authors suggest a two-column journal strategy to scaffold this development.
+The meta-synthesis reports on Schmidt and Brown's (2016) study of nursing students' reflections, where "students' reflections were seen to gain depth as time progressed". It quotes a strategy for beginners from that study: a journal with one column for observations and one for interpretations, merged once students can tell the two apart.
 
 > "For example, in the study by Schmidt and Brown (2016), students' reflections were seen to gain depth as time progressed. In their initial reflections, students wrote about what they had observed and their evaluation of their observations. In time, however, the distinction became less apparent as students intuitively evaluated notions or entities they encounter in their learning."
 

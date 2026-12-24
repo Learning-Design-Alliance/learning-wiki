@@ -54,7 +54,7 @@ Randomised experiment: 36 intermediate female EFL learners aged 16 to 22 at a la
 - [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
 - [Iranian intermediate EFL learners who learned adjectives through authentic tasks outperformed learners who studied dictionary extracts on a vocabulary post-test](authentic-task-outperformed-dictionary-extract-adjectives.md) — related
-- [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
+- [Iranian EFL learners shown authentic videos scored higher on a vocabulary post-test than learners taught the same words through drills, in groups not described as randomly assigned](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related

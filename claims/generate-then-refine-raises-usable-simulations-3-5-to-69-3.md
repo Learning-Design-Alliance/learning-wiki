@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds"
-description: "Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds"
+title: "Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds"
+description: "Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds"
 id: generate-then-refine-raises-usable-simulations-3-5-to-69-3
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds
+# Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Single-prompt Gen-UI generation satisfies pedagogical requirements only 3.5% of the time; iterative self-correction across visual, solution, telemetry and mechanical critiques raises the pass rate to 69.3% after 10 rounds. [→ Alisa Kovshov 2026](#alisa-kovshov-2026)
+`q2 i?` Single-prompt Gen-UI generation passes all of the system's critiques only 3.5% of the time; iterative self-correction across visual, solution, telemetry and mechanical critiques raises the pass rate to 69.3% after 10 rounds. [→ Alisa Kovshov 2026](#alisa-kovshov-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Alisa Kovshov, Anisha Choudhury, Anna Iurchenko, Amy Keeling, Avinatan Hassidim,
 
 `q2 · i?` · `design · r2`
 
-Numerical result of the generate-then-refine UI generation phase, given validated simulation ideas and levelled goals, summarized in Figure 5. The article reports that "the percentage of usable simulations rises from a mere3.5%after the first generation to a69.3%after 10 generation improvement rounds."
+Numerical result of the generate-then-refine UI generation phase, given validated simulation ideas and levelled goals, summarized in Figure 5. A simulation counts as usable when it passes all of the system's own critiques, which are also the feedback that drives the refinement; learners were not involved. The article reports that "the percentage of usable simulations rises from a mere3.5%after the first generation to a69.3%after 10 generation improvement rounds."
 
 > "the percentage of usable simulations rises from a mere3.5%after the first generation to a69.3%after 10 generation improvement rounds."
 

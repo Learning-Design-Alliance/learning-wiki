@@ -65,5 +65,5 @@ Follow-up ANOVAs on the Lecture Group's subscale difference scores found 'the di
 
 ## Related Claims
 - [Simulation Increased Subjective Task Values](simulation-increased-subjective-task-values.md)
-- [Case-based instruction significantly raises extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, but not intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
+- [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related

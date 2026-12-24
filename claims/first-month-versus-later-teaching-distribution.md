@@ -46,4 +46,4 @@ Comparison of 18 cases done during the first month versus 13 done after the firs
 
 ## Related Claims
 - [The classification has discriminant ability, detecting differences in teaching distribution across procedures and rotation stages](classification-discriminant-ability.md) — related
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related

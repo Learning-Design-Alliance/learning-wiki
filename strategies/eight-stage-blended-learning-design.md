@@ -40,7 +40,7 @@ The article prescribes an eight-stage structure for designing blended learning p
 
 ## Claims
 
-- [Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course](../claims/blended-teaching-higher-academic-achievement-medical-students.md) [+W]
+- [Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally](../claims/blended-teaching-higher-academic-achievement-medical-students.md) [+W]
 
 ## Related Strategies
 - 

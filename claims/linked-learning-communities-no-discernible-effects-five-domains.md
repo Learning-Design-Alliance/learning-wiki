@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across six RCTs meeting WWC standards without reservations, effects on academic achievement, degree attainment, postsecondary enrollment, credit accumulation, and progress in developmental education were neither statistically significant nor substantively important. [→ What Works Clearinghouse 2014](#what-works-clearinghouse-2014)
+`q3 i?` Across six RCTs meeting WWC standards without reservations, effects on academic achievement, degree attainment, postsecondary enrollment, credit accumulation, and progress in developmental education were neither statistically significant nor substantively important; achievement was measured in two of the trials and degree attainment in one. [→ What Works Clearinghouse 2014](#what-works-clearinghouse-2014)
 
 ## Evidence
 

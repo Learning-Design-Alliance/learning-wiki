@@ -45,4 +45,4 @@ Following the pilot, Nearpod was adopted as the primary environment for content 
 
 
 ## Related Claims
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related

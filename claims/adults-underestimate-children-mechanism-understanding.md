@@ -47,5 +47,5 @@ Survey of 41 adults recruited via Amazon Mechanical Turk who rated the age at wh
 
 ## Related Claims
 - [Children who watched the car-engine video remembered engine-part names better than controls, with immediate-test slightly better than delayed-test](video-improves-part-name-memory-children.md) — related
-- [Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
+- [Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
 - [No evidence that children of either age group acquired an abstract understanding of containment from the video](containment-abstraction-null-result.md) — related

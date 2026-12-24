@@ -51,4 +51,4 @@ Problems in the article itself, found on checking this page against it: The find
 - [Systematic review identifies five distinct general inquiry phases: Orientation, Conceptualization, Investigation, Conclusion, and Discussion](five-general-inquiry-phases-identified.md) — related
 - [No existing framework in the reviewed literature combined all identified inquiry phases and sub-phases, prompting development of a synthesized framework](no-existing-framework-combining-all-inquiry-phases.md) — related
 - [Zhai (2021) proposes machine learning methods to increase CoSIL personalization without creating additional burdens to teachers](machine-learning-personalize-cosil-guidance.md) — related
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — related

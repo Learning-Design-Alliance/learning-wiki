@@ -44,7 +44,7 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 - [Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — a broader claim this one bears on
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [Game-based learning in a mental health nursing internship significantly improves nursing students' self-directed learning, with large within-group effects sustained at one-month follow-up](gbl-improves-self-directed-learning-nursing.md) — related

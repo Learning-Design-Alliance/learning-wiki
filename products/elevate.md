@@ -40,7 +40,7 @@ Elevate is a software-enabled continuous-improvement platform developed by PERTS
 - [Learning conditions predict math grades across racial and socioeconomic groups, with larger associations for FRPL-eligible and Black students](../claims/learning-conditions-predict-grades-across-demographics.md) [+M]
 - [Learning conditions worsen slightly but significantly over a school year absent intentional efforts to improve them](../claims/learning-conditions-worsen-over-school-year.md) [+W]
 - [Students rating learning conditions most positively are more than twice as likely to earn a B or better in math than students rating them most negatively](../claims/positive-learning-conditions-double-odds-b-or-better-math.md) [+M]
-- [Engaging students as partners in analyzing and discussing student experience data creates authentic engagement and signals responsiveness to students](../claims/students-as-partners-in-data-use.md) [+W]
+- [District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness](../claims/students-as-partners-in-data-use.md) [+W]
 - [Educators need a shift in adult mindsets—from evaluative/accountability data use toward improvement-oriented use—for student experience data to improve practice](../claims/adult-mindset-shift-student-experience-data.md) [+W]
 - [Better coordination, communication, and coherence across professional learning and supports are needed to sustain centering student experience](../claims/coherence-alignment-student-experience-supports.md) [+W]
 
@@ -125,7 +125,7 @@ Elevate is a student experience survey co-developed by the Consortium team and P
 
 ## Claims
 
-- [Engaging students as partners in analyzing and discussing student experience data creates authentic engagement and signals responsiveness to students](../claims/students-as-partners-in-data-use.md) [+W]
+- [District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness](../claims/students-as-partners-in-data-use.md) [+W]
 - [Educators need a shift in adult mindsets—from evaluative/accountability data use toward improvement-oriented use—for student experience data to improve practice](../claims/adult-mindset-shift-student-experience-data.md) [+W]
 - [Better coordination, communication, and coherence across professional learning and supports are needed to sustain centering student experience](../claims/coherence-alignment-student-experience-supports.md) [+W]
 - [Schools running four or more planned continuous improvement cycles show marked improvements in learning conditions, while ad hoc or two-cycle implementations do not](../claims/four-plus-improvement-cycles-improve-conditions.md) [+W]

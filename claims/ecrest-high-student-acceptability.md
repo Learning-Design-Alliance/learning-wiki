@@ -1,7 +1,7 @@
 ---
 type: claim
-title: eCREST was highly acceptable to students, with acceptability higher in the integrated cohort
-description: eCREST was highly acceptable to students, with acceptability higher in the integrated cohort
+title: "Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams"
+description: "Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams"
 id: ecrest-high-student-acceptability
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-020-02168-4"
     title: "Plackett R, Kassianos AP, Kambouri M, et al. (2020). Online patient simulation training to improve clinical reasoning: a feasibility randomised controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-020-02168-4"
     author: Plackett R, Kassianos AP, Kambouri M, et al
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,13 +23,13 @@ sources:
     resource: "https://doi.org/10.1186/s12909-020-02168-4"
     title: "Plackett R, Kassianos AP, Kambouri M, et al. (2020). Online patient simulation training to improve clinical reasoning: a feasibility randomised controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-020-02168-4"
     author: Plackett R, Kassianos AP, Kambouri M, et al
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# eCREST was highly acceptable to students, with acceptability higher in the integrated cohort
+# Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -37,8 +37,8 @@ sources:
 > **Design limits** · Plackett R 2020: no comparison group · Plackett R 2020 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q3 i?` Over 80% of intervention students agreed eCREST helped them learn clinical reasoning skills and that they would use it again without incentives. [→ Plackett R 2020](#plackett-r-2020)
-`q3 i?` Cohort two students were significantly more likely than cohort one to agree eCREST improved their clinical reasoning (87.7% vs 64.0%, p = .024) and that they would use it again without an incentive (97.3% vs 52.0%, p = .000). [→ Plackett R 2020 (2)](#plackett-r-2020-2)
+`q2 i?` Over 80% of intervention students agreed eCREST helped them learn clinical reasoning skills and that they would use it again without incentives. [→ Plackett R 2020](#plackett-r-2020)
+`q2 i?` Students in cohort two (eCREST integrated into a module, recruited before final exams) were significantly more likely than those in cohort one (recruited after final exams) to agree that eCREST improved their clinical reasoning (87.7% vs 64.0%, p = .024) and that they would use it again without an incentive (97.3% vs 52.0%, p = .000). [→ Plackett R 2020 (2)](#plackett-r-2020-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Plackett R, Kassianos AP, Kambouri M, et al. (2020). Online patient simulation training to improve clinical reasoning: a feasibility randomised controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-020-02168-4
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Acceptability survey completed by 98 intervention students at Time 1: 82% agreed eCREST helped them learn clinical reasoning skills to apply to clinical work; 86% would use it again without an incentive. "Most students (> 80%) agreed that eCREST helped them learn clinical reasoning skills."
 
@@ -56,9 +56,9 @@ Acceptability survey completed by 98 intervention students at Time 1: 82% agreed
 
 Plackett R, Kassianos AP, Kambouri M, et al. (2020). Online patient simulation training to improve clinical reasoning: a feasibility randomised controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-020-02168-4
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Chi-squared comparisons of acceptability between cohorts (n = 98): "those in cohort two were significantly more likely than cohort one to agree that: eCREST helped to improve their clinical reasoning skills (87.7% vs 64.0%)", χ2 (2) = 7.5, p = .024; use again without incentive 97.3% vs 52.0%, p = .000.
+Chi-squared comparisons of survey agreement between the two recruitment cohorts, which were not randomised (n = 98): "those in cohort two were significantly more likely than cohort one to agree that: eCREST helped to improve their clinical reasoning skills (87.7% vs 64.0%)", χ2 (2) = 7.5, p = .024; use again without incentive 97.3% vs 52.0%, p = .000.
 
 > "those in cohort two were significantly more likely than cohort one to agree that: eCREST helped to improve their clinical reasoning skills (87.7% vs 64.0%)"
 

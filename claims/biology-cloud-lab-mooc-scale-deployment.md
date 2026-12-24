@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-017-0150-3"
     title: "Hossain, Z., Bumbacher, E., Brauneis, A., Diaz, M., Saltarelli, A., Blikstein, P., & Riedel-Kruse, I. H. (2018). Design Guidelines and Empirical Case Study for Scaling Authentic Inquiry-based Science Learning via Open Online Courses and Interactive Biology Cloud Labs. Int J Artif Intell Educ. https://doi.org/10.1007/s40593-017-0150-3"
     author: "Hossain, Z., Bumbacher, E., Brauneis, A., Diaz, M., Saltarelli, A., Blikstein, P., & Riedel-Kruse, I. H."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The cloud lab supported concurrent access by many remote learners at MOOC scale, executing over 2,300 experiments with median wait time of 4.8 seconds. [→ Hossain 2018](#hossain-2018)
+`q1 i?` The cloud lab supported concurrent access by many remote learners at MOOC scale, executing over 2,300 experiments with median wait time of 4.8 seconds. [→ Hossain 2018](#hossain-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hossain, Z., Bumbacher, E., Brauneis, A., Diaz, M., Saltarelli, A., Blikstein, P., & Riedel-Kruse, I. H. (2018). Design Guidelines and Empirical Case Study for Scaling Authentic Inquiry-based Science Learning via Open Online Courses and Interactive Biology Cloud Labs. Int J Artif Intell Educ. https://doi.org/10.1007/s40593-017-0150-3
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Observational analysis of logged user interactions across six course offerings with 325 students who created cloud lab accounts. The log data shows "over 2,300 experiments were executed" with median wait time of 4.8 seconds, demonstrating the system's scalability.
 

@@ -56,7 +56,7 @@ Construct-validity comparison using a low-fidelity mitral valve replacement trai
 - [On a baseline vaginal cuff suturing task, experts perform significantly faster and score significantly better than novices](maisurge-baseline-suturing-experts-faster.md) — related
 - [IVR and control groups do not differ in attending-surgeon interventions, verbal answers to composite questions, or safety cessations](ivr-null-surgeon-intervention-questions-safety.md) — related
 - [Operation times on the DNH hydrogel ESD model discriminate between physicians of different experience levels](dnh-model-operation-times-discriminate-experience-levels.md) — a narrower finding that bears on this claim
-- [Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs](gamification-improves-resident-training-engagement.md) — related
+- [Residents' skills or knowledge scores rose after two gamified simulation programmes described in a review, and in one the initial skill gap between residents closed](gamification-improves-resident-training-engagement.md) — related
 - [A five-level scale of progression of skill and proficiency in suture video surgery classified trainees by task completion time, showing residents and young surgeons need additional training time](scale-progression-skill-proficiency-baraitric-suture.md) — related
 - [The 3D-printed thoracic and cardiac model permitted full simulation of minimally invasive mitral valve repair procedures with real MICS instruments and a robot](mimvr-simulation-feasibility-with-real-mics-tools.md) — related
 - [Expert surgeons substantially outperformed the combined student group on the script concordance test](sct-experts-outperform-students.md) — related

@@ -46,5 +46,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions](fc-higher-final-exam-score-physiology.md) — related
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

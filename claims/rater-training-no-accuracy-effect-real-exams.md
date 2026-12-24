@@ -65,7 +65,7 @@ The article's summary of the randomised trial outcome: "Rater training did not h
 ## Related Claims
 - [Faculty observers grade more stringently than student observers in video re-assessment of physical examination skills](faculty-observers-more-stringent-than-students.md) — related
 - [Rater experience does not influence rating accuracy in physical examination skills assessment](rater-experience-no-accuracy-effect.md) — related
-- [Frame-of-reference rater training makes raters rate more stringently and shifts group grading toward the observers' reference](rater-training-increases-stringency-toward-observers.md) — related
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — related
 - [Rater training raises raters' awareness of the halo effect](rater-training-halo-awareness.md) — related
 - [Students assessed by trained raters more often found their grade inadequate despite high concordance between rater and self-assessment grades](trained-raters-students-discontent-self-assessment.md) — related
 - [Reported effects of examiner training and calibration in SOCCAs on scoring outcomes are inconsistent across studies](socca-examiner-training-calibration-inconsistent-effects.md) — a broader claim this one bears on

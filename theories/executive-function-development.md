@@ -181,7 +181,7 @@ Executive function is closely tied to, but distinct from, adolescent risk-taking
 - [Training benefits did not extend to processing speed tasks, indicating specificity to cognitive control processes](../claims/no-transfer-processing-speed-tasks.md) [~W]
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](../claims/paths-csrp-addon-ef-improvement.md) [+W]
 - [The proportion of perseverators declines steeply across the preschool period, from 38% at age 3;9 to 8% at age 5;3](../claims/perseverator-proportion-declines-preschool.md) [+W]
-- [Physical activity is positively correlated with self-regulation in Chilean children aged 8–12](../claims/physical-activity-positively-correlated-self-regulation-children.md) [+W]
+- [Self-reported physical activity is positively correlated with self-reported self-regulation in Chilean children aged 8–12](../claims/physical-activity-positively-correlated-self-regulation-children.md) [+W]
 - [Specific physical fitness components are differentially associated with specific executive function domains in adolescents](../claims/pf-components-map-onto-ef-domains.md) [~W]
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](../claims/poverty-cortisol-executive-function-mediation.md) [~W]
 - [Pre-adolescent children already exhibit proactive inhibitory control, slowing responses as stop-signal probability increases](../claims/proactive-inhibition-present-pre-adolescence.md) [+W]

@@ -49,5 +49,5 @@ In the results for the second research aim comparing domestic (Japan) and intern
 - [American Indian and Alaska Native students often do not willingly participate in the question-answer activity that constitutes most classroom discussions, because direct questioning in front of peers contradicts community norms](ai-an-students-question-answer-participation.md) — the general claim this finding bears on, with the studies behind it
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Japanese schools teach English literacy before oral-aural competency, inverting the natural sequence](japanese-english-instruction-inverts-stage-sequence.md) — related
-- [WTC decreases as class size increases on both talk-time and turns of talk](wtc-decreases-as-class-size-increases.md) — related
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](wtc-decreases-as-class-size-increases.md) — related
 - [Communication was harder in the four-player timed scenario where overlapping talk interfered with information exchange](communication-harder-four-player-scenario.md) — related

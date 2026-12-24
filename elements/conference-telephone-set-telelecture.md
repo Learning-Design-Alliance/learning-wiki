@@ -38,7 +38,7 @@ A Conference Telephone Set, borrowed from the university telephone office for ea
 
 ## Claims
 
-- [Passing individual microphones discouraged some students from asking questions during telelectures](../claims/microphone-use-discourages-student-questions.md) [~W]
+- [In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions](../claims/microphone-use-discourages-student-questions.md) [~W]
 
 ## Related Elements
 

@@ -38,7 +38,7 @@ Post-lab questions extend the experiment with open-ended application tasks in th
 
 ## Claims
 
-- [Guided inquiry with electric field simulations significantly improves AP physics students' electric field content performance](../claims/guided-inquiry-simulation-electric-fields-gain.md) [+W]
+- [AP physics students' electric field scores rose from pre-test to next-day post-test after guided inquiry with electric field simulations, in one study without a comparison group](../claims/guided-inquiry-simulation-electric-fields-gain.md) [+W]
 - [AP physics students' electrostatics content performance scores rose from pre-test to post-test after guided inquiry with PhET simulations, in one uncontrolled pre-post study](../claims/guided-inquiry-simulation-electrostatics-gain.md) [+W]
 
 ## Related Strategies

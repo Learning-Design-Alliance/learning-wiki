@@ -40,7 +40,6 @@ The article proposes three topics addressable with the app. For magnetic force, 
 
 ## Claims
 
-- [The magnet data cannot determine air permeability; only the magnet's dipole moment can be estimated](../claims/magnet-case-cannot-determine-air-permeability.md) [+W]
 - [Students conflate magnetic poles with electric charges, failing to distinguish a bar magnet from an electric dipole](../claims/electric-magnetic-dipole-confusion.md) [+W]
 - [Students over-generalize memorized field configurations, claiming a magnetic force opposite to the velocity and zero net force outside velocity-selector conditions](../claims/velocity-selector-overgeneralization-magnetism.md) [+W]
 - [OSU students scored dramatically higher on multiple-choice than free-response CUE versions for some questions, with a 7-fold increase on the dipole-moment question](../claims/cue-fr-mc-score-discrepancies-osu.md) [+W]

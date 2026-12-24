@@ -122,7 +122,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Training metacognitive self-regulation (self-testing plus selective restudy) produced greater paired-associate learning improvements in older adults than traditional encoding-strategy training when study was self-paced](metacognitive-selfregulation-training-beats-strategy-training.md) — a narrower finding that bears on this claim
 - [Behavioral and environmental regulation knowledge during digital SRL training predicted biology exam performance](srl-skill-training-predicts-biology-exam.md) — a narrower finding that bears on this claim
 - [SRL training programmes improve SRL strategies, motivation, academic achievement and reduce anxiety across age groups](srl-training-programmes-improve-outcomes.md) — related
-- [Interventions delivered by teachers or task materials are more effective than researcher-delivered interventions for two self-regulated learning outcomes](teacher-material-delivery-beats-researcher-delivery.md) — reports the opposite
+- [Across studies of metacognition interventions for young children, effects on metacognition and learning strategies were larger when teachers or task materials delivered the intervention than when researchers did](teacher-material-delivery-beats-researcher-delivery.md) — reports the opposite
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — possibly the same claim (merge candidate)
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — possibly the same claim (merge candidate)
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related

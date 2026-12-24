@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions
-description: Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions
+title: "Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity"
+description: "Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity"
 id: vp-case-valued-safe-practice-interactivity-customization
 status: review
 generated:
@@ -10,33 +10,33 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: samira-j-2018
+  - id: jeimy-2018
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
-    q: 2
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
-  - id: samira-j-2018-2
+  - id: jeimy-2018-2
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
-    q: 2
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions
+# Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Focus group participants emphasized the importance of a simulation setting where they can safely practice skills without consequences on patient care. [→ Jeimy 2018](#jeimy-2018)
-`q2 i?` Trainees appreciated cognitive interactivity and repetitive practice, and perceived VP case learning as customizable to their actions, resulting in unique learning trajectories. [→ Jeimy 2018 (2)](#jeimy-2018-2)
+`q1 i?` Focus group participants emphasized the importance of a simulation setting where they can safely practice skills without consequences on patient care. [→ Jeimy 2018](#jeimy-2018)
+`q1 i?` Trainees appreciated cognitive interactivity and repetitive practice; the authors suggest that trainees may also value learning that follows their own actions within the case. [→ Jeimy 2018 (2)](#jeimy-2018-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative framework-technique analysis of two audiotaped focus groups (5 participants each) with medical students and residents; Category 2 themes included safe practice without judgement or patient harm.
 
@@ -54,9 +54,9 @@ Qualitative framework-technique analysis of two audiotaped focus groups (5 parti
 
 Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Authors' interpretation of focus group and questionnaire data: junior trainees focused on an approach to the consultation process while senior trainees reviewed medical knowledge, producing different learning trajectories within the same case.
+Authors' interpretation of focus group and questionnaire data: junior trainees focused on an approach to the consultation process while senior trainees reviewed medical knowledge, which the authors offer as a possible reason trainees find the cases useful. Knowledge test scores did not differ significantly between trainees given the virtual patient case (n = 23) and those given a PowerPoint presentation (n = 29).
 
 > "It is possible that trainees perceive VP cases as a useful resource as their learning can be customized to their actions within the case, resulting in unique learning trajectories."
 

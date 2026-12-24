@@ -46,7 +46,7 @@ Peltan Ithan D., Shiga Takashi, Gordon James A., Currier Paul F. (2015). Simulat
 
 `q3 · i?` · `causal · r2`
 
-Primary protocol-adherence analysis of the single-blind randomized trial, analyzed by randomization group with generalized estimating equations for clustering within trainees: the simulation group's mean proportion of key indicators performed correctly was "93% (90%–97%)", 11% higher than standard training alone (p=0.024).
+Protocol-adherence analysis of the single-blind randomized trial, analyzed by randomization group with generalized estimating equations for clustering within trainees: the simulation group's mean proportion of key indicators performed correctly was "93% (90%–97%)", 11% higher than standard training alone (p=0.024). Protocol adherence was not the primary outcome; the primary outcome, first-attempt cannulation success, did not differ between groups, nor did complication rates.
 
 > "After adjusting for clustering, the average proportion of key procedural indicators (Table 1) performed correctly by simulation plus standard training group was 93% (90%–97%), 11% (1–20%) higher than the standard training alone group (82% [74%–91%], p=0.024)."
 
@@ -70,5 +70,5 @@ Secondary analysis of the same randomized trial: "71% of CVC placements" by simu
 - [Simulation-trained interns more often confirm venipuncture and maintain control of sharps during CVC placement than standard-training-only interns](cvc-simulation-venipuncture-confirmation-sharps-adherence.md) — a narrower finding that bears on this claim
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](deliberate-practice-improves-cvc-performance-both-groups.md) — related
 - [Using a procedural task-based observer tool during CVC simulation training did not improve the immediate composite learning score of incoming anesthesia residents](observer-tool-no-immediate-composite-score-benefit.md) — related
-- [Process-oriented feedback reduces rework (repetition of procedural steps) in simulated central venous catheter placement, unlike the control condition](process-mining-feedback-reduces-rework-cvc.md) — related
+- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](process-mining-feedback-reduces-rework-cvc.md) — related
 - [Simulator practice for ventriculostomy improved clinical first-pass cannulation success but was also associated with increased third-ventricle catheter placement](yudkowsky-ventriculostomy-transfer-mixed.md) — related

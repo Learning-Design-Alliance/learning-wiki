@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-11-91"
     title: "Tan Nigel CK, Kandiah Nagaendran, Chan Yiong Huak, Umapathi Thirugnanam, Lee Sze Haur, Tan Kevin. (2011). A controlled study of team-based learning for undergraduate clinical neurology education. BMC Medical Education. https://doi.org/10.1186/1472-6920-11-91"
     author: Tan Nigel CK, Kandiah Nagaendran, Chan Yiong Huak, Umapathi Thirugnanam, Lee Sze Haur, Tan Kevin
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -48,7 +48,7 @@ sources:
 `q3 i?` t-RAT scores were significantly higher than i-RAT scores across nine multidisciplinary questions (P < 0.05). [→ Hassan Ahmed Nour Eldin 2026](#hassan-ahmed-nour-eldin-2026)
 `q3 i?` The mean t-RAT score was approximately 20% higher than the mean i-RAT score (P < 0.02). [→ Hassan Ahmed Nour Eldin 2026 (2)](#hassan-ahmed-nour-eldin-2026-2)
 
-`q3 i?` The proportion of correct answers was significantly higher during the Group Readiness Assurance Test than the Individual Readiness Assurance Test (79.5% vs 62.3%, p = 0.006). [→ Tan Nigel CK 2011](#tan-nigel-ck-2011)
+`q1 i?` The proportion of correct answers was significantly higher during the Group Readiness Assurance Test than the Individual Readiness Assurance Test (79.5% vs 62.3%, p = 0.006). [→ Tan Nigel CK 2011](#tan-nigel-ck-2011)
 
 ## Evidence
 
@@ -76,15 +76,14 @@ Paired t-test comparison of mean i-RAT vs t-RAT scores in the same session. The 
 
 Tan Nigel CK, Kandiah Nagaendran, Chan Yiong Huak, Umapathi Thirugnanam, Lee Sze Haur, Tan Kevin. (2011). A controlled study of team-based learning for undergraduate clinical neurology education. BMC Medical Education. https://doi.org/10.1186/1472-6920-11-91
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Within-phase-2 process measure from the 49-student study: team consensus answers after group discussion were correct more often than individual answers on the same clinical scenarios, tested with a χ2 test as printed.
+Within-phase-2 process measure from the 49-student study: team consensus answers after group discussion were correct more often than the answers the same students had just given individually on the same clinical scenarios, tested with a χ2 test. The team test always came second, so there was no comparison with a second individual attempt.
 
 > "The proportion of correct answers was significantly higher during GRAT compared to IRAT (GRAT 62/78, 79.5% vs IRAT 207/332, 62.3%; p = 0.006)"
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The individual-test denominator printed (207/332) is larger than 49 students answering six or seven questions each could give (at most 319); the percentages are quoted as printed.
 
 ## Related Claims
 

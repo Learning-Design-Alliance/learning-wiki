@@ -41,7 +41,7 @@ The article organizes virtual patient design around three core elements drawn fr
 ### Claims
 
 - [Vp Communication Skills Mean Score 74 2](../claims/vp-communication-skills-mean-score-74-2.md) [+M]
-- [Navigational and interactional challenges in VR, such as unintended teleportation and difficulty triggering the capillary refill animation, broke fidelity and shifted attention away from learning objectives](../claims/vr-fidelity-breakers-shift-attention.md) [+W]
+- [In a study of 15 virtual reality simulation sessions, unintended teleportation and trouble triggering the capillary refill animation broke fidelity and drew some participants' attention away from patient care](../claims/vr-fidelity-breakers-shift-attention.md) [+W]
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](../claims/vr-ar-more-favorable-than-screen-based-vps-communication.md) [+W]
 - [Animation-enriched VP yields superior procedural quality compared with static-media VP, while video instruction does not differ from either](../claims/animation-enriched-vp-procedural-quality-pbls.md) [+M]
 

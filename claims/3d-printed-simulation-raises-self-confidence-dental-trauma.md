@@ -47,4 +47,4 @@ Randomized controlled trial with 34 students per group; self-confidence measured
 ## Related Claims
 - [Simulation training with 3D-printed trauma models yields significantly higher knowledge scores than theoretical instruction alone at two weeks (p < 0.001)](3d-printed-simulation-raises-knowledge-dental-trauma.md) — related
 - [Simulation alone significantly improves satisfaction and self-confidence within both groups regardless of feedback condition](simulation-alone-improves-satisfaction-both-groups.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — reports the opposite
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — reports the opposite

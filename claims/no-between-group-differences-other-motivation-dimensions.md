@@ -51,7 +51,7 @@ Kruskal-Wallis H tests on post-test scores of the remaining five SMTML dimension
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [In the private-school experimental group only test anxiety changed significantly from pre-test to post-test, decreasing; pre-post differences on the other motivation dimensions were not statistically significant](grid-model-private-school-test-anxiety-decrease.md) — related
 - [Within the public-school experimental group, internal goal orientation and self-efficacy increased from pre-test to post-test](grid-model-public-within-group-gains.md) — related
-- [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](self-regulation-group-test-interaction-significant.md) — related
 - [Questionnaire results show no statistically significant differences between groups across all five domains](online-pbl-cbl-questionnaire-no-significant-differences.md) — related
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — related
 - [The four groups differed in pre-test mathematical competency scores, with Group 3 showing a deficiency relative to Groups 1 and 2](prepatec-pretest-group-differences.md) — related

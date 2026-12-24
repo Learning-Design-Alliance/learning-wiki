@@ -10,9 +10,9 @@ generated:
 evidence_strength: weak
 newest_evidence: 2012
 sources:
-  - id: katsioloudis-et-al-2012
+  - id: petros-j-katsioloudis-2013
     resource: "https://doi.org/10.21061/jte.v25i1.a.5"
-    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)"
+    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5"
     author: Petros J. Katsioloudis, Todd D. Fantz, Millie Jones
     q: 2
     i: "?"
@@ -45,5 +45,5 @@ Authors' interpretive observation (type e) from the Data Analysis section of the
 
 
 ## Related Claims
-- [In a college materials process course, the objective and reportorial video points of view produced significantly higher hands-on observation scores than the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
+- [In a college materials process course, students shown a demonstration video from the objective or reportorial point of view were rated significantly higher on the hands-on task than students shown the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
 - [Written quiz scores did not differ significantly among the three point-of-view groups, though the reportorial group had the highest mean](quiz-scores-no-significant-pov-difference.md) — related

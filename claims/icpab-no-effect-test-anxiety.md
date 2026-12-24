@@ -51,7 +51,7 @@ Meta-analysis of two intervention samples (n = 68 students) from a single one-da
 
 ## Related Claims
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related
 - [Classroom active breaks show no statistically significant effect on inhibitory control in schoolchildren](active-breaks-no-significant-effect-inhibitory-control.md) — related
 - [Preschoolers' participation in physical activity during the day is associated with better self-regulation and inhibitory control](physical-activity-associated-self-regulation-preschoolers.md) — related
 - [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](active-breaks-improve-study-approach-qas.md) — related

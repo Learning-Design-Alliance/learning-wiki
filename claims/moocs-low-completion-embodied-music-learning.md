@@ -65,7 +65,7 @@ A narrative discussion article with no systematic review method. In its discussi
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
 - [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](video-length-mooc-engagement-declines.md) — related
-- [MOOCs failed to deliver on their proponents' promises of transforming higher education](moocs-failed-to-deliver-on-promises.md) — a broader claim this one bears on
+- [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](moocs-failed-to-deliver-on-promises.md) — a broader claim this one bears on
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — a narrower finding that bears on this claim
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — a narrower finding that bears on this claim
 - [The 2007 open course design allowed anyone to participate and prefigured the first MOOC](open-course-design-prefigured-moocs.md) — related

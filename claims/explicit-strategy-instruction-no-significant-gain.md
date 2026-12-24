@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study
-description: Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study
+title: "One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction"
+description: "One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction"
 id: explicit-strategy-instruction-no-significant-gain
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED416501"
     title: "Stein, Mary G. (1998). Strategic Learning: The Implications of Language in Successful Math Problem-Solving. https://eric.ed.gov/?id=ED416501"
     author: Stein, Mary G.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study
+# One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -30,7 +30,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` After a three-week explicit strategy instruction period, the difference between word problem pre-test and post-test means was not statistically significant. [→ Stein 1998](#stein-1998)
+`q1 i?` After a three-week explicit strategy instruction period, the difference between word problem pre-test and post-test means was not statistically significant. [→ Stein 1998](#stein-1998)
 
 ## Evidence
 
@@ -38,9 +38,9 @@ sources:
 
 Stein, Mary G. (1998). Strategic Learning: The Implications of Language in Successful Math Problem-Solving. https://eric.ed.gov/?id=ED416501
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-A single-classroom pre-test/post-test comparison of 10-item word problem tests followed three weeks of daily 20-minute explicit strategy instruction. The pre-test mean was 47.08 (SD 21.77) and the post-test mean 55.42 (SD 24.13); "a t of -1.26 was computed, indicating that no significant gain was made."
+A pre-test/post-test comparison in a single classroom of 24 students, with no comparison group, of 10-item word problem tests followed three weeks of daily 20-minute explicit strategy instruction. The pre-test mean was 47.08 (SD 21.77) and the post-test mean 55.42 (SD 24.13); "a t of -1.26 was computed, indicating that no significant gain was made."
 
 > "Applying statistical tests to determine the difference,a t of -1.26 was computed, indicating that no significant gain was made between the twotests."
 
@@ -51,7 +51,7 @@ A single-classroom pre-test/post-test comparison of 10-item word problem tests f
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Stein 1998 | q2 · causal · r1 | i? | this claim |
+| Stein 1998 | q1 · causal · r1 | i? | this claim |
 | Bassler 1972 | q1 / q2 · causal · r2 | i? | [Polya Method students outscore Dahmus Method students on the equation criterion for verbal](polya-method-beats-dahmus-on-equation-criterion.md) (qualifies); [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) (qualifies); [Dahmus Method students translated phrases successfully but failed to combine them into a s](dahmus-students-translate-but-no-single-equation.md) (qualifies) |
 | Zambo 1994 | q2 · causal · r1 | i? | [Sixth graders scored significantly higher on posttests that included the seven-step proble](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
 <!-- synthesis:end -->

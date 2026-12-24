@@ -51,6 +51,6 @@ Randomized controlled trial: 60 junior secondary students with hearing impairmen
 ## Related Claims
 - [Care-as-usual control participants showed no significant change in academic self-concept across time](care-as-usual-no-academic-self-concept-change.md) — related
 - [Treatment group academic self-concept rose markedly from baseline to posttreatment while control scores stayed nearly flat](treatment-descriptive-gain-baseline-posttreatment.md) — related
-- [Academic self-concept gains from the video-guided intervention were sustained at three-month follow-up](video-guided-intervention-gains-sustained-follow-up.md) — related
-- [Video-guided educational intervention significantly improves school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related
+- [Students with hearing impairment who had a captioned-video program still rated their academic self-concept higher than a care-as-usual group at a follow-up held after four further sessions](video-guided-intervention-gains-sustained-follow-up.md) — related
+- [Video-guided educational intervention raises self-reported school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related
 - [Care-as-usual control students showed no significant change in school engagement from pre-test to post-test](care-as-usual-no-engagement-change.md) — related

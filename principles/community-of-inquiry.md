@@ -112,7 +112,7 @@ Perceived presence, the quality of the discourse, each learner's understanding a
 
 ## Claims
 
-- [Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate](../claims/resolution-promotes-collective-knowledge-advancement.md) [~W]
+- [In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models](../claims/resolution-promotes-collective-knowledge-advancement.md) [~W]
 - [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](../claims/social-presence-shapes-online-group-interaction-and-outcomes.md) [+W]
 - [Cognitive presence comprises four phases of critical thinking — triggering event, exploration, integration, and resolution — which are not always sequential](../claims/coi-cognitive-presence-four-phases.md) [+W]
 - [In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies](../claims/phase-distribution-skew.md) [~W]

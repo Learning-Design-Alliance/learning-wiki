@@ -46,7 +46,7 @@ Pre/post 24-item multiple-choice knowledge test in the same quasi-experimental s
 
 ## Related Claims
 - [Both high-fidelity simulation and case-based discussion increased medical students' self-confidence, with no significant difference between groups](hfs-cbd-equal-self-confidence-gains.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related
 - [Two years after training, the MCQ improvement over pre-test was larger with high-fidelity simulation than with video cases, but the decline since training did not differ significantly between groups](hfs-better-two-year-knowledge-retention.md) — related
 - [As a single intervention, high-fidelity simulation is not significantly different from case-based discussion in knowledge acquisition or retention for pediatric emergency topics](simulation-vs-case-discussion-no-knowledge-difference.md) — possibly the same claim (merge candidate)

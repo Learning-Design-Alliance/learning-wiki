@@ -43,7 +43,7 @@ Hayashi, Y. (2020). Gaze awareness and metacognitive suggestions by a pedagogica
 0.5528)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVAs treat the 80 learners as independent (df = 76) although they worked in 40 dyads, so the F values are overstated.
 
 ## Related Claims
 - [Gaze feedback and PCA suggestions show no interaction effect on the collaborative process ratings](no-gaze-pca-interaction-on-process.md) — related

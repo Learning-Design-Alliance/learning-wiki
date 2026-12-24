@@ -47,5 +47,5 @@ Independent-samples t-test of overall post-test scores (N = 20 per group) report
 ## Related Claims
 - [The traditional lecture-only method's pre-to-post gain was small and its significance is inconsistently reported](control-group-small-pre-post-gain.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
-- [Only the combined condition outperformed the control condition on a test of chemistry knowledge](combined-condition-only-outperformed-control-chemistry.md) — related
+- [Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition](combined-condition-only-outperformed-control-chemistry.md) — related
 - [Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison](blended-elearning-raises-esp-posttest-scores.md) — possibly the same claim (merge candidate)

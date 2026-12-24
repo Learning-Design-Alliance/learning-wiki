@@ -42,7 +42,7 @@ The article's concluding recommendation for educators choosing among remote and 
 ## Claims
 
 - [Vodcast and live classroom teaching produced significantly better final-test learning efficacy than podcast, with only a nonsignificant trend favouring vodcast over live-stream](../claims/vodcast-live-outperform-podcast-learning-efficacy.md) [+M]
-- [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](../claims/live-teaching-highest-promoting-factors.md) [+M]
+- [Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups](../claims/live-teaching-highest-promoting-factors.md) [+M]
 - [All four teaching methods (live, live-stream, podcast, vodcast) produced statistically significant learning gains from baseline to final test](../claims/significant-learning-gains-all-four-teaching-methods.md) [~M]
 - [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](../claims/no-long-term-memory-differences-four-methods.md) [~M]
 

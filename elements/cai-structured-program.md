@@ -38,7 +38,7 @@ CAI-Structured is the dissertation's experimental treatment: a computer assisted
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Learners using structured CAI maintained their level of memory from recall to retention, while unstructured CAI learners did not](../claims/structured-cai-maintains-memory-recall-to-retention.md) [+W]
+- [Test scores did not fall significantly over one week after computer-assisted instruction with spaced practice and review, but did after the same kind of program without spacing](../claims/structured-cai-maintains-memory-recall-to-retention.md) [+W]
 - [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](../claims/structured-cai-spacing-improves-recall-and-retention.md) [+W]
 
 ## Related Elements

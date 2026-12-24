@@ -46,7 +46,7 @@ Mixed-methods classroom study with 45 university students using a rubric-based e
 
 
 ## Related Claims
-- [In a classroom study of the G4L system, the Bayesian knowledge propagation algorithm demonstrated the highest knowledge gains, and log-data analysis revealed significant differences in self-regulated learning patterns between learners](bn-highest-knowledge-gains-g4l.md) — related
+- [University students using a Bayesian version of an adaptive tutor gained most on measured knowledge per unit, but groups started unequal and no test was reported](bn-highest-knowledge-gains-g4l.md) — related
 - [Most learners disregarded the system's learning and repetition recommendations, with self-regulated decision-making taking precedence over the suggested path](learners-disregard-g4l-recommendations.md) — related
 - [Computational complexity of the graph-based MML procedure scales with the number of latent variables within a conditionally independent subset, and brute-force integration scales exponentially with dimensionality](mml-complexity-scales-with-clique-state-spaces.md) — related
 - [Personalized learning systems and recommender algorithms support effective AI-powered collaborative learning through tailored content and peer matching](ai-personalization-recommenders-support-collaborative-learning.md) — related

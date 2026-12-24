@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: perry-2019
-    resource: "https://www.wested.org/permissions"
-    title: "Perry, R., Marple, S., & Reade, F. (2019). Roadblocks and routes: Professional development in Math in Common districts. San Francisco, CA: WestEd. https://www.wested.org/permissions"
+    resource: "https://eric.ed.gov/?id=ED601887"
+    title: "Perry, R., Marple, S., & Reade, F. (2019). Roadblocks and routes: Professional development in Math in Common districts. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED601887"
     author: "Perry, R., Marple, S., & Reade, F."
     q: 1
     i: "?"

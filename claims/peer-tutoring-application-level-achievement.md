@@ -49,4 +49,4 @@ Application-level subscale of the posttest in the equivalent-group experiment; t
 - [Peer tutoring significantly improved achievement at the knowledge level of the cognitive domain](peer-tutoring-knowledge-level-achievement.md) — related
 - [Peer tutoring significantly improved achievement at the comprehension level of the cognitive domain](peer-tutoring-comprehension-level-achievement.md) — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — a broader claim this one bears on
-- [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](video-podcast-knowledge-understanding-not-application.md) — related
+- [B.Ed students taught with video podcasts gained more than conventionally taught students on knowledge and understanding objectives, while the difference in application gains was not significant](video-podcast-knowledge-understanding-not-application.md) — related

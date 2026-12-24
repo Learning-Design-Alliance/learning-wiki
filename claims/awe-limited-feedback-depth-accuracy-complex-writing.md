@@ -56,7 +56,7 @@ Challenge finding from the systematic review's thematic analysis. The review sta
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [In the performance phase, learners valued AI tools for organizing tasks and monitoring progress, but some tools did not reflect completed tasks accurately or answer in enough depth](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Students reported AWA highlighting provoked reflection on their writing despite questioning its accuracy](awa-highlighting-provokes-student-reflection.md) — a narrower finding that bears on this claim
-- [AWE is more effective when complemented by teacher feedback rather than used as a standalone tool](awe-more-effective-with-teacher-feedback.md) — related
+- [Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone](awe-more-effective-with-teacher-feedback.md) — related
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — related
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](writing-pal-awe-expert-equivalent-accuracy.md) — reports the opposite
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related

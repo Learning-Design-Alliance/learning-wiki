@@ -39,7 +39,7 @@ The author recommends that "the foreign language course books constitute in the 
 
 ## Claims
 
-- [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](../claims/blended-learning-greater-german-achievement-gains.md) [+W]
+- [University students in a blended German course with 14 extra online hours a week gained more on an achievement test than students with only the 6 face-to-face hours](../claims/blended-learning-greater-german-achievement-gains.md) [+W]
 - [University students in a blended learning German course showed significantly greater motivation gains than students in a traditional face-to-face course](../claims/blended-learning-greater-german-motivation-gains.md) [+W]
 
 ## Related Strategies

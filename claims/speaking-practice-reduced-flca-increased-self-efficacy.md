@@ -57,12 +57,12 @@ In the results for the first research aim, Student A reported losing her "fear o
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [The authors claim that making teachers' own mistakes, struggles, and fears central to the curriculum lessens students' fear of making mistakes in a new endeavor](teacher-self-disclosure-normalizes-mistakes.md) — related
 - [Using an LLM debugging assistant boosts a student's confidence and reduces frustration during debugging](llm-assistant-boosts-debugging-confidence.md) — a narrower finding that bears on this claim
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Lack of confidence and inappropriate language use were observed obstacles to students' mathematical communication during the experiment](confidence-obstacles-math-communication.md) — related
 - [Collaborative models in Second Life positively influenced French learners' speaking capability and inter-peer collaboration](second-life-collaboration-french-speaking.md) — related
-- [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
+- [In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less](sct-tblt-classroom-climate.md) — related
 - [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related
 - [Some Thai first-grade EFL learners reported reduced oral confidence and performance anxiety during multisensory phonics instruction](learner-perceptions-multisensory-phonics-confidence-challenges.md) — related

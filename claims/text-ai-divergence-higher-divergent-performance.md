@@ -48,7 +48,7 @@ The study reports that in a randomized 2×2 between-subjects experiment with 120
 
 ## Related Claims
 - [Factorial interactions between divergent-phase and convergent-phase AI configurations are nonsignificant for creative performance and knowledge](nonsignificant-cross-phase-interactions.md) — related
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Sharing individually generated ideas during the group phase (cognitive group awareness) increases the originality of collaboratively generated ideas](cognitive-group-awareness-raises-group-phase-originality.md) — related
 - [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related
 - [AU and OC conditions show distinct correlation patterns with external creativity and fluency measures, supporting their differentiation as divergent thinking versus verbal ability conditions](au-oc-conditions-distinct-correlation-patterns.md) — related

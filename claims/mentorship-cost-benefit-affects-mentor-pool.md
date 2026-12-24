@@ -45,7 +45,7 @@ This is the authors' interpretive argument in the mentor–mentee relationships 
 
 
 ## Related Claims
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts](minority-mentors-disproportionate-mentoring-load.md) — related
 - [A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs](sl-duration-and-mentor-moderators.md) — related
 - [High-quality induction and mentoring programs are reported to reduce new-teacher attrition, and early-career teachers without coaching are reported twice as likely to leave](mentoring-coaching-reduce-teacher-attrition.md) — related

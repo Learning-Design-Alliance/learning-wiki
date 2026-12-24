@@ -45,5 +45,5 @@ The researcher's observational interpretation in the Discussion section, contras
 
 
 ## Related Claims
-- [Demonstration technique significantly improves the vocabulary and grammar element of speaking in EFL learners](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
+- [EFL students taught speaking with a demonstration technique scored higher on vocabulary and grammar after the teaching than before it](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
 - [Before treatment, most EFL learners showed problems in speaking, especially in vocabulary and grammar](efl-learners-pretest-vocabulary-grammar-problems.md) — related

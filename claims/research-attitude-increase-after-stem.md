@@ -48,4 +48,4 @@ Pre-post comparison in the single-class STEM education study using a 15-item Lik
 - [Hotelling T2 Post Stem Gains Significant](hotelling-t2-post-stem-gains-significant.md)
 - [Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before](car-competency-increase-after-stem.md) — related
 - [Undergraduate students' emotional quotient was higher after implementing the STEM lesson plans than before](emotional-quotient-increase-after-stem.md) — related
-- [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
+- [Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related

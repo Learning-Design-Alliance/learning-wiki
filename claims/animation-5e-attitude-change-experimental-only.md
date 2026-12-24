@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change"
-description: "The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change"
+title: "Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme"
+description: "Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme"
 id: animation-5e-attitude-change-experimental-only
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change
+# Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,12 +37,12 @@ Mehmet Fatih Özcan, Latife Kirbaşoğlu Kiliç. (2017). The Effects of Animatio
 
 `q2 · i?` · `causal · r1`
 
-Pre/post attitude scale comparison within each group in the quasi-experiment, using the Ministry of National Education (EARGED) Turkish Lesson Attitude Scale. The article reports a significant pre-post difference only in the experimental group; no statistic or effect size is printed.
+Pre/post attitude scale comparison within each group in the quasi-experiment, using the Ministry of National Education (EARGED) Turkish Lesson Attitude Scale. The article reports a significant pre-post difference only in the experimental group; no statistic or effect size is printed, and no test comparing the two groups' attitudes after teaching is reported.
 
 > "It was seen that there was no significant difference in the pre- and post-practice attitude scores of the control group in which the current teaching program was applied. 3. A significant difference was found in the pre - and post-practice attitude scores of the experimental group in which the animation- assisted 5E application was used"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Attitude results are stated without any figures. The sample is given as 60 students, but the tables show 25 + 25, and the printed p values do not fit their t values (t(48) = .524 with p = .753; t(48) = 2.223 with p = .007).
 
 ## Related Claims
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related

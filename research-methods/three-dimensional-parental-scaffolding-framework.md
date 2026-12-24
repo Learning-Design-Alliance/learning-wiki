@@ -25,7 +25,7 @@ The article organises parental scaffolding during joint problem-solving into thr
 
 - [Maternal cognitive support was only modestly associated with emotional support and largely independent of intrusiveness and negativity](../claims/cognitive-support-largely-independent-of-emotional-support.md) [+W]
 - [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynamic adjustment, making its developmental impact conditional](../claims/ai-scaffolding-developmental-impact-conditional.md) [~W]
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W]
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W]
 
 ## Related Research Methods
 -

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-022-00144-9"
     title: "Teodóra Vékony, Claire Pleche, Orsolya Pesthy, Karolina Janacsek and Dezso Nemeth. (2022). Speed and accuracy instructions affect two aspects of skill learning differently. npj Science of Learning 7:27. https://doi.org/10.1038/s41539-022-00144-9"
     author: Teodóra Vékony, Claire Pleche, Orsolya Pesthy, Karolina Janacsek and Dezso Nemeth
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: "?"
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors interpret their results as showing that response errors are not needed for humans to learn in the procedural domain, since accuracy-instructed learners achieved stable knowledge at near-ceiling accuracy. [→ Teodóra Vékony 2022](#teodora-vekony-2022)
+`q3 i?` The authors interpret their results as showing that response errors are not needed for humans to learn in the procedural domain, since accuracy-instructed learners achieved stable knowledge at near-ceiling accuracy. [→ Teodóra Vékony 2022](#teodora-vekony-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Teodóra Vékony, Claire Pleche, Orsolya Pesthy, Karolina Janacsek and Dezso Nemeth. (2022). Speed and accuracy instructions affect two aspects of skill learning differently. npj Science of Learning 7:27. https://doi.org/10.1038/s41539-022-00144-9
 
-`q2 · i?` · `causal · r?`
+`q3 · i?` · `causal · r?`
 
-Authors' interpretation (type e) from the Discussion of the two-group cued ASRT experiment: the Accuracy Group, at near-ceiling accuracy, acquired stable probability-based and serial-order-based knowledge, "despite minimizing motor (response) errors". No effect size is printed for this interpretive statement.
+Authors' interpretation (type e) from the Discussion of the two-group cued ASRT experiment, in which 48 healthy adults were randomly assigned to accuracy or speed instructions: the Accuracy Group, at near-ceiling accuracy, acquired stable probability-based and serial-order-based knowledge, "despite minimizing motor (response) errors". No effect size is printed for this interpretive statement.
 
 > "Our study showed that participants learning with accuracy instructions acquired stable probability-based and serial-order-based knowledge despite minimizing motor (response) errors during initial learning."
 

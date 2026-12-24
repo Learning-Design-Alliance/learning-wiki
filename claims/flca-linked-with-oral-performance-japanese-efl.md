@@ -74,7 +74,7 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
-- [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
+- [In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less](sct-tblt-classroom-climate.md) — related
 - [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related
 - [Proficiency-level mismatch in Lingua Franca telecollaboration debates increased anxiety of less proficient pupils, while more proficient pupils became less anxious and more confident](tila-proficiency-mismatch-increases-anxiety-less-proficient.md) — a narrower finding that bears on this claim
 - [63.9% of surveyed neuroanatomy students reported increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related

@@ -53,7 +53,7 @@ Problems in the article itself, found on checking this page against it: The addr
 ## Related Claims
 - [Students reported significantly less difficulty with comprehensibility and accuracy of pronunciation between the first and final audio discussion activity](decreased-perceived-pronunciation-difficulty.md) — related
 - [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related
-- [WTC decreases as class size increases on both talk-time and turns of talk](wtc-decreases-as-class-size-increases.md) — related
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](wtc-decreases-as-class-size-increases.md) — related
 - [Resource scarcity and large class sizes limit individualized pronunciation feedback in Bangladeshi classrooms](resource-scarcity-large-classes-limit-pronunciation-feedback.md) — related
 - [English pronunciation self-efficacy is strongly and positively associated with willingness to communicate in English among Chinese EFL learners](pronunciation-self-efficacy-associated-with-wtc.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with communication skill performance (r = 0.179, p = 0.043)](weak-significant-correlation-video-communication-skills.md) — related

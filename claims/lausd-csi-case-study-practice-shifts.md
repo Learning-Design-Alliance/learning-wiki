@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.54300/677.130"
     title: "Klevan, S., Spitzer, N., Hernández, L., Rubinstein, C., & Swain, W. (2026). Community schools in Los Angeles Unified: Transforming teaching and learning. Learning Policy Institute. https://doi.org/10.54300/677.130"
     author: "Klevan, S., Spitzer, N., Hernández, L., Rubinstein, C., & Swain, W."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The two case-study schools reported shifts in classroom practice attributed to participation in CSI professional learning. [→ Klevan 2026](#klevan-2026)
+`q1 i?` The two case-study schools reported shifts in classroom practice attributed to participation in CSI professional learning. [→ Klevan 2026](#klevan-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Klevan, S., Spitzer, N., Hernández, L., Rubinstein, C., & Swain, W. (2026). Community schools in Los Angeles Unified: Transforming teaching and learning. Learning Policy Institute. https://doi.org/10.54300/677.130
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Qualitative case-study finding from interviews, observations, and documents at Lucille Roybal-Allard Elementary and the School of Business and Tourism. The practice shifts are self-reported and attributed by school staff to CSI professional learning; no effect size is printed.
 

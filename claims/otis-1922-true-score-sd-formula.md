@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1037/h0075112"
     title: "Arthur S. Otis. (1922). The Method for Finding the Correspondence Between Scores in Two Tests. Journal of Educational Psychology. https://doi.org/10.1037/h0075112"
     author: Arthur S. Otis
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 1922 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1925**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` σ of true scores can be found from the σ of obtained scores and the reliability coefficient of the same group. [→ Arthur S. Otis 1922](#arthur-s-otis-1922)
+`q1 i?` σ of true scores can be found from the σ of obtained scores and the reliability coefficient of the same group. [→ Arthur S. Otis 1922](#arthur-s-otis-1922)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Arthur S. Otis. (1922). The Method for Finding the Correspondence Between Scores in Two Tests. Journal of Educational Psychology. https://doi.org/10.1037/h0075112
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 A rigorous algebraic derivation (the article's second proof): since X = x + e with errors uncorrelated with true scores, squaring and summing yields σ²x = σ²X − σ²e, and with the author's reliability formula this gives σx = √rxx·σX. Analytical, not empirical.
 

@@ -26,7 +26,7 @@ A Massachusetts Department of Elementary and Secondary Education dataset of K–
 - [Exploratory analysis found no observed differences in later MCAS performance between students just below and just above screening risk thresholds](../claims/massachusetts-threshold-adjacent-students-no-mcas-difference.md) [~W]
 - [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
 - [Equipercentile linking shows grade 3 screening benchmark cut scores identifying at-risk students cluster in the MCAS Partially Meeting Expectations performance level, with variation among assessments](../claims/risk-cut-scores-cluster-mcas-partially-meeting.md) [+W]
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](../claims/benchmark-cut-scores-shift-on-mcas-scale.md) [~W]
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](../claims/benchmark-cut-scores-shift-on-mcas-scale.md) [~W]
 
 ## Related Products and Programmes
 

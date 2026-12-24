@@ -42,7 +42,6 @@ The article recommends that circuit simulations combined with varied learning ac
 - [The Proteus-plus-differentiation group scored significantly higher than the conventional-instruction control group on the posttest](../claims/proteus-differentiation-outperforms-conventional-posttest.md) [+W]
 - [Normalized learning gain (N-Gain) was significantly larger for the Proteus-plus-differentiation group (0.93, high) than for the control group (0.38, moderate)](../claims/proteus-ngain-high-vs-control-moderate.md) [+W]
 - [Vocational students' cognitive achievement scores rose significantly from pretest to posttest in the experimental group after Proteus simulation-based learning with process differentiation](../claims/proteus-simulation-within-group-gain-vocational-electronics.md) [+W]
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](../claims/ict-infrastructure-constraints-tertiary-colleges.md) [~W]
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](../claims/stem-infrastructure-barriers-underdeveloped-regions.md) [~W]
 
 ## Related Strategies

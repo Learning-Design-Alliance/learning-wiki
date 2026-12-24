@@ -46,7 +46,7 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 
 
 ## Related Claims
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — related
 - [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
@@ -58,7 +58,7 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 - [Students receiving written pre-placement materials outperform video-material students on the end-of-placement knowledge test](written-materials-better-knowledge-test-than-video.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
 - [Multimedia-assisted teaching produces no statistically significant difference in college English test scores compared with traditional classroom teaching](multimedia-no-score-advantage-college-english.md) — related
-- [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
+- [Indonesian vocational EFL learners taught process writing with video-based mobile learning scored higher on a writing post-test than a class taught conventional process writing](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
 - [Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction](odst-authentic-listening-comprehension-gains.md) — a narrower finding that bears on this claim
 - [The review reports comparison studies in which computer-assisted instruction with 3D/multimedia visualization produced posttest advantages of 22% (Thatcher) and 20% (Glittenberg) over traditional methods](multimedia-visualization-posttest-advantages.md) — related
 - [Seventh graders learning wetland ecology with a cardboard VR 360° panoramic system achieved significantly higher post-test scores than peers using conventional multimedia teaching materials](cardboard-vr-wetland-higher-achievement.md) — a narrower finding that bears on this claim

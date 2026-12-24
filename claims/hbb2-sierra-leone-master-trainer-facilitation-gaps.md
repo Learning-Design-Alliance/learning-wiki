@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.9745/GHSP-D-18-00147"
     title: "Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S. (2018). Helping Babies Breathe, Second Edition: A Model for Strengthening Educational Programs to Increase Global Newborn Survival. Global Health: Science and Practice. https://doi.org/10.9745/GHSP-D-18-00147"
     author: Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.9745/GHSP-D-18-00147"
     title: "Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S. (2018). Helping Babies Breathe, Second Edition: A Model for Strengthening Educational Programs to Increase Global Newborn Survival. Global Health: Science and Practice. https://doi.org/10.9745/GHSP-D-18-00147"
     author: Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Newly trained master trainers in Sierra Leone reverted to lecturing rather than facilitating discussion on the newly included quality improvement topics, and noted more time was needed to understand these concepts. [→ Kamath-Rayne BD 2018](#kamath-rayne-bd-2018)
-`q2 i?` New master trainers felt comfortable using the materials but felt giving feedback was a skill they needed to improve, and learners needed to become accustomed to feedback as part of learning. [→ Kamath-Rayne BD 2018 (2)](#kamath-rayne-bd-2018-2)
+`q1 i?` Newly trained master trainers in Sierra Leone reverted to lecturing rather than facilitating discussion on the newly included quality improvement topics, and noted more time was needed to understand these concepts. [→ Kamath-Rayne BD 2018](#kamath-rayne-bd-2018)
+`q1 i?` New master trainers felt comfortable using the materials but felt giving feedback was a skill they needed to improve, and learners needed to become accustomed to feedback as part of learning. [→ Kamath-Rayne BD 2018 (2)](#kamath-rayne-bd-2018-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S. (2018). Helping Babies Breathe, Second Edition: A Model for Strengthening Educational Programs to Increase Global Newborn Survival. Global Health: Science and Practice. https://doi.org/10.9745/GHSP-D-18-00147
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Field trial in August 2016 at Kabala District Health Management Facility with 24 participants without prior HBB exposure, trained in 2 stages; 4 first-stage participants became master trainers who trained the remaining 12.
 
@@ -54,7 +54,7 @@ Field trial in August 2016 at Kabala District Health Management Facility with 24
 
 Kamath-Rayne BD, Thukral A, Visick MK, Schoen E, Amick E, Deorari A, Cain CJ, Keenan WJ, Singhal N, Little GA, Niermeyer S. (2018). Helping Babies Breathe, Second Edition: A Model for Strengthening Educational Programs to Increase Global Newborn Survival. Global Health: Science and Practice. https://doi.org/10.9745/GHSP-D-18-00147
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 From written evaluations and focus group discussions following the two-stage training; participants valued hands-on practice, small-group discussion, and facilitator interaction.
 

@@ -50,5 +50,5 @@ Reported outcome for the control-of-variables-strategy preparation-for-future-le
 - [Metacognitive scaffolding during guided invention improved conceptual features, dataset ranking accuracy, and learning-strategy behaviors over unguided invention](metacognitive-scaffolding-guided-invention-gains.md) — related
 - [Direct instruction may create a lock-in that constrains search for novel solutions](direct-instruction-lock-in-constrains-exploration.md) — related
 - [Metacognition interventions positively impact children's executive functions, a novel outcome in this literature](metacognition-interventions-improve-executive-functions.md) — related
-- [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
+- [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related

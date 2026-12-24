@@ -16,7 +16,7 @@ sources:
     title: "V.O.M. Lara, D. F. Amaral, D. Faria, and L. P. Vieira. (2014). Demonstrations of magnetic phenomena: Measuring the air permeablity using tablets. https://arxiv.org/abs/1405.6581 [doi:10.48550/arxiv.1405.6581](https://doi.org/10.48550/arxiv.1405.6581)"
     author: V.O.M. Lara, D. F. Amaral, D. Faria, and L. P. Vieira
     q: 2
-    i: 1
+    i: "?"
     kind: design
     rigour: 2
   - id: vom-lara-2014-2
@@ -45,7 +45,7 @@ sources:
 
 V.O.M. Lara, D. F. Amaral, D. Faria, and L. P. Vieira. (2014). Demonstrations of magnetic phenomena: Measuring the air permeablity using tablets. https://arxiv.org/abs/1405.6581 [doi:10.48550/arxiv.1405.6581](https://doi.org/10.48550/arxiv.1405.6581)
 
-`q2 · i1` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Data fit under the magnetic-dipole model with b imposed at −3, using the coil's mean radius, turns and current; the fit returned a′ = 4240± 25.81 with standard deviation less than 1%, and unit conversion gave "µair∼= 1.298× 10−6Hm−1".
 
@@ -62,10 +62,7 @@ A more sophisticated error analysis replacing each Table II coil data point in e
 > "The uncertainty σµair = 0.1× 10−6Hm−1 tell us that the experiment enables the evaluation of µair with 2 signiﬁcant ﬁgures."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Physics measurement paper with no learners or teaching outcome. All entries on tablet-demo-set-estimates-air-permeability (vom-lara-2014 and vom-lara-2014-2) are this same article, so that claim can be removed with the other three; it was only marked "fix" because the packet lists a second entry.
 
 ## Related Claims
-- [The magnet data cannot determine air permeability; only the magnet's dipole moment can be estimated](magnet-case-cannot-determine-air-permeability.md) — reports the opposite
-- [Magnetic field falls off as the inverse cube of axial distance for both a coil and a magnet](magnetic-field-inverse-cube-axial-distance-coil-magnet.md) — a broader claim this one bears on
-- [Magnetic field measured by a tablet magnetometer depends linearly on the coil current](tablet-magnetometer-linear-b-current-coil.md) — related
 - [With the AR setup, a constant-diameter measurement series can be done quickly and by a single student if wanted or necessary](ar-measurement-series-quick-single-student.md) — related

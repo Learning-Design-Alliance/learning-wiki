@@ -99,7 +99,7 @@ This pattern is scoped to a unit in which a system can be modeled, predicted and
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.](../claims/model-based-reasoning-during-troubleshooting.md) [+M]
+- [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](../claims/model-based-reasoning-during-troubleshooting.md) [+M]
 - [Think-aloud interviews validate the framework's focus on measurement system models](../claims/think-aloud-validation-measurement-system-models.md) [+M]
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [Провідним методом навчання комп’ютерного моделювання в курсі фізики автор називає метод проектів](../claims/project-method-leading-computer-simulation-physics.md) [+W]

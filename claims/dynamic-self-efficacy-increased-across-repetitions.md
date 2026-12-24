@@ -47,5 +47,5 @@ Repeated measures ANOVAs with Greenhouse–Geisser correction on dynamic self-ef
 
 ## Related Claims
 - [Trial-to-trial changes in self-efficacy for accuracy and speed were negatively related during training](negative-trial-to-trial-self-efficacy-accuracy-speed.md) — related
-- [Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy](nonlinear-motivation-change-six-weeks.md) — related
+- [Undergraduates' motivation to teach changed non-linearly over six weeks: a realistic job preview held its gains in interest and self-efficacy, while a persuasive game's gain in interest slipped slightly](nonlinear-motivation-change-six-weeks.md) — related
 - [Contact time (accuracy) and completion time (speed) on a virtual fine motor task fell from pre-test to post-test after IVR-based training, in one single-group pre-post study](ivr-training-improves-virtual-performance.md) — related

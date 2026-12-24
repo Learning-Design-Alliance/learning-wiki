@@ -15,8 +15,8 @@ sources:
     resource: "https://doi.org/10.29333/iji.2020.13431a"
     title: "Lauc, T., Jagodić, G. K., & Bistrović, J. (2020). Effects of Multimedia Instructional Message on Motivation and Academic Performance of Elementary School Students in Croatia. International Journal of Instruction, 13(4), 491-508. https://doi.org/10.29333/iji.2020.13431a"
     author: "Lauc, T., Jagodić, G. K., & Bistrović, J."
-    q: 3
-    i: 2
+    q: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students' ratings of how interesting, instructive and fun the introductory activities were correlated positively and mainly significantly, but weakly, with test results close in time, with no significant relationship to the more distant exams. [→ Lauc 2020](#lauc-2020)
+`q2 i1` Students' ratings of how interesting, instructive and fun the introductory activities were correlated positively and mainly significantly, but weakly, with test results close in time, with no significant relationship to the more distant exams. [→ Lauc 2020](#lauc-2020)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lauc, T., Jagodić, G. K., & Bistrović, J. (2020). Effects of Multimedia Instructional Message on Motivation and Academic Performance of Elementary School Students in Croatia. International Journal of Instruction, 13(4), 491-508. https://doi.org/10.29333/iji.2020.13431a
 
-`q3 · i2` · `causal · r2`
+`q2 · i1` · `causal · r2`
 
-Pearson correlations between pooled motivational assessments and test/exam results (N=172) were positive and mainly significant but low (e.g. Test 2.3 fun r = .36**, Test 1.2 instructive r = .30**), with no significant correlations for Exam 1 or Exam 2.
+Pearson correlations between pooled motivational assessments and test/exam results (N=172) were positive and mainly significant but low (r = .15 to .36 across the six tests), with no significant correlations for Exam 1 or Exam 2.
 
 > "The correlations between students’ assessments of the emotional and motivational aspects of introductory activities irrespective of their mode of delivery were positive and mainly statistically significant but rather low."
 

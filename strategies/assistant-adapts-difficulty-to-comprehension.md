@@ -42,7 +42,7 @@ The digital assistant implements difficulty adaptation as a core interaction fea
 ## Claims
 
 - [Vocational students scored higher on a programming and robotics test after using an AI question-answering assistant than before, in a study with no comparison group](../claims/nlp-assistant-significant-posttest-gain-vocational.md) [+W]
-- [The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs](../claims/ai-personalized-learning-reported-benefits.md) [+W]
+- [The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs](../claims/ai-personalized-learning-reported-benefits.md) [+W]
 
 ## Related Strategies
 

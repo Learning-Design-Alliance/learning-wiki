@@ -53,4 +53,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Delayed post-test performance of feedback recipients still exceeds control group post-test performance](wcf-delayed-still-exceeds-control.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — reports the opposite
 - [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](wcf-inconclusive-predictor-long-term-accuracy.md) — related
-- [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](mslt-improves-reading-retention.md) — related
+- [Fourth graders taught English with multisensory language teaching scored higher on a reading test a month after the treatment than a class taught from the mainstream coursebook](mslt-improves-reading-retention.md) — related

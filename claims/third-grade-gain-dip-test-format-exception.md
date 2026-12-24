@@ -49,7 +49,7 @@ Authors' interpretation of the third-grade dip in gains in the Chicago gain comp
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades](retention-associated-smaller-gains-than-promotion-chicago.md) — a broader claim this one bears on
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](retention-associated-smaller-gains-than-promotion-chicago.md) — a broader claim this one bears on
 - [Retained students showed smaller three-year achievement gains than previously socially promoted students, though Rasch adjustment erased the gap for once-retained third graders](retained-students-smaller-gains-than-social-promotes.md) — related
 - [ITBS test form progression systematically influences eighth-grade math gain scores, with Form L-to-M years showing the largest gains and Form K-to-L years the smallest](itbs-test-form-effects-on-eighth-grade-math-gains.md) — related
 - [Students in the top propensity-for-retention category showed higher gains than students not in the top category](top-retention-propensity-higher-gains.md) — related

@@ -45,5 +45,5 @@ Automatically recorded platform activity data from GeoGebra Classroom. The study
 
 
 ## Related Claims
-- [Total joining times in microgame-based learning overshot the number of students, reaching 448 times for 129 students](joining-times-overshoot-student-numbers.md) — related
+- [In four elementary classes using microgames, students rejoined the online classroom many times, but only 28% of joins ended in a completed debriefing](joining-times-overshoot-student-numbers.md) — related
 - [Teachers designed microgame-based learning with varied microgames and debriefing methods but shared similar scenarios, inserting microgame-based learning into the middle of the main session](teachers-designed-varied-microgames-similar-middle-scenarios.md) — related

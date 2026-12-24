@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.15700/saje.v36n1a1225"
     title: "A Cook and JG Maree. (2016). Efficacy of using career and self-construction to help learners manage career-related transitions. South African Journal of Education, 36(1), Art. #1225. https://doi.org/10.15700/saje.v36n1a1225"
     author: A Cook and JG Maree
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Penryn College participants, unlike those from Mthombo High School, reported the programme let them express emotions and honesty, did not make them feel judged, and held them as experts of their own lives. [→ A Cook and JG Maree 2016](#a-cook-and-jg-maree-2016)
+`q1 i?` Penryn College participants, unlike those from Mthombo High School, reported the programme let them express emotions and honesty, did not make them feel judged, and held them as experts of their own lives. [→ A Cook and JG Maree 2016](#a-cook-and-jg-maree-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 A Cook and JG Maree. (2016). Efficacy of using career and self-construction to help learners manage career-related transitions. South African Journal of Education, 36(1), Art. #1225. https://doi.org/10.15700/saje.v36n1a1225
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Post-intervention qualitative theme analysis of Penryn College journals and interviews. The article reports participants "did not cause them to feel judged" and felt held as "experts of their own lives", a difference not reported at Mthombo High School.
+Post-intervention qualitative theme analysis of Penryn College journals and interviews. The article reports participants "did not cause them to feel judged" and felt held as "experts of their own lives", which participants at Mthombo High School did not report.
 
 > "Participants from Penryn College, unlike those from Mthombo High School, according to the following examples of response, also stated that the intervention programme helped them express their emotions; gave them the opportunity to express themselves honestly ; did not cause them to feel judged; and held them in the position of  experts of their own lives"
 

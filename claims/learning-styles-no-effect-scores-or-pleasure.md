@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material
-description: Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material
+title: "In a study of 27 undergraduates, no effect of visual or verbal learning style was detected on post-test scores or self-rated pleasure with either infographics or graphics plus text"
+description: "In a study of 27 undergraduates, no effect of visual or verbal learning style was detected on post-test scores or self-rated pleasure with either infographics or graphics plus text"
 id: learning-styles-no-effect-scores-or-pleasure
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material
+# In a study of 27 undergraduates, no effect of visual or verbal learning style was detected on post-test scores or self-rated pleasure with either infographics or graphics plus text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No learning style dimension affected the number of correct answers in post-test for either group. [→ Lyra 2016 (2)](#lyra-2016-2)
-`q3 i?` T-tests did not reveal a significant difference in pleasure means between visual and verbal learners within either material, despite descriptive differences (Table II). [→ Lyra 2016 (2)](#lyra-2016-2)
+`q3 i?` No learning style dimension was found to affect the number of correct answers in the post-test for either group, in a sample of 27. [→ Lyra 2016 (2)](#lyra-2016-2)
+`q3 i?` Neither visual nor verbal learners gave significantly higher pleasure ratings to one material than to the other, despite descriptive differences (Table II). [→ Lyra 2016 (2)](#lyra-2016-2)
 
 ## Evidence
 

@@ -47,4 +47,4 @@ A priori coding of all 134 written GRF responses from two instructors in an intr
 ## Related Claims
 - [Both instructors reported that short, vague student reflections made it difficult to write good feedback, and structure feedback sometimes failed to change this](short-reflections-hinder-grf-feedback.md) — related
 - [Student completion of weekly GRF reflections was high, with an 88% submission rate across both sections](grf-high-completion-rate-88-percent.md) — related
-- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related
+- [Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%](grf-elicits-narrative-growth-action-statements.md) — related

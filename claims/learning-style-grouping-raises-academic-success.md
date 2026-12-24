@@ -46,5 +46,5 @@ Evaluation of the customized e-learning environment: a 420-participant Python co
 
 ## Related Claims
 - [Learning-style-based grouping raises academic satisfaction in an e-learning course (67% vs 37%)](learning-style-grouping-raises-satisfaction.md) — related
-- [Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course](blended-teaching-higher-academic-achievement-medical-students.md) — related
+- [Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally](blended-teaching-higher-academic-achievement-medical-students.md) — related
 - [A technical review reports that one reinforcement-learning adaptive platform raised average course grades by 12%, task completion by 20% and cut dropout by 10% against static curricula (uncontrolled case report)](rl-adaptive-system-grade-engagement-gains.md) — related

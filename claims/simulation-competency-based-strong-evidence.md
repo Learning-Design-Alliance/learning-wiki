@@ -48,7 +48,7 @@ Narrative review cites a systematic review (Huang et al.) reporting strong evide
 
 ## Related Claims
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a narrower finding that bears on this claim
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — a narrower finding that bears on this claim
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — a narrower finding that bears on this claim
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](guided-deliberate-practice-explanation-error-reduction.md) — a narrower finding that bears on this claim
 - [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](mastery-learning-sessions-to-mps-echocardiography.md) — a narrower finding that bears on this claim

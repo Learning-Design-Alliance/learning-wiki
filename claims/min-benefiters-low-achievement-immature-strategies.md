@@ -65,5 +65,5 @@ Comparison of min-benefiters' Woodcock-Johnson III standard scores with peers. N
 
 ## Related Claims
 - [Overt counting, especially min-counting, remained common in adolescents and strategy solution times followed the expected retrieval < decomposition < counting ordering](adolescents-still-counting-descriptives.md) — related
-- [EIRT addition-strategy parameters show convergent validity with broad mathematics achievement (R² = .42) but not reading efficiency (R² = .08)](eirt-parameters-math-not-reading-validity.md) — related
+- [Adolescents' addition-strategy measures explain 42% of the variance in broad mathematics achievement but only 8% in reading efficiency](eirt-parameters-math-not-reading-validity.md) — related
 - [The effect of min-counting on solution time and accuracy varies significantly across both items and persons](min-counting-effects-vary-items-persons.md) — related

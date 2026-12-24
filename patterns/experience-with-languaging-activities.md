@@ -147,7 +147,7 @@ This pattern is scoped to a short question routine applied to an experience or t
 - [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](../claims/guiding-questions-and-video-control-improve-learning.md) [+W]
 - [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-post-test-mct-means-higher.md) [+W]
 - [In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)](../claims/weak-correlation-questions-attainment-shift.md) [~W]
-- [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](../claims/within-group-pre-post-gains-life-skills-strategies.md) [~W]
+- [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](../claims/within-group-pre-post-gains-life-skills-strategies.md) [~W]
 
 ## Related Patterns
 

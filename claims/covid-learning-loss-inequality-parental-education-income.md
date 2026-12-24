@@ -50,6 +50,6 @@ Regression results with treatment-by-background interactions (Tables 5-12) estim
 
 ## Related Claims
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — possibly the same claim (merge candidate)
-- [Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities](pandemic-online-learning-exacerbated-inequities.md) — possibly the same claim (merge candidate)
+- [Editors of a special issue on AI ethics in education hold that pandemic online learning worsened existing inequities](pandemic-online-learning-exacerbated-inequities.md) — possibly the same claim (merge candidate)
 - [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related
 - [The parental summer education gap is largely college-educated parents spending more time facilitating children's summer activities](college-parents-facilitate-summer-activities.md) — related

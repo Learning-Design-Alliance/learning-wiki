@@ -106,7 +106,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~S]
 - [Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts](../claims/instructor-questions-on-ideas-increased.md) [+M]
 - [Four reviewed studies examined student-related impacts of LA-supported IBL on learning perception, activity engagement, content knowledge acquisition, and productive discourse](../claims/la-supported-ibl-student-impact-four-studies.md) [+M]
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
 
 ## Related Patterns
 - [Emergent Curriculum](../patterns/emergent-curriculum.md): the path follows learners' emerging interests; this pattern curates their questions against outcomes set in advance.

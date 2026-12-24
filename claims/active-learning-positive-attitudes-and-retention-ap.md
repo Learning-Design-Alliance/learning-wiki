@@ -46,7 +46,7 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 
 ## Related Claims
 - [Learners reported mostly positive attitudes toward flipped learning in the learner-generated-materials pronunciation course](positive-attitudes-flipped-pronunciation.md) — related
-- [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
+- [Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
 - [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — related
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related

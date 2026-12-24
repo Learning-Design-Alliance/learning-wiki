@@ -47,5 +47,5 @@ From the think-aloud LED interview study, the article identifies two barriers: u
 ## Related Claims
 - [Insufficient prior conceptual understanding (solid angle and steradians) blocked accurate model construction in the LED lab](insufficient-conceptual-knowledge-blocks-model-construction.md) — a narrower finding that bears on this claim
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — a narrower finding that bears on this claim
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
 - [Think-aloud interviews validate the framework's focus on measurement system models](think-aloud-validation-measurement-system-models.md) — related

@@ -52,5 +52,5 @@ In-depth 7-month observation study of two mathematics teachers with data triangu
 ## Related Claims
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — a broader claim this one bears on
 - [Explicit transfer instructions, in which trainees discuss how trained strategies could apply to a new task, produced reliable transfer of imagery and sentence-generation training to unpracticed text learning in older adults](explicit-transfer-instructions-enable-strategy-transfer.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [In an AI-based early warning system, the predictive importance of CAM dimensions shifted over an instructional unit, with affect/metacognition self-reports leading early and cognitive artifacts gaining accuracy toward the end](early-warning-system-cam-predictive-importance-shifts-over-unit.md) — related

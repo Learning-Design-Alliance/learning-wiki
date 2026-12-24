@@ -45,7 +45,7 @@ Results for the inductance calculator simulation: 35 comments from 35 students, 
 
 
 ## Related Claims
-- [Congruence of communication varies with situational importance and relationship closeness](congruence-varies-with-situation-importance-and-relationship.md) — related
+- [Female college students said they would voice their true feelings more often when the situation and the relationship were important](congruence-varies-with-situation-importance-and-relationship.md) — related
 - [Engineering physics undergraduates are more curious than they appear in lecture when given the chance to submit questions about interactive simulations](students-more-curious-than-lecture-appears.md) — related
 - [Every student present submitted at least one question response for each simulation, without external incentives](full-participation-question-submission.md) — related
 - [In a pilot with five graduate students, chat questions to a quantum computing tutor were most often about study strategies (23%), conceptual quantum (20%) and mathematical formalism (17%)](itas-question-category-distribution.md) — related

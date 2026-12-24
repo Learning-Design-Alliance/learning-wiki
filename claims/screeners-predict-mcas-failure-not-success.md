@@ -66,7 +66,7 @@ Regression-based linking study of grade 3 screening benchmarks to MCAS ELA (2021
 
 
 ## Related Claims
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
 - [The predictive value of grade 3 screening benchmarks for MCAS ELA proficiency varies widely: 15 to 69 percent of students classified as on track did not reach MCAS proficiency, and students flagged at risk rarely met proficiency](screening-predictive-value-varies-15-69-percent.md) — possibly the same claim (merge candidate)
 - [Grade 3 screener benchmark scores marking any level of risk map to MCAS ELA scores from mid Partially Meeting Expectations to the beginning of Meeting Expectations](risk-benchmarks-map-partially-meeting-mcas.md) — related
 - [Equipercentile linking shows grade 3 screening benchmark cut scores identifying at-risk students cluster in the MCAS Partially Meeting Expectations performance level, with variation among assessments](risk-cut-scores-cluster-mcas-partially-meeting.md) — related

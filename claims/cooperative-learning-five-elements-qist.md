@@ -46,11 +46,10 @@ The article asserts, citing prior empirical work, that "cooperation is more effe
 
 ## Related Claims
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — related
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — possibly the same claim (merge candidate)
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
 - [Prior meta-analysis reported an effect size of 0.76 for academic controversy versus individualistic learning on achievement](johnson-johnson-controversy-meta-analysis-076.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
-- [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test, with large effect sizes, in one uncontrolled pre-post study](cooperative-learning-elements-increased-fidelity.md) — a narrower finding that bears on this claim
+- [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test (d = 0.36 to 0.71) in one uncontrolled pre-post study](cooperative-learning-elements-increased-fidelity.md) — a narrower finding that bears on this claim
 - [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](cooperative-beats-competitive-individualistic-achievement.md) — related

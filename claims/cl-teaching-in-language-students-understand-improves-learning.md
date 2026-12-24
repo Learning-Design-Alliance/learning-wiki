@@ -60,7 +60,7 @@ Narrative review of language-of-instruction evidence. The brief states the "evid
 | Cummins 1999 | q1 · theoretical · r2 | i? | [Early-exit transitional bilingual programs that provide minimal early-grade English litera](early-exit-transitional-transition-unsupported-inappropriate.md) (supports) |
 | Doronila 1997 | q2 · review · r1 | i? | [Rizal Experiment showed literacy achieved more quickly in local and national languages but](rizal-experiment-local-language-faster-literacy.md) (supports) |
 | Angela Johnson 2020 | q2 · associational · r2 | i? | [Despite faster early math growth, dual language students did not learn more than their pee](dual-language-math-no-long-run-advantage-gap-not-closing.md) (qualifies) |
-| de la Torre 2021 | q2 · associational · r? | i? | [ELs who received bilingual education services had higher long-run attendance and academic ](bilingual-services-higher-el-outcomes-than-refusal.md) (supports) |
+| de la Torre 2021 | q2 · associational · r? | i? | [By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services](bilingual-services-higher-el-outcomes-than-refusal.md) (supports) |
 | Bilingual Cooperative Integrated Reading and Composition 2007 | q2 · causal · r2 | i2 | [BCIRC has potentially positive effects on reading achievement for Spanish-speaking English](bcirc-potentially-positive-reading-achievement.md) (supports) |
 <!-- synthesis:end -->
 
@@ -80,7 +80,7 @@ Narrative review of language-of-instruction evidence. The brief states the "evid
 - [Spanish–English bilinguals performed better on kindergarten mathematics assessments when tested in Spanish](bilinguals-better-math-tested-in-spanish.md) — related
 - [Literacy benefits of dual language programs did not extend to the English learner subsample in the strongest study](dual-language-literacy-null-for-english-learners.md) — reports the opposite
 - [English Learner classification in kindergarten negatively impacts teachers' perceptions of students' academic abilities, with a reduced negative effect in bilingual classroom settings](el-classification-negative-teacher-perceptions.md) — related
-- [ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services](bilingual-services-higher-el-outcomes-than-refusal.md) — a narrower finding that bears on this claim
+- [By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services](bilingual-services-higher-el-outcomes-than-refusal.md) — a narrower finding that bears on this claim
 - [Rizal Experiment showed literacy achieved more quickly in local and national languages but finding glossed over](rizal-experiment-local-language-faster-literacy.md) — a narrower finding that bears on this claim
 - [Roversa's Spanish language capabilities were perceived to increase engagement in dual language immersion classrooms](roversa-spanish-engagement-immersion.md) — a narrower finding that bears on this claim
 - [Bilingual teaching benefits on course performance may not extend to second-year students who already meet an English proficiency threshold](bilingual-immunology-benefits-vary-by-grade-level.md) — a narrower finding that bears on this claim

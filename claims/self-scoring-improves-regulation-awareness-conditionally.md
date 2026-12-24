@@ -48,6 +48,6 @@ Analysis regressing change in SOJ-r (range −5 to 5) on change in regulation ju
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](students-confident-judgments-before-self-scoring.md) — related
+- [Primary school students feel quite confident that their monitoring and regulation judgments are accurate even before self-scoring](students-confident-judgments-before-self-scoring.md) — related
 - [Task performance does not affect primary school students' regulation accuracy awareness](task-performance-no-effect-regulation-awareness.md) — related
 - [Self-scoring improves primary school students' regulation judgment accuracy in mathematics](self-scoring-improves-regulation-judgment-accuracy.md) — related

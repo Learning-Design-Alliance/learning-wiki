@@ -65,4 +65,4 @@ The authors' interpretation of the EFA factor structure: Factor 1 captured tasks
 ## Related Claims
 - [The six clusters differ substantially in usage duration of UDL-guided elements, with the small Cluster 2 investing particularly more time than Cluster 1](cluster-usage-duration-differences.md) — related
 - [K-means clustering on EFA-derived features yields six learner groups with distinct usage patterns of UDL-guided elements](kmeans-six-learner-clusters-udl-elements.md) — related
-- [All UDL-guided elements were used voluntarily, supporting the inference that offering several UDL-guided elements in a web-based platform diversifies learning opportunities and supports self-regulated learning](udl-elements-used-voluntarily.md) — related
+- [Learners used all the UDL-guided elements of a web-based chemistry platform and tended to keep to their first choice of text or video and of tasks with or without help](udl-elements-used-voluntarily.md) — related

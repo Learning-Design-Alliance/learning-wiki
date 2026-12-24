@@ -24,7 +24,7 @@ A set of standardized arithmetic tests developed by Stuart A. Courtis for measur
 
 ### Claims
 
-- [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](../claims/individual-records-specific-disabilities.md) [+W]
+- [One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication](../claims/individual-records-specific-disabilities.md) [+W]
 
 ## Related Products and Programmes
 -

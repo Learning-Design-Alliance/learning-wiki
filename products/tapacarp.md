@@ -24,7 +24,7 @@ TapaCarp is a tangible user-interface-based CSCL environment developed for class
 
 ### Claims
 
-- [The multi-step activity proved usable, fostered workplace connections, and engaged teacher and students](../claims/tapacarp-activity-usable-workplace-engagement.md) [+W]
+- [A multi-step carpentry activity with a tangible interface was usable in three classes and prompted teacher-led links to the workplace, but test gains did not differ from a control class](../claims/tapacarp-activity-usable-workplace-engagement.md) [+W]
 - [Students' performance improved from day 1 to day 2 of the TapaCarp activity](../claims/performance-improved-day1-to-day2-tapacarp.md) [+W]
 - [The tangible nature of TapaCarp helped integrate it in the classroom environment](../claims/tangible-nature-aided-classroom-integration.md) [+W]
 - [Pre-test/post-test learning gains showed no significant difference compared to a control group](../claims/tapacarp-learning-gain-null-vs-control.md) [-W]

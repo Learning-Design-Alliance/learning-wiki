@@ -47,7 +47,6 @@ Test-retest reliability analysis with 30 participants re-assessed after a 15-day
 
 ## Related Claims
 - [The Clinical Simulation Learning Leadership and Teamwork Scale, a self-administered questionnaire for nursing students, gave highly stable scores over a 15-day test–retest interval (ICC 0.991)](csl-lts-temporal-stability-icc.md) — related
-- [The study's self-developed achievement test was judged reliable with a printed correlation coefficient of 0.69](self-developed-test-reliability-069.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [The 43-item Korean HLCs shows strong internal consistency and test-retest reliability](korean-hlc-reliability-strong.md) — related
 - [The TBL-SAI-TR shows stable test–retest measurements over two weeks with intraclass correlations between 0.88 and 0.90](tbl-sai-tr-test-retest-icc-088-090.md) — related

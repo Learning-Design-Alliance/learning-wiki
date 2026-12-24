@@ -46,4 +46,4 @@ Chi-square analysis of the concepts-and-ideas task in the six-month quasi-experi
 
 ## Related Claims
 - [Heuristic-methodological instruction increases fourth-grade pupils' reported connecting of previously acquired knowledge with new content](heuristic-instruction-connecting-previous-knowledge.md) — related
-- [Heuristic-methodological instruction increases pupils' reported strategies for overcoming work difficulties](heuristic-instruction-overcoming-difficulties.md) — related
+- [Fourth graders taught with heuristic instruction more often named ways to overcome difficulties than pupils taught as usual](heuristic-instruction-overcoming-difficulties.md) — related

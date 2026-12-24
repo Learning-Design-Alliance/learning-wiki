@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching
-description: Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching
+title: "Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies"
+description: "Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies"
 id: flipped-classroom-knowledge-acquisition-physiotherapy
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Nina Bjerketveit Ødegaard, Hilde Tinderholt Myrhaug, Tone Dahl-Michelsen and Yngve Røe. (2021). Digital learning designs in physiotherapy education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-020-02483-w"
     author: Nina Bjerketveit Ødegaard, Hilde Tinderholt Myrhaug, Tone Dahl-Michelsen and Yngve Røe
     q: 3
-    i: 1
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching
+# Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` A meta-analysis of three cohort studies (364 students) found a statistically significant effect of flipped classrooms on knowledge acquisition measured by MCQs, SMD 0.41 (95% CI 0.20, 0.62). [→ Ødegaard et al. 2021](#degaard-et-al-2021)
+`q3 i2` A meta-analysis of three cohort studies (364 students) found that students in flipped classrooms scored significantly higher on multiple-choice knowledge tests than students in traditional classrooms, SMD 0.41 (95% CI 0.20, 0.62). [→ Ødegaard et al. 2021](#degaard-et-al-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Nina Bjerketveit Ødegaard, Hilde Tinderholt Myrhaug, Tone Dahl-Michelsen and Yngve Røe. (2021). Digital learning designs in physiotherapy education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-020-02483-w
 
-`q3 · i1` · `quant-synthesis · r2`
+`q3 · i2` · `quant-synthesis · r2`
 
-Random-effects meta-analysis of three cohort studies of flipped classrooms versus traditional classroom teaching on knowledge acquisition graded by MCQs, pooling 364 students; "The meta-analysis showed a SMD of 0.41 (95% CI: 0.20, 0.62" and was statistically significant, favouring flipped classrooms.
+Random-effects meta-analysis of three cohort studies of flipped classrooms versus traditional classroom teaching on knowledge acquisition graded by MCQs, pooling 364 students; "The meta-analysis showed a SMD of 0.41 (95% CI: 0.20, 0.62" and was statistically significant, favouring flipped classrooms. The cohort studies were not randomised, and the review judged them at high risk of selection and attrition bias. A fourth flipped-classroom study (148 students) could not be pooled and reported similar performance between classes.
 
 > "Three cohort studies were included in this meta-analysis for a total of 364 students [ 44–46]. The meta-analysis showed a SMD of 0.41 (95% CI: 0.20, 0.62; Fig. 3). This result was statistically significant"
 

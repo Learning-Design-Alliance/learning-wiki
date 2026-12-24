@@ -116,7 +116,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A cross-institutional teacher group defining open inquiry moves through temporal phases in which bringing information dominates first, taking and consensus grow, and consensus finally predominates](../claims/nflc-bring-take-consensus-phases.md) [~W]
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops](../claims/four-phases-inquiry-meaning-negotiation.md) [~M]
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
 - [Teachers' references to the NSES five essential features of inquiry increased across five lesson-sharing reflections](../claims/lesson-sharing-refs-essential-features-increase.md) [~M]
 - [Teachers co-constructed their own shared definition of inquiry in a teacher-driven 1.5-hour conversation with minimal researcher facilitation](../claims/teacher-coconstructed-inquiry-definition.md) [~M]
 

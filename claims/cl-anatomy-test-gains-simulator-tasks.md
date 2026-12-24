@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Medical students improved shoulder anatomy test scores after simulator tasks, with question-level improvement on the 3D-printed simulator only
-description: Medical students improved shoulder anatomy test scores after simulator tasks, with question-level improvement on the 3D-printed simulator only
+title: "Medical students' shoulder anatomy scores rose after simulator tasks, but the overall gains were not significant, and correct answers rose significantly only in the 3D-printed simulator group"
+description: "Medical students' shoulder anatomy scores rose after simulator tasks, but the overall gains were not significant, and correct answers rose significantly only in the 3D-printed simulator group"
 id: cl-anatomy-test-gains-simulator-tasks
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     title: "Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     author: Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     title: "Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     author: Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -30,22 +30,22 @@ sources:
     resource: "https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     title: "Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225"
     author: Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Medical students improved shoulder anatomy test scores after simulator tasks, with question-level improvement on the 3D-printed simulator only
+# Medical students' shoulder anatomy scores rose after simulator tasks, but the overall gains were not significant, and correct answers rose significantly only in the 3D-printed simulator group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Medical students' average anatomy test scores rose from 52% to 76% on the control and from 52% to 84% on the 3DP after performing the four tasks. [→ Massey Patrick A. 2025](#massey-patrick-a-2025)
-`q3 i?` After tasks on the 3DP, medical students had a higher chance of scoring anatomy questions correctly (P = 0.03), with no notable improvement on the control (P = 0.14). [→ Massey Patrick A. 2025 (2)](#massey-patrick-a-2025-2)
-`q3 i?` No notable difference was found in overall anatomy scores before and after tasks on the control or 3DP (P = 0.13 and P = 0.06). [→ Massey Patrick A. 2025 (3)](#massey-patrick-a-2025-3)
+`q1 i?` Medical students' average anatomy test scores rose from 52% to 76% with the commercial simulator (control) and from 52% to 84% with the 3D-printed simulator (3DP) after performing the four tasks, with five students in each group. [→ Massey Patrick A. 2025](#massey-patrick-a-2025)
+`q1 i?` After tasks on the 3DP, medical students had a higher chance of scoring anatomy questions correctly (P = 0.03), with no notable improvement on the control (P = 0.14). [→ Massey Patrick A. 2025 (2)](#massey-patrick-a-2025-2)
+`q1 i?` No notable difference was found in overall anatomy scores before and after tasks on the control or 3DP (P = 0.13 and P = 0.06). [→ Massey Patrick A. 2025 (3)](#massey-patrick-a-2025-3)
 
 ## Evidence
 
@@ -53,9 +53,9 @@ sources:
 
 Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Pre- and posttask shoulder anatomy tests administered to medical students in the randomized trial. Average scores went "from an average of 52% to a 76% after performing the four tasks on the control and from 52% to 84% on the 3DP".
+Shoulder anatomy tests before and after the tasks for ten medical students, five randomised to each simulator. The comparison is before and after within each group; the gains of the two groups were not compared with each other. Average scores went "from an average of 52% to a 76% after performing the four tasks on the control and from 52% to 84% on the 3DP".
 
 > "Medical students on their anatomy test went from an average of 52% to a 76% after performing the four tasks on the control and from 52% to 84% on the 3DP (Figure 5)."
 
@@ -63,7 +63,7 @@ Pre- and posttask shoulder anatomy tests administered to medical students in the
 
 Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Question-level pre/post comparison of individual anatomy test items for medical students in the randomized trial. On the 3DP there was "a higher chance of medical students scored correctly on anatomy questions" (P = 0.03); on the control, no notable improvement (P = 0.14).
 
@@ -73,7 +73,7 @@ Question-level pre/post comparison of individual anatomy test items for medical 
 
 Massey Patrick A., Scalisi Wayne, Barton Richard Shane, Hansen Austin, Montgomery Carver, Solitro Giovanni F. (2025). Validity Assessment of a Three-Dimensional Printed Arthroscopic Shoulder Simulator: An Experimental Evaluation of Construct Validity and Educational Value. JAAOS Global Research & Reviews. https://doi.org/10.5435/JAAOSGlobal-D-25-00225
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Comparison of overall pre/post anatomy test scores across both medical student groups in the randomized trial: "no notable difference was found in scores between students before and after tasks on the control or 3DP" (P = 0.13 and P = 0.06).
 

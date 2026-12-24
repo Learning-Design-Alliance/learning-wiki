@@ -46,5 +46,5 @@ Subgroup analysis of the pedagogical experiment restricted to students with a pr
 
 ## Related Claims
 - [Fifth-grade students taught mathematics with fine art integration achieved significantly higher scores on all four mathematics tests than students taught traditionally](fine-art-integration-improves-math-test-scores.md) — a broader claim this one bears on
-- [The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature](art-integration-effect-varies-by-topic-visuality.md) — a narrower finding that bears on this claim
+- [Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual](art-integration-effect-varies-by-topic-visuality.md) — a narrower finding that bears on this claim
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related

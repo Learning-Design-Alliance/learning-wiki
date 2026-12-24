@@ -40,7 +40,7 @@ The article defines differentiated instruction as an approach in which "teachers
 
 ### Claims
 
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
 
 ## Related Designs
 

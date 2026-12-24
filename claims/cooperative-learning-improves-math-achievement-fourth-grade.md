@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students
-description: A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students
+title: "Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class"
+description: "Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class"
 id: cooperative-learning-improves-math-achievement-fourth-grade
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students
+# Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After covariance adjustment for pretest scores, the cooperative learning group significantly outperformed the control group on the math post-test (F=24.4, p<0.001), an effect attributed to the cooperative learning program. [→ Mery Luz Vega; Christian Hederich M 2015](#mery-luz-vega-christian-hederich-m-2015)
+`q2 i?` After covariance adjustment for pretest scores, the cooperative learning group significantly outperformed the control group on the math post-test (F=24.4, p<0.001); the authors attribute the difference to the cooperative learning program. [→ Mery Luz Vega; Christian Hederich M 2015](#mery-luz-vega-christian-hederich-m-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mery Luz Vega; Christian Hederich M. (2015). The Impact of a Cooperative Learnin
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pre/post study of 76 fourth-grade students (33 experimental, 43 control); univariate ANCOVA on math post-test with pretest as covariate found a significant GROUP effect (F=24.4, p<0.001); the model explained "28.3% of post-test variance".
+Quasi-experimental pre/post study of 76 fourth-grade students (33 experimental, 43 control) in two existing groups from different shifts and branches of one school; univariate ANCOVA on math post-test with pretest as covariate found a significant GROUP effect (F=24.4, p<0.001); the model explained "28.3% of post-test variance".
 
 > "Significant differences in favor of the experimental group were observed (F= 24,4; p<0,001); this effect might be exclusively attributed to the cooperative learning program."
 
@@ -50,7 +50,7 @@ Quasi-experimental pre/post study of 76 fourth-grade students (33 experimental, 
 - [The Expert Mathematician shows a positive but not statistically significant effect on middle school math achievement (effect size 0.35, improvement index +14 percentile points)](expert-mathematician-potentially-positive-math-achievement.md) — related
 - [Cooperative learning benefited all three cognitive style groups equally in mathematics, with no interaction between methodology and cognitive style](cooperative-learning-math-equivalent-across-cognitive-styles.md) — related
 - [In language, a significant methodology-by-cognitive-style interaction emerged, apparently favoring field independent students](language-posttest-style-interaction-favors-field-independent.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
 - [Undergraduates taught an emergency language course with scaffolding scored higher on the post-test than those taught by traditional lectures](scaffolding-higher-achievement-emergency-language.md) — related
 - [Fourth-grade students taught with cooperative learning strategies scored significantly higher on a vocabulary post-test than control-group students](cooperative-learning-higher-vocabulary-posttest-fourth-grade.md) — related

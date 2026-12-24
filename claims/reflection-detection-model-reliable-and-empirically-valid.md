@@ -48,4 +48,4 @@ The article reports that empirical tests of the theoretical model, built on crow
 
 ## Related Claims
 - [Machine learning detects five of eight reflective-writing categories with substantial or almost perfect reliability and three with moderate reliability (Cohen's κ .53–.85)](ml-detects-reflection-categories-kappa-053-085.md) — possibly the same claim (merge candidate)
-- [Prior machine learning research on reflection detection covers only partial models with no evidence of empirical validity and mostly no reported inter-rater reliability](prior-ml-reflection-research-fragmented-unvalidated.md) — related
+- [Earlier machine learning models for detecting reflection in writing covered only some aspects of reflection and reported no evidence of empirical validity](prior-ml-reflection-research-fragmented-unvalidated.md) — related

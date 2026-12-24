@@ -45,7 +45,7 @@ Thematic content analysis of three audio-recorded group interviews with 17 final
 
 
 ## Related Claims
-- [Participants regard post-simulation debriefing, role allocation, and interprofessional knowledge-sharing as critical to learning CRM skills](fgd-debriefing-role-allocation-knowledge-sharing-crm.md) — related
+- [Participants regard post-simulation debriefing as critical to learning CRM skills, and see role allocation, closed-loop communication and teamwork as crucial to reducing errors](fgd-debriefing-role-allocation-knowledge-sharing-crm.md) — related
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](debriefing-valued-reflection-consolidation-vr.md) — related
 - [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Students experienced the euthanasia taboo themselves once they stepped into their simulation roles](euthanasia-taboo-experienced-in-roleplay.md) — related

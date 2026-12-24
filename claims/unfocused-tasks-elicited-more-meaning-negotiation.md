@@ -47,4 +47,4 @@ Counterbalanced performance study of 36 Iranian intermediate EFL learners comple
 ## Related Claims
 - [Task condition (decision-making vs. opinion-exchange) did not significantly moderate the amount of meaning negotiation](task-condition-did-not-moderate-meaning-negotiation.md) — related
 - [Task condition (decision-making vs. opinion-exchange) did not significantly moderate negotiation strategy use](task-condition-did-not-moderate-strategy-use.md) — related
-- [Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — a narrower finding that bears on this claim
+- [EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — a narrower finding that bears on this claim

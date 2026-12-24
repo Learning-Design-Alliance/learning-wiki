@@ -45,8 +45,7 @@ Descriptive analysis of lesson-plan (RPP) implementation across six meetings in 
 
 
 ## Related Claims
-- [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
-- [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
+- [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [After a 12-week sustainability programme, over 92% of nursing students fell in the "good" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test](intervention-group-mostly-good-sustainability-levels.md) — related

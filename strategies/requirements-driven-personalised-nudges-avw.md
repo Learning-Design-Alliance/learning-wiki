@@ -42,7 +42,7 @@ The authors distilled four requirements from Studies 1 and 2 to guide the extens
 ## Claims
 
 - [Students who chose to comment on videos and rate comments (active/constructive) were reported to gain conceptual understanding of presentation skills while passive watchers did not, in self-selected groups](../claims/active-constructive-engagement-improves-video-conceptual-understanding.md) [+W]
-- [Specified aspects acted as micro-scaffolds: comments on example videos were almost equally distributed over the aspects, indicating participants watched with those aspects in mind](../claims/aspects-scaffold-video-commenting-thinking.md) [+W]
+- [Learners' comments on example videos were spread almost equally over the four specified aspects, which the authors take as a sign that aspects guide what learners attend to](../claims/aspects-scaffold-video-commenting-thinking.md) [+W]
 
 ## Related Strategies
 

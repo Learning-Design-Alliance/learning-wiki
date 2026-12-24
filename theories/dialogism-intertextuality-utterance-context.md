@@ -38,7 +38,7 @@ Dialogism, sometimes translated as intertextuality, is Bakhtin's term for the re
 
 ### Claims
 
-- [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](../claims/dialogue-underpins-networked-learning.md) [+W]
+- [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](../claims/dialogue-underpins-networked-learning.md) [+W]
 
 ## Related Theories
 

@@ -50,5 +50,5 @@ Post hoc multilevel model in the nonadaptive group with checklist availability a
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — related
+- [In an exploratory analysis of a medical simulation game, having an extended checklist went with more self-monitoring whether or not it was tailored, and tailored procedural information went with less help-seeking](tailored-scaffolding-self-regulation-effects.md) — related
 - [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — related

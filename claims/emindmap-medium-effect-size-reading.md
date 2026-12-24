@@ -47,4 +47,4 @@ Effect-size analysis accompanying the same ANCOVA of posttest scores in the quas
 
 ## Related Claims
 - [The effect size of using e-Mind Maps on fifth-graders' English achievement was high (η² = 0.39)](e-mind-maps-achievement-effect-size-high.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — possibly the same claim (merge candidate)
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — possibly the same claim (merge candidate)

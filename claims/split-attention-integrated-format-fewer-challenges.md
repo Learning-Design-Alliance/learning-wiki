@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition
-description: Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition
+title: "Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page"
+description: "Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page"
 id: split-attention-integrated-format-fewer-challenges
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition
+# Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In a split-attention detector activity, learners given problems and questions on the same page reported fewer cognitive-related challenges than learners whose questions appeared on the flip side of the page. [→ Dhlamini 2016](#dhlamini-2016)
+`q1 i?` In a split-attention detector activity, learners given the problem and questions on the same page were reported to have fewer cognitive-related challenges than learners whose questions appeared on the flip side of the page, most of whom said the task was difficult. [→ Dhlamini 2016](#dhlamini-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Dhlamini, J. J. (2016). Enhancing learners’ problem solving performance in mat
 
 `q1 · i?` · `causal · r1`
 
-Split-attention detector activity within the pilot study: one group received an integrated A4 task (Example 2), the other a split-format task (Example 3). The article reports the same-page group "experienced minimal cognitive-related challenges"; no statistics are printed.
+Split-attention detector activity within the pilot study: one group received an integrated A4 task (Example 2), the other a split-format task (Example 3). The article reports the same-page group "experienced minimal cognitive-related challenges"; no statistics are printed, and how learners were put into the two groups is not stated. The author inferred cognitive load from learners' answers to questions about how difficult the task was.
 
 > "The results of the activity in Example 2 and Example 3 showed that learners who were given context-based problem-questions on the same page experienced minimal cognitive-related challenges compared to learners subjected to a relatively more inducing split-attention conditions"
 

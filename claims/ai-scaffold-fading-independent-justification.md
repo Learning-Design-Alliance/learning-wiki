@@ -53,7 +53,7 @@ Interviews with eight Grade 5 and 6 teachers who completed all ten modules; inde
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
-- [Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour](assessment-shift-task-articulation-over-text-quality.md) — related
+- [A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text](assessment-shift-task-articulation-over-text-quality.md) — related
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related
 - [Load reduction instruction recommends explicit instruction in the early stages of learning, then guided independent learning as fluency develops](sequenced-explicit-then-independent-learning.md) — related
 - [Motivational apprenticeship progresses through three phases from expert-directed to learner-directed control](motivational-apprenticeship-three-phases.md) — related

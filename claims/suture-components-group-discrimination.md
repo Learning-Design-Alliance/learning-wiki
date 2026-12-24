@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components
-description: Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components
+title: "Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components"
+description: "Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components"
 id: suture-components-group-discrimination
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components
+# Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -46,7 +46,7 @@ Iaroseski Júlia, Bigolin André Vicente, Galvão Lima Sofia, Cazella Silvio Cé
 
 `q2 · i?` · `associational · r1`
 
-Mann–Whitney comparison of 39 lower-scoring (Suture Score 1–5) versus 18 higher-scoring (6–7) participants in the retrospective cohort. Only p-values are printed for these contrasts, so impact is coded i? (no magnitude reported; not a null effect).
+Mann–Whitney comparison of 39 lower-scoring (Suture Score 1–5) versus 18 higher-scoring (6–7) participants in the retrospective cohort. The groups were defined by the Suture Score, a composite the simulator computes from these same metrics, so differences on its components are expected. Only p-values are printed for these contrasts, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "group discrimination occurred predominantly in metrics related to temporal efficiency and technical precision, particularly lower total suturing time (p < 0.001), a higher percentage of accurate needle passages (p < 0.001), and a lower number of unnecessary needle piercing points (p = 0.001)"
 
@@ -56,7 +56,7 @@ Iaroseski Júlia, Bigolin André Vicente, Galvão Lima Sofia, Cazella Silvio Cé
 
 `q2 · i?` · `associational · r1`
 
-Same stratified Mann–Whitney analysis (Table 1). The article suggests these domains had a lower relative contribution to group discrimination in this sample; equivalence was not tested.
+Same stratified Mann–Whitney analysis (Table 1). The compared variables are themselves components of the Suture Score that defined the groups. The article suggests these domains had a lower relative contribution to group discrimination in this sample; equivalence was not tested.
 
 > "no statistically significant differences were observed for variables such as time with the needle outside the visible field (p = 0.596), excessive force resulting in suture breakage (p = 0.278), knot tail length deviation (p = 0.319), and total number of knots (p = 0.246)"
 

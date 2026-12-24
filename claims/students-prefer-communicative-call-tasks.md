@@ -47,6 +47,5 @@ Learning-style question in the post-course questionnaire of the treatment group.
 ## Related Claims
 - [84% of treatment-group students reported their TOEIC listening skills were enhanced through the CALL course with authentic materials](call-course-perceived-listening-improvement.md) — related
 - [CALL instruction produced significantly better TOEIC listening score gains than traditional textbook instruction in a quasi-experiment with two groups of 25 Vietnamese college students](call-improves-toeic-listening-scores-over-traditional.md) — related
-- [72% of treatment students found the CALL teacher's method interesting and motivating, while 28% disliked it due to unfamiliarity](call-teacher-method-perceived-motivating.md) — related
 - [Hybrid approaches combining LLMs with traditional knowledge-tracing algorithms outperform either method alone for learner modelling](hybrid-llm-knowledge-tracing-outperforms-either-alone.md) — related
 - [Before the course, 72% of surveyed students held no English certificate and Part IV (Short Talks) was the most commonly reported weak TOEIC listening part (46%)](toeic-students-weak-part-iv-no-certificate.md) — related

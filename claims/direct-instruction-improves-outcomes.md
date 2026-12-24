@@ -51,7 +51,7 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Stockard et al. 2018](https://doi.org/10.3102/0034654317751919) | q4 · quant-synthesis · r? | i? | this claim |
-| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Direct Instruction schools' ratings rose significantly only when the program was fully sup](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
+| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
 | [Zucker 2021](https://doi.org/10.1080/10409289.2020.1839288) | q2 · qualitative · r? | i? | [Teachers adhered less to scaffolding than to fully scripted curriculum components in two o](scaffolding-lower-adherence-than-scripted-components.md) (qualifies) |
 | Gall 1994 | q2 · review · r2 | i? | [Widely implemented staff development (Madeline Hunter's ITIP) lacks empirical evidence of ](itip-lacks-empirical-evidence-achievement.md) (qualifies) |
 <!-- synthesis:end -->
@@ -85,5 +85,5 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 - [Targeted instruction in number and operations improves young children's early math achievement, with a moderate level of supporting evidence](number-operations-instruction-improves-early-math-achievement.md) — a narrower finding that bears on this claim
 - [Formal theory offers advantages over common sense for guiding implementation, but empirical evidence of effectiveness is lacking](formal-theory-advantages-over-common-sense.md) — reports the opposite
 - [Relatively guided instructional procedures are more effective than relatively unguided procedures for novice students](guided-instruction-more-effective-than-unguided-for-novices.md) — related
-- [Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching](direct-instruction-gains-depend-on-implementation-support.md) — related
+- [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) — related
 - [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](early-explicit-intervention-math-disabilities-review.md) — a narrower finding that bears on this claim

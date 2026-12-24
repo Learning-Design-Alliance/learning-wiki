@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teaching with multimedia required the teacher to adjust and sometimes rewind the material to accommodate new-old information strategies
-description: Teaching with multimedia required the teacher to adjust and sometimes rewind the material to accommodate new-old information strategies
+title: "The authors' classroom observation and teaching reflection suggest that teachers using multimedia for listening need to adjust and sometimes rewind it, giving learners time to connect new and old information"
+description: "The authors' classroom observation and teaching reflection suggest that teachers using multimedia for listening need to adjust and sometimes rewind it, giving learners time to connect new and old information"
 id: teacher-adjust-rewind-multimedia-listening
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Teaching with multimedia required the teacher to adjust and sometimes rewind the material to accommodate new-old information strategies
+# The authors' classroom observation and teaching reflection suggest that teachers using multimedia for listening need to adjust and sometimes rewind it, giving learners time to connect new and old information
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -42,8 +42,8 @@ Authors' observational and teaching-reflection report from the treatment classro
 > "the observation and teaching reflection says that a teacher the use of multimedia need to adjust and sometimes rewind the use of multimedia to enhance and to help facilitate imputs for the listening"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's main result, t = 14.68 with 38 degrees of freedom, implies an effect of about 4.6 standard deviations, which is implausible; group assignment is not clearly described.
 
 ## Related Claims
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](educator-adaptations-greater-access-virtual-content.md) — related
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related

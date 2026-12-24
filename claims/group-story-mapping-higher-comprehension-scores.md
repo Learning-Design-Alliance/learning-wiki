@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students
-description: Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students
+title: "In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not"
+description: "In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not"
 id: group-story-mapping-higher-comprehension-scores
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students
+# In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students who received the group story-mapping intervention answered more comprehension test questions correctly than students who did not receive it. [→ Alturki 2017](#alturki-2017)
+`q2 i?` The two students who received group story-mapping answered 7 and 10 of 10 comprehension questions correctly; the two who did not each answered 5. [→ Alturki 2017](#alturki-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to
 
 `q2 · i?` · `causal · r1`
 
-Post-test-only comparison of two groups of two sixth-grade ESL students with learning disabilities each; the experimental group completed the comprehension test after the group story-mapping intervention. Experimental scores were 7 and 10 of 10 versus 5 of 10 for both control participants, described as "higher performance for the participants in the experimental group".
+Post-test-only comparison of two groups of two sixth-grade students each, randomly assigned, all with specific learning disabilities and Spanish as their native language; the experimental group completed the comprehension test after the group story-mapping intervention. Experimental scores were 7 and 10 of 10 versus 5 of 10 for both control participants, described as "higher performance for the participants in the experimental group". There was no reading pre-test and no significance test, and the highest scorer also had the highest prior reading percentile.
 
 > "Jennifer and Kevin gained the same score on the comprehension skills test with only 5 correct answers out of 10. However, the figure indicated higher performance for the participants in the experimental group who were given the comprehension skills test after the intervention. Yovan got 7correct answers while Hilary got 10 correct answers out of 10."
 

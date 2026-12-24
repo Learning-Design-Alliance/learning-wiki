@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1080/0047231x.2026.2620442"
     title: "Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L. (2026). Two-Stage Final Exams: An Assessment Strategy for Enhanced Collaborative Learning and Reduced Student Stress. Originally published 2025. [doi:10.1080/0047231x.2026.2620442](https://doi.org/10.1080/0047231x.2026.2620442)"
     author: "Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1080/0047231x.2026.2620442"
     title: "Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L. (2026). Two-Stage Final Exams: An Assessment Strategy for Enhanced Collaborative Learning and Reduced Student Stress. Originally published 2025. [doi:10.1080/0047231x.2026.2620442](https://doi.org/10.1080/0047231x.2026.2620442)"
     author: "Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In two additional Institution 1 courses, over 90% of 159 surveyed students chose the two-stage final format over a traditional individual final. [→ Callaghan 2026](#callaghan-2026)
-`q2 i?` Self-perceived understanding of the exam increased from about 65% to about 93% in Physical Sciences 3 and from about 72% to about 92% in Physics 15B after the group exam. [→ Callaghan 2026 (2)](#callaghan-2026-2)
+`q1 i?` In two additional Institution 1 courses, over 90% of 159 surveyed students chose the two-stage final format over a traditional individual final. [→ Callaghan 2026](#callaghan-2026)
+`q1 i?` Self-perceived understanding of the exam increased from about 65% to about 93% in Physical Sciences 3 and from about 72% to about 92% in Physics 15B after the group exam. [→ Callaghan 2026 (2)](#callaghan-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L. (2026). Two-Stage Final Exams: An Assessment Strategy for Enhanced Collaborative Learning and Reduced Student Stress. Originally published 2025. [doi:10.1080/0047231x.2026.2620442](https://doi.org/10.1080/0047231x.2026.2620442)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Format-preference survey in two Institution 1 courses (Physical Sciences 3 in a later semester and Physics 15B), both using the "2 hr Individual + 1 hr Group" format. The article reports "Over 90% of students in both courses chose the ‘2 hr Individual + 1 hr Group’ format."
 
@@ -54,7 +54,7 @@ Format-preference survey in two Institution 1 courses (Physical Sciences 3 in a 
 
 Callaghan, K., Milbourne, T., Klales, A., Kestin, G., Arguelles, C., McCarty, L., & Deslauriers, L. (2026). Two-Stage Final Exams: An Assessment Strategy for Enhanced Collaborative Learning and Reduced Student Stress. Originally published 2025. [doi:10.1080/0047231x.2026.2620442](https://doi.org/10.1080/0047231x.2026.2620442)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Students in both courses were asked "How much of the exam do you now understand?" immediately after the individual final exam and again after the group exam. The reported values are self-perception percentages with standard errors, not tested learning gains.
 

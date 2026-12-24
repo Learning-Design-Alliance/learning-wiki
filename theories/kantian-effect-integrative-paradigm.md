@@ -43,7 +43,7 @@ The Kantian Effect is the article's proposed metaphor for the scholarship of int
 - [Newell's complex systems theory of interdisciplinarity fails to explain integration, as its critics and Newell himself acknowledge](../claims/newell-complex-systems-theory-integration-gap.md) [+W]
 - [Effective learning environments depend on the interaction of four overlapping frames rather than their compartmentalization](../claims/four-learning-environment-frames-interact.md) [+W]
 - [Hypertextuality extends intertextuality into the digital world, foreshadowing connectivism](../claims/hypertextuality-digitizes-intertextuality.md) [+W]
-- [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](../claims/dialogue-underpins-networked-learning.md) [+W]
+- [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](../claims/dialogue-underpins-networked-learning.md) [+W]
 
 ## Related Theories
 

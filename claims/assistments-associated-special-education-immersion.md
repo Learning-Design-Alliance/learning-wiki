@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.2190/EC.43.4.d"
     title: "Koedinger, K. R., McLaughlin, E. A., & Heffernan, N. T. (2010). A quasi-experimental evaluation of an on-line formative assessment and tutoring system. Journal of Educational Computing Research, 43(4), 489-510. https://doi.org/10.2190/EC.43.4.d"
     author: "Koedinger, K. R., McLaughlin, E. A., & Heffernan, N. T."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` 70% of special education students in treatment schools were immersed versus 43% in the control school, a significant association, χ² = 14.39, p = .000. [→ Koedinger 2010](#koedinger-2010)
+`q2 i?` 70% of special education students in treatment schools were immersed versus 43% in the control school, a significant association, χ² = 14.39, p = .000. [→ Koedinger 2010](#koedinger-2010)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Koedinger, K. R., McLaughlin, E. A., & Heffernan, N. T. (2010). A quasi-experimental evaluation of an on-line formative assessment and tutoring system. Journal of Educational Computing Research, 43(4), 489-510. https://doi.org/10.2190/EC.43.4.d
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Post-hoc association analysis in the quasi-experiment; all 125 special education students using ASSISTment were immersed and only 15 immersed treatment students were non-users. The authors note the technology may make immersion easier to implement.
+Post-hoc association analysis in the quasi-experiment; all 125 special education students using ASSISTment were immersed and only 15 immersed treatment students were non-users. The authors suggest the technology may make immersion easier to implement, but say they cannot rule out that the treatment schools were simply more proactive in adopting both.
 
 > "In the treatment schools, 70% of special education students (140 of 199) are immersed, but only 43% of special education students (24 of 56) are immersed in the control school, a significant association ( /c992 = 14.39, p = .000)."
 

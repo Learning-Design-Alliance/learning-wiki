@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run
-description: Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run
+title: "EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later"
+description: "EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later"
 id: srl-strategies-short-long-run-speaking-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run
+# EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Repeated-measures ANOVA showed mean speaking performance differed significantly across time points for both experimental groups. [→ Mohammadzadeh 2018](#mohammadzadeh-2018)
-`q2 i?` Bonferroni post-hoc tests showed each SRL strategy improved speaking from pre-test to both post-tests. [→ Mohammadzadeh 2018 (2)](#mohammadzadeh-2018-2)
+`q2 i?` In Bonferroni post-hoc tests, each SRL strategy group scored higher on speaking at both post-tests than at pre-test, while the traditionally taught group did not. [→ Mohammadzadeh 2018 (2)](#mohammadzadeh-2018-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Mohammadzadeh, A., & Sarkhosh, M. (2018). The Effects of Self-Regulatory Learnin
 
 `q2 · i?` · `causal · r1`
 
-Bonferroni-corrected pairwise comparisons within the seeking-help group: speaking improved "from pre -test to the immediate post -test" and from pre-test to the delayed post-test (sig<0.05); the same pattern is reported for self-monitoring, so gains persisted after one month despite some score decline.
+Bonferroni-corrected pairwise comparisons within the seeking-help group: speaking improved "from pre -test to the immediate post -test" and from pre-test to the delayed post-test (sig<0.05); the same pattern is reported for self-monitoring, so scores were still above pre-test after one month despite some decline. The traditionally taught group (n=15) showed no significant gain from pre-test to either post-test.
 
 > "Post-hoc tests using the Bonferroni correction (Table 8) showed that seeking -help strategy improved speaking from pre -test to the immediate post -test and also from pre -test to the delayed post -test (sig<0.05)."
 

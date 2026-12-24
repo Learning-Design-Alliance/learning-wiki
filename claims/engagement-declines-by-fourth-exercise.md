@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED562183"
     title: "Bradley, D., Crawford, E., & Dahill-Brown, S. E. (2015). Fidelity of Implementation in a Large-Scale, Randomized, Field Trial: Identifying the Critical Components of Values Affirmation. SREE Spring 2015 Conference Abstract. https://eric.ed.gov/?id=ED562183"
     author: "Bradley, D., Crawford, E., & Dahill-Brown, S. E."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both student and teacher engagement with the exercise declined notably by the fourth affirmation exercise, which the authors believe may have dampened the intervention's impact. [→ Bradley 2015](#bradley-2015)
+`q1 i?` Both student and teacher engagement with the exercise declined notably by the fourth affirmation exercise, which the authors believe may have dampened the intervention's impact. [→ Bradley 2015](#bradley-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Bradley, D., Crawford, E., & Dahill-Brown, S. E. (2015). Fidelity of Implementation in a Large-Scale, Randomized, Field Trial: Identifying the Critical Components of Values Affirmation. SREE Spring 2015 Conference Abstract. https://eric.ed.gov/?id=ED562183
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Fidelity analysis across the four exercise administrations during the 2011-2012 school year found engagement declined by the fourth exercise for both students and teachers; the authors interpret this as a possible dampening effect on intervention impact.
+Fidelity analysis across the four exercise administrations during the 2011-2012 school year found engagement declined by the fourth exercise for both students and teachers. This is a description of change over time, not a randomised comparison, and the exercises also changed from choosing values from a list (first two) to open-ended prompts (third and fourth); the authors interpret this as a possible dampening effect on intervention impact.
 
 > "We find notable declines in both student and teacher engagement with the exercise by the fourth affirmation exercise. We believe that these results could indicate a dampening effect on the impact of the intervention in our sample."
 
@@ -47,5 +47,5 @@ Fidelity analysis across the four exercise administrations during the 2011-2012 
 
 ## Related Claims
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
-- [Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment](high-fidelity-to-treatment-student-engagement-varies.md) — related
+- [Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise](high-fidelity-to-treatment-student-engagement-varies.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related

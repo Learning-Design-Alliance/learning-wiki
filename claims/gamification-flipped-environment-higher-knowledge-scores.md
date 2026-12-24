@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a four-group randomized trial, knowledge evaluation scores after intervention differed significantly between the gamification methods (in the flipped learning environment and alone) and the flipped class and lecture methods (P < 0.001). [→ Ghafouri Raziyeh 2024](#ghafouri-raziyeh-2024)
+`q3 i?` In a four-group randomized trial, knowledge scores after the course differed significantly across the four groups, with the two gamification groups taken together differing from the flipped class and lecture groups (P < 0.001). [→ Ghafouri Raziyeh 2024](#ghafouri-raziyeh-2024)
 `q3 i?` The two gamification methods also differed significantly from each other (P = 0.03), while gamification and flipped class did not (P = 0.054). [→ Ghafouri Raziyeh 2024 (2)](#ghafouri-raziyeh-2024-2)
 
 ## Evidence
@@ -56,7 +56,7 @@ Ghafouri Raziyeh, Zamanzadeh Vahid, Nasiri Malihe. (2024). Comparison of educati
 
 `q3 · i?` · `causal · r2`
 
-Post-hoc pairwise comparisons of knowledge scores between the four intervention groups in the same randomized trial, as printed in the Results section; only P values are reported, with no effect size.
+Post-hoc pairwise comparisons of knowledge scores between the four intervention groups in the same randomized trial, as printed in the Results section; only P values are reported, with no group means and no effect size; the authors conclude that gamification in the flipped environment was the more effective method. The two flipped groups worked through eight scenarios and the gamification and lecture groups four.
 
 > "There were significant differences at the 0.05 level between the two gamification methods in the flipped learning environment group and the gamification group (P = 0.03). Gamification and flipped classes had no significant difference (P = 0.054)."
 

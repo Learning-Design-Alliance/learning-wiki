@@ -31,7 +31,7 @@ A three-dimensional global magnetohydrodynamics simulation code developed by the
 ### Claims
 - [Students achieve reasonable agreement between their magnetopause-crossing findings and model predictions, gaining exposure to the tools and techniques of space physics](../claims/magnetopause-lab-reasonable-agreement-with-model-predictions.md) [+W]
 - [Students' empirical fits of simulated magnetopause locations show good internal agreement, though student estimates and simulation-calculated locations often disagree beyond uncertainties](../claims/magnetopause-lab-student-fits-agree-internally-but-differ-from-simulation-values.md) [+W]
-- [Using a stair-step pattern of solar wind input conditions in the simulation portion of the lab led to much better student results than linearly varying conditions](../claims/stair-step-solar-wind-inputs-improve-lab-results.md) [+W]
+- [Instructors report much better student results in a magnetopause simulation lab when input conditions change in a stair-step pattern rather than linearly](../claims/stair-step-solar-wind-inputs-improve-lab-results.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -67,7 +67,7 @@ BATS-R-US (Block-Adaptive-Tree-Solarwind-Roe-Upwind-Scheme) solves the 3D magnet
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [Students achieve reasonable agreement between their magnetopause-crossing findings and model predictions, gaining exposure to the tools and techniques of space physics](../claims/magnetopause-lab-reasonable-agreement-with-model-predictions.md) [+W]
 - [Students' empirical fits of simulated magnetopause locations show good internal agreement, though student estimates and simulation-calculated locations often disagree beyond uncertainties](../claims/magnetopause-lab-student-fits-agree-internally-but-differ-from-simulation-values.md) [+W]
-- [Using a stair-step pattern of solar wind input conditions in the simulation portion of the lab led to much better student results than linearly varying conditions](../claims/stair-step-solar-wind-inputs-improve-lab-results.md) [+W]
+- [Instructors report much better student results in a magnetopause simulation lab when input conditions change in a stair-step pattern rather than linearly](../claims/stair-step-solar-wind-inputs-improve-lab-results.md) [+W]
 
 ## Related Elements
 - 

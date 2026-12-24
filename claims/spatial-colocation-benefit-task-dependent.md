@@ -30,7 +30,7 @@ sources:
 <!-- title before 2026-10-15: The benefit of spatially co-located AI guidance varies by task: it matters most when instructions and task share a unified spatial frame -->
 
 ## Subclaims
-`q2 i?` Projected assistance was preferred for drawing, where guidance must align visually with the work, while symbolic content can be read from a screen, making co-location a targeted rather than general-purpose replacement. [→ Gregorio Orlando 2026](#gregorio-orlando-2026)
+`q2 i?` Art and design professors ranked the drawing made with projected guidance first in 33 of 36 cases, while math scores with assistance available did not differ from a laptop chatbot (6.7 vs. 7.3 out of 10, p = .41); the authors conclude that co-location is a targeted rather than general-purpose replacement for a screen. [→ Gregorio Orlando 2026](#gregorio-orlando-2026)
 
 ## Evidence
 

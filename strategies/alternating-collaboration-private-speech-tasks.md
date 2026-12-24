@@ -46,7 +46,7 @@ The article describes a specific instructional procedure: after the teacher read
 
 ## Claims
 
-- [Collaboration and private speech fostered a supportive classroom climate](../claims/sct-tblt-classroom-climate.md) [+W]
+- [In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less](../claims/sct-tblt-classroom-climate.md) [+W]
 - [Experimental group showed greater fluency in discourse analysis](../claims/sct-tblt-fluency-advantage.md) [+W]
 - [Experimental group outperformed control group on oral presentation of text](../claims/sct-tblt-oral-presentation-outperformed.md) [+M]
 

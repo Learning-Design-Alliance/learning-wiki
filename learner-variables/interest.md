@@ -38,7 +38,7 @@ Interest is a learner's attraction to a topic. Research separates individual int
 
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](../claims/life-science-examples-increase-interest-and-relevance.md) [+M] — instruction changes it
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](../claims/life-science-examples-increase-interest-and-relevance.md) [+M] — instruction changes it
 - [Academic emotions—enjoyment, anxiety, and boredom—mediate the association between perceived AI-adaptive environments and SRL, accounting for 54.8% of the total effect](../claims/academic-emotions-mediate-ai-environment-srl.md) [+W] — learners who differ on it differ in outcomes
 - [Adaptive versus non-adaptive ITS condition showed no significant differences in mental effort, subjective difficulty, or enjoyment](../claims/adaptive-its-no-difference-cognitive-load-enjoyment.md) [-W] — instruction changes it
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](../claims/students-perceive-cartoons-helpful-vocabulary-accuracy.md) [+M] — instruction changes it
@@ -270,7 +270,7 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Students with high curiosity achieved higher reading comprehension scores than students with low curiosity](../claims/high-curiosity-higher-reading-comprehension.md) [+W] — learners who differ on it differ in outcomes
 - [Teaching strategy and curiosity interact: INSERT suits high-curiosity students while SQ3R suits low-curiosity students](../claims/strategy-curiosity-interaction-reading.md) [~W] — an instructional effect differs with it
 - [Most students reported in diaries that each book in a mostly science-fiction reading set increased their science curiosity, with 24 to 29 of 30 saying so per book](../claims/diaries-report-books-pique-curiosity.md) [+W] — instruction changes it
-- [No interaction between learning model and learning interest: PBL outperformed DI at every interest level](../claims/no-interaction-model-interest-pbl-higher-all-levels.md) [-M] — an instructional effect differs with it
+- [No significant interaction between learning model and learning interest: the PBL group's mean was higher than the Direct Instruction group's at every interest level](../claims/no-interaction-model-interest-pbl-higher-all-levels.md) [-M] — an instructional effect differs with it
 - [Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas](../claims/absl-favorite-activities-ranking.md) [+M] — instruction changes it
 - [ToGRA subscale gains favored the treatment group on careers, enjoyment and leisure, with enjoyment showing the greatest change](../claims/togra-subscales-enjoyment-greatest-change.md) [+M] — instruction changes it
 - [Experimental-group students rated the Every Circuit system highly enjoyable, with all nine responses between 7 and 9 on a 1-10 scale](../claims/every-circuit-enjoyment-ratings.md) [+M] — instruction changes it

@@ -29,7 +29,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Regarding feedback quality specifically, GenAI was worse than humans 5 times, comparable 3 times, and better 3 times in the reviewed comparisons. [→ Marcin Jukiewicz and Michał Wyrwa 2026](#marcin-jukiewicz-and-micha-wyrwa-2026)
+`q3 i?` Regarding feedback quality specifically, GenAI was worse than humans 5 times, comparable 3 times, and better 3 times in the reviewed comparisons. [→ Marcin Jukiewicz and Michał Wyrwa 2026](#marcin-jukiewicz-and-micha-wyrwa-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Marcin Jukiewicz and Michał Wyrwa. (2026). Can ChatGPT Replace the Teacher in A
 
 `q3 · i?` · `review · r3`
 
-The review tallies feedback-quality comparisons separately from grading comparisons across the included studies. These are printed counts; no effect size is reported.
+The review tallies feedback-quality comparisons separately from grading comparisons across the included studies. These are printed counts; no effect size is reported. The review also says that LLM feedback was more comprehensive than that of human graders, but was sometimes judged too abstract, generic or confusing, and at times did not match the grade given.
 
 > "Regarding just the feedback quality, GenAI was worse 5 times, comparable 3 times, and better than humans in 3 cases."
 

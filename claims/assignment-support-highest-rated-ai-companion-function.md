@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)"
-description: "Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)"
+title: "Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)"
+description: "Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)"
 id: assignment-support-highest-rated-ai-companion-function
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.55982/openpraxis.18.3.1141"
     title: "Sidorkin, A. M. (2026). From One-Size Texts to Tailored Readings: Student Experiences with AI-Generated Course Materials. Open Praxis, 18(3), 506–522. https://doi.org/10.55982/openpraxis.18.3.1141"
     author: Sidorkin, A. M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)
+# Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across five rated functions on a 4-point effectiveness scale, assignment support received the strongest rating (83% Effective/Very Effective; M = 3.38, SD = 0.77) and assessing knowledge and skills the weakest (71%), the only function with any Not effective selections. [→ Sidorkin 2026](#sidorkin-2026)
+`q1 i?` Across five functions rated on a 4-point effectiveness scale, assignment support had the highest mean (M = 3.38, SD = 0.77; 83% Effective/Very Effective), information about course requirements had the largest share of favourable ratings (88%), and assessing knowledge and skills was lowest on both (M = 2.88; 71%) and the only function anyone rated Not effective. [→ Sidorkin 2026](#sidorkin-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sidorkin, A. M. (2026). From One-Size Texts to Tailored Readings: Student Experiences with AI-Generated Course Materials. Open Praxis, 18(3), 506–522. https://doi.org/10.55982/openpraxis.18.3.1141
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Descriptive survey analysis (n = 24) of five rated Class Companion functions in Table 2. Assignment support was rated most strongly: "The strongest perceived value was assignment support: 83% rated the tool “Effective” or “Very Effective” (M = 3.38, SD = 0.77)." Generating readings was more mixed (75%).
+Descriptive survey of one graduate class (n = 24) rating five Class Companion functions, in Table 2. The ratings are students' perceptions, not measured learning. Course requirements had the largest share of favourable ratings (88%), but assignment support had the highest mean: "The strongest perceived value was assignment support: 83% rated the tool “Effective” or “Very Effective” (M = 3.38, SD = 0.77)." Generating readings was more mixed (75%).
 
 > "The strongest perceived value was assignment support: 83% rated the tool “Effective” or “Very Effective” (M = 3.38, SD = 0.77)."
 

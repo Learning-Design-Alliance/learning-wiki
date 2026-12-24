@@ -55,7 +55,6 @@ Synthesis tasks push learners beyond comprehension toward higher-order organizat
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Groups' success in merging perspectives was related to the time they allocated to the interdisciplinary cognitive processes, especially transforming knowledge and critical stance](../claims/time-allocation-relates-to-merging-extent.md) [+W]
 - [Three discourse patterns emerged during collaborative multidisciplinary modeling, differing in the extent to which students merged disciplinary perspectives](../claims/three-interdisciplinary-discourse-patterns.md) [~W]
-- [Before the experiment, most students lacked sufficient knowledge for cross-disciplinary integration and were unfamiliar with the target equipment](../claims/baseline-low-technological-preparation.md) [~W]
 
 ## Related Elements
 

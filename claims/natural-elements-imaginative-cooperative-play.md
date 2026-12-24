@@ -45,4 +45,4 @@ Narrative synthesis of three included studies (n=3) using descriptive observatio
 
 
 ## Related Claims
-- [Modeling training improved imaginative play in disadvantaged kindergartners, with gains in imaginativeness, verbal communication, spontaneity, and attention span persisting two months](modeling-training-improves-imaginative-play.md) — related
+- [Disadvantaged kindergartners given eight make-believe modeling sessions played more imaginatively afterwards, while a control group did not change, and still did so two months later](modeling-training-improves-imaginative-play.md) — related

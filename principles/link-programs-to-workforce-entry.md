@@ -110,7 +110,7 @@ These differ in learners, sectors, designs and outcomes (ninth-quarter earnings,
 ## Further evidence, not yet read against this model
 
 - [LINCS completers' employment and earnings, 2015](../claims/lincs-completers-employment-earnings-2015.md) [+W] — descriptive outcomes of a supply-chain certification program, no comparison; bears on what employment after a short industry credential can look like, not on the effect.
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](../claims/nvcc-bridge-program-full-retention.md) [+W]
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](../claims/nvcc-bridge-program-full-retention.md) [+W]
 
 ## Objective and learner-valued goal
 
@@ -210,7 +210,7 @@ The article presents accelerated contextualized learning as the mechanism that l
 ### Claims
 
 - [Integrated Pathway Five Element Design](../products/cnmcc-breaking-through-construction-apprenticeship-program.md) [+M]
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](../claims/nvcc-bridge-program-full-retention.md) [+W]
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](../claims/nvcc-bridge-program-full-retention.md) [+W]
 
 ## Related Principles
 - 

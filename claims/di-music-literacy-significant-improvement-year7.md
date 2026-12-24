@@ -45,6 +45,6 @@ Quasi-experimental control-group study with 74 Year 7 students in four intact cl
 
 
 ## Related Claims
-- [Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching](direct-instruction-gains-depend-on-implementation-support.md) — related
+- [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) — related
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — related
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-city-schools.md) — related

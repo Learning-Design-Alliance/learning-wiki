@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' evaluation of group processing as a positive contribution to learning increased significantly from the beginning to the end of the course and again to the time of survey"
-description: "Students' evaluation of group processing as a positive contribution to learning increased significantly from the beginning to the end of the course and again to the time of survey"
+title: "Former students recalled group processing as more important to their learning at the end of an enquiry-based seminar than at its start"
+description: "Former students recalled group processing as more important to their learning at the end of an enquiry-based seminar than at its start"
 id: group-processing-perceived-value-increases-over-time
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5278/ojs.jpblhe.v9i2.2883"
     title: "Lachowsky, N. J., & Murray, J. (2021). Group Processing: Students Reflections on the Experience and Impact of Group Processing. Journal of Problem Based Learning in Higher Education, 9(2). https://doi.org/10.5278/ojs.jpblhe.v9i2.2883"
     author: "Lachowsky, N. J., & Murray, J."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Students' evaluation of group processing as a positive contribution to learning increased significantly from the beginning to the end of the course and again to the time of survey
+# Former students recalled group processing as more important to their learning at the end of an enquiry-based seminar than at its start
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Retrospective ratings of group processing's importance to learning rose significantly from before the seminar (5.4) to after the seminar (8.6, p<0.001) and from after the seminar to the present (8.9, p=0.03). [→ Lachowsky 2021](#lachowsky-2021)
+`q1 i?` In one survey taken after the seminar, former students' recalled ratings of how important group processing was to their learning were significantly higher for after the seminar than before it (5.4 to 8.6, p<0.001), and slightly higher again for the present (8.9, p=0.03). [→ Lachowsky 2021](#lachowsky-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lachowsky, N. J., & Murray, J. (2021). Group Processing: Students Reflections on the Experience and Impact of Group Processing. Journal of Problem Based Learning in Higher Education, 9(2). https://doi.org/10.5278/ojs.jpblhe.v9i2.2883
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Paired t-tests on retrospective 10-point ratings from the survey of 46 former seminar students showed a significant increase in perceived contribution to learning from the beginning to the end of the course (5.4 to 8.6, p<0.001) and from the end of the course to the present (8.6 to 8.9, p=0.03).
+Paired t-tests on 10-point ratings from one online survey of 46 people who had taken an enquiry-based seminar between 2003 and 2016. All three time points were rated from memory in that survey, and respondents were recruited through social media, instructors and other participants. Recalled importance was higher for the end of the course than for its beginning (5.4 to 8.6, p<0.001) and higher still at the time of the survey (8.6 to 8.9, p=0.03).
 
 > "our research found that there was a significant increase in how students evaluated group processing as a positive contribution to their learning from the beginning to the end of the course (5.4 to 8.6, p<0.001), and from the end of the course to the present (8.6 to 8.9, p=0.03)."
 

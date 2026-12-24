@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant differences in attention or working memory were found between intervention and control groups at either follow-up
-description: No significant differences in attention or working memory were found between intervention and control groups at either follow-up
+title: "A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months"
+description: "A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months"
 id: no-attention-working-memory-effects-social-media-training
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1177/2056305118787203"
     title: "Kelly Quinn. (2018). Cognitive Effects of Social Media Use: A Case of Older Adults. Social Media + Society. https://doi.org/10.1177/2056305118787203"
     author: Kelly Quinn
-    q: 2
-    i: "?"
+    q: 3
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# No significant differences in attention or working memory were found between intervention and control groups at either follow-up
+# A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Neither time nor the intervention produced significant differences in attention or working memory at the 4-week or 4-month assessments; no effect sizes were printed for these null findings. [→ Kelly Quinn 2018](#kelly-quinn-2018)
+`q3 i0` Neither time nor the workshop produced significant differences in attention or working memory at the 4-week or 4-month assessments; the between-group effect sizes were close to zero (η2 = .000 to .006). [→ Kelly Quinn 2018](#kelly-quinn-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kelly Quinn. (2018). Cognitive Effects of Social Media Use: A Case of Older Adults. Social Media + Society. https://doi.org/10.1177/2056305118787203
 
-`q2 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-Mixed ANOVA results for the symbol digit modalities test (attention) and Wechsler Digit Span (working memory) in the wait-list controlled study; Table 2 reports η2 values of .006, .003, .000 and .000 for these between-group contrasts. Equivalence was not tested.
+Mixed ANOVA results for the symbol digit modalities test (attention) and Wechsler Digit Span (working memory) in a randomised wait-list controlled study of 34 adults (17 per group, average age 76.5); Table 2 reports η2 values of .006, .003, .000 and .000 for these between-group contrasts. Equivalence was not tested.
 
 > "No significant differences related to either time or the intervention in attention or working memory were evidenced between the control and intervention groups at either the 4-week or the 4-month mark."
 

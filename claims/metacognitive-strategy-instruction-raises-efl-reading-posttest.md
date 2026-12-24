@@ -46,7 +46,7 @@ Quasi-experimental study of two classes of Level one English Course students at 
 
 
 ## Related Claims
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [A computer program based on the ADDIE model produced significantly higher reading comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-reading-comprehension-ninth-graders.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
 - [Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction](explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit.md) — related

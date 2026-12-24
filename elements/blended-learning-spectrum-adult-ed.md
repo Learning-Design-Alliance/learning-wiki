@@ -40,7 +40,7 @@ The report describes implementation models along a spectrum of blended learning,
 ## Claims
 
 - [Adult education programs implement technology along a spectrum of blended learning models, often multiple models within one program](../claims/adult-ed-blended-spectrum-multiple-models.md) [+W]
-- [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](../claims/blended-high-touch-lowest-skilled-adults.md) [+W]
+- [A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps](../claims/blended-high-touch-lowest-skilled-adults.md) [+W]
 
 ## Related Elements
 - [Blended Learning](../patterns/blended-learning.md)

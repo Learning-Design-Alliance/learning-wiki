@@ -41,7 +41,7 @@ From the study's findings the authors draw two implementable recommendations for
 - [The session's effectiveness in knowledge and attitude does not vary by socio-demographic characteristics, though baseline knowledge differs by education, occupation, income and household-head status](../claims/effectiveness-uniform-across-socio-demographics.md) [+W]
 - [Among community males, self-rated attitude scores rose from pre-test to post-test after the MCH session and fell toward baseline by three-month follow-up in one uncontrolled pre-post study](../claims/male-attitude-gain-not-sustained-three-months.md) [+W]
 - [A five-hour MCH lecture session with participatory activities significantly increases Filipino community males' MCH knowledge immediately and maintains it at three months](../claims/mch-session-increases-male-knowledge-maintained-three-months.md) [+W]
-- [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](../claims/peer-males-teach-others-knowledge-but-not-attitude.md) [+W]
+- [Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change](../claims/peer-males-teach-others-knowledge-but-not-attitude.md) [+W]
 
 ## Related Patterns
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in

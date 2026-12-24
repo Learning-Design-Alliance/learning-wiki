@@ -66,7 +66,7 @@ The review's discussion asserts, without new data, that "No theory isolated is s
 ## Related Claims
 - [Sociocultural learning theory holds that knowledge develops through engagement in social interaction with others, so English learners benefit from meaningful interaction with peers](el-collaborative-discussion-sociocultural-benefit.md) — a narrower finding that bears on this claim
 - [Within sociocultural theory, teacher feedback and AI-assisted peer feedback function as heterogeneous scaffolds with distinct natures and complementary advantages](heterogeneous-scaffolds-sct-framework.md) — a narrower finding that bears on this claim
-- [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
+- [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [The authors argue that constructivists talking about constructivist learning environments is not necessarily a paradox](no-paradox-constructivist-learning-environments.md) — related
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
 - [Kolb's experiential learning cycle offers a framework for structuring bedside teaching, but its direct use there still needs empirical testing](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim

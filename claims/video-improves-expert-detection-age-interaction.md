@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age"
-description: "Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age"
+title: "Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age"
+description: "Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age"
 id: video-improves-expert-detection-age-interaction
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-021-00108-5"
     title: "Chuey, A., McCarthy, A., Lockhart, K., Trouche, E., Sheskin, M. & Keil, F. (2021). No guts, no glory: underestimating the benefits of providing children with mechanistic details. npj Science of Learning. https://doi.org/10.1038/s41539-021-00108-5"
     author: "Chuey, A., McCarthy, A., Lockhart, K., Trouche, E., Sheskin, M. & Keil, F."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age
+# Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Immediate-test children outperformed delayed-test children, who outperformed controls on expert detection; both video-condition advantages widened with age (condition × age interactions significant). [→ Chuey 2021](#chuey-2021)
+`q2 i?` Immediate-test children outperformed delayed-test children, who outperformed controls on expert detection; both video-condition advantages widened with age (condition × age interactions significant). [→ Chuey 2021](#chuey-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Chuey, A., McCarthy, A., Lockhart, K., Trouche, E., Sheskin, M. & Keil, F. (2021). No guts, no glory: underestimating the benefits of providing children with mechanistic details. npj Science of Learning. https://doi.org/10.1038/s41539-021-00108-5
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Expert-detection task (six pairs of informant statements) analyzed with linear regression; children picked which of two informants was a real car-engine expert. Immediate (M = 4.07) > delayed (M = 3.5) > control (M = 2.67). Age interactions: t(174) = 4.37, p < 0.001 and t(174) = 2.69, p = .008.
+Expert-detection task (six pairs of informant statements) analyzed with linear regression; children aged 6 to 9 (60 per condition) picked which of two informants was a real car-engine expert. The article does not say that assignment was random, and the control condition reported was a later version that replaced a shorter one. Immediate (M = 4.07) > delayed (M = 3.5) > control (M = 2.67). Age interactions: t(174) = 4.37, p < 0.001 and t(174) = 2.69, p = .008.
 
 > "Children in the immediate test condition (M = 4.07, SD = 1.21) were better at detecting car-engine experts relative to those in the delayed test condition (M = 3.5, SD = 1.11), t(174) = 2.43, p = 0.048, who in turn were better than those in the control condition (M = 2.67, SD = 1.31), t(174) = 6.50, p < 0.001."
 

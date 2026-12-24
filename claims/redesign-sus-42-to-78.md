@@ -48,7 +48,6 @@ Paired pre/post usability testing of the custom platform in the focused 50-parti
 ## Related Claims
 - [Redesign improvements in SUS scores and learning outcomes did not differ significantly across student, educator, and professional groups](redesign-gains-equal-across-groups-null.md) — related
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
-- [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related
 - [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
 - [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended instruction produced more positive attitudes toward music learning than face-to-face instruction
-description: Blended instruction produced more positive attitudes toward music learning than face-to-face instruction
+title: "Students in a blended university music course reported more positive attitudes toward music learning than students taught face to face"
+description: "Students in a blended university music course reported more positive attitudes toward music learning than students taught face to face"
 id: blended-music-course-more-positive-attitudes-than-ftf
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Blended instruction produced more positive attitudes toward music learning than face-to-face instruction
+# Students in a blended university music course reported more positive attitudes toward music learning than students taught face to face
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Adileh, M. (2012). Teaching music as a university elective course through e-lear
 
 `q2 · i?` · `causal · r1`
 
-Post-test comparison on a 40-item four-point Likert attitude scale (reliability 0.92) administered to the same 179 students. Table 4 reports blended M = 130.535 vs FTF M = 124.505, t(177) = 3.003, p = .003; no effect size is printed.
+Post-test comparison on a 40-item four-point Likert attitude scale (reliability 0.92) administered to 179 students (93 FTF, 86 blended) who were placed in groups purposefully, not at random. The groups did not differ before instruction (p = .813). Table 4 reports blended M = 130.535 vs FTF M = 124.505, t(177) = 3.003, p = .003; no effect size is printed.
 
 > "there was a significant difference in attitudes towards music learning between the FTF and blended groups after the instruction took place (p<.01).The experimental (blended) group's mean score on the Attitude Scale was higher than the control (FTF) group's mean score."
 
@@ -45,6 +45,6 @@ Post-test comparison on a 40-item four-point Likert attitude scale (reliability 
 
 
 ## Related Claims
-- [Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course](blended-music-course-higher-achievement-than-ftf.md) — related
+- [Students in a blended university elective music course scored higher on the course achievement test than students taught face to face](blended-music-course-higher-achievement-than-ftf.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related

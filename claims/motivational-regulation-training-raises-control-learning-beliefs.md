@@ -45,7 +45,7 @@ ANCOVA from the same RCT completers sample (n = 27 experimental, 30 control). Ad
 
 
 ## Related Claims
-- [Case-based instruction significantly raises extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, but not intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
+- [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
 - [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](motivational-regulation-training-reduces-test-anxiety.md) — related
 - [After adjusting for pretest scores, no statistically significant between-group differences were found on any educational belief subscale](no-between-group-belief-differences.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision
-description: Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision
+title: "Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract"
+description: "Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract"
 id: teacher-workshops-validate-app-evaluation-framework
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1558/cj.27623"
     title: "Rosell-Aguilar, F. (2017). State of the App: A Taxonomy and Framework for Evaluating Language Learning Mobile Applications. CALICO Journal. https://doi.org/10.1558/cj.27623"
     author: Rosell-Aguilar, F.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision
+# Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In workshop evaluations with 18 language teachers in Ireland (2014) and 26 language teachers in Cyprus (2015), participants were positive about the criteria and their feedback shaped the framework's revision. [→ Rosell-Aguilar 2017](#rosell-aguilar-2017)
+`q1 i?` In a workshop in Ireland (2014), 18 language teachers were positive about the criteria and suggested separating some categories; in a second in Cyprus (2015), some of 26 teachers found the Language Learning category too abstract, and it was rewritten. [→ Rosell-Aguilar 2017](#rosell-aguilar-2017)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Rosell-Aguilar, F. (2017). State of the App: A Taxonomy and Framework for Evaluating Language Learning Mobile Applications. CALICO Journal. https://doi.org/10.1558/cj.27623
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Section 4 reports two workshop evaluations: 18 language teachers in Ireland (October 2014) and 26 in Cyprus (November 2015), each ending with oral focus-group feedback. Cyprus teachers found the Language Learning category too abstract, so it was rewritten in plainer terms.
+Section 4 reports two workshop evaluations: 18 language teachers in Ireland (October 2014) and 26 in Cyprus (November 2015), each ending with oral focus-group feedback. After the Ireland workshop the original two categories (Pedagogy and Technology) became four. Some Cyprus teachers found the Language Learning category too abstract, so it was rewritten in plainer terms.
 
 > "All participants were positive about the use of the criteria and reported that the criteria helped them shape their own evaluation of language-learning apps."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data
-description: Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data
+title: "Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals"
+description: "Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals"
 id: home-experiment-kits-met-critical-learning-goals
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/5.0021600"
     title: "Daniel Howard and Mariel Meier (2021). Meeting Laboratory Course Learning Goals Remotely via Custom Home Experiment Kits. Originally published 2020. [doi:10.1119/5.0021600](https://doi.org/10.1119/5.0021600)"
     author: Daniel Howard and Mariel Meier
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data
+# Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`–`q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` End-of-semester survey responses indicated students perceived learning benefits from the kit experiments beyond what simulations or instructor-provided data could provide. [→ Daniel Howard and Mariel Meier 2021](#daniel-howard-and-mariel-meier-2021)
+`q1 i?` End-of-semester survey responses indicated students perceived learning benefits from the kit experiments beyond what simulations or instructor-provided data could provide. [→ Daniel Howard and Mariel Meier 2021](#daniel-howard-and-mariel-meier-2021)
 `q1 i?` The authors report the at-home experiments addressed course learning goals LG-1 through LG-10 at least as well as the onsite labs had. [→ Daniel Howard and Mariel Meier 2021 (2)](#daniel-howard-and-mariel-meier-2021-2)
 
 ## Evidence
@@ -45,9 +45,9 @@ sources:
 
 Daniel Howard and Mariel Meier (2021). Meeting Laboratory Course Learning Goals Remotely via Custom Home Experiment Kits. Originally published 2020. [doi:10.1119/5.0021600](https://doi.org/10.1119/5.0021600)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-End-of-semester attitude survey (Likert and free response) in the remote Summer 2020 course, with all but one student responding; students reported they "perceive a benefit from working with the kits" beyond simulations or instructor-provided data.
+End-of-semester attitude survey (Likert and free response) in the remote Summer 2020 course, with all but one student responding (N = 23) and no comparison group. The authors note that the survey has not been validated. Students were near neutral on whether they had learned as much as in a face-to-face lab (mean 3.1 of 5). The authors report that students "perceive a benefit from working with the kits" beyond simulations or instructor-provided data.
 
 > "Students do seem to perceive a benefit from working with the kits that they do not feel they would have gotten from only working with simulations or instructor-provided data sets."
 
@@ -57,7 +57,7 @@ Daniel Howard and Mariel Meier (2021). Meeting Laboratory Course Learning Goals 
 
 `q1 · i?` · `design · r2`
 
-Authors' interpretive statement in the remote implementation section: at-home experiments replicating the onsite labs' objectives addressed course learning goals LG-1 through LG-10 "at least as well as we had been doing in the onsite labs".
+Authors' interpretive statement in the remote implementation section: at-home experiments replicating the onsite labs' objectives addressed course learning goals LG-1 through LG-10 "at least as well as we had been doing in the onsite labs". No learning test compared the two formats.
 
 > "we were able to address course learning goals LG -1 through LG -10, as outlined in Section II , at least as well as we had been doing in the onsite labs"
 

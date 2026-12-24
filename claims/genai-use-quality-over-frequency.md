@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
-description: GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
+title: "In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use"
+description: "In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use"
 id: genai-use-quality-over-frequency
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
+# In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`

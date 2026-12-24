@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts
-description: After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts
+title: "After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice"
+description: "After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice"
 id: post-lesson-flexible-perspective-switching
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s13394-017-0202-x"
     title: "Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker. (2017). Sixth-grade students' reasoning on the order relation of integers as influenced by prior experience: an inferentialist analysis. Math Ed Res J 29:471–492. https://doi.org/10.1007/s13394-017-0202-x"
     author: Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s13394-017-0202-x"
     title: "Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker. (2017). Sixth-grade students' reasoning on the order relation of integers as influenced by prior experience: an inferentialist analysis. Math Ed Res J 29:471–492. https://doi.org/10.1007/s13394-017-0202-x"
     author: Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts
+# After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the post interviews, both students inferred their reasoning from the number line and could switch perspectives, drawing flexibly on different prior experiences when comparing negative integers. [→ Maike Schindler 2017](#maike-schindler-2017)
-`q2 i?` Tom distinguished the mathematically correct number-line reasoning from reasoning on absolute value within the debts-and-assets context, judging which debts are greater. [→ Maike Schindler 2017 (2)](#maike-schindler-2017-2)
+`q1 i?` In the post interviews, both students drew on the number line and on other ways of reasoning when comparing negative integers, but one of them revised her answer twice before settling on the correct number-line order. [→ Maike Schindler 2017](#maike-schindler-2017)
+`q1 i?` Tom distinguished the mathematically correct number-line reasoning from reasoning on absolute value within the debts-and-assets context, judging which debts are greater. [→ Maike Schindler 2017 (2)](#maike-schindler-2017-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker. (2017). Sixth-grade students' reasoning on the order relation of integers as influenced by prior experience: an inferentialist analysis. Math Ed Res J 29:471–492. https://doi.org/10.1007/s13394-017-0202-x
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Authors' synthesis of the two post interviews, in which both students drew on the number line, an external representation crucial in their lesson series, illustrating the impact of school-based experiences on reasoning on the order relation.
+Authors' synthesis of the two post interviews, in which both students drew on the number line, an external representation crucial in their lesson series, illustrating the impact of school-based experiences on reasoning on the order relation. The second student, Nicole, first said −8 was greater on the number line, then that −12 was greater, then returned to −8; the authors conclude that students can still be insecure about the order of integers after a lesson series.
 
 > "Our results support the finding that students have the ability to switch perspectives, to reason differently, and to be able to draw flexibly on different prior experiences and inferences when comparing negative integers"
 
@@ -55,7 +55,7 @@ Authors' synthesis of the two post interviews, in which both students drew on th
 
 Maike Schindler, Stephan Hußmann, Per Nilsson, Arthur Bakker. (2017). Sixth-grade students' reasoning on the order relation of integers as influenced by prior experience: an inferentialist analysis. Math Ed Res J 29:471–492. https://doi.org/10.1007/s13394-017-0202-x
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Tom's post-interview episode comparing −8 and −12: he gave the mathematically correct number-line answer and additionally noted that in the debts context −12 would be the greater debt, a distinction the authors call reasonable in certain situations.
 

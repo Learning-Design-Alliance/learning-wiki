@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.
-description: Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only...
+title: "Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test"
+description: "Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test"
 id: cognitive-versus-behavioural-coaching-differential-effects
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED478147"
     title: "Grant, Anthony M. (2001). Towards a Psychology of Coaching: The Impact of Coaching on Metacognition, Mental Health and Goal Attainment. Doctoral dissertation, Macquarie University. https://eric.ed.gov/?id=ED478147"
     author: Grant, Anthony M.
-    q: 2
-    i: "?"
+    q: 3
+    i: 3
     kind: causal
     rigour: "?"
   - id: grant-2001-2
     resource: "https://eric.ed.gov/?id=ED478147"
     title: "Grant, Anthony M. (2001). Towards a Psychology of Coaching: The Impact of Coaching on Metacognition, Mental Health and Goal Attainment. Doctoral dissertation, Macquarie University. https://eric.ed.gov/?id=ED478147"
     author: Grant, Anthony M.
-    q: 2
-    i: "?"
+    q: 3
+    i: 3
     kind: causal
     rigour: "?"
 ---
 
-# Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.
+# Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
@@ -37,8 +37,8 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The cognitive-only coaching program increased deep and achieving approaches to learning and academic self-concepts, reduced test anxiety and nonstudy-related anxiety and depression, while academic performance declined relative to the control group. [→ Grant 2001](#grant-2001)
-`q2 i?` The behavioural-only coaching program decreased test anxiety and increased academic performance, with no other effects found. [→ Grant 2001 (2)](#grant-2001-2)
+`q3 i3` The cognitive-only coaching program increased self-reported deep (d=1.34) and achieving (d=1.72) approaches to learning and academic self-concepts, and reduced test anxiety (d=1.02) and nonstudy-related anxiety and depression, while GPA declined relative to the control group (d=1.67). [→ Grant 2001](#grant-2001)
+`q3 i3` The behavioural-only coaching program decreased test anxiety (d=1.42) and raised GPA relative to controls (d=0.89, significant only on a one-tailed test), with no other effects found. [→ Grant 2001 (2)](#grant-2001-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Grant, Anthony M. (2001). Towards a Psychology of Coaching: The Impact of Coaching on Metacognition, Mental Health and Goal Attainment. Doctoral dissertation, Macquarie University. https://eric.ed.gov/?id=ED478147
 
-`q2 · i?` · `causal · r?`
+`q3 · i3` · `causal · r?`
 
-Study 1 of the three-study series assigned trainee accountants to a cognitive-based coaching program and measured GPA, study approaches, self-concept, test anxiety and affect. The dissertation reports these outcomes, including a relative decline in academic performance versus control; no effect sizes are printed in the supplied text.
+Study 1 of the three-study series randomly allocated 20 second-year accounting undergraduates to a cognitive-based coaching program or to no coaching (10 each) and measured GPA and self-reported study approaches, self-concept, test anxiety and affect. GPA fell from 2.00 to 1.88 in the coached group and rose from 1.87 to 1.97 in the control group (d=1.67); a semester later the groups' GPAs did not differ.
 
 > "Participation in the cognitive only program increased deep and achieving approaches to learning, academic self-concepts, reduced test anxiety and nonstudy-related anxiety and depression. Academic performance declined relative to the control group."
 
@@ -56,9 +56,9 @@ Study 1 of the three-study series assigned trainee accountants to a cognitive-ba
 
 Grant, Anthony M. (2001). Towards a Psychology of Coaching: The Impact of Coaching on Metacognition, Mental Health and Goal Attainment. Doctoral dissertation, Macquarie University. https://eric.ed.gov/?id=ED478147
 
-`q2 · i?` · `causal · r?`
+`q3 · i3` · `causal · r?`
 
-Study 2 evaluated a behavioural-based coaching program with trainee accountants. The dissertation reports decreased test anxiety and increased academic performance, and states no other effects were found; no effect sizes are printed in the supplied text.
+Study 2 randomly allocated 18 second-year accounting undergraduates to a behavioural-based coaching program or to no coaching (9 each). Test anxiety fell (d=1.42), and GPA rose from 1.93 to 2.12 against 1.89 to 1.87 in the control group (d=0.89, p=.09, treated as significant on a one-tailed test). No other effects were found, and a semester later the groups' GPAs did not differ.
 
 > "Participation in the behavioural only coaching program decreased test anxiety and increased academic performance. No other effects were found."
 

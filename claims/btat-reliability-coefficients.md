@@ -47,7 +47,6 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 
 
 ## Related Claims
-- [The Algebra Achievement Test showed acceptable internal consistency and inter-rater reliability in this study](aat-reliability-k21-interrater.md) — related
 - [The 60-item grammar post-test showed KR-21 reliability of 0.94 and a moderate criterion-related validity correlation of 0.41 with the Nelson grammar total](posttest-reliability-validity-kr21-nelson-correlation.md) — related
 - [The researcher-built two-stage Mixtures Achievement Test showed high reliability in the pilot and research groups](mixtures-achievement-test-reliability.md) — related
 - [The 16-item CT–PCK Survey shows internal consistency reliability around .71–.72 and person separation reliability of .69](ct-pck-reliability-internal-consistency.md) — related

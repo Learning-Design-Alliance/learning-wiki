@@ -46,4 +46,4 @@ Descriptive statistical characterisation of the 5460 collected observations (Met
 
 ## Related Claims
 - [The classifier finds picture and object (visual) prompts have almost identical full-response probability distributions, and two communications outperform one with or without physical prompts.](visual-prompt-distributions-and-dual-communication-classifier.md) — possibly the same claim (merge candidate)
-- [Sequences beginning with visual prompts produce higher full-response rates across subsequent time steps, while sequences beginning with physical prompts end at the lowest rates.](visual-prompts-sustained-response-physical-prompts-decline.md) — related
+- [In classroom observations of seven autistic pupils, sequences beginning with visual prompts were followed by higher full-response rates than those beginning with non-visual prompts, while sequences beginning with physical prompts ended at the lowest rates](visual-prompts-sustained-response-physical-prompts-decline.md) — related

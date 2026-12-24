@@ -66,7 +66,6 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 
 ## Related Claims
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — possibly the same claim (merge candidate)
-- [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](gender-method-interaction-effects-trigonometry.md) — related
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
 - [Descriptive post-test means numerically favoured the spider concept mapping group, though not significantly](spider-concept-map-descriptive-mean-advantage.md) — related
@@ -83,7 +82,7 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
 - [Form Two students taught History with concept maps scored higher overall than students taught conventionally at another school](concept-maps-raise-overall-history-achievement.md) — related
 - [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](concept-maps-raise-structured-question-history-scores.md) — related
-- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related

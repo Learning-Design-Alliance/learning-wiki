@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07474-3"
     title: "Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai. (2025). The dynamic case-based learning model: conducive to enhancing the practical learning effectiveness of dermatology for medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07474-3"
     author: Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07474-3"
     title: "Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai. (2025). The dynamic case-based learning model: conducive to enhancing the practical learning effectiveness of dermatology for medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07474-3"
     author: Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers reported that under LBL it was difficult for students to observe dynamic lesion changes (92.45%), encounter typical cases (90.57%), and see all curriculum-required disease types (86.79%), with passive learning (84.91%). [→ Li Yidan 2025](#li-yidan-2025)
-`q2 i?` Teachers reported PBL demands significant time and energy (75.47%), lacks systematic curriculum content (70%), and has scattered learning objectives with insufficient instructional direction (62%). [→ Li Yidan 2025 (2)](#li-yidan-2025-2)
+`q1 i?` Teachers reported that under LBL it was difficult for students to observe dynamic lesion changes (92.45%), encounter typical cases (90.57%), and see all curriculum-required disease types (86.79%), with passive learning (84.91%). [→ Li Yidan 2025](#li-yidan-2025)
+`q1 i?` Teachers reported PBL demands significant time and energy (75.47%), lacks systematic curriculum content (70%), and has scattered learning objectives with insufficient instructional direction (62%). [→ Li Yidan 2025 (2)](#li-yidan-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai. (2025). The dynamic case-based learning model: conducive to enhancing the practical learning effectiveness of dermatology for medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07474-3
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Teacher questionnaire item assessing problems with the traditional bedside/outpatient (LBL) model, answered by 53 dermatologists with teaching experience. Percentages are proportions endorsing each listed problem.
 
@@ -54,7 +54,7 @@ Teacher questionnaire item assessing problems with the traditional bedside/outpa
 
 Li Yidan, Lei Li, Jiang Ling, Mao Ping, Fu Chuhan, Chen Jing, Zeng Qinghai. (2025). The dynamic case-based learning model: conducive to enhancing the practical learning effectiveness of dermatology for medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07474-3
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Teacher questionnaire item on PBL problems; the article adds that 70% believed PBL "lacked content regarding systematic curriculum" and 62% agreed it lacked strong instructional direction.
 

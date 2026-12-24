@@ -46,4 +46,3 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](positive-student-response-asr-pronunciation-training.md) — related
-- [Students reported positive views of the mobile formative assessment model, citing motivation and exam preparation benefits](pele-student-questionnaire-positive-attitudes.md) — related

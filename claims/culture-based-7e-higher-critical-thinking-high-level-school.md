@@ -51,5 +51,5 @@ Mann-Whitney U-test on SMAN 1 Singaraja data (32 experimental, 31 control), whic
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Post-test critical thinking differences by early math skill level favor the RME group at every early math skill level](rme-critical-thinking-by-early-math-skills.md) — related

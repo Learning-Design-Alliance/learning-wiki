@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED678833"
     title: "Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel. (2025). Building Futures: Strengthening the Educator Workforce Through Teacher Apprenticeships. EdTrust. https://eric.ed.gov/?id=ED678833"
     author: Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Apprentices assigned mentor-teachers of color described them as a valuable source of representation and connection, and emphasized the importance of accessing more diverse mentors. [→ Nathan Kriha 2025](#nathan-kriha-2025)
+`q1 i?` Apprentices assigned mentor-teachers of color described them as a valuable source of representation and connection, and emphasized the importance of accessing more diverse mentors. [→ Nathan Kriha 2025](#nathan-kriha-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel. (2025). Building Futures: Strengthening the Educator Workforce Through Teacher Apprenticeships. EdTrust. https://eric.ed.gov/?id=ED678833
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Qualitative interview finding: "Several participants were assigned mentor-teachers of color, which they described as a valuable source of representation and connection in a field where educators of color remain rare," fostering belonging and relatable teaching journeys.
+Qualitative finding from interviews with 32 apprentices of color in Tennessee and Texas: "Several participants were assigned mentor-teachers of color, which they described as a valuable source of representation and connection in a field where educators of color remain rare," fostering belonging and relatable teaching journeys.
 
 > "Several participants were assigned mentor-teachers of color, which they described as a valuable source of representation and connection in a field where educators of color remain rare."
 
@@ -46,7 +46,7 @@ Qualitative interview finding: "Several participants were assigned mentor-teache
 
 
 ## Related Claims
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — a broader claim this one bears on
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — a broader claim this one bears on
 - [Few teachers receive regular mentoring, and early-career teachers of color report less access to mentoring and induction than White peers](limited-mentoring-access-early-career-teachers-of-color.md) — related
 - [New teachers who receive little mentoring are twice as likely to leave the classroom as well-mentored beginners](mentoring-halves-new-teacher-attrition.md) — a broader claim this one bears on
 - [Participants valued mentors who honestly shared the human costs and difficulties of computer science careers](bpdm-qualitative-relatable-mentors.md) — related

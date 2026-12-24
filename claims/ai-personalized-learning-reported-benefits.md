@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
-description: The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
+title: "The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs"
+description: "The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs"
 id: ai-personalized-learning-reported-benefits
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
+# The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The review reports that AI-driven personalization leads to significant improvements in student engagement and learning outcomes, citing Tang et al. (2020). [→ Martin Sposato 2025](#martin-sposato-2025)
+`q1 i?` The review reports that AI-driven personalization can lead to significant improvements in student engagement and learning outcomes, citing Tang et al. (2020). [→ Martin Sposato 2025](#martin-sposato-2025)
 `q1 i?` The review reports that intelligent tutoring systems incorporating natural language processing and cognitive modeling have shown particular success supporting diverse learning styles and needs, citing Essel et al. (2022). [→ Martin Sposato 2025 (2)](#martin-sposato-2025-2)
 
 ## Evidence

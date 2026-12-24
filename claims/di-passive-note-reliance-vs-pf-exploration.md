@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning
-description: DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning
+title: "Students taught by direct instruction and told to take notes searched those notes rather than exploring agent-based models, while productive-failure classes discussed ideas and explored the models"
+description: "Students taught by direct instruction and told to take notes searched those notes rather than exploring agent-based models, while productive-failure classes discussed ideas and explored the models"
 id: di-passive-note-reliance-vs-pf-exploration
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning
+# Students taught by direct instruction and told to take notes searched those notes rather than exploring agent-based models, while productive-failure classes discussed ideas and explored the models
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Qualitative classroom observations indicated DI students spent most of their time checking notes and rarely used the models to reason, whereas PF students discussed ideas and explored the models collaboratively. [→ Jacobson 2017](#jacobson-2017)
+`q1 i?` In researchers' classroom observations, students taught by direct instruction (DI), who had been told to take careful notes, spent most of their problem time looking back through those notes and made little use of the models, whereas productive-failure (PF) students discussed ideas and explored the models in pairs. [→ Jacobson 2017](#jacobson-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jacobson, Michael, Markauskaite, Lina, Portolese, Alisha, Kapur, Manu, Lai, Poll
 
 `q1 · i?` · `causal · r?`
 
-Daily qualitative observational notes by the research team in the four classes. DI students rarely asked questions during instruction and showed little dyad discussion, while PF students discussed ideas with partners, asked questions during Consolidation, and tried parameter settings like the teacher's.
+Daily qualitative observational notes by the research team in the four classes, which were not randomly assigned. DI students were told at the start of each class to take careful notes; they rarely asked questions during instruction and showed little dyad discussion, while PF students discussed ideas with partners, asked questions during Consolidation, and tried parameter settings like the teacher's.
 
 > "Rather than using the computer models to reason about the problems, the DI students seemed to assume the answers to the problems were in the notes, and so they spent much of their time looking at the notes instead of running computer experiments and trying to reason with the computer models."
 

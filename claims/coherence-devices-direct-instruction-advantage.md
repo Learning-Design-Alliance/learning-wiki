@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task, and beat control in the individual task, while Modeling did not differ from control there
-description: Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task, and beat control in the individual task, while Modeling did not differ from control there
+title: "Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task; in the individual task only Direct Instruction beat control, and the two did not differ significantly"
+description: "Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task; in the individual task only Direct Instruction beat control, and the two did not differ significantly"
 id: coherence-devices-direct-instruction-advantage
 status: review
 generated:
@@ -23,12 +23,12 @@ sources:
     title: "Paula López, Mark Torrance, Gert Rijlaarsdam and Raquel Fidalgo (2017). Effects of Direct Instruction and Strategy Modeling on Upper-Primary Students' Writing Development. Front. Psychol. 8:1054. https://doi.org/10.3389/fpsyg.2017.01054"
     author: Paula López, Mark Torrance, Gert Rijlaarsdam and Raquel Fidalgo
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task, and beat control in the individual task, while Modeling did not differ from control there
+# Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task; in the individual task only Direct Instruction beat control, and the two did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` On the collaborative task, gains in complex coherence devices were significantly greater in the Direct Instruction than the Modeling condition; no effect size is printed for this contrast. [→ Paula López 2017](#paula-lopez-2017)
-`q3 i3` On the individual task, Direct Instruction increased coherence devices relative to control (d = 1.69) while Modeling showed no significant effect relative to control. [→ Paula López 2017 (2)](#paula-lopez-2017-2)
+`q3 i?` On the individual task, Direct Instruction increased coherence devices relative to control while Modeling showed no significant effect relative to control; the two instructed conditions did not differ significantly. [→ Paula López 2017 (2)](#paula-lopez-2017-2)
 
 ## Evidence
 
@@ -54,9 +54,9 @@ Planned contrast from the collaborative-task mixed-effect models. The article re
 
 Paula López, Mark Torrance, Gert Rijlaarsdam and Raquel Fidalgo (2017). Effects of Direct Instruction and Strategy Modeling on Upper-Primary Students' Writing Development. Front. Psychol. 8:1054. https://doi.org/10.3389/fpsyg.2017.01054
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Individual-task contrast from the same models. The article reports the increase "compared with the control group" and prints "d= 1.69"; it adds that there was also a substantial increase in these devices in the Control condition and that Modeling showed no significant effect relative to control on this measure.
+Individual-task contrast from the same models. The article reports the increase "compared with the control group" and prints "d= 1.69", which is the size of the change from pretest to posttest within the Direct Instruction condition, not of the difference from control; it adds that there was also a substantial increase in these devices in the Control condition and that Modeling showed no significant effect relative to control on this measure, with no significant difference between Modeling and Direct Instruction.
 
 > "Students in the Direct Instruction condition showed an increase in the use of sophisticated coherence devices compared with the control group [Direct Instruction, t(120) = 3.2, p= 0.002, d= 1.69]."
 

@@ -51,4 +51,4 @@ ANCOVA on post-EBQ scores covarying pre-EBQ showed a significant group effect [F
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related
 - [Jigsaw II students achieved significantly higher academic achievement than animation students in the Light unit](jigsaw-ii-higher-achievement-than-animations-light-unit.md) — related
 - [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations](jigsaw-ii-highest-knowledge-retention.md) — related
-- [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related
+- [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](caj2-achievement-gains-over-ici.md) — related

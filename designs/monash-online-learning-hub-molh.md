@@ -41,7 +41,6 @@ The Monash Online Learning Hub (MOLH) is a university-wide online orientation re
 
 ### Claims
 
-- [Formative evaluation by staff and students rated the MOLH positively on usability, content, and engagement.](../claims/molh-formative-evaluation-positive-ratings.md) [+W]
 - [A baseline survey of online course stakeholders found widespread duplication of orientation resources across courses, reflecting siloed development.](../claims/molh-baseline-survey-duplicated-orientation-resources.md) [+W]
 
 ## Related Designs

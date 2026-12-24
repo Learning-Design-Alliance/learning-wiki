@@ -45,8 +45,8 @@ Randomized controlled trial of 90 fifth-year Italian medical students (30 per gr
 
 
 ## Related Claims
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Adding task interruptions to ALS simulation to increase realism did not improve technical or non-technical performance, including at 3-month retention](task-interruptions-no-performance-benefit.md) — related
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related
 - [Simulation-based education is reported to improve medical students' skills and shorten the learning curve](simulation-improves-biomedical-skills-learning-curve.md) — a broader claim this one bears on

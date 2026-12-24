@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom
-description: Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom
+title: "International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort"
+description: "International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort"
 id: flipped-models-higher-question-accuracy
 aliases: [flipped-classrooms-higher-question-accuracy]
 status: review
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom
+# International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -31,7 +31,7 @@ sources:
 
 `q2 i?` Question accuracy was significantly higher in both the AI-enhanced flipped classroom (p < 0.01) and the flipped classroom (p < 0.05) than in the traditional classroom. [→ Liu YJ 2026](#liu-yj-2026)
 
-`q2 i?` Question accuracy was significantly higher in the AI-enhanced flipped classroom group (p < 0.01) and the flipped classroom group (p < 0.05) than in the traditional classroom group. [→ Liu Ya Jie 2026](#liu-yj-2026)
+`q2 i?` The three models were taught to successive yearly cohorts (2023, 2024 and 2025; 21, 16 and 31 students), not to randomly assigned groups, so differences between cohorts may contribute to the gap. [→ Liu Ya Jie 2026](#liu-yj-2026)
 
 ## Evidence
 

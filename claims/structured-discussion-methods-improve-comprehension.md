@@ -176,7 +176,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [Discussion participation shifted from teacher-driven exchanges with few contributors to broader student participation and student-to-student argumentation](discussion-participation-shift-over-module.md) — a narrower finding that bears on this claim
 - [Effects of discovery-related approaches are differential, not uniform across students or learning goals](discovery-effects-differential-across-students-and-goals.md) — related
 - [Students in the intervention group asked more authentic questions and used more student-directed turn allocation and reasoning in literary discussions](qt-students-higher-quality-contributions.md) — related
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](qt-increases-explanations-cumulative-exploratory-talk.md) — related
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](qt-increases-explanations-cumulative-exploratory-talk.md) — related
 - [Task-level and process-level prompts in support software mediate and alter students' group argumentation discourse practice and potentially their individual argumentation style](task-process-prompts-alter-argumentation-style.md) — related
 - [The AI-IVE-PBL model's learning-outcome advantages are attributed to fostering sustained idea-developing discourse (SIDD)](sidd-mechanism-for-ai-ive-pbl-outcomes.md) — related
 - [Critical thinking skills can be significantly developed in early primary (grades 1-4), a level where evidence was scarce](critical-thinking-developable-early-primary.md) — related

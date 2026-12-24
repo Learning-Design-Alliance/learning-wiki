@@ -62,6 +62,7 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 > "However, for interventions lasting more than 1 and up to 7 days, the effect was weaker and not statistically significant (g = 0.256, p = 0.070)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints the 1-7 day interval as 0.02 to 0.53 with p = 0.070; the lower limit probably lost its minus sign. The claim does not use it.
 
 ## Related Claims
 

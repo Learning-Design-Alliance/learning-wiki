@@ -23,7 +23,7 @@ sources:
     title: "Özgür Anil, Veli Batdi. (2015). A Comparative Meta-Analysis of 5E and Traditional Approaches in Turkey. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v3i6.1038"
     author: Özgür Anil, Veli Batdi
     q: 3
-    i: "?"
+    i: 3
     kind: quant-synthesis
     rigour: 2
 ---
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i3` Meta-analysis of 13 studies found a random effects effect size of ES=1.132 for academic achievement in favour of the 5E model over traditional methods. [→ Özgür Anil 2015](#ozgur-anil-2015)
-`q3 i?` Under the fixed effects model the mean achievement effect size was 0.956 with a significant Z-test result. [→ Özgür Anil 2015 (2)](#ozgur-anil-2015-2)
+`q3 i3` Under the fixed effects model the mean achievement effect size was 0.956 with a significant Z-test result. [→ Özgür Anil 2015 (2)](#ozgur-anil-2015-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Meta-analysis (analysis of analyses) of 13 Turkish pretest-posttest control-group studies on the 5E model, pooled under the random effects model. The article reports "the effect size value was ES=1.132" with a 95% CI of 0.665 to 1.599, classified as large by Cohen (1992).
+Meta-analysis (analysis of analyses) of 13 Turkish pretest-posttest control-group studies on the 5E model, pooled under the random effects model. The article reports "the effect size value was ES=1.132" with a 95% CI of 0.665 to 1.599, classified as large by Cohen (1992). The authors call it significant, although the article prints p = 0.449 beside Z = 4.748, two figures that do not agree.
 
 > "Based on this distribution, when the 13 studies on the 5E instructional model were compared according to the random effects model, it was found that standard error was 0.238 and the upper limit of the 95% confidence interval was 1.599, while the lower limit was 0.665, and the effect size value was ES=1.132."
 
@@ -54,14 +54,14 @@ Meta-analysis (analysis of analyses) of 13 Turkish pretest-posttest control-grou
 
 Özgür Anil, Veli Batdi. (2015). A Comparative Meta-Analysis of 5E and Traditional Approaches in Turkey. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v3i6.1038
 
-`q3 · i?` · `quant-synthesis · r2`
+`q3 · i3` · `quant-synthesis · r2`
 
 Fixed effects model analysis of the same 13 achievement studies. The article reports a mean effect size of 0.956 (SE 0.084, 95% CI 0.791-1.121) and states the Z-test "yielded z=11.350, indicating that the analysis was of statistical significance".
 
 > "In the analysis of these studies according to the fixed effects model, standard error was calculated as 0.084; the upper limit of the confidence interval of 95% was found to be 1.121, the lower limit 0.791. Mean effect size was calculated as 0.956."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p values printed for the random effects results do not match their Z values (Z = 4.748 with p = 0.449; Z = 3.255 with p = 0.311); the authors call the first significant and the second not. The confidence intervals exclude zero.
 
 ## Related Claims
 - [The 5E model shows a large pooled effect on retention scores versus traditional methods, though the article's own Z-test is reported as non-significant](5e-model-large-effect-retention.md) — related

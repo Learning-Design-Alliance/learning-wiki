@@ -75,5 +75,5 @@ Two-way ANOVA (condition between subjects, proposition type within subjects) in 
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — related
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](se-coach-interventions-stimulate-self-explanation.md) — related
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](se-coach-interventions-stimulate-self-explanation.md) — related
 - [Surgeons at a small workshop reported that problem-based presentation formats such as Cry for help and My worst experience promoted interaction, prior-knowledge recall and creative problem solving](problem-based-presentation-axes-promote-interaction.md) — related

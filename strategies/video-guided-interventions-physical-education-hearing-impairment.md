@@ -39,9 +39,9 @@ The authors recommend that schools deliver video-guided educational technology i
 ## Claims
 
 - [A video-guided educational technology intervention improved academic self-concept of adolescents with hearing impairment more than care-as-usual at posttreatment](../claims/video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) [+W]
-- [Video-guided educational intervention significantly improves school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](../claims/video-guided-intervention-improves-school-engagement-hearing-impaired.md) [+W]
+- [Video-guided educational intervention raises self-reported school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](../claims/video-guided-intervention-improves-school-engagement-hearing-impaired.md) [+W]
 - [Treatment group academic self-concept rose markedly from baseline to posttreatment while control scores stayed nearly flat](../claims/treatment-descriptive-gain-baseline-posttreatment.md) [+W]
-- [Academic self-concept gains from the video-guided intervention were sustained at three-month follow-up](../claims/video-guided-intervention-gains-sustained-follow-up.md) [+W]
+- [Students with hearing impairment who had a captioned-video program still rated their academic self-concept higher than a care-as-usual group at a follow-up held after four further sessions](../claims/video-guided-intervention-gains-sustained-follow-up.md) [+W]
 
 ## Related Strategies
 

@@ -46,6 +46,6 @@ ANCOVA on post-test scores with pre-test as covariate for both groups (Table 2).
 
 ## Related Claims
 - [ANCOVA controlling for pre-test confirms a significant effect of metacognitive strategy treatment on post-test comprehension](ancova-metacognitive-strategy-effect.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Knowledge advantage of e-learning at 4 weeks is not significant after multiple-testing adjustment, and no difference remains at 12 weeks](elearning-knowledge-advantage-not-retained.md) — related
 - [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — a narrower finding that bears on this claim

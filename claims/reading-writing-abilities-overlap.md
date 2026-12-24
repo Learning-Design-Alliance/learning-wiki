@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v10n7p150"
     title: "Junhong Ren. (2017). College English Writing Instruction for Non-English Majors in Mainland China: The “Output-Driven, Input-Enabled” Hypothesis Perspective. English Language Teaching, 10(7). https://doi.org/10.5539/elt.v10n7p150"
     author: Junhong Ren
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Reading and writing abilities share various constructs, with an estimated 25% to 50% overlap between the two abilities. [→ Junhong Ren 2017](#junhong-ren-2017)
+`q1 i?` Reading and writing abilities share various constructs, with an estimated 25% to 50% overlap between the two abilities. [→ Junhong Ren 2017](#junhong-ren-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Junhong Ren. (2017). College English Writing Instruction for Non-English Majors in Mainland China: The “Output-Driven, Input-Enabled” Hypothesis Perspective. English Language Teaching, 10(7). https://doi.org/10.5539/elt.v10n7p150
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
-The article cites Tierney and Shanahan (1991) as background support, reporting that their study suggests a 25% to 50% overlap between reading and writing abilities; the review attributes this to the cited study and reports no further detail of its design.
+The article cites Tierney and Shanahan (1991) as background support, reporting that their study suggests a 25% to 50% overlap between reading and writing abilities; it gives no detail of that study's design and offers no data of its own.
 
 > "Tierney and Shanahan’s study (1991) suggests that there is 25% to 50% overlap between reading and writing abilities. Teaching reading based on writing has theoretical basis."
 

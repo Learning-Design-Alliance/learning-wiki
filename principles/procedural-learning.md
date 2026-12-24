@@ -200,7 +200,7 @@ Accuracy with help, unaided accuracy, speed, delayed retention, choice among pro
 - [Conceptual and procedural elaborated feedback do not differ significantly in effectiveness](../claims/conceptual-vs-procedural-feedback-no-difference.md) [~W]
 - [Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each](../claims/both-spelling-methods-large-improvement-baseline.md) [~W]
 - [Practice substantially improves numerical accuracy in rule sums, and in School B this carried over to better numerical accuracy within problem work](../claims/winch-1910-numerical-accuracy-gains-within-domain.md) [+W]
-- [No retrograde interference: forgetting after months is comparable for early- and late-trained tasks (Experiment 1B)](../claims/no-retrograde-interference-retention-exp1b.md) [~W]
+- [Forgetting after 3 to 9 months did not differ significantly between perceptual tasks trained early and tasks trained late in a sequence of seven (17 learners)](../claims/no-retrograde-interference-retention-exp1b.md) [~W]
 - [Demonstration-based CPR training tended to produce more accurate performance than lecture-based approaches](../claims/demonstration-beats-lecture-cpr-training.md) [+W]
 - [Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone](../claims/video-plus-verbal-feedback-enhances-retention.md) [~W]
 - [Learning curves: residents require roughly 45–90 attempts to achieve competency in neuraxial procedures](../claims/learning-curve-attempts-neuraxial-competency.md) [~W]
@@ -212,7 +212,7 @@ Accuracy with help, unaided accuracy, speed, delayed retention, choice among pro
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](../claims/random-vs-blocked-practice-no-significant-difference.md) [-W]
 - [Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began](../claims/hands-on-supervision-gains-maintained-follow-up.md) [+W]
 - [Medical technical assistant trainees ordered the steps of a radiology procedure more accurately after a computer simulation than before it, in one study without a control group](../claims/simulation-radiology-training-improves-procedural-sequencing.md) [~W]
-- [Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components](../claims/suture-components-group-discrimination.md) [~W]
+- [Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components](../claims/suture-components-group-discrimination.md) [~W]
 - [The case-specific model group outperformed the generic-anatomy group on the first 3D-printed training procedure, but scores were similar on the second procedure](../claims/first-training-procedure-advantage-case-specific-models.md) [~W]
 
 ## Related Principles

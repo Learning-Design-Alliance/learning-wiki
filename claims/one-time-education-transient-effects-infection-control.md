@@ -47,7 +47,7 @@ Narrative background statement attributing to prior studies [13, 14] the finding
 ## Related Claims
 - [Mobile learning shows better one-month knowledge retention than face-to-face training for NICU nurses' positioning performance](mlearning-better-one-month-retention.md) — related
 - [Neither training modality produced measurable improvement beyond the initial workshop; both groups showed a small comparable decline in modified OSAUS performance](no-improvement-beyond-workshop-both-modalities.md) — related
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — possibly the same claim (merge candidate)
 - [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — reports the opposite
 - [ICU nurses' MDRO infection control performance scores rose from pre-test to post-test and remained elevated at 3 months after repeated education, in a one-group pre-post study](repeated-education-improved-mdro-performance-icu-nurses.md) — a narrower finding that bears on this claim

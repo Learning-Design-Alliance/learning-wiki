@@ -46,6 +46,6 @@ Quasi-experiment with two intact classes of 51 students each, one class per cond
 
 ## Related Claims
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](go-prior-research-mixed-positive.md) — a broader claim this one bears on
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally](go-strategy-incremental-vocabulary-growth.md) — related
-- [Graphic novel instruction significantly improved EFL students' vocabulary learning compared to plain text instruction](graphic-novels-improve-vocabulary-learning.md) — related
+- [An EFL class that read Macbeth as a graphic novel scored higher on a vocabulary question than a class that read the plain text](graphic-novels-improve-vocabulary-learning.md) — related

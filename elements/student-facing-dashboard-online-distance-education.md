@@ -46,7 +46,7 @@ A student-facing learning analytics dashboard designed with and for online and d
 - [Comparative dashboard features found less support among online students than recommendations and contact features](../claims/comparative-features-less-support-online-students.md) [~W]
 - [Students raised concerns that performance forecasts cannot capture personal circumstances affecting study](../claims/forecast-concerns-personal-circumstances.md) [~W]
 - [Preferences for visualizing predictions with metaphors were a matter of personal choice, with students wanting to choose their own metaphor](../claims/metaphor-preference-personal-choice.md) [~W]
-- [Online students' learning needs centre on course support and communication with tutors and other students](../claims/online-students-learning-needs-support-communication.md) [+W]
+- [Twenty online undergraduates named course support and communication with tutors and other students as their main learning needs when starting a new course](../claims/online-students-learning-needs-support-communication.md) [+W]
 
 ## Related Elements
 

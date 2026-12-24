@@ -47,5 +47,4 @@ Analysis of point-scale score distributions for pupils in the fourth (43), sixth
 
 ## Related Claims
 - [Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and pupils advanced in grade have higher brightness coefficients than pupils behind grade](point-scale-school-mark-and-schooling-correlations.md) — related
-- [Modified point and year scales with norms were developed for measuring the intelligence of the blind](binet-scales-adapted-for-blind-norms.md) — related
 - [Median work rises almost uniformly from fourth to eighth grade, but about a quarter of pupils overlap between fourth and eighth grades](grade-differences-with-overlapping-arithmetic.md) — related

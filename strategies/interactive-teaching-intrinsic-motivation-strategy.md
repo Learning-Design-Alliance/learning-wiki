@@ -42,7 +42,7 @@ The article recommends "fostering a positive learning environment that requires 
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](../claims/effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) [+W]
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](../claims/students-want-curricular-relevance-and-life-skills.md) [+W]
-- [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+W]
+- [Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+W]
 - [Parental or teacher supervision (mean 4.22) and peer support (mean 4.30) are among the stronger self-reported motivators of Kazo District students, while external rewards (mean 3.85) are weaker](../claims/kazo-supervision-and-peer-support-motivate.md) [+W]
 
 ## Related Strategies

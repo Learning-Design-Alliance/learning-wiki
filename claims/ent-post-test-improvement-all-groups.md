@@ -50,7 +50,7 @@ Prospective interventional study of 60 interns with paired pre/post questionnair
 - [Confidence in managing ENT scenarios is higher among participants who received simulation training](simulation-raises-ent-confidence.md) — related
 - [Self-assessed confidence in managing urgent laryngectomy care improved post-training but the composite gain did not reach statistical significance](confidence-gains-not-significant-post-simulation.md) — related
 - [Self-assessed knowledge of urgent laryngectomy care increased significantly post-training across all individual items and in composite knowledge score](simulation-training-knowledge-gains-significant.md) — related
-- [Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario](simulation-trained-outperform-on-scenario-assessment.md) — related
+- [Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups](simulation-trained-outperform-on-scenario-assessment.md) — related
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](vr-hfs-desaturation-confidence-gain.md) — related
 - [Learner confidence consistently improved following e‐learning interventions in ENT education](elearning-ent-confidence-consistently-improved.md) — related
 - [Simulation assessment improvements in nasal packing and tracheostomy care were confined to the hands-on-trained groups](simulation-gain-limited-to-trained-scenario.md) — related

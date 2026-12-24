@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: lopata-2020
-    resource: "https://link.springer.com/journal/10802"
-    title: "Lopata, C., Donnelly, J. P., Thomeer, M. L., Rodgers, J. D., Lodi-Smith, J., Booth, A. J., & Volker, M. A. (2020). Moderators of School Intervention Outcomes for Children with Autism Spectrum Disorder. Journal of Abnormal Child Psychology, 48, 1105-1114. https://link.springer.com/journal/10802"
+    resource: "https://eric.ed.gov/?id=ED607153"
+    title: "Lopata, C., Donnelly, J. P., Thomeer, M. L., Rodgers, J. D., Lodi-Smith, J., Booth, A. J., & Volker, M. A. (2020). Moderators of School Intervention Outcomes for Children with Autism Spectrum Disorder. Journal of Abnormal Child Psychology, 48, 1105-1114. https://eric.ed.gov/?id=ED607153"
     author: "Lopata, C., Donnelly, J. P., Thomeer, M. L., Rodgers, J. D., Lodi-Smith, J., Booth, A. J., & Volker, M. A."
     q: 3
     i: "?"

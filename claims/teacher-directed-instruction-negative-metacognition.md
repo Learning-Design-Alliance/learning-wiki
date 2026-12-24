@@ -49,4 +49,4 @@ Problems in the article itself, found on checking this page against it: Table 4c
 - [More frequent cognitive strategy instruction is negatively related to the effectiveness of children's restudy selections](cognitive-strategy-instruction-negative-restudy-effectiveness.md) — related
 - [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
 - [Child-centered instruction positively predicts children's self-monitoring accuracy and, for second graders, restudy effectiveness](child-centered-instruction-predicts-metacognition.md) — related
-- [Effective restudy selection is the metacognitive skill that most distinguishes children's profiles](effective-restudy-distinguishes-metacognition-profiles.md) — related
+- [How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles](effective-restudy-distinguishes-metacognition-profiles.md) — related

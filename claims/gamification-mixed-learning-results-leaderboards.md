@@ -47,7 +47,7 @@ The chapter reports, citing Seaborn & Fels (2015) and Toda, Valle, & Isotani (20
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — reports the opposite
 - [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](wager-questions-engagement.md) — related
-- [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
+- [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](cooperative-team-competition-group-work-enjoyment.md) — related
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — reports the opposite
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
@@ -59,7 +59,7 @@ The chapter reports, citing Seaborn & Fels (2015) and Toda, Valle, & Isotani (20
 - [Static points-badges-leaderboards mechanics can demotivate lower-achieving learners even while engaging high performers](pbl-mixed-inclusivity-effects.md) — related
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — a narrower finding that bears on this claim
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — a narrower finding that bears on this claim
-- [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — related
+- [In a review of 24 gamification studies, education was the most common context, and its studies reported mostly positive outcomes such as motivation, engagement and enjoyment, alongside problems such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — related
 - [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — related

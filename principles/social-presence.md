@@ -163,8 +163,8 @@ Perceived presence, participation, satisfaction, persistence and individual lear
 - [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](../claims/visible-instructor-social-presence-study1.md) [+W]
 - [Students randomly given a lecture video with a visible instructor rated their well-being higher in one of three field experiments (d = 1.01), with no difference in learning](../claims/visible-instructor-wellbeing-study3.md) [+W]
 - [Correlationally, more opportunities for social interaction during class were associated with more engagement and, in 2021 only, with more self-directed study time](../claims/interaction-correlations-engagement-self-study.md) [+W]
-- [Emotional experiences in online distance teaching were dominated by negatives — frustration, sadness, and detachment driven by lack of student feedback and visual contact.](../claims/online-teaching-emotional-negatives-dominate.md) [~W]
-- [Students reported high engagement perceptions, including feeling connected with the university through Facebook conversations with classmates](../claims/facebook-course-engagement-perceptions.md) [+W]
+- [In interviews with 20 Israeli teachers, most emotional statements about online distance teaching were negative, expressing frustration, sadness, and detachment from students](../claims/online-teaching-emotional-negatives-dominate.md) [~W]
+- [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](../claims/facebook-course-engagement-perceptions.md) [+W]
 - [In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference](../claims/interacting-with-instructor-positive-effect-engagement-edutorcs.md) [+M]
 
 ## Related Principles

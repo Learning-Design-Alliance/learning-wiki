@@ -48,4 +48,4 @@ The review attributes this to Liu (2025), an EFL study listed with 100 students 
 - [Removing explicit mastery information from learner profiles mainly degrades Adaptivity](mastery-information-needed-for-adaptivity.md) — related
 - [Retrieval augmentation raises path Validity but not the joint Final Pass rate](rag-raises-validity-not-final-pass.md) — related
 - [Adaptivity to individual learners is the primary bottleneck for LLMs in KC path planning](adaptivity-bottleneck-llm-path-planning.md) — related
-- [The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs](ai-personalized-learning-reported-benefits.md) — related
+- [The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs](ai-personalized-learning-reported-benefits.md) — related

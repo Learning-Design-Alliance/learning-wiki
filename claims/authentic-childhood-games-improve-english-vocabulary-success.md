@@ -45,7 +45,7 @@ Independent samples t-test on post-test scores of 43 kindergarten students (22 e
 
 
 ## Related Claims
-- [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
 - [Project-based ESP instruction improves tertiary ESP students' acquisition of specialization-related English vocabulary compared with conventional instruction](pbl-esp-vocabulary-gains-qassim.md) — related

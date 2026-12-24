@@ -70,7 +70,7 @@ The review reports Scala et al.'s (2025) randomised experiment comparing human-o
 ## Related Claims
 - [Dependent versus autonomous cognitive offloading to GenAI shows opposite motivational and cognitive outcome patterns](dependent-autonomous-offloading-genai.md) — a narrower finding that bears on this claim
 - [AI tool use is negatively correlated with critical thinking, mediated by cognitive offloading and strongest in younger users (review attribution to Gerlich)](ai-reliance-correlated-lower-critical-thinking-offloading.md) — a narrower finding that bears on this claim
-- [GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use](genai-use-quality-over-frequency.md) — a broader claim this one bears on
+- [In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use](genai-use-quality-over-frequency.md) — a broader claim this one bears on
 - [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](msr-mediation-ai-interaction-outcomes.md) — related
 - [Need for cognition correlates positively with critical genAI use and negatively with perceived usefulness of genAI](nfc-correlates-critical-use-and-skeptical-usefulness.md) — related
 - [The Struggling profile exhibited a fragmented AI-support pattern, with strong ENA connections between foundational scaffolding and irrelevant/off-task responses alongside cognitive offloading and collaborative impasse](struggling-profile-fragmented-ai-support-pattern.md) — related

@@ -38,7 +38,7 @@ Based on its findings, the article recommends broad application: "Cooperative le
 
 ## Claims
 
-- [Co-operative learning produces significantly higher English grammar achievement than conventional methods in secondary students](../claims/cooperative-learning-beats-conventional-english-grammar-secondary.md) [+W]
+- [A secondary class scored higher on an English grammar test after co-operative learning than after the conventional teaching that came before it, in a study without random assignment](../claims/cooperative-learning-beats-conventional-english-grammar-secondary.md) [+W]
 
 ## Related Strategies
 

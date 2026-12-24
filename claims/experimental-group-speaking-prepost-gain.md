@@ -48,7 +48,7 @@ Paired samples t-test on the experimental group's (n = 17) PET speaking pretest 
 - [The control group showed no statistically significant change in speaking scores from pretest to posttest](control-group-no-significant-speaking-change.md) — related
 - [EFL learners who received metadiscourse instruction scored significantly higher on a speaking posttest than learners who received no such instruction](metadiscourse-instruction-higher-speaking-posttest.md) — related
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — related
-- [Demonstration technique significantly improves the vocabulary and grammar element of speaking in EFL learners](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
+- [EFL students taught speaking with a demonstration technique scored higher on vocabulary and grammar after the teaching than before it](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
 - [Experimental-group students taught through short stories made statistically significant gains in both speaking and writing achievement from pretest to posttest](short-stories-improve-speaking-writing-within-group.md) — related
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — related
 - [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related

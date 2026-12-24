@@ -46,4 +46,4 @@ Workshop discussions with small groups of first-, second- and third-year nursing
 
 ## Related Claims
 - [Control-group students reported uncertainty about defining or prioritizing their learning during electives](famuplus-control-group-uncertainty.md) — related
-- [Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC](instructional-cues-embed-tactics-units.md) — related
+- [MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design](instructional-cues-embed-tactics-units.md) — related

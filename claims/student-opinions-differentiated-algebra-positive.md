@@ -46,5 +46,5 @@ Content analysis of semi-structured interviews with twelve volunteer experiment-
 
 ## Related Claims
 - [Students reported noise and time-management problems during differentiated algebra teaching](student-reported-noise-time-problems-differentiation.md) — reports the opposite
-- [Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
+- [Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
 - [The posttest advantage of differentiated algebra teaching persists four weeks later](tiered-differentiated-teaching-algebra-persistency-advantage.md) — related

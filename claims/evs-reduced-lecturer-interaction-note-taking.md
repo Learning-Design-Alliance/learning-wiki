@@ -47,4 +47,4 @@ Structured observation of tutorial dynamics by one author with a second independ
 
 
 ## Related Claims
-- [EVS use increased higher-order lecturer-student interactions for one lecturer and reduced them for the other, and interaction occurred only while EVS questions were posed](evs-interaction-only-when-questions-posed.md) — related
+- [In one pair of lectures per lecturer, an electronic voting system went with more higher-order interactions for one lecturer and fewer for the other, and in the voting-system lectures students took part very little except when voting questions were posed](evs-interaction-only-when-questions-posed.md) — related

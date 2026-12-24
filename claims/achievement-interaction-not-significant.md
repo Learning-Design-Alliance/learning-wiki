@@ -46,4 +46,4 @@ Repeated-measures ANOVA interaction term for achievement (Table 3: F = 0.159, si
 
 ## Related Claims
 - [The effect of drama-based teaching on concept understanding did not interact with students' achievement level, benefiting high, average, and low achievers alike](drama-concept-gains-no-achievement-interaction.md) — related
-- [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](self-regulation-group-test-interaction-significant.md) — related

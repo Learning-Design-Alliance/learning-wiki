@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12966-026-01936-7"
     title: "Deng Qianting; Wu Chongyun; Yang Luodan. (2026). Effect of classroom physical activity breaks on learning behaviors and academic achievements in university students: a systematic review. Int J Behav Nutr Phys Act. https://doi.org/10.1186/s12966-026-01936-7"
     author: Deng Qianting; Wu Chongyun; Yang Luodan
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12966-026-01936-7"
     title: "Deng Qianting; Wu Chongyun; Yang Luodan. (2026). Effect of classroom physical activity breaks on learning behaviors and academic achievements in university students: a systematic review. Int J Behav Nutr Phys Act. https://doi.org/10.1186/s12966-026-01936-7"
     author: Deng Qianting; Wu Chongyun; Yang Luodan
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of four studies of selective attention, two found improvements, one no effect, and one a negative outcome, yielding unclear evidence strength (50%). [→ Deng Qianting; Wu Chongyun; Yang Luodan 2026](#deng-qianting-wu-chongyun-yang-luodan-2026)
-`q2 i?` Moderate-intensity concurrent cycling lowered visual attention relative to low-intensity and sedentary conditions, attributed to attentional demands of motor control. [→ Deng Qianting; Wu Chongyun; Yang Luodan 2026 (2)](#deng-qianting-wu-chongyun-yang-luodan-2026-2)
+`q3 i?` Of four studies of selective attention, two found improvements, one no effect, and one a negative outcome, yielding unclear evidence strength (50%). [→ Deng Qianting; Wu Chongyun; Yang Luodan 2026](#deng-qianting-wu-chongyun-yang-luodan-2026)
+`q3 i?` In one of the reviewed studies (24 students), those cycling at moderate intensity while watching a documentary showed lower visual attention than those cycling at low intensity or sitting; the review suggests the attentional demands of motor control as a possible reason. [→ Deng Qianting; Wu Chongyun; Yang Luodan 2026 (2)](#deng-qianting-wu-chongyun-yang-luodan-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Deng Qianting; Wu Chongyun; Yang Luodan. (2026). Effect of classroom physical activity breaks on learning behaviors and academic achievements in university students: a systematic review. Int J Behav Nutr Phys Act. https://doi.org/10.1186/s12966-026-01936-7
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review synthesis of four selective-attention studies with mixed directions of effect ('unclear evidence strength (50%)'); the review codes this outcome as inconclusive.
 
@@ -54,7 +54,7 @@ Review synthesis of four selective-attention studies with mixed directions of ef
 
 Deng Qianting; Wu Chongyun; Yang Luodan. (2026). Effect of classroom physical activity breaks on learning behaviors and academic achievements in university students: a systematic review. Int J Behav Nutr Phys Act. https://doi.org/10.1186/s12966-026-01936-7
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review attributes this negative result to the Dupont et al. study of cycling desks used concurrently with an academic task, interpreting it as reduced cognitive resources for academic tasks.
 

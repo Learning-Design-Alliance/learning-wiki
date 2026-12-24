@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups"
-description: "Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups"
+title: "Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback"
+description: "Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback"
 id: drafts-improved-significantly-raters-scores
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Gulley, B. (2012). Feedback on developmental writing students' first drafts. Journal of Developmental Education, 36(1). https://eric.ed.gov/?id=EJ1035676"
     author: Gulley, B.
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups
+# Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The within-subjects comparison of pre- and post-raters' scores was statistically significant with a large effect size of .903. [→ Gulley 2012](#gulley-2012)
+`q3 i?` Raters scored revised drafts significantly higher than first drafts (F = 10.922, p < .002), and the change did not differ significantly by feedback type (F = .983, p < .380). [→ Gulley 2012](#gulley-2012)
 
 ## Evidence
 
@@ -35,17 +35,17 @@ sources:
 
 Gulley, B. (2012). Feedback on developmental writing students' first drafts. Journal of Developmental Education, 36(1). https://eric.ed.gov/?id=EJ1035676
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Mixed design ANCOVA of two raters' averaged scores on pre- and postfeedback drafts of 70 students; raters achieved "92% inter-rater reliability" and agreed within one point on each item.
+Mixed design ANCOVA of two raters' averaged scores on pre- and postfeedback drafts of 70 students; raters achieved "92% inter-rater reliability" and agreed within one point on each item. Students were randomly assigned to oral, written or combined feedback. No group went without feedback, so the gain cannot be credited to feedback itself. The article calls .903 an effect size, but that value does not fit the F it is printed with, so no effect size is coded.
 
 > "The within subjects comparison for preraters' scores and postraters' scores indicated statistically significant results with F = 10.922, p < .002. This comparison had a large effect size of .903."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The "effect sizes" printed (.903, .524, .998) do not fit their F values with 70 students (partial eta squared would be about .14, .06 and .26); they match observed power, so they appear to be mislabelled.
 
 ## Related Claims
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related
-- [Revised drafts were significantly longer than first drafts, with significant effects of COMPASS score and treatment condition on word count](word-count-increased-significantly-revisions.md) — related
+- [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](word-count-increased-significantly-revisions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
 - [Writing performance improved with a large effect across all feedback conditions in a digital writing tool](digital-writing-practice-improves-efl-writing-performance.md) — possibly the same claim (merge candidate)

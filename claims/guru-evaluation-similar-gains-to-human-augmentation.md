@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone
-description: GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone
+title: "Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone"
+description: "Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone"
 id: guru-evaluation-similar-gains-to-human-augmentation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s40593-015-0053-0"
     title: "Benedict du Boulay & Rosemary Luckin. (2015). Modelling Human Teaching Tactics and Strategies for Tutoring Systems: 14 Years On. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-015-0053-0"
     author: "Benedict du Boulay & Rosemary Luckin"
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone
+# Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In an evaluation comparing standard classroom teaching, classroom teaching augmented by a non-expert human teacher, and classroom teaching augmented by GURU, the two augmented modes produced similar learning gains, both better than classroom teaching alone. [→ Benedict du Boulay & Rosemary Luckin 2015](#benedict-du-boulay-rosemary-luckin-2015)
+`q2 i?` In an evaluation comparing standard classroom teaching, classroom teaching augmented by a non-expert human teacher, and classroom teaching augmented by GURU, the two augmented modes produced similar learning gains, both better than classroom teaching alone. [→ Benedict du Boulay & Rosemary Luckin 2015](#benedict-du-boulay-rosemary-luckin-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Benedict du Boulay & Rosemary Luckin. (2015). Modelling Human Teaching Tactics and Strategies for Tutoring Systems: 14 Years On. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-015-0053-0
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 The review reports the Olney et al. (2012) evaluation of GURU, a conversational Biology tutor built on the expert-teacher coding plus the INSPIRE framework, comparing three teaching conditions; the two augmented conditions produced similar gains, both better than classroom teaching alone.
 

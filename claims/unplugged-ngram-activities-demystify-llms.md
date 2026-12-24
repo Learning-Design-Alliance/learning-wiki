@@ -45,6 +45,6 @@ Qualitative reception report from approximately 400 participants in LLMs Unplugg
 
 
 ## Related Claims
-- [Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive](shareback-inflection-point-engagement.md) — related
+- [A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards](shareback-inflection-point-engagement.md) — related
 - [In the pilot workshop, the LLM unreliably produced fill-in-the-blank snippets, often returning complete code solutions instead](pilot-llm-unreliable-fill-in-blank.md) — related
 - [Hands-on science workshops with underprivileged school children were generally successful, with students keen to participate and motivated to learn more afterwards](science-is-fun-workshops-successful-engagement.md) — related

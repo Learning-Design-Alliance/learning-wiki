@@ -42,7 +42,7 @@ Care-Giver Primacy is a component the article advances within the CMR model to r
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Youth workers at the treatment program treated admissions as a sudden procedural event rather than a gradual therapeutic process](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [+W]
+- [Interviews at one residential youth centre suggested that staff tended to treat admissions as a sudden procedural event rather than a gradual therapeutic process](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [+W]
 
 ## Related Elements
 

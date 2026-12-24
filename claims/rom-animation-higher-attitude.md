@@ -46,7 +46,7 @@ Between- and within-group attitude comparisons in the randomized experiment (n =
 
 ## Related Claims
 - [Scenario-based animation training produced higher post-test e-learning motivation than routine skill video training in nursing students](rom-animation-higher-motivation.md) — related
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [Scenario-based animation and routine skill video both increased nursing students' ROM exercise knowledge, with no significant difference between the groups](rom-animation-skill-video-equal-knowledge-gains.md) — related
 - [Animated instruction videos on tablets alone produced no significant change in episiotomy rates in intervention hospitals](animated-tablet-instruction-no-episiotomy-change.md) — related

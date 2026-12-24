@@ -42,7 +42,7 @@ The articles call the model heuristic. They report that different studies find d
 
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](../claims/motivation-correlates-with-l2-wtc-turkish-efl.md) [+M]
 - [WTC differs significantly across class sizes in Iranian EFL classes, with the smallest class showing the highest WTC](../claims/class-size-significant-wtc-difference-iranian-efl.md) [+M]
-- [WTC decreases as class size increases on both talk-time and turns of talk](../claims/wtc-decreases-as-class-size-increases.md) [+M]
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](../claims/wtc-decreases-as-class-size-increases.md) [+M]
 - [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [~M]
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](../claims/ai-directly-enhances-efl-wtc.md) [+W] — attached 2026-10-12 from Zhang S et al. (2026), which proposed "Integrated multi-pathway framework of AI's impacts on EFL learners' WTC, extending MacIntyre et al.'s pyramid model".
 - [GenAI feedback perceptions, pronunciation self-efficacy, and WTC are all positively intercorrelated, and learners report positive feedback perceptions and moderate self-efficacy and WTC](../claims/genai-epse-wtc-positive-correlations-descriptives.md) [+M]

@@ -43,7 +43,7 @@ Instructional booklets presenting 25 pairs of commonly confused lexical items dr
 
 - [Dual coding elucidation raises adolescent EFL learners' awareness of lexical errors and correct usage more than verbal-only elucidation](../claims/dual-coding-elucidation-improves-lexical-error-awareness.md) [+M]
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](../claims/dual-coding-lexical-effects-persist-four-weeks.md) [+M]
-- [Learning style (visual-verbal) shows no significant correlation with the effectiveness of pictorial elucidation for adolescent EFL learners](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [+W]
+- [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [+W]
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](../claims/students-perceive-cartoons-helpful-vocabulary-accuracy.md) [+W]
 
 ## Related Elements

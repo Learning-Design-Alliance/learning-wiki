@@ -42,7 +42,6 @@ The authors recommend incorporating in situ mirror simulation into a broader mas
 
 - [In situ mirror simulation significantly increases PGY-3 resident confidence in flexible, patient-tailored cardiopulmonary arrest skills such as interpreting end-tidal CO2, ruling out reversible causes, and post-resuscitative care](../claims/mirror-sim-confidence-flexible-skills.md) [+W]
 - [In situ mirror simulation significantly increases confidence in the non-technical skill of performing a debrief, but not in fixed skills such as ACLS protocol knowledge or team-leader role assignment](../claims/mirror-sim-debrief-gain-fixed-skills-null.md) [+W]
-- [Most PGY-3 residents (83% of 2023–2024 participants) endorsed practice changes, and free-text feedback highlighted debriefing, patient mirroring, and the in situ location as most valuable](../claims/mirror-sim-practice-change-qualitative.md) [+W]
 - [Residents rated the mirror simulation program highly for perceived benefit and interest, averaging 3.87 and 4.08 out of 5](../claims/mirror-sim-benefit-interest-ratings.md) [+W]
 - [PGY-3 team leaders averaged 65% on a graded ACLS checklist, with most leaders assigning compressions and airway roles but fewer assigning IV access or medication administration](../claims/mirror-sim-checklist-performance.md) [~W]
 

@@ -64,7 +64,7 @@ Null result from the same t-test analysis: fluency and details showed no signifi
 
 
 ## Related Claims
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related
 - [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](escape-room-improves-verbal-creative-thinking.md) — related

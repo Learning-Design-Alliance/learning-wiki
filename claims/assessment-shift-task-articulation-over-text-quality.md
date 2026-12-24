@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
-description: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+title: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
+description: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
 id: assessment-shift-task-articulation-over-text-quality
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+# A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`

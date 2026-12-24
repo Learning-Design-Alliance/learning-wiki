@@ -73,7 +73,7 @@ Resource evaluation works when learners actively apply criteria to real, contras
 - [Basic reading skills were associated with change in confirming credibility but not with change in questioning or justifying credibility](../claims/reading-skills-rci-group-association.md) [~W]
 - [Sixth graders in classes given explicit video-based instruction gave nearly twice as many relevant justifications of credibility as control classes](../claims/video-explicit-instruction-justifying-credibility.md) [+W]
 - [Explicit video-based instruction did not improve sixth graders' skills to confirm the credibility of more credible online texts, nor increase skepticism toward them](../claims/video-explicit-instruction-confirming-null.md) [-W]
-- [Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources](../claims/ebp-skills-gains-fluctuations.md) [~W]
+- [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](../claims/ebp-skills-gains-fluctuations.md) [~W]
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](../claims/website-reliability-evaluation-similar-across-groups.md) [~W]
 
 ## The evidence by question

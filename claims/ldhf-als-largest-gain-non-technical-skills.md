@@ -48,7 +48,7 @@ Domain-specific analysis of the same randomized trial's 12-month video-rated ass
 - [An independent blinded supplementary rating confirms higher performance in the low-dose high-frequency group](ldhf-als-blinded-supplementary-validation.md) — related
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](ldhf-als-higher-overall-performance-12-months.md) — a broader claim this one bears on
 - [Defibrillation-related and CPR-related domain scores are also significantly higher after low-dose high-frequency ALS training](ldhf-als-defibrillation-cpr-domain-gains.md) — related
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [CPR performance did not differ significantly between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
 - [Assessment tools may disproportionately favour technical skills because they are easier to measure, contributing to underrepresentation of relational competencies](assessment-tools-favour-measurable-technical-skills.md) — related
 - [SPLINTS-based lecture and video-scenario training significantly raises scrub practitioners' overall self-efficacy in intraoperative non-technical skills one month after training](splints-training-raises-scrub-practitioner-self-efficacy.md) — related

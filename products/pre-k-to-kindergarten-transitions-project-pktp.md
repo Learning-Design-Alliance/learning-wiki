@@ -29,7 +29,7 @@ A BPI-staffed community-wide programme in Chicago's Altgeld-Riverdale neighborho
 
 ### Claims
 - [PKTP family learning activities created opportunities for informal teacher-family relationships and a greater sense of community](../claims/pktp-family-activities-built-informal-relationships.md) [+W]
-- [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](../claims/pktp-plc-supported-implementation.md) [+W]
+- [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](../claims/pktp-plc-supported-implementation.md) [+W]
 - [Pre-K teachers implemented PKTP's common classroom practices more consistently than kindergarten teachers, with dramatic play and trauma-sensitive practices least frequent among kindergarten teachers](../claims/pktp-practice-implementation-grade-differences.md) [~W]
 - [At the close of the first full year, PKTP's communication about the importance of transition was unclear to many teacher and parent participants](../claims/pktp-transition-message-unclear-to-participants.md) [-W]
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](../claims/family-focused-co-curricular-events-relationships.md) [+W]
@@ -68,7 +68,7 @@ PKTP is a community approach in Chicago's Altgeld-Riverdale neighborhood that pr
 ## Claims
 
 - [PKTP family learning activities created opportunities for informal teacher-family relationships and a greater sense of community](../claims/pktp-family-activities-built-informal-relationships.md) [+W]
-- [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](../claims/pktp-plc-supported-implementation.md) [+W]
+- [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](../claims/pktp-plc-supported-implementation.md) [+W]
 - [Pre-K teachers implemented PKTP's common classroom practices more consistently than kindergarten teachers, with dramatic play and trauma-sensitive practices least frequent among kindergarten teachers](../claims/pktp-practice-implementation-grade-differences.md) [~W]
 - [At the close of the first full year, PKTP's communication about the importance of transition was unclear to many teacher and parent participants](../claims/pktp-transition-message-unclear-to-participants.md) [-W]
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](../claims/family-focused-co-curricular-events-relationships.md) [+W]

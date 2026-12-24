@@ -56,7 +56,7 @@ Problems in the article itself, found on checking this page against it: The revi
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](noticing-errors-decreases-errors-preserves-quality.md) — related
 - [Customized AI writing systems show benefits in writing quality, learning processes, assessment reliability, and feedback literacy](customized-ai-writing-positive-outcomes.md) — related
-- [AWE is more effective when complemented by teacher feedback rather than used as a standalone tool](awe-more-effective-with-teacher-feedback.md) — related
+- [Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone](awe-more-effective-with-teacher-feedback.md) — related
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](writing-pal-awe-expert-equivalent-accuracy.md) — related
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related
 - [AWE systems show a positive effect on at least one writing-related measure in all but one of eight reviewed Grade 1–12 studies](awe-positive-effect-most-studies.md) — a narrower finding that bears on this claim

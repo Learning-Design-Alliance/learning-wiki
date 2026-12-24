@@ -50,4 +50,4 @@ Quasi-experimental 2 × 2 factorial study comparing two intact Grade XI classes 
 ## Related Claims
 - [High-disposition students achieved higher mathematical communication scores under differentiated PBL than under differentiated DI](high-disposition-pbl-advantage.md) — related
 - [Low-disposition students achieved higher mathematical communication scores under differentiated DI than under differentiated PBL](low-disposition-di-advantage.md) — related
-- [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](pbl-greater-literacy-gain-than-direct-instruction.md) — related
+- [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](pbl-greater-literacy-gain-than-direct-instruction.md) — related

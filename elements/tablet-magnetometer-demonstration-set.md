@@ -38,10 +38,7 @@ A low-cost experimental kit for physics demonstrations in which a tablet's magne
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Magnetic field falls off as the inverse cube of axial distance for both a coil and a magnet](../claims/magnetic-field-inverse-cube-axial-distance-coil-magnet.md) [+W]
-- [Magnetic field measured by a tablet magnetometer depends linearly on the coil current](../claims/tablet-magnetometer-linear-b-current-coil.md) [+W]
 - [The demonstration set yields a fair estimate of air permeability µair from coil data](../claims/tablet-demo-set-estimates-air-permeability.md) [+W]
-- [The magnet data cannot determine air permeability; only the magnet's dipole moment can be estimated](../claims/magnet-case-cannot-determine-air-permeability.md) [-W]
 
 ## Related Elements
 - 

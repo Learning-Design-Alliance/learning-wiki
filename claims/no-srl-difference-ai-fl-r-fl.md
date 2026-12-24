@@ -47,7 +47,7 @@ ANCOVA on posttest SRL (7-item Lee and Tsai scale, α = 0.851) in the quasi-expe
 
 ## Related Claims
 - [Preservice chemistry teachers in a GenAI-supported flipped class reported a more positive posttest learning attitude than those in a reading-based flipped class, after controlling for pretest scores](ai-fl-higher-learning-attitude.md) — related
-- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
+- [Pre-service teachers allowed to use GenAI without scaffolding did not differ in self-reported self-regulated learning from a class that did not use it](unscaffolded-genai-no-srl-change.md) — related
 - [The effect of pre-class condition on critical thinking awareness was marginal and not statistically significant](critical-thinking-awareness-marginal-nonsignificant.md) — related
 - Baseline equivalence held across the two intact classes on all pretest measures — related
 - [Preservice chemistry teachers in a reading-based flipped class scored higher on posttest lesson design than those in a GenAI-supported flipped class, after controlling for pretest scores](r-fl-outperforms-ai-fl-lesson-design.md) — related

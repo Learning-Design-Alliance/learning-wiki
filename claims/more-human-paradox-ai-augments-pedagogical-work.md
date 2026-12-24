@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.caeo.2026.100422"
     title: "Malyn-Smith, J., Torrington, J., Webb, M., Butler, D., Lee, J., Tiernan, P., Chtouki, Y., Bower, M., Yazbak Abu Ahmad, M., Carvalho, A. A., Cohen, J. D., Gorissen, P., Linden, T., MacCallum, K., Raffagheli, J. E., Røkenes, F. M., Ronci, M., Shelton, C., Smith, D., & Vartiainen, H. (2026). Navigating AI's educational future: expert scenarios and implications for teaching and teacher preparation. Computers and Education Open. https://doi.org/10.1016/j.caeo.2026.100422"
     author: "Malyn-Smith, J., Torrington, J., Webb, M., Butler, D., Lee, J., Tiernan, P., Chtouki, Y., Bower, M., Yazbak Abu Ahmad, M., Carvalho, A. A., Cohen, J. D., Gorissen, P., Linden, T., MacCallum, K., Raffagheli, J. E., Røkenes, F. M., Ronci, M., Shelton, C., Smith, D., & Vartiainen, H."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Contrary to dehumanisation concerns, the expert panel envisioned AI saturation intensifying human pedagogical work, with teachers freed from routine cognitive work to facilitate interaction, coach social skills and mediate conflicts. [→ Malyn-Smith 2026](#malyn-smith-2026)
+`q1 i?` Contrary to dehumanisation concerns, the expert panel envisioned AI saturation intensifying human pedagogical work, with teachers freed from routine cognitive work to facilitate interaction, coach social skills and mediate conflicts. [→ Malyn-Smith 2026](#malyn-smith-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Malyn-Smith, J., Torrington, J., Webb, M., Butler, D., Lee, J., Tiernan, P., Chtouki, Y., Bower, M., Yazbak Abu Ahmad, M., Carvalho, A. A., Cohen, J. D., Gorissen, P., Linden, T., MacCallum, K., Raffagheli, J. E., Røkenes, F. M., Ronci, M., Shelton, C., Smith, D., & Vartiainen, H. (2026). Navigating AI's educational future: expert scenarios and implications for teaching and teacher preparation. Computers and Education Open. https://doi.org/10.1016/j.caeo.2026.100422
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Discussion-section interpretation of the cross-case thematic analysis: AI infrastructure was positioned as liberating teachers from routine cognitive work, with the pattern extending from primary through secondary, technical college and higher education scenarios.
 

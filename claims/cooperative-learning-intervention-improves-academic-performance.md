@@ -60,7 +60,7 @@ GLM of repeated measures with gender as covariate (non-significant) on mean acad
 
 
 ## Related Claims
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — a narrower finding that bears on this claim
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — a narrower finding that bears on this claim
 - [The cooperative learning program showed no significant effect on language achievement in fourth-grade students](cooperative-learning-no-language-effect.md) — reports the opposite
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related

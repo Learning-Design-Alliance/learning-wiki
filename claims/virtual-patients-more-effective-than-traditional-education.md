@@ -45,7 +45,7 @@ The article reports, citing Kononowicz et al., the result of a systematic review
 
 
 ## Related Claims
-- [Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
+- [Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
 - [The review reports SBME yields positive outcomes across oncology subspecialties, including communication skills, chemotherapy safety, and radiation oncology competencies](sbme-positive-outcomes-oncology-subspecialties.md) — related
 - [VPS engagement is judged more useful for learning clinical reasoning than for acquiring medical knowledge](vps-more-useful-for-reasoning-than-knowledge.md) — related
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related

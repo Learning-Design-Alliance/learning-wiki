@@ -50,4 +50,4 @@ Listed among the product variables of the Dunkin and Biddle model framing the st
 - [More children who could shift codes were found in the classroom of the highest mediating teacher](code-shifting-highest-mediating-teacher.md) — related
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](mediation-ses-interaction-elaborated-utterances.md) — related
 - [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](low-group-first-graders-read-few-words.md) — related
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](qt-increases-explanations-cumulative-exploratory-talk.md) — related
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](qt-increases-explanations-cumulative-exploratory-talk.md) — related

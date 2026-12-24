@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety
-description: Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety
+title: "Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety"
+description: "Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety"
 id: immediate-repetition-benefits-oral-performance
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety
+# Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Research on task repetition has consistently found a positive effect on fluency, and repetition tends to reduce anxiety, especially for less confident learners. [→ Rafael Zaccaron 2019](#rafael-zaccaron-2019)
+`q2 i?` Research on task repetition has consistently found a positive effect on fluency, and students, especially the less confident ones, are reported to perform better on a repeated task because repetition tends to reduce anxiety. [→ Rafael Zaccaron 2019](#rafael-zaccaron-2019)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Rafael Zaccaron. (2019). Ideas for integrating meaningful immediate repetition t
 
 `q2 · i?` · `design · r1`
 
-The article reviews prior task-repetition research (Bygate 2001; Ahmadian and Tavakoli 2011; Lynch and Maclean 2000; Côelho 2017), reporting that "show better oral performance during a repeated task" and that repetition tends to reduce anxiety; no effect sizes are printed.
+This is a teaching article with three classroom tasks and no data of its own. It briefly cites prior task-repetition research, on both immediate and delayed repetition (Bygate 2001; Ahmadian and Tavakoli 2011; Lynch and Maclean 2000; Côelho 2017), reporting that students "show better oral performance during a repeated task", that repeating a task may trigger self-correction, and that repetition tends to reduce anxiety; no effect sizes are printed.
 
 > "Students, in general, show better oral performance during a repeated task, especially the less confident ones, as repetition tends to reduce anxiety (Côelho, 2017)."
 

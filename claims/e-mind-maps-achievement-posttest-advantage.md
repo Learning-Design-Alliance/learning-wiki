@@ -47,7 +47,7 @@ Quasi-experiment with 30 fifth-grade female students in two groups of 15; Mann-W
 
 ## Related Claims
 - [The effect size of using e-Mind Maps on fifth-graders' English achievement was high (η² = 0.39)](e-mind-maps-achievement-effect-size-high.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Writing poems as a writing-to-learn activity produced significantly higher Force and Motion achievement than conventional instruction in fifth-grade students](writing-poems-improves-force-motion-achievement.md) — related

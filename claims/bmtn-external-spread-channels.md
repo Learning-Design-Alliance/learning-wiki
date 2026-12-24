@@ -47,7 +47,7 @@ Descriptive account of external spread in the Key Learnings section: "The spread
 
 ## Related Claims
 - [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
-- [PDSA testing of instructional routines provided a durable structure for teachers to reflect on and improve instruction over time](pdsa-testing-routines-structure-teacher-reflection.md) — related
+- [All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically](pdsa-testing-routines-structure-teacher-reflection.md) — related
 - [Time constraints, limited capacity, funder expectations, and communication gaps were the most consistent barriers to participation, offset by recurring structures, relational trust, actionable data, and networked channels](barriers-and-supports-shaping-participation.md) — related
 - [Networks and professional learning communities of practicing principals support sharing best practices and problem solving on the job](principal-networks-professional-learning-communities.md) — related
 - [Several collaboration activities show promise in spreading effective practices across schools and staff, but overall progress in increasing collaboration has been limited](district-charter-collaboration-progress-limited-despite-promising-activities.md) — related

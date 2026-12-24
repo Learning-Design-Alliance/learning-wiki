@@ -39,7 +39,7 @@ The article grounds its textbook development in contextual theory, under which "
 
 ### Claims
 
-- [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+W]
+- [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+W]
 - [Authors report, without measuring character, that a character-education thematic textbook strengthens students' character](../claims/character-textbook-strengthens-student-character.md) [+W]
 
 ## Sequence

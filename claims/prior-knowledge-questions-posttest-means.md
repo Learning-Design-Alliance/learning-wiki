@@ -45,7 +45,7 @@ Descriptive post-test comparison in the quasi-experiment: experimental mean 78.5
 
 
 ## Related Claims
-- [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](prior-knowledge-questions-improve-reading-comprehension.md) — possibly the same claim (merge candidate)
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — possibly the same claim (merge candidate)
 - [Post-intervention knowledge and skill scores rise 20–50% over pre-intervention scores in reviewed SBL studies](sbl-post-intervention-gains-20-50-percent.md) — a broader claim this one bears on
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
 - [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related

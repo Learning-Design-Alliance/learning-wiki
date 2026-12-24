@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction
-description: Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction
+title: "20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction"
+description: "20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction"
 id: networking-opportunities-greatest-instructional-influence
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED627156"
     title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156"
     author: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction
+# 20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 20 of 24 interviewed teachers indicated networking opportunities played the greatest role in changing their instruction, citing new perspectives and access to ideas and materials. [→ Smith 2021](#smith-2021)
+`q1 i?` 20 of 24 interviewed teachers indicated networking opportunities played the greatest role in changing their instruction, citing new perspectives and access to ideas and materials. [→ Smith 2021](#smith-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r3`
+`q1 · i? · the article prints no effect size for this finding` · `design · r3`
 
 Teacher interview analysis in the Key Learnings section: "20 of the 24 teachers interviewed indicated that the networking opportunities played the greatest role in changing their instruction", with 5 citing perspectives on student learning and 15 citing access to new ideas and materials.
 

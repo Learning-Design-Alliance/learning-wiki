@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population
-description: Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population
+title: "Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students"
+description: "Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students"
 id: expert-example-alone-no-learning-gain-concept-mapping
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population
+# Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Elise H. Eshuis, Judith ter Vrugte, Ton de Jong. (2022). Supporting reflection t
 
 `q3 · i?` · `causal · r2`
 
-In the quasi-experiment (N = 144), post-hoc Bonferroni comparisons found no significant learning-gain differences between the example and control conditions; the authors state this in the discussion, contrasting prior example-benefit findings.
+In this partly quasi-experimental study (N = 144 first-year technical vocational students), students in the control (n = 34) and example (n = 36) conditions were assigned alternately within classes by pretest rank. Mean gains out of 22 were 1.40 and 1.16, and post-hoc Bonferroni comparisons found no significant difference between them; the authors state this in the discussion, contrasting prior example-benefit findings.
 
 > "the current study demonstrated that merely adding an example does not add to the value of students creating their own concept map (in terms of knowledge acquisition as measured by a pre- and posttest)"
 

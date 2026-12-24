@@ -47,5 +47,5 @@ Post-test comparison of two intact classes in a quasi-experiment: "The effect si
 
 ## Related Claims
 - [Vr Genai Writing Platform Lower Failure Rate Intact Classes](vr-genai-writing-platform-lower-failure-rate-intact-classes.md)
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related

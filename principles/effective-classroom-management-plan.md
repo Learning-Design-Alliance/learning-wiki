@@ -164,9 +164,9 @@ Fewer disruptions, more engaged time, learning gains, lasting self-control and f
 - [Student-perceived classroom management is significantly associated with mathematics achievement at both student and classroom levels in Swedish grade 4 TIMSS 2019](../claims/classroom-management-math-achievement-both-levels.md) [+W]
 - [Comprehensive behavioral policies with rewards and sanctions are associated with positive charter-school impacts](../claims/behavioral-policies-rewards-sanctions-charter-impacts.md) [~W]
 - [Ghanaian university teachers managing large virtual classes regulated learner behaviour through preventive measures such as setting rules and punitive measures such as muting or removing disruptive students](../claims/large-virtual-class-behaviour-regulation-preventive-punitive.md) [~W]
-- [CBC and behavioral plan implementation were delivered with high fidelity in the rural trial](../claims/cbc-fidelity-high-rural-trial.md) [~W]
+- [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](../claims/cbc-fidelity-high-rural-trial.md) [~W]
 - [I Control reduced externalizing and internalizing behavior problems, with significant effects concentrated among students with higher baseline risk](../claims/i-control-reduces-behavior-problems-high-baseline-risk.md) [~W]
-- [Management vignette showed no significant gains unlike Legal and Motivation](../claims/management-vignette-no-significant-gains.md) [-W]
+- [Preservice teachers' vignette scores rose from pretest to posttest on legal and motivation problems but not on classroom management, under both lecture and active learning](../claims/management-vignette-no-significant-gains.md) [-W]
 
 ## Related Principles
 - [Functional Behavior Assessment](functional-behavior-assessment.md) — a complementary, more individualized approach for the subset of students whose disruptive behavior does not respond to a general classroom-wide plan

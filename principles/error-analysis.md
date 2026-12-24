@@ -139,7 +139,7 @@ Correct procedures, conceptual understanding, recall of a correction and comfort
 
 - [Student errors on underestimated fraction items reflect systematic misconception patterns rather than random error](../claims/fraction-errors-systematic-misconception-patterns.md) [+W]
 - [The delayed erroneous-examples advantage replicated at one school but was not statistically significant at the other](../claims/delayed-advantage-mixed-across-schools.md) [+W]
-- [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](../claims/discrimination-unchanged-after-training.md) [-W]
+- [Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest](../claims/discrimination-unchanged-after-training.md) [-W]
 - [In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone](../claims/errex-beneficial-only-with-elaborated-feedback.md) [~W]
 - [The delayed erroneous-examples benefit holds for both low and high prior knowledge students](../claims/erroneous-examples-benefit-both-prior-knowledge-levels.md) [+W]
 - [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](../claims/errex-negative-knowledge-advantage.md) [+W]

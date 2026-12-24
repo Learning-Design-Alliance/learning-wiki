@@ -48,7 +48,7 @@ Shih-Yin Lin and Chandralekha Singh. (2010). Using Analogy to Solve a Three-Step
 
 `q2 · i?` · `causal · r1`
 
-Before-and-after examination of intervention 2 students' work in the calculus-based course shows the solved example's main benefit was principle invocation, especially CM. Most students who improved were those who initially missed CM but invoked it after reading the solved problem.
+Before-and-after examination of intervention 2 students' work shows the solved example's main benefit was principle invocation, especially conservation of momentum (CM). In both courses, most students who improved were those who initially missed CM but invoked it after reading the solved problem. All three solved-example groups scored above the comparison group in the algebra-based course (p < .05), but none did so reliably in the calculus-based course.
 
 > "Examination of students’ work in intervention 2 before and after they read the snowboard problem indicates that the solved example is most useful in helping students invoke the correct principles, in particular the principle of CM, which was more likely to be ignored by the students who didn’t receive the solved snowboard problem."
 

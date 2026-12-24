@@ -63,7 +63,7 @@ The articles also mark the hypothesis's weak points. Barnawi (eric-ej930155) not
 - [Children's drawings suggested they noticed the robot's embedded integration elements and shifted attention from the robot to peer communication](../claims/children-drawings-notice-integration-elements.md) [+W]
 - [Attention Shift Meaning To Form Over Cycles](../claims/attention-shift-meaning-to-form-over-cycles.md) [+M]
 - [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, vocabulary and grammar](../claims/carousel-task-immediate-repetition-benefits.md) [+W]
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
 - [Focused audio-appended reading tasks produced significantly higher written accuracy than unfocused tasks for the rule-bound structure (passive voice) on the posttest](../claims/focused-outperformed-unfocused-rule-bound-accuracy.md) [+W] — attached 2026-11-01 from Alavinia et al. (2018), which proposed "Noticing hypothesis and implicit focus-on-form as the explanatory account for the focused-task advantage".
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of adverb-position errors](../claims/cross-linguistic-cr-improves-adverb-error-recognition.md) [+W] — attached 2026-11-02 from Seyyed Yavar Hosseininik et al. (2014), which proposed "Consciousness-raising as a form-focused technique that develops explicit awareness of target-language features".
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](../claims/dictogloss-advantage-processing-noticing-negotiation-account.md) [+W]
@@ -139,7 +139,7 @@ In the post-task phase the teacher directs focus to form, posing awareness quest
 
 - [Attention Shift Meaning To Form Over Cycles](../claims/attention-shift-meaning-to-form-over-cycles.md) [+M]
 - [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, vocabulary and grammar](../claims/carousel-task-immediate-repetition-benefits.md) [+W]
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
 
 ## Related Principles
 - 

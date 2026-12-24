@@ -41,7 +41,6 @@ The article states that "by using a concentrated group of expert faculty, the MP
 - [Faculty calibration with instructional rubrics yields high inter-rater reliability, rising after repeated calibration](../claims/faculty-calibration-icc-rises-with-repeated-calibration.md) [+M]
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
 - [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](../claims/kite-feedback-high-expert-rubric-ratings.md) [+W]
-- [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](../claims/frisco-rater-agreement-reliable.md) [+W]
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](../claims/cps-idea-ratings-good-excellent-interrater-agreement.md) [+W]
 
 ## Related Patterns

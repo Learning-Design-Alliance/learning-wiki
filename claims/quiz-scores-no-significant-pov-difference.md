@@ -10,9 +10,9 @@ generated:
 evidence_strength: weak
 newest_evidence: 2012
 sources:
-  - id: katsioloudis-et-al-2012
+  - id: petros-j-katsioloudis-2013
     resource: "https://doi.org/10.21061/jte.v25i1.a.5"
-    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)"
+    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5"
     author: Petros J. Katsioloudis, Todd D. Fantz, Millie Jones
     q: 2
     i: "?"
@@ -64,7 +64,7 @@ Descriptive quiz results from the same study; these are means without a signific
 
 
 ## Related Claims
-- [In a college materials process course, the objective and reportorial video points of view produced significantly higher hands-on observation scores than the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
+- [In a college materials process course, students shown a demonstration video from the objective or reportorial point of view were rated significantly higher on the hands-on task than students shown the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
 - [The reportorial view was the only condition in which participants scored well on both hands-on demonstration and written comprehension](reportorial-only-group-strong-on-both-measures.md) — related
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related
 - [Students' subjective estimates of their quiz performance were unaffected by experimental condition despite objective performance differences](subjective-performance-estimates-unaffected.md) — related

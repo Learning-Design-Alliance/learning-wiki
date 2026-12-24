@@ -51,7 +51,7 @@ The synthesis reports neuroscience findings that "aerobic exercise can transient
 - [Sleep](../learner-variables/sleep.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — a narrower finding that bears on this claim
+- [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — a narrower finding that bears on this claim
 - [Daily physiological changes in non-experimental situations influence measures of brain structure and function](daily-physiological-changes-influence-brain-measures.md) — related
 - [The timing of acute exercise relative to learning modulates memory consolidation](acute-exercise-timing-memory.md) — a narrower finding that bears on this claim
 - [Sleep deprivation is associated with reduced psychomotor vigilance, impaired reaction time, and greater perceived workload and stress in astronauts](sleep-deprivation-impairst-astronaut-performance.md) — related

@@ -47,7 +47,7 @@ Authors' reflection on the first cycle of the action research, where only three 
 
 - [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Individual writing-test scores improved for all thirty students between cycles, with gains ranging from 6.3% to 30.8% and no student declining](individual-score-gains-range-6-3-to-30-8-percent.md) — related
-- [PDSA testing of instructional routines provided a durable structure for teachers to reflect on and improve instruction over time](pdsa-testing-routines-structure-teacher-reflection.md) — related
+- [All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically](pdsa-testing-routines-structure-teacher-reflection.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [Second-cycle gains in proposal writing followed several changes, including simplified journal articles, glossaries, clearer worksheets and more practice](simplification-and-glossary-supported-second-cycle-gains.md) — related
 - [EFL students' research proposal writing scores rose from pre-test to post-test across two action-research cycles in one uncontrolled pre-post study, with cycle-two average score 85.8 above the success criterion](team-based-discovery-learning-improves-research-proposal-writing.md) — related

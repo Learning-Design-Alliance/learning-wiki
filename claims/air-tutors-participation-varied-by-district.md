@@ -67,7 +67,7 @@ Descriptive attendance analysis for District B showing most participants fell we
 
 ## Related Claims
 - [Among students receiving at least 24 hours of Air Tutors tutoring, no statistically significant long-term effect on statewide math assessments was detected](air-tutors-24-hour-dosage-no-long-term-impact.md) — related
-- [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
+- [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related
 - [Tutor engagement in Ubuntu professional learning sessions was high in both districts, with 82 percent of District A tutors and 94 percent of District B tutors attending all three sessions](air-tutors-tutor-ubuntu-attendance-high.md) — related
 - [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](talent-search-low-dosage-half-participants.md) — related

@@ -45,7 +45,7 @@ Post-hoc multiple comparisons following the ANOVA on the 30 learners' posttest s
 
 
 ## Related Claims
-- [Explicit instruction of the speech act of thanking produced significantly higher DCT performance than implicit instruction among Iranian intermediate EFL learners](explicit-instruction-thanking-outperforms-implicit-iranian-efl.md) — related
+- [Iranian intermediate EFL learners taught the speech act of thanking explicitly scored higher on a discourse completion test than learners taught it implicitly](explicit-instruction-thanking-outperforms-implicit-iranian-efl.md) — related
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [Female students in the blog-based collaborative reading group showed the largest reading comprehension gains, and the gender null hypothesis was rejected](female-blog-readers-largest-comprehension-gains.md) — reports the opposite

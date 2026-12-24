@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected
-description: Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected
+title: "Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport"
+description: "Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport"
 id: favored-context-hypothesis-rejected-sport-vs-geography
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected
+# Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The paired t-test for geography pretest-posttest scores (t = -18.3) was larger in magnitude than that for sport scores (t = -16), so participants did not perform better in favored sport passages; hypothesis 1 was rejected and hypothesis 2 confirmed. [→ Rezaei and Dezhara 2011](#rezaei-and-dezhara-2011)
+`q2 i?` Mean scores of 25 learners rose from 3.72 to 7.36 on sport passages and from 4.16 to 6.24 on geography passages; the authors rejected an advantage for the favored topic by comparing two t-values (-16 and -18.3), not by comparing the gains. [→ Rezaei and Dezhara 2011](#rezaei-and-dezhara-2011)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Omid Rezaei, Salman Dezhara. (2011). An Investigation of the Possible Effects of
 
 `q2 · i?` · `causal · r1`
 
-Two paired t-tests (24 d.f.) on the experimental group's sport and geography pretest-posttest scores, both significant at the 0.05 level. The article reports t = -16 for sport and t = -18.3 for geography, concluding participants "have not performed better in sport passages than geography ones"; hypothesis 1 was rejected and hypothesis 2 confirmed.
+Two paired t-tests (24 d.f.) on the experimental group's sport and geography pretest-posttest scores, both significant at the 0.05 level. The article reports t = -16 for sport and t = -18.3 for geography, concluding participants "have not performed better in sport passages than geography ones". The two t-values do not test the difference between topics, and the printed means show a larger gain for sport (3.72 to 7.36) than for geography (4.16 to 6.24).
 
 > "As it can be inferred from the difference between the t-value obtained from scores of sport pretest and posttest (-16) and t-value obtained from scores of geography pretest and posttest (-18.3), it could be concluded that the participants have not performed better in sport passages than geography ones."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion does not follow from the article's data: it compares two t-values. The printed raw scores give a larger gain for sport (3.64) than geography (about 2.2; the printed geography pretest mean 4.16 is 4.04 from the raw scores), and paired t-values recalculated from them are about 17.6 for sport and 11.5 for geography, not 16 and 18.3.
 
 ## Related Claims
 - [Contextual vocabulary teaching produced statistically significant pretest-to-posttest vocabulary gains in Iranian intermediate EFL learners](contextual-vocabulary-teaching-significant-gains-iranian-efl.md) — related

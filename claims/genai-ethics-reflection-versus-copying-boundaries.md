@@ -107,7 +107,7 @@ One student's account in the ethics theme of the same 25-student interview study
 - [Conflict with a machine-learning decision support system's output induces deeper reflection than confirmation](conflict-seed-induces-deeper-reflection.md) — related
 - [Graduate students initially feared GenAI use constituted cheating but came to view it as a collaborative tool compatible with academic integrity when used responsibly](genai-collaboration-shifts-student-integrity-perceptions.md) — related
 - [Graduate students reported maintaining or gaining a sense of agency when working with a GenAI research assistant](genai-use-preserves-or-strengthens-student-agency.md) — related
-- [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
+- [In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
 - [Exit interviews showed limited reflection: most ChatGPT users showed no sign of actively engaging with the physics exercises](exit-interviews-limited-reflection-chatgpt.md) — related
 - [ChatGPT provides only rudimentary reverse-engineering capability, and whether students could obfuscate code to fool the tool remains an open question](chatgpt-rudimentary-reverse-engineering-capability.md) — related
 - [Students have submitted wrong or conflicting GenAI-generated information in assignments (authors' own experience)](genai-hallucination-wrong-student-submissions.md) — related

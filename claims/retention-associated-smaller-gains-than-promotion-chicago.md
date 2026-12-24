@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades
-description: Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades
+title: "Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception"
+description: "Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception"
 id: retention-associated-smaller-gains-than-promotion-chicago
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades
+# Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In almost all cases, students who were retained made smaller gains than students who were promoted, holding propensity for retention constant. [→ Stuart Luppescu 1995](#stuart-luppescu-1995)
+`q2 i?` In almost all cases, students who were retained made smaller gains than students who were promoted within the same propensity-for-retention band; third grade was the notable exception. [→ Stuart Luppescu 1995](#stuart-luppescu-1995)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Stuart Luppescu, Anthony S. Bryk, Paul Deabster, John Q. Easton, and Yeow Meng T
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of equated ITBS gain scores (1987-1992, ~one million records) matching retained and promoted students on a logistic-regression propensity-for-retention measure. The article reports that retained students "made smaller gains than students who were promoted" in almost all cases; no standardized effect size is printed.
+Quasi-experimental comparison of equated ITBS gain scores (1987-1992, ~one million records) comparing retained and promoted students within two bands (top or not top) of a logistic-regression propensity-for-retention measure. The article reports that retained students "made smaller gains than students who were promoted" in almost all cases; outside third grade the difference averaged about one-quarter of a logit, which the authors equate to about three months of learning. No significance test or standardized effect size is printed.
 
 > "Comparing gains made by the students who were retained with those who were not retained shows that in almost all cases, students who were retained made smaller gains than students who were promoted."
 

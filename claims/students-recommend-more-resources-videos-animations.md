@@ -46,4 +46,4 @@ Open-ended question responses from the survey, tabulated and visualised as a wor
 
 ## Related Claims
 - [Integration of educational technology and digital tools enhances teaching and enables rapid feedback in virtual university environments](educational-technology-integration-enhances-teaching-feedback.md) — a broader claim this one bears on
-- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and fun and engaging for students, and described them as an equal, shared platform for students with IEPs and English learners](animated-videos-easiest-engaging-virtual-component.md) — related
+- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and reported that students found them fun and engaging; one called them "a great equalizer" for students with IEPs and English learners](animated-videos-easiest-engaging-virtual-component.md) — related

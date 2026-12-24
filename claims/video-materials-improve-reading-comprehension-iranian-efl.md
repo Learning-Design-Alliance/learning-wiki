@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video-based instruction improves reading comprehension of Iranian intermediate EFL learners more than conventional instruction
-description: Video-based instruction improves reading comprehension of Iranian intermediate EFL learners more than conventional instruction
+title: "Iranian intermediate EFL learners taught reading with video files scored higher on a reading comprehension post-test than learners taught conventionally"
+description: "Iranian intermediate EFL learners taught reading with video files scored higher on a reading comprehension post-test than learners taught conventionally"
 id: video-materials-improve-reading-comprehension-iranian-efl
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Video-based instruction improves reading comprehension of Iranian intermediate EFL learners more than conventional instruction
+# Iranian intermediate EFL learners taught reading with video files scored higher on a reading comprehension post-test than learners taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Amir Mohammadian, Amin Saed, Younes Shahi. (2018). The Effect of Using Video Tec
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with 30 male high-school learners in Chabahar, Iran, split into control and experimental groups of 15 each. Post-test means were 23.80 (video group) versus 19.80 (control); the "difference was statistically significant (p= 0.000)". No effect size is printed.
+Quasi-experiment with 30 male high-school learners in Chabahar, Iran, split into control and experimental groups of 15 each; the article does not say how. Pre-test means were similar (18.73 control, 19.07 video group). Post-test means were 23.80 (video group) versus 19.80 (control); the "difference was statistically significant (p= 0.000)". No effect size is printed.
 
 > "the independent-samples t-test analysis showed that this difference was statistically significant (p= 0.000). Hence, it can be surely said that there were statistically significant differences between the experimental and control groups on the post- test in overall reading in favor of the experimental group."
 

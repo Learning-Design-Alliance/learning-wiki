@@ -64,5 +64,5 @@ The same measurement for the German philosophy lecture: explanations generated f
 
 
 ## Related Claims
-- [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](preproduced-explanations-caching-carbon-reduction.md) — related
+- [Pre-producing LLM explanations for educational videos lets every viewer reuse them, which its developers argue keeps the carbon footprint of operation negligible](preproduced-explanations-caching-carbon-reduction.md) — related
 - [Interacting with an eco-feedback LLM interface surfaces gaps in students' understanding of digital sustainability and supports learning about the environmental impact of everyday LLM use](eco-feedback-interface-supports-sustainability-learning.md) — related

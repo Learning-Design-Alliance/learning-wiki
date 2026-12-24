@@ -48,7 +48,7 @@ Posttest-only control group design with 57 first-grade ELT students randomly ass
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [AOT group scored significantly higher on texts 3 and 4 but not on texts 1 and 2](aot-significant-texts-3-4-only.md) — related
+- [In an EFL listening test, students given audio only scored significantly higher than students given video on two of four texts, with no significant difference on the other two](aot-significant-texts-3-4-only.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — reports the opposite
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](av-listening-tasks-higher-oral-accuracy-than-audio-only.md) — reports the opposite
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Using a stair-step pattern of solar wind input conditions in the simulation portion of the lab led to much better student results than linearly varying conditions
-description: Using a stair-step pattern of solar wind input conditions in the simulation portion of the lab led to much better student results than linearly varying conditions
+title: "Instructors report much better student results in a magnetopause simulation lab when input conditions change in a stair-step pattern rather than linearly"
+description: "Instructors report much better student results in a magnetopause simulation lab when input conditions change in a stair-step pattern rather than linearly"
 id: stair-step-solar-wind-inputs-improve-lab-results
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.0706.1985"
     title: "Crumley, Palczewski, and Kaster. (2007). Examining the Location of the Magnetopause in an Undergraduate Lab. https://arxiv.org/abs/0706.1985 [doi:10.48550/arxiv.0706.1985](https://doi.org/10.48550/arxiv.0706.1985)"
     author: Crumley, Palczewski, and Kaster
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.0706.1985"
     title: "Crumley, Palczewski, and Kaster. (2007). Examining the Location of the Magnetopause in an Undergraduate Lab. https://arxiv.org/abs/0706.1985. [doi:10.48550/arxiv.0706.1985](https://doi.org/10.48550/arxiv.0706.1985)"
     author: Crumley, Palczewski, and Kaster
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Using a stair-step pattern of solar wind input conditions in the simulation portion of the lab led to much better student results than linearly varying conditions
+# Instructors report much better student results in a magnetopause simulation lab when input conditions change in a stair-step pattern rather than linearly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Having solar wind parameters vary linearly with time leads to poor results because changes take time to propagate through the magnetosphere. [→ Crumley 2007](#crumley-2007)
-`q2 i?` Holding conditions constant for multiple time steps so the magnetopause reaches equilibrium, using a stair-step pattern, has led to much better results. [→ Crumley 2007 (2)](#crumley-2007-2)
+`q1 i?` Having solar wind parameters vary linearly with time leads to poor results because changes take time to propagate through the magnetosphere. [→ Crumley 2007](#crumley-2007)
+`q1 i?` Holding conditions constant for multiple time steps so the magnetopause reaches equilibrium, using a stair-step pattern, has led to much better results. [→ Crumley 2007 (2)](#crumley-2007-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Crumley, Palczewski, and Kaster. (2007). Examining the Location of the Magnetopause in an Undergraduate Lab. https://arxiv.org/abs/0706.1985 [doi:10.48550/arxiv.0706.1985](https://doi.org/10.48550/arxiv.0706.1985)
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r2`
+`q1 · i? · the article prints no effect size for this finding` · `design · r2`
 
-Instructor-reported outcome from the lab-development section describing early versions of the simulation exercise in which students varied solar wind speed and density linearly. No effect size or test statistic is printed.
+Instructor-reported outcome from the lab-development section. The first time the lab ran, groups chose how to vary solar wind speed and density within given ranges and their results suffered; the authors say the obvious choice, varying them linearly, gives poor results. No effect size or test statistic is printed.
 
 > "The obvious option of having the solar wind parameters vary linearly with time leads to poor results because it takes time for changes in the solar wind conditions to propagate throughout the magnetosphere."
 
@@ -54,9 +54,9 @@ Instructor-reported outcome from the lab-development section describing early ve
 
 Crumley, Palczewski, and Kaster. (2007). Examining the Location of the Magnetopause in an Undergraduate Lab. https://arxiv.org/abs/0706.1985. [doi:10.48550/arxiv.0706.1985](https://doi.org/10.48550/arxiv.0706.1985)
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r2`
+`q1 · i? · the article prints no effect size for this finding` · `design · r2`
 
-Instructor-reported improvement from the lab-development section: after switching to the stair-step input pattern shown in Figure 4, student results improved substantially. The authors note the instructions for creating the pattern have evolved over time. No effect size is printed.
+Instructor-reported improvement from the lab-development section: the authors say the stair-step input pattern shown in Figure 4 has led to much better results. The authors note the instructions for creating the pattern have evolved over time. No effect size is printed.
 
 > "Using this stair-step pattern, as shown in Figure 4, for input conditions has led to much better results, though over time the instructions on how to create the stair-step pattern have evolved."
 

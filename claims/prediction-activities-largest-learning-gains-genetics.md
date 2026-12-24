@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.24-10-0251"
     title: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251"
     author: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A."
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.24-10-0251"
     title: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251"
     author: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A."
-    q: 3
+    q: 2
     i: 1
     kind: causal
     rigour: 1
@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.24-10-0251"
     title: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251"
     author: "Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A."
-    q: 3
+    q: 2
     i: 2
     kind: causal
     rigour: 1
@@ -45,9 +45,9 @@ sources:
 > **Design limits** · Walck-Shannon 2025 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-06)
 
 ## Subclaims
-`q3 i3` Students scored significantly higher on the posttest than the pretest overall (t = 20.8, p < 0.001), with a large time-of-test main effect (partial η² = 0.492). [→ Walck-Shannon 2025](#walck-shannon-2025)
-`q3 i1` The time-of-test × activity-type interaction was significant (F(2, 888) = 7.70, p < 0.001, partial η² = 0.017), with prediction-aligned questions gaining 24.5% versus 21.5% for tell-then-practice and 18.3% for worked examples. [→ Walck-Shannon 2025 (2)](#walck-shannon-2025-2)
-`q3 i2` Overall scores were significantly higher for prediction-aligned questions than for tell-then-practice (t = 8.447) and worked example (t = 5.950) questions, with no significant difference between worked example and tell-then-practice (t = 0.279, p = 0.958). [→ Walck-Shannon 2025 (3)](#walck-shannon-2025-3)
+`q2 i3` Students scored significantly higher on the posttest than the pretest overall (t = 20.8, p < 0.001), with a large time-of-test main effect (partial η² = 0.492). [→ Walck-Shannon 2025](#walck-shannon-2025)
+`q2 i1` The time-of-test × activity-type interaction was significant (F(2, 888) = 7.70, p < 0.001, partial η² = 0.017), with prediction-aligned questions gaining 24.5 percentage points versus 21.5 for tell-then-practice and 18.3 for worked examples. [→ Walck-Shannon 2025 (2)](#walck-shannon-2025-2)
+`q2 i2` Overall scores were significantly higher for prediction-aligned questions than for tell-then-practice (t = 8.447) and worked example (t = 5.950) questions, with no significant difference between worked example and tell-then-practice (t = 0.279, p = 0.958). [→ Walck-Shannon 2025 (3)](#walck-shannon-2025-3)
 
 ## Evidence
 
@@ -55,9 +55,9 @@ sources:
 
 Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Two-way within-subjects ANOVA on course pretest/posttest percent correct for 444 consenting students with complete pretest and posttest data. "a significant main effect for time of test" with partial η² = 0.492; "students scored significantly higher on the posttest than the pre-test".
+Two-way within-subjects ANOVA on course pretest/posttest percent correct for consenting students with complete pretest and posttest data (error df = 444). "a significant main effect for time of test" with partial η² = 0.492; "students scored significantly higher on the posttest than the pre-test".
 
 > "The results indicated a significant main effect for time of test (F(1,444) = 430.74, p < 0.001, partial η2 =  0.492). Unsurprisingly, post-hoc testing using Tukey's HSD indicated that students scored significantly higher on the posttest than the pre-test (t = 20.8, p < 0.001)"
 
@@ -65,9 +65,9 @@ Two-way within-subjects ANOVA on course pretest/posttest percent correct for 444
 
 Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251
 
-`q3 · i1` · `causal · r1`
+`q2 · i1` · `causal · r1`
 
-Two-way within-subjects ANOVA on pretest/posttest percent correct for 444 students. "there was also a significant interaction between time of test and activity type" (partial η² = 0.017); gains were 24.5% for prediction, 21.5% for tell-then-practice, and 18.3% for worked examples. Each topic was taught to the whole class with one pedagogy ("all students in the course were exposed to the same problem-solving pedagogy for each topic, but the types of pedagogies varied among topics"), so pedagogy was not randomly assigned and is confounded with topic: the gains are associated with the pedagogy, not shown to be caused by it.
+Two-way within-subjects ANOVA on pretest/posttest percent correct (error df = 888). "there was also a significant interaction between time of test and activity type" (partial η² = 0.017); gains were 24.5 percentage points for prediction (12 test items), 21.5 for tell-then-practice (8 items), and 18.3 for worked examples (3 items). Each topic was taught to the whole class with one pedagogy ("all students in the course were exposed to the same problem-solving pedagogy for each topic, but the types of pedagogies varied among topics"), so pedagogy was not randomly assigned and is confounded with topic: the gains are associated with the pedagogy, not shown to be caused by it.
 
 > "there was also a significant interaction between time of test and activity type (F(2, 888) = 7.70, p < 0.001, partial η2 =  0.017). Questions aligned with prediction activities showed a significantly larger increase in score from pretest to posttest compared with questions aligned with worked example activities (t = 7.31, p < 0.001) and tell-then-practice activities (t = 8.44, p < 0.001)"
 
@@ -75,7 +75,7 @@ Two-way within-subjects ANOVA on pretest/posttest percent correct for 444 studen
 
 Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251
 
-`q3 · i2` · `causal · r1`
+`q2 · i2` · `causal · r1`
 
 Same ANOVA's activity-type main effect (partial η² = 0.059). "students scored significantly higher overall on questions aligned to prediction activities than questions aligned to tell-then-practice" and worked example activities; worked example vs. tell-then-practice showed no significant difference (t = 0.279, p = 0.958).
 

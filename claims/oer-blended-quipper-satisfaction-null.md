@@ -45,6 +45,6 @@ One-way ANOVA on the satisfaction factor in the same quasi-experiment; Table 3 p
 
 
 ## Related Claims
-- [OER-based blended learning with Quipper School raised grade XI physics students' attention motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-attention-motivation.md) — related
-- [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher attention than students in a face-to-face class](oer-blended-quipper-attention-motivation.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class](oer-blended-quipper-relevance-confidence.md) — related
 - [In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — related

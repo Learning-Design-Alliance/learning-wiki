@@ -46,5 +46,4 @@ Reliability analysis during participant selection: two raters scored the PET spe
 
 
 ## Related Claims
-- [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](inter-rater-reliability-writing-scores.md) — related
 - [Essay scoring showed acceptable inter-rater reliability at both pretest and posttest](writing-scale-inter-rater-reliability.md) — related

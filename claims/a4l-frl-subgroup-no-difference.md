@@ -61,7 +61,7 @@ Exploratory subgroup analyses with grade 4 CCU data in 12 schools; the report in
 - [The intervention showed no meaningful differential effects for children facing socioeconomic disadvantage, EAL, SEN, or multiple overlapping challenges](tips-by-text-no-subgroup-differences.md) — related
 - [A treatment school serving 80% free/reduced-price lunch students showed reading gains nearly identical to the whole treatment group](core5-promising-effects-low-ses-students.md) — related
 - [Socioeconomic status measures attenuate the matched-group difference by 27%](ses-attenuates-matched-group-difference-27-percent.md) — related
-- [Blended learning treatment showed no significant reading achievement advantage over face-to-face instruction for sixth-grade ELA students](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
+- [Two schools using blended learning in sixth-grade English showed no consistent reading achievement advantage over one face-to-face school](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
 - [Belonging-outcome relationships are similar across grade levels and SES groups](belonging-outcomes-similar-across-grade-level-and-ses.md) — related
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](mooc-effects-across-student-subgroups.md) — related
 - [School leadership effects did not differ significantly across school SES, grade levels, school performance levels, leadership positions, leadership data sources, study types, or publication year](contextual-methodological-moderators-nonsignificant-leadership-effects.md) — related

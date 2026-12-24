@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "MOOCs failed to deliver on their proponents' promises of transforming higher education"
-description: "MOOCs failed to deliver on their proponents' promises of transforming higher education"
+title: "MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues"
+description: "MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues"
 id: moocs-failed-to-deliver-on-promises
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s41039-017-0062-8"
     title: "Popenici, S. A. D., & Kerr, S. (2017). Exploring the impact of artificial intelligence on teaching and learning in higher education. Research and Practice in Technology Enhanced Learning, 12:22. https://doi.org/10.1186/s41039-017-0062-8"
     author: "Popenici, S. A. D., & Kerr, S."
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# MOOCs failed to deliver on their proponents' promises of transforming higher education
+# MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The article concludes that research and data show MOOCs failed to deliver on proponents' promises and remain just a different kind of online course. [→ Popenici 2017](#popenici-2017)
+`q1 i?` The article concludes that research and data show MOOCs failed to deliver on proponents' promises and remain just a different kind of online course. [→ Popenici 2017](#popenici-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Popenici, S. A. D., & Kerr, S. (2017). Exploring the impact of artificial intelligence on teaching and learning in higher education. Research and Practice in Technology Enhanced Learning, 12:22. https://doi.org/10.1186/s41039-017-0062-8
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
-The paper's lesson-of-MOOCs analysis states that by 2016 it became clear MOOCs "remain just a different kind of online course, interesting and useful, but not really aimed at or capable of changing the structure and function of universities". It cites the authors' own prior work and a 2015 book chapter.
+The paper's lesson-of-MOOCs analysis states that by 2016 it became clear MOOCs "remain just a different kind of online course, interesting and useful, but not really aimed at or capable of changing the structure and function of universities". It cites an earlier article by the same authors and a 2015 book chapter by one of them, and presents no data on MOOCs.
 
 > "Research and data on this topic reflect the failure of MOOCs to deliver on their proponents' promises."
 

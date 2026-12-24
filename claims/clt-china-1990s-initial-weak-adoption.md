@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Communicative Approach introduced to China in the 1990s was initially not very communicative
-description: Communicative Approach introduced to China in the 1990s was initially not very communicative
+title: "English teaching in China was described as not very communicative in the early 1990s, when the Communicative Approach was introduced there"
+description: "English teaching in China was described as not very communicative in the early 1990s, when the Communicative Approach was introduced there"
 id: clt-china-1990s-initial-weak-adoption
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Communicative Approach introduced to China in the 1990s was initially not very communicative
+# English teaching in China was described as not very communicative in the early 1990s, when the Communicative Approach was introduced there
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -38,7 +38,7 @@ Yang Xu. (2010). Theories Analyzing Communicative Approach in China's EFL Classe
 
 `q1 · i?` · `theoretical · r2`
 
-The article's historical account states that in 1992 the SEDC introduced a functional syllabus listing communicative functions and, with British Longman, published a new textbook series requiring teachers to teach communicatively. The article cites Liao (2000) for this account.
+The article's historical account states that in 1992 the SEDC introduced a functional syllabus listing communicative functions and, with British Longman, published a new textbook series requiring teachers to teach communicatively. The article cites Liao (2000) for this account, and Hird (1995) for the description of English teaching in China as "not very communicative".
 
 > "In 1992 the State Education Development Commission (SEDC) introduced a functional syllabus, in which the communicative teaching aim was set, and the communicative functions to be taught were listed. In the same year, in cooperation with the British Longman, the SEDC published a new textbook series."
 

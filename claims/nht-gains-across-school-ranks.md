@@ -48,5 +48,5 @@ Table 1 reports normalized gains by school rank: high-ranking NHT 0.50 vs conven
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [NHT learning yields a higher normalized gain in mathematical creative thinking ability than conventional learning](nht-higher-normalized-gain-than-conventional.md) — a narrower finding that bears on this claim
-- [Students taught with the Numbered Heads Together model show greater improvement in mathematical creative thinking ability than students taught with conventional learning](nht-improves-mathematical-creative-thinking.md) — a broader claim this one bears on
+- [In one high-ranking school, a Numbered Heads Together class had a slightly higher normalized gain in mathematical creative thinking than a conventional class (0.50 against 0.44)](nht-higher-normalized-gain-than-conventional.md) — a narrower finding that bears on this claim
+- [Classes taught with Numbered Heads Together had somewhat larger gains in mathematical creative thinking than conventionally taught classes, though they also started higher](nht-improves-mathematical-creative-thinking.md) — a broader claim this one bears on

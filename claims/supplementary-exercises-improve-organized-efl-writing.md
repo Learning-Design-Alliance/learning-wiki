@@ -55,7 +55,7 @@ Controlled pre/post-test pedagogical experiment in English classes in Bishkek, K
 - [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Instruction in Theme Theory improves EFL students' writing coherence more than traditional form-focused writing instruction](theme-theory-instruction-improves-writing-coherence.md) — related
 - [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — related
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related
 - [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related

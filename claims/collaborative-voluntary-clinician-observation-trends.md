@@ -45,5 +45,5 @@ Descriptive synthesis of design features across the 34 included papers (Table 1)
 
 
 ## Related Claims
-- [Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported](peer-support-participant-benefits-student-outcomes-rare.md) — related
+- [Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes](peer-support-participant-benefits-student-outcomes-rare.md) — related
 - [Workplace-based peer support for clinical teachers is an acceptable and effective faculty development strategy, based on a review of 34 papers](peer-support-acceptable-effective-faculty-development-review.md) — a broader claim this one bears on

@@ -38,7 +38,6 @@ In its conclusion, the article directs follow-up research toward whole-student o
 
 ## Claims
 
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](../claims/ict-infrastructure-constraints-tertiary-colleges.md) [~W]
 
 ## Related Strategies
 

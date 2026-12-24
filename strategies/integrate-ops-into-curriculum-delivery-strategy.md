@@ -41,8 +41,8 @@ The article recommends positioning online patient simulations within the curricu
 ## Claims
 
 - [Uptake of eCREST was higher when integrated into curriculum delivery (cohort two 22% vs cohort one 13%)](../claims/curriculum-integration-increased-ops-uptake.md) [+W]
-- [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](../claims/ecrest-high-student-acceptability.md) [+W]
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [-W]
+- [Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams](../claims/ecrest-high-student-acceptability.md) [+W]
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [-W]
 
 ## Related Strategies
 

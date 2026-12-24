@@ -45,7 +45,7 @@ ANOVA on the discrimination difference score in the same N = 305 randomized expe
 
 
 ## Related Claims
-- [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](discrimination-unchanged-after-training.md) — related
+- [Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest](discrimination-unchanged-after-training.md) — related
 - [Monitoring discrimination and overconfidence improve with age between kindergarten and second grade](monitoring-accuracy-improves-kindergarten-to-second-grade.md) — related
 - [Neither monitoring feedback nor performance feedback improved kindergarteners' monitoring accuracy relative to an active control](feedback-training-no-improvement-kindergarten-monitoring-accuracy.md) — related
 - [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related

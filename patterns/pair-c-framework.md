@@ -161,7 +161,7 @@ This pattern is scoped to explaining one emergent phenomenon with an agent-based
 
 ## Claims
 
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](../claims/evolution-sow-improve-understanding-large-effect.md) [+W]
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](../claims/evolution-sow-improve-understanding-large-effect.md) [+W]
 
 ## Related Patterns
 - (none yet linked)

@@ -41,7 +41,7 @@ The authors' recommendations follow from students' perceptions: present anatomy 
 
 ## Claims
 
-- [Students judge that repetition, not stricter assessment, promotes retention of anatomical knowledge, and advocate a spiral presentation with increasing detail](../claims/repetition-not-stricter-assessment-promotes-anatomy-retention.md) [+W]
+- [Senior medical students judge that repetition, not stricter assessment, promotes retention of anatomical knowledge, and advocate a spiral presentation with increasing detail](../claims/repetition-not-stricter-assessment-promotes-anatomy-retention.md) [+W]
 
 ## Related Strategies
 

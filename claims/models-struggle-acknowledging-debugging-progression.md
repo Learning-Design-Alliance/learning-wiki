@@ -46,5 +46,5 @@ Trial 2 per-criterion scoring of the 6 debugging_iterative questions, judged by 
 
 
 ## Related Claims
-- [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](hint-not-solution-most-challenging-dimension.md) — related
+- [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](hint-not-solution-most-challenging-dimension.md) — related
 - [Giving an AI tutor student mastery data slightly raised conversation turns or next-item correctness, depending on the data given; gains from attempt-history summaries were within the margin of error](student-context-personalization-improves-tutor-metrics.md) — related

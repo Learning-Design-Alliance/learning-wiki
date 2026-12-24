@@ -16,7 +16,7 @@ sources:
     title: "Karp, M., Ackerson, S., Cheng, I., Cocatre-Zilgien, E., Costelloe, S., Freeman, B., Lemire, S., Linderman, D., McFarlane, B., Moulton, S., O'Shea, J., Porowski, A., & Richburg-Hayes, L. (2021). Effective advising for postsecondary students: A practice guide for educators (WWC 2022003). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/28"
     author: "Karp, M., Ackerson, S., Cheng, I., Cocatre-Zilgien, E., Costelloe, S., Freeman, B., Lemire, S., Linderman, D., McFarlane, B., Moulton, S., O'Shea, J., Porowski, A., & Richburg-Hayes, L."
     q: 3
-    i: "?"
+    i: 1
     kind: quant-synthesis
     rigour: 2
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comprehensive, integrated advising interventions demonstrated statistically significant and positive average effects on progressing in college, academic achievement, and postsecondary degree attainment. [→ Karp 2021](#karp-2021)
+`q3 i1` Comprehensive, integrated advising interventions demonstrated statistically significant and positive average effects on progressing in college (g = 0.23), academic achievement (g = 0.26), and postsecondary degree attainment (g = 0.39). [→ Karp 2021](#karp-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Karp, M., Ackerson, S., Cheng, I., Cocatre-Zilgien, E., Costelloe, S., Freeman, B., Lemire, S., Linderman, D., McFarlane, B., Moulton, S., O'Shea, J., Porowski, A., & Richburg-Hayes, L. (2021). Effective advising for postsecondary students: A practice guide for educators (WWC 2022003). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/28
 
-`q3 · i?` · `quant-synthesis · r2`
+`q3 · i1` · `quant-synthesis · r2`
 
-WWC meta-analysis across eight studies of comprehensive, integrated advising interventions for postsecondary students in the United States; four met WWC group design standards without reservations and four with reservations. The interventions showed "statistically significant and positive average effects" in the three outcome domains. No effect sizes are printed.
+WWC meta-analysis across eight studies of comprehensive, integrated advising interventions for postsecondary students in the United States; four met WWC group design standards without reservations and four with reservations. The interventions showed "statistically significant and positive average effects" in the three outcome domains. The guide's Table C.3 gives the mean effect sizes: 0.23 for progressing in college (six studies), 0.26 for academic achievement (five studies) and 0.39 for degree attainment (three studies), each p < 0.01.
 
 > "The interventions demonstrated statistically significant and positive average effects on progressing in college, academic achievement, and postsecondary degree attainment (see Table 3)."
 

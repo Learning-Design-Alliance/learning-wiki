@@ -94,7 +94,7 @@ The review reports two findings from the same meta-analysis: explicit feedback b
 - [Implicit (identification-only) and explicit (identification plus correction) corrective feedback produce comparable gains in error detection and correction](no-difference-implicit-explicit-cf.md) — related
 - [Explicit metalinguistic instruction on L1-L2 differences improved learners' English language production](explicit-metalinguistic-instruction-improves-production.md) — a narrower finding that bears on this claim
 - [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — a narrower finding that bears on this claim
-- [DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.](dmc-superior-doc-short-term-implicit-knowledge.md) — related
+- [Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later](dmc-superior-doc-short-term-implicit-knowledge.md) — related
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) — a narrower finding that bears on this claim
 - [The S&I Corpus 2025 is the first public corpus to provide audio with grammatical error corrections for spoken GEC research](first-audio-gec-corpus-si-2025.md) — related
 - [Delayed feedback shows superior effects compared to immediate feedback](delayed-feedback-superior-effects.md) — related

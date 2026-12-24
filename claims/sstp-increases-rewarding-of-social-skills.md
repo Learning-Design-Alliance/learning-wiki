@@ -45,4 +45,4 @@ Authors' discussion of the observation data: although teachers rewarded academic
 
 
 ## Related Claims
-- [The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)
+- [After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)

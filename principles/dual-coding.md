@@ -154,7 +154,7 @@ Comprehension while the visual is in view, recall a week later, transfer to a ne
 - [Receiving two model answer diagrams improves secondary students' delayed-diagramming text comprehension relative to no model answers](../claims/two-model-answers-improve-comprehension-delayed-diagramming.md) [+W]
 - [Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition](../claims/instructors-prefer-less-effective-draw-framing.md) [-W]
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](../claims/self-constructed-fbd-correlates-with-performance.md) [+W]
-- [Students using visual representations (cards or computer) solved a logic word problem at higher rates than students using the traditional paper-and-pencil method.](../claims/visual-representations-improve-word-problem-solving.md) [+W]
+- [All students given physical cards solved a logic puzzle, against about 63% using paper and pencil and 64% using virtual cards on a computer](../claims/visual-representations-improve-word-problem-solving.md) [+W]
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](../claims/sglm-perceived-visual-learning.md) [+W]
 
 ## Related Principles

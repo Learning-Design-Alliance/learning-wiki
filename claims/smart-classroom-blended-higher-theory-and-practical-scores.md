@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group
-description: Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group
+title: "Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions"
+description: "Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions"
 id: smart-classroom-blended-higher-theory-and-practical-scores
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group
+# Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's theoretical assessment, experimental assessment, and subjective-question scores were significantly higher than the control group's (P < 0.05). [→ Meng Ya 2023](#meng-ya-2023)
+`q2 i?` The experimental group's theoretical assessment, experimental assessment, and subjective-question scores were significantly higher than the control group's (P < 0.05), but objective-question scores did not differ, and the two groups took different forms of the experimental (practical) assessment. [→ Meng Ya 2023](#meng-ya-2023)
 `q2 i?` Table 1 prints theoretical-assessment means of 82.54 ± 8.08 versus 77.58 ± 8.65 (3.429, 0.001*) and subjective-question means of 34.54 ± 3.87 versus 32.02 ± 4.44 (3.524, 0.001*). [→ Meng Ya 2023 (2)](#meng-ya-2023-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Meng Ya, Song Jian, Yu Xiaojing, Xu Xiaoxia, Zhang Hao. (2023). Design and evalu
 
 `q2 · i?` · `causal · r1`
 
-Between-group comparison in a quasi-experimental study of two intact classes taught over a semester. The blended smart-classroom group's scores were "significantly higher than those in the control group (P < 0.05)" on all three measures.
+Between-group comparison in a quasi-experimental study of two intact classes taught over a semester. The blended smart-classroom group's scores were "significantly higher than those in the control group (P < 0.05)" on all three measures. The practical scores (85.61 versus 81.83) are not directly comparable: the experimental group took a four-station OSCE, while the control group drew lots for test items set as short case studies.
 
 > "The scores for the theoretical assessment, experimental assessment, and subjective questions in the experimental group were significantly higher than those in the control group (P < 0.05)."
 

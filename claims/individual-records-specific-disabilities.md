@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations
-description: Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations
+title: "One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication"
+description: "One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication"
 id: individual-records-specific-disabilities
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1037/h0072681"
     title: "Johnson, B. (1920). The use of tests in the evaluation of methods of instruction. *Journal of Educational Psychology, 11*(2), 78-88. [doi:10.1037/h0072681](https://doi.org/10.1037/h0072681)"
     author: Johnson, B.
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations
+# One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 1920 · checked against its sources 2026-10-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A seventh-grade boy was consistently capable in subtraction but never attained a high score in multiplication, illustrating the need for diagnosing specific disabilities. [→ Johnson 1920](#johnson-1920)
+`q1 i?` A seventh-grade boy was consistently capable in subtraction but never attained a high score in multiplication, which the author uses to argue for diagnosing specific disabilities. [→ Johnson 1920](#johnson-1920)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Johnson, B. (1920). The use of tests in the evaluation of methods of instruction. *Journal of Educational Psychology, 11*(2), 78-88. [doi:10.1037/h0072681](https://doi.org/10.1037/h0072681)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Case analysis of one grade VII boy's Cleveland Survey Arithmetic Tests performance (Table X). The article reports "In multiplication this boy never attained a high score, While in subtraction he is consistently capable" and calls the pattern a problem for study.
+Case analysis of one grade VII boy's Cleveland Survey Arithmetic Tests performance (Table X). The article reports "In multiplication this boy never attained a high score, While in subtraction he is consistently capable" and calls it a problem for study why he failed in the simpler forms of division but succeeded in the more complex forms.
 
 > "In multiplication this boy never attained a high score, While in subtraction he is consistently capable. Failure in division in no sense describes his status so far as that process is considered. Why he should have failed in the simpler forms, but succeeded in the more complex forms is a problem for study."
 

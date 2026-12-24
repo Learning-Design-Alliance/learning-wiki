@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test
-description: Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test
+title: "One grade 8 class taught atomic structure through simulation-supported inquiry averaged slightly higher on an 8-mark post-test than a class taught directly, but the printed figures do not support the reported significance"
+description: "One grade 8 class taught atomic structure through simulation-supported inquiry averaged slightly higher on an 8-mark post-test than a class taught directly, but the printed figures do not support the reported significance"
 id: simulation-inquiry-outperformed-direct-teaching-atomic-structures
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3390/educsci10100280"
     title: "Justin Dunn and Umesh Ramnarain. (2020). The Effect of Simulation-Supported Inquiry on South African Natural Sciences Learners’ Understanding of Atomic and Molecular Structures. Educ. Sci. 10(10), 280. https://doi.org/10.3390/educsci10100280"
     author: Justin Dunn and Umesh Ramnarain
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test
+# One grade 8 class taught atomic structure through simulation-supported inquiry averaged slightly higher on an 8-mark post-test than a class taught directly, but the printed figures do not support the reported significance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group (M = 4.29, SD = 2.41) scored significantly higher than the control group (M = 3.65, SD = 1.79) on the post-test, t(66) = 11.9, p < 0.05. [→ Justin Dunn and Umesh Ramnarain 2020](#justin-dunn-and-umesh-ramnarain-2020)
+`q2 i?` The simulation class averaged 4.29 (SD = 2.41) and the directly taught class 3.65 (SD = 1.79) out of 8 on the post-test; the article reports t(66) = 11.9, p < 0.05, but these means and SDs give a t of about 1.2, which is not significant. [→ Justin Dunn and Umesh Ramnarain 2020](#justin-dunn-and-umesh-ramnarain-2020)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Justin Dunn and Umesh Ramnarain. (2020). The Effect of Simulation-Supported Inquiry on South African Natural Sciences Learners’ Understanding of Atomic and Molecular Structures. Educ. Sci. 10(10), 280. https://doi.org/10.3390/educsci10100280
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-A simple randomized control trial with two grade 8 classes of 34 learners each compared post-test means via independent-samples t-test in SPSS. The article reports the experimental group "performed significantly better than the control class"; no effect size is printed.
+Two similar grade 8 classes of 34 learners each were compared on post-test means with an independent-samples t-test. The article calls this a randomized control trial, but whole classes, one per condition, were chosen at random, not learners. The article reports the experimental group "performed significantly better than the control class"; no effect size is printed, and the reported t of 11.9 does not follow from the printed means and SDs.
 
 > "The experimental group who experienced the simulated inquiry (M = 4.29, SD = 2.41) performed significantly better than the control class who experienced a traditional direct teacher approach with no simulated inquiry experience (M = 3.65; SD = 1.79)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t(66) = 11.9 cannot be right: means 4.29 and 3.65 with SDs 2.41 and 1.79 and 34 per group give t of about 1.24 (p about .22).
 
 ## Related Claims
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — a broader claim this one bears on

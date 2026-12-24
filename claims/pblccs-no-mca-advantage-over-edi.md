@@ -46,6 +46,5 @@ Descriptive gain analysis of curiosity questionnaire data: experiment class N_Ga
 
 ## Related Claims
 - [PBLCCS yields greater gains in mathematical critical thinking skill than Explicit Direct Instruction in a Number Theory course](pblccs-improves-mct-more-than-edi.md) — related
-- [PBLCCS produces better N_Gain than EDI on each critical thinking indicator](pblccs-better-n-gain-each-mct-indicator.md) — related
+- [A number theory class taught with problem-based learning and cognitive conflict gained slightly more than a direct-instruction class on four of five critical thinking items, but less on identification](pblccs-better-n-gain-each-mct-indicator.md) — related
 - [EDI qualitatively outperformed DI on MMA normalized gain, though both groups' gains were in the low category](edi-mma-gain-outperforms-di.md) — related
-- [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related

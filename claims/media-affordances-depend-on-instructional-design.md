@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-017-9545-y"
     title: "Jonathan Michael Spector. (2017). Reflections on educational technology research and development. Educational Technology Research and Development. https://doi.org/10.1007/s11423-017-9545-y"
     author: Jonathan Michael Spector
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Media and technology can provide affordances and possibilities not previously available, but effective use depends on good instructional design and training and support for users, as the author concludes from the Clark–Kozma media debate. [→ Jonathan Michael Spector 2017](#jonathan-michael-spector-2017)
+`q1 i?` Media and technology can provide affordances and possibilities not previously available, but effective use depends on good instructional design and training and support for users, as the author concludes from the Clark–Kozma media debate. [→ Jonathan Michael Spector 2017](#jonathan-michael-spector-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Jonathan Michael Spector. (2017). Reflections on educational technology research and development. Educational Technology Research and Development. https://doi.org/10.1007/s11423-017-9545-y
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The author's interpretive takeaway from the Clark–Kozma media debate, stated as a lesson learned rather than an empirical test. He concludes that 'media and technology can provide affordances and possibilities not previously available' while effectiveness still depends on instructional design and support.
 

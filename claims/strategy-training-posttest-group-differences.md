@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures
-description: Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures
+title: "Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test"
+description: "Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test"
 id: strategy-training-posttest-group-differences
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures
+# Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group scored significantly higher than the control group on the posttest objective test. [→ Yang 2017](#yang-2017)
+`q2 i?` On the objective posttest the trained group averaged 74.92 and the control group 72.76; the article calls this significant, but its own statistic (U = 1.605, P = 0.951) does not support that. [→ Yang 2017](#yang-2017)
 `q2 i?` The experimental group scored significantly higher than the control group on the posttest subjective summarizing test, with a smaller SD. [→ Yang 2017 (2)](#yang-2017-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Xiaoling Yang. (2017). On Non-English Majors' Strategy Training in English Readi
 
 `q2 · i?` · `causal · r1`
 
-Posttest comparison of the two groups on the objective test: experimental mean 74.918 (SD 5.880) vs control mean 72.759 (SD 8.490), U-value 1.605 (P=0.951), DF 117, which the article treats as "a significant difference".
+Posttest comparison of the two groups on the objective test: experimental mean 74.918 (SD 5.880) vs control mean 72.759 (SD 8.490), U-value 1.605 (P=0.951), DF 117. The article treats this as "a significant difference" because U is above 1, but 1.605 is below the usual 1.96 threshold and the printed P is not significant.
 
 > "The results of Table 1 showed that there was a significan t difference between two groups in the objective test of the posttest."
 
@@ -61,7 +61,7 @@ Posttest subjective (summarizing) test: experimental mean 17.392 (SD 3.342) vs c
 > "Since F= 5.026>170.01 (57,60), there was a significant difference between the two groups. Moreover, the SD of the experimental group was smaller than that of the control group (3.345 vs. 7.499), a conclusion could be made that students in the experimental group did better in summarizing than students in the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article counts U = 1.605 as significant because it exceeds 1, while printing P = 0.951; the objective-test difference is not significant.
 
 ## Related Claims
 - [Reading strategy training improved reading comprehension for non-English majors over a five-week experiment](strategy-training-improves-reading-comprehension-non-english-majors.md) — related

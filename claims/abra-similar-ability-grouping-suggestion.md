@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: mcnally-et-al-2016
-    resource: "http://www.isrctn.com/ISRCTN18254678"
-    title: "Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe. (2016). ABRA: Online Reading Support — Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN18254678"
+    resource: "https://eric.ed.gov/?id=ED581099"
+    title: "Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe. (2016). ABRA: Online Reading Support — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581099"
     author: Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe
     q: 2
     i: "?"

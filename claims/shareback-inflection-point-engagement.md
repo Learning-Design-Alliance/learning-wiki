@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive
-description: Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive
+title: "A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards"
+description: "A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards"
 id: shareback-inflection-point-engagement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1145/3786228.3786237"
     title: "Ben Swift. (2026). LLMs Unplugged: Teaching Resources for a ChatGPT World. 28th Australasian Computing Education Conference (ACE 2026). https://doi.org/10.1145/3786228.3786237"
     author: Ben Swift
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive
+# A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In delivered workshops the room's engagement visibly shifts after groups share their generated text, and the questions participants ask about LLMs become more incisive from that point onward. [→ Ben Swift 2026](#ben-swift-2026)
+`q1 i?` The author observed that the room livens up after groups first share their generated text, and that the questions participants ask about LLMs are often more incisive from that point. [→ Ben Swift 2026](#ben-swift-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ben Swift. (2026). LLMs Unplugged: Teaching Resources for a ChatGPT World. 28th Australasian Computing Education Conference (ACE 2026). https://doi.org/10.1145/3786228.3786237
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Practitioner observation across repeated deliveries of the Fundamentals lessons at the Australian National University. The author reports “there is an inflection point after the first “shareback” of the newly-generated text” and that questions become more incisive from that point.
+Practitioner observation across repeated deliveries of the Fundamentals lessons at the Australian National University. The author reports “there is an inflection point after the first “shareback” of the newly-generated text” and that questions are often more incisive from that point. Neither engagement nor learning was measured, and there was no comparison group.
 
 > "there is an inflection point after the first “shareback” of the newly-generated text. TheTraininglesson is necessary set-up, but the room really starts to buzz duringGenerationwhen we go around the room and people get to share what came out of their new model"
 

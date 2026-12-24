@@ -140,10 +140,10 @@ Adult knowledge, adult practice, the young person's regulation with the adult pr
 ## Claims
 
 - [Educator social-emotional competency and wellbeing contribute to warm student-teacher relationships and to trusted adults who model stress management for students](../claims/educator-wellbeing-supports-student-relationships.md) [+W]
-- [Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys](../claims/pcr-protects-girls-not-boys.md) [~W]
+- [Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys](../claims/pcr-protects-girls-not-boys.md) [~W]
 - [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](../claims/behavioral-parent-training-parenting-behaviors-smd-070.md) [+W]
 - [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](../claims/no-coaching-effect-on-teacher-self-reports.md) [-W]
-- [Positive changes were also observed in the parents of PCMC-A children, including parenting stress, confidence, and observed parent-child interaction](../claims/pcmc-a-parent-outcome-changes.md) [+W]
+- [Parents in a family-based attention training program (PCMC-A) showed greater positive changes than parents in two comparison groups](../claims/pcmc-a-parent-outcome-changes.md) [+W]
 - [Schools and volunteers welcomed the programme, but full school engagement and parental engagement were challenging to secure](../claims/sarp-implementation-challenges.md) [~W]
 - [Most SM interventions involved training and indirect work with parents and school staff rather than direct work with the child](../claims/sm-indirect-delivery-dominant.md) [+W]
 

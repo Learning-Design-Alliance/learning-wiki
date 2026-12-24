@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The abbreviated 21-item German CTt shows adequate reliability and a unidimensional factor structure for primary school children
-description: The abbreviated 21-item German CTt shows adequate reliability and a unidimensional factor structure for primary school children
+title: "The abbreviated 21-item German CTt had modest internal consistency (alpha .64), which its authors judge adequate for the age group, and a one-factor structure in third and fourth graders"
+description: "The abbreviated 21-item German CTt had modest internal consistency (alpha .64), which its authors judge adequate for the age group, and a one-factor structure in third and fourth graders"
 id: abbreviated-ctt-reliability-primary-school
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2021.104425"
     title: "Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M. (2022). A Cognitive Definition of Computational Thinking in Primary Education. Computers & Education, 179, 104425. https://doi.org/10.1016/j.compedu.2021.104425"
     author: "Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2021.104425"
     title: "Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M. (2022). A Cognitive Definition of Computational Thinking in Primary Education. Computers & Education, 179, 104425. https://doi.org/10.1016/j.compedu.2021.104425"
     author: "Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# The abbreviated 21-item German CTt shows adequate reliability and a unidimensional factor structure for primary school children
+# The abbreviated 21-item German CTt had modest internal consistency (alpha .64), which its authors judge adequate for the age group, and a one-factor structure in third and fourth graders
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The abbreviated CTt showed Cronbach's alpha of .637 and omega of .638 in the primary school sample. [→ Tsarava 2022](#tsarava-2022)
-`q3 i?` Exploratory factor analysis substantiated a one-factor solution for the abbreviated CTt. [→ Tsarava 2022 (2)](#tsarava-2022-2)
+`q1 i?` The abbreviated CTt showed Cronbach's alpha of .637 and omega of .638 in the primary school sample. [→ Tsarava 2022](#tsarava-2022)
+`q1 i?` Exploratory factor analysis substantiated a one-factor solution for the abbreviated CTt. [→ Tsarava 2022 (2)](#tsarava-2022-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M. (2022). A Cognitive Definition of Computational Thinking in Primary Education. Computers & Education, 179, 104425. https://doi.org/10.1016/j.compedu.2021.104425
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Psychometric analysis of the abbreviated CTt in 192 third and fourth graders. Alpha was .637 and the omega coefficient was .638 (95% CI [.55, .71]); the authors judge this adequate "considering the young population it was administered to and its speeded administration".
 
@@ -55,7 +55,7 @@ Psychometric analysis of the abbreviated CTt in 192 third and fourth graders. Al
 
 Tsarava, K., Moeller, K., Román-González, M., Golle, J., Leifheit, L., Butz, M. V., & Ninaus, M. (2022). A Cognitive Definition of Computational Thinking in Primary Education. Computers & Education, 179, 104425. https://doi.org/10.1016/j.compedu.2021.104425
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Exploratory factor analysis of the abbreviated CTt scores; the scree plot and elbow criterion supported a one-factor solution, in line with prior findings on the original 28-item CTt in older students.
 

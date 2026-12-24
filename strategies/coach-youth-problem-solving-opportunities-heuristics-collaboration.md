@@ -40,7 +40,7 @@ The article recommends that pedagogical perspectives promoting practical applica
 
 ## Claims
 
-- [Youth motivation to persist in everyday problem-solving is minimal, costing them collaboration and new knowledge](../claims/minimal-persistence-everyday-problem-solving-youth.md) [+W]
+- [Some high school students left everyday problem-solving projects unfinished, which the author says cost them chances to collaborate and learn new science](../claims/minimal-persistence-everyday-problem-solving-youth.md) [+W]
 
 ## Related Strategies
 

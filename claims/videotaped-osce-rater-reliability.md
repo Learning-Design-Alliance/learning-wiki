@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` A videotaped OSCE rater study found high construct validity, moderate inter-rater reliability, and high internal consistency. [→ El Sherif Reem 2024](#el-sherif-reem-2024)
-`q3 i?` The findings suggest the rater need not be a specific person, making OSCEs more accessible and practical to run. [→ El Sherif Reem 2024 (2)](#el-sherif-reem-2024-2)
+`q2 i?` The review's authors take this to mean that the rater need not be a specific person, which would make OSCEs more accessible and practical to run; this was not tested. [→ El Sherif Reem 2024 (2)](#el-sherif-reem-2024-2)
 
 ## Evidence
 

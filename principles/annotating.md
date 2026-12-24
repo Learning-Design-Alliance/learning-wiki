@@ -115,7 +115,7 @@ Part 1 should weaken if well-selected learner highlighting fails to improve perf
 - [Learners using annotations report higher self-assessed knowledge gain than learners using hyperlinks](../claims/annotations-higher-self-assessed-knowledge-gain.md) [+W]
 - [Tablet-supported annotation and sharing is associated with higher performance on procedural, equation-based exam questions](../claims/tablet-annotation-higher-procedural-performance.md) [~W]
 - [Tablet-supported annotation and sharing is associated with lower performance on theoretical, extended-response exam questions](../claims/tablet-annotation-lower-theoretical-performance.md) [-W]
-- [AOT group scored significantly higher on texts 3 and 4 but not on texts 1 and 2](../claims/aot-significant-texts-3-4-only.md) [~W]
+- [In an EFL listening test, students given audio only scored significantly higher than students given video on two of four texts, with no significant difference on the other two](../claims/aot-significant-texts-3-4-only.md) [~W]
 
 ## Related Principles
 - [Note-taking](note-taking.md) — annotation is note-taking anchored directly to a source text

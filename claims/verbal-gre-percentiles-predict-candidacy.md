@@ -48,5 +48,5 @@ Mann-Whitney test and column analysis comparing GRE percentiles with candidacy e
 ## Related Claims
 - [GRE scores and undergraduate GPA do not predict PhD candidacy exam outcomes](gre-scores-gpa-no-candidacy-prediction.md) — reports the opposite
 - [Quantitative GRE percentiles negatively correlate with PhD time to degree for all students, females, and international students](gre-quant-percentiles-correlated-ttd.md) — related
-- [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
+- [Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students](gre-scores-ttd-demographic-specific.md) — related
 - [GRE verbal and quantitative scores correlated with course average, first-year graduate GPA, and exit exam scores in a medical physics graduate cohort](gre-quantitative-verbal-correlated-coursework-outcomes.md) — related

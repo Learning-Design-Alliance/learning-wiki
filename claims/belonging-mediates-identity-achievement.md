@@ -52,7 +52,7 @@ The review reports, citing Song et al. (2024), that "belonging mediated the rela
 
 ## Related Claims
 - [SRL partially mediates the positive relations of both academic value and school belonging to mastery orientation among African American and Latino adolescents](srl-partially-mediates-identity-mastery.md) — related
-- [School belonging mediates the higher intrinsic motivation of Dominican children relative to European-American peers](school-belonging-mediation-dominican-intrinsic-motivation.md) — related
+- [Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers](school-belonging-mediation-dominican-intrinsic-motivation.md) — related
 - [Belongingness is more strongly associated with academic achievement among marginalized students than among white students](belonging-achievement-stronger-marginalized-students.md) — related
 - [Individual-difference themes (academic motivation, emotional stability, gender, race and ethnicity) are associated with school belonging](individual-difference-themes-school-belonging.md) — related
 - [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — a broader claim this one bears on

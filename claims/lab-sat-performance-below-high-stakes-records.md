@@ -47,7 +47,7 @@ Paired t-test comparison of participants' study SAT equivalence performance with
 
 
 ## Related Claims
-- [State assessment gains in New York substantially exceeded NAEP gains for the same cohorts, raising questions about the validity of test-score gains under high-stakes accountability](state-naep-gain-discrepancy-test-inflation.md) — related
+- [State assessment gains in New York far exceeded NAEP gains in grade 4 and 8 reading and grade 8 math, but not grade 4 math, raising questions about the validity of test-score gains under high-stakes accountability](state-naep-gain-discrepancy-test-inflation.md) — related
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
 - [Women scored about 33 SAT-M points lower than men who took the same math course and received the same grade](women-33-sat-points-lower-matched-course-grade.md) — related
 - [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — related

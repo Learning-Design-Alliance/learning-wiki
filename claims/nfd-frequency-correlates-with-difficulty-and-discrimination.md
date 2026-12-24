@@ -51,7 +51,7 @@ Pearson correlation analysis of NFD frequency against item DF and DS in both tes
 - [Reducing MCQs from five to three options slightly raises item difficulty index without a statistically significant difference](three-option-mcq-difficulty-index-slightly-higher.md) — related
 - [Two-distractor MCQs contain fewer item-writing flaws and more frequently have all distractors functional compared with three-distractor MCQs](two-distractor-items-fewer-flaws-more-functional.md) — related
 - [Three-option MCQ items tend to discriminate better between high and low performers than five-option items, but not significantly](three-option-mcq-discrimination-index-higher-not-significant.md) — related
-- [Three- and five-option MCQ tests show comparable reliability in senior medical student assessments](three-vs-five-option-mcq-comparable-reliability.md) — related
+- [Cutting multiple-choice questions from five options to three did not significantly change test reliability for senior medical students](three-vs-five-option-mcq-comparable-reliability.md) — related
 - [High-scoring students produce more poor-functioning and non-functioning distractors than moderate/poor-scoring students](non-functioning-distractors-high-scorers.md) — related
 - [Functional distractors per item correlate negatively with difficulty index and positively with discrimination index, but far from perfectly](fds-item-correlations-difi-disi.md) — related
 - [The relationship between item difficulty and discrimination describes a dome, and reducing options did not significantly affect this relationship](mcq-difficulty-discrimination-dome-relationship.md) — related

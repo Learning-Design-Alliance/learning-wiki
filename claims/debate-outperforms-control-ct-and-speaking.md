@@ -68,7 +68,7 @@ Independent sample t-test comparing speaking posttests of the debate group (mean
 
 ## Related Claims
 - [WSDC debate instruction significantly improved tenth-grade EFL students' critical thinking achievement within the experimental group](wsdc-debate-improves-efl-critical-thinking.md) — a narrower finding that bears on this claim
-- [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](wsdc-debate-improves-efl-speaking-skill.md) — a narrower finding that bears on this claim
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](wsdc-debate-improves-efl-speaking-skill.md) — a narrower finding that bears on this claim
 - [ESP university students taught with the 6+1 trait writing model had a higher critical thinking post-test mean than control-group peers, with no between-group test reported](six-plus-one-trait-model-critical-thinking-posttest-advantage.md) — related
 - [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related

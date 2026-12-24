@@ -23,7 +23,7 @@ The article develops a three-tiered analytical framework that considers challeng
 
 ### Claims
 
-- [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](../claims/user-experience-challenges-srl-recommenders.md) [+W]
+- [Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design](../claims/user-experience-challenges-srl-recommenders.md) [+W]
 
 ## Related Research Methods
 -

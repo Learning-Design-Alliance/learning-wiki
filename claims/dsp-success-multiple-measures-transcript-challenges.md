@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: bracco-2019
-    resource: "https://www.calstate.edu/eo/EO-1110.html"
-    title: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://www.calstate.edu/eo/EO-1110.html"
+    resource: "https://eric.ed.gov/?id=ED595731"
+    title: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED595731"
     author: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N."
     q: 2
     i: "?"
     kind: qualitative
     rigour: "?"
   - id: bracco-2019-2
-    resource: "https://www.calstate.edu/eo/EO-1110.html"
-    title: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://www.calstate.edu/eo/EO-1110.html"
+    resource: "https://eric.ed.gov/?id=ED595731"
+    title: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED595731"
     author: "Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N."
     q: 2
     i: "?"

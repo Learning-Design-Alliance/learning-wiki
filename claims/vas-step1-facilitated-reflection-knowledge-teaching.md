@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Step 1 (Work on an activity) of the VAS facilitated participants' reflection on both their knowledge and their teaching experiences"
-description: "Step 1 (Work on an activity) of the VAS facilitated participants' reflection on both their knowledge and their teaching experiences"
+title: "In an online course for mathematics mentors, participants asked to work on a mathematical problem first reflected on both their own knowledge and their teaching experience"
+description: "In an online course for mathematics mentors, participants asked to work on a mathematical problem first reflected on both their own knowledge and their teaching experience"
 id: vas-step1-facilitated-reflection-knowledge-teaching
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-025-10538-2"
     title: "Cosette Crisan, Eirini Geraniou. (2025). Designing for actively engaging with mathematics education research in mentoring practice: a Vignette Activity Sequence approach. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10538-2"
     author: Cosette Crisan, Eirini Geraniou
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Step 1 (Work on an activity) of the VAS facilitated participants' reflection on both their knowledge and their teaching experiences
+# In an online course for mathematics mentors, participants asked to work on a mathematical problem first reflected on both their own knowledge and their teaching experience
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Presenting a mathematical situation and prompting initial thoughts led participants to reflect on their own knowledge and teaching experiences. [→ Cosette Crisan 2025](#cosette-crisan-2025)
+`q1 i?` When the first step presented a mathematical situation and asked for initial thoughts, participants' comments reflected on their own knowledge and teaching experiences. [→ Cosette Crisan 2025](#cosette-crisan-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Cosette Crisan, Eirini Geraniou. (2025). Designing for actively engaging with mathematics education research in mentoring practice: a Vignette Activity Sequence approach. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10538-2
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Analysis of participants' written comments in Step 1 of the vignette, illustrated by participants' responses to the students-and-professors equation problem. The authors state "this step facilitated reflection on both knowledge and teaching experiences".
+Analysis of the forum posts of nine participants, selected from 222 because they took part consistently, with no comparison group. Step 1 of the vignette is illustrated by participants' responses to the students-and-professors equation problem. The authors state "this step facilitated reflection on both knowledge and teaching experiences".
 
 > "It is evident that this step facilitated reflection on both knowledge and teaching experiences."
 

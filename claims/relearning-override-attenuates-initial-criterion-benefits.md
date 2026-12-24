@@ -71,4 +71,4 @@ Replication in Experiment 2, identical to Experiment 1 except it added a one-mon
 - [Effects of initial learning criterion persisted across relearning sessions on Experiment 2 interim tests but weakened with successive relearning](initial-criterion-persists-interim-tests-exp2.md) — related
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Initial learning criterion effects do not reemerge after a one-month retention interval, and forgetting rates seem equivalent regardless of prior learning level](no-criterion-effect-reemergence-one-month-delay.md) — related
-- [The number of relearning sessions had a marked effect on retention (ηp2 = .57 in Experiment 1; ηp2 = .71 in Experiment 2)](relearning-sessions-marked-retention-gains.md) — related
+- [Recall of foreign-language word pairs at the start of each weekly session rose markedly as relearning sessions accumulated, in two experiments](relearning-sessions-marked-retention-gains.md) — related

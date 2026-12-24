@@ -48,6 +48,6 @@ Estimated marginal means under the 95% confidence interval (Table 4): female exp
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — a broader claim this one bears on
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](webquest-enhances-spiritual-intelligence-experimental.md) — a broader claim this one bears on
 - [Gender and group interact significantly in the WebQuest effect on spiritual intelligence](gender-group-interaction-webquest-spiritual-intelligence.md) — a broader claim this one bears on
 - [No significant main effects of gender or class, and no significant class-by-group interaction, on spiritual intelligence gains](no-gender-class-main-effects-webquest-spiritual-intelligence.md) — related

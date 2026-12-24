@@ -41,7 +41,7 @@ The article's concluding recommendation is that "The decisive condition for the 
 - [Future teachers show low motivation for polylingual subject teaching, with 73.2% saying it is unnecessary and 87.2% not self-learning subjects in a second language](../claims/low-future-teacher-motivation-polylingual-teaching.md) [+W]
 - [Few future teachers master operational competencies for polylingual teaching, from 17% able to plan to 7% able to analyze and evaluate results](../claims/low-operational-skills-polylingual-teaching.md) [+W]
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](../claims/predominantly-low-medium-initial-formation-levels.md) [+W]
-- [Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies](../claims/superficial-polylingual-knowledge-future-teachers.md) [+W]
+- [At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies](../claims/superficial-polylingual-knowledge-future-teachers.md) [+W]
 
 ## Related Patterns
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners

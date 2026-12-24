@@ -48,6 +48,6 @@ Retention post-test two months after training in the same randomized trial; all 
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [After a 107–161 day interval, resident teams' leadership and teamwork scores were higher than at the end of the first simulation day, and task management and global scores had not changed significantly](nontechnical-skill-retention-partial-after-months.md) — related
 - [Teams' global non-technical performance improved after the first training day but did not improve further at the delayed third simulation](global-nontechnical-performance-gain-not-retained.md) — related
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Peer debriefers' non-technical crisis-management skill scores rose from pre-test to post-test and retention test in within-group comparisons](peer-debriefer-own-skill-improvement.md) — related
 - [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related

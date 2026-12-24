@@ -12,8 +12,8 @@ newest_evidence: 2024
 recheck_by: 2027
 sources:
   - id: sacramento-county-office-of-education-transforming-schools-into-centers-of-wellness-2024
-    resource: "https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
-    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
+    resource: "https://eric.ed.gov/?id=ED655787"
+    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://eric.ed.gov/?id=ED655787"
     author: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness"
     q: 2
     i: "?"

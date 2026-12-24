@@ -43,7 +43,7 @@ The article describes WTC in a second language via the model of MacIntyre et al.
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](../claims/motivation-correlates-with-l2-wtc-turkish-efl.md) [+W]
 - [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
 - [Only the smallest class differs significantly from the other two; classes of 10 and 15 do not differ significantly](../claims/tukey-smallest-class-differs-only.md) [+W]
-- [WTC decreases as class size increases on both talk-time and turns of talk](../claims/wtc-decreases-as-class-size-increases.md) [+W]
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](../claims/wtc-decreases-as-class-size-increases.md) [+W]
 
 ## Related Theories
 

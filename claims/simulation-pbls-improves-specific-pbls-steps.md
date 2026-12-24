@@ -65,7 +65,7 @@ Checklist-item analysis in the same pilot. The article reports Cohen's d > 1 for
 
 ## Related Claims
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](rett-caregivers-low-baseline-pbls-proficiency.md) — related
-- [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](simulation-pbls-improves-rett-caregiver-performance.md) — a broader claim this one bears on
+- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](simulation-pbls-improves-rett-caregiver-performance.md) — a broader claim this one bears on
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback](real-time-feedback-improves-compression-30-2-cycles.md) — a narrower finding that bears on this claim

@@ -60,6 +60,6 @@ Categorization of sampled Physics 1A questions (N=150 in 2010, N=200 in 2011) on
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](student-mcq-repository-quality.md) — related
 - [Student answer categories for the model-definition question map onto levels and themes previously reported in the literature, such as Grosslight et al.'s Level 1 and models-as-exact-replicas](model-conception-categories-map-to-literature.md) — related
 - [K2 MCQs under Bloom's taxonomy rose from 84 (35.0%) to 123 (51.3%) and K1 items fell from 156 to 117 from pre-training to post-training, in one uncontrolled pre-post study](fdp-increases-k2-cognitive-level-items.md) — related
-- [Student-generated MCQs are mostly of good or high quality, especially when students receive question-writing instruction, but higher-order skill testing is rarely reported](student-mcq-quality-guidance.md) — related
+- [Medical students' own multiple-choice questions are mostly reported as good or high quality, but few studies report whether they test higher-order skills](student-mcq-quality-guidance.md) — related
 - [Curriculum and test analyses using the original taxonomy repeatedly showed heavy emphasis on Knowledge-category objectives](original-taxonomy-analyses-knowledge-emphasis.md) — reports the opposite
 - [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related

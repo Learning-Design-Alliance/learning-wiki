@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Total se
 ## Related Claims
 - [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](boppps-blended-higher-academic-self-efficacy.md) — related
 - [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — related
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related

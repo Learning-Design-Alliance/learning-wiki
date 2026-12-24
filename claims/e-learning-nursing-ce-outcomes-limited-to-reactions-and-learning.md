@@ -49,7 +49,7 @@ Systematic review of systematic reviews (SRSRs) of e-learning in nursing continu
 
 - [E-learning improves nurses' knowledge in continuing education on many topics, but effects are mixed and classroom learning was superior for drug dose calculations](e-learning-nurse-knowledge-mixed-effects.md)
 - [Nurses generally report satisfaction with e-learning in continuing education, though dissatisfaction arises from technical difficulties and preference for face-to-face formats](nurse-satisfaction-e-learning-ce-mixed-drivers.md)
-- [E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation](e-learning-nurse-skills-mixed-effects.md)
+- [Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect](e-learning-nurse-skills-mixed-effects.md)
 - [Korean simulation-based IPE studies report high satisfaction but concentrate on Kirkpatrick levels 1 and 2, with no study measuring level 4 training efficacy](korean-sim-ipe-kirkpatrick-levels-1-2-only.md)
 - [No included systematic review reported outcomes on nurses' practice change (Kirkpatrick level 3), so the transfer of e-learning to practice remains unknown](no-behavior-outcomes-e-learning-nursing-ce.md)
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related

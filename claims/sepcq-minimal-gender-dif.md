@@ -47,7 +47,7 @@ DIF analysis with women (N = 358) as reference group and men (N = 90) as focal g
 ## Related Claims
 - [DIF analyses indicate the vast majority of MAP Growth items show negligible differential item functioning across gender and racial/ethnic groups](map-growth-negligible-dif-gender-race-ethnicity.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
-- [Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit](ctck-dif-dtf-results.md) — related
+- [A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group](ctck-dif-dtf-results.md) — related
 - [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related
 - [Rewording FCI questions with feminine and everyday contexts does not change the gender gap, and DIF analyses show no consistent pattern of items favoring men](question-wording-not-a-gap-factor.md) — related
 - [Mantel-Haenszel analysis flags three iCMA questions with significant male bias, all requiring interpretation of multi-dimensional diagrams](male-bias-multidimensional-diagram-questions.md) — related

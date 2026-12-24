@@ -45,7 +45,7 @@ Regression-adjusted result of the controlled simulation trial on pauses during c
 
 
 ## Related Claims
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related
 - [Only half of the facultative-group participants chose to use the app, and the authors attribute actual use to differences in familiarization](half-facultative-used-app-familiarization.md) — related
 - [The feedback group shows longer hands-off time and total CPR time than the control group in 30:2 cycles](feedback-group-longer-hands-off-time.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related

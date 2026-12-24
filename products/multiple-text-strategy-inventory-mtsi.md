@@ -24,7 +24,7 @@ A 15-item questionnaire developed by Ivar Bråten and colleagues to assess under
 ### Claims
 
 - [Self-reported accumulation negatively predicts intertextual comprehension while cross-text elaboration positively predicts it, after controlling for prior knowledge](../claims/strategies-predict-intertextual-comprehension.md) [+M]
-- [Accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [+W]
+- [Self-reported accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [+W]
 - [Self-reported multiple-text strategies did not predict intratextual comprehension, where prior knowledge was the unique predictor](../claims/strategies-not-predict-intratextual-comprehension.md) [~W]
 - [External validity of the special-issue strategy measures was mixed: low-to-moderate comprehension correlations for Bräten and Strømsø and Magliano et al., indeterminate for Schellings and Winne and Muis](../claims/external-validity-mixed-across-new-strategy-instruments.md) [+W]
 

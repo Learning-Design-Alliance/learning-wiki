@@ -29,7 +29,7 @@ A ten-item, five-point Likert self-report instrument adapted from Brooke's Syste
 
 - [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](../claims/icub-storytelling-sus-76-good-usability.md) [+W]
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](../claims/factria-chatbot-usability-sus-70-84.md) [+W]
-- [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
+- [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](../claims/tibetcpr-high-usability-sus-84-3.md) [+W]
 
 ## Related Products and Programmes

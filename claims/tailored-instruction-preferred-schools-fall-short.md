@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Vast majorities prefer tailored instruction over whole group instruction, but only a minority think schools currently do a good job supporting learner variability
-description: Vast majorities prefer tailored instruction over whole group instruction, but only a minority think schools currently do a good job supporting learner variability
+title: "Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability"
+description: "Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability"
 id: tailored-instruction-preferred-schools-fall-short
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Vast majorities prefer tailored instruction over whole group instruction, but only a minority think schools currently do a good job supporting learner variability
+# Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`

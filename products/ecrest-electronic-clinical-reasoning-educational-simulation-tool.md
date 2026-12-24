@@ -27,7 +27,7 @@ eCREST is an online patient-simulation software tool developed by its authors fo
 ### Claims
 - [Both PA and medical students improve diagnostic accuracy during eCREST cases, with PAs starting higher and medical students improving more steeply](../claims/both-groups-improve-diagnostic-accuracy-ecrest.md) [+M]
 - [eCREST improved final-year medical students' ability to gather essential information from patients compared with teaching as usual](../claims/ecrest-improved-essential-information-gathering.md) [+M]
-- [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](../claims/ecrest-high-student-acceptability.md) [+M]
+- [Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams](../claims/ecrest-high-student-acceptability.md) [+M]
 
 ## Related Products and Programmes
 -

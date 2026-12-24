@@ -52,4 +52,4 @@ Outcome-type subgroup analysis across writing (8 studies), speaking (8), multipl
 - [Students using AI-driven EFL tools showed notable improvements in vocabulary, grammar, speaking fluency, and comprehension compared to traditional methods, per the review's synthesis](ai-efl-skill-improvements-vs-traditional.md) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Extensive reading shows small-to-medium significant positive effects on every measured language domain, including vocabulary, reading comprehension, and general proficiency](er-effects-across-language-domains.md) — related
-- [Demonstration technique significantly improves the vocabulary and grammar element of speaking in EFL learners](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
+- [EFL students taught speaking with a demonstration technique scored higher on vocabulary and grammar after the teaching than before it](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related

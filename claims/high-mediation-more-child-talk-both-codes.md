@@ -50,4 +50,4 @@ Results section of the classroom observation study: "high mediation was associat
 - [Elaborated coding was associated with higher reading scores among the observed children](elaborated-coding-higher-reading-scores.md) — related
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](mediation-ses-interaction-elaborated-utterances.md) — related
 - [Reducing the number of children in a presentation and letting them describe similarities and differences made children's knowledge visible to the teacher](small-presentation-groups-make-learning-visible.md) — related
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](qt-increases-explanations-cumulative-exploratory-talk.md) — related
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](qt-increases-explanations-cumulative-exploratory-talk.md) — related

@@ -48,5 +48,5 @@ Comparison of diagnostic performance measures between the two halves of the asse
 ## Related Claims
 - [Fifty lesions of in vivo practice with self-administered feedback were sufficient to meet the PIVI criteria in this single-endoscopist program](fifty-lesions-sufficient-pivi.md) — related
 - [Performance trends across blocks of 50 lesions in one uncontrolled pre-post study: specificity and NPV rose in both halves, while sensitivity rose only in the first half and accuracy only in the second](learning-curve-blocks-of-50-lesions.md) — related
-- [Most optical diagnosis performance parameters fell significantly from before to after a 6-month non-practice period without a refresher course, with specificity most affected, in one uncontrolled pre-post study](non-practice-period-drops-od-performance.md) — related
+- [After six months without practice, one endoscopist’s accuracy and specificity in optical diagnosis fell and took 150 to 200 further lesions to recover, while sensitivity held](non-practice-period-drops-od-performance.md) — related
 - [A self-administered learning program combining still pictures with an in vivo practice phase achieves expert-level optical diagnosis of diminutive colorectal lesions](self-administered-program-expert-optical-diagnosis.md) — related

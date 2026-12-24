@@ -47,4 +47,4 @@ In the same RCT, the 20-item knowledge test showed the BAM game group mean of 17
 ## Related Claims
 - [Nursing students using the BAM serious game achieved higher burn-assessment skill scores than students receiving feedback lectures](bam-game-higher-burn-assessment-skills.md) — related
 - [Both teaching approaches raised mean knowledge scores above the 70% sufficiency threshold, but only the game group's mean skill score did](both-methods-knowledge-above-threshold-only-game-skills.md) — related
-- [BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations](bam-game-station-level-skill-advantage.md) — related
+- [A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics](bam-game-station-level-skill-advantage.md) — related

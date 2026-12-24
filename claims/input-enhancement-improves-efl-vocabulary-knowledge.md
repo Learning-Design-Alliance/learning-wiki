@@ -52,5 +52,5 @@ Paired t-test on the 20-learner Input Enhancement group's 50-item vocabulary pre
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — a broader claim this one bears on
 - [The Vocabulary Self-Selection group outperformed the Input Enhancement group on the seen achievement posttest](vss-outperforms-input-enhancement-seen-posttest.md) — related
 - [The Vocabulary Self-Selection group also outperformed the Input Enhancement group on the unseen posttest](vss-outperforms-input-enhancement-unseen-posttest.md) — related
-- [Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers](audio-input-enhancement-improves-intensifier-posttest.md) — related
+- [EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them](audio-input-enhancement-improves-intensifier-posttest.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related

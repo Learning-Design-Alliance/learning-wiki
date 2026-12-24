@@ -46,7 +46,7 @@ Randomised controlled trial: 39 educator groups randomly assigned to three condi
 
 
 ## Related Claims
-- [Both experimental and control teachers reduced fractions errors, with greater reduction in the lesson study with resource kit group](fraction-errors-reduced-both-groups-greater-in-experimental.md) — related
+- [Both experimental and control teachers made fewer fractions errors at post-test, with a larger drop in the lesson study with resource kit group, though no between-group test is reported](fraction-errors-reduced-both-groups-greater-in-experimental.md) — related
 - [Primary four students taught with a variation-theory-designed lesson were far more likely to give a correct, properly explained answer about 'equal shares' in fractions than comparison-group students](variation-theory-fraction-lesson-outperforms-comparison.md) — related
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related
 - [Coded features of new curriculum materials show no significant association with student outcomes](curriculum-material-features-no-significant-association.md) — reports the opposite

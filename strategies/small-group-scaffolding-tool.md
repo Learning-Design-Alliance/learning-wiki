@@ -31,7 +31,7 @@ Standard scaffolding theory (contingency, fading, transfer of responsibility) is
 #### Constraints
 - Teachers in the source study found Step 4 (content support) the hardest step to limit — the impulse to over-explain persisted even after training, and over-explaining caused Steps 5–6 to be skipped
 - The tool changed teachers' *behavior* (more diagnosis, more process support, more student participation) but did not significantly change the *contingency* of the content support they gave (p = .134) — training changed which steps teachers used, not necessarily how well-calibrated their content explanations were
-- Step 5 (checking whether the group can continue unaided) is precisely the "timely fading" check that [Students' application of teacher support predicts accurate answers in small-group work](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~W] found necessary for students to actually apply support afterward — skipping straight from Step 4 to withdrawal risks the same untimely-fading failure mode documented in that separate study
+- Step 5 (checking whether the group can continue unaided) is precisely the "timely fading" check that [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~W] found necessary for students to actually apply support afterward — skipping straight from Step 4 to withdrawal risks the same untimely-fading failure mode documented in that separate study
 #### Implementation Variability
 - The six steps can be introduced as a flowchart teachers consult in the moment; the source study paired this with ongoing coaching rather than a one-time training session
 

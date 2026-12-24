@@ -46,7 +46,7 @@ The report offers this as an authors' argument for the educative value of human-
 
 ## Related Claims
 - [A 2007 report on an online peer-assisted learning community asserts, citing no studies, that peer coaching has proved a highly effective form of teacher professional development in the UK, US and other countries since the 1980s](peer-coaching-supports-teacher-professional-development.md) — related
-- [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](pktp-plc-supported-implementation.md) — related
+- [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](pktp-plc-supported-implementation.md) — related
 - [Developing professional learning communities appears to hold considerable promise for capacity building for sustainable improvement](plcs-hold-promise-for-capacity-building.md) — related
 - [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — related
 - [The article claims methodical preparation should build teachers' abilities to set educational goals, analyze teaching kits, and design lesson models](methodical-preparation-teacher-abilities-goals-kits-lessons.md) — related

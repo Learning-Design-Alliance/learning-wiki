@@ -45,7 +45,7 @@ Scheffe posthoc tests following one-way ANOVAs on error correction test scores f
 
 
 ## Related Claims
-- [DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.](dmc-superior-doc-short-term-implicit-knowledge.md) — related
+- [Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later](dmc-superior-doc-short-term-implicit-knowledge.md) — related
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) — a broader claim this one bears on
 - [All four written CF types, including metalinguistic code CF, outperformed the control group on the delayed posttest of explicit L2 knowledge two weeks later.](cf-type-explicit-long-term-benefits.md) — related
 - [Language analytic ability mediated the effectiveness of DOC rather than that of DMC.](language-analytic-ability-mediated-doc-not-dmc.md) — related

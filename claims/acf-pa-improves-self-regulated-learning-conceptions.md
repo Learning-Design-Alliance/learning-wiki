@@ -47,5 +47,5 @@ Quasi-experiment measuring self-regulated learning conceptions via a questionnai
 ## Related Claims
 - [Students using the ACF-PA approach showed significantly higher intrinsic motivation than students using the C-PA approach, with no significant difference in extrinsic motivation](acf-pa-improves-intrinsic-motivation.md) — related
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related
-- [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — related
+- [University students scored higher on a domain knowledge test (large effect) and concept maps (medium effect) after a 45-minute reading and essay-writing task, with no comparison group](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related

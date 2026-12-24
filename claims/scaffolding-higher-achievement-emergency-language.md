@@ -45,8 +45,8 @@ In an 8-week quasi-experiment with 217 valid undergraduates (112 scaffolding, 10
 Problems in the article itself, found on checking this page against it: Pre-test means disagree inside the article: Table 3 gives 36.75 and 35.84, the text gives 45.08 and 44.97. The post-test result is internally consistent.
 
 ## Related Claims
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group"
-description: "Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group"
+title: "4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group"
+description: "4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group"
 id: webquest-enhances-spiritual-intelligence-experimental
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group
+# 4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANCOVA revealed a statistically significant difference at α≤0.05 in means between experimental and control groups attributed to using WebQuest in enhancing spiritual intelligence, for the benefit of the experimental group. [→ Jwaifell et al. 2015](#jwaifell-et-al-2015)
+`q2 i?` After adjusting for the pre-test, self-rated spiritual intelligence was significantly higher in the WebQuest groups than in the untreated control groups (post-test means 2.27 vs 1.96 on a three-point scale), with a larger difference among girls. [→ Jwaifell et al. 2015](#jwaifell-et-al-2015)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mustafa Jwaifell, Reham Al-Mouhtadi & Intisar Aldarabah. (2015). Effectiveness o
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental two-groups pretest-posttest design with an untreated control group; 134 4th graders in Ma'an, Jordan, distributed into 6 groups. ANCOVA on posttest scores adjusting for pretest gave F = 84.814, Sig = 0.000 for Group, described as "significant differences between the Means of Experimental and Control Groups".
+Quasi-experimental two-groups pretest-posttest design with an untreated control group; 134 4th graders in Ma'an, Jordan, distributed into 6 groups. The children rated themselves on 22 items (rarely, sometimes, often). ANCOVA on posttest scores adjusting for pretest gave F = 84.814, Sig = 0.000 for Group, described as "significant differences between the Means of Experimental and Control Groups".
 
 > "ANCOVA analyses showed significant differences between the Means of Experimental and Control Groups and the interaction between Gender and Group (Experimental/Control)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)
-description: Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark ass...
+title: "Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests"
+description: "Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests"
 id: air-tutors-24-hour-dosage-benchmark-gains
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Fong, A., Chen-Gaddini, M., & Huang, M. (2025). An evaluation of the Air Tutors Program: Findings from an Arnold Ventures grant. WestEd. https://eric.ed.gov/?id=ED673538"
     author: "Fong, A., Chen-Gaddini, M., & Huang, M."
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
   - id: fong-2025-2
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)
+# Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The 24-hour dosage analysis found no statistically significant impact on statewide summative assessments. [→ Fong 2025](#fong-2025)
-`q2 i1` The 24-hour dosage analysis found a positive, statistically significant impact on district benchmark assessments in both districts, with estimated effect sizes of 0.13 in District A and 0.33 in District B. [→ Fong 2025 (2)](#fong-2025-2)
+`q2 i0` Students with at least 24 hours of tutoring did not differ significantly from matched untutored students on statewide summative assessments (effect size -0.048, p = 0.257). [→ Fong 2025](#fong-2025)
+`q2 i1` Students with at least 24 hours of tutoring grew significantly more on district benchmark assessments than matched untutored students in both districts, with effect sizes of 0.13 in District A and 0.33 in District B. [→ Fong 2025 (2)](#fong-2025-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Fong, A., Chen-Gaddini, M., & Huang, M. (2025). An evaluation of the Air Tutors Program: Findings from an Arnold Ventures grant. WestEd. https://eric.ed.gov/?id=ED673538
 
-`q2 · i?` · `causal · r2`
+`q2 · i0` · `causal · r2`
 
-The 24-hour dosage analysis restricted the treatment group to students receiving at least 24 hours (80 percent of the 30-hour full dosage). It found "no statistically significant impact" on statewide summative assessments; equivalence was not tested and no effect size is printed for this outcome.
+The 24-hour dosage analysis restricted the treatment group to students receiving at least 24 hours (80 percent of the 30-hour full dosage). It found "no statistically significant impact" on statewide summative assessments; the printed effect size is -0.048 for both districts combined (476 tutored and 1,181 matched comparison students, p = 0.257), -0.08 in District A and 0.07 in District B. Students were matched on prior achievement and background, not randomly assigned, and only 16 percent of tutored students in District B reached 24 hours.
 
 > "This 24-hour dosage analysis found no statistically significant impact of the Air Tutors program on the statewide summative assessments but did find a positive and statistically significant impact on the district benchmark assessments in both districts."
 
@@ -56,7 +56,7 @@ Fong, A., Chen-Gaddini, M., & Huang, M. (2025). An evaluation of the Air Tutors 
 
 `q2 · i1` · `causal · r2`
 
-In the same 24-hour dosage analysis of benchmark growth, the program's estimated effect sizes were 0.13 in District A and 0.33 in District B, both positive and statistically significant per the report; both are small-to-moderate standardized effects, with 0.13 coded here as small.
+In the same 24-hour dosage analysis of benchmark growth, the program's estimated effect sizes were 0.13 in District A and 0.33 in District B, both positive and statistically significant per the report; the first is very small and the second small. The comparison is with matched untutored students, so differences between students who did and did not complete 24 hours may play a part.
 
 > "the program had an estimated effect size of 0.13 in District A and 0.33 in District B for the district benchmark assessments when using the 24-hour dosage threshold"
 

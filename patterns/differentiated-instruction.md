@@ -111,7 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Instructors' strategies and beliefs were associated with the organization and trajectory in which they worked](../claims/organization-associated-with-instructor-beliefs.md) [~M]
 - [Early-stage IDC growth shows simplification, linearity, and dogmatism, with focal points shifting from format to content to technology across rounds](../claims/novice-idc-growth-simplification-linearity-dogmatism.md) [~M]
 - [Students fall into four adaptivity profiles differing in strategy-specific adaptive use](../claims/four-adaptivity-clusters-subtraction-strategies.md) [~M]
-- [Teachers participating in learning studies develop an increased ability to discern critical features of a learning object and shift from general to content-specific ways of offering the object of learning](../claims/teachers-learning-study-critical-features-shift.md) [+M]
+- [Over three learning study cycles, six teachers moved from discussing general methods to analysing the critical features of what pupils were to learn](../claims/teachers-learning-study-critical-features-shift.md) [+M]
 
 ## Related Patterns
 - [Formative Assessment](formative-assessment.md): covers the evidence-gathering and feedback loop alone. Differentiated Instruction uses that loop to decide what content, tasks, products and groups to vary.

@@ -47,4 +47,4 @@ Secondary outcome of the comparative study: median tracings answered rose in bot
 ## Related Claims
 - [Confidence in ECG interpretation improved in both groups, with a significantly greater gain in emergency-situation confidence in the workshop group](emergency-confidence-gain-workshop-group.md) — related
 - [French medical students report low confidence in ECG interpretation, especially in emergency situations, and low satisfaction with current ECG teaching](low-confidence-ecg-interpretation-medical-students.md) — related
-- [Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks](reversed-classroom-workshops-beat-lecture-ecg.md) — related
+- [Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course](reversed-classroom-workshops-beat-lecture-ecg.md) — related

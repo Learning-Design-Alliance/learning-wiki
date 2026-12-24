@@ -29,7 +29,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The authors interpret their findings as only partially supporting the model: appraisals related to observable engagement, which related to satisfaction and task delay but not perceived effort, and self-report–behaviour associations were generally weak. [→ Breitwieser 2026](#breitwieser-2026)
+`q2 i?` The authors interpret their findings as only partially supporting the model: on days when students expected more success or valued the task more (but not when they rated its cost differently) they studied more words in the app, and studying more words went with higher satisfaction and less task delay but not with perceived effort, and self-report–behaviour associations were generally weak. [→ Breitwieser 2026](#breitwieser-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Breitwieser, J., Brod, G., & Malmberg, L.-E. (2026). Testing a three-phase model
 
 `q2 · i?` · `associational · r2`
 
-The authors' summary interpretation of the intensive longitudinal study of 189 fifth graders combining app log data with daily diaries; the detailed mediation results are reported beyond the provided text excerpt, so this entry records their stated conclusion without printed statistics.
+The authors' summary interpretation of the intensive longitudinal study of 189 fifth graders combining app log data with daily diaries; within-student mediation models found that words studied in the app were predicted by value (b = 0.08) and expectancy (b = 0.06) but not cost, and in turn predicted satisfaction (b = 0.21) and task delay (b = -0.30) but not perceived effort (b = -0.04, not significant). Self-reported appraisals explained only about 1% of the variance in observable engagement.
 
 > "In partial support of the model, expectancy and value appraisals explained unique variance in observable engagement, which in turn explained day-to-day variation in reported satisfaction and task delay. However, perceived effort was not related to observable engagement, and the associations between self-reports and observable engagement were generally rather weak."
 

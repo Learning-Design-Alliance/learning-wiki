@@ -71,8 +71,8 @@ Revision converts feedback into measurable learning gains only when learners act
 - [Students producing high-quality revisions spent more time addressing higher order comments](../claims/high-quality-revisers-more-time-higher-order-comments.md) [+W]
 - [Process-based and product-based feedback produce larger performance gains than no feedback, with rubric-based feedback only marginal](../claims/process-product-feedback-strongest-performance-gains.md) [+W]
 - [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](../claims/more-edits-than-revisions-mi-write.md) [-W]
-- [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](../claims/drafts-improved-significantly-raters-scores.md) [+W]
-- [Revised drafts were significantly longer than first drafts, with significant effects of COMPASS score and treatment condition on word count](../claims/word-count-increased-significantly-revisions.md) [+W]
+- [Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback](../claims/drafts-improved-significantly-raters-scores.md) [+W]
+- [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](../claims/word-count-increased-significantly-revisions.md) [+W]
 - [EDIT Strategy effects persist at 12 weeks for total, spelling, and punctuation errors, with a non-significant substance difference](../claims/edit-strategy-maintenance-12-weeks.md) [+W]
 
 ## The evidence by question

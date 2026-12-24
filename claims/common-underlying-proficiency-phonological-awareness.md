@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1037/edu0000179"
     title: "Goodrich J. Marc, Lonigan Christopher J. (2017). Language-Independent and Language-Specific Aspects of Early Literacy: An Evaluation of the Common Underlying Proficiency Model. Journal of Educational Psychology. https://doi.org/10.1037/edu0000179"
     author: Goodrich J. Marc, Lonigan Christopher J.
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Bifactor models of blending and elision items fit significantly better than two-factor models, indicating variance in phonological awareness shared across Spanish and English. [→ Goodrich J. Marc 2017](#goodrich-j-marc-2017)
+`q1 i?` Bifactor models of blending and elision items fit significantly better than two-factor models, indicating variance in phonological awareness shared across Spanish and English. [→ Goodrich J. Marc 2017](#goodrich-j-marc-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Goodrich J. Marc, Lonigan Christopher J. (2017). Language-Independent and Language-Specific Aspects of Early Literacy: An Evaluation of the Common Underlying Proficiency Model. Journal of Educational Psychology. https://doi.org/10.1037/edu0000179
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Confirmatory factor analysis of item-level data from 858 Spanish-speaking language-minority preschoolers. For blending, "The bifactor model provided significantly better fit to the data than did the two-factor model" (Table 2 fit statistics; bifactor diff test 772.32***).
 

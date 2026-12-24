@@ -70,5 +70,5 @@ Descriptive comparison of category means between the two questionnaire administr
 
 ## Related Claims
 - [Before training, Chinese college students rarely used metacognitive strategies in vocabulary learning, with planning strategies the least used](baseline-low-metacognitive-strategy-use.md) — related
-- [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — reports the opposite
+- [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — reports the opposite
 - [Socially oriented metacognitive strategies remained the weakest after training, with four items still below the scale average](social-strategies-lowest-after-training.md) — related

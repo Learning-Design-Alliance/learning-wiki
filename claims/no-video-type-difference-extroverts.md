@@ -46,5 +46,5 @@ Independent samples t-test comparing group 1 (authentic video / extrovert) with 
 
 ## Related Claims
 - [Introvert Iranian EFL learners benefit more from authentic than from instructional video materials](introverts-benefit-more-from-authentic-video.md) — related
-- [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
+- [Iranian EFL learners shown authentic videos scored higher on a vocabulary post-test than learners taught the same words through drills, in groups not described as randomly assigned](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related

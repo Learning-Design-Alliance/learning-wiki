@@ -47,7 +47,6 @@ Reliability analyses across the 57 rated debriefings reported in the abstract an
 
 ## Related Claims
 - [Agreement between G-OSAD and original English OSAD ratings was fair (ICC = 0.586), which the authors interpret as supporting a successful translation](gosad-agreement-with-original-osad-fair.md) — related
-- [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [The scale shows robust reliability: Cronbach's alpha 0.96, Spearman-Brown 0.86, and composite reliability coefficients above 0.60](gp-depression-scale-reliability-alpha-0-96.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [Included ethics-of-teaching instruments show acceptable-to-excellent internal consistency (Cronbach's α=0.74–0.97) and supported structural validity](ethics-teaching-instruments-internal-consistency-structural-validity.md) — a broader claim this one bears on

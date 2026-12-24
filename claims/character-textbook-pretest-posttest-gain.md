@@ -45,9 +45,9 @@ Descriptive score distributions from the experimental class (N=30 per the table 
 
 
 ## Related Claims
-- [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](character-education-textbook-higher-thematic-learning-outcomes.md) — related
+- [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](character-education-textbook-higher-thematic-learning-outcomes.md) — related
 - [Authors report, without measuring character, that a character-education thematic textbook strengthens students' character](character-textbook-strengthens-student-character.md) — related
 - [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — related
-- [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
+- [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
 - [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related

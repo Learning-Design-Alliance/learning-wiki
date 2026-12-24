@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
-description: Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
+title: "A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry"
+description: "A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry"
 id: phase-appropriate-guidance-benefits-inquiry-labs
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
+# A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Applying the appropriate types of guidance during the relevant phases of inquiry produces benefits for inquiry learning with virtual and remote labs. [→ Gamor 2021](#gamor-2021)
+`q1 i?` The commentator reads the review as showing benefits from using the appropriate types of guidance during the relevant phases of inquiry in virtual and remote labs. [→ Gamor 2021](#gamor-2021)
 
 ## Evidence
 

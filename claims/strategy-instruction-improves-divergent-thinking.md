@@ -54,6 +54,6 @@ Quasi-experiment with a pretest–posttest control group design across two cohor
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Competition raises idea originality for all participants but does not affect fluency or flexibility](competition-main-effect-originality-not-fluency.md) — related
 - [AU and OC conditions show distinct correlation patterns with external creativity and fluency measures, supporting their differentiation as divergent thinking versus verbal ability conditions](au-oc-conditions-distinct-correlation-patterns.md) — related
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Positive affect broadens cognition, producing flexible, creative, integrative and open patterns of thought](positive-affect-broadens-cognition-isen.md) — related
 - [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

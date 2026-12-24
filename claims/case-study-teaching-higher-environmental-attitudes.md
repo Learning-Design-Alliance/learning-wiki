@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching
-description: Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching
+title: "A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum"
+description: "A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum"
 id: case-study-teaching-higher-environmental-attitudes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching
+# A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,12 +37,12 @@ Hamza AKENGİN, Gökhan AYDEMİR. (2012). Effects of Using Case-Study Method in 
 
 `q2 · i?` · `causal · r1`
 
-Pretest–posttest control group quasi-experiment with 30 experimental and 30 control 6th-grade students; the post-test comparison favored the case-study group, "statistically significant ( t(58) =7.743, p<.01)". No effect size printed.
+Pretest–posttest control group quasi-experiment with two 6th-grade classes from one school, 30 experimental and 30 control students, chosen by accessibility and similar at pretest (66.63 versus 67.53); the post-test comparison favored the case-study group, "statistically significant ( t(58) =7.743, p<.01)". No effect size printed.
 
 > "the arithmetic mean of the post“attitude scores of the experimental group is 108,90, while it is 78,63 for the control group. These data show that the average of the post“attitude scores of the experimental group is higher than the scores of control group. This difference between two group s is statistically significant ( t(58) =7.743, p<.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints t(58) = 1.138 with p = .891 for means 66.63 and 67.53 (SDs 24.49 and 25.98); those means give t of about 0.14, which fits the p value, so the printed t is an error. The post-test statistics used in the claims are consistent.
 
 ## Related Claims
 - [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related

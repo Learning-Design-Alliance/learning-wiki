@@ -142,7 +142,7 @@ This pattern is scoped to lessons and units built around one shared scenario, wi
 - [In the Reading in Four Voices task, students connected story values to a distance–time graph by engaging in both literacy and oracy](../claims/reading-four-voices-connects-story-and-graph.md) [~W]
 - [Anchored discussion strengthens referrals to content and prompts rereading of relevant passages](../claims/anchored-discussion-content-referrals-rereading.md) [+W]
 - [Students in both treatment groups were highly engaged with the stories, with no marked difference between approaches](../claims/sre-engagement-both-groups.md) [~M]
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
 
 ## Related Patterns
 

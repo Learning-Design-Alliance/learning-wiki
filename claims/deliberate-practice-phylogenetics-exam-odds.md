@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly
-description: Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly
+title: "Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly"
+description: "Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly"
 id: deliberate-practice-phylogenetics-exam-odds
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe-13-03-0046"
     title: "Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D. (2013). A Deliberate Practice Approach to Teaching Phylogenetic Analysis. CBE—Life Sciences Education. https://doi.org/10.1187/cbe-13-03-0046"
     author: Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,13 +23,13 @@ sources:
     resource: "https://doi.org/10.1187/cbe-13-03-0046"
     title: "Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D. (2013). A Deliberate Practice Approach to Teaching Phylogenetic Analysis. CBE—Life Sciences Education. https://doi.org/10.1187/cbe-13-03-0046"
     author: Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly
+# Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -37,8 +37,8 @@ sources:
 > **Design limits** · Hobbs F. Collin 2013: groups were assigned but students were analysed as independent · Hobbs F. Collin 2013 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-10)
 
 ## Subclaims
-`q3 i?` Intervention-group students were significantly more likely to answer phylogenetic exam questions correctly (odds ratio 1.56, p < 0.001). [→ Hobbs F. Collin 2013](#hobbs-f-collin-2013)
-`q3 i?` Log odds on nonphylogenetic questions did not differ significantly between groups (odds ratio 0.96, p = 0.517). [→ Hobbs F. Collin 2013 (2)](#hobbs-f-collin-2013-2)
+`q2 i?` Students in the 2010–2011 classes that used the assignments were significantly more likely to answer phylogenetic exam questions correctly than students in the 2007–2009 classes (odds ratio 1.56, p < 0.001). [→ Hobbs F. Collin 2013](#hobbs-f-collin-2013)
+`q2 i?` Log odds on nonphylogenetic questions did not differ significantly between groups (odds ratio 0.96, p = 0.517). [→ Hobbs F. Collin 2013 (2)](#hobbs-f-collin-2013-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D. (2013). A Deliberate Practice Approach to Teaching Phylogenetic Analysis. CBE—Life Sciences Education. https://doi.org/10.1187/cbe-13-03-0046
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of final laboratory exam performance between the intervention group (2010–2011, n = 134) and comparison group (2007–2009, n = 124) using logistic regression. The intervention group was "1.56 times more likely to answer questions correctly about phylogenetic content" (p < 0.001).
+Quasi-experimental comparison of final laboratory exam performance between the intervention group (2010–2011, n = 134) and comparison group (2007–2009, n = 124) using logistic regression. Groups were successive year cohorts, not randomly assigned. The odds of a correct answer on the seven phylogenetic questions were 1.56 times as high in the intervention group (p < 0.001); three of the seven questions differed significantly on their own.
 
 > "Results of the logistic regression indicate that students in the intervention group were 1.56 times more likely to answer questions correctly about phylogenetic content than students in the comparison group."
 
@@ -56,9 +56,9 @@ Quasi-experimental comparison of final laboratory exam performance between the i
 
 Hobbs F. Collin, Johnson Daniel J., Kearns Katherine D. (2013). A Deliberate Practice Approach to Teaching Phylogenetic Analysis. CBE—Life Sciences Education. https://doi.org/10.1187/cbe-13-03-0046
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Logistic regression on 25 unchanged nonphylogenetic exam questions found no significant difference between groups (odds ratio 0.96, p = 0.517), supporting the assignments as the factor behind the phylogenetic gain. Equivalence was not tested beyond this comparison.
+Logistic regression on 25 unchanged nonphylogenetic exam questions found no significant difference between groups (odds ratio 0.96, p = 0.517), which the authors take as a sign that the assignments explain the phylogenetic difference. Equivalence of the cohorts was not tested beyond this comparison.
 
 > "For nonphylogenetic questions, the log odds between comparison and intervention groups were not significantly different (Table 2), indicating that our new assignments were the likely factor explaining the higher performance of the intervention group."
 

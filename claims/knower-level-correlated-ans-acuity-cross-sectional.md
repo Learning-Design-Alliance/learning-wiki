@@ -46,7 +46,6 @@ Cross-sectional analyses of 42 children (S2) and 39 children (S5) in the six-mon
 
 ## Related Claims
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
-- [The Who Has More task showed moderate test-retest reliability (r = .46) in preschoolers, and the authors call for more stable ANS measures for this age](ans-task-moderate-test-retest-reliability-preschoolers.md) — related
 - [Female preschoolers showed significantly better ANS acuity than males at Session 5, and knower level increased significantly with age](sex-and-age-effects-on-acuity-and-knower-level.md) — related
 - [The subset-to-cardinal-principle knower-level transition coincides with the largest longitudinal gains in ANS acuity, exceeding other transition types](subset-to-cp-jump-largest-ans-acuity-gain.md) — related
 - [ANS acuity (w) did not significantly improve within children over the six-month period in the session-level analysis, though a hierarchical linear model detected a linear increase in percent correct](no-significant-w-improvement-over-six-months.md) — related

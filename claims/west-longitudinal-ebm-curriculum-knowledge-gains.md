@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3352/jeehp.2016.13.34"
     title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
-    q: 3
+    q: 1
     i: "?"
     kind: review
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
     title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
-    q: 3
+    q: 1
     i: "?"
     kind: review
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` EBM knowledge scores on the 15-point Berlin questionnaire increased from baseline by 3.0 points at the end of the second year and by 3.4 points at the end of the third year (P<0.001). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
-`q3 i?` EBM knowledge scores on the 212-point Fresno test increased from baseline by 39.7 points at the end of the course and by 54.6 points at the end of the third year (P<0.001). [→ Kyriakoulis Konstantinos 2016 (2)](#kyriakoulis-konstantinos-2016-2)
+`q1 i?` EBM knowledge scores on the 15-point Berlin questionnaire increased from baseline by 3.0 points at the end of the second year and by 3.4 points at the end of the third year (P<0.001). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
+`q1 i?` EBM knowledge scores on the 212-point Fresno test increased from baseline by 39.7 points at the end of the course and by 54.6 points at the end of the third year (P<0.001). [→ Kyriakoulis Konstantinos 2016 (2)](#kyriakoulis-konstantinos-2016-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)
 
-`q3 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-Pre-post evaluation of a longitudinal multifaceted EBM curriculum (didactic, small-group sessions, EBP assignments) for 2nd-year medical students (n=99). Berlin questionnaire scores rose 3.0 points (year 2) and 3.4 points (year 3), both P<0.001.
+The review's account of one study (West et al., 2011), a pre-post evaluation without a comparison group of a longitudinal multifaceted EBM curriculum (didactic, small-group sessions, EBP assignments) for 2nd-year medical students (n=99). Berlin questionnaire scores rose 3.0 points (year 2) and 3.4 points (year 3), both P<0.001.
 
 > "EBM knowledge scores on the 15-point Berlin questionnaire increased from baseline by 3.0 points at the end of the second year of the course and by 3.4 points at the end of the third year (P<0.001)."
 
@@ -54,7 +54,7 @@ Pre-post evaluation of a longitudinal multifaceted EBM curriculum (didactic, sma
 
 Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
 
-`q3 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
 Same longitudinal curriculum evaluation; Fresno test scores increased from baseline by 39.7 points at course end and 54.6 points at third-year end, both P<0.001, in this pre-post study of 2nd-year medical students.
 

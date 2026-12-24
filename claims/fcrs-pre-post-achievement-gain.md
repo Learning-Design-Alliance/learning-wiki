@@ -46,7 +46,7 @@ Within-group pre/post comparison for the 30 experimental-group students, in a st
 
 ## Related Claims
 - [From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8](fcrs-effect-sizes-achievement-srls.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — a narrower finding that bears on this claim
 - [Female English majors showed a statistically significant pre-to-post achievement gain in the Teaching English Language course under flipped learning](flipped-learning-significant-gain-teaching-english-course.md) — a narrower finding that bears on this claim
 - [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related

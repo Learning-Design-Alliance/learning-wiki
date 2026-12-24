@@ -68,5 +68,5 @@ Overall proportions of initial errors corrected fell from .86 to .56 across the 
 - [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related
 - [Subjects accurately recall their initial errors, and higher-confidence errors are recalled more accurately](initial-error-recall-confidence-relationship.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — a broader claim this one bears on
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — a broader claim this one bears on
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related

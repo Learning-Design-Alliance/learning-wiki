@@ -65,7 +65,7 @@ Classic Fail-Safe N analysis of the 47-study meta-analysis, reported as Table 2.
 
 ## Related Claims
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
-- [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — a broader claim this one bears on
+- [Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — a broader claim this one bears on
 - [Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](pbl-large-positive-effect-secondary-science-achievement.md) — related
 - [Innovative teaching approaches produce significant positive effects on overall attitude toward science and mathematics (d = 0.35 after outlier removal)](innovative-teaching-positive-overall-attitude-meta-analysis.md) — a broader claim this one bears on
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — related

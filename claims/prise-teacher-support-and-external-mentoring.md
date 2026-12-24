@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects
-description: Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects
+title: "Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects"
+description: "Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects"
 id: prise-teacher-support-and-external-mentoring
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects
+# Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`

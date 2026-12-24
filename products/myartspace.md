@@ -26,7 +26,7 @@ Myartspace is a mobile phone and web service developed to support museum-based i
 
 - [Myartspace extended the time students spend engaged with exhibits in the museum](../claims/myartspace-extends-museum-engagement-time.md) [+W]
 - [Myartspace enabled students to gather substantial multimedia evidence during a museum visit](../claims/myartspace-effective-gathering-museum-evidence.md) [+W]
-- [The post-visit lesson supported reflection and synthesis, but students could not effectively process all collected items in one lesson](../claims/post-visit-reflection-limited-by-item-volume.md) [+W]
+- [Students said a post-visit lesson helped them reflect on what they collected at a museum, but one lesson was too short to work through all the items](../claims/post-visit-reflection-limited-by-item-volume.md) [+W]
 - [Collecting with Myartspace prompted collaborative and competitive negotiation among students about what to collect](../claims/collecting-prompts-negotiation-and-competition.md) [+W]
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](../claims/myartspace-easy-to-use-and-engaging.md) [+W]
 - [Technology sometimes distracted students from the learning experience, but distraction was balanced by the usefulness of content and structure](../claims/pda-distraction-balanced-by-structure.md) [+W]

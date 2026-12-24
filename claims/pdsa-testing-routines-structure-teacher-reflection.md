@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PDSA testing of instructional routines provided a durable structure for teachers to reflect on and improve instruction over time
-description: PDSA testing of instructional routines provided a durable structure for teachers to reflect on and improve instruction over time
+title: "All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically"
+description: "All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically"
 id: pdsa-testing-routines-structure-teacher-reflection
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED627156"
     title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156"
     author: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# PDSA testing of instructional routines provided a durable structure for teachers to reflect on and improve instruction over time
+# All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers reported that focusing on routines and using PDSA cycles contributed to instructional improvement. [→ Smith 2021](#smith-2021)
+`q1 i?` All 24 interviewed teachers reported that focusing on routines contributed to instructional improvement; 11 of them named Plan-Do-Study-Act (PDSA) cycles specifically. [→ Smith 2021](#smith-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r3`
+`q1 · i? · the article prints no effect size for this finding` · `design · r3`
 
-Interview analysis of 24 network teachers in the Key Learnings section. All 24 "noted that the focus on routines" contributed to instructional improvement, and 11 specifically credited PDSA cycles; teachers also reported learning to use data differently to improve instruction.
+Interview analysis of 24 network teachers in the Key Learnings section. All 24 "noted that the focus on routines" contributed to instructional improvement, and 11 specifically credited PDSA cycles; one quoted teacher described learning to use data differently to improve instruction. Instruction itself was not measured for this finding.
 
 > "Of the 24 teachers interviewed, 24 teachers noted that the focus on routines and 11 teachers noted that use of PDSA cycles more specifically contributed to instructional improvement."
 

@@ -45,7 +45,7 @@ Paired t-test comparing aggregate scores on a 14-item multiple-choice questionna
 
 
 ## Related Claims
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](young-children-collaborative-gestures-mr-science.md) — related
 - [Students rate their understanding of a task higher after a collaborative physics task than before it](task-understanding-increases-after-collaborative-task.md) — related
 - [Students demonstrated significant improvement in genetics knowledge from pre-test to post-test after playing Geniventure](geniventure-significant-pre-post-genetics-improvement.md) — a narrower finding that bears on this claim

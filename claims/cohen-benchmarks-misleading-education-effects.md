@@ -66,4 +66,3 @@ The report cites McCartney and Rosenthal (2000): in low baserate outcome areas s
 
 ## Related Claims
 - [Cohen's small, medium, and large effect size benchmarks are arbitrary and should not be interpreted rigidly](cohen-benchmarks-arbitrary.md) — a broader claim this one bears on
-- [The evaluation used a school-level cluster-randomized quasi-experiment (N = 50) that was powered only to detect large effects (d = 0.81)](cluster-randomized-quasi-experiment-powered-for-large-effects.md) — related

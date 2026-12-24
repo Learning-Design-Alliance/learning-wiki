@@ -50,7 +50,6 @@ Research design is the strategy or blueprint for deciding how to collect and ana
 - [Cross-sectional age relations show monotonic decline in fluid cognition (age-reasoning correlation about −0.40) but stability followed by decline for acquired knowledge](../claims/age-fluid-decline-knowledge-stable.md) [+W]
 - [Longitudinal subject attrition produces systematic baseline differences among continuing, dropout, and non-participating students](../claims/longitudinal-attrition-systematic-baseline-differences.md) [-W]
 - [The 2015 cohort was more likely to be NEET than the 2003 cohort, consistent with labor-market conditions](../claims/cohort-2015-higher-neet-risk.md) [~W]
-- [The motivational measures show strict longitudinal measurement invariance across the two time points](../claims/strict-measurement-invariance-motivation-two-waves.md) [~W]
 - [Structural brain measures of the arithmetic network correlate with arithmetic performance, but cross-sectional designs cannot separate cause from consequence](../claims/structural-brain-arithmetic-network-correlations-cross-sectional.md) [+W]
 - [Cortical activation in left STG and lateral inferior precentral gyrus shows non-linear developmental change across three yearly fMRI sessions in 8–11-year-old children](../claims/left-stg-precg-nonlinear-development-letterspeech.md) [~W]
 - [More longitudinal studies are needed to see if the effects are maintained over time.](../claims/more-longitudinal-studies-needed-to-see-if-effects-maintained.md) [+W]

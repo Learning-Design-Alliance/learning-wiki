@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs
-description: Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs
+title: "In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs"
+description: "In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs"
 id: twelve-of-thirteen-youth-experimented-or-leveled-up
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-023-10316-y"
     title: "Thompson, N. (2024). Weaving in: shifts in youth mathematical engagement through weaving. Education Tech Research Dev. https://doi.org/10.1007/s11423-023-10316-y"
     author: Thompson, N.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs
+# In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Twelve of the thirteen youth did some experimenting or leveling up either in their planned or implemented designs. [→ Thompson 2024](#thompson-2024)
+`q1 i?` Between their first and last projects, twelve of thirteen youth experimented with or moved up to more complex shapes or weaving sequences, in either their planned or their finished designs. [→ Thompson 2024](#thompson-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Thompson, N. (2024). Weaving in: shifts in youth mathematical engagement through weaving. Education Tech Research Dev. https://doi.org/10.1007/s11423-023-10316-y
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Summary of artifact analysis across all 13 participants' first and last projects. The author states that "twelve of the thirteen youth did some experimenting or leveling up either in their planned or implemented designs."
+Summary of artifact analysis across all 13 participants' first and last projects, coded by one researcher. The youth had chosen the workshop, and there was no comparison group. The author states that "twelve of the thirteen youth did some experimenting or leveling up either in their planned or implemented designs."
 
 > "Overall, twelve of the thirteen youth did some experimenting or leveling up either in their planned or implemented designs."
 

@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1016/j.caeo.2026.100376"
     title: "Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer. (2026). Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs. Computers and Education Open 10. https://doi.org/10.1016/j.caeo.2026.100376"
     author: Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://doi.org/10.1016/j.caeo.2026.100376"
     title: "Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer. (2026). Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs. Computers and Education Open 10. https://doi.org/10.1016/j.caeo.2026.100376"
     author: Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -37,8 +37,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-10-29 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` The most frequently cited obstacles were insufficient AI output quality and concerns about declining students' cognitive engagement (n = 9 each). [→ Nikolai Maurer 2026](#nikolai-maurer-2026)
-`q2 i?` Teachers most emphasized subject-specific examples of AI application as professional-development content (n = 11), ahead of general use overviews (n = 7). [→ Nikolai Maurer 2026 (2)](#nikolai-maurer-2026-2)
+`q1 i?` The most frequently cited obstacles were insufficient AI output quality and concerns about declining students' cognitive engagement (n = 9 each). [→ Nikolai Maurer 2026](#nikolai-maurer-2026)
+`q1 i?` Teachers most emphasized subject-specific examples of AI application as professional-development content (n = 11), ahead of general use overviews (n = 7). [→ Nikolai Maurer 2026 (2)](#nikolai-maurer-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer. (2026). Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs. Computers and Education Open 10. https://doi.org/10.1016/j.caeo.2026.100376
 
-`q2 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Semi-structured post-questionnaire interviews with n = 21 teachers, analyzed by inductive consensus coding; obstacle counts are descriptive frequencies with no effect size. Teachers also cited lack of teacher competencies and costs (n = 7 each).
 
@@ -56,7 +56,7 @@ Semi-structured post-questionnaire interviews with n = 21 teachers, analyzed by 
 
 Nikolai Maurer, Mathea Brückner, Christoph Thyssen, Sebastian Becker-Genschow, Johannes Huwer. (2026). Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs. Computers and Education Open 10. https://doi.org/10.1016/j.caeo.2026.100376
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Same interview study: coded responses on desired professional-development topics, with subject-specific examples (n = 11) ranked first and general use (n = 7) second; needs for time savings (n = 6) and legal frameworks (n = 5) were also expressed.
 

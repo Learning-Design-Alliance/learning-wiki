@@ -169,7 +169,7 @@ The expectation should weaken if classroom comparisons with comparable learners 
 - [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 - [Addressing did not enhance transfer performance in study 1](../claims/addressing-no-transfer-effect.md) [-W]
 - [L2 students taught writing with group dynamic assessment gained more from pretest to posttest than a control group, whose mean score did not rise](../claims/gda-difference-scores-only-experimental-changed.md) [+W]
-- [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](../claims/wikipedia-corpus-overall-posttest-significant-advantage.md) [~W]
+- [After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest](../claims/wikipedia-corpus-overall-posttest-significant-advantage.md) [~W]
 - [Phoneme deletion gains occurred in both experimental groups but not the control groups, and pretest L3 phoneme differences between the two experimental groups disappeared at posttest](../claims/phoneme-deletion-experimental-gains.md) [+W]
 
 ## Related Principles

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design
-description: User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design
+title: "Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design"
+description: "Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design"
 id: user-experience-challenges-srl-recommenders
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10618-x"
     title: "Long Zhang, Khe Foon Hew & Gulipari Maimaiti. (2026). Enhancing self-regulated learning in online environments: challenges and opportunities for recommender system algorithms. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10618-x"
     author: "Long Zhang, Khe Foon Hew & Gulipari Maimaiti"
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design
+# Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Challenges at the user experience and interface design level include poor matching and inadequate scaffolding for SRL and suboptimal interface and function designs. [→ Long Zhang 2026](#long-zhang-2026)
+`q3 i?` Challenges at the user experience and interface design level include poor matching and inadequate scaffolding for SRL and suboptimal interface and function designs. [→ Long Zhang 2026](#long-zhang-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Long Zhang, Khe Foon Hew & Gulipari Maimaiti. (2026). Enhancing self-regulated learning in online environments: challenges and opportunities for recommender system algorithms. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10618-x
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 Meta-synthesis of 33 empirical studies. The review reports that user experience challenges include "poor matching and inadequate scaffolding for SRL" and "suboptimal interface and function designs".
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-014-0034-8"
     title: "Amy Ogan, Erin Walker, Ryan Baker, Ma. Mercedes T. Rodrigo, Jose Carlo Soriano, Maynor Jimenez Castro. (2015). Towards Understanding How to Assess Help-Seeking Behavior Across Cultures. Int J Artif Intell Educ 25. https://doi.org/10.1007/s40593-014-0034-8"
     author: Amy Ogan, Erin Walker, Ryan Baker, Ma. Mercedes T. Rodrigo, Jose Carlo Soriano, Maynor Jimenez Castro
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students in Costa Rica, the Philippines, and the United States all had statistically significant learning gains from pre-test to post-test after using the Scatterplot Tutor. [→ Amy Ogan 2015](#amy-ogan-2015)
+`q1 i?` Students in Costa Rica, the Philippines, and the United States all had statistically significant learning gains from pre-test to post-test after using the Scatterplot Tutor. [→ Amy Ogan 2015](#amy-ogan-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Amy Ogan, Erin Walker, Ryan Baker, Ma. Mercedes T. Rodrigo, Jose Carlo Soriano, Maynor Jimenez Castro. (2015). Towards Understanding How to Assess Help-Seeking Behavior Across Cultures. Int J Artif Intell Educ 25. https://doi.org/10.1007/s40593-014-0034-8
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Repeated-measures ANOVA with test time as within-subjects factor and country as between-subjects factor across the three sites; the article reports significant gains with no effect size printed, with "significant learning gains from pre-test to post- test".
+Before-after study with no comparison group: 139 students in the United States, 127 in the Philippines and 85 in Costa Rica, aged 12 to 14, used the tutor for 80 minutes. A repeated-measures ANOVA had test time as within-subjects factor and country as between-subjects factor. Gains differed by country (F(2,348) = 23.51, p < 0.001), and the U.S. students started with higher pre-test scores. The article reports significant gains with no effect size printed, with "significant learning gains from pre-test to post- test".
 
 > "students in all three sites had significant learning gains from pre-test to post- test (F (1,348)=236.81); p<0.001)"
 

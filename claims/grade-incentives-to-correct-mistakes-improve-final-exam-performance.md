@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam
-description: Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam
+title: "Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam"
+description: "Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam"
 id: grade-incentives-to-correct-mistakes-improve-final-exam-performance
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.12.010121"
     title: "Benjamin R. Brown, Andrew Mason, and Chandralekha Singh. (2016). Improving performance in quantum mechanics with explicit incentives to correct mistakes. [doi:10.1103/physrevphyseducres.12.010121](https://doi.org/10.1103/physrevphyseducres.12.010121)"
     author: Benjamin R. Brown, Andrew Mason, and Chandralekha Singh
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,13 +23,13 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.12.010121"
     title: "Benjamin R. Brown, Andrew Mason, and Chandralekha Singh. (2016). Improving performance in quantum mechanics with explicit incentives to correct mistakes. [doi:10.1103/physrevphyseducres.12.010121](https://doi.org/10.1103/physrevphyseducres.12.010121)"
     author: Benjamin R. Brown, Andrew Mason, and Chandralekha Singh
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam
+# Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
@@ -37,8 +37,8 @@ sources:
 > **Design limits** · Benjamin R. Brown 2016: groups were assigned but students were analysed as independent · Benjamin R. Brown 2016 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q3 i?` Students who were given incentives to correct their mistakes significantly outperformed those who were not given an incentive on the same problems on the final exam. [→ Benjamin R. Brown 2016](#benjamin-r-brown-2016)
-`q3 i3` A repeated measures ANOVA found a statistically significant interaction between group and growth from pretest to posttest scores, with η2 = 0.16. [→ Benjamin R. Brown 2016 (2)](#benjamin-r-brown-2016-2)
+`q2 i?` Students who were given incentives to correct their mistakes significantly outperformed those who were not given an incentive on the same problems on the final exam. [→ Benjamin R. Brown 2016](#benjamin-r-brown-2016)
+`q2 i3` A repeated measures ANOVA found a statistically significant interaction between group and growth from pretest to posttest scores, with η2 = 0.16. [→ Benjamin R. Brown 2016 (2)](#benjamin-r-brown-2016-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Benjamin R. Brown, Andrew Mason, and Chandralekha Singh. (2016). Improving performance in quantum mechanics with explicit incentives to correct mistakes. [doi:10.1103/physrevphyseducres.12.010121](https://doi.org/10.1103/physrevphyseducres.12.010121)
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-A quasi-experimental study across four years of an upper-level quantum mechanics course compared 31 incentivized students with 33 comparison students. The incentivized group scored significantly higher on the posttest, with "t=3.265 and p= 0.002".
+A quasi-experimental study across four years of an upper-level quantum mechanics course compared 31 incentivized students (second and fourth years) with 33 comparison students (first and third years). The incentivized group scored significantly higher on the four repeated problems on the final exam (88.4% against 71.5%), with "t=3.265 and p= 0.002". On four other final exam problems, whose mistakes they had not been asked to correct, the difference was not statistically significant.
 
 > "A similar analysis comparing the posttest performance of the two groups shows that incentivized group performance is statistically significantly better than the comparison group (with t=3.265 and p= 0.002)."
 
@@ -56,7 +56,7 @@ A quasi-experimental study across four years of an upper-level quantum mechanics
 
 Benjamin R. Brown, Andrew Mason, and Chandralekha Singh. (2016). Improving performance in quantum mechanics with explicit incentives to correct mistakes. [doi:10.1103/physrevphyseducres.12.010121](https://doi.org/10.1103/physrevphyseducres.12.010121)
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
 A repeated measures ANOVA on the same quasi-experimental data found a statistically significant group-by-time interaction, "F(1,62)=11.6, p=0.001, η2 = 0.16", indicating the incentivized group improved more from pretest to posttest.
 

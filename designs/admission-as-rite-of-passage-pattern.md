@@ -40,8 +40,8 @@ The article's organizing pattern treats residential admission as a rite of passa
 ### Claims
 
 - [Cmr Context Metaphor Relationship Model](../theories/cmr-context-metaphor-relationship-model.md) [+M]
-- [Workers and administrators who were presented with the CMR model viewed it as a comfortable transition into residential treatment](../claims/cmr-model-viewed-as-comfortable-transition.md) [+W]
-- [Youth workers at the treatment program treated admissions as a sudden procedural event rather than a gradual therapeutic process](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [-W]
+- [After a presentation of a gradual admission model (CMR), youth workers interviewed at one residential centre described admissions as staged and centred on youths' comfort](../claims/cmr-model-viewed-as-comfortable-transition.md) [+W]
+- [Interviews at one residential youth centre suggested that staff tended to treat admissions as a sudden procedural event rather than a gradual therapeutic process](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [-W]
 
 ## Related Patterns
 - 

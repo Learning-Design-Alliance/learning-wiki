@@ -46,7 +46,7 @@ Aim 2 slope analyses comparing consultation conditions within latent class and h
 
 ## Related Claims
 - [Teacher satisfaction with consultation was high in both conditions, with multi-component ratings generally higher but not significantly so](high-teacher-satisfaction-both-consultation-conditions.md) — related
-- [Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions](no-barrier-teachers-benefit-equally-both-conditions.md) — related
+- [Teachers without knowledge, belief or skill barriers improved about equally under both consultation conditions](no-barrier-teachers-benefit-equally-both-conditions.md) — related
 - [Latent class analysis identified two teacher profiles differing sharply in knowledge of ADHD, knowledge of behavior modification, and internal locus of control for student failure](two-teacher-latent-classes-knowledge-beliefs.md) — related
 - [In the whole sample, teachers in the multi-component condition did not improve significantly more than teachers in the comparison consultation condition](no-whole-sample-advantage-multicomponent-consultation.md) — related
 - [Classrooms receiving traditional or AI-enhanced mental health consultation scored higher on observed behavior-support practices at post-test than classrooms in an obesity-prevention program](mental-health-consultation-observed-behavior-support-practices-preschool.md) — related

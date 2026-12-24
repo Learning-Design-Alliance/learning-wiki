@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Drawing 2D circuit diagrams before crafting served as a crucial visualization step that surfaced misconceptions and enabled early facilitator feedback
-description: Drawing 2D circuit diagrams before crafting served as a crucial visualization step that surfaced misconceptions and enabled early facilitator feedback
+title: "Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback"
+description: "Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback"
 id: circuit-diagram-visualization-step
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10411-8"
     title: "Ioannou, A., Miliou, O., Georgiou, Y., Timotheou, S., Barkhuus, L., & Rode, J. (2025). Learning design for short-duration e-textile workshops: outcomes on knowledge and skills. Education Tech Research Dev, 73, 443–463. https://doi.org/10.1007/s11423-024-10411-8"
     author: "Ioannou, A., Miliou, O., Georgiou, Y., Timotheou, S., Barkhuus, L., & Rode, J."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Drawing 2D circuit diagrams before crafting served as a crucial visualization step that surfaced misconceptions and enabled early facilitator feedback
+# Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Requiring children to draw a circuit diagram of their planned design on A4 paper before crafting triggered discussions about circuit positioning, functionality, and coding, exposed misconceptions, and let facilitators give early feedback, though some children saw it as an unpleasant chore. [→ Ioannou 2025](#ioannou-2025)
+`q1 i?` In facilitators' notes, having children draw a circuit diagram of their planned design on A4 paper before crafting triggered discussions between some pairs about circuit positioning, functionality, and coding, exposed misconceptions, and let facilitators give early feedback, though some children saw it as an unpleasant chore. [→ Ioannou 2025](#ioannou-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ioannou, A., Miliou, O., Georgiou, Y., Timotheou, S., Barkhuus, L., & Rode, J. (2025). Learning design for short-duration e-textile workshops: outcomes on knowledge and skills. Education Tech Research Dev, 73, 443–463. https://doi.org/10.1007/s11423-024-10411-8
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Qualitative finding from facilitator fieldnotes during the project development phase: children drew pre-test diagrams on A4 paper, labeled polarity, and marked current flow; facilitators scaffolded rather than corrected, and the authors later called this direct facilitation example instrumental in creating functioning circuits.
+Qualitative finding from the fieldnotes of four facilitators in a four-hour workshop with 22 children (mean age 12.7), with no comparison group. In the project development phase, children drew pre-test diagrams on A4 paper, labeled polarity, and marked current flow; facilitators scaffolded rather than corrected, and the authors say they believe the step was instrumental in helping children create a functioning circuit.
 
 > "these visualizations provided a window into the children's ideas and misconceptions, which the facilitators used as an opportunity to address. They initiated discussions with the groups around these visualizations—so-called 'teachable moments'—asking them to elaborate further on their ideas, questions, and concerns around their circuitries."
 

@@ -70,6 +70,6 @@ Subgroup analysis for large classes (>50 students) found no statistically signif
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — related
 - [Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes](flipped-classroom-class-size-moderation.md) — related
 - [SEM shows a small positive effect on cognitive outcomes and a moderate positive effect on non-cognitive outcomes](sem-cognitive-noncognitive-dimension-effects.md) — related
-- [SEM intervention frequency of two lessons per week is optimal; no significant effect above two lessons per week](sem-frequency-moderator.md) — related
+- [In a meta-analysis, the Sport Education Model had its largest pooled effect at two lessons per week and no significant effect above two lessons per week](sem-frequency-moderator.md) — related
 - [SEM is effective for students without prior SEM experience](sem-novice-experience-moderator.md) — related
 - [Embodied intervention groups with more than 50 participants show the best effect on learning performance](embodied-learning-sample-size-moderator.md) — reports the opposite

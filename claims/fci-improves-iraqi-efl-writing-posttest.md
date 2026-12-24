@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
-description: Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
+title: "Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class"
+description: "Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class"
 id: fci-improves-iraqi-efl-writing-posttest
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
+# Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -48,7 +48,7 @@ Ramyar O. Qader and Fadime Yalcin Arslan. (2019). THE EFFECT OF FLIPPED CLASSROO
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental non-equivalent control group study of 66 Iraqi sophomore EFL students; independent-sample t-test on post-test writing scores showed a significant difference between the flipped (x =6.17, N=34) and traditional (x =5.31, N=32) groups, with the printed result "(T=2.013, P=0.048)". No effect size is reported.
+Quasi-experimental non-equivalent control group study of 66 Iraqi sophomore EFL students in two intact classes taught by the same instructor; independent-sample t-test on post-test writing scores showed a significant difference between the flipped (x =6.17, N=34) and traditional (x =5.31, N=32) groups, with the printed result "(T=2.013, P=0.048)". No effect size is reported.
 
 > "an independent-sample t-test revealed that at the end of the FCI program there was a significant difference betw een the mean scores of the experimental group ( x =6.17, N=34, SD=1.72) and the control group ( x =5.31, N=32, SD=1.76)"
 
@@ -71,7 +71,7 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
+- [Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
 - [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — related

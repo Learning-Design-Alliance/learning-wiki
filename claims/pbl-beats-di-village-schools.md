@@ -48,6 +48,6 @@ Subgroup t-test for village-located schools (Table 2): t = 12.927, df = 84, Sig.
 - [Two-way ANOVA: teaching model significantly affected literacy gains, but school location and the model-by-location interaction did not](model-significant-location-interaction-null.md) — related
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-city-schools.md) — related
 - [In transition-area primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-transition-schools.md) — related
-- [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](pbl-greater-literacy-gain-than-direct-instruction.md) — a broader claim this one bears on
+- [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](pbl-greater-literacy-gain-than-direct-instruction.md) — a broader claim this one bears on
 - [A 10-minute-per-lesson Direct Instruction music literacy program significantly improves Year 7 students' music literacy over one trimester](di-music-literacy-significant-improvement-year7.md) — related
 - [Knowledge scores rose from pre-test to post-test, with no significant differences by village, gender or age in one uncontrolled pre-post study](vicious-worm-improvement-no-demographic-differences.md) — related

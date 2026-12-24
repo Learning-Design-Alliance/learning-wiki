@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.0910.5892"
     title: "Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://doi.org/10.48550/arXiv.0910.5892"
     author: Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: "?"
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Los estudiantes rara vez identifican los equinoccios y solsticios y las regularidades asociadas a ellos, y rara vez utilizan hipótesis para explicar fenómenos astronómicos relacionados. [→ Gangui 2009](#gangui-2009)
+`q1 i?` Los estudiantes rara vez identifican los equinoccios y solsticios y las regularidades asociadas a ellos, y rara vez utilizan hipótesis para explicar fenómenos astronómicos relacionados. [→ Gangui 2009](#gangui-2009)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://doi.org/10.48550/arXiv.0910.5892
 
-`q2 · i?` · `review · r?`
+`q1 · i?` · `review · r?`
 
-Revisión narrativa de investigaciones locales y extranjeras sobre las dificultades de los estudiantes de secundaria con la astronomía. Los autores informan que "muy pocos estudiantes son capaces de identificar los momentos singulares del año" y que, como regla general, los alumnos no utilizan hipótesis para explicar fenómenos relacionados.
+Propuesta de trabajo para el aula, sin datos propios. Su introducción resume, sin dar las referencias, investigaciones extranjeras y algunas locales sobre las dificultades de los estudiantes de secundaria con la astronomía. Los autores informan que "muy pocos estudiantes son capaces de identificar los momentos singulares del año" y que, como regla general, los alumnos no utilizan hipótesis para explicar fenómenos relacionados.
 
 > "muy pocos estudiantes son capaces de identificar los momentos singulares del año (los equinoccios y los solsticios) y las regularidades que acaecen en torno a ellos"
 

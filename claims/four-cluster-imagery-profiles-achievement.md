@@ -61,5 +61,5 @@ Descriptive profiling from the K-means solution (Euclidean distance, four cluste
 
 ## Related Claims
 - [Athletes at higher achievement levels show significantly different imagery abilities across most SIAQ scales](achievement-levels-differ-in-imagery-abilities.md) — related
-- [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
+- [Adult learners' self-reported self-efficacy, learning strategies and engagement differ by motivational profile: the good-quality group outscores both low-autonomy groups on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
 - [The five clustering variables differed significantly across the four clusters, with large effect sizes for all five.](five-variables-differentiate-four-clusters.md) — related

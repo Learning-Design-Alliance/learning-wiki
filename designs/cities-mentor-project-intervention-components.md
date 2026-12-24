@@ -42,7 +42,6 @@ Cities Mentor Project pairs 6th-grade students attending schools in low-income u
 
 ### Claims
 
-- [A truncated three-month pilot of the Cities Mentor Project with 17 intervention and 18 control youth indicates the intervention is feasible, usable, and appreciated by participants.](../claims/cities-mentor-pilot-feasible-usable.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

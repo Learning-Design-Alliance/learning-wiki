@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only
-description: Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only
+title: "In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups"
+description: "In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups"
 id: repeated-listening-improves-oral-reading-fluency
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only
+# In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
@@ -48,7 +48,7 @@ Salarvand, L., Guimaraes, N., & Balagholi, Z. (2022). Instructional Strategies' 
 
 `q2 · i?` · `review · r1`
 
-Salarvand et al. (2022) is a thematic literature review, not an experiment; this finding is its summary of a separate experimental study by Jablonski (2019), which the wiki has not read directly, with 75 second-grade students randomly assigned to RWL, LO and RO conditions over seven weeks, one story per week, tested before and after on reading fluency (BIBELS) and reading comprehension (EasyCBM). The review reports the LO group's "average improvement of 24 words per minute" versus 19 for RO and 18 for RWL.
+Salarvand et al. (2022) is a thematic literature review, not an experiment; this finding is its summary of a separate experimental study by Jablonski (2019), with 75 second-grade students randomly assigned to RWL, LO and RO conditions over seven weeks, one story per week, tested before and after on reading fluency (BIBELS) and reading comprehension (EasyCBM). The review reports the LO group's "average improvement of 24 words per minute" versus 19 for RO and 18 for RWL. It reports no significance test and no group without one of the three conditions.
 
 > "The LO group got higher scores in oral reading fluency with an average improvement of 24 words per minute. The second higher scores were gained by RO with an average improvement of 19 words per minute."
 

@@ -68,7 +68,7 @@ Post hoc linear mixed-model analysis found differences in mean of 0.3 (0.1 to 0.
 - [Safety attitudes (SAQ) one month after training do not differ between in situ and off-site simulation groups](iss-oss-saq-no-difference.md) — related
 - [In situ and off-site simulation-based obstetric anesthesia training produced similar individual and team outcomes, with greater fidelity reported for in situ training](in-situ-versus-off-site-simulation-similar-outcomes.md) — a broader claim this one bears on
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](iss-oss-motivation-no-difference.md) — related
-- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
+- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both](iss-oss-stress-no-difference.md) — related
 - [In situ participants rate simulation authenticity significantly higher than off-site participants, yet this perception did not influence individual or team outcomes](iss-higher-authenticity-rating-no-outcome-effect.md) — related
 - [In situ simulation participants generate more suggestions for organisational changes than off-site participants](iss-more-organisational-change-suggestions.md) — related
 - [Department-based local simulation, especially in situ simulation, leads to gains in organisational learning, with unannounced exceeding announced](department-based-simulation-organisational-learning-gains.md) — related

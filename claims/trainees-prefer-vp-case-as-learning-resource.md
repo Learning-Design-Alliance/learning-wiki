@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: samira-j-2018
+  - id: jeimy-2018
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
     q: 3
     i: "?"
     kind: causal

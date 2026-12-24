@@ -68,6 +68,6 @@ Problems in the article itself, found on checking this page against it: The corr
 - [A 6-week GraphoLearn intervention produced faster word-reading development in second-grade struggling readers than school-provided support alone](gl-faster-word-reading-development.md) — related
 - [Within the GL group, word-reading and spelling gains were larger during the intervention than during the follow-up period](gl-gains-intervention-vs-followup.md) — related
 - [Training location (home, school, or both) did not affect GL learning gains](training-place-no-effect-gains.md) — related
-- [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — related
+- [Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it](graphogame-teacher-plus-student-exposure-greatest.md) — related
 - [Teacher ratings of academic competence moderate spelling growth in the intervention group only](teacher-academic-competence-moderates-spelling-response.md) — related
 - [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related

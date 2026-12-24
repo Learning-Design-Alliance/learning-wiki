@@ -40,7 +40,6 @@ The article's explicit recommendation following its results: "the study recommen
 
 - [Teaching 4th grade science with activities based on the Montessori approach produced significantly higher whole-test science achievement than conventional teaching, with η² = .707 for the whole test.](../claims/montessori-activities-raise-grade-4-science-achievement.md) [+W]
 - [The Montessori-approach advantage over conventional teaching was statistically significant at all three levels of learning: knowledge and understanding (η² = .692), application (η² = .514), and reasoning (η² = .703).](../claims/montessori-gains-all-three-knowledge-levels.md) [+W]
-- [The Montessori approach in this study was implemented through a specially furnished Montessori Hall with six activity corners, whose materials students selected themselves without teacher interference.](../claims/montessori-hall-six-corners-implementation.md) [+W]
 
 ## Related Strategies
 

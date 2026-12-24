@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
-description: The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
+title: "In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull"
+description: "In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull"
 id: binet-simon-grades-individual-differences
 status: review
 generated:
@@ -30,7 +30,7 @@ sources:
     rigour: 1
 ---
 
-# The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
+# In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -48,7 +48,7 @@ Carl C. Brigham. (1914). An Experimental Critique of the Binet-Simon Scale. The 
 
 `q2 · i?` · `associational · r1`
 
-194 cases under twelve, judged by teachers into five groups (very bright to very dull) and checked against the principal's ratings; Table IV prints average age differences from +.91 (very bright, 17 cases) to −1.8 (very dull, 9 cases), supporting that the scale "measured and accurately graded fairly minute individual differences."
+194 cases under twelve, judged by teachers into five groups (very bright to very dull) and checked against the principal's ratings; Table IV prints average age differences from +.91 (very bright, 17 cases) to −1.8 (very dull, 9 cases); groups mixed ages, and individual scores overlapped between groups, from which the author concludes that the scale "measured and accurately graded fairly minute individual differences."
 
 > "From these results the conclusion is safe that in the long run the Binet-Simon scale measured and accurately graded fairly minute individual differences in mental ability."
 

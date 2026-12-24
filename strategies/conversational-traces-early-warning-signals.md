@@ -38,7 +38,7 @@ The article suggests that "conversational traces can serve as useful signals for
 
 ## Claims
 
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](../claims/chatbot-usage-negative-pathway-exam.md) [~W]
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](../claims/chatbot-usage-negative-pathway-exam.md) [~W]
 - [Students with lower Midterm 2 scores used both GPTutor tools more frequently during the subsequent interval](../claims/lower-prior-performance-higher-tool-usage.md) [+W]
 
 ## Related Strategies

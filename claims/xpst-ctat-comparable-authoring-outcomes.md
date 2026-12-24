@@ -65,5 +65,5 @@ Timing data from the same sixteen-author comparison. The quote reports CTAT's ea
 
 ## Related Claims
 - [Five non-programmers authoring with final Web xPST produced 74 effective statistics tutors in a month, with coding a small share of total authoring time](web-xpst-authoring-productivity-study.md) — related
-- [Ten non-programmer graduate students quickly learned early Web xPST and produced mostly high-quality tutors, with authoring time dropping across successive tasks](web-xpst-nonprogrammers-author-successfully.md) — related
+- [Ten non-programmer graduate students using an early Web xPST produced 26 tutors, most rated above the minimum needed, with average authoring time falling from 5.1 to 1.7 hours across three tasks](web-xpst-nonprogrammers-author-successfully.md) — related
 - [Students tutored by an xPST-created web statistics tutor (xSTAT) scored higher on exam transfer problems than untutored students](xstat-tutor-transfer-gains.md) — related

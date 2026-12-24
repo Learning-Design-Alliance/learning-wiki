@@ -22,7 +22,7 @@ A six-step structured clinical-simulation debriefing framework developed for ana
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Affiliation declined from pre-test to post-test in the medical debriefing group but did not change from pre-test to post-test in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [+M]
+- [Self-rated affiliation declined from pre-test to post-test in the medical debriefing group but did not change significantly in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [+M]
 
 ## Related Products and Programmes
 

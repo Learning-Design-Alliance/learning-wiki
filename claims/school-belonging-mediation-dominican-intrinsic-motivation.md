@@ -1,7 +1,7 @@
 ---
 type: claim
-title: School belonging mediates the higher intrinsic motivation of Dominican children relative to European-American peers
-description: School belonging mediates the higher intrinsic motivation of Dominican children relative to European-American peers
+title: "Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers"
+description: "Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers"
 id: school-belonging-mediation-dominican-intrinsic-motivation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1111/j.1467-8624.2011.01621.x"
     title: "Gillen-O’Neel, C., Ruble, D. N., & Fuligni, A. J. (2011). Ethnic Stigma, Academic Anxiety, and Intrinsic Motivation in Middle Childhood. Child Development. https://doi.org/10.1111/j.1467-8624.2011.01621.x"
     author: "Gillen-O’Neel, C., Ruble, D. N., & Fuligni, A. J."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# School belonging mediates the higher intrinsic motivation of Dominican children relative to European-American peers
+# Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Only school belonging mediated the difference in intrinsic motivation, and only between Dominican and European-American children. [→ Gillen-O’Neel 2011](#gillen-oneel-2011)
+`q2 i?` Only school belonging statistically mediated the difference in self-reported intrinsic motivation, accounting for 24% of it, and only between Dominican and European-American children. [→ Gillen-O’Neel 2011](#gillen-oneel-2011)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Gillen-O’Neel, C., Ruble, D. N., & Fuligni, A. J. (2011). Ethnic Stigma, Academic Anxiety, and Intrinsic Motivation in Middle Childhood. Child Development. https://doi.org/10.1111/j.1467-8624.2011.01621.x
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
-Baron and Kenny mediational analyses regressing intrinsic motivation on ethnicity and public regard, then testing school belonging and centrality as mediators. The article reports "only school belonging mediated the difference in intrinsic motivation" and "this mediation was only for the difference in intrinsic motivation between Dominican and European-American children".
+All measures were taken at the same time, and the authors state that the mediation findings do not imply causality. The Baron and Kenny mediational analyses began by regressing intrinsic motivation on ethnicity and public regard, then testing school belonging and centrality as mediators. The article reports "only school belonging mediated the difference in intrinsic motivation" and "this mediation was only for the difference in intrinsic motivation between Dominican and European-American children".
 
 > "As shown in Table 4, only school belonging mediated the difference in intrinsic motivation, and this mediation was only for the difference in intrinsic motivation between Dominican and European-American children."
 

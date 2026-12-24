@@ -71,5 +71,5 @@ Problems in the article itself, found on checking this page against it: Post-hoc
 - [Solution quality correlates with conceptual knowledge and gap awareness only for individual problem solvers](pf-solution-quality-correlation-individual-only.md) — related
 - [Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction](vf-high-as-effective-as-pf.md) — related
 - [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](rsm-diversity-correlates-with-pf-learning.md) — reports the opposite
-- [Number of generated solution methods is the strongest measured predictor of posttest learning from Productive Failure in both topics](inventive-production-strongest-predictor-pf-learning.md) — related
+- [The number of solution methods a student's group generated was the strongest measured predictor of posttest scores after Productive Failure in both topics](inventive-production-strongest-predictor-pf-learning.md) — related
 - [Students who generate more solution attempts, and more relevant ones, before instruction score higher on conceptual knowledge afterwards](quantity-relevance-solution-attempts-correlate-conceptual-knowledge.md) — related

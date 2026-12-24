@@ -45,7 +45,7 @@ Authors' interpretation in the discussion section, offered as an explanation of 
 
 
 ## Related Claims
-- [Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
+- [Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Systematic review evidence cited: virtual patient education is more effective than traditional education for acquiring clinical skills and knowledge](virtual-patients-more-effective-than-traditional-education.md) — related
 - [Interviewed students experienced the social robotic platform as superior to the computer-based platform for interactivity, engagement, clinical reasoning and communication practice, while emotional-skill practice fell short of real encounters](interviews-robot-superior-cr-communication-emotional-skills.md) — related

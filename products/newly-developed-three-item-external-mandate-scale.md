@@ -22,7 +22,7 @@ A three-item self-report scale developed by Li et al. to measure university EFL 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [External Mandate shows no significant direct relationship with Deep Revision Engagement](../claims/external-mandate-no-direct-effect-deep-revision.md) [~M]
+- [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](../claims/external-mandate-no-direct-effect-deep-revision.md) [~M]
 
 ## Related Products and Programmes
 

@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The firs
 
 ## Related Claims
 - [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — a narrower finding that bears on this claim
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related

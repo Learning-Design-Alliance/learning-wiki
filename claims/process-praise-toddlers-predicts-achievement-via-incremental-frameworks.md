@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1037/dev0000444"
     title: "Gunderson, E. A., Sorhagen, N. S., Gripshover, S. J., Dweck, C. S., Goldin-Meadow, S., & Levine, S. C. (2018). Parent Praise to Toddlers Predicts Fourth Grade Academic Achievement via Children's Incremental Mindsets. Developmental Psychology. https://doi.org/10.1037/dev0000444"
     author: "Gunderson, E. A., Sorhagen, N. S., Gripshover, S. J., Dweck, C. S., Goldin-Meadow, S., & Levine, S. C."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Early process praise (ages 1–3) had a significant indirect effect on 4th grade math and reading comprehension achievement through 2nd–3rd grade incremental motivational frameworks, controlling for SES, gender, and prior achievement. [→ Gunderson 2018](#gunderson-2018)
-`q3 i?` The direct relation between process praise and 4th grade math achievement became non-significant when the indirect path via motivational frameworks was accounted for, consistent with full mediation. [→ Gunderson 2018](#gunderson-2018)
+`q2 i?` Early process praise (ages 1–3) had a significant indirect effect on 4th grade math and reading comprehension achievement through 2nd–3rd grade incremental motivational frameworks, controlling for SES, gender, and prior achievement. [→ Gunderson 2018](#gunderson-2018)
+`q2 i?` The direct relation between process praise and 4th grade math achievement became non-significant when the indirect path via motivational frameworks was accounted for, consistent with full mediation. [→ Gunderson 2018](#gunderson-2018)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Gunderson, E. A., Sorhagen, N. S., Gripshover, S. J., Dweck, C. S., Goldin-Meadow, S., & Levine, S. C. (2018). Parent Praise to Toddlers Predicts Fourth Grade Academic Achievement via Children's Incremental Mindsets. Developmental Psychology. https://doi.org/10.1037/dev0000444
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Path analysis (FIML, bias-corrected bootstrap with 10,000 draws) of the longitudinal sample of 53 children observed at ages 14, 26, and 38 months. The indirect path was "significant in the mathematics model" and in reading comprehension, holding controls. No standardized effect size printed for the indirect effect.
 

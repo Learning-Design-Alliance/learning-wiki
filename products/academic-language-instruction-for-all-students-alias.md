@@ -24,7 +24,7 @@ A 20-week classroom-based academic-vocabulary curriculum developed by Lesaux and
 
 ### Claims
 
-- [Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students](../claims/alias-academic-vocabulary-improves-word-level-vocabulary.md) [+M]
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](../claims/alias-academic-vocabulary-improves-word-level-vocabulary.md) [+M]
 - [Academic vocabulary instruction improves morphological awareness skills](../claims/alias-academic-vocabulary-improves-morphological-awareness.md) [+M]
 
 ## Related Products and Programmes

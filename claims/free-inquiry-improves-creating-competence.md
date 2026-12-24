@@ -46,5 +46,5 @@ Creating aspect (designing procedures, formulating hypotheses and conclusions) m
 
 ## Related Claims
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
-- [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](three-levels-inquiry-more-effective-than-conventional.md) — a broader claim this one bears on
+- [A biology education class taught with structured, guided and free inquiry scored higher on scientific reasoning than a conventionally taught class](three-levels-inquiry-more-effective-than-conventional.md) — a broader claim this one bears on
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related

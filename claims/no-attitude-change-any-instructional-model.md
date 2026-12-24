@@ -47,5 +47,5 @@ ANOVA on the 35-item Attitude Scale Towards Physiotherapy Profession in the thre
 ## Related Claims
 - [Conventional and hybrid instruction produced higher practical exam scores than digital-only Ren'Py instruction in physiotherapy students](face-to-face-hybrid-beat-digital-only-practical-exam-physiotherapy.md) — related
 - [The web-assisted virtual material produced no statistically significant change in students' attitudes toward science and technology lesson](virtual-material-no-attitude-effect.md) — related
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [Professional attitudes toward physiotherapy did not change significantly in either the game-based learning group or the control group](gbl-no-professional-attitude-change.md) — a narrower finding that bears on this claim

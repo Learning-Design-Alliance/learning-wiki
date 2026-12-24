@@ -101,7 +101,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Two contextual differences — case format (serial cue vs. whole cases) and dual-channel information processing — are proposed explanations for why reflection phases are effective with text-based cases but not in simulation-based learning](../claims/case-format-and-channel-explanations-reflection-effectiveness.md) [~W]
 - [Simulated three-stage learning process yields stable cumulative mastery gains across successive stages](../claims/three-stage-simulation-mastery-progression.md) [~W]
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [~M]
-- [Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds](../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) [~M]
+- [Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds](../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) [~M]
 
 ## Related Patterns
 - [Worked Examples](worked-examples.md): learners study a finished solution; here they also run, change and then build their own.

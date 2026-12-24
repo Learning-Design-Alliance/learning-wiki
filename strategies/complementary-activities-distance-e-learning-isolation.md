@@ -39,7 +39,7 @@ The article recommends that educators minimize negative consequences of distance
 ## Claims
 
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](../claims/lost-interaction-community-lockdown.md) [+W]
-- [Online students' learning needs centre on course support and communication with tutors and other students](../claims/online-students-learning-needs-support-communication.md) [+W]
+- [Twenty online undergraduates named course support and communication with tutors and other students as their main learning needs when starting a new course](../claims/online-students-learning-needs-support-communication.md) [+W]
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](../claims/motivation-and-lost-interaction-challenges-remote.md) [+W]
 - [Participants reported mostly positive mental wellbeing online, with social isolation and lost peer contact as key barriers](../claims/mental-wellbeing-online-term-positive-with-isolation-barrier.md) [+W]
 - [Teachers customizing online approaches may reduce lack of interaction in large classes and isolation in distance education](../claims/customized-online-learning-reduces-interaction-deficits.md) [+W]

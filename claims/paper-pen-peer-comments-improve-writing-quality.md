@@ -54,7 +54,6 @@ Paired-sample t-test on the control group (n=40) in a 15-week quasi-experiment a
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — a broader claim this one bears on
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
-- [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](inter-rater-reliability-writing-scores.md) — related
 - [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — possibly the same claim (merge candidate)
 - [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](scenario-based-reading-writing-improves-vet-text-quality.md) — related

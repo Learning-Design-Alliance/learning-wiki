@@ -40,7 +40,6 @@ To build capacity for increased simulation, simulation experts from a regional s
 
 - [Prior in situ simulation interventions with healthcare professionals were associated with improvements in teamwork climate, safety climate, job satisfaction, perceptions of management, and working conditions](../claims/prior-insitu-simulation-safety-culture-improvements.md) [+W]
 - [A prior Danish train-the-trainer simulation study found a statistically significantly lower increase in sick leave over time among healthcare professionals participating in simulation compared to a control group](../claims/prior-simulation-sick-leave-lower-increase.md) [+W]
-- [The trial will test whether increased simulation-based team training is related to decreased sick leave, enhanced patient safety culture, improved Apgar scores, and cost-related benefits](../claims/sbtt-trial-four-planned-outcomes.md) [+W]
 
 ## Related Strategies
 

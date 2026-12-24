@@ -45,10 +45,10 @@ Dunnett t test comparing each experimental group against the control group acros
 
 
 ## Related Claims
-- [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](meaning-focused-only-no-accuracy-gain.md) — related
+- [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — related
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — a broader claim this one bears on
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](explicit-correction-outperforms-or-choice-tense-markers.md) — related
 - [Most participants preferred the focus on formS approach and deemed it the most effective tense-teaching method](students-prefer-focus-on-forms-tense-teaching.md) — related
 - [Incidental focus on form has a greater effect on the accuracy of articles than on pronouns and tenses](incidental-fof-greatest-effect-on-articles.md) — related
 - [Incidental focus on form via recasting during jigsaw retelling tasks improves EFL learners' overall grammatical accuracy](incidental-fof-recasting-improves-grammatical-accuracy.md) — related

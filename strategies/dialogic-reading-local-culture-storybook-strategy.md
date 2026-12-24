@@ -45,7 +45,7 @@ This strategy delivers a local culture-based storybook through "dialogic reading
 - [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](../claims/local-culture-insertion-eases-reading-both-groups.md) [+W]
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](../claims/storybook-group-descriptives-outperformed-control.md) [+M]
 - [The effect size of local culture-based storybook instruction on reading competence is medium (Cohen's d = 0.72)](../claims/storybook-medium-effect-size-d-072.md) [+M]
-- [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](../claims/storybook-significant-effect-reading-competence.md) [+M]
+- [Sixth graders taught with a local culture-based picture storybook scored higher on a reading test than those taught with the same story as text only, though the teaching method also differed](../claims/storybook-significant-effect-reading-competence.md) [+M]
 
 ## Related Patterns
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud

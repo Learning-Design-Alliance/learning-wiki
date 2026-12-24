@@ -45,5 +45,5 @@ Descriptive comparison of pre-test scores in the quasi-experiment: experimental 
 
 
 ## Related Claims
-- [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](prior-knowledge-questions-improve-reading-comprehension.md) — related
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related

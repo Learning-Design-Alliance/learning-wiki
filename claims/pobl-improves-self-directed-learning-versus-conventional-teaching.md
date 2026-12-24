@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Educational technology students taught with project-based learning show significantly higher self-directed learning than students taught with conventional teaching
-description: Educational technology students taught with project-based learning show significantly higher self-directed learning than students taught with conventional teaching
+title: "Educational technology students taught with project-based learning score significantly higher on a self-directed learning readiness questionnaire than students taught conventionally"
+description: "Educational technology students taught with project-based learning score significantly higher on a self-directed learning readiness questionnaire than students taught conventionally"
 id: pobl-improves-self-directed-learning-versus-conventional-teaching
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Educational technology students taught with project-based learning show significantly higher self-directed learning than students taught with conventional teaching
+# Educational technology students taught with project-based learning score significantly higher on a self-directed learning readiness questionnaire than students taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students taught with the PoBL strategy performed significantly better in self-directed learning than students taught with conventional teaching, with a between-groups effect of η² = .126. [→ Bagheri 2013](#bagheri-2013)
+`q3 i2` Students randomly assigned to project-based learning (PoBL) scored significantly higher on a self-directed learning readiness questionnaire than students taught with conventional teaching, with a between-groups effect of η² = .126. [→ Bagheri 2013](#bagheri-2013)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects o
 
 `q3 · i2` · `causal · r2`
 
-True-experimental randomized pre-test/post-test study with control group; 78 third-year educational technology undergraduates (38 PoBL, 40 CT) in a system-based education course at Arak University. The between-subjects ANOVA found "a significant difference between PoBL strategy group and C T strategy group", F(1,76)=10.99, p<.001, η² = .126.
+True-experimental randomized pre-test/post-test study with control group; 78 third-year educational technology undergraduates (38 PoBL, 40 CT) in a system-based education course at Arak University. The outcome was the 41-item Self-Directed Learning Readiness Scale, given before, during and after the course; the final means were 169.2 (PoBL) and 153.4 (CT). The between-subjects ANOVA found "a significant difference between PoBL strategy group and C T strategy group", F(1,76)=10.99, p<.001, η² = .126.
 
 > "Based on Table 2, between-subject effects data show that in terms of self -directed learning, there is a significant difference between PoBL strategy group and C T strategy group, F(1,76)=10.99, p<.001, η 2  =.126."
 

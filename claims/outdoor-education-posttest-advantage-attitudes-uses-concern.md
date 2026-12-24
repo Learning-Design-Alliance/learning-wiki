@@ -46,8 +46,8 @@ Independent samples t-tests on post-test scores of a true-experimental pretest-p
 
 ## Related Claims
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
+- [A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum](case-study-teaching-higher-environmental-attitudes.md) — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on
 - [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
 - [VR game-based learning significantly improved environmental attitudes, with the VR group outperforming the Web group after pre-test adjustment](vr-dgbl-improves-environmental-attitudes.md) — related

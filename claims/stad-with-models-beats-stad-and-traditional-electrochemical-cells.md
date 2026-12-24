@@ -45,7 +45,7 @@ Quasi-experimental pretest-posttest non-equivalent comparison-group study with 7
 
 
 ## Related Claims
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](salt-bridge-ion-passage-misconception-all-groups.md) — related
 - [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
 - [Misconceptions about matter collecting or deficit on electrode parts are less frequent in the STAD-with-models group than in the other groups](electrode-matter-misconceptions-lower-with-models.md) — related

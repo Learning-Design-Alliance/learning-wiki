@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-08983-5"
     title: "Jacobsen Mads Emil, Ghidinelli Monica, Subramaniam Chitra, Hare Kristoffer Borbjerg, Nayahangan Leizl Joy, Konge Lars, Gustafsson Amandus. (2026). Assessment of surgical skills on a novel expert-informed immersive virtual reality simulator for distal radius fracture fixation: a cross-sectional validation study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08983-5"
     author: Jacobsen Mads Emil, Ghidinelli Monica, Subramaniam Chitra, Hare Kristoffer Borbjerg, Nayahangan Leizl Joy, Konge Lars, Gustafsson Amandus
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -37,8 +37,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Experienced surgeons significantly outperformed novices on nine of 32 metrics; novices scored significantly better on metric 24 (distance from screw to fracture lines), interpreted as construct irrelevance and excluded from the total score. [→ Jacobsen Mads Emil 2026](#jacobsen-mads-emil-2026)
-`q3 i?` The authors attribute the reverse-direction finding on metric 24 to novices placing the plate more distally and to the simulator's lack of haptic feedback for identifying fracture lines after reduction. [→ Jacobsen Mads Emil 2026 (2)](#jacobsen-mads-emil-2026-2)
+`q2 i?` Experienced surgeons significantly outperformed novices on nine of 32 metrics; novices scored significantly better on metric 24 (distance from screw to fracture lines), interpreted as construct irrelevance and excluded from the total score. [→ Jacobsen Mads Emil 2026](#jacobsen-mads-emil-2026)
+`q1 i?` The authors attribute the reverse-direction finding on metric 24 to novices placing the plate more distally and to the simulator's lack of haptic feedback for identifying fracture lines after reduction. [→ Jacobsen Mads Emil 2026 (2)](#jacobsen-mads-emil-2026-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Jacobsen Mads Emil, Ghidinelli Monica, Subramaniam Chitra, Hare Kristoffer Borbjerg, Nayahangan Leizl Joy, Konge Lars, Gustafsson Amandus. (2026). Assessment of surgical skills on a novel expert-informed immersive virtual reality simulator for distal radius fracture fixation: a cross-sectional validation study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08983-5
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
-Exploratory group comparisons of 32 automated metrics (Fisher's exact test for binary; bootstrapped t tests for continuous metrics; unadjusted p values). Effect sizes ranged from 0.09 to 2.7, e.g. facet image d = 2.7.
+Exploratory comparisons of 12 first-year orthopedic residents (novices) and 11 experienced surgeons on 32 automated metrics (Fisher's exact test for binary; bootstrapped t tests for continuous metrics; unadjusted p values). Effect sizes ranged from 0.09 to 2.7, e.g. facet image d = 2.7.
 
 > "Experienced surgeons significantly outperformed novices on nine of 32 metrics. Conversely, novices outperformed experienced surgeons on one metric: metric 24 (distance from screw to fracture lines)."
 

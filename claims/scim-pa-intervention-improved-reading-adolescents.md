@@ -50,4 +50,4 @@ Same cluster RCT, standardized national reading tests at baseline and follow-up 
 - [High intervention adherence (78–83% of target dose) was achieved, delivering 94–100 min/week of additional physical activity](scim-high-adherence-delivery.md) — related
 - [A nine-month school-based physical activity intervention improved numeracy performance in 14-year-old adolescents compared with controls, with very small to small effect sizes](scim-pa-intervention-improved-numeracy-adolescents.md) — related
 - [Intervention effects on academic performance were larger for boys than girls, with the only significant sex-stratified reading effect among DWBH boys](scim-sex-moderates-academic-effects.md) — related
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related

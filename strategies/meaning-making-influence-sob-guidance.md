@@ -43,7 +43,7 @@ sources:
 
 ## Claims
 
-- [A sense of belonging can help promote and consolidate online learning](../claims/sob-promotes-consolidates-online-learning.md) [+W]
+- [Peacock and Cowan argue that a sense of belonging can help promote and consolidate online learning](../claims/sob-promotes-consolidates-online-learning.md) [+W]
 
 ## Related Strategies
 

@@ -45,6 +45,6 @@ Qualitative focus-group analysis across four curriculum years. The study found "
 
 
 ## Related Claims
-- [Students judge that repetition, not stricter assessment, promotes retention of anatomical knowledge, and advocate a spiral presentation with increasing detail](repetition-not-stricter-assessment-promotes-anatomy-retention.md) — related
+- [Senior medical students judge that repetition, not stricter assessment, promotes retention of anatomical knowledge, and advocate a spiral presentation with increasing detail](repetition-not-stricter-assessment-promotes-anatomy-retention.md) — related
 - [In a PBL medical curriculum, clinical exposure — especially one-to-one contact with a real patient — is the prime motivating factor to study anatomy, while PBL paper cases offer insufficient incentive](real-patient-contact-motivates-anatomy-study.md) — related
 - [Junior students feel insecure about deficient anatomical knowledge before clerkships, while senior students can put these feelings in perspective](student-insecurity-anatomical-knowledge.md) — related

@@ -45,6 +45,6 @@ The article's summary evaluation of the UTS case: the DD consultation's process 
 
 
 ## Related Claims
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — a broader claim this one bears on
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — a broader claim this one bears on
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — related
 - [Stakeholders viewed the co-produced principles as distinct across organisational, sectoral and policy levels](principles-distinct-across-levels.md) — related

@@ -67,7 +67,7 @@ Same narrative synthesis of reaction outcomes. The review reports dissatisfactio
 
 - [E-learning improves nurses' knowledge in continuing education on many topics, but effects are mixed and classroom learning was superior for drug dose calculations](e-learning-nurse-knowledge-mixed-effects.md)
 - [E-learning interventions for registered nurses in continuing education are evaluated almost exclusively at Kirkpatrick levels 1 and 2, with no reported outcomes on practice change and almost none on patient outcomes](e-learning-nursing-ce-outcomes-limited-to-reactions-and-learning.md)
-- [E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation](e-learning-nurse-skills-mixed-effects.md)
+- [Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect](e-learning-nurse-skills-mixed-effects.md)
 - [No included systematic review reported outcomes on nurses' practice change (Kirkpatrick level 3), so the transfer of e-learning to practice remains unknown](no-behavior-outcomes-e-learning-nursing-ce.md) — related
 - [Expressed dissatisfaction with online technology, instruction, or content is not the primary reason for dropping](dissatisfaction-not-primary-drop-reason.md) — related
 - [At Kirkpatrick Level 1, satisfaction, perceptions, anxiety, and learning flow did not differ significantly between roles, but emotional arousal favored active participants](level-1-reactions-emotional-arousal-advantage.md) — related

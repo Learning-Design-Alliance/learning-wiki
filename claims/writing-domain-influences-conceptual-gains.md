@@ -45,7 +45,7 @@ Authors' interpretation of the domain-level results in the discussion: the treat
 
 
 ## Related Claims
-- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer](teaching-material-writing-larger-conceptual-gains.md) — related
 - [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](writing-quality-correlates-conceptual-mastery.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related

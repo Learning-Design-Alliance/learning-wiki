@@ -49,7 +49,7 @@ Proposed by Carpenter (2009), this account holds that "semantic elaboration occu
 - [Pretesting benefits for paired associates depend on semantic association between pair members, with cued-recall benefits typically not observed for unrelated pairs](../claims/semantic-association-moderates-pretesting.md) [+W]
 - [Whether initial retrieval practice enhances semantic organization in final free recall is unclear, with results that may depend on how retrieval practice is implemented](../claims/effects-of-retrieval-practice-on-semantic-organization-are-unclear.md) [~W]
 - [Theoretical mechanisms of the testing effect — semantic elaboration via spreading activation and effortful retrieval within an inverse-U difficulty relationship — may be compromised in learners with dyslexia, whose optimal difficulty levels appear to differ from typical learners](../claims/dyslexia-testing-effect-mechanisms-compromised.md) [~W]
-- [Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect](../claims/item-level-glimmix-no-relatedness-compression.md) [~W]
+- [Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared](../claims/item-level-glimmix-no-relatedness-compression.md) [~W]
 - [Items retrieved with fewer retrieval cues on intervening tests are better retained on a final test (Experiment 2)](../claims/fewer-cues-better-retention-exp2.md) [+W] — attached 2026-12-13 from Carpenter et al. (2006), which proposed "Elaborative retrieval explanation of the testing effect"; tests this page's relationship.
 
 ## The evidence by question

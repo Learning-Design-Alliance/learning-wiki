@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: lord-et-al-2017
-    resource: "http://www.isrctn.com/ISRCTN84508118"
-    title: "Pippa Lord, Adam Rabiasz, Palak Roy, Jennie Harland, Ben Styles, Katherine Fowler. (2017). Evidence-based literacy support: the 'Literacy Octopus' trial — Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN84508118"
+    resource: "https://eric.ed.gov/?id=ED581248"
+    title: "Pippa Lord, Adam Rabiasz, Palak Roy, Jennie Harland, Ben Styles, Katherine Fowler. (2017). Evidence-based literacy support: the 'Literacy Octopus' trial — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581248"
     author: Pippa Lord, Adam Rabiasz, Palak Roy, Jennie Harland, Ben Styles, Katherine Fowler
     q: 2
     i: "?"

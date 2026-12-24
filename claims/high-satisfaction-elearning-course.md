@@ -45,7 +45,7 @@ Satisfaction questionnaire completed by all 40 course completers in the RCT; sat
 
 
 ## Related Claims
-- [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](elearning-breast-imaging-knowledge-gain.md) — related
+- [An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear](elearning-breast-imaging-knowledge-gain.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
 - [Experimental-group students were more satisfied with teaching scene, individual participation, and teaching content, but not with course discussion, group cooperation, or teacher style](ai-scenario-simulation-selective-satisfaction-gains.md) — related

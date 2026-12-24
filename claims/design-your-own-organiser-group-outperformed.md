@@ -42,7 +42,7 @@ Scheffe post hoc multiple comparison of post-test mean scores across the three t
 > "Specifically, the mean score of Experiment al group B is statistically higher than those of Experimental group A and the Control Group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 has misprints: adjusted R squared (.812) exceeds R squared (.807), and the printed F values do not follow from the printed mean squares and 32 error df (treatment would be 4.93, not 4.775).
 
 ## Related Claims
-- [Graphic organiser treatment has a significant main effect on students' achievement in algebraic word problems, accounting for 23.5% of post-test variance](graphic-organiser-significant-main-effect-algebraic-word-problems.md) — related
+- [Algebraic word problem scores differed between students taught with graphic organisers and conventionally, but only the group taught to design its own organisers scored above the control group](graphic-organiser-significant-main-effect-algebraic-word-problems.md) — related

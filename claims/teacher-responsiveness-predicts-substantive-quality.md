@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher responsiveness is uniquely related to substantive quality of first-grade written composition after accounting for child predictors and other instructional quality variables
-description: Teacher responsiveness is uniquely related to substantive quality of first-grade written composition after accounting for child predictors and other instructional quality variables
+title: "Teacher responsiveness is uniquely related to substantive quality of first-grade written composition after accounting for child predictors and other instructional quality variables"
+description: "Teacher responsiveness is uniquely related to substantive quality of first-grade written composition after accounting for child predictors and other instructional quality variables"
 id: teacher-responsiveness-predicts-substantive-quality
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.ecresq.2013.01.001"
     title: "Kim, Y.-S., Al Otaiba, S., Sidler Folsom, J., & Gruelich, L. (2013). Language, literacy, attentional behaviors, and instructional quality predictors of written composition for first graders. Early Childhood Research Quarterly, 28(3), 461–469. https://doi.org/10.1016/j.ecresq.2013.01.001"
     author: "Kim, Y.-S., Al Otaiba, S., Sidler Folsom, J., & Gruelich, L."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2013 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Children whose teachers were more responsive in their instruction had higher substantive quality scores (p = .009) after accounting for other instructional quality variables and child-level language, reading, and attention variables. [→ Kim 2013](#kim-2013)
+`q2 i?` Children whose teachers were more responsive in their instruction had higher substantive quality scores (p = .009) after accounting for other instructional quality variables and child-level language, reading, and attention variables. [→ Kim 2013](#kim-2013)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Kim, Y.-S., Al Otaiba, S., Sidler Folsom, J., & Gruelich, L. (2013). Language, literacy, attentional behaviors, and instructional quality predictors of written composition for first graders. Early Childhood Research Quarterly, 28(3), 461–469. https://doi.org/10.1016/j.ecresq.2013.01.001
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Multilevel model result from the same 527-child sample: teacher responsiveness, rated from winter classroom observations on a 0–3 scale, was uniquely related to substantive quality of written composition. Other instructional quality variables were not uniquely related (ps ≥ .06).
 

@@ -46,7 +46,7 @@ The article recommends that resource-limited schools implement guided inquiry la
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](../claims/giblei-within-group-sps-gain-wilcoxon.md) [+W]
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](../claims/no-gender-difference-in-sps-posttest.md) [+W]
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](../claims/traditional-lab-instruction-no-sps-improvement.md) [+W]
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](../claims/phase-appropriate-guidance-benefits-inquiry-labs.md) [+W]
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](../claims/phase-appropriate-guidance-benefits-inquiry-labs.md) [+W]
 
 ## Related Strategies
 

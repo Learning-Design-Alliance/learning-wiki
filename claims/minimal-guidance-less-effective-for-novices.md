@@ -255,7 +255,7 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Active learning improves exam performance](active-learning-improves-exam-performance.md) — active formats help, but typically with structure, not minimal guidance
 - [Advance organizers improve learning.](advance-organizers-improve-learning.md) — a form of upfront guidance that structures new material for novices
 - [Clear structure improves learning.](clear-structure-improves-learning.md) — explicit structure is a low-cost form of the guidance novices need
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [Guided Play Improves Academic Outcomes](play-based-learning-improves-outcomes.md) — related

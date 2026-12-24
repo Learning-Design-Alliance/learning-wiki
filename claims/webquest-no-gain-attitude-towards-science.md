@@ -50,4 +50,4 @@ Same quasi-experiment, measured with the 31-item Attitude towards Science Scale 
 - [WebQuest instruction shows no significant immediate effect on ninth-grade mathematics achievement at posttest](webquests-no-immediate-achievement-effect.md) — related
 - [Sixth graders' self-rated attitudes toward science rose from pre-test to post-test after a 12-week newspapers-in-science-teaching program, in one uncontrolled pre-post study](newspapers-in-education-improved-attitude-toward-science.md) — related
 - [In one uncontrolled pre-post study, sixth graders' self-reported attitudes toward science reading rose significantly from pre-test to post-test during a 12-week newspapers-in-science-teaching program](newspapers-in-education-improved-science-reading-attitude.md) — related
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — related
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](webquest-enhances-spiritual-intelligence-experimental.md) — related

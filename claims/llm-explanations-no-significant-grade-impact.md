@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM use for seeking additional explanations does not significantly impact final grades
-description: LLM use for seeking additional explanations does not significantly impact final grades
+title: "Students' reported use of LLMs for additional explanations was not significantly correlated with their final grades in a small programming course study"
+description: "Students' reported use of LLMs for additional explanations was not significantly correlated with their final grades in a small programming course study"
 id: llm-explanations-no-significant-grade-impact
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://doi.org/10.3390/app14104115"
     title: "Jošt, G.; Taneski, V.; Karakatič, S. (2024). The Impact of Large Language Models on Programming Education and Student Learning Outcomes. Appl. Sci. 14, 4115. https://doi.org/10.3390/app14104115"
     author: Jošt, G.; Taneski, V.; Karakatič, S.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# LLM use for seeking additional explanations does not significantly impact final grades
+# Students' reported use of LLMs for additional explanations was not significantly correlated with their final grades in a small programming course study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Jošt 2024: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Use of LLMs for seeking additional explanations shows no statistically significant correlation with final grades (Spearman's rho = -0.201, p = 0.135). [→ Jošt 2024](#jost-2024)
+`q1 i?` In 32 second-year undergraduates, self-reported use of LLMs for seeking additional explanations shows no statistically significant correlation with final grades (Spearman's rho = -0.201, p = 0.135). [→ Jošt 2024](#jost-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Jošt, G.; Taneski, V.; Karakatič, S. (2024). The Impact of Large Language Models on Programming Education and Student Learning Outcomes. Appl. Sci. 14, 4115. https://doi.org/10.3390/app14104115
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Spearman correlation from the same experiment; the bootstrap confidence interval (−0.523, 0.220) encompasses zero, reflecting non-significance. The article prints "Spearman's rho = −0.201, p = 0.135".
+Correlation within a single group of 32 undergraduates learning React over ten weeks. LLM use was self-reported on a five-point scale after the course, and the grade came from a final assignment done without LLMs. No students were assigned to use or avoid LLMs. The one-sided Spearman test was not significant, and the bootstrap confidence interval (−0.523, 0.220) includes zero, so a sample this small cannot rule out a negative relationship. The article prints "Spearman's rho = −0.201, p = 0.135".
 
 > "H2b's exploration of LLMs for seeking additional explanations did not yield a statistically significant impact on grades (Spearman's rho = −0.201, p = 0.135)"
 

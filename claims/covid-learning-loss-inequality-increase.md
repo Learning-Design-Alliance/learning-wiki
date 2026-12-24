@@ -71,7 +71,7 @@ The review reports, citing Engzell et al. (2021), that Dutch losses were "up to 
 - [Children from low-SES families were more negatively affected by COVID-19 school closures than children from high-SES families](covid-closures-low-ses-students-more-affected.md) — a narrower finding that bears on this claim
 - [COVID-19 learning losses in Dutch primary education were larger for students from disadvantaged backgrounds than for their fellow students](covid-learning-loss-unequally-distributed-disadvantaged.md) — a narrower finding that bears on this claim
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — a narrower finding that bears on this claim
-- [Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities](pandemic-online-learning-exacerbated-inequities.md) — related
+- [Editors of a special issue on AI ethics in education hold that pandemic online learning worsened existing inequities](pandemic-online-learning-exacerbated-inequities.md) — related
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related
 - [Within-family fixed-effects analysis estimates the learning-loss gap between educational backgrounds at 60%](within-family-learning-loss-gap-60-percent.md) — a narrower finding that bears on this claim
 - [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](learning-loss-not-universal.md) — related

@@ -46,6 +46,6 @@ Meta-analysis of 13 attitude studies in which the experimental group consisted o
 
 ## Related Claims
 - [Constructivist learning approaches show a large random-effects effect size on academic achievement compared with traditional teaching (ES = 1.0753)](constructivist-approach-achievement-es-1-0753.md) — related
-- [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
+- [Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
 - [Constructivist learning models show high-level effects on thinking skills (ES=.88) and academic success (ES=.81) but a medium-level effect on attitudes (ES=.51)](clm-effect-varies-by-outcome-type.md) — related
 - [Constructivist instruction shows a large random-effects effect size on retention scores (ES = 0.9249)](constructivist-approach-retention-es-0-9249.md) — related

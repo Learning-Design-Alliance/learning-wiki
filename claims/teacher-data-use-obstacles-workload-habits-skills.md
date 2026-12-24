@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data
-description: Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data
+title: "Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching"
+description: "Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching"
 id: teacher-data-use-obstacles-workload-habits-skills
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.18608/jla.2022.7505"
     title: "Saar, M., Rodríguez-Triana, M. J., & Prieto, L. P. (2022). Towards Data-Informed Teaching Practice: A Model for Integrating Analytics with Teacher Inquiry. Journal of Learning Analytics, 9(3), 88–103. https://doi.org/10.18608/jla.2022.7505"
     author: "Saar, M., Rodríguez-Triana, M. J., & Prieto, L. P."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data
+# Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers named high workload, habits/routine, low-quality data and skills, and predisposition as main reasons for low adoption of data-informed analysis. [→ Saar 2022](#saar-2022)
-`q2 i?` Although most teachers analyze their teaching mentally, none of the interviewed participants regularly collect data about their teaching. [→ Saar 2022](#saar-2022)
+`q1 i?` In interviews with ten teachers, participants named high workload, habits/routine, low-quality data and skills, and predisposition as main reasons for low adoption of data-informed analysis. [→ Saar 2022](#saar-2022)
+`q1 i?` Although most of the ten teachers analyze their teaching mentally, none of the interviewed participants regularly collect data about their teaching. [→ Saar 2022](#saar-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Saar, M., Rodríguez-Triana, M. J., & Prieto, L. P. (2022). Towards Data-Informed Teaching Practice: A Model for Integrating Analytics with Teacher Inquiry. Journal of Learning Analytics, 9(3), 88–103. https://doi.org/10.18608/jla.2022.7505
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Open-ended interview question (Q10) in the think-aloud iteration with ten teachers, analyzed thematically. The article also states that "none of the participants regularly collect data about their teaching" despite admitting regular self-analysis should be routine.
 

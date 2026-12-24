@@ -66,7 +66,6 @@ The mechanism is illustrated through two carefully transcribed, representative e
 - [Teachers' instructional moves of attuning to, acknowledging, repeating and selectively picking up on student contributions appear to enable students to develop increasingly complex understandings of life skills concepts.](instructional-moves-enable-complex-understandings-life-skills-concepts.md) — related
 - [A single student's open question can trigger dissolution of a non-dialogic network and autonomous dialogic argumentation](student-question-triggers-dialogic-network.md) — related
 - [Classroom observations revealed subtle but decisive teaching differences correlated with the difference in learning outcomes](observed-classroom-differences-correlated-with-outcomes.md) — related
-- [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](chatgpt-supports-interdisciplinary-integration-ratings.md) — related
 - [Teacher role grows more concrete from low-structured sensemaking to high-structured deliberation and vanishes in dialectic deliberation](teacher-role-shift-across-lta-patterns.md) — related
 - [Case complexity was rated as a comparatively underdeveloped aspect of the SCL session](scl-case-complexity-underdeveloped-aspect.md) — related
 - [The QED teaching sequence, applied dialogically, produced high engagement and indicators of scientific literacy in a public-school case study](qed-sequence-engagement-literacy-case-study.md) — related

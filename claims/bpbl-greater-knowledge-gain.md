@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 - [Medical students in blended PBL rated their self-efficacy higher than students in original PBL](bpbl-higher-self-efficacy-motivation.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Replacing the first PbL group meeting with a written internet chat does not worsen summative exam results compared with conventional on-site PbL](bpbl-chat-first-session-no-exam-difference.md) — related
 - [Objective AI knowledge scores rose from pretest to posttest among Japanese medical students after a 1-day PBL program on AI ethics, in a single-group pre-post study](pbl-ai-ethics-mcq-knowledge-gain.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related

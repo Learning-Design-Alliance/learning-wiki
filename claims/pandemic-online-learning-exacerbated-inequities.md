@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities
-description: Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities
+title: "Editors of a special issue on AI ethics in education hold that pandemic online learning worsened existing inequities"
+description: "Editors of a special issue on AI ethics in education hold that pandemic online learning worsened existing inequities"
 id: pandemic-online-learning-exacerbated-inequities
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities
+# Editors of a special issue on AI ethics in education hold that pandemic online learning worsened existing inequities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` During COVID-19 online learning, affluent students with connectivity and parental support fared well, while other students experienced great educational losses, exacerbating existing inequities. [→ Beverly Woolf 2022](#beverly-woolf-2022)
+`q1 i?` The editors state, without data, that during COVID-19 online learning affluent students with connectivity and parental support fared well, while other students experienced great educational losses, exacerbating existing inequities. [→ Beverly Woolf 2022](#beverly-woolf-2022)
 
 ## Evidence
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher licensure exams disproportionately fail teacher candidates of color without predicting teaching effectiveness
-description: Teacher licensure exams disproportionately fail teacher candidates of color without predicting teaching effectiveness
+title: "Teacher licensure exams disproportionately fail candidates of color and have not been found to consistently predict teaching effectiveness"
+description: "Teacher licensure exams disproportionately fail candidates of color and have not been found to consistently predict teaching effectiveness"
 id: licensure-exams-disparate-fail-rates-no-effectiveness-prediction
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Teacher licensure exams disproportionately fail teacher candidates of color without predicting teaching effectiveness
+# Teacher licensure exams disproportionately fail candidates of color and have not been found to consistently predict teaching effectiveness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Studies have not found that licensure exams accurately and consistently predict teachers' effectiveness, while performance assessments such as PACT and edTPA show smaller or no pass-rate disparities and predict student gains. [→ Carver-Thomas 2018](#carver-thomas-2018)
+`q2 i?` Studies have not found that licensure exams accurately and consistently predict teachers' effectiveness, while initial research on performance assessments such as PACT and edTPA finds smaller or no gaps between Black and White candidates and scores that often predict student gains. [→ Carver-Thomas 2018](#carver-thomas-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Carver-Thomas, D. (2018). Diversifying the teaching profession: How to recruit a
 
 `q2 · i?` · `review · r2`
 
-The review reports that even after exam modifications, fail-rate disparities persisted without predictive validity for effectiveness. It adds that a PACT study found no pass-rate disparities and that edTPA score gaps were smaller than on traditional exams.
+The review reports that even after exam modifications, fail-rate disparities persisted without predictive validity for effectiveness. It adds that a PACT study found no pass-rate disparities between candidates of color and White candidates, and that the Black-White score gap on edTPA was smaller than on traditional exams. A later edTPA study in Washington found no Black-White gap in pass rates but somewhat higher failure rates for Latinx candidates.
 
 > "Studies have continued to find higher fail rates for prospective teachers of color but have not found that the exams accurately and consistently predict their effectiveness as teachers."
 

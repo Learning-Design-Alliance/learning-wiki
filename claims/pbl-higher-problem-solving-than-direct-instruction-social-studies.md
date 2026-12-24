@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction
-description: Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction
+title: "Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
+description: "Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
 id: pbl-higher-problem-solving-than-direct-instruction-social-studies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction
+# Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a 2x2 nonequivalent control group quasi-experiment (n=120), students learning with PBL scored significantly higher on problem-solving posttests than students learning with Direct Instruction. [→ Surur 2020](#surur-2020)
+`q2 i?` In a 2x2 nonequivalent control group quasi-experiment (n=120), students learning with PBL scored significantly higher on problem-solving posttests than students learning with Direct Instruction, but the groups also differed significantly on the pretest and the comparison did not adjust for it. [→ Surur 2020](#surur-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Surur, M., Degeng, I. N. S., Setyosari, P., & Kuswandi, D. (2020). The Effect of
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment with 120 seventh-grade students in intact classes (60 PBL, 60 Direct Instruction), analyzed with MANOVA. The posttest between-subjects test gave F = 10.250, significance 0.002; descriptive means were 6.47 (PBL) versus 5.38 (Direct Instruction), so "students who learn with PBL strategies have an average value of 6.47 and students with Direct Instruction strategies have an average value of 5.38."
+Quasi-experiment with 120 seventh-grade students in intact classes (60 PBL, 60 Direct Instruction), analyzed with MANOVA. The groups already differed on the pretest (F = 6.959, significance 0.009). The posttest between-subjects test gave F = 10.250, significance 0.002; descriptive means were 6.47 (PBL) versus 5.38 (Direct Instruction), so "students who learn with PBL strategies have an average value of 6.47 and students with Direct Instruction strategies have an average value of 5.38."
 
 > "Considering the value of Fcount > Ftable (10 .250 > 3.920) with the significance level of 0.002 <0.05, thus H 1 is accepted and H 0 is rejected"
 
@@ -53,4 +53,4 @@ Quasi-experiment with 120 seventh-grade students in intact classes (60 PBL, 60 D
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [PSBLW improves mathematical problem-solving ability more than direct instruction](psblw-improves-math-problem-solving-ability.md) — related
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored higher on problem solving after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
-- [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](pbl-greater-literacy-gain-than-direct-instruction.md) — related
+- [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](pbl-greater-literacy-gain-than-direct-instruction.md) — related

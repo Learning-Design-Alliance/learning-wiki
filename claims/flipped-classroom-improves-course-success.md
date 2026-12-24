@@ -52,6 +52,6 @@ ANCOVA of post-test scores on a 28-item course success test in the same 44-stude
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
 - [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](mooc-flipped-cooperation-ability.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — a narrower finding that bears on this claim

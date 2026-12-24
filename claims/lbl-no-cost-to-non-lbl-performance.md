@@ -64,7 +64,7 @@ Cohort characterization using registrar data and a 17-question preclass concept 
 
 
 ## Related Claims
-- [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](lbl-increases-matched-exam-performance.md) — related
+- [Introductory biology students given learn-before-lecture assignments with in-class active learning answered matched exam questions correctly more often than earlier cohorts without them](lbl-increases-matched-exam-performance.md) — related
 - [The one LBL topic students already mastered in lecture showed no significant gain, suggesting LBLs work best for challenging topics](lbl-least-effective-for-already-learned-topics.md) — related
 - [Gains in critical-thinking competences from dialogic lessons did not come at the expense of Biology subject-matter knowledge](critical-thinking-gains-not-at-expense-of-subject-knowledge.md) — related
 - [Later classes (from 2009) that tried different combinations of the six critical aspects had overall lower results than the two pilot years](later-combinations-lower-results-2009-2017.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services
-description: ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services
+title: "By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services"
+description: "By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services"
 id: bilingual-services-higher-el-outcomes-than-refusal
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "de la Torre, M., Freire, S., & Blanchard, A. (2021). English Learners in Chicago Public Schools: An exploration of the influence of pre-k and early grade years. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/publications/English-learners-in-Chicago-Public-Schools-an-exploration-of-the-influence-of-pre-K"
     author: "de la Torre, M., Freire, S., & Blanchard, A."
     q: 2
-    i: "?"
+    i: 0
     kind: associational
     rigour: "?"
 ---
 
-# ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services
+# By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ELs receiving language supports through Bilingual Education Services had higher attendance and long-run academic outcomes than students who refused bilingual services in kindergarten. [→ de la Torre 2021](#de-la-torre-2021)
+`q2 i0` By third grade, ELs who received Bilingual Education Services had higher attendance (effect size 0.21), GPAs and math and reading test scores (0.08 to 0.16) than similar students whose parents refused services, and were 4 percentage points more likely to be proficient in English (0.11). [→ de la Torre 2021](#de-la-torre-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 de la Torre, M., Freire, S., & Blanchard, A. (2021). English Learners in Chicago Public Schools: An exploration of the influence of pre-k and early grade years. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/publications/English-learners-in-Chicago-Public-Schools-an-exploration-of-the-influence-of-pre-K
 
-`q2 · i?` · `associational · r?`
+`q2 · i0` · `associational · r?`
 
-The report compares ELs who "received language supports through their schools’ Bilingual Education Services" with students who refused bilingual services in kindergarten, finding higher attendance and long-run academic outcomes for service recipients. Observational; no effect size printed.
+The report compares ELs who "received language supports through their schools’ Bilingual Education Services" with students who refused bilingual services in kindergarten, finding higher attendance and third-grade academic outcomes for service recipients after adjusting for student characteristics and school factors. The differences were small (0.08 to 0.21 standard deviations). At the end of kindergarten, students who received services had lower English proficiency scores than those who refused. Observational: only 3 percent of families refused services, and they may differ in ways the models did not capture.
 
 > "ELs who received language supports through their schools’ Bilingual Education Services had higher attendance and academic outcomes in the long run than students who refused bilingual services in kindergarten."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students"
-description: "Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students"
+title: "A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps"
+description: "A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps"
 id: blended-high-touch-lowest-skilled-adults
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/52ffa633-226c-445f-8113-54cc83dc76c7"
     title: "Constantakis, P. (2016). Integrating Digital Tools for Adult Learners: Four Critical Factors. Digital Promise. https://digitalpromise.dspacedirect.org/items/52ffa633-226c-445f-8113-54cc83dc76c7"
     author: Constantakis, P.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students
+# A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` A high touch, blended model is recommended as best for the lowest skilled students lacking technology confidence or self-regulation skills, while online courses suit more advanced students filling gaps. [→ Constantakis 2016](#constantakis-2016)
+`q1 i?` A high touch, blended model is recommended as best for the lowest skilled students lacking technology confidence or self-regulation skills, while online courses are described as probably best for more advanced students filling gaps. [→ Constantakis 2016](#constantakis-2016)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Constantakis, P. (2016). Integrating Digital Tools for Adult Learners: Four Critical Factors. Digital Promise. https://digitalpromise.dspacedirect.org/items/52ffa633-226c-445f-8113-54cc83dc76c7
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Authors' recommendation grounded in the study's site observations and cited blended learning literature for adult education. The article states this is "best for the lowest skilled students" who lack confidence or self-regulation for independent learning.
+Author's recommendation drawn from supporting fourteen adult education program sites and from cited blended learning literature; no outcome data by learner skill level are reported. The article states this is "best for the lowest skilled students" who lack confidence or self-regulation for independent learning.
 
 > "A high touch, blended model is best for the lowest skilled students who are not confident with technology or their own learning skills, or who may lack the self-regulation skills to withstand extended periods of independent learning."
 

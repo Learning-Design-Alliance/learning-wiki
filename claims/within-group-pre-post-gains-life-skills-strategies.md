@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups"
-description: "Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups"
+title: "Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs"
+description: "Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs"
 id: within-group-pre-post-gains-life-skills-strategies
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5539/elt.v8n2p178"
     title: "Safaa M. Abdelhalim. (2015). Children Literature Based Program for Developing EFL Primary Pupils’ Life Skills and Language Learning Strategies. English Language Teaching, 8(2). https://doi.org/10.5539/elt.v8n2p178"
     author: Safaa M. Abdelhalim
-    q: 3
+    q: 1
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups
+# Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Both experimental groups showed statistically significant pre-to-post gains on all life skills measures and the strategies questionnaire, with large effect sizes (η² = .96–.99). [→ Abdelhalim 2015](#abdelhalim-2015)
+`q1 i3` Both classes taught with the programme scored significantly higher after it than before on all three life skills measures and the strategies questionnaire, with large before-after effect sizes (η² = .96–.99). [→ Abdelhalim 2015](#abdelhalim-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Safaa M. Abdelhalim. (2015). Children Literature Based Program for Developing EFL Primary Pupils’ Life Skills and Language Learning Strategies. English Language Teaching, 8(2). https://doi.org/10.5539/elt.v8n2p178
 
-`q3 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
-Paired-samples t-tests (N = 31 per group, df = 30) showed significant pre-to-post gains on all four measures in both experimental groups, with effect sizes ranging from η² = .96 to .99. The article describes these as large effects.
+Paired-samples t-tests (N = 31 per group, df = 30) showed significant pre-to-post gains on all four measures in both experimental groups, with effect sizes ranging from η² = .96 to .99. The article describes these as large effects. They compare each class with itself before the programme, so they do not separate the programme from other causes of change. The personal and social skills measure and the strategies measure were questionnaires.
 
 > "Table 4 indicates that there were statistically significant  difference in life skills and language learning strategies between the mean scores of the two experimental groups on the pre- and post-tests in favor of the post-test scores"
 

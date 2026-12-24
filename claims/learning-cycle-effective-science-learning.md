@@ -12,8 +12,8 @@ newest_evidence: 2008
 source_checked: 2026-11-05
 sources:
   - id: reilly-2008
-    resource: "https://www.blm.gov/education"
-    title: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://www.blm.gov/education"
+    resource: "https://eric.ed.gov/?id=ED527223"
+    title: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://eric.ed.gov/?id=ED527223"
     author: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M."
     q: 1
     i: "?"

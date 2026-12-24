@@ -51,7 +51,7 @@ The WWC's systematic review of single-case design studies, using visual analysis
 |---|---|---|---|
 | What Works Clearinghouse 2016 | q3 · quant-synthesis · r2 | i? | this claim; [Single-case evidence on FBA-based interventions for social-emotional competence does not r](fba-social-emotional-competence-below-threshold.md) (qualifies) |
 | [Epstein 2008](https://doi.org/10.1037/e602222011-001) | q2 · review · r2 | i? | [Strategies not linked to a problem behavior's specific context are associated with increas](context-unlinked-strategies-increase-problem-behavior.md) (supports) |
-| [Groff 2011](https://doi.org/10.1901/jaba.2011.44-949) | q2 · causal · r1 | i? | [Inappropriate mealtime behavior was maintained by escape and attention](inappropriate-behavior-maintained-by-escape-and-attention.md) (supports) |
+| [Groff 2011](https://doi.org/10.1901/jaba.2011.44-949) | q2 · causal · r1 | i? | [In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior](inappropriate-behavior-maintained-by-escape-and-attention.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -61,4 +61,4 @@ The WWC's systematic review of single-case design studies, using visual analysis
 - [Early Risers shows no discernible effects on emotional/internal behavior for children at risk of emotional disturbance classification](early-risers-no-effect-internal-behavior.md) — related
 - [Single-case evidence on FBA-based interventions for social-emotional competence does not reach the threshold for an effectiveness rating](fba-social-emotional-competence-below-threshold.md) — related
 - [Strategies not linked to a problem behavior's specific context are associated with increases in the occurrence of that behavior](context-unlinked-strategies-increase-problem-behavior.md) — related
-- [Inappropriate mealtime behavior was maintained by escape and attention](inappropriate-behavior-maintained-by-escape-and-attention.md) — related
+- [In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior](inappropriate-behavior-maintained-by-escape-and-attention.md) — related

@@ -233,7 +233,7 @@ Lesson (the daily arc) and unit (a cycle of mini-lessons building toward a publi
 - [Cognitive Load Theory](../theories/cognitive-load-theory.md) — the consistent routine and short focused instruction manage extraneous load during acquisition
 - [Social Learning Theory](../theories/social-learning-theory.md) — the share session lets students learn from peers' modeled strategies
 - [Students trust and respect teachers who support them as learners through clear lessons, monitoring, feedback, and individualized support, not teachers who act as buddies](../claims/students-want-teachers-supporting-as-learners.md) [+W]
-- [Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive](../claims/shareback-inflection-point-engagement.md) [+W]
+- [A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards](../claims/shareback-inflection-point-engagement.md) [+W]
 
 #### Contradicting / Qualifying
 - [Constructivism](../theories/constructivism.md) — some workshop implementations drift toward minimally guided discovery; research on guided instruction suggests the explicit mini-lesson and conferring are what carry the effect, not independent exploration alone [~M]

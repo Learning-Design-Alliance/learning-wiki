@@ -42,7 +42,7 @@ The article followed DBIR's four principles: common commitment to solving proble
 
 - [Child Characteristic X Instruction (CXI) interactions in content learning were reduced through iterative design: leveled readers, explicit vocabulary instruction, and passage-comprehension-based flexible grouping eliminated significant CXI effects by the fourth iteration.](../claims/cali-cxi-interactions-reduced-through-design.md) [+W]
 - [CALI significantly improves social studies knowledge (g = 2.27) and science knowledge (g = 2.10) in K-4 students compared to business-as-usual control.](../claims/cali-improves-content-knowledge-k4.md) [+W]
-- [CALI shows some evidence of improving oral and reading comprehension skills (d = .125) without opportunity cost to reading gains.](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+W]
+- [CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+W]
 
 ## Related Strategies
 

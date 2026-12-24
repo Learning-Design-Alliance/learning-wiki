@@ -156,7 +156,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 - [Guided reflection was the most common support activity in interventions for early-career teachers, but it was not linked to larger self-efficacy gains](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
 - [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](../claims/video-comparative-reflection-response-modification.md) [+W]
 - [The monitoring and reflection intervention had no significant effect on post-intervention academic performance](../claims/no-academic-performance-effect.md) [-W]
-- [Reflection deepens over time as students move from describing observations to intuitive evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
+- [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
 
 ## Related Principles
 - [Metacognition](self-regulated-learning.md)

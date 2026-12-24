@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-13-29"
     title: "Todsen T, Henriksen MV, Kromann CB, Konge L, Eldrup J, Ringsted C. (2013). Short- and long-term transfer of urethral catheterization skills from simulation training to performance on patients. BMC Med Educ. https://doi.org/10.1186/1472-6920-13-29"
     author: Todsen T, Henriksen MV, Kromann CB, Konge L, Eldrup J, Ringsted C.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` There was no significant difference in mean total score between the posttest in the simulation setting and the transfer test on real patients, measured within the same group. [→ Todsen T 2013](#todsen-t-2013)
+`q1 i?` There was no significant difference in mean total score between the posttest in the simulation setting and the transfer test on real patients, measured within the same group. [→ Todsen T 2013](#todsen-t-2013)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Todsen T, Henriksen MV, Kromann CB, Konge L, Eldrup J, Ringsted C. (2013). Short- and long-term transfer of urethral catheterization skills from simulation training to performance on patients. BMC Med Educ. https://doi.org/10.1186/1472-6920-13-29
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Experimental study in which third-year medical students completed a standardized UC simulation course, were post-tested on a mannequin, and then performed UC on real urological patients after one or six weeks. The authors report no mean-score difference between posttest and transfer test: "skills learned in simulation training were transferable to performance on real patients."
+Experimental study in which third-year medical students completed a standardized UC simulation course, were post-tested on a mannequin, and then performed UC on real urological patients after one or six weeks. There was no untrained comparison group; only a short video shown before the patient test was randomised. Mean scores out of 60 were 46.0 and then 45.1 in students tested after one week (p = .898), and 44.1 and then 46.7 in those tested after six weeks (p = .123). The authors conclude that "skills learned in simulation training were transferable to performance on real patients."
 
 > "There was no difference in the mean score between the posttest and the transfer test, demonstrating that skills learned in simulation training were transferable to performance on real patients."
 

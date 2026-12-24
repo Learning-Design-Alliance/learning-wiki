@@ -47,7 +47,7 @@ One-way ANCOVA on the 40-item reading comprehension test with pre-test as covari
 
 ## Related Claims
 - [A computer program based on the ADDIE model produced significantly higher listening comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-listening-comprehension-ninth-graders.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
 - [Instructional design using the MIND model produced significantly higher post-test learning outcomes than design using the ADDIE model](mind-model-outperforms-addie-learning-outcomes.md) — related
 - [ADDIE-designed e-learning improves accuracy in EFL creative writing more than traditional instruction](addie-elearning-accuracy-efl.md) — related

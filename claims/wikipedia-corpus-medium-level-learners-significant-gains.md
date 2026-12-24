@@ -47,7 +47,7 @@ A quasi-experiment with 48 first-year English majors assigned to experimental (c
 ## Related Claims
 - [For advanced (Level I) learners, conventional instruction was slightly more suitable than corpus-based instruction, though the difference was not statistically significant.](wikipedia-corpus-advanced-learners-no-significant-difference.md) — related
 - [Low-level (Level III) learners performed significantly better under conventional lexical instruction than under corpus-based instruction with the Wikipedia Corpus.](wikipedia-corpus-low-level-learners-disadvantaged.md) — related
-- [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
+- [After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
 - [The personalized teaching intervention was associated with significantly greater vocabulary depth gains than conventional instruction (d = 0.69).](personalized-teaching-vocabulary-depth-gains.md) — related

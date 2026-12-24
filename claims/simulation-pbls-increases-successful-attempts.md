@@ -46,7 +46,7 @@ Checklist-item analysis in the ten-caregiver pilot, where a successful attempt i
 
 ## Related Claims
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](rett-caregivers-low-baseline-pbls-proficiency.md) — related
-- [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](simulation-pbls-improves-rett-caregiver-performance.md) — a broader claim this one bears on
+- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](simulation-pbls-improves-rett-caregiver-performance.md) — a broader claim this one bears on
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](ventilation-adjustments-occur-under-visible-rfm-feedback.md) — related
 - [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — reports the opposite
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related

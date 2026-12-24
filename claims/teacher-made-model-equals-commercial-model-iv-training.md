@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-12-98"
     title: "Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E. (2012). Teacher-made models: the answer for medical skills training in developing countries? BMC Medical Education. https://doi.org/10.1186/1472-6920-12-98"
     author: Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-12-98"
     title: "Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E. (2012). Teacher-made models: the answer for medical skills training in developing countries? BMC Medical Education. https://doi.org/10.1186/1472-6920-12-98"
     author: Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Tran Trung Q 2012: groups were assigned but students were analysed as independent · Tran Trung Q 2012 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-10)
 
 ## Subclaims
-`q3 i?` Performance of students in all three groups increased significantly in all IV procedure items after practice sessions, and there was no significant difference in mean scores between students trained on TM and CM. [→ Tran Trung Q 2012](#tran-trung-q-2012)
-`q3 i?` No significant difference in mean scores was found in the post-practice assessment between the TM group (group 2) and the CM group (group 1), whether CM or TM was used for assessment. [→ Tran Trung Q 2012 (2)](#tran-trung-q-2012-2)
+`q2 i?` Performance of students in all three groups increased significantly in all IV procedure items after practice sessions, and there was no significant difference in mean scores between students trained on TM and CM. [→ Tran Trung Q 2012](#tran-trung-q-2012)
+`q2 i?` No significant difference in mean scores was found in the post-practice assessment between the TM group (group 2) and the CM group (group 1), whether CM or TM was used for assessment. [→ Tran Trung Q 2012 (2)](#tran-trung-q-2012-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E. (2012). Teacher-made models: the answer for medical skills training in developing countries? BMC Medical Education. https://doi.org/10.1186/1472-6920-12-98
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Paired-samples tests in a blind pretest-posttest study of 144 first-year nursing students showed performance "increased significantly in all items of the IV procedure" after practice sessions. The authors call the study randomized, but the three groups were formed from students' normal classes and analysed as individual students.
 
@@ -55,7 +55,7 @@ Paired-samples tests in a blind pretest-posttest study of 144 first-year nursing
 
 Tran Trung Q, Scherpbier Albert, Van Dalen Jan, Wright Pamela E. (2012). Teacher-made models: the answer for medical skills training in developing countries? BMC Medical Education. https://doi.org/10.1186/1472-6920-12-98
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Comparing groups formed from intact classes (analysed as individual students), in which the teacher-made model was attached to a simulated patient's arm and the commercial model was a separate arm, there was "no significant difference in mean scores" between the TM and CM groups; equivalence was not formally tested.
 

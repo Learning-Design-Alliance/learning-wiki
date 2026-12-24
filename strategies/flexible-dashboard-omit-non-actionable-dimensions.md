@@ -39,7 +39,7 @@ The article's second design guideline is to "Allow a flexible dashboard design t
 ## Claims
 
 - [Teachers perceive some SRL dimensions as more actionable than others](../claims/dimension-usefulness-varies-proactivity-vs-control.md) [+W]
-- [Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
+- [Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](../claims/guiding-support-more-orchestration-actions-than-mirroring.md) [+W]
 - [Mirroring dashboards improved teacher situational awareness while alerting-and-guiding dashboards reduced teacher workload and frustration](../claims/mirroring-alerting-dashboards-teacher-withitness.md) [+W]
 

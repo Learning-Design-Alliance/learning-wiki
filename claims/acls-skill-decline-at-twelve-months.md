@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups
-description: Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups
+title: "ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed"
+description: "ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed"
 id: acls-skill-decline-at-twelve-months
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12871-026-04080-8"
     title: "Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang. (2026). Prospective randomized controlled trial of computer simulation versus high-fidelity mannequin simulation in advanced cardiovascular life support (ACLS) training for anesthesiology novice clinicians. BMC Anesthesiology. https://doi.org/10.1186/s12871-026-04080-8"
     author: Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1186/s12871-026-04080-8"
     title: "Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang. (2026). Prospective randomized controlled trial of computer simulation versus high-fidelity mannequin simulation in advanced cardiovascular life support (ACLS) training for anesthesiology novice clinicians. BMC Anesthesiology. https://doi.org/10.1186/s12871-026-04080-8"
     author: Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups
+# ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Megacode scores appeared to decline in all groups at T5, suggesting reduced retention of technical knowledge and skills. [→ Yu Jiafeng 2026](#yu-jiafeng-2026)
-`q2 i?` CPR and defibrillation initiation times appeared delayed in all groups at T5. [→ Yu Jiafeng 2026 (2)](#yu-jiafeng-2026-2)
+`q1 i?` Megacode scores appeared to decline in all groups at T5 (12 months), suggesting reduced retention of technical knowledge and skills. [→ Yu Jiafeng 2026](#yu-jiafeng-2026)
+`q1 i?` CPR and defibrillation initiation times appeared delayed in all groups at T5 (12 months). [→ Yu Jiafeng 2026 (2)](#yu-jiafeng-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang. (2026). Prospective randomized controlled trial of computer simulation versus high-fidelity mannequin simulation in advanced cardiovascular life support (ACLS) training for anesthesiology novice clinicians. BMC Anesthesiology. https://doi.org/10.1186/s12871-026-04080-8
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Descriptive analysis of megacode scores across the five follow-up time points suggested a decline at T5 in all groups; the article presents this as a descriptive trend, not a tested result.
+Descriptive analysis of megacode scores across the five follow-up time points suggested a decline at T5 in all groups; the article presents this as a descriptive trend, not a tested result. Only 11 of the 62 participants were assessed at T5, and the authors warn of attrition bias. Non-technical skill scores were stable up to 6 months and also trended downward at T5.
 
 > "Megacode scores appeared to decline in all groups at T5, potentially indicating a reduction in the retention of technical knowledge and skills."
 
@@ -54,7 +54,7 @@ Descriptive analysis of megacode scores across the five follow-up time points su
 
 Yu Jiafeng, Wang Qian, Yin Ling, Yuan Fang, Kan Yufei, Wang Zengkun, Yu Yonghao, Li Qing, Yu Yang. (2026). Prospective randomized controlled trial of computer simulation versus high-fidelity mannequin simulation in advanced cardiovascular life support (ACLS) training for anesthesiology novice clinicians. BMC Anesthesiology. https://doi.org/10.1186/s12871-026-04080-8
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Descriptive trends in CPR and defibrillation initiation times across the follow-up assessments suggested slower performance at 12 months in all three groups; no inferential test is reported for this trend.
 

@@ -43,7 +43,7 @@ The authors recommend that students work problems with a deeper emphasis on iden
 
 - [Upper-division physics students often fail to activate approximation methods under implicit cueing, while explicit cueing reliably triggers them](../claims/implicit-cueing-taylor-approximation-activation.md) [+W]
 - [Students judge expansion quality by a variable being \"small compared to 1\" regardless of the expression or natural comparative scale](../claims/small-compared-to-one-approximation-criterion.md) [+W]
-- [When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics](../claims/superficial-reflection-on-derived-expressions.md) [+W]
+- [In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect](../claims/superficial-reflection-on-derived-expressions.md) [+W]
 - [Students execute formal Taylor series definitions correctly but rarely use optimized expansion-template mapping](../claims/taylor-execution-template-mapping-rare.md) [+W]
 
 ## Related Strategies

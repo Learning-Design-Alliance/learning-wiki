@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: ANCOVA T
 
 ## Related Claims
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored higher on problem solving after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related

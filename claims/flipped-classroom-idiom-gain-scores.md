@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: The enga
 - [Students in a flipped class reported higher affective engagement than students in a lecture-based class (d = 2.29)](flipped-classroom-affective-engagement-afes.md) — related
 - [Students in a flipped class reported more engagement with peers (d = 10.67) and beyond class (d = 1.57) than students in a lecture-based class](flipped-classroom-peer-engagement-pes-bes.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Pre-service computer science teachers in a blended course scored higher on a subject competence test than a non-randomised face-to-face group after 30 weeks (d = 0.43)](blended-learning-significant-subject-competence-gain.md) — related

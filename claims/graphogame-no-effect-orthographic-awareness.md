@@ -48,4 +48,4 @@ One-way ANCOVA of orthography posttest with pretest covariate across united and 
 ## Related Claims
 - [GraphoGame exposure significantly improved grade one students' ciNyanja spelling (decoding) scores relative to control in a randomized Lusaka intervention](graphogame-improves-zambian-grade1-spelling.md) — related
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related
-- [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — related
+- [Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it](graphogame-teacher-plus-student-exposure-greatest.md) — related

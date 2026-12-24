@@ -37,7 +37,7 @@ Teresa Pozo-Rico, Raquel Gilar-Corbí, Andrea Izquierdo, and Juan-Luis Castejón
 
 `q3 · i3` · `causal · r2`
 
-Multivariate interaction tests in the randomized two-group pretest-posttest study (experimental n = 70, control n = 71) showed significant time x group effects on PSQ subscales, e.g. "Overload (F = 114.57, η 2 partial = 0.49)"; the printed effect size η² partial = 0.49 (and up to 0.55) is large, with all F ratios significant at p ≤ 0.001 and observed power 1.00.
+In this randomized two-group pretest-posttest study (experimental n = 70, control n = 71), the time x group interaction was significant (p ≤ 0.001) for both self-report stress questionnaires: the PSQ total (F = 188.18, partial η² = 0.58 in Table 3) and the PSS total (F = 270.49, partial η² = 0.66), both large. For the Overload subscale the text prints partial η² = 0.49 but Table 3 gives 0.45 for the interaction. The control group received no training, so the comparison does not separate the content of the program from the attention it brought.
 
 > "Harassment–social acceptance (F = 147.98, η 2 partial = 0.52), Overload (F = 114.57, η 2 partial = 0.49), Irritability–tension–fatigue (F = 166.32; η 2 partial = 0.55)"
 

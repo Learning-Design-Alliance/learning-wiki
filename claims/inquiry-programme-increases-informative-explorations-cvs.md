@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random"
-description: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random"
+title: "Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms"
+description: "Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms"
 id: inquiry-programme-increases-informative-explorations-cvs
 status: review
 generated:
@@ -15,12 +15,12 @@ sources:
     title: "Dejonckheere, P.J.N., De Wit, N.L., Van de Keere, K., & Vervaet, S. (2016). Exploring the classroom: Teaching science in early childhood. European Journal of Educational Research, 5(3), 149-164. https://doi.org/10.12973/eu-jer.5.3.149"
     author: "Dejonckheere, P.J.N., De Wit, N.L., Van de Keere, K., & Vervaet, S."
     q: 2
-    i: 2
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random
+# Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Dejonckheere 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i2` Experimental children executed significantly more informative explorations of orientation, position, or other variables than controls (main effect of group, partial η² = 0.13), with a significant pretest/post-test × group interaction (F(1, 52) = 31.58; no effect size reported for the interaction). [→ Dejonckheere 2016](#dejonckheere-2016)
+`q2 i?` Experimental children executed significantly more informative explorations of orientation, position, or other variables than controls (main effect of group, partial η² = 0.13), with a significant pretest/post-test × group interaction (F(1, 52) = 31.58; no effect size reported for the interaction). [→ Dejonckheere 2016](#dejonckheere-2016)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Dejonckheere, P.J.N., De Wit, N.L., Van de Keere, K., & Vervaet, S. (2016). Exploring the classroom: Teaching science in early childhood. European Journal of Educational Research, 5(3), 149-164. https://doi.org/10.12973/eu-jer.5.3.149
 
-`q2 · i2` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-A repeated-measures MANOVA on mean informative exploration trials found a main effect of group ("partial η² = 0.13") and a significant pretest/post-test × group interaction (F(1, 52) = 31.58, for which no effect size is reported), indicating the intervention specifically increased informative, variable-isolating experiments over time.
+A repeated-measures MANOVA on mean informative exploration trials found a main effect of group ("partial η² = 0.13") and a significant pretest/post-test × group interaction (F(1, 52) = 31.58, for which no effect size is reported), so informative explorations rose more from pretest to post-test in the programme classrooms than in the control classrooms. The main effect averages over both tests and does not measure that gain. Two classrooms were allocated to each condition, and the article does not say the allocation was random.
 
 > "Results revealed a main effect of group, F(1, 52) = 7.8; p < 0.007, partial η² = 0.13. Gender proved not to be significant, F < 1. The interaction of pretest/post -test × group for exploration trials was significant, F(1, 52) = 31.58; p = 0.000"
 

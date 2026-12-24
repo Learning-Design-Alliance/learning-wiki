@@ -42,7 +42,7 @@ The guide organizes the knowledge and skills algebra students are expected to ma
 
 - [Alternative Strategies Most Effective For Procedural Flexibility](../claims/alternative-strategies-most-effective-for-procedural-flexibility.md) [+M]
 - [Teaching reflective questioning or using graphical representations improves procedural and conceptual knowledge across diverse populations](../claims/reflective-questioning-graphical-representations-improve-algebra-outcomes.md) [+W]
-- [Studying solved problems improves algebra achievement compared to solving practice problems alone, though the evidence base is rated minimal and one study found negative effects](../claims/solved-problems-improve-algebra-achievement.md) [+W]
+- [Studying solved problems alongside practice problems improves conceptual algebra knowledge compared with practice problems alone, but did worse than reflective questioning in one study](../claims/solved-problems-improve-algebra-achievement.md) [+W]
 
 ## Related Theories
 

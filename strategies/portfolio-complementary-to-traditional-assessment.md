@@ -41,7 +41,7 @@ The article concludes that portfolio assessment "could be used as a complementar
 
 ## Claims
 
-- [Portfolio-based writing assessment produced higher final examination writing scores than traditional non-portfolio assessment in an EFL composition course](../claims/portfolio-assessment-higher-efl-writing-exam-scores.md) [+W]
+- [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](../claims/portfolio-assessment-higher-efl-writing-exam-scores.md) [+W]
 - [A body of work standard setting process produced classification agreement rates ranging from 71% to 97% for an alternate portfolio assessment](../claims/body-of-work-agreement-rates-71-97.md) [+W]
 - [Portfolio assessment is followed by a statistically significant posttest difference in idiom knowledge between Iranian upper-intermediate EFL learners who kept portfolios and those who received traditional instruction](../claims/portfolio-assessment-improves-idiom-knowledge-efl.md) [+W]
 

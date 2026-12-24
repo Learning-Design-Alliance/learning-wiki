@@ -45,5 +45,5 @@ Correlational analysis of interaction logs aligned to exam intervals. The articl
 
 
 ## Related Claims
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](chatbot-usage-negative-pathway-exam.md) — related
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](chatbot-usage-negative-pathway-exam.md) — related
 - [Bootstrapped indirect effects confirmed a partial mediation pathway from self-efficacy to Midterm 3 via chatbot usage, but not via proof-review usage](partial-mediation-self-efficacy-chatbot-pathway.md) — related

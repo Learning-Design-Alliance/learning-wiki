@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: The BVMT
 - [RCFT construction-on-the-frame planning measure showed only a borderline non-significant Group × Time interaction](ppa-construction-on-frame-borderline-interaction.md) — related
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](kc-greater-gains-teacher-rated-social-competence.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related

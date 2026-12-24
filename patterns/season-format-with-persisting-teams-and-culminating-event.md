@@ -100,7 +100,7 @@ This pattern is scoped to a multi-week unit with persisting teams and scorable r
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Week 3 performance differs by perception-transition group, with Aligned teams increasing and Multifaceted teams decreasing in scores](../claims/aligned-perceptions-performance-increase-multifaceted-decrease.md) [~M]
-- [Both skill-level groups showed significant overall change across the four study phases in decision-making and execution](../claims/omnibus-multivariate-change-both-groups.md) [+M]
+- [Passing decisions and execution changed across four phases that included games-based training in both an average-skill and a low-skill under-12 football team](../claims/omnibus-multivariate-change-both-groups.md) [+M]
 - [Freelance game coaches without shared formal training converge on a common session workflow of rapport building, assessment, gameplay observation, diagnosis, targeted feedback, and a closing summary](../claims/coach-session-structure-convergence.md) [+M]
 - [Detailed role representation and joint rehearsal permitted a high degree of standardisation of SP roles, even over long periods](../claims/detailed-role-scripts-role-standardisation.md) [+W]
 - [Only one reviewed ITS (Selfit) organizes training in periodized cycles; most systems rely on repetition without structured plans](../claims/its-training-organization-selfit-only.md) [~M]

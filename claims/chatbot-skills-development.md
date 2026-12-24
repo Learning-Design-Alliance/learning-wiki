@@ -50,8 +50,8 @@ Narrative synthesis in the student-advantages section of the systematic review. 
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](chatbot-homework-study-assistance.md) — possibly the same claim (merge candidate)
-- [AI-enhanced assessment tools are reported to facilitate adaptive testing, real-time learner support, and data-driven insights](ai-tools-adaptive-testing-realtime-support-insights.md) — a broader claim this one bears on
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — possibly the same claim (merge candidate)
+- [The authors of a theoretical paper argue that AI-enhanced assessment tools can support adaptive testing, real-time learner support and data-driven insights in computer science education](ai-tools-adaptive-testing-realtime-support-insights.md) — a broader claim this one bears on
 - [A systematic review of AI in problem-based learning states that AI supports educator and student collaboration through real-time feedback, scaffolding and data-informed decisions, but reports no outcome data](ai-pbl-enhances-educator-student-collaboration.md) — related
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](usability-test-strengths-and-limits.md) — related
 - [Faculty testing of AI chatbots on real student homework found feedback quality uneven, prompting-dependent, and focused on surface features](ai-chatbot-homework-feedback-limits.md) — reports the opposite

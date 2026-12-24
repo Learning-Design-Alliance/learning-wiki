@@ -43,7 +43,7 @@ For evaluators with appropriate computer-based test metadata, the paper recommen
 
 ## Claims
 
-- [Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades](../claims/filtering-reverses-black-white-growth-gap.md) [+W]
+- [Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students](../claims/filtering-reverses-black-white-growth-gap.md) [+W]
 
 ## Related Strategies
 

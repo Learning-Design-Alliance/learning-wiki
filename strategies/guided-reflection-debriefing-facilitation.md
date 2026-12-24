@@ -39,7 +39,7 @@ In the debriefing stage, the facilitator reiterates the simulation objective, in
 
 ## Claims
 
-- [Filmed simulation validation showed briefing actions matched the checklist and the debriefing domain received 100% favorable expert responses](../claims/filmed-simulation-validation-briefing-debriefing.md) [~W]
+- [Five experts who reviewed a filmed nursing teamwork simulation approved its briefing and debriefing, and asked that the debriefing restate the objective and use concrete examples of communication and teamwork](../claims/filmed-simulation-validation-briefing-debriefing.md) [~W]
 
 ## Related Patterns
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief

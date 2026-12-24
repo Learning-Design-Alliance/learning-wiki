@@ -34,7 +34,7 @@ Thermos is a student-facing learning analytics dashboard developed to visualize 
 - [Students and tutors rated predetermined LAD constructs similarly in importance but differed in suggesting and ranking new constructs](../claims/lad-stakeholders-agree-predetermined-differ-new-constructs.md) [~W]
 - [The LAD did not support the preparatory phase because most participants did not use the actionable feedback despite perceiving it as potentially useful](../claims/thermos-lad-preparatory-phase-not-supported.md) [-W]
 - [The LAD was mostly perceived to support student appraisal of study behaviour by providing new insights or awareness](../claims/thermos-lad-supported-appraisal-phase.md) [+W]
-- [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
+- [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -72,7 +72,7 @@ The Thermos dashboard is a student-facing, enhanced visualization type LAD desig
 - [Students and tutors rated predetermined LAD constructs similarly in importance but differed in suggesting and ranking new constructs](../claims/lad-stakeholders-agree-predetermined-differ-new-constructs.md) [~W]
 - [The LAD did not support the preparatory phase because most participants did not use the actionable feedback despite perceiving it as potentially useful](../claims/thermos-lad-preparatory-phase-not-supported.md) [-W]
 - [The LAD was mostly perceived to support student appraisal of study behaviour by providing new insights or awareness](../claims/thermos-lad-supported-appraisal-phase.md) [+W]
-- [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
+- [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
 
 ## Related Elements
 

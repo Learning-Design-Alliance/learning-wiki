@@ -65,7 +65,7 @@ Within the same mixed ANOVA, significant differences over time were found betwee
 
 
 ## Related Claims
-- [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
+- [Dutch secondary classes using validated analytic rubrics in the Viewbrics tool scored higher on oral presentations than classes using conventional rating-scale rubrics, but only the conventional-rubric classes improved significantly between presentations](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Practice frequency, not cumulative usage time, was strongly associated with posttest presentation performance after controlling for baseline and demographics](practice-frequency-predicts-posttest-performance.md) — related

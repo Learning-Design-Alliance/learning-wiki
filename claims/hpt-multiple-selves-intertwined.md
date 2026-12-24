@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1080/10508406.2016.1160830"
     title: "Nilsen, A. P. (2016). Navigating windows into past human minds: A framework of shifting selves in historical perspective taking. Journal of the Learning Sciences, 25, 372-410. https://doi.org/10.1080/10508406.2016.1160830"
     author: Nilsen, A. P.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Protocol analysis shows a single learner engages the HPT target by shifting among multiple selves (now-self, hypothetical past self, imagined past self), whose perspectives the article describes as intertwined, contradicting a dichotomous learner-versus-target view. [→ Nilsen 2016](#nilsen-2016)
+`q1 i?` Protocol analysis shows a single learner engages the HPT target by shifting among multiple selves (now-self, hypothetical past self, imagined past self), whose perspectives the article describes as intertwined, contradicting a dichotomous learner-versus-target view. [→ Nilsen 2016](#nilsen-2016)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nilsen, A. P. (2016). Navigating windows into past human minds: A framework of shifting selves in historical perspective taking. Journal of the Learning Sciences, 25, 372-410. https://doi.org/10.1080/10508406.2016.1160830
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative analysis of Callie's response to Józefów Document A, in which she moved among hypothetical past self, now-self, and imagined past self while refining hypothesized feelings (betrayed, weird, sad, victimized, attacked). The article concludes "Multiple “Callie’s” engaged with the HPT target."
 

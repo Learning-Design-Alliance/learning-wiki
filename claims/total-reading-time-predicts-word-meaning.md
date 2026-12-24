@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Total reading time independently contributed to the learning of word meaning
-description: Total reading time independently contributed to the learning of word meaning
+title: "Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them"
+description: "Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them"
 id: total-reading-time-predicts-word-meaning
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1017/S1366728917000219"
     title: "Aline Godfroid, Jieun Ahn, Ina Choi, Laura Ballard, Yaqiong Cui, Suzanne Johnston, Shinhye Lee, Abdhi Sarkar and Hyung-Jo Yoon (2017). Incidental vocabulary learning in a natural reading context: an eye-tracking study. Bilingualism: Language and Cognition, Volume 21, Issue 3. https://doi.org/10.1017/S1366728917000219"
     author: Aline Godfroid, Jieun Ahn, Ina Choi, Laura Ballard, Yaqiong Cui, Suzanne Johnston, Shinhye Lee, Abdhi Sarkar and Hyung-Jo Yoon
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: "?"
 ---
 
-# Total reading time independently contributed to the learning of word meaning
+# Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Total reading time made an independent contribution to the learning of word meaning during incidental vocabulary learning from reading. [→ Aline Godfroid 2017](#aline-godfroid-2017)
+`q2 i?` Total reading time on unfamiliar words independently predicted learning of their meaning during incidental vocabulary learning from reading; number of exposures was the strongest predictor. [→ Aline Godfroid 2017](#aline-godfroid-2017)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Aline Godfroid, Jieun Ahn, Ina Choi, Laura Ballard, Yaqiong Cui, Suzanne Johnston, Shinhye Lee, Abdhi Sarkar and Hyung-Jo Yoon (2017). Incidental vocabulary learning in a natural reading context: an eye-tracking study. Bilingualism: Language and Cognition, Volume 21, Issue 3. https://doi.org/10.1017/S1366728917000219
 
-`q3 · i?` · `associational · r?`
+`q2 · i?` · `associational · r?`
 
-The same growth curve analysis of the eye-tracking reading data showed that "total reading time independently contributed to the learning of word meaning", indicating that time spent processing the words mattered for meaning learning alongside exposure count. No effect size is printed.
+The same growth curve analysis of the eye-tracking reading data showed that "total reading time independently contributed to the learning of word meaning", alongside number of exposures, the strongest predictor. Reading time was recorded, not set by the researchers, so this is an association. No effect size is printed.
 
 > "Number of exposures was the strongest predictor of vocabulary learning (form and meaning), while total reading time independently contributed to the learning of word meaning"
 

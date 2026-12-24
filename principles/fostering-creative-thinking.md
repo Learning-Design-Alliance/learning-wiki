@@ -168,7 +168,7 @@ Output during an activity, originality judged by raters, interest afterwards, un
 - [PGR students rejected GenAI generation of research ideas, original arguments, or whole papers as violating authorship norms, while accepting surface-level support](../claims/genai-authorship-boundary-rejected-substitution.md) [+W]
 - [Immediate responders generate fewer ideas than conscious and unconscious thinkers (Experiment 1)](../claims/immediate-condition-fewer-ideas-exp1.md) [+W]
 - [People expecting a reward for a task perform worse than those expecting nothing, especially on tasks requiring cognitive sophistication and open-ended thinking](../claims/rewards-reduce-task-performance.md) [+W]
-- [Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural](../claims/ideation-training-domain-specific-transfer.md) [~W]
+- [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](../claims/ideation-training-domain-specific-transfer.md) [~W]
 - [SCAMPER prompts marginally increase persistence of individually generated ideas in hybrid brainstorming](../claims/scamper-prompts-increase-persistence-marginal.md) [+W]
 - [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](../claims/creact-experimental-subcomponent-mixed-gains.md) [~W]
 

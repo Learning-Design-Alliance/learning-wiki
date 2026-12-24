@@ -50,7 +50,7 @@ Problems in the article itself, found on checking this page against it: Prints s
 ## Related Claims
 - [Flipped instruction produced higher paragraph writing posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-writing-posttest.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped classroom instruction produced higher oral proficiency posttest scores than both unplugged and conventional instruction among upper-intermediate EFL learners](fcm-outperforms-ucm-control-oral-proficiency.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [TBLT produced higher grammar posttest scores than traditional instruction among 80 female pre-intermediate EFL students at one Iranian junior high school](tblt-improves-grammar-achievement-iranian-junior-high.md) — related

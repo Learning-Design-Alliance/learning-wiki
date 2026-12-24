@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)"
-description: "After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)"
+title: "Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently"
+description: "Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently"
 id: thermos-lad-sus-good-excellent-usability
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.18608/jla.2024.8529"
     title: "de Vreugd, L., van Leeuwen, A., Jansen, R., & van der Schaaf, M. (2024). Learning Analytics Dashboard Design and Evaluation to Support Student Self-Regulation of Study Behaviour. Journal of Learning Analytics, 11(3), 249–262. https://doi.org/10.18608/jla.2024.8529"
     author: "de Vreugd, L., van Leeuwen, A., Jansen, R., & van der Schaaf, M."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)
+# Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Usability reassessment with the SUS after design adjustments yielded M = 4.13 (SD = 0.46), equal to 78.25%, interpretable as good–excellent usability. [→ de Vreugd 2024](#de-vreugd-2024)
+`q1 i?` After design adjustments, 42 students gave the dashboard a mean System Usability Scale rating of 4.13 out of 5 (SD = 0.46), equal to 78.25% and interpretable as good–excellent usability, but the item on wanting to use it frequently averaged only 3.00. [→ de Vreugd 2024](#de-vreugd-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 de Vreugd, L., van Leeuwen, A., Jansen, R., & van der Schaaf, M. (2024). Learning Analytics Dashboard Design and Evaluation to Support Student Self-Regulation of Study Behaviour. Journal of Learning Analytics, 11(3), 249–262. https://doi.org/10.18608/jla.2024.8529
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 A survey of 42 participants from various study programs completed the ten-item SUS embedded in the adjusted LAD. The score "equals 78.25%, interpretable as good–excellent usability"; item 1 on frequent use scored relatively low (M = 3.00).
 

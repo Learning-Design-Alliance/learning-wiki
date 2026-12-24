@@ -47,4 +47,4 @@ Self-reported practice measures collected three months after the session from Gr
 ## Related Claims
 - [Among community males, self-rated attitude scores rose from pre-test to post-test after the MCH session and fell toward baseline by three-month follow-up in one uncontrolled pre-post study](male-attitude-gain-not-sustained-three-months.md) — related
 - [A five-hour MCH lecture session with participatory activities significantly increases Filipino community males' MCH knowledge immediately and maintains it at three months](mch-session-increases-male-knowledge-maintained-three-months.md) — related
-- [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](peer-males-teach-others-knowledge-but-not-attitude.md) — related
+- [Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change](peer-males-teach-others-knowledge-but-not-attitude.md) — related

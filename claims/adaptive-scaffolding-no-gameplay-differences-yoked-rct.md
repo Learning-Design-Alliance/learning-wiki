@@ -67,7 +67,7 @@ Multilevel regression on Paas mental-effort ratings collected after each scenari
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — related
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
-- [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — related
+- [In an exploratory analysis of a medical simulation game, having an extended checklist went with more self-monitoring whether or not it was tailored, and tailored procedural information went with less help-seeking](tailored-scaffolding-self-regulation-effects.md) — related
 - [Coincidental tailored scaffolding occurred in 64.9% of nonadaptive-group scenarios, attenuating the yoked-control comparison](coincidental-tailored-scaffolding-64-9-percent.md) — related
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md) — a broader claim this one bears on
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on

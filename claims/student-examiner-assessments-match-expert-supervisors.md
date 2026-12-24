@@ -66,4 +66,4 @@ Generalizability-theory analysis of all data with examiner group as fixed factor
 
 ## Related Claims
 - [With appropriate preparation, students can replace experts as examiners of practical skills without compromising examination quality](prepared-students-replace-experts-as-osce-examiners.md) — a broader claim this one bears on
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](d-study-raters-items-phi-acls.md) — related

@@ -46,7 +46,7 @@ Simple-effect t-test conducted after the significant interaction; among reflecti
 
 ## Related Claims
 - [No significant difference between guided inquiry and conventional teaching among impulsive-style students](no-guided-inquiry-benefit-impulsive-students.md) — related
-- [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — a broader claim this one bears on
+- [Fifth graders taught science with guided inquiry scored higher than those taught conventionally, but only among students with a reflective cognitive style](guided-inquiry-beats-conventional-science-achievement.md) — a broader claim this one bears on
 - [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — a broader claim this one bears on
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related

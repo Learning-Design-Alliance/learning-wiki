@@ -65,4 +65,4 @@ Descriptive comparison of predicted graduation probabilities among treatment stu
 
 ## Related Claims
 
-- [Mentors provided intensive interventions to a majority of students regardless of whether students were designated high risk](intensive-interventions-regardless-of-risk-designation.md)
+- [Mentors provided intensive interventions in a majority of cases whether or not they had designated the student as high risk](intensive-interventions-regardless-of-risk-designation.md)

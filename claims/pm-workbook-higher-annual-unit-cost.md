@@ -48,4 +48,4 @@ Cost comparison of publisher prices paid in January 2010 (Table 8), assuming CM 
 - [Both workbook and textbook groups made statistically significant pre-to-post gains larger than most South African interventions typically achieve](learner-materials-significant-gains-both-groups.md) — related
 - [Grade 6 learners show no significant difference in mathematics gains whether using a customised workbook or a conventional textbook](workbook-vs-textbook-no-significant-gain-difference.md) — related
 - [A larger share of the textbook (CM) group achieved 79% or more curriculum coverage than the workbook (PM) group](cm-group-higher-coverage-rate.md) — related
-- [Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant](coverage-gain-divergence-by-material.md) — related
+- [Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant](coverage-gain-divergence-by-material.md) — related

@@ -60,7 +60,7 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](../claims/cbpa-effects-moderated-cognitive-engagement-timing.md) [~W]
 - [CB-PA interventions show no significant improvement in attention or on-task behavior in two of the twenty reviewed studies](../claims/cbpa-null-results-two-studies.md) [~W]
 - [A single bout of closed-skill exercise improves short-term memory performance only in older primary-school children (9–10 years), not in 7–8-year-olds.](../claims/closed-skill-exercise-improves-stm-older-children-only.md) [~W]
-- [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](../claims/no-attention-working-memory-effects-social-media-training.md) [-W]
+- [A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months](../claims/no-attention-working-memory-effects-social-media-training.md) [-W]
 - [A single bout of open-skill exercise improves short-term memory performance in primary-school children of both age groups (7–8 and 9–10 years).](../claims/open-skill-exercise-improves-stm-both-ages.md) [+W]
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](../claims/physical-activity-improves-children-selective-attention.md) [+W]
 - [Over a three-year CB-PA intervention, the percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)](../claims/three-year-cbpa-mvpa-time-on-task.md) [+W]

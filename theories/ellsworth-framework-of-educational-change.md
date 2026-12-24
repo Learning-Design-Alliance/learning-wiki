@@ -51,7 +51,7 @@ Its concluding argument is systemic. A single innovation foreign to the rest of 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](../claims/isolated-innovations-are-rejected-by-the-system-they-enter.md) [+W]
 - [Change is a specialized instance of the general communication model](../claims/change-as-specialized-communication-instance.md) [+W]
 - [One student's resistance to GenAI was entangled with neurodiversity, a biological conception of authentic effortful learning, and anxieties about rapid technological change](../claims/genai-resistance-entangled-neurodiversity-authenticity.md) [~W]
-- [Innovation attributes catalyse both intention to use and actual adoption of AI-enabled systems](../claims/innovation-attributes-drive-intention-and-adoption.md) [~W]
+- [In a survey of Saudi university staff, more favourable perceptions of AI's innovation attributes went with stronger intention to use AI-enabled systems and, much more weakly, with reported adoption](../claims/innovation-attributes-drive-intention-and-adoption.md) [~W]
 - [Student dyads given planning software enacted changed practices not intended by designers or facilitators](../claims/planning-software-enactment-practices-changed-unintended.md) [~W]
 - [Students at the same university interpreted and responded to GenAI policy in markedly different ways, from embracing adoption to principled resistance](../claims/divergent-student-responses-genai-policy.md) [+W]
 - [Two-way, genuine district-teacher communication is associated with more effective TPE implementation](../claims/two-way-communication-supports-tpe-implementation.md) [+W]

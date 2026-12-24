@@ -43,7 +43,7 @@ The authors conclude that implementing simulation-enhanced interprofessional edu
 
 ## Claims
 
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+W]
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+W]
 - [Resource constraints — insufficient time, limited simulation lab space, and too few qualified instructors — are barriers to Sim-IPE](../claims/sim-ipe-resource-barriers.md) [+W]
 - [Attitudinal barriers to Sim-IPE include facilitator bias toward one profession during debriefing, faculty resistance to change, and senior students' skepticism about mannequin practice](../claims/sim-ipe-attitude-barriers.md) [+W]
 - [Barriers arising during interprofessional simulation sessions include unclear team leadership, unequal profession numbers, unfamiliar teammates, perceived hierarchies, and information-sharing gaps](../claims/sim-ipe-session-level-barriers.md) [+W]

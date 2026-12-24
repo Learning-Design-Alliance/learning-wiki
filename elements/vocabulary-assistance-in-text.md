@@ -53,7 +53,7 @@ Vocabulary help, such as pronunciation and glossing of difficult terms, embedded
 - [L1 glossing produces a medium-to-large overall improvement in L2 reading comprehension (g = .68) across experimental and quasi-experimental studies](../claims/l1-glossing-overall-effect-size-068.md) [+W]
 - [The percentage of text glossed significantly differentiates effect sizes, with the highest mean for more than 50% glossing (1.13) and the second highest for less than 5% (0.85), but a much smaller mean for 5-10% (0.20)](../claims/glossing-percentage-groups-significant-difference.md) [+W]
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](../claims/salem-more-gloss-types-lower-scores.md) [-W]
-- [In-context (top-down) vocabulary training had no significant impact on reading comprehension](../claims/top-down-training-no-comprehension-impact.md) [~W]
+- [After in-context (top-down) vocabulary training, adult ESL learners did not understand a text containing the trained words better than a control text](../claims/top-down-training-no-comprehension-impact.md) [~W]
 - [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest](../claims/giver-group-best-fill-in-blank-posttests.md) [+W]
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](../claims/marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) [+W]
 - [Gloss conditions produce significant time, treatment, and interaction effects on the translation test](../claims/marginal-l1-glosses-translation-test-effects.md) [~W]

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-026-09788-1"
     title: "Fan Chen, Gaowei Chen. (2026). How a technology-augmented inquiry approach affects teacher practice and student learning in disadvantaged science classrooms. Instructional Science. https://doi.org/10.1007/s11251-026-09788-1"
     author: Fan Chen, Gaowei Chen
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-026-09788-1"
     title: "Fan Chen, Gaowei Chen. (2026). How a technology-augmented inquiry approach affects teacher practice and student learning in disadvantaged science classrooms. Instructional Science. https://doi.org/10.1007/s11251-026-09788-1"
     author: Fan Chen, Gaowei Chen
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` EG students reported significantly higher perceived hypothesis-related support, argumentation-related support, and inquiry enjoyment than CG students. [→ Fan Chen 2026](#fan-chen-2026)
-`q3 i?` No significant group difference was found for perceived experiment-related support. [→ Fan Chen 2026 (2)](#fan-chen-2026-2)
+`q2 i?` EG students reported significantly higher perceived hypothesis-related support, argumentation-related support, and inquiry enjoyment than CG students. [→ Fan Chen 2026](#fan-chen-2026)
+`q2 i?` No significant group difference was found for perceived experiment-related support. [→ Fan Chen 2026 (2)](#fan-chen-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Fan Chen, Gaowei Chen. (2026). How a technology-augmented inquiry approach affects teacher practice and student learning in disadvantaged science classrooms. Instructional Science. https://doi.org/10.1007/s11251-026-09788-1
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Post-intervention Mann-Whitney U tests on a single-item-per-construct survey (pilot-tested with 20 rural eighth-grade students; see Table 2 means, e.g. argumentation support 3.15 vs 1.83). Only test statistics are printed, so no effect size is reported.
 
@@ -55,7 +55,7 @@ Post-intervention Mann-Whitney U tests on a single-item-per-construct survey (pi
 
 Fan Chen, Gaowei Chen. (2026). How a technology-augmented inquiry approach affects teacher practice and student learning in disadvantaged science classrooms. Instructional Science. https://doi.org/10.1007/s11251-026-09788-1
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Mann-Whitney U comparison of experiment-related support perceptions found no significant difference (p = 0.17); equivalence was not tested. The authors attribute this to both groups using identical physical equipment during experimentation.
 

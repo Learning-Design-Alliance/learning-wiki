@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07607-8"
     title: "Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8"
     author: Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07607-8"
     title: "Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8"
     author: Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07607-8"
     title: "Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8"
     author: Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
@@ -45,9 +45,9 @@ sources:
 > **Design limits** · Yang Ziqing 2025: groups were assigned but students were analysed as independent · Yang Ziqing 2025 (2): groups were assigned but students were analysed as independent · Yang Ziqing 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-06)
 
 ## Subclaims
-`q3 i3` In the first semester, the BOPPPS group scored higher on case reading (39.27 ± 3.39 vs 35.31 ± 2.77, Cohen's d = 1.28) and total scores (77.47 ± 6.61 vs 74.33 ± 4.17). [→ Yang Ziqing 2025](#yang-ziqing-2025)
-`q3 i3` In the second semester, the BOPPPS group again scored higher on case reading (39.79 ± 3.45 vs 35.47 ± 3.15, Cohen's d = -1.29) and total scores (78.36 ± 5.11 vs 74.53 ± 5.68). [→ Yang Ziqing 2025 (2)](#yang-ziqing-2025-2)
-`q3 i3` Within the same group across semesters, case reading and total scores were significantly higher in the semester using BOPPPS (Cohen's d = 1.15 and -1.42 for image reading). [→ Yang Ziqing 2025 (3)](#yang-ziqing-2025-3)
+`q2 i3` In the first semester, the BOPPPS group scored higher on case reading (39.27 ± 3.39 vs 35.31 ± 2.77, Cohen's d = 1.28) and total scores (77.47 ± 6.61 vs 74.33 ± 4.17, d = 0.57), with no significant difference on theory questions. [→ Yang Ziqing 2025](#yang-ziqing-2025)
+`q2 i3` In the second semester, the BOPPPS group again scored higher on case reading (39.79 ± 3.45 vs 35.47 ± 3.15, Cohen's d = 1.29 in its favour) and total scores (78.36 ± 5.11 vs 74.53 ± 5.68, d = 0.70), again with no significant difference on theory questions. [→ Yang Ziqing 2025 (2)](#yang-ziqing-2025-2)
+`q2 i3` Within the same group across semesters, case reading and total scores were significantly higher in the semester using BOPPPS (Cohen's d for case reading 1.15 in the first group and 1.42 in the second). [→ Yang Ziqing 2025 (3)](#yang-ziqing-2025-3)
 
 ## Evidence
 
@@ -55,9 +55,9 @@ sources:
 
 Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-Quasi-experimental crossover study of 117 medical imaging interns; first-semester between-group comparison from Table 4. Image reading Cohen's d was 1.28 [0.86–1.70], total score d = 0.57 [0.18–0.96].
+Quasi-experimental crossover study of 117 medical imaging interns, grouped by existing class rather than at random; first-semester between-group comparison from Table 4. Image reading Cohen's d was 1.28 [0.86–1.70], total score d = 0.57 [0.18–0.96].
 
 > "in the first semester, the first group of students received much higher scores overall in the case reading questions (case reading score 39.27 ± 3.39 vs. 35.31 ± 2.77, t = 6.925, p < 0.001; total score 77.47 ± 6.61 vs. 74.33 ± 4.17, t = 3.087, p = 0.003)"
 
@@ -65,9 +65,9 @@ Quasi-experimental crossover study of 117 medical imaging interns; first-semeste
 
 Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-Second-semester between-group comparison after the crossover swap, from Table 4; the second group then used BOPPPS. Image reading Cohen's d = -1.29 [-1.71-0.87], total d = -0.70 [-1.09-0.31].
+Second-semester between-group comparison after the crossover swap, from Table 4; the second group then used BOPPPS. Image reading Cohen's d = -1.29 [-1.71-0.87], total d = -0.70 [-1.09-0.31]; negative values favour the second group.
 
 > "in the second semester, the second group of students performed better in the same aspects as the first group(case reading score 35.47 ± 3.15 vs. 39.79 ± 3.45, t = -7.066, p < 0.001; total score 74.53 ± 5.68 vs. 78.36 ± 5.11, t = -3.844, p < 0.001)"
 
@@ -75,7 +75,7 @@ Second-semester between-group comparison after the crossover swap, from Table 4;
 
 Yang Ziqing, Zhen Siyu, Pan Ben, Wei Hanyu, Li Qiang, Yue Junyan, Hu Ying, Liang Changhua. (2025). Investigating the use of the HIS-based BOPPPS teaching model in medical imaging experimental course instruction. BMC Medical Education. https://doi.org/10.1186/s12909-025-07607-8
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
 Within-group cross-semester comparison from Table 5: image reading Cohen's d = 1.15 [0.74–1.56] for Group 1 and -1.42 [-1.86-0.98] for Group 2, favouring the BOPPPS semester.
 

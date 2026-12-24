@@ -69,7 +69,6 @@ A meta-analysis of research on undergraduate science, mathematics, engineering, 
 - [Collaborative learning](../patterns/collaborative-learning.md) — design pattern covering group formation and task structuring
 - [Accountable talk](../strategies/accountable_talk.md) — discourse norms that make group talk academically productive
 - [Cognitive load management](../claims/cognitive-load-management.md) — group work redistributes but does not eliminate working-memory demands; task design still matters
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — a broader claim this one bears on
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](cooperative-learning-language-class-outcomes.md) — a narrower finding that bears on this claim

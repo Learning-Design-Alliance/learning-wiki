@@ -40,7 +40,7 @@ The article recommends choosing learning content in technology as the course bas
 
 ## Claims
 
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
 
 ## Related Strategies
 

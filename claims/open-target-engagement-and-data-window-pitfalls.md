@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1088/1361-6404/ad0790"
     title: "P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac. (2023). Exploring digital signal processing using an interactive Jupyter notebook and smartphone accelerometer data. European Journal of Physics, 45(1), 015802. [doi:10.1088/1361-6404/ad0790](https://doi.org/10.1088/1361-6404/ad0790)"
     author: P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1088/1361-6404/ad0790"
     title: "P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac. (2023). Exploring digital signal processing using an interactive Jupyter notebook and smartphone accelerometer data. European Journal of Physics, 45(1), 015802. [doi:10.1088/1361-6404/ad0790](https://doi.org/10.1088/1361-6404/ad0790)"
     author: P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors observed (no measure, no comparison) that enabling students to choose their own target for investigation creates engagement and excitement, since the outcome is not known beforehand and students choose targets they genuinely care about. [→ P. Pirinen 2023](#p-pirinen-2023)
-`q2 i?` A common pitfall is defining the signal length N and sample spacing Ts when moving from artificial examples to real measurement, and students often need instructor help to crop the accelerometer data to a window containing only the examined signal. [→ P. Pirinen 2023 (2)](#p-pirinen-2023-2)
+`q1 i?` The authors observed (no measure, no comparison) that enabling students to choose their own target for investigation creates engagement and excitement, since the outcome is not known beforehand and students choose targets they genuinely care about. [→ P. Pirinen 2023](#p-pirinen-2023)
+`q1 i?` A common pitfall is defining the signal length N and sample spacing Ts when moving from artificial examples to real measurement, and students often need instructor help to crop the accelerometer data to a window containing only the examined signal. [→ P. Pirinen 2023 (2)](#p-pirinen-2023-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac. (2023). Exploring digital signal processing using an interactive Jupyter notebook and smartphone accelerometer data. European Journal of Physics, 45(1), 015802. [doi:10.1088/1361-6404/ad0790](https://doi.org/10.1088/1361-6404/ad0790)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Authors' observation from running the task, which they connect to prior findings that "freedom and choice afforded by open-ended lab work can be beneficial for student engagement and enjoyment". No quantitative measure is reported.
 
@@ -54,7 +54,7 @@ Authors' observation from running the task, which they connect to prior findings
 
 P. Pirinen, P. Klein, S. Z. Lahme, A. Lehtinen, L. Rončević, and A. Susac. (2023). Exploring digital signal processing using an interactive Jupyter notebook and smartphone accelerometer data. European Journal of Physics, 45(1), 015802. [doi:10.1088/1361-6404/ad0790](https://doi.org/10.1088/1361-6404/ad0790)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Observation from implementations: despite a direct prompt in the notebook instructions, identifying sample spacing and signal length "has most often required help from an instructor"; cropping the data window is a second point where an instructor is often needed.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates
-description: In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates
+title: "In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention"
+description: "In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention"
 id: nvcc-bridge-program-full-retention
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ782564"
     title: "Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564"
     author: Hyslop, A.
-    q: 2
-    i: 2
+    q: 1
+    i: "?"
     kind: design
     rigour: 2
 ---
 
-# In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates
+# In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In one cohort of the NVCC summer bridge program, students began with an average high school G.P.A. of 2.4 and needed remediation at twice the national rate; after completing the program, 100 percent continued on to the next semester. [→ Hyslop 2008](#hyslop-2008)
+`q1 i?` In one cohort of the NVCC summer bridge program, students began with an average high school G.P.A. of 2.4 and needed remediation at twice the national rate; after completing the program, 100 percent continued on to the next semester. [→ Hyslop 2008](#hyslop-2008)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564
 
-`q2 · i2` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Reported outcome for one cohort of the NVCC summer bridge program, which refreshes math and English skills so students can pass the college placement exam and avoid remedial classes. The retention figure is descriptive; no statistical test is printed.
 

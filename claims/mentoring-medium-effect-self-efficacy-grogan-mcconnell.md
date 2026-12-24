@@ -47,4 +47,4 @@ Outcomes synthesis of the REA. The review reports that "effect sizes were not re
 ## Related Claims
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](psc-teacher-confidence-in-research-increase.md) — related
 - [Undergraduate mentors' self-rated self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) rose from pre-test to post-test in PSC II, in one uncontrolled pre-post study](psc-mentor-research-self-efficacy-increase.md) — related
-- [Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy](abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) — related
+- [The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy](abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) — related

@@ -40,7 +40,7 @@ In the limitations and future improvements section, the authors propose a concre
 
 ## Claims
 
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
 
 ## Related Strategies
 

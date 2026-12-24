@@ -64,6 +64,6 @@ Problems in the article itself, found on checking this page against it: The conc
 
 ## Related Claims
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
 - [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](ebma-increases-learning-motivation.md) — related
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](ebma-omnibus-manova-significant.md) — a broader claim this one bears on

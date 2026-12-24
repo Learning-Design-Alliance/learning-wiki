@@ -49,7 +49,7 @@ Same quasi-experimental study of 53 kindergarten children; the article reports a
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](montessori-social-skills-training-improves-understanding-feelings.md) — related
+- [Preschool children in a Montessori class with a Social Skills Training Program scored higher on understanding feelings than children in a Montessori-only class or a standard-program class](montessori-social-skills-training-improves-understanding-feelings.md) — related
 - [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related

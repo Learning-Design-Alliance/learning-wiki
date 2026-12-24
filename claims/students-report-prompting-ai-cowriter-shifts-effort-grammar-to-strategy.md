@@ -46,7 +46,7 @@ Thematic analysis of interviews with 25 platform-class students; one said "I spe
 
 
 ## Related Claims
-- [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
+- [In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
 - [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Synchronous autonomous AI suggestions increased perceived writing efficiency but also caused distraction and mental overload during writing](synchronous-suggestions-efficiency-and-distraction.md) — related

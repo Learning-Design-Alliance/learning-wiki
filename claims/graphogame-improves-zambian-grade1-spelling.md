@@ -65,7 +65,7 @@ ANCOVA contrast across combined intervention groups (C, LG, LG+TG & LG+TIG, TG&T
 
 
 ## Related Claims
-- [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — a narrower finding that bears on this claim
+- [Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it](graphogame-teacher-plus-student-exposure-greatest.md) — a narrower finding that bears on this claim
 - [Letter-sound knowledge recorded by GraphoGame correlated significantly with paper-and-pencil spelling (decoding) test scores](graphogame-letter-sound-correlates-spelling-test.md) — related
 - [GraphoGame exposure showed no significant effect on orthographic awareness, which the authors attribute to limited exposure under 100 minutes](graphogame-no-effect-orthographic-awareness.md) — related
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related

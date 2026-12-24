@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Exercise Increases Hippocampal Volume
+title: "Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume"
 status: review
 generated:
   by: claude/unspecified
@@ -24,25 +24,25 @@ sources:
     title: "Firth, J., Stubbs, B., Vancampfort, D., Schuch, F., Lagopoulos, J., Rosenbaum, S., & Ward, P. B. (2018). Effect of aerobic exercise on hippocampal volume in humans: A systematic review and meta-analysis. *NeuroImage, 166*, 230–238. [doi:10.1016/j.neuroimage.2017.11.007](https://doi.org/10.1016/j.neuroimage.2017.11.007)"
     author: "Firth, J., Stubbs, B., Vancampfort, D., Schuch, F., Lagopoulos, J., Rosenbaum, S., & Ward, P. B."
     q: 4
-    i: "?"
+    i: 0
     n: 737 (14 studies)
     kind: quant-synthesis
     rigour: "?"
 ---
 
-# Exercise Increases Hippocampal Volume
+# Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
-Aerobic exercise is associated with increased volume of the hippocampus, a brain structure critical for memory formation, with potential implications for learning outcomes.
+Aerobic exercise appears to offset loss of volume in the hippocampus, a brain structure critical for memory formation. A direct link from exercise-related volume change to better cognitive performance has not been established.
 
 ## Subclaims
 
 `q3 i?` A one-year randomized controlled trial in older adults found aerobic exercise training increased anterior hippocampal volume by about 2% relative to a stretching control group, which instead declined, and the volume change was correlated with serum BDNF. [→ Erickson et al 2011](#erickson-et-al-2011)
 
-`q4 i?` A meta-analysis of 14 controlled trials (737 participants) found no significant effect of aerobic exercise on *total* hippocampal volume, but a significant positive effect specifically on *left* hippocampal volume, largely reflecting exercise preventing the volume loss seen in controls — qualifying the original finding rather than confirming a general volume increase. [→ Firth et al 2018](#firth-et-al-2018)
+`q4 i0` A meta-analysis of 14 controlled trials (737 participants) found no significant effect of aerobic exercise on *total* hippocampal volume (g = 0.12), but a small significant positive effect on *left* hippocampal volume (g = 0.27, nine trials), reflecting exercise preventing the volume loss seen in controls — qualifying the original finding rather than confirming a general volume increase. [→ Firth et al 2018](#firth-et-al-2018)
 
 ## Evidence
 
@@ -58,9 +58,9 @@ Erickson, K. I., Voss, M. W., Prakash, R. S., Basak, C., Szabo, A., Chaddock, L.
 
 Firth, J., Stubbs, B., Vancampfort, D., Schuch, F., Lagopoulos, J., Rosenbaum, S., & Ward, P. B. (2018). Effect of aerobic exercise on hippocampal volume in humans: A systematic review and meta-analysis. *NeuroImage, 166*, 230–238. [doi:10.1016/j.neuroimage.2017.11.007](https://doi.org/10.1016/j.neuroimage.2017.11.007)
 
-`q4 · random-effects meta-analysis of controlled trials` · `i? · no pooled d/g/r reported in the abstract read (described only as "no significant effect" on total volume and a "significant positive effect" on left volume)` · `n=737 (14 studies)` · `quant-synthesis · r?`
+`q4 · random-effects meta-analysis of controlled trials` · `i0 · g=0.12 for total volume, not significant (g=0.27 for left volume)` · `n=737 (14 studies)` · `quant-synthesis · r?`
 
-A systematic review identified 4,398 articles, of which 14 controlled trials (737 participants total) met criteria for the primary meta-analysis of aerobic exercise's effect on human hippocampal volume; inclusion was restricted to adults aged 18 or over, and mean participant age in the included trials ranged from 24 to 76 years (median 66). The random-effects pooled estimate showed **no significant effect of aerobic exercise on total hippocampal volume**. Aerobic exercise did have a significant positive effect on *left* hippocampal volume specifically, relative to control conditions, and post-hoc analyses indicated this was driven by exercise preventing the volumetric decline seen over time in control groups rather than by an absolute increase. The authors conclude the human evidence is more equivocal and lateralized than the animal literature, and frame the benefit as exercise-induced retention rather than straightforward growth.
+A systematic review identified 4,398 articles, of which 14 controlled trials (737 participants total) met criteria for the primary meta-analysis of aerobic exercise's effect on human hippocampal volume; inclusion was restricted to adults aged 18 or over, and mean participant age in the included trials ranged from 24 to 76 years (median 66). The random-effects pooled estimate showed **no significant effect of aerobic exercise on total hippocampal volume** (g = 0.120, 95% CI −0.02 to 0.26, p = .082). In the nine trials (501 participants) that reported each side separately, aerobic exercise had a significant positive effect on *left* hippocampal volume relative to control conditions (g = 0.265, 95% CI 0.09 to 0.44, p = .003) but not on right volume (g = 0.164, p = .065). Within the exercise groups alone, left volume did not grow significantly (g = 0.049, p = .384), so the authors attribute the difference to exercise preventing the decline seen over time in control groups. Only three trials were at low risk of bias on all criteria. The authors conclude the human evidence is more equivocal and lateralized than the animal literature, and frame the benefit as exercise-induced retention rather than straightforward growth.
 
 ## Discussion
 

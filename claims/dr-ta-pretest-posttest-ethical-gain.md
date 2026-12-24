@@ -46,5 +46,5 @@ T-test for dependent samples on the experimental group's ethical awareness quest
 
 ## Related Claims
 - [DR-TA through tales of virtue produced significantly higher English reading comprehension than a traditional approach in Thai seventh-grade students](dr-ta-higher-english-reading-comprehension-than-traditional.md) — related
-- [DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach](dr-ta-higher-ethical-awareness-than-traditional.md) — related
+- [Seventh graders taught with DR-TA rated their ethical awareness significantly higher than those taught the same tales of virtue with a traditional approach](dr-ta-higher-ethical-awareness-than-traditional.md) — related
 - [The experimental group's English reading comprehension improved significantly from pretest to posttest after DR-TA instruction](dr-ta-pretest-posttest-reading-gain.md) — related

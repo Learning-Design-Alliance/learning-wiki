@@ -117,8 +117,7 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] — not settled: the text available could not confirm the entries (abstract)
-- [Mastery and control groups show no significant differences in entry knowledge, academic self-concept, or affect toward education](../claims/mastery-control-no-entry-differences.md) [~W]
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
 - [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](../claims/mastery-learning-higher-quantitative-chemistry-posttest.md) [+M] — attached 2026-11-01 from Telimoye Leesi Mitee et al. (2015), which proposed "Mastery learning instructional cycle of units, formative tests, and corrective instruction"; tests this page's relationship.
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W] — attached 2026-11-07 from Miller Danielle T. MD et al. (2022), which proposed "Medical schools should adopt SBML for PPE training before clinical experiences because standard video-based training leaves students unproficient"; tests this page's relationship.
 - [The mastery-homework advantage in trial one was significant on nearer-transfer questions but not on farther-transfer questions](../claims/mastery-benefit-near-transfer-only.md) [+W] — attached 2026-11-17 from William R. Evans et al. (2016), which proposed "Use mastery-style homework where students are less familiar with the material and the assessment is near transfer to the study materials"; tests this page's relationship.
@@ -309,8 +308,7 @@ The article recommends the teacher-paced, group-based mastery model for postseco
 ### Claims
 
 - Mastery Learning Higher Achievement Grades Attendance Undergraduate [+M]
-- [Mastery and control groups show no significant differences in entry knowledge, academic self-concept, or affect toward education](../claims/mastery-control-no-entry-differences.md) [~W]
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
 
 ## Related Principles
 - 

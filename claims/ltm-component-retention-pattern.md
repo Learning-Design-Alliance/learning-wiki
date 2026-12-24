@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Retention component scores differed significantly between methods for knowledge (t = -4.272), comprehension (t = 11.190), application (t = 18.337) and skills (t = 21.590), all p = .000. [→ Badeleh 2011](#badeleh-2011)
+`q2 i?` Retention component scores differed significantly between methods for knowledge (means 1.0308 traditional, .8712 laboratory), comprehension (t = 11.190), application (t = 18.337) and skills (t = 21.590), all p = .000. [→ Badeleh 2011](#badeleh-2011)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and
 
 `q2 · i?` · `causal · r2`
 
-Independent sample t-tests on the four retention components (Table 9), n = 60 per group. Means show Traditional higher on knowledge (1.0308 vs .8712) and Laboratory higher on comprehension (1.2492 vs .5306), application (1.0875 vs .3403) and skills (4.5333 vs .6833). No effect sizes printed.
+Independent sample t-tests on the four retention components (Table 9), n = 60 per group. Means show Traditional higher on knowledge (1.0308 vs .8712) and Laboratory higher on comprehension (1.2492 vs .5306), application (1.0875 vs .3403) and skills (4.5333 vs .6833). No effect sizes printed. The t-value printed for knowledge repeats the one for immediate achievement and does not match the printed means and standard deviations. Classes, not students, were drawn by lottery to each method. The article's discussion says the laboratory model was better on every component, which its table and abstract contradict for knowledge.
 
 > "Components of knowledge the t-value of -4.272 Components of comprehension t-value of 11.190, Components of Application the t-value of 18.337 and Components of Skills the t-value of 21.590 were found to be statistically significant as the p value of .000 was smaller than the cut-off .05"
 

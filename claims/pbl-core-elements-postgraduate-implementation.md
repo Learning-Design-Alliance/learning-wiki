@@ -46,7 +46,7 @@ Discussion-section synthesis of the qualitative findings from 21 postgraduate nu
 
 ## Related Claims
 - [Collaborative learning in the postgraduate PBL course did not achieve deep peer collaboration, unlike the positive self-directed learning outcomes](pbl-collaborative-learning-shortfall.md) — related
-- [A threefold staff development plan of immersion, peer monitoring and review, and manual contribution supported instructors' implementation of cooperative learning structures](threefold-cooperative-learning-staff-development-plan.md) — a broader claim this one bears on
+- [A project report judged a threefold staff development plan of immersion, peer monitoring and review, and manual contribution essential for instructors to follow through with cooperative learning, without measuring implementation](threefold-cooperative-learning-staff-development-plan.md) — a broader claim this one bears on
 - [Postgraduate nursing students in a PBL course experience external stressors from time pressure and task complexity that exceed current competencies](pbl-postgraduate-nursing-external-stressors.md) — related
 - [In a postgraduate PBL course the teacher functions as a positive enabler through facilitation, emotional support, and professional role modeling](pbl-teacher-as-positive-enabler.md) — a narrower finding that bears on this claim
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — a narrower finding that bears on this claim

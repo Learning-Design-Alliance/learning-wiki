@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Point values and point order altered item selection and recall: Easy First order produced higher recall, and points increased goal pursuit but appeared to hurt recall"
-description: "Point values and point order altered item selection and recall: Easy First order produced higher recall, and points increased goal pursuit but appeared to hurt recall"
+title: "Learners who first saw point values favoring easy items chose easier items first and recalled more than learners who first saw points favoring difficult items"
+description: "Learners who first saw point values favoring easy items chose easier items first and recalled more than learners who first saw points favoring difficult items"
 id: point-values-order-alter-selection-recall
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Point values and point order altered item selection and recall: Easy First order produced higher recall, and points increased goal pursuit but appeared to hurt recall
+# Learners who first saw point values favoring easy items chose easier items first and recalled more than learners who first saw points favoring difficult items
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i2` Participants given the Difficult First point order first selected reliably more difficult items than those given the Easy First order. [→ Price 2010](#price-2010)
-`q3 i2` Easy First participants recalled reliably more than Difficult First participants for both high and low valued items. [→ Price 2010 (2)](#price-2010-2)
+`q3 i2` Easy First participants recalled reliably more than Difficult First participants for both high and low valued items, although within older adults alone the difference was not reliable. [→ Price 2010 (2)](#price-2010-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Price, Jodi; Hertzog, Christopher; Dunlosky, John. (2010). Self-Regulated Learni
 
 `q3 · i2` · `causal · r2`
 
-Experiment 2 recall by point order; printed effects are "F (1, 89) = 6.33, p < .05, ηp2= .066" (high value) and "F (1, 89) = 6.61, p < .05, ηp2= .069" (low value). Younger adults showed high/low recall differentiation regardless of order; older adults did not.
+Experiment 2 recall by point order; printed effects are "F (1, 89) = 6.33, p < .05, ηp2= .066" (high value) and "F (1, 89) = 6.61, p < .05, ηp2= .069" (low value). Younger adults recalled more high-valued than low-valued items regardless of order; older adults did not, and their own difference between the two orders was not reliable (F < 1).
 
 > "Those given the Easy First point order (M = .53, SE = .02 for high and M = .50, SE = .02 for low) recalled reliably more than did those given the Difficult First point order (M = .45, SE = .02 for high and M = .42, SE = .02 for low) for both high, F (1, 89) = 6.33, p < .05, ηp2= .066, and lower valued items, F (1, 89) = 6.61, p < .05, ηp2= .069."
 

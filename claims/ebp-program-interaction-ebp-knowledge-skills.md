@@ -46,7 +46,7 @@ Cluster randomized controlled trial of 148 undergraduate nursing students in six
 
 ## Related Claims
 - [At post-intervention the intervention group scored significantly higher than the control group on EBP knowledge and skills](ebp-posttest-group-difference.md) — related
-- [Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources](ebp-skills-gains-fluctuations.md) — related
+- [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md) — related
 - [Nurses' total EBP knowledge scores rose from pre-test to post-test after a four-week web-based EBP training program, in one uncontrolled quasi-experimental pretest-posttest study](web-based-ebp-training-improved-nurse-knowledge.md) — related
 - [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [Nurse self-rated attitudes toward EBP were more positive post-intervention than pre-intervention in one uncontrolled pre-post study](web-based-ebp-training-improved-nurse-attitudes.md) — related

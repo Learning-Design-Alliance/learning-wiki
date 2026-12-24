@@ -43,7 +43,7 @@ Independent samples t-test on post-test accuracy (percentage of error-free claus
 > "Mean scores of accuracy in group 1 is (M=85.88, SD=7.15), and in group 2 is (M=80.86, SD=3.66). Significance of the t-test is 0.008."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says students were randomly assigned; the methods say they were assigned "on the basis of scores obtained from pre-test". The random assignment was taken as stated.
 
 ## Related Claims
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](pet-homogeneity-av-a-groups.md) — related

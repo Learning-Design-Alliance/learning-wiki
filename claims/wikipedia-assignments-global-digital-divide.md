@@ -48,7 +48,7 @@ Background/experience section of the survey of 222 educators. The authors report
 ## Related Claims
 - [Most educators report positive teaching experiences with Wikipedia assignments and intend to continue using them](educators-report-positive-wikipedia-teaching-experiences.md) — related
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
-- [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](service-term-international-comprehensibility.md) — related
+- [International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards](service-term-international-comprehensibility.md) — related
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — related
 - [Samples used to investigate human features in AIED research are 94% WEIRD and 62% US, with no African samples](aied-weird-sample-imbalance.md) — related
 - [Participant samples in AI trust research skew WEIRD: mostly Western, adult, university-educated participants, limiting external validity](weird-bias-ai-trust-research.md) — related

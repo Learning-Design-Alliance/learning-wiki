@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training
-description: Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training
+title: "The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them"
+description: "The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them"
 id: individual-differences-program-characteristics-shape-mindfulness-effectiveness
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s12671-017-0839-2"
     title: "Carsley, D., Khoury, B., & Heath, N. L. (2018). Effectiveness of Mindfulness Interventions for Mental Health in Schools: a Comprehensive Meta-analysis. Mindfulness. https://doi.org/10.1007/s12671-017-0839-2"
     author: "Carsley, D., Khoury, B., & Heath, N. L."
-    q: 3
+    q: 4
     i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training
+# The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The authors conclude that individual differences and program characteristics can impact receptivity and effectiveness of mindfulness training in schools. [→ Carsley 2018](#carsley-2018)
+`q4 i?` Compared with control groups, post-test effects on mental health and well-being were g = 0.35 in late adolescence and g = 0.22 in middle childhood, and not significant in early adolescence; on mental health outcomes alone they were significant when trained teachers led the program (g = 0.36) and not when outside facilitators did. [→ Carsley 2018](#carsley-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Carsley, D., Khoury, B., & Heath, N. L. (2018). Effectiveness of Mindfulness Interventions for Mental Health in Schools: a Comprehensive Meta-analysis. Mindfulness. https://doi.org/10.1007/s12671-017-0839-2
 
-`q3 · i?` · `quant-synthesis · r2`
+`q4 · i?` · `quant-synthesis · r2`
 
-Authors' interpretation of the meta-analytic moderator findings (age, activity combinations, facilitator type). This is the article's stated conclusion, offered as an interpretation of the moderator results rather than a separately tested effect.
+Authors' interpretation of the meta-analytic moderator findings (age, activity combinations, facilitator type). Subgroups were small (5 to 13 studies) and most were compared by whether each effect was significant, so the differences between them are tentative. For mindfulness outcomes the pattern reversed: effects were significant with outside facilitators (g = 0.38) and not with trained teachers.
 
 > "These results suggest that individual differences and program characteristics can impact receptivity and effectiveness of mindfulness training"
 

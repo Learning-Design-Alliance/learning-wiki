@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies"
-description: "Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies"
+title: "After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies"
+description: "After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies"
 id: metacognitive-instruction-increases-monitoring-assessment-not-planning
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies
+# After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After twelve weeks of instruction, the experimental group's monitoring and assessment strategy use increased significantly while planning strategy use did not improve. [→ Habibian 2015](#habibian-2015)
+`q2 i?` After twelve weeks of instruction, the experimental group's self-reported use of monitoring and assessment strategies was significantly higher, while planning strategy use was not. [→ Habibian 2015](#habibian-2015)
 
 ## Evidence
 
@@ -38,19 +38,19 @@ Habibian, M. (2015). The Impact of Training Metacognitive Strategies on Reading 
 
 `q2 · i?` · `causal · r1`
 
-Questionnaire data from the experimental group (n=24) using a 34-item metacognitive strategy questionnaire adapted from Beyer (1987). Monitoring rose from 5.23 to 13.80 and assessment from 2.67 to 7.00, while planning declined slightly from 6.30 to 6.02.
+Questionnaire data from the experimental group (n=24) using a 34-item metacognitive strategy questionnaire adapted from Beyer (1987). Monitoring rose from 5.23 to 13.80 and assessment from 2.67 to 7.00, while planning went from 6.30 to 6.02, not a significant change. In the control group, which was not randomly assigned and had a different instructor, monitoring went from 5.08 to 5.76 and assessment from 4.86 to 5.08.
 
 > "From Table 4, the overall mean score of planning strategies use of the students in experimental group before (6.30) and after (6.02) instructions was not improved. But the overall mean score of monitoring (5.23, 13.80) and assessment (2.67, 7.00) strategies was improved after receiving the metacognitive strategy instruction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 3 and 5 are reported loosely: Table 3 prints t = 2.72, p = .030 for a control-group fall of 0.24 points that the text calls non-significant "at a level of .001", and Table 5 prints p = .020 for the control group's monitoring gain while the text says no difference was found.
 
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Explicit metacognitive strategy instruction improves ESL reading comprehension performance](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — related
+- [ESL undergraduates taught metacognitive strategies for twelve weeks gained in reading comprehension, while a non-randomised comparison group did not](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — related
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](strategy-instruction-improves-grade11-esl-reading-comprehension.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related

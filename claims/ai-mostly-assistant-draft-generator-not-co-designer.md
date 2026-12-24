@@ -61,7 +61,7 @@ Cross-study analysis of collaboration modes (Fig. 4). The review reports integra
 > "More integrative forms of collaboration, such as AI as a co-designer or partner, were observed in only 13.3% of studies, where teachers engage in iterative dialogue with generative AI tools to ideate, revise, and reflect on learning task design"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: 33.3%, 16.7% and 13.3% cannot be shares of 28 studies; they fit a base of 30, which the article does not explain.
 
 ## Related Claims
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related

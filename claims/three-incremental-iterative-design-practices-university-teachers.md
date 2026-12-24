@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A qualitative study of 30 university teachers reported three design practices that are incremental and iterative
-description: A qualitative study of 30 university teachers reported three design practices that are incremental and iterative
+title: "University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps"
+description: "University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps"
 id: three-incremental-iterative-design-practices-university-teachers
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A qualitative study of 30 university teachers reported three design practices that are incremental and iterative
+# University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Bennett et al.'s extensive qualitative study with 30 interviewees identified three design practices of university faculty that are incremental and iterative. [→ Dabae Lee 2021](#dabae-lee-2021)
+`q2 i?` Bennett et al.'s extensive qualitative study with 30 interviewees identified three design practices of university faculty: the starting point varies with the situation, design moves from broad to specific, and revision continues before, during and after teaching. [→ Dabae Lee 2021](#dabae-lee-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Dabae Lee. (2021). The process of designing for [online] learning: response to B
 
 `q2 · i?` · `theoretical · r2`
 
-This response article reports, citing Bennett et al. (2017), a qualitative interview study addressing "the knowledge gap of design practices of university faculty" with 30 interviewees, yielding three design practices characterized as incremental and iterative. No effect sizes are printed.
+This response article reports, citing Bennett et al. (2017), a qualitative interview study addressing "the knowledge gap of design practices of university faculty" with 30 interviewees, yielding three design practices characterized as incremental and iterative. The interviewees came from 16 Australian universities, about 75% of them were experienced teachers, and the process was described as "a non-systematic cyclic design process" in which decisions were made in any order that suited the teacher and situation. No effect sizes are printed.
 
 > "It addressed the knowledge gap of design practices of university faculty by conducting an extensive qualitative study with 30 interviewees. Three design practices reported that are incremental and iterative."
 

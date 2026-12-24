@@ -91,7 +91,7 @@ Participants were randomly assigned to one of three groups, and all of them lear
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — exercise during instruction affects attention and engagement in the moment, complementing post-encoding consolidation effects
 - [Cognitive overload degrades learning.](cognitive-overload-degrades-learning.md) — any exercise benefit must be weighed against added load or fatigue competing with encoding
 - [Chunking reduces working memory load.](chunking-reduces-working-memory-load.md) — encoding quality sets the ceiling on what consolidation can strengthen, so exercise timing interacts with how material is structured
-- [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
+- [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
 - [Whether timing, intensity, and duration of class size reduction moderate its effect remains an open question in the literature the review synthesises](timing-intensity-duration-moderators-open-question.md) — related
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — a broader claim this one bears on

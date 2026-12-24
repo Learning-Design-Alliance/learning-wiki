@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs
-description: Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs
+title: "Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices"
+description: "Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices"
 id: rtap-mentorship-value-and-variability
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED678833"
     title: "Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel. (2025). Building Futures: Strengthening the Educator Workforce Through Teacher Apprenticeships. EdTrust. https://eric.ed.gov/?id=ED678833"
     author: Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs
+# Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Apprentices valued mentors' feedback, emotional support, and gradual release of responsibility, but some experienced disjointed support, disengaged mentors, or too little time alongside mentors due to substitute or teacher-of-record assignments. [→ Nathan Kriha 2025](#nathan-kriha-2025)
+`q1 i?` Apprentices valued mentors' feedback, emotional support, and gradual release of responsibility, but some experienced disjointed support, disengaged mentors, or too little time alongside mentors due to substitute or teacher-of-record assignments. [→ Nathan Kriha 2025](#nathan-kriha-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Nathan Kriha, Diarese George, Jonathan Feinstein, and Anna Skubel. (2025). Building Futures: Strengthening the Educator Workforce Through Teacher Apprenticeships. EdTrust. https://eric.ed.gov/?id=ED678833
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Interview finding on mentorship: mentors offered real-world examples, consistent feedback, and gradual release of responsibilities, yet "numerous apprentices expressed frustration at how little time they spent alongside their mentor, instead serving in long-term substitute roles or even as teachers of record."
+Finding on mentorship from interviews with 32 apprentices of color in Tennessee and Texas: mentors offered real-world examples, consistent feedback, and gradual release of responsibilities, yet "numerous apprentices expressed frustration at how little time they spent alongside their mentor, instead serving in long-term substitute roles or even as teachers of record."
 
 > "numerous apprentices expressed frustration at how little time they spent alongside their mentor, instead serving in long-term substitute roles or even as teachers of record for other classes."
 
@@ -47,7 +47,6 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 
 ## Related Claims
 - [Mentors of color were especially valuable to apprentices of color, who wanted more intentional mentor matching](rtap-mentors-of-color-especially-valuable.md) — a narrower finding that bears on this claim
-- [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](west-kern-student-climate-survey-outcomes.md) — related
 - [Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states](principal-internships-expert-coaching-value.md) — a broader claim this one bears on
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related

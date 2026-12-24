@@ -137,11 +137,11 @@ Immediate comprehension of a simplified text, comprehension of the original, del
 - [Linguistic simplification of math word problems can improve performance, particularly among English language learners and students from low-socioeconomic backgrounds](../claims/linguistic-simplification-improves-math-performance.md) [+W]
 - [Students encountered usability obstacles: text-recognition errors, feedback-generation delays, and overly complex vocabulary](../claims/ai-helper-usability-obstacles.md) [+W]
 - [Second-cycle gains in proposal writing followed several changes, including simplified journal articles, glossaries, clearer worksheets and more practice](../claims/simplification-and-glossary-supported-second-cycle-gains.md) [+W]
-- [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](../claims/service-term-international-comprehensibility.md) [+W]
+- [International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards](../claims/service-term-international-comprehensibility.md) [+W]
 - Text Accessibility Drives Context Clue Compensation [+M]
 - [Prior meta-analytic and experimental evidence reports positive effects of linguistic simplification on learning outcomes, attributed by the review literature cited in this article](../claims/linguistic-simplification-positive-learning-outcomes-prior-evidence.md) [+M]
 - [Adequate definitions of abstract and familiar terms rarely appear before the eleventh year](../claims/adequate-definitions-rare-before-eleventh-year.md) [+W]
-- [In-context (top-down) vocabulary training had no significant impact on reading comprehension](../claims/top-down-training-no-comprehension-impact.md) [~W]
+- [After in-context (top-down) vocabulary training, adult ESL learners did not understand a text containing the trained words better than a control text](../claims/top-down-training-no-comprehension-impact.md) [~W]
 - [Difficult English nouns differed widely in how well seventh-graders learned them: a three-letter word with an easy meaning was learned best, and revelry and raffle least](../claims/word-difficulty-varies-across-target-words.md) [+W]
 - [ChatGPT-5.1 generates EUS answers with significantly lower linguistic complexity (GFI, SMOG) than DeepSeek-R1 and Gemini 2.5 Flash](../claims/chatgpt-lower-gfi-smog-readability.md) [+W]
 

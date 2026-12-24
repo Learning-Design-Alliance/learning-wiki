@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Across states, strategies around Core to College priority goals focused primarily on informing and networking activities rather than deeper collaboration or transformation. [→ Bracco 2014](#bracco-2014)
+`q2 i?` State-level strategies around Core to College priority goals focused primarily on informing and networking activities, while local and regional strategies had begun to move toward active collaboration. [→ Bracco 2014](#bracco-2014)
 
 ## Evidence
 

@@ -45,7 +45,7 @@ Breadth-of-coding comparison between the 2014 and 2015 IMPRESS journals and the 
 
 
 ## Related Claims
-- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related
+- [Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%](grf-elicits-narrative-growth-action-statements.md) — related
 - [Guided reflection submissions are dominated by narrative statements (~60%) and broad growth statements (~30%), with few specific action or achievement statements](grf-narrative-dominance-few-action-statements.md) — related
 - [Partially guided (prompted) 2015 summer journals were shorter, more focused, and contained a significantly smaller proportion of coded statements with lower Narrative fraction than unguided 2014 journals](prompts-shorten-journals-shift-statement-mix.md) — related
 - [LIWC analysis gives each GRF coding category a distinct linguistic fingerprint across Analytical Thinking, Authenticity, and Emotional Tone](liwc-distinct-fingerprints-coding-categories.md) — related

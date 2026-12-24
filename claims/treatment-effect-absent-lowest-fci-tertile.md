@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile
-description: Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile
+title: "The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile"
+description: "The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile"
 id: treatment-effect-absent-lowest-fci-tertile
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile
+# The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · D. J. Webb 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` Excluding the lowest FCI pretest tertile from the regression increased the treatment effect to 9.1 ± 2.8, 3.25 standard deviations from a null result, indicating the benefit was smaller or absent for the lowest-tertile students. [→ D. J. Webb 2012](#d-j-webb-2012)
+`q2 i?` Excluding the lowest FCI pretest tertile from the regression increased the treatment effect to 9.1 ± 2.8, 3.25 standard deviations from a null result, and the article's graph shows a significant advantage only for students above the lowest tertile. [→ D. J. Webb 2012](#d-j-webb-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ D. J. Webb. (2012). Improving student's problem-solving ability as well as conce
 
 `q2 · i?` · `causal · r2`
 
-Regression of final exam scores on treatment status and incoming controls, repeated with the lowest FCI pretest tertile excluded. The treatment increase rose to "9.1 ± 2.8, 3.25 standard deviations from a null result", compared with 6.2 ± 2.3 for the full sample.
+Regression of final exam scores on treatment status and incoming controls, repeated with the lowest FCI pretest tertile excluded. The treatment increase rose to "9.1 ± 2.8, 3.25 standard deviations from a null result", compared with 6.2 ± 2.3 for the full sample (exam out of 160 points). The article did not report a formal test of whether the difference depended on pretest level.
 
 > "If we leave the lowest FCIpre tertile out of the regression ﬁt then the treatment group had an increase of 9.1 ± 2.8, 3.25 standard deviations from a null result."
 
@@ -46,8 +46,8 @@ Regression of final exam scores on treatment status and incoming controls, repea
 
 
 ## Related Claims
-- [Ideas-first course organization raised final exam scores relative to an identical section that interleaved ideas and calculations](ideas-first-sequencing-final-exam-advantage.md) — a broader claim this one bears on
-- [Lowest-tertile students in the ideas-first section had 4.2 times higher odds of a large FCI gain than lecture-section students](larger-fci-gain-odds-treatment-vs-lecture.md) — related
+- [Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations](ideas-first-sequencing-final-exam-advantage.md) — a broader claim this one bears on
+- [Lowest-tertile students in an interactive, ideas-first physics section had 4.2 times the odds of a large concept gain of students in a standard-lecture section](larger-fci-gain-odds-treatment-vs-lecture.md) — related
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — related
 - [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — related
 - [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty
-description: Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty
+title: "When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly"
+description: "When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly"
 id: hma-avoid-high-difficulty-math-acceptance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-025-00343-0"
     title: "Jie Liu, Zhifeng Li, Jiawang Yang, Hao He & Fang Cui. (2025). The neurocognitive mechanism underlying math avoidance among math anxious people. npj Science of Learning 10:50. https://doi.org/10.1038/s41539-025-00343-0"
     author: "Jie Liu, Zhifeng Li, Jiawang Yang, Hao He & Fang Cui"
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty
+# When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Under high task difficulty HMA individuals accepted significantly fewer math problem challenges than LMA individuals (odd ratio = 7.44, p = 0.003), while under low task difficulty the group effect was not significant (odd ratio = 2.20, p = 0.272). [→ Jie Liu 2025](#jie-liu-2025)
+`q2 i?` Under high task difficulty, individuals with high math anxiety (HMA) accepted significantly fewer math problem challenges than those with low math anxiety (LMA) (odd ratio = 7.44, p = 0.003), while under low task difficulty the group effect was not significant (odd ratio = 2.20, p = 0.272). [→ Jie Liu 2025](#jie-liu-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jie Liu, Zhifeng Li, Jiawang Yang, Hao He & Fang Cui. (2025). The neurocognitive mechanism underlying math avoidance among math anxious people. npj Science of Learning 10:50. https://doi.org/10.1038/s41539-025-00343-0
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-GLME analysis of accept/reject choices in the fMRI approach-avoid conflict study of 61 participants (31 LMA, 30 HMA after exclusions). Post-hoc tests showed "for low task difﬁculty, the group effect was not signiﬁcant" but "HMA accepted signiﬁcant fewer math problem challenges" under high difficulty (odd ratio = 7.44, p = 0.003).
+GLME analysis of accept/reject choices in the fMRI approach-avoid conflict study of 61 participants (31 LMA, 30 HMA after exclusions). The groups were selected by math anxiety score and did not differ in calculation ability. Post-hoc tests showed "for low task difﬁculty, the group effect was not signiﬁcant" but "HMA accepted signiﬁcant fewer math problem challenges" under high difficulty (odd ratio = 7.44, p = 0.003).
 
 > "Post-hoc comparison revealed that for low task difﬁculty, the group effect was not signiﬁcant (odd ratio =2 . 2 0 ,SE = 1.59, z = 1.10, p =0 . 2 7 2 ) , while for high task difﬁculty, HMA accepted signiﬁcant fewer math problem challenges (odd ratio = 7.44, SE = 4.95, z = 3.02, p = 0.003)."
 

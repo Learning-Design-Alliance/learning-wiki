@@ -39,7 +39,7 @@ The report organizes the state policies it surveyed into a three-goal taxonomy. 
 
 ### Claims
 
-- [Colorado's financial incentives for community alternatives and an interagency agreement were followed by a decline in residential institutional placements](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
+- [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
 
 ## Related Theories
 

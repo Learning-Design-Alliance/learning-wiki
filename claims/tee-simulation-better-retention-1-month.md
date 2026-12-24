@@ -48,5 +48,5 @@ Secondary between-group outcome of the same randomized controlled trial, measure
 - [Tee Simulation Better Retention 1 Week](tee-simulation-better-retention-1-week.md)
 - [No significant between-group differences in TEE view interpretation before training or immediately after the shared lecture](tee-no-group-difference-pre-post-lecture.md) — related
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [A 90-min theoretical lecture significantly improved TEE view-interpretation performance in both training groups](tee-lecture-improves-both-groups.md) — related

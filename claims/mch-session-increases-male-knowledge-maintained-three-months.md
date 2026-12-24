@@ -48,6 +48,6 @@ Repeated measures analysis of variance on Group 1 (N = 140 males completing all 
 ## Related Claims
 - [Among community males, self-rated attitude scores rose from pre-test to post-test after the MCH session and fell toward baseline by three-month follow-up in one uncontrolled pre-post study](male-attitude-gain-not-sustained-three-months.md) — related
 - [Three months after the session, most participating males report acting as MCH advocates, discussing topics in the community and assisting pregnant women](males-act-as-community-mch-advocates.md) — related
-- [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](peer-males-teach-others-knowledge-but-not-attitude.md) — related
+- [Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change](peer-males-teach-others-knowledge-but-not-attitude.md) — related
 - [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Self-assessed ultrasound competence increased markedly and remained elevated at follow-up, with students rating their sonoanatomy competence higher than physicians](self-assessed-competence-gains-sustained-students.md) — related

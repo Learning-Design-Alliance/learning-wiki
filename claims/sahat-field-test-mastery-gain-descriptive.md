@@ -64,5 +64,5 @@ Robustness check within the same field test: a paper-based test parallel to the 
 
 
 ## Related Claims
-- [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
+- [In a field test of an interactive multimedia lesson with 20 third graders, asking questions and voicing opinions still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
 - [The SAHAT product was rated practical at every formative evaluation stage: 80.67% (one-to-one), 80.00% (small-group), and 84% (field test)](sahat-practicality-formative-stages.md) — related

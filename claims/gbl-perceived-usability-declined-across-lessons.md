@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable"
-description: "Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable"
+title: "Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly"
+description: "Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly"
 id: gbl-perceived-usability-declined-across-lessons
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10400-x"
     title: "Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark. (2024). Enhancing middle school students' computational thinking competency through game-based learning. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10400-x"
     author: Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10400-x"
     title: "Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark. (2024). Enhancing middle school students' computational thinking competency through game-based learning. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10400-x"
     author: Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable
+# Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Mean Perceived Usability differed significantly across the four time points (η2 = .16), decreasing from 3.8 to 2.9 before a slight rebound. [→ Yanjun Pan 2024](#yanjun-pan-2024)
-`q2 i?` Focused Attention, Aesthetics, and Satisfaction did not differ significantly across the four lessons. [→ Yanjun Pan 2024 (2)](#yanjun-pan-2024-2)
+`q1 i3` In one group of 19 students, mean Perceived Usability differed significantly across the four time points (η2 = .16), falling from 3.8 at the tutorial to 2.9 at Lesson 2 and standing at 3.0 at Lesson 3. [→ Yanjun Pan 2024](#yanjun-pan-2024)
+`q1 i?` Focused Attention, Aesthetics, and Satisfaction did not differ significantly across the four lessons. [→ Yanjun Pan 2024 (2)](#yanjun-pan-2024-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark. (2024). Enhancing middle school students' computational thinking competency through game-based learning. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10400-x
 
-`q2 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
 One-way repeated measures ANOVA (Greenhouse–Geisser corrected) on User Engagement Scale subscales across four time points (n = 19). Perceived Usability differed significantly across lessons, F(2.034, 36.621) = 3.34, p = .046, η2 = .16, with a post hoc change between Tutorial and Lesson 2 (p = .025); means fell from 3.8 to 2.9.
 
@@ -54,7 +54,7 @@ One-way repeated measures ANOVA (Greenhouse–Geisser corrected) on User Engagem
 
 Yanjun Pan, Elizabeth L. Adams, Leanne R. Ketterlin-Geller, Eric C. Larson, Corey Clark. (2024). Enhancing middle school students' computational thinking competency through game-based learning. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10400-x
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Repeated measures ANOVAs on the other User Engagement Scale subscales found no significant differences across the four time points for Focused Attention (F(3, 54) = 0.48, p = .697), Aesthetics (p = .222), or Satisfaction (p = .216).
 

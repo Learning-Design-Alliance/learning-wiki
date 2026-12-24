@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1073140"
     title: "José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel. (2012). The Use Of Analogies As A Methodology In The School Of Medicine. Contemporary Issues In Education Research – Special Edition 2012 Volume 5, Number 5. https://eric.ed.gov/?id=EJ1073140"
     author: José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1073140"
     title: "José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel. (2012). The Use Of Analogies As A Methodology In The School Of Medicine. Contemporary Issues In Education Research – Special Edition 2012 Volume 5, Number 5. https://eric.ed.gov/?id=EJ1073140"
     author: José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` With a 95% confidence interval, there were no significant differences between the analogy and control groups on the final evaluation (t(64) = -.56, p>0.05). [→ Corona and Vindel 2012](#corona-and-vindel-2012)
-`q3 i?` None of the 66 students got 50 correct answers (grade equivalent to 10) or failed the exam (with 30 correct answers). [→ Corona and Vindel 2012 (2)](#corona-and-vindel-2012-2)
+`q2 i?` With a 95% confidence interval, there were no significant differences between the analogy and control groups on the final evaluation (t(64) = -.56, p>0.05). [→ Corona and Vindel 2012](#corona-and-vindel-2012)
+`q2 i?` None of the 66 students got 50 correct answers (grade equivalent to 10) or failed the exam (with 30 correct answers). [→ Corona and Vindel 2012 (2)](#corona-and-vindel-2012-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel. (2012). The Use Of Analogies As A Methodology In The School Of Medicine. Contemporary Issues In Education Research – Special Edition 2012 Volume 5, Number 5. https://eric.ed.gov/?id=EJ1073140
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Experimental cross-sectional study of 66 second-year Surgery I students taught a wound-healing unit in four four-hour sessions; the experimental group used analogies in small groups of 6. The t test showed no significant differences between the two groups, though results were in favor of the experimental group.
+Experimental cross-sectional study of 66 second-year Surgery I students taught a wound-healing unit in four four-hour sessions; the experimental group used analogies in small groups of 6. How students were assigned is not stated, and the control group had entered with a higher average grade (8.2 against 7.6). The t test showed no significant differences between the two groups, though results were in favor of the experimental group.
 
 > "Despite the results obtained, in favor of the experimental group, the statistical analysis shows that, with the significance levels found and the confidence interval of 95%, there are no significant differences between the two groups: t(64) = - ,56, p>0,05."
 
@@ -54,7 +54,7 @@ Experimental cross-sectional study of 66 second-year Surgery I students taught a
 
 José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel. (2012). The Use Of Analogies As A Methodology In The School Of Medicine. Contemporary Issues In Education Research – Special Edition 2012 Volume 5, Number 5. https://eric.ed.gov/?id=EJ1073140
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 The same cross-sectional study's final evaluation used clinical cases with multiple choice questions in Moodle, on the same day, time and place for both groups. No student scored at either extreme of the exam range.
 

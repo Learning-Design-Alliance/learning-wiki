@@ -12,8 +12,8 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: demir-2014
-    resource: "http://www.edam.com.tr/estp"
-    title: "Demir, S., & Başol, G. (2014). Effectiveness of Computer-Assisted Mathematics Education (CAME) over Academic Achievement: A Meta-Analysis Study. Educational Sciences: Theory & Practice, 14(5), 2026-2035. http://www.edam.com.tr/estp"
+    resource: "https://eric.ed.gov/?id=EJ1050488"
+    title: "Demir, S., & Başol, G. (2014). Effectiveness of Computer-Assisted Mathematics Education (CAME) over Academic Achievement: A Meta-Analysis Study. Educational Sciences: Theory & Practice, 14(5), 2026-2035. https://eric.ed.gov/?id=EJ1050488"
     author: "Demir, S., & Başol, G."
     q: 2
     i: "?"

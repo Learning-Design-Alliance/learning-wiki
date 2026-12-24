@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course
-description: Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course
+title: "Students in a blended university elective music course scored higher on the course achievement test than students taught face to face"
+description: "Students in a blended university elective music course scored higher on the course achievement test than students taught face to face"
 id: blended-music-course-higher-achievement-than-ftf
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course
+# Students in a blended university elective music course scored higher on the course achievement test than students taught face to face
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Adileh, M. (2012). Teaching music as a university elective course through e-lear
 
 `q2 · i?` · `causal · r1`
 
-Post-test comparison in a pre-test/post-test control group design with 179 university students (93 FTF, 86 blended) purposefully assigned for equivalency. The blended group's mean of 61.49 exceeded the FTF group's 51.16, with t(177) = 6.913 reported in Table 2; the article reports "significant difference in course achievement" without an effect size.
+Post-test comparison in a pre-test/post-test control group design with 179 university students (93 FTF, 86 blended) purposefully assigned for equivalency, not at random; pre-test scores did not differ (p = .319). The blended group's mean of 61.49 exceeded the FTF group's 51.16, with t(177) = 6.913 reported in Table 2; the article reports "significant difference in course achievement" without an effect size.
 
 > "there was significant difference in course achievement between the FTF and blended groups (p<.01). The experimental (blended) group's mean score on the achievement test was higher than the control (FTF) group's mean score."
 
@@ -45,6 +45,6 @@ Post-test comparison in a pre-test/post-test control group design with 179 unive
 
 
 ## Related Claims
-- [Blended instruction produced more positive attitudes toward music learning than face-to-face instruction](blended-music-course-more-positive-attitudes-than-ftf.md) — related
-- [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
+- [Students in a blended university music course reported more positive attitudes toward music learning than students taught face to face](blended-music-course-more-positive-attitudes-than-ftf.md) — related
+- [University students in a blended German course with 14 extra online hours a week gained more on an achievement test than students with only the 6 face-to-face hours](blended-learning-greater-german-achievement-gains.md) — related
 - [The test-score gap between a class taught with a blended platform and a conventionally taught class was larger at the end of the course than at the first test](rg-uclass-performance-gap-widens-over-time.md) — related

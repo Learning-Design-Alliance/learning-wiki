@@ -48,5 +48,5 @@ Dunnett t test on session 6 oral accuracy data from the quasi-experiment: the de
 - [Corrective feedback effects on partially acquired structures may emerge only on delayed measures, not immediately](delayed-emergence-of-cf-effects-partially-acquired-structures.md) — a broader claim this one bears on
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — a broader claim this one bears on
 - [Intensive recasts and delayed explicit/metalinguistic feedback are equally effective: no significant difference between the two feedback types on oral accuracy](recasts-equal-explicit-feedback-oral-accuracy.md) — related
-- [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](meaning-focused-only-no-accuracy-gain.md) — related
+- [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — related
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related

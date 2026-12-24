@@ -50,4 +50,4 @@ Observational comparison of growth distributions for schools with %FRL less than
 - [School poverty is only weakly associated with median student growth in a school](frl-weakly-associated-with-school-growth.md) — related
 - [Sixty percent of the highest-poverty schools also have above-average student growth](sixty-percent-high-poverty-schools-above-average-growth.md) — related
 - [77% of the lowest 5% achieving schools (spring reading) grow their typical student better than the 30th percentile](77-percent-low-achieving-schools-growth-above-30th-percentile.md) — related
-- [Massachusetts students overall perform above the national average on screening assessments, with a median national percentile of 58 at EOY and 66 percent growing at average or above-average rates](ma-above-national-average-literacy.md) — related
+- [Massachusetts K–3 students screened with DIBELS 8th Edition or mCLASS scored above the national average, with a median national percentile of 58 at end of year and 66 percent growing at average or above-average rates](ma-above-national-average-literacy.md) — related

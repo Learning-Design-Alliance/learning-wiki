@@ -12,8 +12,8 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: sarani-et-al-2014
-    resource: "https://portal.issn.org/resource/ISSN/1692-5777"
-    title: "Abdullah Sarani, Esmail Zare Behtash and Saieed Moslemi Nezhad Arani. (2014). The Effect of Video-Based Tasks in Listening Comprehension of Iranian Pre-intermediate EFL Learners. Gist Education and Learning Research Journal, No. 8, pp. 29-47. https://portal.issn.org/resource/ISSN/1692-5777"
+    resource: "https://eric.ed.gov/?id=EJ1062660"
+    title: "Abdullah Sarani, Esmail Zare Behtash and Saieed Moslemi Nezhad Arani. (2014). The Effect of Video-Based Tasks in Listening Comprehension of Iranian Pre-intermediate EFL Learners. Gist Education and Learning Research Journal, No. 8, pp. 29-47. https://eric.ed.gov/?id=EJ1062660"
     author: Abdullah Sarani, Esmail Zare Behtash and Saieed Moslemi Nezhad Arani
     q: 2
     i: "?"

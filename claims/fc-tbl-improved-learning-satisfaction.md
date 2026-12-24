@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-021-02508-y"
     title: "Hee Young Kang and Hae Ran Kim. (2021). Impact of blended learning on learning outcomes in the public healthcare education course: a review of flipped classroom with team-based learning. BMC Medical Education. https://doi.org/10.1186/s12909-021-02508-y"
     author: Hee Young Kang and Hae Ran Kim
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Learning satisfaction increased significantly more in the blended learning group than in the traditional lecture group. [→ Kang 2021](#kang-2021)
+`q2 i?` Learning satisfaction increased significantly more in the blended learning group than in the traditional lecture group. [→ Kang 2021](#kang-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Hee Young Kang and Hae Ran Kim. (2021). Impact of blended learning on learning outcomes in the public healthcare education course: a review of flipped classroom with team-based learning. BMC Medical Education. https://doi.org/10.1186/s12909-021-02508-y
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Repeated measures ANOVA of the 13-item Teaching and Learning Center satisfaction scale (Cronbach's α = 0.88) found a significant group-by-time interaction, "F = 36.34, p < .001"; posttest means were 3.98 (blended) vs 3.32 (lecture).
+Repeated measures ANOVA of the 13-item Teaching and Learning Center satisfaction scale (Cronbach's α = 0.88) found a significant group-by-time interaction, "F = 36.34, p < .001"; posttest means were 3.98 (blended) vs 3.32 (lecture). The groups were not randomized: the lecture group (n = 90) was the 2014 class and the blended group (n = 80) the 2017 class.
 
 > "The learning satisfaction score showed statistically significant differences in the interactions between the groups (F = 33.41, p < .001), between the measurement points groups (F = 311.78, p < .001), and between the groups and the measurement points groups (F = 36.34, p < .001)"
 

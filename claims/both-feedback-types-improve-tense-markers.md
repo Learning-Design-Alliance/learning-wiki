@@ -10,9 +10,9 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2008
 sources:
-  - id: tari-2008
+  - id: somayeh-kazemi-tari-2011
     resource: "https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
-    title: "Somayeh Kazemi Tari. (2008). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
+    title: "Somayeh Kazemi Tari. (2011). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. Advances in Language and Literary Studies, 2(1), 108-117. https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
     author: Somayeh Kazemi Tari
     q: 2
     i: "?"
@@ -46,7 +46,7 @@ Quasi-experimental two-group classroom study of 30 beginner female EFL learners 
 
 
 ## Related Claims
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](explicit-correction-outperforms-or-choice-tense-markers.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — related
 - [Incidental focus on form improves accuracy of pronouns and tenses](incidental-fof-improves-pronoun-tense-accuracy.md) — related

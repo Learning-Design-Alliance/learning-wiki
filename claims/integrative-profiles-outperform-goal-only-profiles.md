@@ -69,6 +69,6 @@ Outcome prediction comparison of the two profile solutions in Study 1, reporting
 
 ## Related Claims
 - [L2 student writers' writing achievement goals form four latent profiles: Low All Goals, Mastery High, Average All Goals, and High All Goals](four-l2-writing-achievement-goal-profiles-lpa.md) — related
-- [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
+- [Adult learners' self-reported self-efficacy, learning strategies and engagement differ by motivational profile: the good-quality group outscores both low-autonomy groups on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
 - [Engagement profile membership predicts immediate chemistry knowledge above and beyond prior knowledge](profiles-predict-immediate-knowledge-beyond-prior-knowledge.md) — related
 - [Engagement profile membership predicts delayed chemistry knowledge (six to eight weeks later) above and beyond prior knowledge](profiles-predict-delayed-knowledge-beyond-prior-knowledge.md) — related

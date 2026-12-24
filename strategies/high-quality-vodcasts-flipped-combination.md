@@ -39,7 +39,7 @@ Based on the finding that well-executed video recordings outperformed live-strea
 
 ## Claims
 
-- [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](../claims/live-teaching-highest-promoting-factors.md) [-W]
+- [Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups](../claims/live-teaching-highest-promoting-factors.md) [-W]
 - [High anticipation is associated with better long-term test scores but not short-term scores, regardless of teaching method](../claims/anticipation-long-term-test-scores.md) [+W]
 - [High self-reported concentration is associated with higher test scores regardless of teaching modality, in both short-term and long-term tests](../claims/high-concentration-associated-higher-test-scores.md) [+W]
 

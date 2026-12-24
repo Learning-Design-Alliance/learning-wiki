@@ -52,7 +52,7 @@ Narrative review describing a teacher-researcher study (Min 2006) in which a sam
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](trainer-expected-improve-comment-quality.md) — related
 - [Providing peer feedback can be more beneficial than receiving it because it is more cognitively engaging](providing-peer-feedback-more-cognitively-engaging.md) — related
 - [The Synthesizer is expected to support uptake and action planning compared with unsynthesized feedback](synthesizer-expected-support-uptake-action-planning.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [Feedback containing concrete suggestions is significantly related to successful uptake of peer feedback in higher education](concrete-suggestions-linked-successful-uptake-peer-feedback.md) — related
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — related
 - [More specific and actionable (relevant) feedback is weakly negatively associated with quantitative ratings (β = −0.09)](feedback-relevance-negative-rating-association.md) — related

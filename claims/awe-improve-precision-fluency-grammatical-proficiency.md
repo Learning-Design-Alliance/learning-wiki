@@ -58,7 +58,7 @@ Systematic literature review synthesizing 50 empirical studies published 2019–
 - [Persistent challenges include feedback inaccuracy, learner overreliance, and limited transparency](customized-ai-writing-persistent-challenges.md) — related
 - [Students using AI-driven EFL tools showed notable improvements in vocabulary, grammar, speaking fluency, and comprehension compared to traditional methods, per the review's synthesis](ai-efl-skill-improvements-vs-traditional.md) — related
 - [Educational level moderates AWE effectiveness: university students show larger effects (g = 0.58–0.62) than junior and senior high students (0.25–0.50)](awe-educational-level-moderator.md) — related
-- [AWE is more effective when complemented by teacher feedback rather than used as a standalone tool](awe-more-effective-with-teacher-feedback.md) — related
+- [Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone](awe-more-effective-with-teacher-feedback.md) — related
 - [AWE is more effective for surface-level writing skills than for higher-order skills such as argumentation and coherence](awe-surface-level-stronger-than-higher-order.md) — related
 - [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](feedback-affordance-self-assessment.md) — related
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related

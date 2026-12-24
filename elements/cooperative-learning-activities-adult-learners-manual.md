@@ -39,8 +39,7 @@ A cooperative learning manual developed through the project, containing activiti
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](../claims/cooperation-versus-individualistic-effort-outcomes.md) [+W]
-- [A threefold staff development plan of immersion, peer monitoring and review, and manual contribution supported instructors' implementation of cooperative learning structures](../claims/threefold-cooperative-learning-staff-development-plan.md) [+W]
+- [A project report judged a threefold staff development plan of immersion, peer monitoring and review, and manual contribution essential for instructors to follow through with cooperative learning, without measuring implementation](../claims/threefold-cooperative-learning-staff-development-plan.md) [+W]
 
 ## Related Elements
 - 

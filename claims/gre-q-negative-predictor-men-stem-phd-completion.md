@@ -51,4 +51,4 @@ Logistic regression and two-way ANOVA of GRE scores and completion for 1805 U.S.
 - [GRE V and GRE Q scores do not predict STEM PhD completion for women](gre-scores-no-prediction-women-stem-phd.md) — related
 - [Men in the lowest GRE Q quartile completed STEM PhDs at a higher rate than men in all three higher quartiles, a pattern seen at each of the four institutions](lowest-gre-q-quartile-men-highest-completion.md) — possibly the same claim (merge candidate)
 - [Time to degree does not vary by GRE V or GRE Q quartile for men or women](gre-quartile-no-time-to-degree-effect.md) — related
-- [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
+- [Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students](gre-scores-ttd-demographic-specific.md) — related

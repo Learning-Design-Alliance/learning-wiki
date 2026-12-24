@@ -22,7 +22,7 @@ A researcher-developed, validity- and reliability-tested 20-item essay assessmen
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](../claims/pbl-higher-lateral-thinking-gains-biology.md) [+M]
+- [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](../claims/pbl-higher-lateral-thinking-gains-biology.md) [+M]
 
 ## Related Products and Programmes
 -

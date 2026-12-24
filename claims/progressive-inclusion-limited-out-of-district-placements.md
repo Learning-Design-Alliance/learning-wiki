@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tacoma's progressive inclusion program pervaded district operations and limited out-of-district placements to two over twenty years"
-description: "Tacoma's progressive inclusion program pervaded district operations and limited out-of-district placements to two over twenty years"
+title: "Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years"
+description: "Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years"
 id: progressive-inclusion-limited-out-of-district-placements
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED245469"
     title: "Farrow, Frank, and Cheryl Rogers. (1983). Policies Which Address Out-of-District Placements and Assure Education in the Least Restrictive Environment. A Report of the Handicapped Public Policy Analysis Project, Volume 3. https://eric.ed.gov/?id=ED245469"
     author: Farrow, Frank, and Cheryl Rogers
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Tacoma's progressive inclusion program pervaded district operations and limited out-of-district placements to two over twenty years
+# Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` After Tacoma closed its separate school for moderately to severely handicapped children and re-established programs in regular schools, out-of-district placements were limited to two in the past twenty years. [→ Farrow 1983](#farrow-1983)
+`q1 i?` Tacoma closed its separate school for moderately to severely handicapped children and set up programs in regular schools; the district had only two out-of-district placements in the past twenty years. [→ Farrow 1983](#farrow-1983)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Farrow, Frank, and Cheryl Rogers. (1983). Policies Which Address Out-of-District Placements and Assure Education in the Least Restrictive Environment. A Report of the Handicapped Public Policy Analysis Project, Volume 3. https://eric.ed.gov/?id=ED245469
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Case description of Tacoma Public Schools' progressive inclusion system, developed after a two and one half year study, based on the report's site data. The district closed its separate school and re-established programs in regular schools; no effect size is reported.
+Case description of Tacoma Public Schools' progressive inclusion system, developed after a two and one half year study, based on the report's site data. The district closed its separate school and re-established programs in regular schools; the report gives no placement count from before the change and no comparison district.
 
 > "This "progressive inclusion" program now pervades all aspects of public school operations and has limited to two the number of out -of- district placements occuring in the past twenty years."
 
@@ -47,4 +47,4 @@ Case description of Tacoma Public Schools' progressive inclusion system, develop
 
 
 ## Related Claims
-- [Colorado's financial incentives for community alternatives and an interagency agreement were followed by a decline in residential institutional placements](colorado-deinstitutionalization-incentives-declined-placements.md) — related
+- [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](colorado-deinstitutionalization-incentives-declined-placements.md) — related

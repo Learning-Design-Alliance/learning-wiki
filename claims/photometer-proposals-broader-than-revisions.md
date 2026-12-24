@@ -47,4 +47,4 @@ Qualitative analysis of proposed and performed revisions in the photometer activ
 ## Related Claims
 - [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — related
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related

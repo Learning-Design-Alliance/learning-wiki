@@ -48,4 +48,4 @@ Quasi-experimental classroom intervention (Experiment 1) with 20 adult ESL learn
 - [Isolated (bottom-up) vocabulary training was associated with lower comprehension on the transfer text than on the control text](bottom-up-training-lower-comprehension.md) — related
 - [In-context (top-down) vocabulary training improved adult ESL learners' reading fluency on a transfer text containing the trained words](top-down-training-improved-reading-fluency.md) — related
 - [In Experiment 2 the two classes differed significantly in transfer-text reading speed, with Class 2 faster than Class 1](class-difference-reading-speed-experiment-2.md) — related
-- [In-context (top-down) vocabulary training had no significant impact on reading comprehension](top-down-training-no-comprehension-impact.md) — related
+- [After in-context (top-down) vocabulary training, adult ESL learners did not understand a text containing the trained words better than a control text](top-down-training-no-comprehension-impact.md) — related

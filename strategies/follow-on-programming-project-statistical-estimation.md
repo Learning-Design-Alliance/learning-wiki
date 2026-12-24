@@ -39,7 +39,7 @@ To reinforce conceptual thinking with quantitative understanding, advanced stude
 
 ## Claims
 
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](../claims/students-develop-strategies-quantum-guessing-game.md) [+M]
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](../claims/students-develop-strategies-quantum-guessing-game.md) [+M]
 - [Preliminary analysis suggests human players outperform computer algorithms in many problem spaces, with a large fraction of players beating the computer](../claims/human-optimization-superior-to-algorithms-preliminary.md) [~W]
 
 ## Related Strategies

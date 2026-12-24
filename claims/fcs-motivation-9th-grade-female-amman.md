@@ -46,7 +46,7 @@ Descriptive statistics on the post-test motivation scale in the same quasi-exper
 
 
 ## Related Claims
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related

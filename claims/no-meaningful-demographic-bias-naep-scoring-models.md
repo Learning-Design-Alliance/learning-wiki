@@ -46,4 +46,4 @@ The article reports a post-hoc bias analysis using pairwise SMDs and a linear mi
 
 
 ## Related Claims
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](baseline-ml-models-biased-tpr-oulad.md) — reports the opposite
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](baseline-ml-models-biased-tpr-oulad.md) — reports the opposite

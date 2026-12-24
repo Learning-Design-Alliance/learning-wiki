@@ -1,7 +1,7 @@
 ---
 type: claim
-title: When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics
-description: When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics
+title: "In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect"
+description: "In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect"
 id: superficial-reflection-on-derived-expressions
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1063/1.4789659"
     title: "Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E. (2012). ACER: A Framework on the Use of Mathematics in Upper-division Physics. arXiv preprint. [doi:10.1063/1.4789659](https://doi.org/10.1063/1.4789659)"
     author: "Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1063/1.4789659"
     title: "Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E. (2012). ACER: A Framework on the Use of Mathematics in Upper-division Physics. arXiv preprint. [doi:10.1063/1.4789659](https://doi.org/10.1063/1.4789659)"
     author: "Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics
+# In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Only 1 of 8 students discussed the connection between individual terms of the approximate expression and the relevant physics; the other seven discussed terms superficially or not at all. [→ Caballero 2012](#caballero-2012)
-`q2 i?` For several participants, forced reflection (e.g., checking units) helped uncover minor mathematical mistakes. [→ Caballero 2012 (2)](#caballero-2012-2)
+`q1 i?` Only 1 of 8 students discussed the connection between individual terms of the approximate expression and the relevant physics; the other seven discussed terms superficially or not at all. [→ Caballero 2012](#caballero-2012)
+`q1 i?` For several participants, forced reflection (e.g., checking units) helped uncover minor mathematical mistakes. [→ Caballero 2012 (2)](#caballero-2012-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E. (2012). ACER: A Framework on the Use of Mathematics in Upper-division Physics. arXiv preprint. [doi:10.1063/1.4789659](https://doi.org/10.1063/1.4789659)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 In the context-laden physics problems of the think-aloud interviews, participants were asked to discuss their approximate expressions and reflect on their predictions. Only one student connected terms to physics; seven discussed terms superficially or not at all.
 
@@ -55,7 +55,7 @@ In the context-laden physics problems of the think-aloud interviews, participant
 
 Caballero, M. D., Wilcox, B. R., Pollock, S. J., & Pepper, R. E. (2012). ACER: A Framework on the Use of Mathematics in Upper-division Physics. arXiv preprint. [doi:10.1063/1.4789659](https://doi.org/10.1063/1.4789659)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 When prompted to reflect on predictions and compare to known results, several participants uncovered minor mathematical mistakes, typically via unit checking of various terms.
 

@@ -71,7 +71,7 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 | Ismayilli 2025 | q2 · qualitative · r2 | i? | [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) (supports) |
 | Diaz 1988 | q1 · review · r1 | i? | [Student-centered writing environments are argued to lower anxiety, increase confidence, an](student-centered-environments-lower-anxiety-increase-confidence.md) (supports) |
 | [Sadighi 2017](https://doi.org/10.7575/aiac.ijels.v.5n.4p.111) | q2 · associational · r1 | i? | [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest ma](lack-of-practice-teacher-centered-anxiety.md) (supports); [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) (qualifies); [Fear of negative evaluation and limited vocabulary knowledge rank second and third as sour](negative-evaluation-vocabulary-anxiety-ranks.md) (qualifies) |
-| [Rafael Zaccaron 2019](https://doi.org/10.15448/2178-3640.2019.2.32988) | q2 · design · r1 | i? | [Immediate task repetition benefits oral performance, including fluency, self-correction an](immediate-repetition-benefits-oral-performance.md) (supports) |
+| [Rafael Zaccaron 2019](https://doi.org/10.15448/2178-3640.2019.2.32988) | q2 · design · r1 | i? | [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -102,7 +102,7 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related
 - [Extensive reading produced no measurable change in the perceived Practical Value of foreign-language reading (r = .09)](er-no-change-practical-value-attitude.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [AI-enabled EFL teaching in schools is associated with improvements in student engagement, motivation, and language proficiency, per a systematic review of 22 empirical studies](ai-efl-engagement-motivation-proficiency-review.md) — related
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — a narrower finding that bears on this claim
 - [Students in both groups valued the AI speaking app for autonomous practice, and AI-GFCA students reported reduced anxiety and more peer interaction](interview-positive-learning-experience.md) — a narrower finding that bears on this claim
@@ -112,7 +112,7 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Interviewed Spaceteam ESL players said they spoke more English during play, and one said he stopped attending to his nervousness; the authors suggest motivation may explain a non-significant fluency trend](spaceteam-interviews-motivation-anxiety.md) — related
 - [Test anxiety is the highest FLCA component, followed by communication apprehension and fear of negative evaluation](flca-component-ranking-test-anxiety-highest.md) — related
-- [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
+- [In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less](sct-tblt-classroom-climate.md) — related
 - [English anxiety is negatively related to self-efficacy](english-anxiety-negatively-related-to-self-efficacy.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related
 - [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related

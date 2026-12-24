@@ -40,7 +40,7 @@ The article describes teams' recognition as the stage where "students feel compe
 
 - [Learning model and motivation interact significantly in determining physics learning outcomes](../claims/learning-model-motivation-interaction-physics-outcomes.md) [~W]
 - [High-motivation students taught with TGT achieve higher physics learning outcomes than high-motivation students taught conventionally](../claims/tgt-high-motivation-students-higher-outcomes.md) [+W]
-- [Students taught with the TGT cooperative learning model achieve higher physics learning outcomes overall than students taught with conventional learning models](../claims/tgt-higher-physics-outcomes-than-conventional.md) [+W]
+- [Students taught with the TGT cooperative learning model scored higher on a physics test overall than students taught conventionally, but only those with high motivation showed the advantage](../claims/tgt-higher-physics-outcomes-than-conventional.md) [+W]
 - [Low-motivation students taught with TGT show learning outcomes not significantly lower than conventional students, though the two cells differ significantly](../claims/tgt-low-motivation-not-significantly-lower.md) [~W]
 
 ## Related Strategies

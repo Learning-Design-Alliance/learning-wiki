@@ -39,7 +39,6 @@ The article synthesizes an eight-step learning process from imagineering and con
 - learning achievement
 
 ### Claims
-- [Cilm Process Expert Assessment Highest](../claims/cilm-process-expert-assessment-highest.md) [+M]
 
 ## Related Patterns
 - 

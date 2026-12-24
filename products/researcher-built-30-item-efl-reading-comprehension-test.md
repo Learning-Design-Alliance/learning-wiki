@@ -23,7 +23,7 @@ A 30-item multiple-choice English reading-comprehension achievement test develop
 - **Researcher-built 30-item reading comprehension test covering three comprehension levels**: The study's measurement instrument is a multiple-choice reading achievement test constructed from the taught texts and the grade 9 Teacher Guide. Items were written "in accordance with the three reading comprehension levels (reading lines, reading between lines, reading behind the lines)". After jury validation and piloting, five items were dropped, leaving 30 items (10, 11 and 9 across the three levels), scored 0-30. Test-retest reliability over two months was r = 0.89. (Mohaidat (2018))
 
 ### Claims
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](../claims/emindmap-improves-reading-comprehension-jordan-grade9.md) [+M]
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](../claims/emindmap-improves-reading-comprehension-jordan-grade9.md) [+M]
 
 ## Related Products and Programmes
 

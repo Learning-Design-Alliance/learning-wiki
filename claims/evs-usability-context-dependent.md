@@ -51,5 +51,5 @@ SUS usability scale administered as part of the survey; the modified 10-item SUS
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related
 - [OLabX received modest System Usability Scale scores across two independent evaluation events (60.8 at ULAC, 65.83 at AUTH)](olabx-sus-scores-two-workshops.md) — related
-- [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
+- [Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects](prise-teacher-support-and-external-mentoring.md) — related
 - Students using Vantage reported high self-reported critical thinking engagement and usability, but were divided on enjoyment and on the quality of AI teammates — related

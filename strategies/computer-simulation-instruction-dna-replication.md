@@ -39,7 +39,6 @@ The article recommends Computer Simulation Instruction strategy as a tool to mak
 
 ## Claims
 
-- [Simulation-based biology teaching produced significantly higher post-test success scores than traditional teaching methods for education students.](../claims/simulation-biology-higher-posttest-success.md) [+M]
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](../claims/students-recommend-simulation-in-each-course.md) [+M]
 
 ## Related Strategies

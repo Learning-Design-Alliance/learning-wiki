@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Sample d
 
 ## Related Claims
 - [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
-- [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — related
+- [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — related
 - [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related
 - [AI-Mentor pilot improves overall clinical competence on Mini-CEX from pretest to posttest](ai-mentor-pilot-improves-overall-mini-cex.md) — related

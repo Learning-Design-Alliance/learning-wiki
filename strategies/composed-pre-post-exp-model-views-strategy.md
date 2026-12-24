@@ -42,7 +42,7 @@ For each objective the authors compose a view of three models — the student's 
 
 ## Claims
 
-- [Process-oriented feedback reduces rework (repetition of procedural steps) in simulated central venous catheter placement, unlike the control condition](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
+- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
 - [In a survey of 12 trainees, tagging one's own procedure video was rated most helpful for noticing repeated steps, and the feedback report drew some 'not so helpful' ratings for every purpose](../claims/video-tagging-detecting-repeated-activities-100-percent.md) [+W]
 
 ## Related Strategies

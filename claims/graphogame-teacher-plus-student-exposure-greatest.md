@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The GraphoGame effect on decoding was greatest when both students and teachers played the game
-description: The GraphoGame effect on decoding was greatest when both students and teachers played the game
+title: "Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it"
+description: "Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it"
 id: graphogame-teacher-plus-student-exposure-greatest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The GraphoGame effect on decoding was greatest when both students and teachers played the game
+# Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Jere-Folotiya 2014: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 
 ## Subclaims
-`q3 i?` Intervention conditions combining student and teacher exposure produced the greatest effect on the decoding test, with the C vs. LG+TIG contrast significant after Bonferroni correction (mean difference = 2.00, SE = .67, p < .05). [→ Jere-Folotiya 2014](#jere-folotiya-2014)
+`q3 i?` Students who played the game and whose teachers also received intensive instruction in it scored higher than controls on a 20-item spelling test, which the authors use as their decoding measure (mean difference = 2.00, SE = .67, p < .05 after Bonferroni correction). It is the only contrast between a single intervention group and the control group that the article reports. [→ Jere-Folotiya 2014](#jere-folotiya-2014)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jere-Folotiya, J., Chansa-Kabali, T., Munachaka, J. C., Sampa, F., Yalukanda, C.
 
 `q3 · i?` · `causal · r2`
 
-ANCOVA comparing control against individual intervention groups (C vs LG, LG&TG, LG&TIG, TIG, TG) on spelling posttest with pretest covariate. The Bonferroni-adjusted contrast C vs. LG+TIG was significant at p < .05 with mean difference 2.00; no effect size is printed.
+ANCOVA comparing control against individual intervention groups (C vs LG, LG&TG, LG&TIG, TIG, TG) on spelling posttest with pretest covariate. LG means that students played, TG that teachers played with minimal instruction, and TIG that teachers played with intensive instruction. The Bonferroni-adjusted contrast C vs. LG+TIG was significant at p < .05 with mean difference 2.00, and so was the contrast of control with the two student-plus-teacher groups pooled (mean difference 1.86). A linear trend across the pooled groups was also significant, but no direct comparison between intervention groups is reported. The only effect size printed is for the overall group difference (partial η² = .04), and 46% of students were lost before the post-test.
 
 > "Intervention conditions in which both the students and the teachers were exposed to the game produced the greatest effect on the decoding test."
 

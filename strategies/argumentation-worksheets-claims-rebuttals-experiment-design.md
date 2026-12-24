@@ -44,7 +44,7 @@ The article describes argumentation-based teaching implemented through researche
 
 - [Argumentation-based teaching shows no significant effect on 7th graders' scientific process skills compared to the current program when pretest scores are controlled](../claims/argumentation-teaching-no-effect-scientific-process-skills-grade7.md) [-M]
 - [Experimental and control groups differed significantly in scientific process skills at pretest](../claims/sps-pretest-significant-difference-groups.md) [~M]
-- [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](../claims/student-views-argumentation-activities-fun-instructive.md) [+W]
+- [Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets](../claims/student-views-argumentation-activities-fun-instructive.md) [+W]
 - [Students reported learning to construct arguments and design experiments during the activities](../claims/students-learned-arguments-experiment-design.md) [+W]
 - [Most students wanted argumentation-based activities continued, mainly in science lessons](../claims/students-want-argumentation-activities-continued-science.md) [+W]
 

@@ -39,7 +39,7 @@ The authors' design implication for future GRF versions is that "the reﬂection
 
 ## Claims
 
-- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](../claims/grf-elicits-narrative-growth-action-statements.md) [+W]
+- [Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%](../claims/grf-elicits-narrative-growth-action-statements.md) [+W]
 - [Student reflections focused on out-of-class academic work and time management, with resilience rarely addressed](../claims/grf-reflection-content-time-management-dominant.md) [+W]
 
 ## Related Strategies

@@ -49,7 +49,7 @@ Repeated measures ANOVA of Group 1 attitude scores (10-item scale, Cronbach α =
 - [Three months after the session, most participating males report acting as MCH advocates, discussing topics in the community and assisting pregnant women](males-act-as-community-mch-advocates.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Gamification-based training significantly increases male adolescents' positive attitude toward the internet, sustained one month](gamification-training-positive-internet-attitude.md) — related
-- [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](peer-males-teach-others-knowledge-but-not-attitude.md) — related
+- [Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change](peer-males-teach-others-knowledge-but-not-attitude.md) — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — reports the opposite
 - [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related
 - [Clinicians' attitude scores toward guideline-based liver cyst management rose right after an e-learning module but were close to baseline again at one and three months](elearning-attitude-gains-liver-cyst.md) — related

@@ -158,7 +158,7 @@ A score on a rubric, agreement between assessors, a threshold's defensibility, l
 ## Claims
 
 - [AI assessors show emerging reliability: acceptable AI-human rater agreement (Cohen's 0.78) in a 12-educator case study and human-comparable feedback helpfulness ratings with 45 learners](../claims/agentic-assessment-rater-agreement-and-helpfulness.md) [~W]
-- [Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items](../claims/large-scale-cat-threshold-method-comparison.md) [~W]
+- [On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance](../claims/large-scale-cat-threshold-method-comparison.md) [~W]
 - [AI is currently not best practice for competency-based micro-credential assessment; human assessors remain indispensable](../claims/ai-not-best-practice-competency-based-assessment.md) [~W]
 - [Rubric-grounded prompting alone provides limited proficiency control, aligning far better on content-oriented traits than on form-oriented traits](../claims/prompting-limited-uneven-proficiency-control-writing-simulation.md) [~W]
 - [The VCP rubric was difficult for teams to use because it lacked standardized calibration and its process and content categories were unclear](../claims/vcp-rubric-lacked-calibration-and-clarity.md) [~W]

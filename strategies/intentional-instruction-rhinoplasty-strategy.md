@@ -44,7 +44,7 @@ The review proposes intentional instruction as a future direction to enhance rhi
 - [All but one of five studies reporting resident confidence before and after an educational intervention reported increased resident confidence.](../claims/rhinoplasty-education-interventions-increase-resident-confidence.md) [+W]
 - [All five studies that assessed changes in resident knowledge reported increased knowledge about the specific rhinoplasty technique following the intervention.](../claims/rhinoplasty-education-interventions-increase-resident-knowledge.md) [+W]
 - [Residents who underwent a 40-hour cadaver rhinoplasty training program performed better on live rhinoplasty than those who did not, with higher \"very good\" scores (76% vs. 4%, p<0.001).](../claims/cadaver-rhinoplasty-training-improves-live-performance.md) [+W]
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

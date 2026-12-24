@@ -100,9 +100,9 @@ The pattern is scoped to a lesson in which exemplars at several quality levels e
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Knowledge-building discourse improved significantly from before to during reflective assessment, with students contributing more explanation-seeking questions, explanations, and metacognitive questions and statements.](../claims/discourse-improved-during-reflective-assessment.md) [+M]
+- [In one class of low-achieving students, notes written during reflective assessment held relatively more explanation-seeking questions, explanations, and metacognitive questions and statements than notes written before it](../claims/discourse-improved-during-reflective-assessment.md) [+M]
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](../claims/trainer-expected-improve-comment-quality.md) [~W]
-- [Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision](../claims/teacher-workshops-validate-app-evaluation-framework.md) [~M]
+- [Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract](../claims/teacher-workshops-validate-app-evaluation-framework.md) [~M]
 - [Deeper engagement in cooperative question authoring with peer feedback predicts metabolism exam performance on both multiple-choice and short-answer sections](../claims/cooperative-question-authoring-predicts-metabolism-exam.md) [~M]
 - [Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort](../claims/question-authoring-quality-predicts-mcq-exam.md) [~M]
 - [In open-ended constructivist activities, task success or failure is not a reliable indicator of learning, so learner models based only on performance risk misjudging learners](../claims/performance-not-indicator-learning-open-ended.md) [~M]

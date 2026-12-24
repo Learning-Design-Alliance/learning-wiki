@@ -42,7 +42,7 @@ The article defines a taxonomy of clue types borrowed from different disciplines
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Students exemplified discovered clues when explaining their designs orally](../claims/students-exemplified-clues-orally.md) [+W]
+- [In an architecture studio that gave weekly clues from other disciplines, students were observed using the clues to explain their designs](../claims/students-exemplified-clues-orally.md) [+W]
 
 ## Related Elements
 - 

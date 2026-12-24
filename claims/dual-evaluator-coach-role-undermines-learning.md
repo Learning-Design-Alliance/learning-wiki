@@ -38,7 +38,7 @@ Susan E. Sporte, W. David Stevens, Kaleen Healey, Jennie Jiang, and Holly Hart. 
 
 `q1 · i?` · `qualitative · r2`
 
-Interview data from teachers in six randomly selected CPS schools. One teacher reported feeling forced to present favorably rather than have honest discussions; another said a request for help with classroom management was used against her in an observation rating.
+Interviews with 31 classroom teachers and six principals in six CPS schools, drawn from eight that were randomly selected. The authors state they have no evidence of how widespread such cases are. One teacher reported feeling forced to present favorably rather than have honest discussions; another said a request for help with classroom management was used against her in an observation rating.
 
 > "Because there is such an emphasis placed on assessing the quality of teachers, there is no incentive for teachers to admit insecurity or talk about areas in which he or she struggles."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Eleven struggling neighborhood high schools saw special education entry rise from 16 to 30 percent, and learning-disabled ninth graders were increasingly separated in English classrooms
-description: Eleven struggling neighborhood high schools saw special education entry rise from 16 to 30 percent, and learning-disabled ninth graders were increasingly separated in English classrooms
+title: "Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms"
+description: "Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms"
 id: cps-eleven-high-change-schools-concentration-and-separation
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Eleven struggling neighborhood high schools saw special education entry rise from 16 to 30 percent, and learning-disabled ninth graders were increasingly separated in English classrooms
+# Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Eleven probation neighborhood high schools in low-income areas rose from 16 to 30 percent special education entry as very low achieving students plummeted (down 922) and area students with disabilities increasingly enrolled locally (64 to 69 percent). [→ Shazia Rafiullah Miller and Robert M. Gladden 2002](#shazia-rafiullah-miller-and-robert-m-gladden-2002)
-`q2 i?` Ninth graders with learning disabilities increasingly took first-year English separately from non-disabled peers, often in classrooms where 75 percent or more of students were special education eligible. [→ Shazia Rafiullah Miller and Robert M. Gladden 2002 (2)](#shazia-rafiullah-miller-and-robert-m-gladden-2002-2)
+`q2 i?` Across Chicago's public high schools, not only these eleven, ninth graders with learning disabilities increasingly took first-year English separately from non-disabled peers; nearly 40 percent were in classrooms where 75 percent or more of students had a disability in 1999–00, up from just over one-quarter in 1993–94. [→ Shazia Rafiullah Miller and Robert M. Gladden 2002 (2)](#shazia-rafiullah-miller-and-robert-m-gladden-2002-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Shazia Rafiullah Miller and Robert M. Gladden. (2002). Changing Special Educatio
 
 `q2 · i?` · `associational · r2`
 
-Case analysis of eleven high change schools (Austin, DuSable, Englewood, Gage Park, Manley, Orr, Phillips, Robeson, South Shore, Tilden, Wells), all on probation in 1999–00. On average 30 percent of entering ninth graders were special education eligible, driven by drops of 922 very low and 401 low achieving general education students.
+Case analysis of eleven high change schools (Austin, DuSable, Englewood, Gage Park, Manley, Orr, Phillips, Robeson, South Shore, Tilden, Wells), all on probation in 1999–00. On average 30 percent of entering ninth graders were special education eligible, which the report attributes both to more entering students with disabilities and to drops of 922 very low and 401 low achieving general education students.
 
 > "By 1999–00, on average, 30 percent of entering ninth graders attending these schools was eligible for special education services"
 
@@ -57,7 +57,7 @@ Shazia Rafiullah Miller and Robert M. Gladden. (2002). Changing Special Educatio
 
 `q2 · i?` · `associational · r2`
 
-Analysis of ninth-grade English classroom composition, chosen because all ninth graders take English. The report finds learning-disabled ninth graders "increasingly took first-year English classes separately" from non-disabled peers, complicating the least restrictive environment mandate under IDEA.
+Analysis of ninth-grade English classroom composition across Chicago's public high schools, chosen because all ninth graders take English. The report finds learning-disabled ninth graders "increasingly took first-year English classes separately" from non-disabled peers, complicating the least restrictive environment mandate under IDEA.
 
 > "ninth graders with learning disabilities increasingly took first-year English classes separately from their non-disabled peers, often in classrooms where 75 percent or more of the students were eligible for special education services"
 

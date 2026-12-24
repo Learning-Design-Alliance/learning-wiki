@@ -38,7 +38,7 @@ The authors recommend adopting problem-based learning in formal education instit
 
 ## Claims
 
-- [PBL produced significantly higher mixtures achievement than teacher-centered traditional instruction in 10th-grade chemistry](../claims/pbl-beats-traditional-mixtures-achievement.md) [+M]
+- [A 10th-grade chemistry class taught mixtures with problem-based learning scored higher on the achievement test than a class taught by teacher-centered traditional instruction](../claims/pbl-beats-traditional-mixtures-achievement.md) [+M]
 - [Before instruction, the PBL and control groups did not differ significantly in mixtures achievement](../claims/pretest-equivalence-mixtures-groups.md) [+M]
 - [The researcher-built two-stage Mixtures Achievement Test showed high reliability in the pilot and research groups](../claims/mixtures-achievement-test-reliability.md) [+M]
 - [Prior chemistry studies cited by the authors also favor PBL over traditional methods](../claims/prior-pbl-chemistry-studies-favor-pbl.md) [+W]

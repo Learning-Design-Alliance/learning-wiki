@@ -46,5 +46,5 @@ Postintervention pedagogical questionnaire (nine sections, 20 questions) complet
 
 ## Related Claims
 - [Experimental students' perceptions of Edmodo were highly positive, ranking pedagogical purposes highest and social interaction lowest](highly-positive-student-perceptions-of-edmodo.md) — related
-- [Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)](assignment-support-highest-rated-ai-companion-function.md) — related
+- [Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)](assignment-support-highest-rated-ai-companion-function.md) — related
 - [Caregiver satisfaction with understAID was low, with 66.7% rating the application unacceptable overall](understaid-low-satisfaction-66-7-unacceptable.md) — related

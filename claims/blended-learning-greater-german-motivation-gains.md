@@ -45,4 +45,4 @@ Motivation was measured with the 20-item German Language Learning Motivation Sca
 
 
 ## Related Claims
-- [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
+- [University students in a blended German course with 14 extra online hours a week gained more on an achievement test than students with only the 6 face-to-face hours](blended-learning-greater-german-achievement-gains.md) — related

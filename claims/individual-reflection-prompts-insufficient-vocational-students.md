@@ -47,7 +47,7 @@ Post-hoc comparisons in the four-condition quasi-experiment (N = 144) showed no 
 
 ## Related Claims
 - [Teacher-guided classroom discussion before reflection prompts yields higher learning gains than all other support conditions, especially on application-level items](classroom-discussion-before-prompts-higher-concept-map-learning-gains.md) — related
-- [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](expert-example-alone-no-learning-gain-concept-mapping.md) — related
+- [Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students](expert-example-alone-no-learning-gain-concept-mapping.md) — related
 - [Vocational students who received collaboration instruction plus an online joint-reflection tool showed significantly higher domain-knowledge learning gains than control students, while instruction alone did not differ from control](instruction-with-reflection-tool-improves-vocational-knowledge-gains.md) — related
 - [Instruction about collaboration rules alone has limited utility; explicit scaffolding via joint reflection tools during collaboration adds unique value](instruction-alone-limited-joint-reflection-tool-values.md) — related
 - [Instruction-only vocational students matched control on all univariate communication variables, showing no significant differences between the two conditions in this study](instruction-alone-no-effect-on-collaborative-behavior.md) — related

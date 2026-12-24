@@ -46,5 +46,5 @@ Comparative evaluation of four parallel AI pipelines over approximately 200 conv
 
 ## Related Claims
 - [Static Knowledge Grounding and Dynamic Personal Memory are complementary: removing both yields the largest quality degradation](skg-dpm-complementary-ablation-deeptutor.md) — related
-- [Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema](live-feedback-tags-modest-gains.md) — related
+- [Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags](live-feedback-tags-modest-gains.md) — related
 - [Knowledge and behavior profile components provide complementary signals: removing either hurts metrics tied to the other](knowledge-behavior-profile-complementary-signals.md) — related

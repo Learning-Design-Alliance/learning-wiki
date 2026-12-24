@@ -46,6 +46,6 @@ Dependent sample t-test within the care-as-usual control group (n = 25) over the
 
 
 ## Related Claims
-- [Video-guided educational intervention significantly improves school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related
+- [Video-guided educational intervention raises self-reported school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related
 - [Within the intervention group, school engagement scores rose significantly from pre-test to post-test across all dimensions](within-group-engagement-gains-intervention-group.md) — related
 - [A video-guided educational technology intervention improved academic self-concept of adolescents with hearing impairment more than care-as-usual at posttreatment](video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) — related

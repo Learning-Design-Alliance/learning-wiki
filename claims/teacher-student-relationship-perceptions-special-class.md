@@ -64,5 +64,5 @@ In the same perception questionnaires, special physics class students gave more 
 
 
 ## Related Claims
-- [Experimental-class students gave significantly higher course evaluation ratings than control students on all selected questions](discussion-week-higher-course-evaluations.md) — related
+- [Students in a class that spent a week learning about discussions rated the course higher than students in the previous semester's class](discussion-week-higher-course-evaluations.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching"
-description: "Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching"
+title: "Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement"
+description: "Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement"
 id: direct-instruction-gains-depend-on-implementation-support
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching
+# Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -47,7 +47,7 @@ Bruce Thompson. (2006). Evaluating Three Programs Using a School Effectiveness M
 
 `q2 · i?` · `causal · r1`
 
-Before-after analysis of poverty-adjusted ratings for 21 Milwaukee schools implementing Direct Instruction school-wide before 2000 (Table 3). The 10 fully-supported schools reached .14 annual growth; the remaining 11 showed -0.01, no improvement.
+Before-after analysis of poverty-adjusted ratings for 21 Milwaukee schools implementing Direct Instruction school-wide before 2000 (Table 3). The 10 fully-supported schools reached .14 annual growth; the remaining 11 showed -0.01, no improvement. The schools had chosen the program themselves, and the author found no good way to measure any resulting bias.
 
 > "On average their scores increased by .06 per year.  As shown by the p-value, this change is significant at the 90% level but not at the 95% level. For the ten schools with fully-supported programs, annual growth in ratings increased to .14."
 

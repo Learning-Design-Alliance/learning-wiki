@@ -46,4 +46,4 @@ Problems in the article itself, found on checking this page against it: The sour
 
 ## Related Claims
 - [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related

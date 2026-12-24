@@ -45,7 +45,7 @@ Product-moment correlations computed separately for five class-standing groups f
 
 
 ## Related Claims
-- [Alpha predicts academic standing better in Agriculture (r = .54) than in Arts or Engineering, and subtest patterns vary by college](alpha-correlation-varies-by-college.md) — related
+- [Alpha scores correlated with grades more strongly in Agriculture than in Arts or Engineering, but the gap over Arts nearly closed when all seniors were tested (.39 against .35)](alpha-correlation-varies-by-college.md) — related
 - [IQ-grade correlation differs sharply by class standing: .69 for Juniors versus .17 for Sophomores, rising to .48 when three discrepant records are omitted](caldwell-1919-junior-sophomore-correlation-difference.md) — related
 - [Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores](caldwell-1919-iq-grades-correlation-44.md) — related
 - [Alpha subtests differ in predicting grades, with correlations from .17 (Test 3) to .37 (Test 7) among seniors](alpha-subtest-correlation-range.md) — related

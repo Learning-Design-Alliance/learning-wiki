@@ -111,7 +111,7 @@ Limits. The cited courses are health-professions settings, and most results come
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](../claims/ecrest-high-student-acceptability.md) [~M]
+- [Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams](../claims/ecrest-high-student-acceptability.md) [~M]
 - [Nursing students in co-design workshops said an online course's cases helped them learn to collect patient data in a structured way and to catch important cues](../claims/mooc-structured-data-collection.md) [+M]
 
 ## Related Patterns

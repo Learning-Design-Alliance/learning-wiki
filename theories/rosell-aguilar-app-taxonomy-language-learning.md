@@ -40,7 +40,7 @@ The article proposes a classification of apps usable for language learning, argu
 
 ### Claims
 
-- [Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision](../claims/teacher-workshops-validate-app-evaluation-framework.md) [+W]
+- [Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract](../claims/teacher-workshops-validate-app-evaluation-framework.md) [+W]
 
 ## Related Theories
 

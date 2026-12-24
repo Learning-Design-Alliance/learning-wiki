@@ -27,12 +27,12 @@ Hero Elementary is a multiplatform K–2 science and literacy curriculum program
 
 - [Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.](../claims/hero-elementary-in-school-student-engagement-increased.md) [+W]
 - [Teachers reported finding Hero Elementary playlist hands-on activities relatively easy to implement, with lesson planning and hands-on materials supplied and prepped.](../claims/hero-elementary-hands-on-activities-easy-implementation-prepped-materials.md) [+W]
-- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and fun and engaging for students, and described them as an equal, shared platform for students with IEPs and English learners](../claims/animated-videos-easiest-engaging-virtual-component.md) [+W]
+- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and reported that students found them fun and engaging; one called them "a great equalizer" for students with IEPs and English learners](../claims/animated-videos-easiest-engaging-virtual-component.md) [+W]
 - [Digital notebooks presented technical difficulties with projection and loading during in-school implementation.](../claims/hero-elementary-notebook-technical-difficulties-projection-loading.md) [-W]
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](../claims/hero-elementary-playlists-no-significant-science-knowledge-effect.md) [-W]
 - [The playlist intervention showed no significant difference in post-implementation science attitudes on the Emerging STEM Learning Activation Survey](../claims/hero-elementary-playlists-no-significant-science-attitude-effect.md) [-W]
 - [Educators rarely facilitated connections between playlist activities or to students' lives; introductions focused on instructions and logistics, and debriefings were often unstructured reviews of the activity](../claims/educators-rarely-facilitated-connections-between-playlists.md) [~W]
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
 
 ## Related Products and Programmes
 -

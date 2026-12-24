@@ -39,7 +39,7 @@ Based on the study's results, the article recommends explicit correction — dir
 ## Claims
 
 - [Both explicit correction and or-choice feedback improved beginner EFL learners' accurate use of English tense markers over a ten-session instructional period](../claims/both-feedback-types-improve-tense-markers.md) [+W]
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](../claims/explicit-correction-outperforms-or-choice-tense-markers.md) [+W]
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](../claims/explicit-correction-outperforms-or-choice-tense-markers.md) [+W]
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](../claims/planned-focus-on-form-improves-oral-accuracy-session-six.md) [+W]
 - [Corrective feedback effects on partially acquired structures may emerge only on delayed measures, not immediately](../claims/delayed-emergence-of-cf-effects-partially-acquired-structures.md) [~W]
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) [+S]

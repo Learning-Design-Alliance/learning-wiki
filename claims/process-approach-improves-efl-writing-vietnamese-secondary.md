@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes
-description: A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes
+title: "Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach"
+description: "Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach"
 id: process-approach-improves-efl-writing-vietnamese-secondary
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes
+# Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Experimental-group writing scores rose significantly from pre-test to post-test (d = .83), while the control group's gain was not significant. [→ Ngo 2011](#ngo-2011)
+`q2 i3` Experimental-group writing scores rose significantly from pre-test to post-test (5.78 to 7.66), while the control group's gain was not significant. [→ Ngo 2011](#ngo-2011)
 `q2 i?` The experimental group's post-test writing performance was significantly higher than the control group's. [→ Ngo 2011 (2)](#ngo-2011-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Development
 
 `q2 · i3` · `causal · r2`
 
-Quasi-experimental two-group pre-test/post-test study of 57 grade-10 students; the experimental group received eight process-approach writing lessons over sixteen weeks. The article reports a significant within-group change with "d = .83".
+Quasi-experimental two-group pre-test/post-test study of 57 grade-10 students in two existing classes, one assigned at random to each condition; the experimental group received eight process-approach writing lessons over sixteen weeks. The article reports a significant within-group change with "d = .83"; that value matches partial eta squared worked out from the printed F ratio, not a standardised mean difference.
 
 > "there is a significant change (F (1, 26) = 123.72, p = .00, d = .83) in participants' writing performance in the experimental condition: their post level (M post = 7.66) is higher than their initial level (M pre = 5.78)"
 
@@ -61,11 +61,11 @@ One-way ANOVA comparing the two conditions after the study found the experimenta
 > "The post level of participants' writing performance in the experimental condition is significantly higher than that in the control condition (F (1, 55) = 29.62 , p = 00)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints "d = .83" and "d = .089", but both equal partial eta squared from their own F ratios (123.72/(123.72+26) and 2.85/(2.85+29)); they are not Cohen's d.
 
 ## Related Claims
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [The process-based intervention significantly improved students' perceptions toward the writing process, while control-group perceptions stayed unchanged](process-approach-improves-perceptions-writing-process.md) — related

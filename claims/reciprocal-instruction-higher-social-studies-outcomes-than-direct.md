@@ -45,7 +45,7 @@ Two-way ANOVA in a quasi-experimental treatment-by-level study of 44 fourth-seme
 
 
 ## Related Claims
-- [Instructional model interacts with interpersonal intelligence in affecting social studies learning outcomes](instruction-model-interpersonal-intelligence-interaction.md) — related
+- [The difference in social studies scores between reciprocal and direct instruction depended on students' interpersonal intelligence](instruction-model-interpersonal-intelligence-interaction.md) — related
 - [For students with low interpersonal intelligence, reciprocal and direct instruction do not differ significantly in social studies outcomes](no-significant-difference-low-interpersonal-intelligence.md) — related
 - [Reciprocal instruction outperforms direct instruction for students with high interpersonal intelligence](reciprocal-better-for-high-interpersonal-intelligence.md) — a narrower finding that bears on this claim
-- [PBL produced better social science learning outcomes than Direct Instruction in fourth-grade elementary students](pbl-beats-direct-instruction-social-science-elementary.md) — related
+- [Fourth-grade students taught with PBL scored higher on social science post-tests than students taught with Direct Instruction](pbl-beats-direct-instruction-social-science-elementary.md) — related

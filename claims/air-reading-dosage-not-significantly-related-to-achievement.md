@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2025
 sources:
   - id: neitzel-2025
-    resource: "https://education.jhu.edu/crre"
-    title: "Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://education.jhu.edu/crre"
+    resource: "https://eric.ed.gov/?id=ED679063"
+    title: "Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679063"
     author: "Neitzel, A.J., & Storey, N."
     q: 3
     i: "?"
@@ -49,7 +49,7 @@ Dosage analysis in the Louisiana RCT replaced the treatment indicator with atten
 
 ## Related Claims
 - [Air Reading students outscored controls whether they attended 56 or more tutoring sessions (ES = +0.32) or fewer (ES = +0.26)](air-reading-dosage-related-to-gains.md) — related
-- [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
+- [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related
 - [Among students receiving at least 24 hours of Air Tutors tutoring, no statistically significant long-term effect on statewide math assessments was detected](air-tutors-24-hour-dosage-no-long-term-impact.md) — related
 - [One year after tutoring, full-sample Air Tutors participation shows no statistically significant impact on statewide math assessment scores](air-tutors-full-sample-no-long-term-impact.md) — related

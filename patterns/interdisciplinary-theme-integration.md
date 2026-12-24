@@ -110,8 +110,7 @@ This pattern is scoped to a whole course or a long unit with at least two discip
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role](../claims/integrated-science-weak-connectivity-bridging.md) [~M]
 - [Teachers made connections between AI and core subjects in three main ways: relating AI to the subject, relating subject content to AI, and noticing overlapping concepts](../claims/three-ways-connecting-ai-core-subjects.md) [+M]
-- [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](../claims/chatgpt-supports-interdisciplinary-integration-ratings.md) [~M]
-- [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+M]
+- [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+M]
 - [Engineering students were rated higher on research competency after a system of specialized courses built around a single problem than at the start, in one group with no scores reported](../claims/research-competency-higher-after-single-problem-course-system.md) [~M]
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]
 

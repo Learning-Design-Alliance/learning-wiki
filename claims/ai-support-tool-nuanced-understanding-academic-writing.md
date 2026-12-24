@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students in an academic writing course developed a more nuanced understanding of AI's capabilities and limitations, engaging with it as a support tool rather than a substitute for original work"
-description: "Students in an academic writing course developed a more nuanced understanding of AI's capabilities and limitations, engaging with it as a support tool rather than a substitute for original work"
+title: "Student groups in an academic writing course reported treating AI output as material to verify and revise rather than accept as it stood"
+description: "Student groups in an academic writing course reported treating AI output as material to verify and revise rather than accept as it stood"
 id: ai-support-tool-nuanced-understanding-academic-writing
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.53761/28y4hw95"
     title: "Benali Taouis, H., & Díaz García, A. (2026). Teaching with Generative Artificial Intelligence: Enhancing Critical Thinking and Ethical Awareness in Academic Writing. Journal of University Teaching and Learning Practice. https://doi.org/10.53761/28y4hw95"
     author: "Benali Taouis, H., & Díaz García, A."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: "?"
 ---
 
-# Students in an academic writing course developed a more nuanced understanding of AI's capabilities and limitations, engaging with it as a support tool rather than a substitute for original work
+# Student groups in an academic writing course reported treating AI output as material to verify and revise rather than accept as it stood
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the AI-integrated course activities, students showed a more nuanced understanding of AI capabilities and limitations and treated AI as a support tool rather than a substitute for original work. [→ Benali Taouis 2026](#benali-taouis-2026)
+`q1 i?` After AI-supported writing activities, student groups wrote in their reflective reports that they checked, rewrote and sometimes rejected AI output, and that human judgement was needed to validate it. [→ Benali Taouis 2026](#benali-taouis-2026)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Benali Taouis, H., & Díaz García, A. (2026). Teaching with Generative Artificial Intelligence: Enhancing Critical Thinking and Ethical Awareness in Academic Writing. Journal of University Teaching and Learning Practice. https://doi.org/10.53761/28y4hw95
 
-`q2 · i?` · `design · r?`
+`q1 · i?` · `design · r?`
 
-The article reports course-level results from an English course for Academic and Professional Communication, stating that "the students developed a more nuanced understanding of the capabilities and limitations" of AI. No effect sizes or test statistics are printed; the finding is reported descriptively.
+Thematic analysis of 24 group reflective reports by 96 final-year undergraduates in an English course for Academic and Professional Communication at one Spanish university. There was no comparison group or measure before the course, and the authors say the reports capture perceived learning experiences rather than measurable changes in writing performance.
 
 > "The results suggest that the students developed a more nuanced understanding of the capabilities and limitations, enabling them to engage with it as a support tool rather than a substitute for the original work."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The passage quoted in the claim ('The results suggest that the students developed a more nuanced understanding...') does not occur in the article text.
 
 ## Related Claims
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](ai-substitution-impedes-long-term-skill-development.md) — related

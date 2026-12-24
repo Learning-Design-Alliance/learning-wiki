@@ -47,7 +47,7 @@ Subgroup analysis of the knowledge-acquisition meta-analysis by assessment timin
 ## Related Claims
 - [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](ivr-improves-nursing-knowledge-acquisition.md) — a broader claim this one bears on
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — related
-- [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](deep-prompt-advantage-fades-at-follow-up.md) — related
+- [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Metacognition intervention effects persist at follow-up (g = 0.29) in young children](metacognition-interventions-followup-effects-persist.md) — related
 - [The RT propensity–learning relationship is strongest early in the class session and attenuates later](rt-learning-relationship-strongest-early-session.md) — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
@@ -57,7 +57,7 @@ Subgroup analysis of the knowledge-acquisition meta-analysis by assessment timin
 - [Simulation training improves self-perceived skills at six-month follow-up compared with active comparators, but shows no significant skill advantage at immediate post-test](simulation-skills-six-month-followup-suicide.md) — related
 - [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](confidence-gains-decline-six-months-followup.md) — a narrower finding that bears on this claim
 - [Knowledge change differs by content domain: dehydration knowledge declines over time while pneumonia knowledge shows no significant change](subscore-differential-acquisition-retention.md) — a narrower finding that bears on this claim
-- [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
+- [Clinical virtual simulation improves nursing students' scores on a knowledge and clinical reasoning test more than low-fidelity simulation, immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention, but the between-group difference was not sustained six months later](game-jam-higher-transcultural-self-efficacy-immediately.md) — related
 - [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related
 - [BOPPPS advantages were expressed through psychological and engagement processes rather than immediate assessed performance, with session-specific rather than sustained effects](boppps-session-specific-psychological-effects-thesis.md) — related

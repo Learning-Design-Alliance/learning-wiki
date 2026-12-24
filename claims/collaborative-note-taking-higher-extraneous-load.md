@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-021-09979-2"
     title: "Jamie Costley, Mik Fanguy. (2021). Collaborative note-taking affects cognitive load: the interplay of completeness and interaction. Education Tech Research Dev. https://doi.org/10.1007/s11423-021-09979-2"
     author: Jamie Costley, Mik Fanguy
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Jamie Costley 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 
 ## Subclaims
-`q3 i?` Students in the collaborative note-taking condition reported significantly higher extraneous cognitive load (confusion) than the control group. [→ Jamie Costley 2021](#jamie-costley-2021)
+`q2 i?` Students in the collaborative note-taking condition reported significantly higher extraneous cognitive load (rating the lecture explanations as less clear) than the control group. [→ Jamie Costley 2021](#jamie-costley-2021)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Jamie Costley, Mik Fanguy. (2021). Collaborative note-taking affects cognitive load: the interplay of completeness and interaction. Education Tech Research Dev. https://doi.org/10.1007/s11423-021-09979-2
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Same two-sample t-test comparison of treatment (n = 74) and control (n = 97) groups. The extraneous load difference was "statistically sig-nificant (t = − 4.307, p < .000)"; the treatment mean was higher. No effect size was printed.
+Two-sample t-test comparison of graduate students in four course sections asked to take collaborative notes (n = 74) and five sections given no note-taking instructions (n = 97); the article does not report random assignment. Load was self-rated in a survey at the end of the course. The extraneous load difference was "statistically sig-nificant (t = − 4.307, p < .000)"; the treatment mean was higher (8.80 against 5.79). No effect size was printed.
 
 > "The treatment and control groups’ extraneous cognitive load difference was also statistically sig-nificant (t = − 4.307, p < .000)."
 

@@ -66,6 +66,6 @@ In the same Mplus pilot analysis, the BRIEF Metacognitive Index Initiate subscal
 ## Related Claims
 - [Students taught I Control reported better emotional control than controls regardless of pretest score, and teacher-reported gains appeared for students with the highest pretest deficits](i-control-improves-emotional-control.md) — related
 - [On the SPSI-A Problem Orientation scale, I Control effects were larger for students with more positive (lower) pretest scores, with a significant simple effect only at the low covariate value](i-control-spsi-problem-orientation-low-risk-effect.md) — related
-- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
+- [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [Executive functions improved from pretest to posttest in all conditions, with no greater improvement under ExeFun-Mat than under the control conditions](ef-gains-all-conditions-no-exefun-mat-advantage.md) — related
 - [MBI effects on self-regulation were greatest for children with lower executive function, lower self-regulation, or higher behavioral and social risk](mbi-greatest-effects-children-needing-support.md) — related

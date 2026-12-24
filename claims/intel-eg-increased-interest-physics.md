@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After project-based INTe-L teaching, experimental-group pupils were more interested in physics and its everyday applications than control-group pupils
-description: After project-based INTe-L teaching, experimental-group pupils were more interested in physics and its everyday applications than control-group pupils
+title: "After project-based INTe-L teaching, more pupils said their view of physics had improved and that the topic showed its real-world uses than in conventionally taught classes"
+description: "After project-based INTe-L teaching, more pupils said their view of physics had improved and that the topic showed its real-world uses than in conventionally taught classes"
 id: intel-eg-increased-interest-physics
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# After project-based INTe-L teaching, experimental-group pupils were more interested in physics and its everyday applications than control-group pupils
+# After project-based INTe-L teaching, more pupils said their view of physics had improved and that the topic showed its real-world uses than in conventionally taught classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-teaching interviews indicated that pupils of the EG became more interested in physics and its applications in real life compared to the CG, verifying sub-hypothesis H3. [→ Žaneta Gerhátová 2020](#zaneta-gerhatova-2020)
+`q2 i?` In interviews after teaching, 55% of the project group said the topic helped them understand real-world uses of physics, against 15% of the conventionally taught group, and 35% against 19% reported a positive change in attitude towards physics. [→ Žaneta Gerhátová 2020](#zaneta-gerhatova-2020)
 `q2 i?` Pupils' positive attitudes towards the project-based teaching included the topic being close to real life (21%), working with the computer (14%) and teamwork (10%). [→ Žaneta Gerhátová 2020 (2)](#zaneta-gerhatova-2020-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ sources:
 
 `q2 · i?` · `causal · r1`
 
-Interviews conducted with each pupil after the teaching (155 respondents; response statistics in Table 6): "pupils of the EG became more interested in physics and its applications in real life compared to the CG".
+Interviews conducted with each pupil after the teaching (155 respondents: 85 in the experimental group, EG, and 70 in the control group, CG; response statistics in Table 6). The EG was made up of pupils with worse physics results than the parallel class, not chosen at random. The article reports percentages of answers and no statistical test of the interview data.
 
 > "From the results it can be observed that pupils of the EG became more interested in physics and its applications in real life compared to the CG."
 

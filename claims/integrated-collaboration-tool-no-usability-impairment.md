@@ -47,4 +47,4 @@ Usability analysis of 137 students who completed the 10-item System Usability Sc
 
 ## Related Claims
 - [Dyads using an integrated remote collaboration tool achieve significantly higher diagnostic accuracy on virtual patients than individual learners](dyad-collaboration-higher-vp-diagnostic-accuracy.md) — related
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related

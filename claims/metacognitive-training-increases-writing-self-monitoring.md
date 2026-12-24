@@ -59,7 +59,7 @@ Discussion-section finding from an interview study of 10 Jordanian secondary-sch
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [In the performance phase, learners valued AI tools for organizing tasks and monitoring progress, but some tools did not reflect completed tasks accurately or answer in enough depth](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Successful discoverers regulate learning more systematically, planning experiments and monitoring progress, while unsuccessful learners work unsystematically](regulation-distinguishes-successful-discoverers.md) — related
-- [Reflection deepens over time as students move from describing observations to intuitive evaluation](reflection-deepens-over-time-schmidt-brown.md) — related
+- [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](reflection-deepens-over-time-schmidt-brown.md) — related
 - [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](elearning-fosters-learner-autonomy-self-direction.md) — related
 - [Pair's self-evaluation performed every four sessions may make students more aware of their reading level and progress, enabling strategies for improvement crucial for modification of the self-concept](pair-self-evaluation-metacognitive-awareness.md) — related
 - [Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives](reflective-writing-elearning-metacognitive-transformative.md) — related

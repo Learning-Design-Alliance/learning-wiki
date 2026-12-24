@@ -39,7 +39,6 @@ The report presents five essential basic elements that must be "precisely struct
 
 ### Claims
 
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](../claims/cooperation-versus-individualistic-effort-outcomes.md) [+W]
 - [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+M]
 - [Cooperative learning significantly reduced bullying among marginalized (low-engagement) middle school students in a cluster randomized trial](../claims/cooperative-learning-reduces-bullying-marginalized-students.md) [+M] — attached 2026-10-23 from Van Ryzin et al. (2018), which proposed "Peer-relations prevention theory: positive interdependence breaks down bully homophily and reduces social isolation"; tests this page's relationship.
 - [Cooperative learning significantly reduced victimization among marginalized middle school students](../claims/cooperative-learning-reduces-victimization-marginalized.md) [+M] — attached 2026-10-23 from Van Ryzin et al. (2018), which proposed "Peer-relations prevention theory: positive interdependence breaks down bully homophily and reduces social isolation"; tests this page's relationship.

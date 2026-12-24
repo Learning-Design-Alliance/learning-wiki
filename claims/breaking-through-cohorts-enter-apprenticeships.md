@@ -15,8 +15,8 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ782564"
     title: "Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564"
     author: Hyslop, A.
-    q: 2
-    i: 1
+    q: 1
+    i: "?"
     kind: design
     rigour: 2
 ---
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In the CNMCC Breaking Through Construction Apprenticeship Program, almost 10 percent of students from the first two cohorts had entered a formal apprenticeship, with others still enrolled in coursework toward certificates and degrees. [→ Hyslop 2008](#hyslop-2008)
+`q1 i?` In the CNMCC Breaking Through Construction Apprenticeship Program, almost 10 percent of students from the first two cohorts had entered a formal apprenticeship, with others still enrolled in coursework toward certificates and degrees. [→ Hyslop 2008](#hyslop-2008)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564
 
-`q2 · i1` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Program-leader report on outcomes of the first two cohorts of the CNMCC Breaking Through Construction Apprenticeship Program, described as the third cohort was about to finish its introductory course. The article prints no comparison or effect size; program leaders "consider it a success."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology
-description: Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology
+title: "High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class"
+description: "High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class"
 id: pbl-higher-lateral-thinking-gains-biology
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.29333/iji.2020.13130a"
     title: "Mustofa, R. F., & Hidayah, Y. R. (2020). The Effect of Problem-Based Learning on Lateral Thinking Skills. International Journal of Instruction, 13(1), 463-474. https://doi.org/10.29333/iji.2020.13130a"
     author: "Mustofa, R. F., & Hidayah, Y. R."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology
+# High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students taught with a PBL model achieved significantly higher lateral thinking skill gain scores than students taught with a conventional model. [→ Mustofa 2020](#mustofa-2020)
+`q2 i?` Students in a class taught with a PBL model had significantly higher lateral thinking gain scores than students in a class taught with a conventional model (average gain 0.46 vs 0.26). [→ Mustofa 2020](#mustofa-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mustofa, R. F., & Hidayah, Y. R. (2020). The Effect of Problem-Based Learning on Lateral Thinking Skills. International Journal of Instruction, 13(1), 463-474. https://doi.org/10.29333/iji.2020.13130a
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Quasi-experimental pre-test post-test control group study of 64 class X students in two classes at Integrated High School Riyadlul Ulum. Independent-sample t-test on gain scores gave "t df Sig. (2-tailed)" of "-7,074 62 0,000", showing a "significant differences in lateral skills of students between the experimental group and the control group".
+Quasi-experimental pre-test post-test control group study of 64 class X students in two intact classes at Integrated High School Riyadlul Ulum, one per condition, over four meetings; the PBL class also started higher on the pre-test (17.94 vs 13.60). Independent-sample t-test on gain scores gave "t df Sig. (2-tailed)" of "-7,074 62 0,000", showing a "significant differences in lateral skills of students between the experimental group and the control group".
 
 > "Table 5 shows that there are significant differences in lateral skills of students between the experimental group and the control group. This is evidenced by the result s of the t -test analysis with a significant value (2 tailed) = 0,000 less than 0.05"
 

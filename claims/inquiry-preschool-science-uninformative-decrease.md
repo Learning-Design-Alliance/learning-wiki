@@ -68,4 +68,4 @@ Problems in the article itself, found on checking this page against it: Post-tes
 - [Intervention group explored more overall at post-test relative to controls](inquiry-preschool-science-overall-exploration-increase.md) — related
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — related
-- [An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random](inquiry-programme-increases-informative-explorations-cvs.md) — related
+- [Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms](inquiry-programme-increases-informative-explorations-cvs.md) — related

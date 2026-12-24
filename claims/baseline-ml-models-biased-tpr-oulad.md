@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
-description: Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
+title: "A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups"
+description: "A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups"
 id: baseline-ml-models-biased-tpr-oulad
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
+# A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`

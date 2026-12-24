@@ -46,7 +46,7 @@ Reliability analysis of MCQ exams across five recruitment years (2008–2012). "
 
 
 ## Related Claims
-- [Three- and five-option MCQ tests show comparable reliability in senior medical student assessments](three-vs-five-option-mcq-comparable-reliability.md) — related
+- [Cutting multiple-choice questions from five options to three did not significantly change test reliability for senior medical students](three-vs-five-option-mcq-comparable-reliability.md) — related
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
 - [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
 - [The conversational VP exam is reliable, averaging Cronbach's alpha of 0.86 across five years of exams](vp-exam-reliability-cronbach-086.md) — related

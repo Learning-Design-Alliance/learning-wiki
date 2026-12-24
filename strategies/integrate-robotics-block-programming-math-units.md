@@ -41,7 +41,7 @@ The authors recommend that "educational authorities include robotics and program
 ## Claims
 
 - [Computational concepts (sequences, loops, conditionals, parallel execution, events, robot programming) improved significantly versus control](../claims/mbot-computational-concepts-improve.md) [+W]
-- [After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts](../claims/post-lesson-flexible-perspective-switching.md) [+W]
+- [After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice](../claims/post-lesson-flexible-perspective-switching.md) [+W]
 - [Students' initial correct answers can mask reasoning based on a subtraction strategy not previously reported for integer order comparisons](../claims/nicole-subtraction-strategy-order-relation.md) [+W]
 
 ## Related Strategies

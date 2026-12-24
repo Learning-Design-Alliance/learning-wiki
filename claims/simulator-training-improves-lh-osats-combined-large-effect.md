@@ -66,7 +66,7 @@ Randomized controlled trial with blinded video assessment; the combined OSATS co
 ## Related Claims
 - [Simulator composite scores do not correlate with live-operation assessment scores or operative outcomes](no-correlation-simulator-composite-scores-live-operation-outcomes.md) — related
 - [Technical skills (OSATS) scores rose non-significantly from pre-test to post-test after the same intervention, in one single-group pre-post study with no comparison group](osats-gains-non-significant-nts-specificity.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [Structured feedback with video debriefing and CVS annotation yields higher global and task-specific OSATS and GOALS scores in ex-vivo laparoscopic cholecystectomy training](structured-feedback-video-debriefing-higher-osats-goals.md) — related
 - [Simulator training improves blinded assessors' Visual Analog Scale ratings of overall management of the first laparoscopic hysterectomy](simulator-training-improves-vas-overall-management.md) — related
 - [Virtual reality simulator training before the first laparoscopic hysterectomy improves residents' Global Rating Scale OSATS scores in the live operation](vr-simulator-training-improves-grs-osats-first-laparoscopic-hysterectomy.md) — related

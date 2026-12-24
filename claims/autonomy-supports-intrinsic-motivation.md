@@ -98,7 +98,7 @@ Stefanou and colleagues propose that classroom autonomy support takes at least t
 | Luke 2016 | q2 · design · r2 | i? | [Educator involvement in choosing a pilot tool is associated with higher engagement and imp](educator-buy-in-engagement-fidelity-edtech-pilots.md) (supports) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q2 · review · r2 | i? | [Formative assessment is theorized to foster motivation by supporting autonomy, competence,](formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) (supports) |
 | Jennifer D. Moss 2017 | q1 · theoretical · r2 | i? | [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students ](autonomy-support-versus-controlling-teaching.md) (supports) |
-| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q3 · associational · r2 | i? | [External Mandate shows no significant direct relationship with Deep Revision Engagement](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
+| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q3 · associational · r2 | i? | [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -143,7 +143,7 @@ There is also a cultural dimension: in high-power-distance educational contexts,
 - [Moderate learner agency in game-based learning yields better outcomes than no agency or high agency](moderate-agency-better-learning-outcomes.md) — a narrower finding that bears on this claim
 - [Students report heightened autonomy in English learning through self-directed regulation, personalized feedback, and active evaluation of ChatGPT suggestions](chatgpt-autonomy-self-directed-learning.md) — a narrower finding that bears on this claim
 - [AI Prompting Literacy is indirectly and significantly associated with Deep Revision Engagement through Perceived Competence, Intrinsic Motivation, and Psychological Safety](apl-parallel-mediation-deep-revision.md) — related
-- [External Mandate shows no significant direct relationship with Deep Revision Engagement](external-mandate-no-direct-effect-deep-revision.md) — related
+- [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) — related
 - [Perceived Competence, Intrinsic Motivation, and Psychological Safety each significantly positively predict Deep Revision Engagement](psychological-mediators-predict-deep-revision.md) — a narrower finding that bears on this claim
 - [Dependent versus autonomous cognitive offloading to GenAI shows opposite motivational and cognitive outcome patterns](dependent-autonomous-offloading-genai.md) — a narrower finding that bears on this claim
 - [Perceived competence predicts autonomous motivation for AI use but not autonomy support for AI use](competence-predicts-autonomous-motivation-not-autonomy-support.md) — related

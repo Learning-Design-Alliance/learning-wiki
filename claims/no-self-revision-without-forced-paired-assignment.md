@@ -48,7 +48,7 @@ A follow-up task in the revision-based assessment: students wrote a 125-word fir
 - [Draconian halving revision assignments produce content reorganization, while simple shortening yields only revision by excision](halving-revision-produces-reorganization-excision-otherwise.md) — related
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — reports the opposite
 - [In this experiment, drafts—human-written or AI-generated—anchored the final essay, with AI-generated drafts revised somewhat more but underlying phrases largely retained across conditions.](drafts-anchor-final-essay-text.md) — related
-- [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](drafts-improved-significantly-raters-scores.md) — reports the opposite
+- [Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback](drafts-improved-significantly-raters-scores.md) — reports the opposite
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — reports the opposite
 - [Reading-as-the-reader perspective-taking improves young writers' revision and new drafting of descriptive essays in both 5th and 9th grade](reading-as-the-reader-improves-revision-and-drafting.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on

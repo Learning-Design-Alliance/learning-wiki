@@ -50,7 +50,7 @@ Narrative synthesis of ideation studies within RQ1. The review reports, citing L
 ## Related Claims
 - [Explicit creativity training programs are effective in fostering creativity in formal schooling](explicit-creativity-training-programs-effective.md) — a broader claim this one bears on
 - [Individual engagement with an educational robot yielded greater divergent-thinking gains than pair work](individual-robot-engagement-beats-pairs-divergent-thinking.md) — reports the opposite
-- [Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural](ideation-training-domain-specific-transfer.md) — a narrower finding that bears on this claim
+- [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](ideation-training-domain-specific-transfer.md) — a narrower finding that bears on this claim
 - [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — related
 - [Research-led creativity training for teachers enhances children's divergent thinking and moves teachers' conceptions closer to researchers' definitions](teacher-creativity-training-enhances-children-divergent-thinking.md) — a narrower finding that bears on this claim
 - [Students performed better on knowledge tests after creative project interventions, per studies included in the review](knowledge-test-gains-after-creative-projects.md) — related

@@ -38,7 +38,7 @@ The article's refined marking scheme function generates or refines scoring guide
 
 ## Claims
 
-- [Providing a mark scheme substantially improves LLM grading accuracy and consistency, with GPT-4 shifting closest to human grades](../claims/mark-scheme-improves-llm-grading.md) [+M]
+- [Giving LLMs a mark scheme brought their grades closer to human grades on 90 AI-written physics solutions, most of all for GPT-4](../claims/mark-scheme-improves-llm-grading.md) [+M]
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](../claims/prompt-rubric-quality-drives-llm-grading.md) [+M]
 - [Prompt composition shifts LLM grading bias: rubric-only prompts yield stricter grading, examples-only prompts more lenient grading, and combining both produces the best results](../claims/rubric-examples-prompt-variant-balances-grading-bias.md) [+M]
 - [Focused rubric refinement that made required physics and scoring conditions explicit reduced AI–official disagreements on targeted questions (e.g., Grover item MAD 1.1 to 0.4 marks, r 0.70 to 0.82)](../claims/explicit-rubric-conditions-reduce-ai-disagreement.md) [+M]

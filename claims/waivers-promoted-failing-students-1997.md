@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Waivers promoted about one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria, keeping retention rates well below failure rates"
-description: "Waivers promoted about one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria, keeping retention rates well below failure rates"
+title: "About one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria were promoted anyway, mostly through waivers, keeping retention rates below failure rates"
+description: "About one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria were promoted anyway, mostly through waivers, keeping retention rates below failure rates"
 id: waivers-promoted-failing-students-1997
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Waivers promoted about one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria, keeping retention rates well below failure rates
+# About one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria were promoted anyway, mostly through waivers, keeping retention rates below failure rates
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Melissa Roderick 1999: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` In 1997, roughly one-third of third graders and 40% of sixth and eighth graders who did not meet the promotional test score were nevertheless promoted, largely through waivers granted by Regional Education Officers. [→ Melissa Roderick 1999](#melissa-roderick-1999)
+`q2 i?` In 1997, roughly one-third of third graders and 40% of sixth and eighth graders who did not meet the promotional test score were nevertheless promoted; the authors infer that most of these promotions were waivers granted by Regional Education Officers. [→ Melissa Roderick 1999](#melissa-roderick-1999)
 
 ## Evidence
 

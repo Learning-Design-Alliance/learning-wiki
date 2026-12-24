@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction
-description: Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction
+title: "Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes"
+description: "Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes"
 id: bpbl-higher-academic-achievement-than-pbl-and-lecture
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1057343"
     title: "Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J. (2015). Technology facilitated PBL pedagogy and its impact on nursing student's academic achievement and critical thinking dispositions. TOJET: The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057343"
     author: "Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,13 +22,13 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1057343"
     title: "Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J. (2015). Technology facilitated PBL pedagogy and its impact on nursing student's academic achievement and critical thinking dispositions. TOJET: The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057343"
     author: "Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction
+# Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Yu 2015: the intervention came bundled with another change · Yu 2015 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q3 i?` The B-PBL group scored significantly higher on the posttest comprehensive exam than both the PBL group and the traditional lecture group. [→ Yu 2015](#yu-2015)
-`q3 i?` Post hoc Tukey HSD comparisons showed B-PBL significantly outperformed PBL (mean difference 8.76, p = .01) and traditional (mean difference 13.78, p = .00), while PBL and traditional did not differ significantly (mean difference 5.02, p = .23). [→ Yu 2015 (2)](#yu-2015-2)
+`q2 i?` The B-PBL group scored significantly higher on the posttest comprehensive exam than both the PBL group and the traditional lecture group. [→ Yu 2015](#yu-2015)
+`q2 i?` Post hoc Tukey HSD comparisons showed B-PBL significantly outperformed PBL (mean difference 8.76, p = .01) and traditional (mean difference 13.78, p = .00), while PBL and traditional did not differ significantly (mean difference 5.02, p = .23). [→ Yu 2015 (2)](#yu-2015-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J. (2015). Technology facilitated PBL pedagogy and its impact on nursing student's academic achievement and critical thinking dispositions. TOJET: The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057343
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-ANOVA on posttest comprehensive exam scores for 120 nursing students across three instructional conditions (PBL n=40, B-PBL n=39, traditional n=41) revealed a statistically significant between-group difference, "F = 10.83, p < .05". The B-PBL group had the highest posttest mean (79.13) and the traditional group the lowest (65.34). No effect size was reported.
+Quasi-experiment with three class sections taught by one instructor, without random assignment; pretest scores did not differ significantly. ANOVA on posttest comprehensive exam scores for 120 nursing students across three instructional conditions (PBL n=40, B-PBL n=39, traditional n=41) revealed a statistically significant between-group difference, "F = 10.83, p < .05". The B-PBL group had the highest posttest mean (79.13) and the traditional group the lowest (65.34). No effect size was reported.
 
 > "However at the end of the study, based upon posttest scores, as illustrated in table 3, the groups were significantly different, F = 10.83, p < .05."
 
@@ -55,7 +55,7 @@ ANOVA on posttest comprehensive exam scores for 120 nursing students across thre
 
 Yu, W.-C. W., Lin, C. C., Ho, M.-H., & Wang, J. (2015). Technology facilitated PBL pedagogy and its impact on nursing student's academic achievement and critical thinking dispositions. TOJET: The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057343
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Post hoc Tukey HSD multiple comparisons at posttest showed "a significant difference between the B-PBL group and the PBL group at the posttest with p < .05". B-PBL also significantly outperformed traditional (mean difference 13.78, p = .00), while PBL vs. traditional was not significant (mean difference 5.02, p = .23). No effect size was reported.
 
@@ -67,7 +67,7 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 ## Related Claims
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
-- [Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course](blended-teaching-higher-academic-achievement-medical-students.md) — related
+- [Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally](blended-teaching-higher-academic-achievement-medical-students.md) — related
 - [The AI-enhanced teaching model produced significantly higher final comprehensive scores than blended and traditional teaching in the RCT](ai-enhanced-higher-final-comprehensive-scores.md) — related
 - [After the intervention, the peer-review group showed significantly greater post-lecture knowledge gains than the control group (83 vs 76, p = 0.003)](peer-review-greater-post-lecture-knowledge-gains.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related

@@ -49,7 +49,7 @@ Year 1 quasi-experiment with 105 sixth graders in five classes taught by two tea
 
 ## Related Claims
 - [Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not](rave-improves-lexical-access-year1.md) — related
-- [Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students](alias-academic-vocabulary-improves-word-level-vocabulary.md) — a broader claim this one bears on
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — a broader claim this one bears on
 - [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
 - [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](large-treatment-effect-root-recognition-grade-6.md) — related

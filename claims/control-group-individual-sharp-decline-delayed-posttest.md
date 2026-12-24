@@ -70,7 +70,7 @@ Descriptive analysis of the control group's week-two retention results after con
 ## Related Claims
 
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — a broader claim this one bears on
-- [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
+- [With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related
 - [Experimental-group learners maintained nearly the same vocabulary scores across the two test administrations](experimental-group-stable-scores-delayed-posttest.md) — related

@@ -49,7 +49,7 @@ Likert-item survey of 708 summer 2020 remote introductory physics and astronomy 
 ## Related Claims
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related
 - [Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online](hybrid-student-social-isolation.md) — possibly the same claim (merge candidate)
-- [Students reported high engagement perceptions, including feeling connected with the university through Facebook conversations with classmates](facebook-course-engagement-perceptions.md) — reports the opposite
+- [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](facebook-course-engagement-perceptions.md) — reports the opposite
 - [Student participation in polls and question-asking stayed similar to face-to-face levels, but problem-set submission and voting behaviour shifted under remote formats](participation-patterns-remote-lecture-formats.md) — related
 - [Students in emergency remote introductory physics courses preferred synchronous over asynchronous lecture and believed they would have benefited more from face-to-face instruction](remote-physics-students-prefer-synchronous.md) — related
 - [Course context and environment, rather than instructional format (remote, hybrid, in-person), appear to determine whether student collaboration correlates with performance](course-context-matters-more-than-format-for-collaboration-performance-link.md) — related

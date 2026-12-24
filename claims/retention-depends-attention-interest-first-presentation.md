@@ -46,4 +46,4 @@ Section 2 argument asserting "very great is the dependence of retention and repr
 
 ## Related Claims
 - [Hands-on laboratory activities were appreciated by vocational students but did not suffice when physics was perceived as useless for their professional training](hands-on-appreciated-insufficient-when-topic-perceived-useless.md) — related
-- [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](practice-effects-specific-to-conditions.md) — related
+- [Three trained adults who practised drawing briefly seen images improved, but the author judged the gain specific to the practised material and conditions](practice-effects-specific-to-conditions.md) — related

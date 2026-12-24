@@ -64,7 +64,7 @@ Independent developmental evaluator analyses of network activities across Years 
 
 
 ## Related Claims
-- [Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction](networking-opportunities-greatest-instructional-influence.md) — related
+- [20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction](networking-opportunities-greatest-instructional-influence.md) — related
 - Large majorities of ILC workshop participants report their ILC experiences influenced curriculum, instruction, assessment, engagement, and learning to a great extent — related
 - [Teachers commonly attribute increased student engagement—active involvement, multiple solution approaches, perseverance, and confidence—to ILC-influenced instruction](ilc-attributed-increases-student-engagement.md) — related
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — related

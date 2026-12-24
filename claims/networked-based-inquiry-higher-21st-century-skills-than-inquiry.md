@@ -48,6 +48,6 @@ Two-way ANOVA (SPSS 26, 5% significance level) on 21st-century skills data from 
 ## Related Claims
 - [21st-century skills under Networked-based Inquiry do not differ significantly across high, moderate, and low school categories](networked-inquiry-no-school-category-difference.md) — a narrower finding that bears on this claim
 - [No interaction between learning model and school category in determining 21st-century skills](no-model-school-interaction-21st-century-skills.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
 - [Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related

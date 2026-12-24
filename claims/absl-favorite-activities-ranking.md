@@ -49,6 +49,6 @@ Interview question on favorite activities (Table 14), from the 10 interviewed st
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](absl-student-views-difficulties.md) — reports the opposite
+- [In interviews, students taught with argumentation-based science learning (ABSL) most often reported problems in the discussion process and difficulty creating arguments, mainly in concept cartoon activities](absl-student-views-difficulties.md) — reports the opposite
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related
 - [Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive](storytelling-ranked-top-learning-resource.md) — related

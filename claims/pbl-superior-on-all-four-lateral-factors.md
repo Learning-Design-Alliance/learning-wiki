@@ -46,5 +46,5 @@ Per-factor descriptive results in Table 2 of the quasi-experiment: experimental-
 
 ## Related Claims
 - [The largest PBL-versus-conventional difference among four lateral thinking factors is on recognizing the dominant idea of the problem](pbl-dominant-idea-factor-largest-gain.md) — a narrower finding that bears on this claim
-- [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](pbl-higher-lateral-thinking-gains-biology.md) — possibly the same claim (merge candidate)
+- [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](pbl-higher-lateral-thinking-gains-biology.md) — possibly the same claim (merge candidate)
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related

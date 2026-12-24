@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "96.9% of participating experts reported the video-assessment-remediation workflow provides a more effective learning experience than instructional videos alone"
-description: "96.9% of participating experts reported the video-assessment-remediation workflow provides a more effective learning experience than instructional videos alone"
+title: "In a small rating study, 96.9% of 32 STEM instructors judged a video, assessment and remediation workflow more effective for learning than instructional videos alone"
+description: "In a small rating study, 96.9% of 32 STEM instructors judged a video, assessment and remediation workflow more effective for learning than instructional videos alone"
 id: 969-percent-experts-prefer-remediation-workflow
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.24083"
     title: "Xinchen Ma, Shuimu Wang, Gaole He, Yanbin Zhang, Chunyang Wang, Yunshi Lan, Weining Qian. (2026). From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning. https://arxiv.org/abs/2609.24083 [doi:10.48550/arxiv.2609.24083](https://doi.org/10.48550/arxiv.2609.24083)"
     author: Xinchen Ma, Shuimu Wang, Gaole He, Yanbin Zhang, Chunyang Wang, Yunshi Lan, Weining Qian
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# 96.9% of participating experts reported the video-assessment-remediation workflow provides a more effective learning experience than instructional videos alone
+# In a small rating study, 96.9% of 32 STEM instructors judged a video, assessment and remediation workflow more effective for learning than instructional videos alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 96.9% of participating experts reported that the workflow of instructional video, assessment, and targeted remediation provides a more effective learning experience than instructional videos alone. [→ Xinchen Ma 2026](#xinchen-ma-2026)
+`q1 i?` 96.9% of 32 participating STEM instructors reported that the workflow of instructional video, assessment, and targeted remediation provides a more effective learning experience than instructional videos alone. [→ Xinchen Ma 2026](#xinchen-ma-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Xinchen Ma, Shuimu Wang, Gaole He, Yanbin Zhang, Chunyang Wang, Yunshi Lan, Weining Qian. (2026). From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning. https://arxiv.org/abs/2609.24083 [doi:10.48550/arxiv.2609.24083](https://doi.org/10.48550/arxiv.2609.24083)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Reported in the human evaluation section with 32 STEM instructors; experts viewed a pedagogically structured video, a quiz with a simulated incorrect answer, and a remediation video, then rated the workflow. The 96.9% figure is a descriptive percentage, not an effect size.
+Reported in the human evaluation section with 32 STEM instructors; experts viewed a pedagogically structured video, a quiz with a simulated incorrect answer, and a remediation video, then rated the workflow. The 96.9% figure is a share of instructors' opinions; no students used the workflow and no learning was measured.
 
 > "Furthermore, 96.9% of participating experts reported that the workflow of “instructional video → assessment → targeted remediation” provides a more effective learning experience than instructional videos alone."
 

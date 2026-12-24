@@ -48,6 +48,6 @@ The same quasi-experimental design; an independent-samples t-test on reading-com
 - [The authors report low-proficient learners benefited most from the self-paced BBCALL treatments](cl-low-proficient-learners-benefit-most-bbcall.md) — related
 - [Flipped BBCALL participants significantly outperformed non-flipped participants in vocabulary learning (d = 0.80)](cl-flipped-bbcall-vocabulary-outperformance.md) — related
 - [Non-native English learners made significantly greater reading gains than native learners on 7 of 11 measures, while native learners gained more on vocabulary](non-native-learners-larger-reading-gains.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related

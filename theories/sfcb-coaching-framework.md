@@ -43,7 +43,7 @@ The dissertation proposes a solution-focused, cognitive-behavioural framework fo
 
 ### Claims
 
-- [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](../claims/cognitive-versus-behavioural-coaching-differential-effects.md) [+W]
+- [Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test](../claims/cognitive-versus-behavioural-coaching-differential-effects.md) [+W]
 
 ## Related Theories
 - 

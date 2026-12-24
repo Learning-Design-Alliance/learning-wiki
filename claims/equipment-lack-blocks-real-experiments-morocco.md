@@ -47,6 +47,5 @@ Survey results section (§3.2) reporting frequency of real experiments and state
 
 ## Related Claims
 - [Teachers judge electricity the course part easiest to run as real experiments (about 34%) and optics the part best suited to digital simulations](discipline-specific-suitability-electricity-optics.md) — related
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — related
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related

@@ -83,7 +83,7 @@ A nursing faculty key informant reported inadequate instructor numbers: "sometim
 
 
 ## Related Claims
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](sim-ipe-curriculum-scheduling-barriers.md) — related
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](sim-ipe-curriculum-scheduling-barriers.md) — related
 - [Programs cite lack of funding, limited simulation lab or equipment access, and lack of faculty expertise or availability as barriers to simulation implementation](simulation-barriers-funding-faculty-expertise.md) — possibly the same claim (merge candidate)
 - [Professional hierarchy and low student confidence are key barriers to interprofessional education](hierarchy-and-confidence-barriers-ipe.md) — related
 - [Organizational issues, limited simulation capacity, and restricted access are major barriers to simulation-based learning reported by Rwandan medical students](organizational-capacity-access-barriers-simulation.md) — related

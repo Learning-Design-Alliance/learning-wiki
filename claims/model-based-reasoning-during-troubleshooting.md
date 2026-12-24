@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.
-description: Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Model...
+title: "All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both"
+description: "All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both"
 id: model-based-reasoning-during-troubleshooting
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.12.010137"
     title: "Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski. (2016). Investigating the role of model-based reasoning while troubleshooting an electric circuit. [doi:10.1103/physrevphyseducres.12.010137](https://doi.org/10.1103/physrevphyseducres.12.010137)"
     author: Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.12.010137"
     title: "Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski. (2016). Investigating the role of model-based reasoning while troubleshooting an electric circuit. [doi:10.1103/physrevphyseducres.12.010137](https://doi.org/10.1103/physrevphyseducres.12.010137)"
     author: Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.
+# All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Each pair of students engaged in all cognitive troubleshooting tasks and demonstrated model-based reasoning during strategic and/or evaluative stages of the troubleshooting process. [→ Dimitri R. Dounas-Frazer 2016](#dimitri-r-dounas-frazer-2016)
-`q2 i?` Twelve excerpts (5 isolation-type events and 7 evaluation-type events), each lasting about 2–3 minutes, were identified and coded with the Physical System half of the Modeling Framework. [→ Dimitri R. Dounas-Frazer 2016 (2)](#dimitri-r-dounas-frazer-2016-2)
+`q1 i?` Each pair of students engaged in all cognitive troubleshooting tasks and demonstrated model-based reasoning during strategic and/or evaluative stages of the troubleshooting process. [→ Dimitri R. Dounas-Frazer 2016](#dimitri-r-dounas-frazer-2016)
+`q1 i?` Five pairs used model-based reasoning while isolating the second stage as the source of faults, and seven pairs did so while evaluating the circuit after replacing the faulty op-amp. [→ Dimitri R. Dounas-Frazer 2016 (2)](#dimitri-r-dounas-frazer-2016-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski. (2016). Investigating the role of model-based reasoning while troubleshooting an electric circuit. [doi:10.1103/physrevphyseducres.12.010137](https://doi.org/10.1103/physrevphyseducres.12.010137)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 This is the study’s headline observational result from the TAPPS interview analysis at CU and UM. The article states it shows students "demonstrated model-based reasoning during strategic and/or evaluative stages," supporting the conclusion that troubleshooting engages the core scientific practice of modeling. No effect sizes are reported.
 
@@ -54,7 +54,7 @@ This is the study’s headline observational result from the TAPPS interview ana
 
 Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer and H. J. Lewandowski. (2016). Investigating the role of model-based reasoning while troubleshooting an electric circuit. [doi:10.1103/physrevphyseducres.12.010137](https://doi.org/10.1103/physrevphyseducres.12.010137)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Line-by-line analysis of transcribed dialogue for two event types: isolation of the second stage as the fault source, and evaluation after replacing the faulty op-amp. The Modeling Framework codes (Physical System) covered about 30 minutes in total, versus about five hours of cognitive-task coding. Counts are as printed.
 

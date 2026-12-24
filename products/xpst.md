@@ -26,7 +26,7 @@ xPST is an authoring system and tutor engine developed by Stephen B. Gilbert and
 
 - [Students tutored by an xPST-created web statistics tutor (xSTAT) scored higher on exam transfer problems than untutored students](../claims/xstat-tutor-transfer-gains.md) [+M]
 - [In the Paint.NET embedded-tutor comparison, task performance differed among book, movie, and ITS groups, with the book group scoring significantly higher than the movie group and the ITS group in between](../claims/paintdotnet-its-task-performance-mixed.md) [~M]
-- [Ten non-programmer graduate students quickly learned early Web xPST and produced mostly high-quality tutors, with authoring time dropping across successive tasks](../claims/web-xpst-nonprogrammers-author-successfully.md) [+W]
+- [Ten non-programmer graduate students using an early Web xPST produced 26 tutors, most rated above the minimum needed, with average authoring time falling from 5.1 to 1.7 hours across three tasks](../claims/web-xpst-nonprogrammers-author-successfully.md) [+W]
 - [Five non-programmers authoring with final Web xPST produced 74 effective statistics tutors in a month, with coding a small share of total authoring time](../claims/web-xpst-authoring-productivity-study.md) [+W]
 - [In a head-to-head comparison, xPST and CTAT both let non-programmers create high-caliber tutors, with no significant time differences by the third problem](../claims/xpst-ctat-comparable-authoring-outcomes.md) [+M]
 - [Paint.NET ITS users rated the system's usability significantly lower than book and movie condition students](../claims/paintdotnet-its-lower-usability.md) [-W]

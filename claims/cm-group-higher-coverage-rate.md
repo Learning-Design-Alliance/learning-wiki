@@ -45,7 +45,7 @@ Coverage tracking in the 44-school RCT via three classroom visits to examine lea
 
 
 ## Related Claims
-- [Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant](coverage-gain-divergence-by-material.md) — related
+- [Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant](coverage-gain-divergence-by-material.md) — related
 - [Grade 6 learners show no significant difference in mathematics gains whether using a customised workbook or a conventional textbook](workbook-vs-textbook-no-significant-gain-difference.md) — related
 - [Both workbook and textbook groups made statistically significant pre-to-post gains larger than most South African interventions typically achieve](learner-materials-significant-gains-both-groups.md) — related
 - [Under the study's costing assumptions, the PM workbook materials are more expensive per learner per year than the CM textbook and teacher guide](pm-workbook-higher-annual-unit-cost.md) — related

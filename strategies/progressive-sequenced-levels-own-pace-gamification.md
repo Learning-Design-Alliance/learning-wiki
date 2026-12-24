@@ -42,7 +42,7 @@ The review identifies a design condition for producing motivating gamified exper
 ## Claims
 
 - [The only clearly negative result found no significant differences on oral skills between gamified treatment and control groups](../claims/gamification-french-oral-skills-no-significant-difference.md) [-W]
-- [Gamification studies in SLA show positive results on learning achievement and motivation but without confirmed correlation between the two](../claims/gamification-sla-learning-motivation-no-confirmed-correlation.md) [+W]
+- [Studies of gamification in university second-language courses mostly report better motivation and engagement, but few confirm a link to learning outcomes](../claims/gamification-sla-learning-motivation-no-confirmed-correlation.md) [+W]
 - [Gamification research in SLA higher education predominantly reports positive results for motivation and engagement](../claims/gamification-sla-motivation-predominantly-positive.md) [+W]
 
 ## Related Strategies

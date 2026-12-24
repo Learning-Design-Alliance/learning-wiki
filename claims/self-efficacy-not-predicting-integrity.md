@@ -67,7 +67,7 @@ Structural regression of the competence growth latent variable (Table 2: estimat
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Higher initial Emotional Support predicted higher initial competence and greater growth in both adherence and competence](emotional-support-predicts-integrity-growth.md) — related
+- [Teachers with higher initial Emotional Support started with higher competence in delivering BEST in CLASS and showed greater growth in both adherence and competence](emotional-support-predicts-integrity-growth.md) — related
 - [Academic self-efficacy was not significantly associated with final test performance](self-efficacy-no-direct-path-final-test.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Teachers with higher education delivered BEST in CLASS with higher initial adherence and competence](teacher-education-higher-initial-integrity.md) — related

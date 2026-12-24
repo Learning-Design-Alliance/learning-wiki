@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
-description: High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
+title: "In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite"
+description: "In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite"
 id: high-fidelity-simulation-associated-with-superior-acquisition-retention
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
+# In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Advanced methodologies such as simulators, three-dimensional models, or cadaver-based practice were associated with superior Acquisition retention compared to traditional hands-on approaches. [→ Wang L‐W 2025](#wang-lw-2025)
-`q2 i?` Several studies found the opposite: e.g., simulator-based TEE training decayed more (−17.3%) than video-based instruction (−8.2%), and supplementary simulator training showed greater decline (−8.1%) than standard training (−3.6%). [→ Wang L‐W 2025 (2)](#wang-lw-2025-2)
+`q2 i?` Advanced methodologies such as simulators, three-dimensional models, or cadaver-based practice were associated with better retention of image acquisition skill than traditional hands-on approaches. [→ Wang L‐W 2025](#wang-lw-2025)
+`q2 i?` Several studies found the opposite: skill in interpreting transesophageal echocardiography (TEE) images decayed more after simulator-based training (−17.3%) than after video-based instruction (−8.2%), and supplementary simulator training showed greater decline (−8.1%) than standard training (−3.6%). [→ Wang L‐W 2025 (2)](#wang-lw-2025-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Wang L‐W, Liu C‐H, Li W‐Y, Chiang W‐C, Chiu Y‐L, Ma M H‐M, Chen H‐
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review reports contradictory individual findings: Zhao et al (2021), Ochoa et al (2019) (−35.6% vs −24.3%), Thomas et al (2013) (−19.1%), and Edrich et al (2014) (−8.1% vs −3.6%) all found simulation or 3D-model approaches did not improve retention.
+The review reports contradictory individual findings: Zhao et al (2021), Ochoa et al (2019) (−35.6% vs −24.3%), Thomas et al (2013) (−19.1%), and Edrich et al (2014) (−8.1% vs −3.6%) are cited as cases where simulation or 3D models did not improve retention. Zhao and Ochoa measured interpretation of images, not acquisition, and Thomas followed a single group with no comparison.
 
 > "Zhao et al (2021) found that simulator‐based training for TEE interpretations led to greater skill decay (−17.3%) compared to video‐based instruction (−8.2%) at the 1‐month follow‐up"
 

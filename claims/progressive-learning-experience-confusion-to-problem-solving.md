@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Students felt confused and uncertain during the initial stage when the instructor introduced the in-class flipped classroom model. [→ Zhang Dongmei 2025](#zhang-dongmei-2025)
-`q2 i?` Through iterative cycles of self-directed learning with triadic peer-mentor-learner interactions, participants developed nascent clinical reasoning abilities for authentic patient care challenges in simulated environments. [→ Zhang Dongmei 2025 (2)](#zhang-dongmei-2025-2)
+`q2 i?` Students said they came to work through problems one by one by studying on their own, discussing with peers and asking instructors for help; the authors read this as emerging clinical reasoning, which was not tested. [→ Zhang Dongmei 2025 (2)](#zhang-dongmei-2025-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Zhang Dongmei, Huang Anle, Lei Yunxiao, Liu Haiyang, Yang Liu, Wang Congzhi, Yua
 
 `q2 · i?` · `qualitative · r3`
 
-Focus group theme Solving problems: participants “developed nascent clinical reasoning abilities” through self-directed learning cycles with instructor guidance, reporting a decrease in their initial sense of being overwhelmed.
+Focus group theme Solving problems: students described resolving problems through self-directed study, group discussion and instructor guidance, and one reported a decrease in the initial sense of being overwhelmed. The authors describe this as “nascent clinical reasoning abilities”; no test of reasoning was given.
 
 > "Through iterative cycles of self-directed learning coupled with triadic interactions (peer-mentor-learner), participants developed nascent clinical reasoning abilities to address authentic patient care challenges within simulated learning environments."
 

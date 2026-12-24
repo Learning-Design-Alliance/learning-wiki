@@ -51,7 +51,7 @@ Paired-samples t-test on the control group's pre- and post-test speaking scores 
 - [Pictorial aids improve intermediate EFL learners' speaking proficiency compared with traditional instruction](pictorial-aids-improve-efl-speaking-proficiency.md) — related
 - [Traditional Iranian speaking instruction produced no significant short-term or long-term speaking gains](traditional-speaking-instruction-no-gains.md) — related
 - [Iranian intermediate EFL learners taught with tutored problem-based tasks scored higher on a speaking test than learners taught with objective-based tasks](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
-- [Second Life speaking activities increase EFL learners' speaking achievement](sl-speaking-activities-increase-achievement.md) — related
+- [EFL learners' speaking scores rose over four weekly Second Life lessons, but they also rose in classroom lessons, and the article reports no significant difference between the groups](sl-speaking-activities-increase-achievement.md) — related
 - [The traditional instruction group showed only slight, statistically non-significant gains across all questionnaire domains](traditional-group-non-significant-gains.md) — related
-- [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](story-writing-least-effective-vocabulary-activity.md) — related
+- [Elementary EFL classes given story writing as vocabulary practice had the lowest scores of four activities, but gains from pre- to post-test did not differ significantly between activities](story-writing-least-effective-vocabulary-activity.md) — related
 - [English speaking performance showed a slight, non-significant decrease with no statistically significant difference between the Facebook and Brightspace groups](facebook-brightspace-no-difference-speaking-performance.md) — related

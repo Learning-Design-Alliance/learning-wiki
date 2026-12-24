@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
-description: AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
+title: "Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains"
+description: "Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains"
 id: ai-simulated-patient-minicex-domains-gynecology
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
+# Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` AI-group students scored higher on medical interviewing skills (7.70 vs 7.25, d = 0.69) and organization/efficiency (7.60 vs 7.10, d = 0.88). [→ Gao Lingling 2026](#gao-lingling-2026)
+`q3 i2` AI-group students scored higher than students who practised with an instructor acting as the patient on medical interviewing skills (7.70 vs 7.25, d = 0.69) and organization/efficiency (7.60 vs 7.10, d = 0.88). [→ Gao Lingling 2026](#gao-lingling-2026)
 `q3 i?` No statistically significant differences were observed in professionalism, clinical judgment, counseling skills, or overall clinical competence; this does not show the AI practice had no effect on them, and the study notes it may have been underpowered to detect differences. [→ Gao Lingling 2026 (2)](#gao-lingling-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Gao Lingling, Zhang Li, Zhang Yanxin, Wu Min, Xu Jianbo, Lu Dan. (2026). Utilizi
 
 `q3 · i2` · `causal · r2`
 
-Gynecology-specific Mini-CEX on a 9-point scale, graded by two independent faculty examiners in the RCT. The trial reports higher interviewing skills with d = 0.69 and organization/efficiency 7.60 vs 7.10 (p = 0.0092, d = 0.88).
+Gynecology-specific Mini-CEX on a 9-point scale, graded by two independent faculty examiners, who knew the group assignments, in an RCT of 40 students whose control group practised with an instructor acting as a standardized patient. The trial reports higher interviewing skills with d = 0.69 and organization/efficiency 7.60 vs 7.10 (p = 0.0092, d = 0.88).
 
 > "Students in the AI group achieved significantly higher scores in medical interviewing skills compared with the control group (7.70 ± 0.66 vs. 7.25 ± 0.64, p = 0.0342, Cohen’s d = 0.69)."
 

@@ -15,7 +15,7 @@ sources:
     title: "Wei Mingchao, Tang Jian, Wang Jun, Song Zhengkai, Ji Piyou, Wang Yumin. (2026). Effectiveness of a modified BOPPPS teaching model in theoretical education for thoracic surgery: an empirical study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08909-1"
     author: Wei Mingchao, Tang Jian, Wang Jun, Song Zhengkai, Ji Piyou, Wang Yumin
     q: 2
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
   - id: wei-mingchao-2026-2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There was no significant between-group difference in post-course basic theoretical knowledge scores (P = 0.263, Cohen's d = 0.32), consistent with the hypothesis of comparable knowledge mastery. [→ Wei Mingchao 2026](#wei-mingchao-2026)
-`q2 i2` The experimental group showed a statistically significant greater pre-to-post improvement in basic theoretical knowledge (Δ = 2.3 vs. 1.3, P = 0.049), which the authors interpret as better knowledge retention. [→ Wei Mingchao 2026 (2)](#wei-mingchao-2026-2)
+`q2 i1` There was no significant between-group difference in post-course basic theoretical knowledge scores (P = 0.263, Cohen's d = 0.32), consistent with the hypothesis of comparable knowledge mastery. [→ Wei Mingchao 2026](#wei-mingchao-2026)
+`q2 i2` The experimental group showed a statistically significant greater pre-to-post improvement in basic theoretical knowledge (Δ = 2.3 vs. 1.3, P = 0.049), on a test taken immediately after the course. [→ Wei Mingchao 2026 (2)](#wei-mingchao-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Wei Mingchao, Tang Jian, Wang Jun, Song Zhengkai, Ji Piyou, Wang Yumin. (2026). Effectiveness of a modified BOPPPS teaching model in theoretical education for thoracic surgery: an empirical study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08909-1
 
-`q2 · i?` · `causal · r2`
+`q2 · i1` · `causal · r2`
 
 Between-group comparison of post-course basic theoretical knowledge (39.8 ± 3.9 vs. 38.5 ± 4.0) in the quasi-experiment; "no significant difference in basic theoretical knowledge scores compared with the control group (P = 0.263)"; equivalence was not tested.
 
@@ -56,12 +56,12 @@ Wei Mingchao, Tang Jian, Wang Jun, Song Zhengkai, Ji Piyou, Wang Yumin. (2026). 
 
 `q2 · i2` · `causal · r1`
 
-Pre-/post-course paired comparison (Table 7) showed within-group gains of 2.3 ± 1.5 vs. 1.3 ± 1.2; "the experimental group showed a statistically significant improvement in score gain (Δ = 2.3 vs. 1.3, P = 0.049)"; Table 7 reports Cohen's d = 0.71 for the between-group Δ contrast.
+Pre-/post-course paired comparison (Table 7) showed within-group gains of 2.3 ± 1.5 vs. 1.3 ± 1.2; "the experimental group showed a statistically significant improvement in score gain (Δ = 2.3 vs. 1.3, P = 0.049)"; the results text gives Cohen's d = 0.71 for this contrast, while the abstract gives d = 0.32. The post-test was taken immediately after the course, so later retention was not measured.
 
 > "the experimental group showed a statistically significant improvement in score gain (Δ = 2.3 vs. 1.3, P = 0.049), indicating better knowledge retention driven by clinical practice linkage"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other. Post-course knowledge 39.8 ± 3.9 vs 38.5 ± 4.0 with n = 48 each gives t of about 1.6, not the printed 1.126; gains of 2.3 ± 1.5 vs 1.3 ± 1.2 give t of about 3.6, not 1.987 (P = 0.049); imaging 22.8 ± 2.7 vs 20.5 ± 3.0 gives t of about 3.9, not 2.351. The abstract also prints d = 0.32 for the gain where the results print 0.71.
 
 ## Related Claims
 - [In thoracic surgery teaching, the modified BOPPPS model produced significantly higher clinical imaging analysis ability scores than traditional BOPPPS (P = 0.021, Cohen's d = 0.79)](modified-boppps-higher-imaging-analysis-ability.md) — related

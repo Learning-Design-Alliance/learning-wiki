@@ -28,7 +28,7 @@ RULER is a social-emotional learning programme developed and run by the Yale Cen
 ### Claims
 - [RULER teacher training is associated with lower clinical maladjustment, emotional symptoms index and clinical scale scores in primary students](../claims/ruler-teacher-training-lower-clinical-maladjustment-primary.md) [+M]
 - [RULER effects on clinical and emotional symptoms appear only in students aged 10-12, not in ages 6-9](../claims/ruler-effects-late-childhood-only.md) [~M]
-- [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M]
+- [Students taught with a social and emotional learning (RULER) approach rated their social-emotional competence higher at post-test than students taught traditionally](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M]
 - [Preschool-level access to RULER is associated with significantly greater growth in children's early literacy skills, an end-of-year difference of 0.25 standard deviations](../claims/ruler-access-greater-preschool-early-literacy-growth.md) [+M]
 - [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](../claims/ruler-growth-vocabulary-phonological-awareness.md) [+M]
 

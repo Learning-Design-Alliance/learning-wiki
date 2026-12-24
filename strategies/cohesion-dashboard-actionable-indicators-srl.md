@@ -40,7 +40,7 @@ The authors propose integrating the cohesion assessment model into student-facin
 
 ## Claims
 
-- [Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
+- [Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
 
 ## Related Strategies
 

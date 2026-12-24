@@ -45,4 +45,4 @@ Qualitative analysis of anonymised asynchronous forum posts from the September 2
 
 
 ## Related Claims
-- [Step 1 (Work on an activity) of the VAS facilitated participants' reflection on both their knowledge and their teaching experiences](vas-step1-facilitated-reflection-knowledge-teaching.md) — a narrower finding that bears on this claim
+- [In an online course for mathematics mentors, participants asked to work on a mathematical problem first reflected on both their own knowledge and their teaching experience](vas-step1-facilitated-reflection-knowledge-teaching.md) — a narrower finding that bears on this claim

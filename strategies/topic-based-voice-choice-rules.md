@@ -40,7 +40,7 @@ The instructional treatment taught two rules for voice selection. The first link
 
 ## Claims
 
-- [CG-based grammar instruction produces significant short- and long-term learning gains in use of the English active and passive voice](../claims/cg-based-voice-instruction-significant-gains.md) [+W]
+- [Students taught the English active and passive voice with cognitive grammar explanations scored higher after the lessons and a week later, as did students taught standard rules](../claims/cg-based-voice-instruction-significant-gains.md) [+W]
 - [Focused audio-appended reading tasks produced significantly higher written accuracy than unfocused tasks for the rule-bound structure (passive voice) on the posttest](../claims/focused-outperformed-unfocused-rule-bound-accuracy.md) [+W]
 
 ## Related Strategies

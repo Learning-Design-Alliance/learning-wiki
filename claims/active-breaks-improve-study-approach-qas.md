@@ -66,5 +66,5 @@ Problems in the article itself, found on checking this page against it: Table 1 
 ## Related Claims
 - [No significant intervention effect of classroom-based activity breaks was found for didactic material development and attitude towards school](active-breaks-null-didactic-material-attitude.md) — possibly the same claim (merge candidate)
 - [In-classroom physical activity breaks show no significant effect on children's test anxiety](icpab-no-effect-test-anxiety.md) — related
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](active-breaks-increase-scholastic-self-efficacy.md) — related

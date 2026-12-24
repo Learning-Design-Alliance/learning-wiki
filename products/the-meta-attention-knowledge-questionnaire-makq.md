@@ -23,7 +23,6 @@ A self-report and open-ended questionnaire developed by Mulvihill et al. to meas
 
 ### Claims
 
-- [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](../claims/makq-reliability-alphas.md) [+W]
 - [MAKQ dimensions correlate moderately with each other, with strategy knowledge only weakly related to the self-perception scales](../claims/makq-intercorrelations-self-strategy.md) [+W]
 - [The MAKQ self-knowledge items show a stable two-factor structure: meta-attention control (15 items) and meta-attention monitoring (5 items)](../claims/makq-two-factor-self-knowledge-structure.md) [+W]
 - [MAKQ strategy knowledge, but not the self-perception scales, converges with behavioural inhibitory control on the Go-No-Go task](../claims/makq-strategy-knowledge-inhibitory-control.md) [+W]

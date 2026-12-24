@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural"
-description: "Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural"
+title: "After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task"
+description: "After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task"
 id: ideation-training-domain-specific-transfer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural
+# After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Verbal ideation training produced significant increases in both verbal and figural creativity, while figural training improved only figural tasks. [→ Gu 2026](#gu-2026)
+`q2 i?` In one quasi-experimental pre-post study, verbal ideation training was followed by significant increases in both verbal and figural creativity, while figural training was followed by gains only on a figural task. [→ Gu 2026](#gu-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gu, X., Ritter, S. M., Frossard, F., van den Boom, L., Delfmann, L. R. & Barajas
 
 `q2 · i?` · `review · r2`
 
-Narrative review of Fink et al. (2020), a comparison of verbal and figural ideation training in primary school students. The review reports the asymmetric transfer pattern: 'verbal training led to significant increases in both verbal and figural creativity', while figural training improved only the figural task. No effect sizes are printed.
+A systematic review describes Fink et al. (2020), a quasi-experimental pre-post comparison of verbal and figural ideation training with 77 primary school students. The review reports the asymmetric transfer pattern: 'verbal training led to significant increases in both verbal and figural creativity', while after figural training only a figural task improved. No effect sizes are printed.
 
 > "Their study revealed that verbal training led to significant increases in both verbal and figural creativity, but figural training only led to improvements in a figural task."
 

@@ -48,4 +48,4 @@ Prospective CCUS examination survey in the medical intensive care unit (July 201
 - [Cardiac CCUS is the most frequently performed single-type examination by critical care fellows, with cardiovascular failure or shock the most common indication](cardiac-ccus-most-frequent-examination-type.md) — related
 - [CCUS examinations by trained fellows reveal unexpected findings in about a third of documented cases and raise fellows' subjective confidence in patient care](ccus-unexpected-findings-and-confidence.md) — related
 - [Critical care medicine fellows improve CCUS proficiency significantly after a 6-month training intervention regardless of training arm](ccus-proficiency-improves-after-6-month-training.md) — related
-- [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
+- [In post-session surveys, 85% of responses from physicians in ECHO case-based sessions on opioid use disorder reported new learning, and 77% of responses about a presented case reported a changed care plan](echo-case-learning-care-plan-changes.md) — related

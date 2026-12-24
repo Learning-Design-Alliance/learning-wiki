@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence"
-description: "Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence"
+title: "Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case"
+description: "Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case"
 id: case-race-associated-with-physician-ratings
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence
+# Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Case/Caucasian race was negatively correlated with appropriateness of actions (β = −0.38, p < 0.001) and professionalism (β = −0.47, p < 0.001), and positively correlated with competence (β = 0.29, p = 0.014). [→ Ladha M 2017](#ladha-m-2017)
+`q2 i?` Case/Caucasian race, a single variable because each physician appeared in a different clinical case, was negatively correlated with appropriateness of actions (β = −0.38, p < 0.001) and professionalism (β = −0.47, p < 0.001), and positively correlated with competence (β = 0.29, p = 0.014). [→ Ladha M 2017](#ladha-m-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ladha M, Bharwani A, McLaughlin K, Stelfox HT, Bass A. (2017). The effect of whi
 
 `q2 · i?` · `causal · r2`
 
-Regression analysis of the 124-student questionnaire ratings; case and race could not be evaluated independently because each case had a different ethnicity. The appropriateness model had "R 2 of 0.5281".
+Regression analysis of the 124-student questionnaire ratings; case and race could not be evaluated independently because each case had a different ethnicity, so these differences may come from the case described rather than from race. Only the white coat was randomised, and it made no significant difference to the ratings. The appropriateness model had "R 2 of 0.5281".
 
 > "case/Caucasian race ( β = −0.38, 95% CI -0.59– -0.16; p < 0.001) was negatively correlated (R 2 of 0.5281)."
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.12973/iji.2018.11227a"
     title: "Suardana, I N., Redhana, I W., Sudiatmika, A. A. I. A. R., & Selamat, I N. (2018). Students’ Critical Thinking Skills in Chemistry Learning Using Local Culture-Based 7E Learning Cycle Model. International Journal of Instruction, 11(2), 399-412. https://doi.org/10.12973/iji.2018.11227a"
     author: "Suardana, I N., Redhana, I W., Sudiatmika, A. A. I. A. R., & Selamat, I N."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across both sampled schools, the experimental group's mean critical thinking score (64.5) exceeded the control group's (55.3), and the Mann-Whitney U-test showed a significant difference (sig 0.000). [→ Suardana 2018](#suardana-2018)
+`q2 i?` Across both sampled schools, the experimental group's mean critical thinking score (64.5) exceeded the control group's (55.3), and the Mann-Whitney U-test showed a significant difference (sig 0.000). [→ Suardana 2018](#suardana-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Suardana, I N., Redhana, I W., Sudiatmika, A. A. I. A. R., & Selamat, I N. (2018). Students’ Critical Thinking Skills in Chemistry Learning Using Local Culture-Based 7E Learning Cycle Model. International Journal of Instruction, 11(2), 399-412. https://doi.org/10.12973/iji.2018.11227a
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Post-test only control group experiment with 111 eleventh-grade students (57 experimental, 54 control) sampled by cluster random sampling; analysis used the Mann-Whitney U-Test because total-score data were not normal and not homogeneous. Group means were "64.5 and 55.3, respectively", with no effect size printed.
+Post-test only control group experiment with 111 eleventh-grade students (57 experimental, 54 control) sampled by cluster random sampling in two schools, with no pretest and no account of how groups were assigned to conditions; analysis used the Mann-Whitney U-Test because total-score data were not normal and not homogeneous. Group means were "64.5 and 55.3, respectively", with no effect size printed.
 
 > "Based on Table 3, the value of sig is 0.000 < 0.05, meaning that the  critical thinking skills between students who learned through the local -culture based 7E learning cycle model and those who learned through the discovery learning model  are significantly different"
 

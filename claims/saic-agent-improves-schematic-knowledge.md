@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SAIC dialogue agent improved children's schematic knowledge more than a multimedia system without it (statistically significant U-test difference)"
-description: "SAIC dialogue agent improved children's schematic knowledge more than a multimedia system without it (statistically significant U-test difference)"
+title: "Children who read with a multimedia system containing the SAIC dialogue agent gained more schematic knowledge than children using the same system without it"
+description: "Children who read with a multimedia system containing the SAIC dialogue agent gained more schematic knowledge than children using the same system without it"
 id: saic-agent-improves-schematic-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# SAIC dialogue agent improved children's schematic knowledge more than a multimedia system without it (statistically significant U-test difference)
+# Children who read with a multimedia system containing the SAIC dialogue agent gained more schematic knowledge than children using the same system without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -37,7 +37,7 @@ Vania Dimitrova & Paul Brna. (2016). From Interactive Open Learner Modelling to 
 
 `q2 · i?` · `causal · r?`
 
-Controlled user study in an after-school reading club comparing two versions of a multimedia learning system, with and without the SAIC agent, using schema activation pre- and post-tests with children reading astronomy text. The article reports the "difference between control and experimental group was statistically significant, U-test"; no effect size is printed.
+Controlled user study in an after-school reading club comparing two versions of a multimedia learning system, with and without the SAIC agent, using schema activation pre- and post-tests with children reading astronomy text. The article reports the "difference between control and experimental group was statistically significant, U-test"; no effect size, sample size or method of assignment is given.
 
 > "The results showed that SAIC facilitated more improvements of students’ schematic knowledge in terms of developing more complete and more specific schemas of domain concepts (difference between control and experimental group was statistically significant, U-test)."
 

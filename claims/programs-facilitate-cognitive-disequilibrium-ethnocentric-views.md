@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2007
 sources:
   - id: farmer-higham-2007
-    resource: "https://www.ucea.org"
-    title: "Farmer & Higham. (2007). Culturally Responsive Leadership: Graduate Program Egalitarianism. https://www.ucea.org"
+    resource: "https://eric.ed.gov/?id=ED499063"
+    title: "Farmer & Higham. (2007). Culturally Responsive Leadership: Graduate Program Egalitarianism. https://eric.ed.gov/?id=ED499063"
     author: "Farmer & Higham"
     q: 1
     i: "?"

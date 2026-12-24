@@ -37,7 +37,6 @@ The article applies the Medical Research Council framework for complex intervent
 - Teamwork, leadership, communication, and decision-making in clinical care
 
 ### Claims
-- [Sbtt Trial Four Planned Outcomes](../claims/sbtt-trial-four-planned-outcomes.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

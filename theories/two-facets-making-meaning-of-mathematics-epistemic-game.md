@@ -39,8 +39,8 @@ The authors describe two versions, or facets, of the large-scale epistemic game 
 ### Claims
 
 - [Students Start Semester More Familiar With Integration Constants Method Than Limits Method](../claims/students-start-semester-more-familiar-with-integration-constants-method-than-limits-method.md) [+M]
-- [Students using the limits method initially choose unphysical integration limits, failing to consider the functional relationship between limits on either side of the equal sign](../claims/students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) [+W]
-- [Students initially leave variables out of their integration limits, using only numerical values, suggesting that variable ('running') limits of integration are unfamiliar](../claims/students-initially-omit-variables-from-integration-limits.md) [+W]
+- [Two groups of mechanics students using the limits method first chose unphysical integration limits, failing to consider how the limits on either side of the equal sign relate](../claims/students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) [+W]
+- [Two groups of mechanics students first left the variable out of their velocity integration limits, using only numerical values, which suggests that variable ('running') limits are unfamiliar](../claims/students-initially-omit-variables-from-integration-limits.md) [+W]
 
 ## Related Theories
 - [Procedural Resources Resource Graphs Integration](procedural-resources-resource-graphs-integration.md)

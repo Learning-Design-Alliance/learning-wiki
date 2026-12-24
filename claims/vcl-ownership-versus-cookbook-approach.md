@@ -46,7 +46,7 @@ Classroom observations from the follow-on study. The article contrasts Teacher D
 
 ## Related Claims
 - [Teachers used the VCL in ways that re-enforced their current practice, whether student-centred or teacher-centred](vcl-use-reinforced-current-practice.md) — a broader claim this one bears on
-- [Teachers valued the VCL for removing the physicality of practical work and raising the cognitive level of problem-solving](vcl-removes-physicality-raises-cognition.md) — related
+- [A chemistry teacher said a virtual laboratory let students spend more time thinking and problem-solving by removing the physical steps of practical work](vcl-removes-physicality-raises-cognition.md) — related
 - [Some teachers declined to use the VCL citing organisational difficulties and curriculum fit](teachers-declined-vcl-organisational-curriculum.md) — related
 - [Meta events of familiarising with the environment, getting organised and sorting out problems provide participants with constant opportunities for learning in virtual worlds](tila-meta-events-opportunities-for-learning.md) — related
 - [The guided problem-solving laboratory approach yielded better learning and overall results than the traditional cookbook method, according to the author's own evaluation](guided-problem-solving-better-results-than-traditional.md) — related

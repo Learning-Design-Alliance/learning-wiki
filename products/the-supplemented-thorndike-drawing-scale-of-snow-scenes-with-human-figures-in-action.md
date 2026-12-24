@@ -24,7 +24,7 @@ A norm-referenced rating scale developed by Childs for judging elementary and se
 ### Claims
 
 - [Gaps in the scale's sample range produce distribution anomalies, with fewer ratings in the 4 to 4.99 band than in the 3 to 3.99 band](../claims/scale-sample-gaps-distort-score-distribution.md) [~W]
-- [Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade](../claims/drawing-group-norms-not-per-grade-norms.md) [+W]
+- [Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade](../claims/drawing-group-norms-not-per-grade-norms.md) [+W]
 
 ## Related Products and Programmes
 -

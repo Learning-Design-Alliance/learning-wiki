@@ -128,7 +128,7 @@ Claims this page cited before, or found while rewriting it, that bear on it less
 - [Dual language learners especially benefit from high-quality early care and dual language immersion programs](../claims/dual-language-learners-benefit-from-immersion-programs.md) [+W]: an advocacy report citing research without detail.
 - [Fluent bilingualism is linked to metalinguistic awareness of how the two languages relate](../claims/bilingual-fluency-enhances-metalinguistic-awareness.md) [+M]: case studies and a synthesis; used above for the cross-language comparison step. Its benefit is for fluent, balanced bilinguals.
 - [Mead argued that treating the mother tongue as inferior impedes movement between home and school language structures](../claims/mead-mother-tongue-status-affects-bilingual-learning.md) [+W]: an anthropological argument, no data; used above for the family-attitudes row.
-- [ASL proficiency correlates positively with English reading comprehension among deaf adults](../claims/asl-proficiency-correlates-reading-comprehension-deaf.md) [+W] — attached 2026-10-16 from Freel et al. (2011), which proposed "Use well-developed ASL as a bridge when teaching English literacy to deaf learners"; tests this page's relationship.
+- [ASL proficiency correlates positively with English reading comprehension among deaf university students and graduates](../claims/asl-proficiency-correlates-reading-comprehension-deaf.md) [+W] — attached 2026-10-16 from Freel et al. (2011), which proposed "Use well-developed ASL as a bridge when teaching English literacy to deaf learners"; tests this page's relationship.
 - [Hlls Rate Listening Easiest Nhlls Challenging](../claims/hlls-rate-listening-easiest-nhlls-challenging.md) [+M]
 - [Hll Nhll Listening Scores Not Significant](../claims/hll-nhll-listening-scores-not-significant.md) [+M]
 - [Four themes of difficulty in textbook listening activities emerge for both groups: speech rate, speaker's accent, word meaning, and time pressure](../claims/four-difficulty-themes-textbook-listening.md) [+W]
@@ -156,7 +156,7 @@ Heritage-language proficiency, school-language conversational fluency, school-la
 
 ## Claims
 
-- [ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services](../claims/bilingual-services-higher-el-outcomes-than-refusal.md) [+W]
+- [By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services](../claims/bilingual-services-higher-el-outcomes-than-refusal.md) [+W]
 - [Spanish reading instructional programs in grades K–6 produce a positive, statistically significant average effect on reading outcomes (g = 0.49)](../claims/spanish-reading-programs-overall-effect-049.md) [+W]
 - [After controlling for nonlanguage factors, L1 predicts L2 and L2 predicts L3, but L1 does not predict L3](../claims/regression-language-associations-nonlanguage-controls.md) [-W]
 - [No specific age bracket is established for teaching home language; the article recommends starting as early as birth and using home language in primary school](../claims/no-age-bracket-home-language-teaching.md) [+W]

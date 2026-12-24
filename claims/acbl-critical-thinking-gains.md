@@ -47,4 +47,4 @@ Five-year follow-up questionnaire with a 14-item critical thinking construct (Ta
 - [iGEM participants rated active learning items significantly higher than controls](acbl-active-learning-gains.md) — related
 - [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related

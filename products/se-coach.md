@@ -25,7 +25,7 @@ SE-Coach is an intelligent learning environment developed to scaffold college st
 
 ### Claims
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](../claims/se-coach-adaptive-scaffolding-early-stage-learning-gains.md) [+M]
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+M]
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+M]
 
 ## Related Products and Programmes
 -

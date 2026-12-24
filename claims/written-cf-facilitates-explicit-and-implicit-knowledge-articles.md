@@ -45,7 +45,7 @@ Pretest-treatment-posttest-delayed posttest study with 92 low-intermediate Chine
 
 
 ## Related Claims
-- [DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.](dmc-superior-doc-short-term-implicit-knowledge.md) — related
+- [Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later](dmc-superior-doc-short-term-implicit-knowledge.md) — related
 - [DOC and DMC have the same effects on the development of explicit knowledge of English articles.](doc-and-dmc-same-effects-explicit-knowledge.md) — a narrower finding that bears on this claim
 - [Language analytic ability mediated the effectiveness of DOC rather than that of DMC.](language-analytic-ability-mediated-doc-not-dmc.md) — related
 - [On the immediate posttest of explicit L2 knowledge, direct CF and metalinguistic CF with rule explanations outperformed the control group while metalinguistic code CF did not.](cf-type-explicit-short-term-differences.md) — a narrower finding that bears on this claim

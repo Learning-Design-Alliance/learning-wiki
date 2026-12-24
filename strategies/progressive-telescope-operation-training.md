@@ -43,8 +43,8 @@ Begin with explicit instruction on telescope collimation and focusing on the fir
 
 ## Claims
 
-- [Students gained independent telescope operation skills through repeated practice over two weeks](../claims/students-independent-evscope-operation.md) [+W]
-- [Students successfully planned and conducted a public outreach observing session independently](../claims/students-public-outreach-session.md) [+W]
+- [Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help](../claims/students-independent-evscope-operation.md) [+W]
+- [After a two-week astronomy summer camp, three students prepared and ran a public telescope observing session by themselves](../claims/students-public-outreach-session.md) [+W]
 
 ## Related Strategies
 

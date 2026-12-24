@@ -38,8 +38,8 @@ The study used a delivery approach in which video files were uploaded to a websi
 
 ## Claims
 
-- [Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students](../claims/video-podcast-higher-gain-scores-bed-psychology.md) [+W]
-- [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](../claims/video-podcast-knowledge-understanding-not-application.md) [+W]
+- [B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students](../claims/video-podcast-higher-gain-scores-bed-psychology.md) [+W]
+- [B.Ed students taught with video podcasts gained more than conventionally taught students on knowledge and understanding objectives, while the difference in application gains was not significant](../claims/video-podcast-knowledge-understanding-not-application.md) [+W]
 - [Websites improve practical skills performance in physiotherapy education](../claims/websites-improve-practical-skills-physiotherapy.md) [+W]
 
 ## Related Patterns

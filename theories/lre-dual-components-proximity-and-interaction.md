@@ -39,8 +39,8 @@ The report defines the LRE concept from P.L. 94-142 and its regulations as havin
 
 ### Claims
 
-- [Colorado's financial incentives for community alternatives and an interagency agreement were followed by a decline in residential institutional placements](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
-- [Tacoma's progressive inclusion program pervaded district operations and limited out-of-district placements to two over twenty years](../claims/progressive-inclusion-limited-out-of-district-placements.md) [+W]
+- [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
+- [Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years](../claims/progressive-inclusion-limited-out-of-district-placements.md) [+W]
 
 ## Related Theories
 

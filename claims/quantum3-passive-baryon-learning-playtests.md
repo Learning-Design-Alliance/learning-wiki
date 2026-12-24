@@ -46,5 +46,5 @@ Informal playtesting at the Traverse City Film Festival, reported with no sample
 
 
 ## Related Claims
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](students-develop-strategies-quantum-guessing-game.md) — related
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](students-develop-strategies-quantum-guessing-game.md) — related
 - [Playtesting showed children were highly motivated to replay Quantum 3 levels to earn all three stars, which the authors link to learning the material better](quantum3-star-replay-motivation.md) — related

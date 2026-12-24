@@ -46,6 +46,6 @@ Open-response comments from a deidentified postmodule survey of the session's se
 
 
 ## Related Claims
-- [Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose](ars-appraisal-question-performance-gaps.md) — related
+- [After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source](ars-appraisal-question-performance-gaps.md) — related
 - [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](group-scenario-personalized-recommendations.md) — a narrower finding that bears on this claim
 - [Focus groups identified interaction, small class size, active in-class activities, and pre-class online engagement as factors in positive learning experiences, with students unsure the model would work in larger classes](flipped-focus-group-positive-experience-factors.md) — a broader claim this one bears on

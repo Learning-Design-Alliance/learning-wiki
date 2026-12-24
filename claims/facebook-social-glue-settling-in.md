@@ -72,5 +72,5 @@ Responses to the statement "Without Facebook I would be lonely": "only 3 per cen
 - [Learning happens across formal, non-formal and informal settings, face-to-face and online](formal-non-formal-informal-learning-settings-interplay.md) — a broader claim this one bears on
 - [Students initially doubted Facebook as an educational space but came to see it as a real resource for keeping the group in contact and fostering dialogue](facebook-initially-doubted-became-resource.md) — related
 - [Social Relations is perceived as the most important purpose of Facebook usage among students.](social-relations-most-important-usage-purpose.md) — related
-- [Students reported high engagement perceptions, including feeling connected with the university through Facebook conversations with classmates](facebook-course-engagement-perceptions.md) — related
+- [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](facebook-course-engagement-perceptions.md) — related
 - [Social support from family, friends, peers and seniors was a universally reported positive factor for international medical students' academic success](international-student-social-support-factor.md) — related

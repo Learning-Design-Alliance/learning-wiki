@@ -50,5 +50,5 @@ Repeated-measures MANOVA of Treatment X Time with NINS, NMES, and EFFIN as depen
 - [Insertions and measurements correlated negatively at every phase, and mediation weakened the pre–post correlations in the experimental group](sti-r-correlational-structure-changes.md) — related
 - [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related
 - [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related
-- [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](self-regulation-group-test-interaction-significant.md) — related
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related

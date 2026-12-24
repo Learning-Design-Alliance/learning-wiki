@@ -45,7 +45,7 @@ Comparison of unified closed-book theoretical exam scores (maximum 100) for the 
 Problems in the article itself, found on checking this page against it: Two printed t values do not follow from their own means and SDs: the self-efficacy total (78.67 ± 5.58 vs 75.36 ± 4.91, n = 63/55) gives t of about 3.4, not 4.417, and low sense of achievement (13.94 ± 4.93 vs 15.24 ± 2.15) gives about 1.8 (not significant), not 3.58; the second may be a misprinted SD.
 
 ## Related Claims
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related

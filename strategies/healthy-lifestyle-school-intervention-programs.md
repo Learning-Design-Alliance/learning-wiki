@@ -48,7 +48,7 @@ The authors recommend that high school policy makers and educators act on the st
 - [Screen time measures are negatively correlated with academic performance in female high school students, with few associations in male students](../claims/screen-time-negative-academic-performance-females.md) [+W]
 - [Changes in sleeping habits are associated with changes in academic performance in both genders, whereas changes in eating habits and studying time correlate with academic performance changes only in male students](../claims/sleep-change-predicts-grades-both-genders.md) [+W]
 - [Children meeting more healthy lifestyle habits show higher self-regulation](../claims/more-healthy-habits-higher-self-regulation.md) [+W]
-- [Physical activity is positively correlated with self-regulation in Chilean children aged 8–12](../claims/physical-activity-positively-correlated-self-regulation-children.md) [+W]
+- [Self-reported physical activity is positively correlated with self-reported self-regulation in Chilean children aged 8–12](../claims/physical-activity-positively-correlated-self-regulation-children.md) [+W]
 
 ## Related Strategies
 

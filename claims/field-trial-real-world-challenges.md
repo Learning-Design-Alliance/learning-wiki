@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: The Alph
 ## Related Claims
 - [Alpha and field testing exposed specific AI accuracy, security, and transparency weaknesses requiring iterative revision](ai-eassessment-alpha-weaknesses-revisions.md) — a narrower finding that bears on this claim
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related

@@ -47,10 +47,10 @@ Controlled comparison of two sections with the same instructor, textbook, homewo
 
 ## Related Claims
 - [Ideas-first students had about 2.8 times higher odds of scoring A- or better on final-exam problems 5-8](higher-odds-good-grade-treatment-group.md) — related
-- [Ideas-first course organization raised final exam scores relative to an identical section that interleaved ideas and calculations](ideas-first-sequencing-final-exam-advantage.md) — possibly the same claim (merge candidate)
-- [Lowest-tertile students in the ideas-first section had 4.2 times higher odds of a large FCI gain than lecture-section students](larger-fci-gain-odds-treatment-vs-lecture.md) — related
+- [Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations](ideas-first-sequencing-final-exam-advantage.md) — possibly the same claim (merge candidate)
+- [Lowest-tertile students in an interactive, ideas-first physics section had 4.2 times the odds of a large concept gain of students in a standard-lecture section](larger-fci-gain-odds-treatment-vs-lecture.md) — related
 - [Treatment-group students were almost twice as likely as control students to earn a B- or better on the final exam](treatment-nearly-twice-likely-b-or-better.md) — a narrower finding that bears on this claim
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — a narrower finding that bears on this claim
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](fci-gains-similar-not-significant.md) — related
-- [Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related
+- [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related
 - [Performance gains from personalized sequencing are not explained by completing more practice problems](sequencing-does-not-increase-problem-completion.md) — related

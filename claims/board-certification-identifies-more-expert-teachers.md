@@ -12,8 +12,8 @@ newest_evidence: 2000
 recheck_by: 2003
 sources:
   - id: national-board-for-professional-teaching-standards-national-teacher-certification-and-a-performance-based-assessment-system-2000
-    resource: "https://eric.ed.gov/"
-    title: "National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System. (2000). ERIC Digest. https://eric.ed.gov/"
+    resource: "https://eric.ed.gov/?id=ED460126"
+    title: "National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System. (2000). ERIC Digest. https://eric.ed.gov/?id=ED460126"
     author: "National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System"
     q: 3
     i: "?"

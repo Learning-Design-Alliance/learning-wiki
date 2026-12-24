@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue"
-description: "Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue"
+title: "Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue"
+description: "Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue"
 id: dialogue-underpins-networked-learning
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue
+# Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`

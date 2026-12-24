@@ -47,5 +47,5 @@ Bonferroni-corrected pairwise comparisons within the control group (n=15, tradit
 ## Related Claims
 - [Iranian EFL learners reported largely positive attitudes toward learning speaking through the intelligent tutoring system](iranian-efl-learners-positive-its-attitudes.md) — related
 - [SRL through an intelligent tutoring system significantly improves EFL learners' speaking ability compared with traditional instruction](srl-its-improves-efl-speaking.md) — related
-- [Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run](srl-strategies-short-long-run-speaking-gains.md) — related
+- [EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later](srl-strategies-short-long-run-speaking-gains.md) — related
 - [Control group showed only slight speaking gains from pre-test to post-test](control-group-slight-speaking-gain.md) — related

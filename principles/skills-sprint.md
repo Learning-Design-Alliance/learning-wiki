@@ -117,7 +117,7 @@ The earlier page tagged the whole-task and specific-goals claims `[~S]`; each re
 
 Claims that mention sprints. None measures an outcome, so none tests the relationship.
 
-- [d.tech teachers used design sprints to prototype and test classroom applications of learning sciences research, and the school plans data analysis to evaluate effects](../claims/design-sprints-prototype-learning-strategies.md) [~W]: a report that teachers at one high school used design sprints to prototype classroom uses of research; the evaluation was a plan, so effects were not known. Teachers as learners; descriptive only.
+- [Teachers at one high school used design sprints to turn learning sciences research into classroom practices, and several found it harder to motivate students for effortful ones such as interleaving and practice tests](../claims/design-sprints-prototype-learning-strategies.md) [~W]: a report that teachers at one high school used design sprints to prototype classroom uses of research; the evaluation was a plan, so effects were not known. Teachers as learners; descriptive only.
 - [In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints](../claims/student-team-built-ros2-disassembly-ecosystem-seven-sprints.md) [~W]: a university robotics project run as seven two-week sprints with the authors as product owners; described, not evaluated. Used above only as an instance of a run of sprints.
 
 ## Objective and learner-valued goal

@@ -76,6 +76,6 @@ Same ablation study (Table 6): disabling attention masking, KV caching, or dynam
 - [Omitting the teacher's communication strategy causes the greatest drop in classifier accuracy, marking communication choice as the most impactful feature category.](communication-strategy-most-impactful-ablation.md) — related
 - [Ablation testing shows simplification and ordering transformations contribute most to canonical reduction, while many domain-specific functions had no effect](ablation-simplification-ordering-transformations-most-effective.md) — related
 - [Both BERT content embeddings and flashcard-level study features contribute to KAR3L's prediction accuracy and calibration](kar3l-ablation-content-and-history-both-help.md) — related
-- [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](preproduced-explanations-caching-carbon-reduction.md) — related
+- [Pre-producing LLM explanations for educational videos lets every viewer reuse them, which its developers argue keeps the carbon footprint of operation negligible](preproduced-explanations-caching-carbon-reduction.md) — related
 - [Joint training of the feature encoders contributes the largest single-module ablation loss in AAM-TSA](joint-training-crucial-aam-tsa-ablation.md) — related
 - [Omitting the class-weighted loss causes the most pronounced recall degradation among ablation variants, and removing temporal attention also substantially lowers early recall](class-weighted-loss-temporal-attention-ablations.md) — related

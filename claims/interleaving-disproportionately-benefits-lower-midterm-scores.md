@@ -54,4 +54,4 @@ Regression analysis of final exam z-scores (Model 2) including the Homework Type
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](peer-process-feedback-improves-low-pretest-contributors.md) — related
 - [The negative homework benefit for lower-aptitude students is cumulative: it appears on the third midterm and the cumulative final exam but not on the first two midterms](cumulative-negative-homework-benefit-lower-aptitude.md) — related
-- [Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related
+- [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related

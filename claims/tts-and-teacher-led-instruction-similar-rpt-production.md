@@ -49,4 +49,4 @@ Mixed between-within subjects ANOVA with pairwise comparisons in a pretest-postt
 - [TTS-group learners reported becoming aware of differences in RPT pronunciation in post-study interviews](tts-learners-reported-rpt-allomorphy-awareness.md) — related
 - [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — a broader claim this one bears on
 - [X-Word Grammar students improved significantly more on subject-verb agreement, borderline on tense, and not significantly on aspect/verb forms](xword-significant-subject-verb-agreement-gain.md) — related
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](explicit-correction-outperforms-or-choice-tense-markers.md) — related

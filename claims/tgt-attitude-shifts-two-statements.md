@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TGT produced significant positive shifts on two of sixteen mathematics-attitude statements in the experimental group
-description: TGT produced significant positive shifts on two of sixteen mathematics-attitude statements in the experimental group
+title: "After three weeks of Teams-Games-Tournaments, one class shifted significantly on two of sixteen mathematics-attitude statements, wanting more to develop its mathematics skills and less often preferring other subjects"
+description: "After three weeks of Teams-Games-Tournaments, one class shifted significantly on two of sixteen mathematics-attitude statements, wanting more to develop its mathematics skills and less often preferring other subjects"
 id: tgt-attitude-shifts-two-statements
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# TGT produced significant positive shifts on two of sixteen mathematics-attitude statements in the experimental group
+# After three weeks of Teams-Games-Tournaments, one class shifted significantly on two of sixteen mathematics-attitude statements, wanting more to develop its mathematics skills and less often preferring other subjects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Paired t-tests found significant pretest-posttest differences only on Value statement 02 and Enjoyment statement 04 (both p < .05), leading H02 to be rejected. [→ Abdus Salam 2015](#abdus-salam-2015)
-`q2 i?` On Value 02, experimental-group means rose from 2.65 at pretest to 4.61 at posttest; on the negative Enjoyment 04 statement, means fell from 4.67 to 2.43. [→ Abdus Salam 2015 (2)](#abdus-salam-2015-2)
+`q2 i?` Mean agreement with "I want to develop my mathematics skills" rose from 2.65 at pretest to 4.61 at posttest, and agreement with "I like any other subject rather than mathematics" fell from 4.67 to 2.43. [→ Abdus Salam 2015 (2)](#abdus-salam-2015-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Abdus Salam, Anwar Hossain, & Shahidur Rahman. (2015). Effects of using Teams Ga
 
 `q2 · i?` · `causal · r1`
 
-Paired-samples t-tests on the 16-statement attitude inventory for the 46-student experimental group; "two pairs had significant difference in their Mean Difference," under the Value and Enjoyment factors, both p < .05.
+Paired-samples t-tests on the 16-statement attitude inventory for the 46-student experimental group; "two pairs had significant difference in their Mean Difference," under the Value and Enjoyment factors, both p < .05. Changes were tested within each class, not between them; the lecture class changed significantly on one statement, about being confused in mathematics class.
 
 > "Data in Table 3 indicate that two pairs had significant difference in their Mean Difference."
 
@@ -56,12 +56,12 @@ Abdus Salam, Anwar Hossain, & Shahidur Rahman. (2015). Effects of using Teams Ga
 
 `q2 · i?` · `causal · r1`
 
-Conclusion-section descriptive report of the two significant attitude items: "participants scored a Mean of 2.65 on Value 02 variable but after the treatment it increased to 4.61"; Enjoyment 04 fell from 4.67 to 2.43. Descriptive means only.
+Conclusion-section descriptive report of the two significant attitude items: "participants scored a Mean of 2.65 on Value 02 variable but after the treatment it increased to 4.61"; Enjoyment 04 fell from 4.67 to 2.43. The conclusion words Value 02 as "I want to develop my mathematics skills" and Enjoyment 04 as "I like any other subject rather than mathematics"; Table 3 attaches the two labels the other way round. Descriptive means only.
 
 > "On the pretest participants scored a Mean of 2.65 on Value 02 variable but after the treatment it increased to 4.61."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 and the conclusion swap the labels of the two attitude statements, and the experimental class is 43 students in Table 1 but 46 (df = 45) in the attitude tests.
 
 ## Related Claims
 - [The role-playing game increased students' perceived enjoyment of learning from pretest to posttest](rpg-increased-perceived-enjoyment-learning.md) — related

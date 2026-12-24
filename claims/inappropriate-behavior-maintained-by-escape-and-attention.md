@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Inappropriate mealtime behavior was maintained by escape and attention
-description: Inappropriate mealtime behavior was maintained by escape and attention
+title: "In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior"
+description: "In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior"
 id: inappropriate-behavior-maintained-by-escape-and-attention
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1901/jaba.2011.44-949"
     title: "Groff, R. A., Piazza, C. C., Zeleny, J. R., & Dempsey, J. R. (2011). Spoon-to-cup fading as treatment for cup drinking in a child with intestinal failure. Journal of Applied Behavior Analysis, 44, 949–954. https://doi.org/10.1901/jaba.2011.44-949"
     author: "Groff, R. A., Piazza, C. C., Zeleny, J. R., & Dempsey, J. R."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Inappropriate mealtime behavior was maintained by escape and attention
+# In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A functional analysis indicated the participant's inappropriate behavior was maintained by both escape and attention. [→ Groff 2011](#groff-2011)
+`q1 i?` A functional analysis indicated the one participant's inappropriate behavior was maintained by both escape and attention. [→ Groff 2011](#groff-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Groff, R. A., Piazza, C. C., Zeleny, J. R., & Dempsey, J. R. (2011). Spoon-to-cup fading as treatment for cup drinking in a child with intestinal failure. Journal of Applied Behavior Analysis, 44, 949–954. https://doi.org/10.1901/jaba.2011.44-949
 
-`q2 · i? · the article prints no effect size for this finding` · `causal · r1`
+`q1 · i? · the article prints no effect size for this finding` · `causal · r1`
 
-Functional analysis with escape, attention, and control conditions conducted as part of the day-treatment assessment. The article reports "Jake’s inappropriate behavior was maintained by escape and attention," which informed the attention and escape baseline and extinction treatment.
+Functional analysis with escape, attention, and control conditions conducted with one 4-year-old boy in a day-treatment program; its data are not shown. The article reports "Jake’s inappropriate behavior was maintained by escape and attention," which informed the attention and escape baseline and extinction treatment.
 
 > "The functional analysis indicated that Jake’s inappropriate behavior was maintained by escape and attention (data available from the second author)."
 

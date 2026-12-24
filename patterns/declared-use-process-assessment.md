@@ -105,7 +105,7 @@ This pattern is scoped to one assessment cycle with a human checkpoint. It adds 
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)](../claims/assignment-support-highest-rated-ai-companion-function.md) [~M]
+- [Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)](../claims/assignment-support-highest-rated-ai-companion-function.md) [~M]
 - [AI involvement at the intermediate feedback level is appropriate only if five non-negotiable boundary principles hold simultaneously](../claims/five-boundary-principles-intermediate-ai-feedback.md) [~W]
 - [A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance](../claims/student-authored-instructor-ai-rules-accountability.md) [+W]
 - [Students proposed new assessment traits for an AI-rich future, with efficacy in using AI the most frequently mentioned](../claims/new-assessment-traits-ai-adoption-pbl.md) [+M]

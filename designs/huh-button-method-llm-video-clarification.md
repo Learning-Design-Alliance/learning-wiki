@@ -38,7 +38,7 @@ The article names and describes a method for augmenting recorded lectures: a vie
 
 ### Claims
 
-- [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
+- [Pre-producing LLM explanations for educational videos lets every viewer reuse them, which its developers argue keeps the carbon footprint of operation negligible](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: pakulak-2013
-    resource: "https://doi.org/10.1073/pnas.1304437110"
+    resource: "https://eric.ed.gov/?id=ED563293"
     title: "Pakulak, E., Stevens, C., Bell, T. A., Fanning, J., Klein, S., Isbell, E., & Neville, H. (2013). Family-based training program improves brain function, cognition, and behavior in lower socioeconomic status preschoolers. SREE Fall 2013 Conference Abstract. https://eric.ed.gov/?id=ED563293"
     author: "Pakulak, E., Stevens, C., Bell, T. A., Fanning, J., Klein, S., Isbell, E., & Neville, H."
     q: 3
@@ -47,5 +47,5 @@ Findings section of the randomized trial (141 children randomly assigned to PCMC
 ## Related Claims
 - [PCMC-A produces significantly greater increases in ERP early attentional modulation (100-200 ms) than both HS-alone and ABC comparison groups in lower SES preschoolers](pcmc-a-erp-attentional-modulation-gains.md) — related
 - [PCMC-A produced significantly greater changes than both comparison groups across parent changes, parent-reported child behavior changes, and child cognition changes](pcmc-a-three-domain-greater-changes.md) — a broader claim this one bears on
-- [Positive changes were also observed in the parents of PCMC-A children, including parenting stress, confidence, and observed parent-child interaction](pcmc-a-parent-outcome-changes.md) — related
+- [Parents in a family-based attention training program (PCMC-A) showed greater positive changes than parents in two comparison groups](pcmc-a-parent-outcome-changes.md) — related
 - [By the qualitative criterion of at least one standard deviation improvement, more experimental than control children improved on every measured parameter](qualitative-change-experimental-outperforms-control-all-parameters.md) — related

@@ -47,4 +47,4 @@ Null result for the clinical judgment item of the Mini-CEX assessment in the ran
 ## Related Claims
 - [Segmented Teaching Higher Mini Cex Six Aspects](segmented-teaching-higher-mini-cex-six-aspects.md)
 - [Medical students trained with the segmented teaching method scored higher on the post-training operational assessment than students trained with traditional teaching](segmented-teaching-higher-operational-assessment-scores.md) — related
-- [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — related
+- [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — related

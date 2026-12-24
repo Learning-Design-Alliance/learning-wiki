@@ -46,12 +46,12 @@ Quasi-experimental study with 62 upper primary students (9–10 years old), half
 
 ## Related Claims
 - [Trained students use more diverse higher-order prompting strategies, including generating new questions absent among controls](trained-students-higher-order-prompting-strategies.md) — related
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](qt-increases-explanations-cumulative-exploratory-talk.md) — related
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](qt-increases-explanations-cumulative-exploratory-talk.md) — related
 - [Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment](conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) — related
 - [A 45-minute prompt-based programming lesson produced greater pre-to-post gains in Promptly problem solving than a code-tracing control, though not statistically significant](brief-prompting-lesson-modest-performance-gains.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Added cooperation prompts helped disagreeing pairs of children choose together](cooperation-prompts-helped-pairs-agree.md) — related
-- [Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad](blended-collaborative-activities-promote-authorial-production.md) — related
+- [In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates](blended-collaborative-activities-promote-authorial-production.md) — related
 - [Pairs produced more talk than individuals during example studying, but this does not yet establish deeper self-explanations](pairs-more-talk-unconfirmed-deeper-explanations.md) — related
 - [The training did not increase elaborated feedback; control students provided more correction and justification feedback than trained students](training-control-group-more-correction-justification-feedback.md) — reports the opposite
 - [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and raises individual achievement](exploratory-talk-improves-reasoning-achievement.md) — related

@@ -41,7 +41,7 @@ The article lists concrete teacher behaviors drawn from intervention programs de
 ## Claims
 
 - [Students' perceptions of a controlling teaching style are negatively associated with their global intrinsic motivation in high school physical education](../claims/controlling-teaching-negative-intrinsic-motivation-pe.md) [+W]
-- [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+W]
+- [Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+W]
 
 ## Related Strategies
 

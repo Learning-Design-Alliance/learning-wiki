@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic"
-description: "Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic"
+title: "In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic"
+description: "In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic"
 id: students-avoid-help-seeking-despite-need
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.21600"
     title: "Andy Gray, Jake Hobbs. (2026). Reducing Barriers to Academic Support: Evaluating a Course-Specific RAG System for Addressing Help-Seeking Disparities in Higher Education. arXiv. https://arxiv.org/abs/2609.21600 [doi:10.48550/arxiv.2609.21600](https://doi.org/10.48550/arxiv.2609.21600)"
     author: Andy Gray, Jake Hobbs
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic
+# In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In the pre-experiment questionnaire, the majority of students (62.5%) indicated they sometimes avoided asking for help even when they needed it, and a greater proportion (75%) reported anxiety when they did not understand a topic. [→ Andy Gray 2026](#andy-gray-2026)
+`q1 i?` In a questionnaire given to 15 computing students before they tried a course chatbot, the majority (62.5%) indicated they sometimes avoided asking for help even when they needed it, and a greater proportion (75%) reported anxiety when they did not understand a topic. [→ Andy Gray 2026](#andy-gray-2026)
 
 ## Evidence
 
@@ -37,13 +37,14 @@ sources:
 
 Andy Gray, Jake Hobbs. (2026). Reducing Barriers to Academic Support: Evaluating a Course-Specific RAG System for Addressing Help-Seeking Disparities in Higher Education. arXiv. https://arxiv.org/abs/2609.21600 [doi:10.48550/arxiv.2609.21600](https://doi.org/10.48550/arxiv.2609.21600)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Pre-experiment questionnaire administered to the fifteen main-study participants before interacting with Beacon, establishing baseline help-seeking behaviours and confidence. The article reports "The majority of students (62.5%) indicated they sometimes avoided asking for help" and 75% reporting anxiety when not understanding a topic; these are descriptive percentages with no effect size printed. The article says all fifteen participants completed the pre-experiment questionnaire, yet neither percentage is a whole number of fifteen (62.5% of 15 is 9.4; 75% is 11.25), so the figures are given as printed and their denominator is unresolved.
 
 > "The majority of students (62.5%) indicated they sometimes avoided asking for help even when they needed it, while a greater proportion reported anxiety when they did not understand a topic (75%)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: 62.5%, 75%, 87.6% and 25% cannot come from the 15 participants the article reports; they fit 8 or 16 respondents. The article does not explain the denominator.
 
 ## Related Claims
 
@@ -54,5 +55,5 @@ Pre-experiment questionnaire administered to the fifteen main-study participants
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [Early identification and treatment of math anxiety is important because early anxieties can snowball into avoidance of mathematics](early-identification-math-anxiety-importance.md) — related
-- [Online students' learning needs centre on course support and communication with tutors and other students](online-students-learning-needs-support-communication.md) — related
+- [Twenty online undergraduates named course support and communication with tutors and other students as their main learning needs when starting a new course](online-students-learning-needs-support-communication.md) — related
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related

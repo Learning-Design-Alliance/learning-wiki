@@ -111,7 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A multi-stakeholder design-thinking workshop identifies PAL implementation themes across design, practice, policy, and research](../claims/pal-multi-stakeholder-workshop-themes.md) [~M]
 - [Research priorities include strengthening the PAL evidence base and studying real-world implementation with context-specific tailoring](../claims/pal-research-priorities-evidence-implementation.md) [~M]
 - [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](../claims/cop-participation-peripheral-to-central-shift.md) [+M]
-- [Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [~M]
+- [In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [~M]
 
 ## Related Patterns
 - [Shared power: previously excluded students, families, and communities co-create and shape educational systems](shared-power-co-creation-of-educational-systems.md): concerns co-creating educational systems, policies and practices, where Participatory Action Research is a bounded research unit on one local issue that can feed such work.

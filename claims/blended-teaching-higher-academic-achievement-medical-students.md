@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course
-description: Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course
+title: "Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally"
+description: "Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally"
 id: blended-teaching-higher-academic-achievement-medical-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course
+# Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,18 +37,18 @@ Mosalanejad, L., Alipor, A., & Zandi, B. (2010). A Blended Education Program Bas
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study of 41 students randomly divided into blended and traditional groups; independent t-test showed the blended group's final scores were higher, with the article reporting T=3.06 and p=0.004.
+Quasi-experimental study of 41 students randomly divided into blended and traditional groups; the blended course combined online learning with group discussion, problem-based learning, simulations and projects, so the effect of blending alone cannot be separated. An independent t-test showed the blended group's final scores were higher, with the article reporting T=3.06 and p=0.004.
 
 > "The mean score of academic achievement in the blended education group (Mean=15.67, SD=1.65, T=3.06, p=0,004), was higher than that of the traditional education (Mean=13.88, SD=2.06)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 and the text print a T or F of 0.89 with p = .006 for the neuroticism difference, which cannot both be right; the achievement result is consistent.
 
 ## Related Claims
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](cta-module-higher-academic-achievement-circulatory.md) — related
 - [Blended learning raises fifth graders' achievement in My Beautiful Language Textbook more than traditional instruction](blended-learning-improves-arabic-textbook-achievement-grade5.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Learning-style-based homogeneous grouping with tailored content raises academic success in an e-learning course (17.65 vs 12.60 out of 20)](learning-style-grouping-raises-academic-success.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related

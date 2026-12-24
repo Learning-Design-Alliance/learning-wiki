@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition
-description: Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition
+title: "In a review of 24 gamification studies, education was the most common context, and its studies reported mostly positive outcomes such as motivation, engagement and enjoyment, alongside problems such as increased competition"
+description: "In a review of 24 gamification studies, education was the most common context, and its studies reported mostly positive outcomes such as motivation, engagement and enjoyment, alongside problems such as increased competition"
 id: gamification-education-most-common-context-mixed-outcomes
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition
+# In a review of 24 gamification studies, education was the most common context, and its studies reported mostly positive outcomes such as motivation, engagement and enjoyment, alongside problems such as increased competition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Education/learning was the most common context for gamification implementations in the reviewed studies. [→ Hamari et al. 2014](#hamari-et-al-2014)
-`q2 i?` All education/learning studies considered learning outcomes mostly positive, but pointed to negative outcomes including effects of increased competition and task evaluation difficulties. [→ Hamari et al. 2014 (2)](#hamari-et-al-2014-2)
+`q2 i?` All education/learning studies considered the outcomes mostly positive, for example in motivation, engagement and enjoyment, but pointed to negative outcomes including effects of increased competition and task evaluation difficulties. [→ Hamari et al. 2014 (2)](#hamari-et-al-2014-2)
 
 ## Evidence
 

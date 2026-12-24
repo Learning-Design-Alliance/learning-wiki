@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-021-00104-9"
     title: "Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong. (2021). Language and nonlanguage factors in foreign language learning: evidence for the learning condition hypothesis. npj Science of Learning 6:28. https://doi.org/10.1038/s41539-021-00104-9"
     author: Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-021-00104-9"
     title: "Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong. (2021). Language and nonlanguage factors in foreign language learning: evidence for the learning condition hypothesis. npj Science of Learning 6:28. https://doi.org/10.1038/s41539-021-00104-9"
     author: Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` L1 (Chinese) grades significantly predicted L2 (English) grades with the strongest effect among significant predictors (ΔR2 = 0.06, p < 0.001). [→ Xin Kang 2021](#xin-kang-2021)
-`q3 i?` L2 proficiency was the most significant predictor of L3 proficiency (ΔR2 = 0.06, p < 0.001), while L1 was not a significant contributor (β = −0.02, p = 0.580). [→ Xin Kang 2021 (2)](#xin-kang-2021-2)
+`q2 i?` L1 (Chinese) grades significantly predicted L2 (English) grades with the strongest effect among significant predictors (ΔR2 = 0.06, p < 0.001). [→ Xin Kang 2021](#xin-kang-2021)
+`q2 i?` L2 proficiency was the most significant predictor of L3 proficiency (ΔR2 = 0.06, p < 0.001), while L1 was not a significant contributor (β = −0.02, p = 0.580). [→ Xin Kang 2021 (2)](#xin-kang-2021-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong. (2021). Language and nonlanguage factors in foreign language learning: evidence for the learning condition hypothesis. npj Science of Learning 6:28. https://doi.org/10.1038/s41539-021-00104-9
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Multiple linear regression with L2 (English) HKDSE grades as dependent variable, controlling for gender, musical training, family SES, nonverbal IQ, and age. Musical training (β = 0.31, p = 0.015), family SES (β = 0.02, p < 0.001), and age (β = −0.16, p = 0.015) also significantly predicted L2.
 
@@ -54,7 +54,7 @@ Multiple linear regression with L2 (English) HKDSE grades as dependent variable,
 
 Xin Kang, Stephen Matthews, Virginia Yip and Patrick C. M. Wong. (2021). Language and nonlanguage factors in foreign language learning: evidence for the learning condition hypothesis. npj Science of Learning 6:28. https://doi.org/10.1038/s41539-021-00104-9
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Second regression model with L3 Global scores as dependent variable, additionally including motivational and affective predictors. Attitude (β = 0.13, p = 0.043) and age (β = −0.08, p = 0.044) also significantly predicted L3 proficiency.
 

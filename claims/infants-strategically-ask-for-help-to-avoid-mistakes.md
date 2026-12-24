@@ -47,4 +47,4 @@ The article reports a nonverbal memory-monitoring experiment with infants, in wh
 ## Related Claims
 - [Infants are capable of monitoring and communicating their own uncertainty](infants-monitor-and-communicate-own-uncertainty.md) — possibly the same claim (merge candidate)
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
-- [Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic](students-avoid-help-seeking-despite-need.md) — related
+- [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) — related

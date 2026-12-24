@@ -51,7 +51,7 @@ Single-student case study built from three semi-structured video-recorded interv
 
 ## Related Claims
 - [A peer network, especially an engineering friend, supported a life-science student in making physics connections in social and everyday settings](peer-network-supports-everyday-physics-connections.md) — related
-- [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
+- [A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Student buy-in matters for PER-based pedagogies: explicitly discussing that struggling is integral to learning, and improving students' attitudes and beliefs about physics, supports motivation and learning](student-buy-in-struggle-physics-beliefs.md) — related

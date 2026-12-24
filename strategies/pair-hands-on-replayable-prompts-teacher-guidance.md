@@ -44,7 +44,7 @@ The article's design recommendation is that accessible science lessons for stude
 - [Interviews highlighted the value of tangible materials, repeatable instructions, and teacher guidance in the SSB](../claims/ssb-interviews-tangible-repeatable-guidance.md) [+M]
 - [After adjustment for pretest scores, the SSB group scored 4.49 points higher than the routine-instruction group in a non-randomised comparison](../claims/ssb-group-scored-4-49-points-higher-ancova.md) [+W]
 - [Hands-on STEM activities can be adapted to include students with disabilities, e.g. a buzzer paired with an LED outcome for a blind student](../claims/hands-on-stem-adaptable-for-disabilities.md) [+W]
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
 - [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](../claims/learner-profile-numeracy-observation-differences.md) [+W]
 
 ## Related Strategies

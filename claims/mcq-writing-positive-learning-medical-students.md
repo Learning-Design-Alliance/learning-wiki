@@ -45,6 +45,6 @@ The review's own synthesis of its included studies reports that "Most studies sh
 
 
 ## Related Claims
-- [Student-generated MCQs are mostly of good or high quality, especially when students receive question-writing instruction, but higher-order skill testing is rarely reported](student-mcq-quality-guidance.md) — related
+- [Medical students' own multiple-choice questions are mostly reported as good or high quality, but few studies report whether they test higher-order skills](student-mcq-quality-guidance.md) — related
 - [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — related
 - [Student satisfaction with MCQ writing is generally favorable but time consumption is the most prominent reservation](mcq-writing-satisfaction-time-consumption.md) — related

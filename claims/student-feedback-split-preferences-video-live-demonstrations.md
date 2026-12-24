@@ -37,7 +37,7 @@ Rawan N. AlKahtani, Banna M. Alnufaiy, Refal S. Albaijan, Sarah M. Alnafaiy, Far
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Narrative synthesis of questionnaire feedback across the ten included studies of undergraduate dental students. The review states "video demonstrations being commended for repeatability and clarity, while live demonstrations were valued for real-time interaction and guidance"; students also noted drawbacks such as fast-forwarding through videos and missing minor details.
+Narrative synthesis of questionnaire feedback from undergraduate dental students in a review of ten studies; each point rests on the one to four studies the review cites for it. The review states "video demonstrations being commended for repeatability and clarity, while live demonstrations were valued for real-time interaction and guidance"; students also noted drawbacks such as fast-forwarding through videos and missing minor details.
 
 > "Students’ feedback reveals distinct preferences, with video demonstrations being commended for repeatability and clarity, while live demonstrations were valued for real-time interaction and guidance."
 

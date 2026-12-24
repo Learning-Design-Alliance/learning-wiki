@@ -49,4 +49,4 @@ Chi-square analyses of Kolb inventory data from 21 control-group students (11 fe
 
 ## Related Claims
 - [Post-test learning styles of the experimental group showed no significant difference by gender](layered-curriculum-posttest-no-gender-difference-experimental.md) — related
-- [Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material](learning-styles-no-effect-scores-or-pleasure.md) — related
+- [In a study of 27 undergraduates, no effect of visual or verbal learning style was detected on post-test scores or self-rated pleasure with either infographics or graphics plus text](learning-styles-no-effect-scores-or-pleasure.md) — related

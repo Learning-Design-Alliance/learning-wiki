@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Previously published work associates Genie 2 with high acceptance, test-score increases over business-as-usual, high time on task, and a positive affective profile
-description: Previously published work associates Genie 2 with high acceptance, test-score increases over business-as-usual, high time on task, and a positive affective profile
+title: "Genie 2 classrooms showed high time on task, with gains over usual teaching on a researcher-made test but little or none on the state test"
+description: "Genie 2 classrooms showed high time on task, with gains over usual teaching on a researcher-made test but little or none on the state test"
 id: genie2-previously-published-outcomes
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 3
 ---
 
-# Previously published work associates Genie 2 with high acceptance, test-score increases over business-as-usual, high time on task, and a positive affective profile
+# Genie 2 classrooms showed high time on task, with gains over usual teaching on a researcher-made test but little or none on the state test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Previously published evaluations associate Genie 2 with high student and teacher acceptance, increases in test scores relative to business-as-usual conditions, high time on task, and a positive affective profile. [→ Khachatryan 2014](#khachatryan-2014)
-`q1 i?` An observational study found students using Genie 2 spent 7% of their time in on-task conversations, on average. [→ Khachatryan 2014 (2)](#khachatryan-2014-2)
+`q2 i?` In three yearlong randomised trials, Genie 2 students scored 0.4–0.8 SD above business-as-usual classes on a test written by the experimenters, but did not differ significantly on the Texas state test; a later quasi-experiment found a small state-test difference (d = 0.14). [→ Khachatryan 2014](#khachatryan-2014)
+`q1 i?` An observational study in three Texas schools found students using Genie 2 on task 89% of the time, with 7% of time spent in on-task conversations. [→ Khachatryan 2014 (2)](#khachatryan-2014-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Khachatryan, G. A., Romashov, A. V., Khachatryan, A. R., Gaudino, S. J., Khachat
 
 `q2 · i?` · `design · r3`
 
-Summary of previously published evaluations as the article itself characterizes them; this article does not re-report the underlying statistics. Mixed peer-reviewed and non-peer-reviewed sources.
+The article surveys earlier evaluations, some peer-reviewed and some not, written up by the system's own developers. Three concurrent yearlong randomised trials (Waxman & Houston, 2008) found effects of 0.4–0.8 SD on an experimenter-developed test and no significant difference on the Texas high-stakes test. After practice standardised-test problems were added, a quasi-experiment with 637 treatment and 777 comparison students found d = 0.14 on the state test.
 
 > "Previously published work (some of it in peer reviewed articles and some in non-peer-reviewed independent evaluations) has associated Genie 2 with high student and teacher acceptance, increases in test scores relative to“business as usual”conditions, high time on task, and a positive affective profile."
 

@@ -61,7 +61,7 @@ Same RCT, ANCOVA-adjusted post-training means with non-parametric bootstrapped 9
 > "Calculation of the adjusted means yielded 7.03 (95% CI: [6.60, 7.47]) and 8.13 (95% CI: [7.71, 8.56]) for the control and intervention group, respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics do not agree: F(1, 106) = 12.72 and the adjusted means with their intervals imply d of about 0.7, not the printed .94, and the control group's post-test SD of 3.71 (mean 6.98 on a 0-9 scale) does not fit its own confidence interval of 6.60-7.47. The direction and significance are not affected; quote the size with caution.
 
 ## Related Claims
 - [Risk competence scores rose from pre-test to post-test among students in the blended learning program (Cohen's d = 2.61)](blended-re-c-program-large-overall-gain.md) — related

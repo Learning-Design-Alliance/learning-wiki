@@ -65,7 +65,7 @@ Conceptual questions work because generating an answer requires learners to elab
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](../claims/ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) [+M]
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](../claims/ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) [+M]
 - [Teachers in the structured-reflection study condition asked significantly more 'Why/How' and 'If/then' questions than the 'What' questions asked by most control teachers](../claims/ceble-why-how-if-then-questions.md) [+W]
 - [A student's annoyance at conceptual homework problems stabilizes her context-dependent epistemological stance about a real/ideal gulf in circuits](../claims/annoyance-stabilizes-epistemological-stance-judy.md) [~W] — attached 2026-11-16 from Ayush Gupta et al. (2010), which proposed "Conceptual homework questions co-created by the instructor and researchers in a Basic Circuits course".
 
@@ -126,7 +126,7 @@ Lesson (45-50 minutes: individual work, whole-class discussion, then a task-revi
 ### Target Goals
 - Learning Goal 1: recognizing that a mathematical conclusion's truth depends on assumptions, not on the problem alone
 - Learning Goal 2: recognizing that reaching a shared, unique conclusion requires making assumptions explicit
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](../claims/ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) [+M]
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](../claims/ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) [+M]
 
 ### Target Learners
 - Both elementary (studied at grade 5) and secondary (studied at grade 9) students — the pattern's core mechanism did not require secondary-level content

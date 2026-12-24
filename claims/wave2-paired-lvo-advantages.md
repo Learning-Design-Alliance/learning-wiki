@@ -45,7 +45,7 @@ Paired-samples t-tests in Wave 2, where all 40 students (Section 1 n = 17; Secti
 
 
 ## Related Claims
-- [Students conducting live video observations produce richer scientific observation notes than students conducting onsite observations](lvo-richer-observation-notes-than-oso.md) — related
+- [A course section observing children by live video wrote more behaviour descriptions and interpretations, and longer ones, than a section observing onsite](lvo-richer-observation-notes-than-oso.md) — related
 - [Flexibility was a key benefit for many students: 53% valued not having to travel, 61% found video recordings helpful, and 59% valued assignment deadline extensions](flexibility-benefits-recordings-extensions.md) — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — a broader claim this one bears on
 - [Recorded video demonstrations offer classroom advantages over live demonstrations, including slow motion, annotations, visible detail and easier logistics](recorded-demonstration-advantages-over-live.md) — related

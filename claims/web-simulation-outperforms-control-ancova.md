@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores
-description: Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores
+title: "Nurses randomised to a web-based simulation scored higher than a control group on clinical performance in a simulated deteriorating-patient assessment, after controlling for pretest scores"
+description: "Nurses randomised to a web-based simulation scored higher than a control group on clinical performance in a simulated deteriorating-patient assessment, after controlling for pretest scores"
 id: web-simulation-outperforms-control-ancova
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores
+# Nurses randomised to a web-based simulation scored higher than a control group on clinical performance in a simulated deteriorating-patient assessment, after controlling for pretest scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Between-group comparisons found significantly higher clinical performance posttest scores for the experimental group than the control group after controlling the pretest scores. [→ Liaw SY 2015](#liaw-sy-2015)
+`q3 i?` Between-group comparisons found significantly higher clinical performance posttest scores for the group given a web-based simulation than for the control group after controlling the pretest scores. [→ Liaw SY 2015](#liaw-sy-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Liaw SY, Wong LF, Chan SW, Ho JTY, Mordiffi SZ, Ang SBL, Goh PS, Ang ENK. (2015)
 
 `q3 · i?` · `causal · r2`
 
-ANCOVA comparing posttest scores between the experimental group (N=35 recruited, 3 control participants did not turn up, leaving 32) and control group, with baseline scores as covariate, in the November-December 2013 RCT. The article reports "significantly higher clinical performance posttest scores (P<.001)"; no effect size printed.
+ANCOVA comparing posttest scores between the web-based simulation group (N=35) and the control group (35 assigned, 32 after three did not turn up), with baseline scores as covariate, in the November-December 2013 RCT. The article reports "significantly higher clinical performance posttest scores (P<.001)"; no effect size printed.
 
 > "Between-group comparisons found significantly higher clinical performance posttest scores (P<.001) for the experimental group than the control group after controlling the pretest scores."
 

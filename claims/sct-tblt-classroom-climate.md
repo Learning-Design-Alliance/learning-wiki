@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaboration and private speech fostered a supportive classroom climate
-description: Collaboration and private speech fostered a supportive classroom climate
+title: "In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less"
+description: "In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less"
 id: sct-tblt-classroom-climate
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Collaboration and private speech fostered a supportive classroom climate
+# In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The friendly and active climate in the experimental group encouraged voluntary participation and reduced fear of making mistakes. [→ Tahmasebi and Yamini 2011](#tahmasebi-and-yamini-2011)
+`q1 i?` The authors describe a friendly and active climate in the experimental group that encouraged voluntary participation, with students no longer afraid of making mistakes. [→ Tahmasebi and Yamini 2011](#tahmasebi-and-yamini-2011)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Soheila Tahmasebi, Morteza Yamini. (2011). Linking Task-based Language Teaching 
 
 `q1 · i?` · `causal · r2`
 
-Qualitative observation from videotaped sessions. The article describes this as an interpretive observation about the experimental group's classroom atmosphere rather than a statistically tested outcome.
+Qualitative observation from videotaped sessions. It is the authors' own impression of the experimental group's classroom atmosphere; climate, participation and fear of mistakes were not measured or compared with the control group.
 
 > "the friendly and active climate prevailing in the experimental group, where collaboration and private speech prevailed, encouraged the students to participate more voluntarily in class discussions. They were no longer afraid of making mistakes"
 

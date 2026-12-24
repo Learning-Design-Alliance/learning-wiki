@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.0902.0748"
     title: "Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://doi.org/10.48550/arXiv.0902.0748"
     author: Black, K.E. and Wittmann, M.C.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students at the start of instruction on air resistance are more familiar with the +C method than the limits method, and preference for +C persists after instruction for at least one student. [→ Black 2009](#black-2009)
+`q1 i?` Students at the start of instruction on air resistance are more familiar with the +C method than the limits method, and preference for +C persists after instruction for at least one student. [→ Black 2009](#black-2009)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://doi.org/10.48550/arXiv.0902.0748
 
-`q2 · i? · the article prints no effect size for this finding` · `qualitative · r2`
+`q1 · i? · the article prints no effect size for this finding` · `qualitative · r2`
 
 Qualitative analysis of videotaped miniviews and a group quiz in intermediate mechanics at UMaine. The authors' summary states the integration constants method "is preferentially employed by two groups at the beginning of instruction" and remained preferred by one student on a post-instruction group quiz. No effect sizes are reported.
 
@@ -45,8 +45,8 @@ Qualitative analysis of videotaped miniviews and a group quiz in intermediate me
 
 
 ## Related Claims
-- [Students initially leave variables out of their integration limits, using only numerical values, suggesting that variable ('running') limits of integration are unfamiliar](students-initially-omit-variables-from-integration-limits.md) — related
-- [Students using the limits method initially choose unphysical integration limits, failing to consider the functional relationship between limits on either side of the equal sign](students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) — related
+- [Two groups of mechanics students first left the variable out of their velocity integration limits, using only numerical values, which suggests that variable ('running') limits are unfamiliar](students-initially-omit-variables-from-integration-limits.md) — related
+- [Two groups of mechanics students using the limits method first chose unphysical integration limits, failing to consider how the limits on either side of the equal sign relate](students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) — related
 - [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — related
 - [A starburst pattern showed students using both limits and an integration constant were throwing all techniques at the problem rather than transitioning toward the limits method](starburst-kitchen-sink-not-stepping-stone.md) — related
 - [Many students in a sophomore mechanics class incorrectly insert a minus sign in front of the ma term when setting up a scalar net-force equation.](students-incorrect-minus-sign-ma-term-scalar-equation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
-description: Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
+title: "A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning"
+description: "A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning"
 id: worked-example-textbook-improves-probability-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
+# A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Classrooms randomly assigned to the revised textbook with correct and incorrect worked examples and self-explanation prompts showed significantly greater probabilistic reasoning gains at posttest than control classrooms. [→ Begolli 2021](#begolli-2021)
+`q3 i?` Classrooms randomly assigned to the revised textbook with correct and incorrect worked examples and self-explanation prompts showed greater probabilistic reasoning at posttest than control classrooms, with the benefit largest for students who began with weaker proportional reasoning. [→ Begolli 2021](#begolli-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Begolli, K. N., Dai, T., McGinn, K. M., & Booth, J. L. (2021). Could probability
 
 `q3 · i?` · `causal · r2`
 
-Cluster-randomized classroom experiment with 220 seventh-graders in 10 classrooms (5 treatment, 5 control) using OLS regression with cluster sandwich estimator. The treatment predictor was significant: "bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021". The final model explained 29.4% of variance.
+Cluster-randomized classroom experiment with 220 seventh-graders in 10 classrooms (5 treatment, 5 control) using OLS regression with cluster sandwich estimator. The treatment predictor was significant: "bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021". That model includes a significant interaction with pretest proportional reasoning (b = -0.34, p = 0.044): students with lower scores gained more. In the models without the interaction the treatment effect was not significant (b = 0.35, p = 0.237; b = 0.29, p = 0.277). Proportional reasoning itself did not improve more in the treatment group.
 
 > "the students who used the worked example revised textbook improved significantly more in Probabilistic Reasoning scores than students who used the standard CMP textbook, confirmed by a significant treatment predictor (bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021)."
 

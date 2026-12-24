@@ -45,6 +45,6 @@ Paired Wilcoxon signed-rank tests on matched pre/post scores stratified by schem
 
 
 ## Related Claims
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — related
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — related
 - [The four schemes of work showed replicable significant heterogeneity in effectiveness, with the predicted-least-effective teacher-centred/non-human scheme among the most effective](sow-heterogeneity-unexpected-rank-order.md) — related
 - [Comparing lesson 2 (student- vs teacher-centred) and lesson 4 (human- vs non-human-centred) activities in isolation yields weak, inconsistent or negligible effects](alternative-mode-isolated-comparisons-weak.md) — related

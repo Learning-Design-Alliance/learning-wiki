@@ -46,4 +46,4 @@ Between-condition comparison of interaction codes from the TCIDOS-RV2.1 observat
 
 ## Related Claims
 - [Children whose teachers received BEST in CLASS showed increased engagement and decreased disruptive, aggressive, and defiant behavior relative to control children](best-in-class-child-engagement-problem-behavior.md) — related
-- [Within the intervention group, teacher practices, child engagement, and problem behaviors improved from baseline to post-test and were maintained at four weeks](best-in-class-within-group-maintenance.md) — related
+- [In BEST in CLASS classrooms, most teacher practices, child engagement and problem behavior were better than at baseline at post-test and four weeks later, but gains in opportunities to respond were not maintained](best-in-class-within-group-maintenance.md) — related

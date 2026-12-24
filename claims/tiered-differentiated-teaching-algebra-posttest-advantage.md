@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching
-description: Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching
+title: "Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching"
+description: "Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching"
 id: tiered-differentiated-teaching-algebra-posttest-advantage
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.14689/ejer.2016.63.11"
     title: "Bal, A. P. (2016). The effect of the differentiated teaching approach in the algebraic learning field on students’ academic achievements. Eurasian Journal of Educational Research, 63, 185-204. https://doi.org/10.14689/ejer.2016.63.11"
     author: Bal, A. P.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching
+# Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After controlling for pretest scores, the experiment group taught with differentiated teaching scored significantly higher on the algebra posttest than the control group (F(1,54)=22.212, p<.01). [→ Bal 2016](#bal-2016)
+`q2 i?` After controlling for pretest scores, the experiment group taught with differentiated teaching scored significantly higher on the algebra posttest than the control group (F(1,54)=22.212, p<.01). [→ Bal 2016](#bal-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bal, A. P. (2016). The effect of the differentiated teaching approach in the algebraic learning field on students’ academic achievements. Eurasian Journal of Educational Research, 63, 185-204. https://doi.org/10.14689/ejer.2016.63.11
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Semi-experimental pretest–posttest control-group study: 33 experiment and 24 control sixth graders taught four weeks by the same teacher. Corrected posttest means were 17.35 versus 13.38; the ANCOVA grouping main effect was "F (1,54)=22,212; p<.01".
+Semi-experimental pretest–posttest control-group study: one experiment class of 33 and one control class of 24 sixth graders, taught four weeks by the same teacher. Corrected posttest means were 17.35 versus 13.38; the ANCOVA grouping main effect was "F (1,54)=22,212; p<.01".
 
 > "Table 4 reveals a significant difference in the covariance analysis results in terms of the corrected average points on the last test under the scope of the main effect of grouping (F (1,54)=22,212; p<.01)."
 

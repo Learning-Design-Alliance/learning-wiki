@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects"
-description: "Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects"
+title: "EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not"
+description: "EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not"
 id: concept-mapping-prewriting-improves-efl-argumentative-essays
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects
+# EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group showed statistically significant pre-to-post gains in point of view (p .005), unity and coherence (p .008), development (p .004), organization (p .004), and thinking (p .010), with an overall p-value of .008. [→ Al-Shaer 2014](#al-shaer-2014)
+`q3 i?` The experimental group showed statistically significant pre-to-post gains in point of view (p .005), unity and coherence (p .008), development (p .004), organization (p .004), and thinking (p .010), with an overall p-value of .008, while the control group showed no significant change (overall p .565). [→ Al-Shaer 2014](#al-shaer-2014)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Al-Shaer, Ibrahim M. R. Ph.D. (2014). Employing Concept Mapping as a Pre-writing
 
 `q3 · i?` · `causal · r2`
 
-Paired t-test on pre-test versus post-test mean scores of the 19-student experimental group in a Writing II course, reported in Table (5). The article reports statistically significant gains on all five aspects (overall p = .008), while the randomly assigned control group of 19 showed no significant pre-to-post change (overall p = .565). The only standardized effect size printed is a partial eta squared of 0.024, which the article does not tie to a named test, so no effect size is recorded for the gains themselves (`i?`, magnitude not established, not an absence of effect).
+Paired t-test on pre-test versus post-test mean scores of the 19-student experimental group in a Writing II course, reported in Table (5). The article reports statistically significant gains on all five aspects (overall p = .008), while the randomly assigned control group of 19 showed no significant pre-to-post change (overall p = .565). Overall means rose from 31.28 to 36.67 out of 50 in the experimental group and from 31.06 to 32.44 in the control group, but no test comparing the two groups after the course is reported. The only standardized effect size printed is a partial eta squared of 0.024, which the article does not tie to a named test, so no effect size is recorded for the gains themselves (`i?`, magnitude not established, not an absence of effect).
 
 > "The results obtained highlight the effectiveness of concept mapping strategy training in enhancing the students' performance in the writing aspects of point of view (0.005), unity and coherence (0.008), development (0.004), organization (0.004), and thinking (0.010)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 and Table 4 report paired t-tests with df = 35 for groups of 19 (a paired test would have df = 18), so the tests appear to be independent-samples tests; the thinking row's mean difference has the wrong sign. The printed p values may not be right.
 
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it

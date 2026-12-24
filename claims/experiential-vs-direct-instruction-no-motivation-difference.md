@@ -45,7 +45,7 @@ Randomized experimental study; 45 students assigned to the experiential treatmen
 
 
 ## Related Claims
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [A serious digital game produced no statistically significant effect on secondary students' animal science competence, as measured by a swine health and management examination, compared with lecture and discussion](dgbl-no-significant-effect-animal-science-competence.md) — related
 - [Practical performance shows a statistically significant low correlation with student motivation](practical-performance-low-correlation-motivation.md) — related
 - [Successful-intelligence performance measures, as a system, are not related to student motivation](performance-measures-not-related-to-motivation.md) — related

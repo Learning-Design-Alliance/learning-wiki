@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers
-description: A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers
+title: "After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests"
+description: "After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests"
 id: life-science-examples-increase-interest-and-relevance
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1305.1398"
     title: "O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://doi.org/10.48550/arXiv.1305.1398"
     author: "O'Shea, B., Terry, L., & Benenson, W."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers
+# After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` 9 of 15 interviewed students could provide specific and physically correct examples connecting physics to their interests. [→ O'Shea 2013](#oshea-2013)
+`q1 i?` 9 of 15 interviewed students could provide specific and physically correct examples connecting physics to their interests. [→ O'Shea 2013](#oshea-2013)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://doi.org/10.48550/arXiv.1305.1398
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r2`
+`q1 · i? · the article prints no effect size for this finding` · `design · r2`
 
-Post-semester interviews conducted by a co-author with no course association; interviewees demonstrated examples such as suspensory ligaments and spring stretching, and 4 of 15 reported discussing course examples with people outside the course.
+Post-semester interviews conducted by a co-author with no course association, with no comparison group; nine interviewees were drawn at random from the roster and six from students the course faculty suggested. One example given linked suspensory ligaments to the stretching of springs, and 4 of 15 reported discussing course examples with people outside the course. In written course evaluations, 25 of 61 students mentioned the life science focus positively without being prompted.
 
 > "when asked to provide specific and physically correct examples connecting the physics they learned to their interests, 9 of the 15 students interviewed were able to do so."
 

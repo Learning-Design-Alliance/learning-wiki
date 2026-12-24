@@ -71,7 +71,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
 - [Teaching efficiency is impossible without continuous adjustment of the work to pupils' advancing attainments](../claims/continuous-adjustment-attainments-teaching-efficiency.md) [+W]
 - [Log analysis shows adaptive condition concentrates practice on unmastered concepts while random condition over-practices easy ones](../claims/bkt-adaptivity-log-practice-allocation.md) [+W]
-- [The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]
+- [Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]
 - [Difficulty adaptation significantly changed task correctness according to the strength and direction of adaptation (manipulation check)](../claims/difficulty-adaptation-manipulation-check-task-correctness.md) [~W]
 - [Knowledge-tracing mastery decisions are more equitable than fixed practice but can still under-serve some students when the learner model is fit to the aggregate population or makes wrong assumptions](../claims/knowledge-tracing-equity-depends-on-model-accuracy.md) [~W] — attached 2026-11-05 from Doroudi & Brunskill (2019), a simulation study: check that the mastery model's parameters suit each group of students, not only the population average.
 

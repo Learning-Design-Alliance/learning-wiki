@@ -44,7 +44,7 @@ A concrete teaching routine in which the teacher opens reading activities with w
 
 ## Claims
 
-- [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](../claims/prior-knowledge-questions-improve-reading-comprehension.md) [+W]
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](../claims/prior-knowledge-questions-improve-reading-comprehension.md) [+W]
 - [Pupils taught with prior knowledge questions showed greater involvement and participation in lessons](../claims/prior-knowledge-questions-increase-engagement.md) [+W]
 - [Post-test means favoured the prior knowledge questions group over the control group](../claims/prior-knowledge-questions-posttest-means.md) [+W]
 - [Experimental and control pupils showed equivalent reading ability at pre-test](../claims/prior-knowledge-questions-pretest-equivalence.md) [+W]

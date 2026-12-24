@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 - [Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL](bpbl-greater-knowledge-gain.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Students' self-directed learning is positively associated with their acceptance of blended learning in bPBL](self-directed-learning-predicts-blended-acceptance.md) — related
 - [Adding e-learning to PBL does not change students' perceptions of active participation or tutors' authority](bpbl-no-change-participation-tutor-authority.md) — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related

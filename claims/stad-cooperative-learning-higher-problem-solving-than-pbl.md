@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: ANCOVA T
 ## Related Claims
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
-- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
+- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
 - [Eighth-grade students taught mathematics with the PBL model using PMR achieved significantly higher mathematics achievement than students taught with the direct learning model](pbl-pmr-higher-math-achievement-than-direct-model.md) — related

@@ -51,7 +51,7 @@ In the cross-lagged SEM predicting 9th-grade outcomes from 8th-grade predictors,
 - [8th grade growth mindset and academic behavior self-reports positively predicted 9th grade on-track status; performance avoidance did not](mindset-behavior-predict-on-track-performance-avoidance-does-not.md) — related
 - [In a large urban district, 6th-grade SEL status is more frequently a significant predictor of being off track academically in 9th grade than SEL growth between 6th and 8th grade](sel-status-more-frequently-significant-predictor-off-track.md) — related
 - [Growth in self-management predicts 9th-grade off-track status above and beyond 6th-grade status on that construct](self-management-growth-predictive-beyond-status.md) — related
-- [No SEL construct status or growth significantly predicted chronic absenteeism in 9th grade after controlling for background characteristics](sel-no-prediction-chronic-absenteeism.md) — related
+- [Middle school growth in growth mindset, self-efficacy and self-management did not significantly predict 9th-grade chronic absenteeism](sel-no-prediction-chronic-absenteeism.md) — related
 - [Family climate and school attachment exert reciprocal positive influences on each other over the middle school years](family-climate-school-attachment-reciprocal-influences.md) — related
 - [School attachment predicts later school adjustment but not GPA; family climate shows only a marginal association with school adjustment and none with GPA](school-attachment-family-climate-school-adjustment-not-gpa.md) — related
 - [School attachment unidirectionally predicts increases in academic self-regulation over the middle school years](school-attachment-promotes-academic-self-regulation.md) — related

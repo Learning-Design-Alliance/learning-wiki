@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3758/s13423-020-01853-1"
     title: "Mar, R. A., Li, J., Nguyen, A. T. P., & Ta, C. P. (2021). Memory and comprehension of narrative versus expository texts: A meta-analysis. Psychonomic Bulletin & Review. https://doi.org/10.3758/s13423-020-01853-1"
     author: "Mar, R. A., Li, J., Nguyen, A. T. P., & Ta, C. P."
-    q: 3
+    q: 4
     i: 2
     kind: quant-synthesis
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across 150 effect-sizes from true experiments, memory and comprehension of narrative texts was superior to that for expository texts, g = .55, 95% CI [.31, .79]. [→ Mar 2021](#mar-2021)
+`q4 i2` Across 150 effect-sizes from true experiments, memory and comprehension of narrative texts was superior to that for expository texts, g = .55, 95% CI [.31, .79]. [→ Mar 2021](#mar-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mar, R. A., Li, J., Nguyen, A. T. P., & Ta, C. P. (2021). Memory and comprehension of narrative versus expository texts: A meta-analysis. Psychonomic Bulletin & Review. https://doi.org/10.3758/s13423-020-01853-1
 
-`q3 · i2` · `quant-synthesis · r3`
+`q4 · i2` · `quant-synthesis · r3`
 
-Three-level random-effects meta-analysis of 150 effect-sizes from 37 articles, 78 samples and 33,078 participants, with cluster-robust standard errors. The pooled estimate was g = .55, described as "just more than half a standard deviation in magnitude".
+Three-level random-effects meta-analysis of 150 effect-sizes from 37 articles, 78 samples and 33,078 participants, with cluster-robust standard errors. The pooled estimate was g = .55, described as "just more than half a standard deviation in magnitude". Effects varied widely (total I² = 98%), and the authors found evidence of publication bias.
 
 > "Our three-level random-effects meta-analysis of 150 effect-sizes found that, on average, memory and comprehension of narrative texts was superior to that for expository texts. The mean effect-size was a Hedge 's g of .55, with a 95% CI ranging from .31 to .79, p <. 0 0 1"
 

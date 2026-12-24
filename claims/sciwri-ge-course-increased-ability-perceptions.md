@@ -49,5 +49,5 @@ Summary bar chart of coded pre/post open-ended survey changes for a sample of N=
 
 ## Related Claims
 - [Student confidence in writing about a new scientific discovery increased, with 9 students feeling more confident post-course](sciwri-increased-confidence-writing-discovery.md) — related
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Substantial content-knowledge gains are achievable for non-science majors in courses built on research-verified, active-engagement curricula](active-engagement-content-gains-non-majors.md) — a broader claim this one bears on

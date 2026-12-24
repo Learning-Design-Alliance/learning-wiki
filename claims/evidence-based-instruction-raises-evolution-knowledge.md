@@ -48,6 +48,6 @@ In the same quasi-experimental model of 819 students, the printed end-of-semeste
 ## Related Claims
 - [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
 - [Incoming students' creationist reasoning, evolution knowledge, and perceived conflict were intercorrelated in the first week of class](incoming-evolution-constructs-correlate-week-one.md) — related
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — a broader claim this one bears on
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — a broader claim this one bears on
 - [A reconciliation module increased evolution acceptance at five of eight religiously affiliated institutions, with gains varying across I-SEA subscales](reconciliation-module-evolution-acceptance-gains.md) — related
 - [Elaborated conceptual and procedural feedback lead to higher achievement than no feedback, but not to significantly higher achievement than knowledge-of-result feedback](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related

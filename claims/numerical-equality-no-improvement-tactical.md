@@ -47,6 +47,6 @@ Pairwise contrasts of the 14-session numerical-equality intervention (Interventi
 ## Related Claims
 - [Low skill-level youth footballers improved only in pass execution, and only between the first and last phases, after both interventions](low-skill-group-delayed-execution-only-gain.md) — related
 - [Pass decision-making and execution differed from Pre-intervention 1 to Intervention 1 in average skill-level youth footballers during a small-sided games program with numerical superiority in attack (single-group pre-post observation)](numerical-superiority-improves-tactical-behaviour-average-skill.md) — related
-- [Both skill-level groups showed significant overall change across the four study phases in decision-making and execution](omnibus-multivariate-change-both-groups.md) — reports the opposite
+- [Passing decisions and execution changed across four phases that included games-based training in both an average-skill and a low-skill under-12 football team](omnibus-multivariate-change-both-groups.md) — reports the opposite
 - [Comparative studies commonly show TGAs improving tactical skill, skill execution, affective, procedural knowledge and/or physical activity, while TAs improve skill execution and technical skill](tga-vs-ta-outcome-patterns-pe-review.md) — related
 - [Total number of tactical actions in small-sided games did not differ significantly across groups over time](total-tactical-actions-no-significant-difference.md) — related

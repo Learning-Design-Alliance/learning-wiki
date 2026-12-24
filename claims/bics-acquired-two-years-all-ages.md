@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.18806/tesl.v23i2.57"
     title: "Roessingh, H. (2006). BICS-CALP: An Introduction for Some, a Review for Others. TESL Canada Journal/Revue TESL du Canada, 23(2), Spring 2006. https://doi.org/10.18806/tesl.v23i2.57"
     author: Roessingh, H.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2011**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` ESL learners acquire BICS-level language in about two years for all ages on arrival and various L1s, in incremental steps after the silent period. [→ Roessingh 2006](#roessingh-2006)
+`q1 i?` The author reports general agreement that ESL learners acquire BICS-level (everyday conversational) language in about two years for all ages on arrival and various L1s, in incremental steps after the silent period. [→ Roessingh 2006](#roessingh-2006)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Roessingh, H. (2006). BICS-CALP: An Introduction for Some, a Review for Others. TESL Canada Journal/Revue TESL du Canada, 23(2), Spring 2006. https://doi.org/10.18806/tesl.v23i2.57
 
-`q2 · i?` · `review · r1`
+`q1 · i?` · `review · r1`
 
 The author reports, as a matter of general agreement in the field, that "BICS-level language (above the surface) can be acquired in about two years" regardless of arrival age or L1. No study design or effect size is printed for this statement.
 

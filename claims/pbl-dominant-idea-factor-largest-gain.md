@@ -46,4 +46,4 @@ Descriptive comparison of per-factor pre-test, post-test and gain averages in Ta
 
 ## Related Claims
 - [PBL was superior to conventional teaching on every measured lateral thinking factor](pbl-superior-on-all-four-lateral-factors.md) — a broader claim this one bears on
-- [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](pbl-higher-lateral-thinking-gains-biology.md) — a broader claim this one bears on
+- [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](pbl-higher-lateral-thinking-gains-biology.md) — a broader claim this one bears on

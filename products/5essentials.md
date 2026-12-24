@@ -65,7 +65,7 @@ A school-improvement measurement framework developed by the University of Chicag
 - **School survey profiles comparing a school to demographically similar schools and system trends over time**: The report's display format charts a school's score on each measure across five survey years alongside two reference trends. It "compares your school both to other schools that are demographically similar to yours, and to the Chicago public school system as a whole," with a gray box marking the middle two-thirds of schools and a star locating the school's standing. Time-trend data show whether reform efforts are improving, and trend bands distinguish somewhat from substantially above- or below-average reports. (Luppescu et al. (2003))
 
 ### Claims
-- [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](../claims/tech-pd-own-use-influence-grow.md) [+M]
+- [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](../claims/tech-pd-own-use-influence-grow.md) [+M]
 - [Principal support for Grow predicts teacher Grow use above and beyond teacher demographics and technology factors](../claims/principal-support-predicts-teacher-grow-use.md) [+M]
 - [Schools high on both personalism and academic press show substantially higher student academic engagement than schools high on either alone](../claims/personalism-plus-academic-press-elevates-engagement.md) [+M]
 - [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
@@ -84,7 +84,7 @@ A school-improvement measurement framework developed by the University of Chicag
 - [Teachers whose leaders prioritized at least one organizational capacity lever reported greater confidence and satisfaction with Skyline materials](../claims/leader-investment-lever-teacher-confidence-satisfaction-skyline.md) [+M]
 - [School leaders allocated resources to expand organizational capacity around adoption and implementation of the Skyline ELA curriculum in grades K-2](../claims/leaders-allocated-resources-expand-organizational-capacity-skyline.md) [+M]
 - [Student-reported safety and classroom behavior are more positive in top-quartile schools, and students feel less safe outside school than inside](../claims/student-safety-behavior-quartile-differences.md) [+W]
-- [Teacher-parent interaction and trust are lower in bottom-quartile schools, and even top-rated schools show limited very strong trust](../claims/teacher-parent-interaction-trust-differences.md) [+W]
+- [In Chicago's lowest-rated schools for teacher-parent trust, two-thirds of teachers report minimal or no trust, and even in the highest-rated schools only 27 percent report very strong trust](../claims/teacher-parent-interaction-trust-differences.md) [+W]
 - [Teacher-reported trust and influence vary sharply between top- and bottom-quartile schools on leadership measures](../claims/teacher-trust-influence-quartile-differences.md) [+W]
 - [Schools strong in the five essential supports are more likely to improve academically](../claims/essential-supports-strength-linked-academic-improvement.md) [+M]
 - [Principals in improving schools actively reach out to teachers, parents, and community leaders and coordinate programs strategically](../claims/improving-school-principals-reach-out-coordinate-programs.md) [+W]
@@ -439,7 +439,7 @@ The report organizes its school measures under an 'Overview of the Five Essentia
 ### Claims
 
 - [Student-reported safety and classroom behavior are more positive in top-quartile schools, and students feel less safe outside school than inside](../claims/student-safety-behavior-quartile-differences.md) [+W]
-- [Teacher-parent interaction and trust are lower in bottom-quartile schools, and even top-rated schools show limited very strong trust](../claims/teacher-parent-interaction-trust-differences.md) [+W]
+- [In Chicago's lowest-rated schools for teacher-parent trust, two-thirds of teachers report minimal or no trust, and even in the highest-rated schools only 27 percent report very strong trust](../claims/teacher-parent-interaction-trust-differences.md) [+W]
 - [Teacher-reported trust and influence vary sharply between top- and bottom-quartile schools on leadership measures](../claims/teacher-trust-influence-quartile-differences.md) [+W]
 
 ## Related Theories

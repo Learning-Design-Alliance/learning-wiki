@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions"
-description: "Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions"
+title: "Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones"
+description: "Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones"
 id: story-friends-iterative-revision-findings
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions
+# Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -37,7 +37,7 @@ Kelley, E. S., Goldstein, H., Spencer, T. D., & Sherman, A. (2015). Effects of a
 
 `q1 · i?` · `causal · r1`
 
-Authors' report of findings from earlier iterations of Story Friends (Spencer et al., 2013 and unpublished pilots) that informed revisions to program materials; no effect size is printed. Five rarely learned words were replaced and lessons for seven words revised.
+Authors' report of findings from earlier iterations of Story Friends (Spencer et al., 2013 and unpublished pilots) that informed revisions to program materials; no data or effect size is printed. Pre-story questions, on which children gained least, were replaced with questions embedded in the story, and literal questions, which children could often answer at pretest, were replaced with inferential ones. Five rarely learned words were replaced and lessons for seven words revised.
 
 > "we found that lessons that included photograph examples, as opposed to illustrations, were more successful in providing clear contexts for word meanings."
 

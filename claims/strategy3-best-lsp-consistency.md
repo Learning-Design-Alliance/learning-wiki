@@ -47,5 +47,5 @@ Simulation experiments (10 executions each) comparing three reinforcement strate
 
 ## Related Claims
 - [Cold-start initialization converges faster than starting from an inconsistent student model](cold-start-faster-than-inconsistent-model.md) — related
-- [Consistent student models reduce learning problems and raise average performance, supporting reuse of student models across courses](consistent-model-improves-performance.md) — related
+- [In a simulation, starting with a student model that already matched the simulated student's learning styles gave fewer learning problems and higher average performance](consistent-model-improves-performance.md) — related
 - [Strong unmet learning-style preferences produce stronger negative effects on performance than moderate or weak unmet preferences](strong-preferences-stronger-mismatch-effects.md) — related

@@ -45,4 +45,4 @@ Post-hoc Tukey HSD procedure (Sig. <0.05) on gain means of the three groups. Tab
 
 
 ## Related Claims
-- [There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills](significant-difference-among-inquiry-levels-2-3-4-process-skills.md) — a broader claim this one bears on
+- [Grade X classes taught with inquiry at Levels 2 and 3 gained more in science process skills than a class taught at Level 4, with no significant difference between Levels 2 and 3](significant-difference-among-inquiry-levels-2-3-4-process-skills.md) — a broader claim this one bears on

@@ -38,7 +38,7 @@ Farshid Tayari Ashtiani & Amir Mahdavi Zafarghandi. (2015). The Effect of Englis
 
 `q1 · i?` · `causal · r2`
 
-The article's literature review establishes that connected speech is "the natural way we speak, linking together and emphasizing certain words, rather than each word standing alone" (Griffee, 1995), and that its absence makes non-native speech sound choppy and unnatural.
+The article did not test this; its literature review cites earlier authors for the view that connected speech is "the natural way we speak, linking together and emphasizing certain words, rather than each word standing alone" (Griffee, 1995), and that its absence makes non-native speech sound choppy and unnatural.
 
 > "Non-existence of connected speech could engender the speech of a non-native speaker sounds choppy and unnatural and discourage the listener (Brown, 2001; Celce-Murcia et al., 1996)."
 

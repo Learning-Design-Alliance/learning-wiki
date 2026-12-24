@@ -38,7 +38,7 @@ The authors recommend leveraging ongoing AIED work on discourse analytics, refle
 
 ## Claims
 
-- [Knowledge-building discourse improved significantly from before to during reflective assessment, with students contributing more explanation-seeking questions, explanations, and metacognitive questions and statements.](../claims/discourse-improved-during-reflective-assessment.md) [+M]
+- [In one class of low-achieving students, notes written during reflective assessment held relatively more explanation-seeking questions, explanations, and metacognitive questions and statements than notes written before it](../claims/discourse-improved-during-reflective-assessment.md) [+M]
 - [In activity-logging field studies, even anonymized data export was refused by a majority of participants, and named-author mood sharing was accepted by most participants](../claims/privacy-behavior-activity-vs-mood-cases.md) [+W]
 - [Manual tracking cases showed no substantial privacy concerns while automatic activity-tracking cases raised consistent privacy concerns](../claims/manual-tracking-user-control-privacy.md) [+W]
 - [Learning is not an a priori shared goal of stakeholders in informal workplace learning settings, which undermines trust in data collection for learning](../claims/learning-non-shared-goal-workplace.md) [+W]

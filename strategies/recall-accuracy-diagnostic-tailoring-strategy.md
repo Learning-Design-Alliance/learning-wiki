@@ -45,7 +45,7 @@ The article recommends that educators exploit recall accuracy data collected by 
 - [Quiz-only testing with open-ended questions produced a modest but statistically significant increase in recall accuracy across spaced sessions](../claims/quiz-only-modest-recall-increase.md) [+M]
 - [Recall accuracy evolved in accordance with learning factors, supporting its consistency with knowledge retention without proving the relationship](../claims/recall-accuracy-consistent-with-retention.md) [~W]
 - [Session was the main driver of recall accuracy variance in the study-quiz group, while flashcard differences dominated in the quiz group](../claims/recall-accuracy-variance-components.md) [+M]
-- [Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2](../claims/study-quiz-group-higher-recall-accuracy.md) [+M]
+- [Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session](../claims/study-quiz-group-higher-recall-accuracy.md) [+M]
 
 ## Related Strategies
 

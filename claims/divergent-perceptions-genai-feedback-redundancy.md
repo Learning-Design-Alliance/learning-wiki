@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.18608/jla.2025.8609"
     title: "Jin, F. J.-Y., Maheshi, B., Lai, W., Li, Y., Gasevic, D., Chen, G., Charwat, N., Chan, P. W. K., Martinez-Maldonado, R., Gašević, D., & Tsai, Y.-S. (2025). Students' Perceptions of Generative AI-Powered Learning Analytics in the Feedback Process: A Feedback Literacy Perspective. Journal of Learning Analytics, 12(1), 152-168. https://doi.org/10.18608/jla.2025.8609"
     author: "Jin, F. J.-Y., Maheshi, B., Lai, W., Li, Y., Gasevic, D., Chen, G., Charwat, N., Chan, P. W. K., Martinez-Maldonado, R., Gašević, D., & Tsai, Y.-S."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` While some students appreciated the GenAI functionalities, others found them redundant when they perceived the feedback as clear and easy to understand. [→ Jin 2025](#jin-2025)
+`q1 i?` While some students appreciated the GenAI functionalities, others found them redundant when they perceived the feedback as clear and easy to understand. [→ Jin 2025](#jin-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Jin, F. J.-Y., Maheshi, B., Lai, W., Li, Y., Gasevic, D., Chen, G., Charwat, N., Chan, P. W. K., Martinez-Maldonado, R., Gašević, D., & Tsai, Y.-S. (2025). Students' Perceptions of Generative AI-Powered Learning Analytics in the Feedback Process: A Feedback Literacy Perspective. Journal of Learning Analytics, 12(1), 152-168. https://doi.org/10.18608/jla.2025.8609
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Thematic analysis of student perceptions, triangulated with usage trace data, from the study's 18 participants across information technology, education, business and economics, and engineering. Students diverged: some "appreciated the GenAI functionalities", others "found them redundant".
 

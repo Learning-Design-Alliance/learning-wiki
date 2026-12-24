@@ -46,7 +46,7 @@ Matthias Conrad, David Kablitz, Stephan Schumann. (2024). Learning effectiveness
 
 `q3 · i?` · `review · r2`
 
-Review analysis comparing IVR environments classified as active per the ICAP framework (Fig. 6). The review reports this environment type is "on par with or superior to" other media, with a clear trend favoring IVR for procedural knowledge.
+Review analysis comparing IVR environments classified as active per the ICAP framework (Fig. 6). The review reports this environment type is "on par with or superior to" other media. For procedural knowledge most studies showed no difference, though the authors see a clear trend in favor of IVR. The comparison counts studies and pools no effect sizes.
 
 > "While these scenarios also show a somewhat mixed picture, the use of IVR in learning environments with active learner engagement is on par with or superior to other types of media (see Fig. 6)."
 
@@ -56,7 +56,7 @@ Matthias Conrad, David Kablitz, Stephan Schumann. (2024). Learning effectiveness
 
 `q3 · i?` · `review · r3`
 
-Review analysis of passive-engagement IVR environments (Fig. 5). The review reports the majority of studies show no difference, with some studies reporting relative superiority and others relative inferiority of IVR.
+Review analysis of passive-engagement IVR environments (Fig. 5). The review reports the majority of studies show no difference, with some studies reporting relative superiority and others relative inferiority of IVR. For declarative knowledge, more studies found a disadvantage for IVR.
 
 > "This comparison shows that the majority of studies report no difference in the learning success achieved with IVR compared to other types of media (see Fig. 5)."
 

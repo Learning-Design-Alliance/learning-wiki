@@ -39,7 +39,7 @@ The authors recommend delivering subject-specific mentor PD as a short online as
 ## Claims
 
 - [The VAS steps encouraged explicit engagement with mathematics education research, reflection on teaching practices, and application of research-informed strategies among mentor course participants](../claims/vas-steps-encouraged-research-engagement-and-reflection.md) [+W]
-- [MOOCs failed to deliver on their proponents' promises of transforming higher education](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
+- [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
 
 ## Related Strategies
 

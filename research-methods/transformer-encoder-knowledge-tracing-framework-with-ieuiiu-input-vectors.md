@@ -31,7 +31,7 @@ A deep knowledge tracing framework for the ASSISTments dataset that predicts stu
 - [The single-head base model (Model 1) outperformed the more complex Model 2, suggesting overfitting in the larger architecture](../claims/model1-outperforms-complex-model2.md) [+M]
 - [Ablation study: removing any component lowers evaluation AUC, and removing all additional features yields the lowest public and private AUCs](../claims/ablation-all-features-maximize-auc.md) [+M]
 - [Single instances of help-seeking actions (answer requested, explanation requested) carry more predictive information than single correct or open responses (ISA)](../claims/isa-help-seeking-more-informative-than-correct-response.md) [+M]
-- [The proposed Transformer-based framework achieved first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset](../claims/transformer-kt-first-place-edm-cup-2023.md) [+M]
+- [An ensemble of four Transformer-based knowledge tracing models took first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset, and the best single model did as well without ensembling](../claims/transformer-kt-first-place-edm-cup-2023.md) [+M]
 - [NCA scores of IIU input vectors order action types identically to the main-effects ordering (Spearman's ρ = 1)](../claims/nca-scores-align-with-main-effects.md) [+M]
 - [In artificial action logs, \"answer requested\" yields the lowest average predicted probability of a correct end-of-unit response, below even \"wrong response\"](../claims/answer-requested-lowest-main-effect.md) [+M]
 
@@ -71,7 +71,7 @@ A deep knowledge tracing framework for the ASSISTments dataset that predicts stu
 - [The single-head base model (Model 1) outperformed the more complex Model 2, suggesting overfitting in the larger architecture](../claims/model1-outperforms-complex-model2.md) [+M]
 - [Ablation study: removing any component lowers evaluation AUC, and removing all additional features yields the lowest public and private AUCs](../claims/ablation-all-features-maximize-auc.md) [+M]
 - [Single instances of help-seeking actions (answer requested, explanation requested) carry more predictive information than single correct or open responses (ISA)](../claims/isa-help-seeking-more-informative-than-correct-response.md) [+M]
-- [The proposed Transformer-based framework achieved first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset](../claims/transformer-kt-first-place-edm-cup-2023.md) [+M]
+- [An ensemble of four Transformer-based knowledge tracing models took first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset, and the best single model did as well without ensembling](../claims/transformer-kt-first-place-edm-cup-2023.md) [+M]
 - [NCA scores of IIU input vectors order action types identically to the main-effects ordering (Spearman's ρ = 1)](../claims/nca-scores-align-with-main-effects.md) [+M]
 - [In artificial action logs, \"answer requested\" yields the lowest average predicted probability of a correct end-of-unit response, below even \"wrong response\"](../claims/answer-requested-lowest-main-effect.md) [+M]
 

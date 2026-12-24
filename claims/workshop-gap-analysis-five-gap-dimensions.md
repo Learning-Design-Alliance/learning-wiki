@@ -47,4 +47,4 @@ Qualitative gap analysis of presentation slides and notes from a two-day worksho
 
 ## Related Claims
 - [AI integration in online learning raises interconnected challenges of academic integrity, equity and bias, ethics and privacy, and institutional policy gaps](ai-online-learning-challenges-integrity-equity-privacy-policy.md) — related
-- [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](service-term-international-comprehensibility.md) — related
+- [International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards](service-term-international-comprehensibility.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs
-description: Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs
+title: "Residents' skills or knowledge scores rose after two gamified simulation programmes described in a review, and in one the initial skill gap between residents closed"
+description: "Residents' skills or knowledge scores rose after two gamified simulation programmes described in a review, and in one the initial skill gap between residents closed"
 id: gamification-improves-resident-training-engagement
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs
+# Residents' skills or knowledge scores rose after two gamified simulation programmes described in a review, and in one the initial skill gap between residents closed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Cardiothoracic surgery residents in a voluntary six-week gamified simulation training increased competency, and the baseline skill disparity among residents was nonexistent after six weeks. [→ Kim T. Edward 2019](#kim-t-edward-2019)
-`q2 i?` Team-competition gamification of a point-of-care ultrasound curriculum improved residents' knowledge, technical skills, image interpretation, and patient management, with added camaraderie and communication benefits. [→ Kim T. Edward 2019 (2)](#kim-t-edward-2019-2)
+`q2 i?` Team-competition gamification of a point-of-care ultrasound curriculum was followed by better knowledge of basic ultrasound technique, image interpretation and patient management among emergency medicine residents, with better camaraderie and communication also reported. [→ Kim T. Edward 2019 (2)](#kim-t-edward-2019-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Kim T. Edward, Tsui Ban C.H. (2019). Simulation-based ultrasound-guided regional
 
 `q2 · i?` · `causal · r1`
 
-The review reports a study (Enter et al.) of voluntary six-week simulation-based coronary anastomosis training tied to a live competition; residents "increased their competency in task performance" and initial poor performers caught up via self-initiated training.
+The review reports a study (Enter et al.) of voluntary six-week simulation-based coronary anastomosis training tied to a live competition; residents "increased their competency in task performance" and initial poor performers appeared to catch up through self-initiated training. The review mentions no comparison group.
 
 > "the baseline disparity in skill level observed among residents was nonexistent after six weeks, suggesting that initial poor performers were able to catch up with more skilled residents by engaging in self-initiated training."
 
@@ -56,7 +56,7 @@ Kim T. Edward, Tsui Ban C.H. (2019). Simulation-based ultrasound-guided regional
 
 `q2 · i?` · `review · r2`
 
-The review reports a study (Lobo et al.) integrating team competition into a simulation-based point-of-care ultrasound curriculum for emergency medicine residents; participation "resulted in improved knowledge of basic ultrasound technical skills, image interpretation, and patient management", plus improved camaraderie.
+The review reports a study (Lobo et al.) integrating team competition into a simulation-based point-of-care ultrasound curriculum for emergency medicine residents; participation "resulted in improved knowledge of basic ultrasound technical skills, image interpretation, and patient management", plus improved camaraderie and communication. The review mentions no comparison group.
 
 > "Resident participation resulted in improved knowledge of basic ultrasound technical skills, image interpretation, and patient management."
 

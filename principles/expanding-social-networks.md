@@ -145,10 +145,9 @@ Ties formed, ties used, reduced isolation, persistence, and employment or settle
 
 ## Claims
 
-- [Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner](../claims/contact-duration-predicts-new-collaboration-partner-selection.md) [+W]
-- [The multi-step activity proved usable, fostered workplace connections, and engaged teacher and students](../claims/tapacarp-activity-usable-workplace-engagement.md) [+W]
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](../claims/contact-duration-predicts-new-collaboration-partner-selection.md) [+W]
+- [A multi-step carpentry activity with a tangible interface was usable in three classes and prompted teacher-led links to the workplace, but test gains did not differ from a control class](../claims/tapacarp-activity-usable-workplace-engagement.md) [+W]
 - [Schools enlisted all staff, including non-instructional staff, as communication resources, opening additional school-family channels](../claims/all-staff-family-communication-channels.md) [~W]
-- [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](../claims/west-kern-student-climate-survey-outcomes.md) [~W]
 - [The social network perspective rests on three assumptions: interdependence, relationships as resource exchanges, and structure enabling or constraining access to resources](../claims/social-network-perspective-three-assumptions.md) [+W]
 - [Buddies reported that the SBS scheme gave reassurance of not being alone and a friendly, non-intimidating learning environment](../claims/buddies-reported-reassurance-and-non-intimidating-environment.md) [+W]
 

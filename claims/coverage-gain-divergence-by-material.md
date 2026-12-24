@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant"
-description: "Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant"
+title: "Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant"
+description: "Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant"
 id: coverage-gain-divergence-by-material
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1136612"
     title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612"
     author: Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1136612"
     title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612"
     author: Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant
+# Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Among learners covering 79% or more of the material, CM learners achieved higher gain scores (12 percentage points) than PM learners (8.85), a significant difference. [→ Brahm Fleisch 2011](#brahm-fleisch-2011)
-`q3 i?` Among learners covering less than 79%, PM learners showed higher gains (7.72) than CM learners (6.61), a difference that was not statistically significant. [→ Brahm Fleisch 2011 (2)](#brahm-fleisch-2011-2)
+`q2 i?` Among learners covering 79% or more of the material, CM learners achieved higher gain scores (12 percentage points) than PM learners (8.85), a significant difference. [→ Brahm Fleisch 2011](#brahm-fleisch-2011)
+`q2 i?` Among learners covering less than 79%, PM learners showed higher gains (7.72) than CM learners (6.61), a difference that was not statistically significant. [→ Brahm Fleisch 2011 (2)](#brahm-fleisch-2011-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Coverage analysis of the RCT tracked through three classroom visits; Table 7 reports the >79% coverage gain difference between PM and CM groups as significant (p value of .00). No effect size printed.
+Coverage analysis within a trial that randomised 44 schools to a conventional textbook (Classroom Mathematics, CM) or a workbook (Primary Mathematics, PM); overall gains did not differ (8.62 versus 8.13 points, p = 0.29). Coverage was tracked through three classroom visits and was not assigned, so the learners compared within a coverage level are not randomised groups; Table 7 reports the >79% coverage gain difference between PM and CM groups as significant (p value of .00). No effect size printed.
 
 > "Also, those CM learners who covered 79% or more achieved higher gain scores (12 percentage points) than their PM counterparts (8.85)."
 
@@ -54,7 +54,7 @@ Coverage analysis of the RCT tracked through three classroom visits; Table 7 rep
 
 Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Same coverage analysis, <79% category: Table 7 reports the gain difference between the PM and CM groups as "not significant (p value of 0.06)". No effect size printed.
 

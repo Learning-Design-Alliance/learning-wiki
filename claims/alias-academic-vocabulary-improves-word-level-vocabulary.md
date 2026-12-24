@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students
-description: Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students
+title: "Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught"
+description: "Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught"
 id: alias-academic-vocabulary-improves-word-level-vocabulary
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ992411"
     title: "Lesaux, N. K., Kieffer, M. J., Kelley, J., & Russ, J. (2012). Effects of Academic Vocabulary Instruction for Linguistically Diverse Adolescents: Evidence from a Randomized Field Trial. American Educational Research Journal. https://eric.ed.gov/?id=EJ992411"
     author: "Lesaux, N. K., Kieffer, M. J., Kelley, J., & Russ, J."
-    q: 4
+    q: 3
     i: 2
     kind: causal
     rigour: 2
 ---
 
-# Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students
+# Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q4 i2` The intervention significantly improved academic word mastery (d = 0.41) and word associations/depth of word knowledge (d = 0.22). [→ Lesaux 2012](#lesaux-2012)
+`q3 i2` The intervention significantly improved academic word mastery (d = 0.41) and word associations/depth of word knowledge (d = 0.22). [→ Lesaux 2012](#lesaux-2012)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lesaux, N. K., Kieffer, M. J., Kelley, J., & Russ, J. (2012). Effects of Academic Vocabulary Instruction for Linguistically Diverse Adolescents: Evidence from a Randomized Field Trial. American Educational Research Journal. https://eric.ed.gov/?id=EJ992411
 
-`q4 · i2` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Cluster-randomized field trial with 2,082 sixth-grade students in 14 urban middle schools; multilevel models accounting for nesting within teachers. The intervention significantly improved "academic word mastery (d = 0.41)" and "depth of word knowledge (d = 0.22)."
+Cluster-randomized field trial with 2,082 sixth-grade students in 14 urban middle schools; 50 teachers were randomly assigned within school blocks, and multilevel models accounted for nesting within teachers. Both tests were researcher-made and drew on words taught in the 20-week program. The intervention significantly improved "academic word mastery (d = 0.41)" and "depth of word knowledge (d = 0.22)."
 
 > "the main effect of treatment was significant for a measure of academic word mastery (d = 0.41; p < .0001); word associations, a measure of depth of word knowledge (d = 0.22; p < .0001)"
 

@@ -46,7 +46,6 @@ Descriptive classification by educational level and competence level (Table 3) f
 
 
 ## Related Claims
-- [MOOC participants self-assess predominantly at the advanced competency level, with very similar level distributions across all four OER competency modules](mooc-oer-competencies-mostly-advanced-similar-across-modules.md) — related
 - [Teachers' educational level was statistically associated with their responses on three of 37 OER-competency survey items, though the definition-of-elements association is weak and non-linear](three-oer-competencies-depend-on-education-level.md) — a broader claim this one bears on
 - [Most teachers report precise identification of OER sources plus at least two diffusion improvements when implementing a diffusion strategy](oer-diffusion-strategy-implementation-self-reports.md) — related
 - [University students and teachers generally show basic or intermediate digital competence, with safety a weakness](digital-competence-basic-medium-level-safety-weakness.md) — related

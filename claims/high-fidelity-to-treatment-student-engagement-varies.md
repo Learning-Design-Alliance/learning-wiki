@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment
-description: Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment
+title: "Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise"
+description: "Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise"
 id: high-fidelity-to-treatment-student-engagement-varies
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment
+# Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Using the Fidelity to Treatment index, treated students showed high levels of fidelity to the cognitive process of values affirmation. [→ Bradley 2015](#bradley-2015)
-`q3 i?` Variation in student engagement existed regardless of whether students were assigned to treatment or control. [→ Bradley 2015 (2)](#bradley-2015-2)
+`q3 i?` Variation in student engagement existed regardless of whether students were assigned to treatment or control, and both student and teacher engagement declined notably by the fourth exercise. [→ Bradley 2015 (2)](#bradley-2015-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Bradley, D., Crawford, E., & Dahill-Brown, S. E. (2015). Fidelity of Implementat
 
 `q3 · i?` · `causal · r2`
 
-Content analysis of student responses across the trial found engagement varied in both treatment and control conditions, indicating engagement differences were not confined to the treated group.
+Content analysis of student responses across the trial found engagement varied in both treatment and control conditions, indicating engagement differences were not confined to the treated group. The authors also report notable declines in student and teacher engagement by the fourth exercise.
 
 > "Further, we find that variation in student engagement exists regardless of condition assignment."
 

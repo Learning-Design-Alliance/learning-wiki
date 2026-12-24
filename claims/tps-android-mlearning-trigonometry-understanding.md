@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching
-description: Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching
+title: "Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching"
+description: "Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching"
 id: tps-android-mlearning-trigonometry-understanding
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching
+# Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,12 +37,12 @@ Jelatu, S., Kurniawan, Y., Kurnila, V. S., Mandur, K., & Jundu, R. (2019). Colla
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study with control class without pre-test; 40 experimental students taught with TPS plus Android m-Learning and 40 controls taught expository. Group means were 82.25 versus 77.25, and the learning main effect was significant, F = 9.348, Sig. = .003. The article reports "higher than those who are trained with conventional teaching."
+Quasi-experimental study with control class without pre-test; 40 experimental students taught with TPS plus Android m-Learning and 40 controls taught expository. The printed group means were 82.25 versus 77.25, although the subgroup means in the same table average about 80 and 75; either way the gap is about 5 points. The learning main effect was significant, F = 9.348, Sig. = .003. The article reports "higher than those who are trained with conventional teaching."
 
 > "Understanding of trigonometry concepts of students who are taught with collaboration TPS Learning Model and m -Learning based on Android is higher than those who are trained with conventional teaching."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 is inconsistent: experiment subgroup means of 86 and 74.50 (n = 20 each) average 80.25, not the printed 82.25; control means of 80.25 and 69.12 average 74.7, not 77.25. The ANOVA fits a gap of about 5 points.
 
 ## Related Claims
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related

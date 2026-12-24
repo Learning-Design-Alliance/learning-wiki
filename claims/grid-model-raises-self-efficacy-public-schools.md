@@ -46,7 +46,7 @@ Posthoc comparison following ANOVA of post-test MSLQ self-efficacy scores (Table
 
 ## Related Claims
 - [Grid Model curriculum shows no significant post-test effect on external goal orientation, learning control belief, or test anxiety](grid-model-no-effect-external-control-anxiety.md) — related
-- [Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum](grid-model-raises-internal-goal-orientation.md) — related
+- [Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum](grid-model-raises-internal-goal-orientation.md) — related
 - [Grid Model curriculum raises task value post-test scores of public-school students relative to controls](grid-model-raises-task-value-public-schools.md) — related
 - [Within the public-school experimental group, internal goal orientation and self-efficacy increased from pre-test to post-test](grid-model-public-within-group-gains.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related

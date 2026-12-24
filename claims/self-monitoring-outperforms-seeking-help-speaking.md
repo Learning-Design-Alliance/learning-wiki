@@ -46,5 +46,5 @@ Kruskal-Wallis comparison of the three groups (N=45; delayed post-test chi-squar
 
 ## Related Claims
 - [SRL through an intelligent tutoring system significantly improves EFL learners' speaking ability compared with traditional instruction](srl-its-improves-efl-speaking.md) — related
-- [Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run](srl-strategies-short-long-run-speaking-gains.md) — related
+- [EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later](srl-strategies-short-long-run-speaking-gains.md) — related
 - [Prior evidence on self-regulated learning and speaking proficiency is mixed, with one study finding significant effects and another only a weak relationship](mixed-prior-evidence-srl-speaking-proficiency.md) — related

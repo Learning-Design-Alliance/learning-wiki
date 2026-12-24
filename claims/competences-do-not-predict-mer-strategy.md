@@ -46,6 +46,6 @@ One-way MANOVA (Pillai's trace) comparing the three pre-test competence scores a
 
 ## Related Claims
 - [Among students with lower representational competence, using a diverse set of representations relates to higher learning, with this advantage diminishing as competence increases](competence-moderates-diverse-representation-benefit.md) — related
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [The four detected learning tactics differ significantly across all nine learning actions (MANOVA)](manova-significant-tactic-differences.md) — related
 - [High-school physics learners fall into four time-aggregated representation-selection strategies: no elaborated feedback, all three representations, verbal-dominant, and moderate mixed use](four-mer-selection-strategy-clusters.md) — related

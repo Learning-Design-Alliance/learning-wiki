@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training
-description: Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training
+title: "A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning"
+description: "A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning"
 id: home-microsurgery-training-similar-outcomes-cited
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training
+# A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
