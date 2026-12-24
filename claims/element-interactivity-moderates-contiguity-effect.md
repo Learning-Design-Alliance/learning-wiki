@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2006
-source_checked: 2026-10-14
+newest_evidence: 2024
 sources:
   - id: ginns-2006
     resource: "https://doi.org/10.1016/j.learninstruc.2006.10.001"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i2` · n=192 high school students, 64 alone and 128 in pairs
-> **Currency** · newest study 2006 · checked against its sources 2026-10-14 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Meta-analytic moderation testing shows effects coded as high element interactivity materials (d = 0.78) significantly exceed those for low element interactivity materials (d = 0.28), zcontrast = 3.09, p = 0.002. [→ Ginns 2006](#ginns-2006)
@@ -65,11 +64,12 @@ High school students in Ecuador (192, of whom 128 worked in pairs) studied compl
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For which material, media and testing conditions is integration worth most?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 review, 1 quant-synthesis, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which material, media and testing conditions is integration worth most?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q2 / q3 · quant-synthesis · r2 | i2; i?; i3 | this claim; [Contiguity effects show no statistically reliable difference between static and dynamic pr](static-dynamic-presentation-no-moderation.md) (qualifies); [Contiguity effects are larger under one-on-one testing (d = .89) than under group testing ](testing-format-moderates-contiguity-effect.md) (qualifies); [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05; i1 · small effect of integrated format for partly worked examples on the delayed test, partial eta squared 0.05 | this claim; [Split-attention worked examples lose their advantage over conventional practice, while int](split-attention-effect-in-worked-examples.md) (supports) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Split-attention worked examples lose their advantage over conventional practice, while int](split-attention-effect-in-worked-examples.md) (supports) |
 | [Gregorio Orlando 2026](https://doi.org/10.48550/arxiv.2609.38737) | q2 · causal · r1 | i? | [The authors of one robot-projection study interpret co-located AI guidance as most useful ](spatial-colocation-benefit-task-dependent.md) (qualifies) |
 | [Kalyuga 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 · review · r2 | i? | [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (qualifies) |

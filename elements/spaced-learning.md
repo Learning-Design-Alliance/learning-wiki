@@ -13,7 +13,7 @@ generated:
 # Spaced Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (16 for, 12 mixed, 1 against) · 26 studies (16 causal, 5 review, 4 quant-synthesis, 1 design), `q2`–`q4` · 5 of 26 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 31 studies (18 causal, 5 review, 4 quant-synthesis, 3 associational, 1 design), `q1`–`q4` · 6 of 31 report an effect size · 23 claims rest on one study
 
 ## Description
 Spaced learning is the element in which practice or review is distributed over time rather than massed together.

@@ -18,7 +18,7 @@ sources:
 # Spaced Repetition
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (26 for, 6 mixed) · 25 studies (11 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 5 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (26 for, 6 mixed) · 30 studies (16 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 7 of 30 report an effect size · 24 claims rest on one study
 
 ## Description
 Spaced repetition is the element in which key material is revisited at strategically increasing intervals rather than massed into a single session. It is useful when the aim is durable retention rather than short-term performance.

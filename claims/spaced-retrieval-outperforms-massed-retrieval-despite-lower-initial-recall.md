@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -35,13 +34,31 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: lyle-et-al-2022
+    resource: "https://doi.org/10.1007/s10648-022-09677-2"
+    title: "Lyle, K. B., Bego, C. R., Ralston, P. A. S., & Immekus, J. C. (2022). Spaced Retrieval Practice Imposes Desirable Difficulty in Calculus Learning. *Educational Psychology Review, 34*(3), 1799–1812. [https://doi.org/10.1007/s10648-022-09677-2](https://doi.org/10.1007/s10648-022-09677-2)"
+    author: "Lyle, K. B., Bego, C. R., Ralston, P. A. S., & Immekus, J. C."
+    q: 3
+    i: 1
+    n: 180 engineering undergraduates
+    kind: causal
+    rigour: 2
+  - id: bego-et-al-2024
+    resource: "https://doi.org/10.1186/s40594-024-00468-5"
+    title: "Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L. (2024). Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty? *International Journal of STEM Education, 11*(1), 9. [https://doi.org/10.1186/s40594-024-00468-5](https://doi.org/10.1186/s40594-024-00468-5)"
+    author: "Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L."
+    q: 3
+    i: "?"
+    n: 578 undergraduates in eight STEM courses
+    kind: causal
+    rigour: 2
 ---
 
 # Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 3 studies (5 entries) · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2024 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Roediger (2007a, Experiment 3), that a small spacing cut initial recall by about 25% but enhanced retention on final tests 10 min or 2 days later. [→ Karpicke 2017](#karpicke-2017)

@@ -18,7 +18,7 @@ sources:
 # Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 16 claims (9 for, 7 mixed) · 25 studies (11 causal, 7 review, 6 quant-synthesis, 1 design), `q1`–`q4` · 9 of 25 report an effect size · 8 claims rest on one study
+> **Evidence** · 16 claims (9 for, 7 mixed) · 31 studies (16 causal, 7 review, 6 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 10 of 31 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 

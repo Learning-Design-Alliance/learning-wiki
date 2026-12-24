@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: strong
-newest_evidence: 2021
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: latimier-2021
     resource: "https://doi.org/10.1007/s10648-020-09572-8"
@@ -19,13 +18,31 @@ sources:
     i: 0
     kind: quant-synthesis
     rigour: 2
+  - id: sonbul-et-al-2024
+    resource: "https://doi.org/10.1002/tesq.3364"
+    title: "Sonbul, S., Macis, M., & Gyllstad, H. (2024). The Effect of Equal Versus Expanding Spacing Practice on the Deliberate Learning of L2 Collocations. *TESOL Quarterly, 59*(3), 1446–1472. [https://doi.org/10.1002/tesq.3364](https://doi.org/10.1002/tesq.3364)"
+    author: "Sonbul, S., Macis, M., & Gyllstad, H."
+    q: 2
+    i: 1
+    n: 83 university students (27 equal, 25 expanding, 31 control)
+    kind: causal
+    rigour: 2
+  - id: kanayama-2020
+    resource: "https://doi.org/10.20581/arele.31.0_1"
+    title: "Kanayama, K. (2020). Is Expanding Spacing More Effective than Equal Spacing for L2 Vocabulary Learning? *ARELE: Annual Review of English Language Education in Japan, 31*, 1–16. [https://doi.org/10.20581/arele.31.0_1](https://doi.org/10.20581/arele.31.0_1)"
+    author: Kanayama, K.
+    q: 2
+    i: 2
+    n: 52 Japanese high school students
+    kind: causal
+    rigour: 1
 ---
 
 # Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i0` negligible
-> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r2` · `q2`–`q4` · `i0`–`i2`
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i0` Across 54 effect sizes, there was no significant difference between expanding and uniform spacing schedules of retrieval practice, g = 0.034, a negligible printed effect size. [→ Latimier 2021](#latimier-2021)

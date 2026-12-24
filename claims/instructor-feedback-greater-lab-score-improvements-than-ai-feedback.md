@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2024
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: er-2024
     resource: "https://doi.org/10.1111/bjet.13558"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: weidlich-et-al-2025
+    resource: "https://doi.org/10.1016/j.caeo.2025.100300"
+    title: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Merki, K. M. (2025). Teacher, peer, or AI? Comparing effects of feedback sources in higher education *Computers and Education Open, 9*, 100300. [https://doi.org/10.1016/j.caeo.2025.100300](https://doi.org/10.1016/j.caeo.2025.100300)"
+    author: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Merki, K. M."
+    q: 3
+    i: 3
+    n: 90 university students (31 teacher, 30 peer, 29 AI)
+    kind: causal
+    rigour: 2
+  - id: deriba-et-al-2026
+    resource: "https://doi.org/10.1007/s10209-025-01268-6"
+    title: "Deriba, F. G., Saqr, M., & Tukiainen, M. (2026). Does the impact of GenAI persist in learning? comparing AI and instructor feedback on accessibility. *Universal Access in the Information Society, 25*(1), 29. [https://doi.org/10.1007/s10209-025-01268-6](https://doi.org/10.1007/s10209-025-01268-6)"
+    author: "Deriba, F. G., Saqr, M., & Tukiainen, M."
+    q: 2
+    i: "?"
+    n: 81 computer science undergraduates
+    kind: causal
+    rigour: 1
+  - id: liu-shi-2026
+    resource: "https://doi.org/10.3389/fpsyg.2026.1918748"
+    title: "Liu, Y., & Shi, M. (2026). As effective as the teacher, but less motivating: a randomized controlled comparison of AI-generated and teacher feedback on students’ writing performance and intrinsic motivation. *Frontiers in Psychology, 17*, 1918748. [https://doi.org/10.3389/fpsyg.2026.1918748](https://doi.org/10.3389/fpsyg.2026.1918748)"
+    author: "Liu, Y., & Shi, M."
+    q: 3
+    i: 0
+    n: 190 undergraduates in the two feedback groups (287 analysed)
+    kind: causal
+    rigour: 2
 ---
 
 # In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i0`–`i3`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomised controlled trial, students who received instructor feedback improved their lab scores significantly more than students who received AI feedback, controlling for midterm scores (group coefficient −4.97, p = 0.04). [→ Er 2024](#er-2024)

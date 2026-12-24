@@ -17,7 +17,7 @@ sources:
 # Pair board-game play with concrete physical materials and measurement-focused activities for balanced mathematical reasoning gains
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 review), `q2`–`q3` · 4 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that early childhood educators supplement board games, which engage abstract and symbolic activity, with hands-on experiences for measurement. It advises that "Early childhood educators should integrate physical materials (e.g., rulers, cups, balance scales) and measurement-focused play (e.g., length or volume comparison, sand-timer activities) to promote more balanced mathematical reasoning gains." This addresses the limited measurement gains observed in the intervention.

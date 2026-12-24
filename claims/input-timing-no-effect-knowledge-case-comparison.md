@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-05
 sources:
   - id: julia-kienzler-2023
     resource: "https://doi.org/10.1007/s11251-023-09627-7"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible · n=181 secondary students, mean age 14.53
-> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Defining principles before versus after case comparison produced no significant difference in knowledge (ηp² = 0.003); the authors conclude that merely delaying information is not beneficial. [→ Julia Kienzler 2023](#julia-kienzler-2023)

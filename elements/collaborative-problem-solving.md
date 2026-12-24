@@ -13,7 +13,7 @@ generated:
 # Collaborative Problem-Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 52 claims (25 for, 26 mixed, 1 against) · 45 studies (11 associational, 10 causal, 7 theoretical, 6 review, 5 quant-synthesis, 4 qualitative, 2 design), `q1`–`q4` · 5 of 45 report an effect size · 50 claims rest on one study
+> **Evidence** · 52 claims (25 for, 26 mixed, 1 against) · 46 studies (11 associational, 10 causal, 7 theoretical, 6 quant-synthesis, 6 review, 4 qualitative, 2 design), `q1`–`q4` · 6 of 46 report an effect size · 49 claims rest on one study
 
 ## Description
 Collaborative problem-solving (CPS) places a small group of learners around a problem that no single member can solve alone, requiring them to pool knowledge, divide cognitive labor, negotiate approaches, and converge on a shared solution. It functions simultaneously as a content-learning activity and as practice in the social-cognitive skills — perspective-taking, task regulation, and joint reasoning — that the OECD treats as a distinct competency domain.

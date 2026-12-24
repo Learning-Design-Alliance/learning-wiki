@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-10
 sources:
   - id: terhi-vessonen-2026
     resource: "https://doi.org/10.1007/s10648-025-10112-5"
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 quant-synthesis `r2`, 1 review `r3` · `q2` · n=62 articles on pictures in test and problem-solving items
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students low in general mathematics performed better on text-only versions than with representational pictures, while students low in reading comprehension and visuospatial executive functioning performed better with representational pictures. [→ Terhi Vessonen 2026](#terhi-vessonen-2026)

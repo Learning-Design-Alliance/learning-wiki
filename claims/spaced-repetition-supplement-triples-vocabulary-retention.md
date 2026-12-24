@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2016
-source_checked: 2026-12-04
+newest_evidence: 2020
 sources:
   - id: evgeny-chukharev-hudilainen-and-tatiana-a-klepikova-2016
     resource: "https://doi.org/10.1558/cj.v33i3.26055"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: mclean-et-al-2013
+    resource: "https://doi.org/10.29140/jaltcall.v9n1.j149"
+    title: "McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. *The JALT CALL Journal, 9*(1), 79–98. [https://doi.org/10.29140/jaltcall.v9n1.j149](https://doi.org/10.29140/jaltcall.v9n1.j149)"
+    author: "McLean, S., Hogg, N., & Rush, T. W."
+    q: 2
+    i: 3
+    n: 182 first-year university students
+    kind: causal
+    rigour: 1
+  - id: muqaibal-2020
+    resource: "https://doi.org/10.48683/1926.00096634"
+    title: "Muqaibal, M. H. (2020). *Evaluating the effectiveness of spaced practice using computer-assisted language learning (CALL) in teaching and learning English vocabulary in the classroom: the case of Oman* [Doctoral dissertation, University of Reading]. [https://doi.org/10.48683/1926.00096634](https://doi.org/10.48683/1926.00096634)"
+    author: Muqaibal, M. H.
+    q: 2
+    i: 3
+    n: 96 low-proficiency college students
+    kind: causal
+    rigour: 2
 ---
 
 # Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On an end-of-semester paper-based posttest, vocabulary items the spaced-repetition tutor counted as fully learned received some credit at almost three times the rate of items taught only through conventional class and homework activities (50.1% vs. 16.9%, p < 0.001, one-tailed); across all experimental-group items the rate was 49.9%. [→ Evgeny Chukharev-Hudilainen and Tatiana A. Klepikova 2016](#evgeny-chukharev-hudilainen-and-tatiana-a-klepikova-2016)

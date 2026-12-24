@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -43,13 +42,40 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: glodowski-hayashi-2025
+    resource: "https://doi.org/10.1002/jaba.70012"
+    title: "Glodowski, K. R., & Hayashi, Y. (2025). Toward cross-disciplinary translation of the testing effect: A systematic replication. *Journal of Applied Behavior Analysis, 58*(3), 653-663. [https://doi.org/10.1002/jaba.70012](https://doi.org/10.1002/jaba.70012)"
+    author: "Glodowski, K. R., & Hayashi, Y."
+    q: 3
+    i: 3
+    n: 15 undergraduates, 14 in the exam analysis
+    kind: causal
+    rigour: 2
+  - id: greving-richter-2018
+    resource: "https://doi.org/10.3389/fpsyg.2018.02412"
+    title: "Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)"
+    author: "Greving, S., & Richter, T."
+    q: 3
+    i: "?"
+    n: 137 undergraduates
+    kind: causal
+    rigour: 2
+  - id: kenney-bailey-2021
+    resource: "https://doi.org/10.14434/josotl.v21i2.28650"
+    title: "Kenney, K. L., & Bailey, H. (2021). Low-Stakes Quizzes Improve Learning and Reduce Overconfidence in College Students. *Journal of the Scholarship of Teaching and Learning, 21*(2), 79-92. [https://doi.org/10.14434/josotl.v21i2.28650](https://doi.org/10.14434/josotl.v21i2.28650)"
+    author: "Kenney, K. L., & Bailey, H."
+    q: 2
+    i: "?"
+    n: 45 undergraduates
+    kind: causal
+    rigour: 1
 ---
 
 # Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 4 of 4 entries) · not reviewed by a person
+> **Evidence** · 4 studies (7 entries) · 3 causal `r1`–`r2`, 1 review `r3` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2025 · 4 of 7 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
@@ -135,15 +161,22 @@ One cognitive psychology class answered two to four short review questions at th
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (2 review, 1 associational, 1 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **12 distinct studies** (7 causal, 2 review, 2 associational, 1 quant-synthesis), `q2`–`q4`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim |
+| [Glodowski & Hayashi 2025](https://doi.org/10.1002/jaba.70012) | q3 · causal · r2 | i3 · large effects, d = 1.21 (5 questions) and 0.97 (10 questions) against no quiz | this claim |
+| [Greving & Richter 2018](https://doi.org/10.3389/fpsyg.2018.02412) | q3 · causal · r2 | i? | this claim |
+| [Kenney & Bailey 2021](https://doi.org/10.14434/josotl.v21i2.28650) | q2 · causal · r1 | i? | this claim |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (supports); [Being present for a clicker question predicts a higher likelihood of providing a homework ](clicker-presence-predicts-homework-explanation-quality.md) (supports) |
+| [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q3 · review · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
+| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exa](format-consistency-moderates-classroom-testing-effect.md) (qualifies) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2 | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
+| Woods & Andre 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
+| Andre et al. 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

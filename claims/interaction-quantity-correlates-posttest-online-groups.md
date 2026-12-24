@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2003
-source_checked: 2026-12-23
+newest_evidence: 2020
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -19,14 +18,32 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: lowes-et-al-2015
+    resource: "https://doi.org/10.18608/jla.2015.22.13"
+    title: "Lowes, S., Lin, P., & Kinghorn, B. (2015). Exploring the Link between Online Behaviours and Course Performance in Asynchronous Online High School Courses. *Journal of Learning Analytics, 2*(2), 169-194. [https://doi.org/10.18608/jla.2015.22.13](https://doi.org/10.18608/jla.2015.22.13)"
+    author: "Lowes, S., Lin, P., & Kinghorn, B."
+    q: 2
+    i: 2
+    n: 689 high school students
+    kind: associational
+    rigour: 2
+  - id: saqr-et-al-2020
+    resource: "https://doi.org/10.1038/s41598-020-71483-z"
+    title: "Saqr, M., Nouri, J., Vartiainen, H., & Tedre, M. (2020). Robustness and rich clubs in collaborative learning groups: a learning analytics study using network science. *Scientific Reports, 10*(1), 14445. [https://doi.org/10.1038/s41598-020-71483-z](https://doi.org/10.1038/s41598-020-71483-z)"
+    author: "Saqr, M., Nouri, J., Vartiainen, H., & Tedre, M."
+    q: 2
+    i: 2
+    n: one class of medical students (31 degrees of freedom in the correlations)
+    kind: associational
+    rigour: 1
 ---
 
 # Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 3 associational `r1`–`r2` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` A significant positive correlation was found between quantity of interactions and posttest score. [→ Brewer 2003](#brewer-2003)

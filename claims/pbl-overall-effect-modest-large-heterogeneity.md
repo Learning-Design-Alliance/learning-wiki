@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2023
+newest_evidence: 2025
 sources:
   - id: walker-2023
     resource: "https://doi.org/10.14434/ijpbl.v17i2.35844"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r1`–`r2` · `q2`–`q3` · `i1`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Overall heterogeneity is significant (Q(352) = 1756.83, p = 0.01), Tau2 = 0.13 is large relative to the overall effect size g = 0.27, and I2 = 80.0% of observed variability is attributable to heterogeneity. [→ Walker 2023](#walker-2023)
@@ -84,11 +84,16 @@ This systematic review pooled the three controlled studies of PBL in postgraduat
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does PBL as a curriculum format raise achievement over conventional instruction, and how reliably?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 causal, 1 theoretical), `q1`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does PBL as a curriculum format raise achievement over conventional instruction, and how reliably?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (4 quant-synthesis, 3 causal, 1 associational, 1 theoretical), `q1`–`q3`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i? | this claim; [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive r](massive-range-pbl-outcome-effect-sizes.md) (qualifies); [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
+| [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i1; i? | this claim; [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive r](massive-range-pbl-outcome-effect-sizes.md) (qualifies); [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
+| [Funa & Prudente 2021](https://doi.org/10.29333/iji.2021.1445a) | q3 · quant-synthesis · r2 | i3 · large effect, Hedges' g = .871 | this claim |
+| [Mensour et al. 2025](https://doi.org/10.36834/cmej.77394) | q2 · quant-synthesis · r1 | i? | this claim |
+| [Peets et al. 2010](https://doi.org/10.1186/1472-6920-10-70) | q3 · causal · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
+| [De Rijdt et al. 2011](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
+| [Chng et al. 2011](https://doi.org/10.1007/s10459-011-9282-7) | q2 · associational · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
 | [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q3 · quant-synthesis · r2 | i2 | [Problem-based learning shows a large positive pooled effect on academic achievement (REM E](pbl-large-positive-effect-academic-achievement.md) (supports) |
 | [Ayanwale 2026](https://doi.org/10.1016/j.chbah.2026.100263) | q2 · causal · r1 | i3; i? | [AI-supported PBL students obtain significantly higher posttest academic achievement scores](ai-pbl-higher-posttest-academic-achievement.md) (supports) |
 | [Michael Rowe 2026](https://doi.org/10.35542/osf.io/haet3_v1) | q1 · theoretical · r3 | i? | [PBL's empirical evidence base is equivocal, attributed by the essay to implementation fail](pbl-evidence-base-equivocal.md) (qualifies) |

@@ -66,7 +66,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **9 distinct studies** (3 quant-synthesis, 3 associational, 2 causal, 1 theoretical), `q1`–`q4`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,6 +74,9 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 | [O'Meara and Lovett 2026](https://doi.org/10.1080/10615806.2025.2552857) | q4 · quant-synthesis · r3 | i0 · negligible effect, r=.06 (n.s.) on performance after outlier removal; r=−.05/−.10 on anxiety | this claim |
 | [Conijn 2022](https://doi.org/10.1111/jcal.12651) | q2 · associational · r2 | i? | [Test anxiety is negatively associated with exam performance, and no moderation by proctori](test-anxiety-negative-exam-performance.md) (qualifies) |
 | [Barroso et al. 2021](https://doi.org/10.1037/bul0000307) | q3 · quant-synthesis · r2 | i2 · medium effect, r=-.28 | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
+| [Lau et al. 2022](https://doi.org/10.1073/pnas.2115855119) | q2 · associational · r3 | i1 · small to medium effect, Δ = 0.390 to 0.524 | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
+| [Sorvo et al. 2019](https://doi.org/10.1016/j.lindif.2018.12.005) | q2 · associational · r2 | i? | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
+| [Caviola 2022](https://doi.org/10.1007/s10648-021-09618-5) | q4 · quant-synthesis · r3 | i2 | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
 | [Kircanski et al. 2012](https://doi.org/10.1177/0956797612443830) | q3 · causal · r2 | i2 · medium-to-large effect, d=0.64–0.85 at 1-week follow-up | [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) (supports) |
 | [François PARLANT 2025](https://doi.org/10.35542/osf.io/bmh7k_v1) | q1 · theoretical · r2 | i? | [Micro-interventions work by targeting the cognitive appraisal sequence: altering primary a](micro-intervention-targets-cognitive-appraisal-sequence.md) (qualifies) |
 <!-- synthesis:end -->

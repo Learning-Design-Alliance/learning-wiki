@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 71 claims (59 for, 12 mixed) · 66 studies (23 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 4 of 66 report an effect size · 65 claims rest on one study
+> **Evidence** · 71 claims (59 for, 12 mixed) · 69 studies (25 causal, 15 qualitative, 11 design, 6 review, 5 quant-synthesis, 5 theoretical, 2 associational), `q1`–`q4` · 5 of 69 report an effect size · 63 claims rest on one study
 
 ## Conditional relationship
 

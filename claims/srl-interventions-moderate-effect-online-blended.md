@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2024
+newest_evidence: 2026
 sources:
   - id: guntur-2024
     resource: "https://doi.org/10.24059/olj.v28i3.4025"
@@ -18,13 +18,40 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 2
+  - id: shao-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1110086"
+    title: "Shao, J., Chen, Y., Wei, X., Li, X., & Li, Y. (2023). Effects of regulated learning scaffolding on regulation strategies and academic performance: A meta-analysis. *Frontiers in Psychology, 14*, 1110086. [https://doi.org/10.3389/fpsyg.2023.1110086](https://doi.org/10.3389/fpsyg.2023.1110086)"
+    author: "Shao, J., Chen, Y., Wei, X., Li, X., & Li, Y."
+    q: 3
+    i: 2
+    n: 46 articles (34 effect sizes for academic performance)
+    kind: quant-synthesis
+    rigour: 2
+  - id: kizilcec-et-al-2020
+    resource: "https://doi.org/10.1073/pnas.1921417117"
+    title: "Kizilcec, R. F., Reich, J., Yeomans, M., Dann, C., Brunskill, E., Lopez, G., Turkay, S., Williams, J. J., & Tingley, D. (2020). Scaling up behavioral science interventions in online education. *Proceedings of the National Academy of Sciences, 117*(26), 14900-14905. [https://doi.org/10.1073/pnas.1921417117](https://doi.org/10.1073/pnas.1921417117)"
+    author: "Kizilcec, R. F., Reich, J., Yeomans, M., Dann, C., Brunskill, E., Lopez, G., Turkay, S., Williams, J. J., & Tingley, D."
+    q: 4
+    i: "?"
+    n: about one-quarter million students in 247 online courses
+    kind: causal
+    rigour: 3
+  - id: athavale-et-al-2026
+    resource: "https://doi.org/10.1007/s11409-026-09500-1"
+    title: "Athavale, S., Lim, L., & Bannert, M. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. *Metacognition and Learning, 21*(1), 51. [https://doi.org/10.1007/s11409-026-09500-1](https://doi.org/10.1007/s11409-026-09500-1)"
+    author: "Athavale, S., Lim, L., & Bannert, M."
+    q: 2
+    i: 1
+    n: 69 students in grades seven and eight
+    kind: causal
+    rigour: 2
 ---
 
 # In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 quant-synthesis `r2` · `q2`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 15 studies combined under a random effects model, self-regulated learning showed a moderate pooled effect size of 0.65 on learning outcomes in online and blended environments. [→ Guntur 2024](#guntur-2024)
@@ -79,11 +106,14 @@ In two private schools in Germany, classes in grades seven and eight were assign
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 causal), `q3`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (4 quant-synthesis, 3 causal), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Guntur 2024](https://doi.org/10.24059/olj.v28i3.4025) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Shao et al. 2023](https://doi.org/10.3389/fpsyg.2023.1110086) | q3 · quant-synthesis · r2 | i2 · medium effect on academic performance, g = 0.500 | this claim |
+| [Kizilcec et al. 2020](https://doi.org/10.1073/pnas.1921417117) | q4 · causal · r3 | i? | this claim |
+| [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i1 · learning gain d = 0.37 and essay score d = 0.08, neither significant | this claim |
 | [Gollwitzer & Sheeran 2006](<https://doi.org/10.1016/s0065-2601(06)38002-1>) | q3 · quant-synthesis · r? | i2 · medium-to-large effect, d = .65, 95% CI .60 to .70 | [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) (supports) |
 | [Kizilcec & Cohen 2017](https://doi.org/10.1073/pnas.1611898114) | q3 · causal · r? | i? | [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) (supports) |
 | [Jansen 2019](https://doi.org/10.1016/j.edurev.2019.100292) | q4 · quant-synthesis · r? | i? | [SRL interventions are effective in improving both SRL activity and achievement in higher e](srl-interventions-improve-activity-achievement.md) (supports) |

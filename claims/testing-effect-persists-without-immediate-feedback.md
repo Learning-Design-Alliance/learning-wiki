@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: lindquist-2024
     resource: "https://doi.org/10.1007/s11251-024-09680-w"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Lindquist 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: project-based-learning-improves-achievement
 evidence_strength: undetermined
-newest_evidence: 2019
+newest_evidence: 2021
 sources:
   - id: chen-yang-2019
     resource: "https://doi.org/10.1016/j.edurev.2018.11.001"
@@ -18,13 +18,31 @@ sources:
     n: 12,585 students (189 schools, 9 countries; 46 effect sizes)
     kind: quant-synthesis
     rigour: "?"
+  - id: saavedra-et-al-2021
+    resource: "https://eric.ed.gov/?id=ED616435"
+    title: "Saavedra, A. R., Liu, Y., Haderlein, S. K., Rapaport, A., Garland, M., Hoepfner, D., Morgan, K. L., & Hu, A. (2021). Knowledge in Action Efficacy Study Over Two Years. University of Southern California, Center for Economic and Social Research. [https://eric.ed.gov/?id=ED616435](https://eric.ed.gov/?id=ED616435)"
+    author: "Saavedra, A. R., Liu, Y., Haderlein, S. K., Rapaport, A., Garland, M., Hoepfner, D., Morgan, K. L., & Hu, A."
+    q: 4
+    i: 1
+    n: 3,645 students in 68 schools
+    kind: causal
+    rigour: 2
+  - id: menzies-et-al-2016
+    resource: "https://eric.ed.gov/?id=ED581257"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C., & Wiggins, A. (2016). Project Based Learning: Evaluation Report and Executive Summary. Education Endowment Foundation. [https://eric.ed.gov/?id=ED581257](https://eric.ed.gov/?id=ED581257)"
+    author: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C., & Wiggins, A."
+    q: 3
+    i: 0
+    n: 2,784 pupils from 24 randomised schools
+    kind: causal
+    rigour: 1
 ---
 
 # Project-based learning improves achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=12,585 students (189 schools, 9 countries; 46 effect sizes)
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i0`–`i2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Scope: sustained, inquiry-driven work organized around a driving question or authentic problem, culminating in a product or performance — distinct from short end-of-unit activities labeled "projects." The claim concerns *measured achievement*, not engagement or motivation alone.
 
@@ -67,12 +85,17 @@ In England, 24 secondary schools were randomly assigned to teach Year 7 pupils t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Chen Yang 2019](https://doi.org/10.1016/j.edurev.2018.11.001) | q4 · quant-synthesis · r? | i2 · medium effect, d+=0.71 | this claim |
-| [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| Saavedra et al. 2021 | q4 · causal · r2 | i1 · small effect, ES = 0.264 | this claim |
+| Menzies et al. 2016 | q3 · causal · r1 | i0 · no reliable effect, ES = -0.13 | this claim |
+| [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Filges et al. 2022](https://doi.org/10.1002/cl2.1210) | q3 · quant-synthesis · r2 | i0 · pooled difference in self-esteem 0.13, not reliable | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Rimm-Kaufman et al. 2021](https://doi.org/10.1016/j.appdev.2020.101236) | q3 · causal · r2 | i0 · d = 0.19 before adjustment, not reliable after it | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Brozmanová Gregorová et al. 2024](https://doi.org/10.37333/001c.127553) | q2 · causal · r1 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Miller & Li 2026](https://doi.org/10.1080/10508406.2025.2557896) | q2 · qualitative · r2 | i? | [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) (qualifies) |
 <!-- synthesis:end -->
 

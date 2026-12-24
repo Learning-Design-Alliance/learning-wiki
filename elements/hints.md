@@ -22,7 +22,7 @@ sources:
 # Hints
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 37 claims (18 for, 17 mixed, 2 against) · 25 studies (11 causal, 6 design, 2 review, 2 associational, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 4 of 25 report an effect size · 36 claims rest on one study
+> **Evidence** · 37 claims (18 for, 17 mixed, 2 against) · 27 studies (13 causal, 6 design, 2 review, 2 associational, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 27 report an effect size · 35 claims rest on one study
 
 ## Description
 Hints are partial prompts or cues that help learners continue a task without fully giving away the answer. They are useful when the design goal is to preserve productive struggle while reducing the chance of stuckness, confusion, or abandonment.

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2020
+newest_evidence: 2026
 sources:
   - id: gupta-2020
     resource: "https://doi.org/10.20897/ejsteme/9252"
@@ -50,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In follow-up analysis on the difficult tasks, lower-prior-knowledge learners performed better on the posttest with full-worked than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed). [→ Gupta 2020](#gupta-2020)

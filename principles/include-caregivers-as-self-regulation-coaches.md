@@ -18,7 +18,7 @@ sources:
 # Include parents, teachers, or mentors in any self-regulation intervention and support their own skills and coaching capacity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (14 for, 9 mixed, 1 against) · 30 studies (15 quant-synthesis, 6 causal, 5 review, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 12 of 30 report an effect size · 17 claims rest on one study
+> **Evidence** · 24 claims (14 for, 9 mixed, 1 against) · 34 studies (17 quant-synthesis, 8 causal, 5 review, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 16 of 34 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 

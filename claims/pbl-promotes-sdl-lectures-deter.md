@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2025
+newest_evidence: 2026
 sources:
   - id: ashleigh-finn-2025
     resource: "https://doi.org/10.1007/s10459-024-10383-7"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r1`, 1 review `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports that activities such as problem-based learning have a high influence on independent learning while lectures and tests deter self-directed learning (SDL); one included study found the opposite, with higher SDL readiness under a traditional lecture-based curriculum. [→ Ashleigh Finn 2025](#ashleigh-finn-2025)

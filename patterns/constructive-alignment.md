@@ -33,7 +33,7 @@ grain_size: course, program
 # Constructive Alignment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 20 claims (12 for, 6 mixed, 2 against) · 25 studies (6 quant-synthesis, 6 theoretical, 5 associational, 4 causal, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 11 of 25 report an effect size · 17 claims rest on one study
+> **Evidence** · 20 claims (12 for, 6 mixed, 2 against) · 27 studies (6 causal, 6 quant-synthesis, 6 theoretical, 5 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 11 of 27 report an effect size · 16 claims rest on one study
 
 ## Description and scope
 

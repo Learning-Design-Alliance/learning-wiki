@@ -35,16 +35,15 @@ sources:
     rigour: 2
 id: media-combinations-affect-recall-and-retention
 evidence_strength: moderate
-newest_evidence: 2002
-source_checked: 2026-12-23
+newest_evidence: 2019
 ---
 
 # Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2002 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 89 design pages cite it; treat it as a lead to check, not an established finding.
+> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 <!-- title before 2026-10-15: Different media combinations significantly affect the recall and retention of information -->
 <!-- title before 2026-11-05 (the 37-student experiment measured learning scores, not retention): In one 37-student classroom experiment, recall and retention differ across media combinations in the direction Dual Coding Theory predicts -->
 
@@ -92,7 +91,7 @@ In Canada, 101 undergraduates and 75 adults over 65 were randomly assigned to a 
 
 **Theoretical framing.** The finding is interpreted through [Dual Coding Theory](../theories/dual-coding-theory.md): presenting information so that learners can encode it both verbally and visually creates two retrieval routes, improving recall and retention. This aligns with the broader multimedia literature on combining words and pictures, and with [chunking](../principles/chunking.md) and [cognitive load management](../principles/cognitive-load-management.md) as complementary mechanisms for keeping combined presentations within working-memory limits.
 
-**Single-study limitation.** The claim currently rests on one small (n=37) classroom experiment reported at a conference, in a single domain, without pre-registration. The broad claim that media combinations "significantly" affect recall should be treated as provisional until replicated with larger samples and controlled designs.
+**Single-study limitation.** The claim was first written from one small (n=37) classroom experiment reported at a conference, in a single domain, without pre-registration. The broad claim that media combinations "significantly" affect recall should be treated as provisional until replicated with larger samples and controlled designs.
 
 **Boundary conditions.** Media combinations are not uniformly beneficial: adding a second channel can also add load. Whether a combination helps depends on the material, the learner's experience, and how the channels are integrated — consistent with the expertise-reversal pattern documented for [worked examples](../elements/demonstration.md) and other supports.
 

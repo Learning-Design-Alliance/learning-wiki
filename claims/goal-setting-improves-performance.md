@@ -65,7 +65,7 @@ A systematic review and random-effects meta-analysis of randomized controlled tr
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the forethought phase pay off: do specific goals and if-then plans improve performance, and which goals suit novices?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **10 distinct studies** (3 quant-synthesis, 2 review, 2 theoretical, 2 causal, 1 design), `q1`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the forethought phase pay off: do specific goals and if-then plans improve performance, and which goals suit novices?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **11 distinct studies** (3 quant-synthesis, 3 causal, 2 review, 2 theoretical, 1 design), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -79,6 +79,7 @@ A systematic review and random-effects meta-analysis of randomized controlled tr
 | [Zimmerman 2000](https://doi.org/10.1016/b978-012109890-2/50031-7) | q3 · theoretical · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (qualifies) |
 | [Palmer 2003](https://doi.org/10.1177/07419325030240020601) | q2 · design · r? | i? | [Young children ages 5-6 can set learning goals and use the Self-Determined Learning Model ](young-children-set-goals-sdlmi-achieve.md) (supports) |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
+| Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

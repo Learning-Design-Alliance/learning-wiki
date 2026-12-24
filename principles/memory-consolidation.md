@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (28 for, 24 mixed, 4 against) · 69 studies (43 causal, 12 review, 10 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4` · 15 of 69 report an effect size · 48 claims rest on one study
+> **Evidence** · 56 claims (28 for, 24 mixed, 4 against) · 78 studies (49 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 18 of 78 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 

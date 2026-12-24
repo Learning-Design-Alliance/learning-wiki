@@ -72,16 +72,21 @@ Second-hand attribution: the article reports that Gegner et al. (2009) found pre
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should component knowledge come before the whole task?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (3 review, 2 causal, 2 theoretical), `q1`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should component knowledge come before the whole task?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 review, 2 theoretical, 1 quant-synthesis), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Delgado and Mayer 2024](https://doi.org/10.1111/jcal.13099) | q3 · causal · r? | i? | this claim |
 | Ceballos & Nutta 2022 | q2 · review · r1 | i? | this claim |
 | [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (supports) |
+| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (supports) |
+| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i3 · large effect, median d = 0.85 | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
+| [Zeitlhofer et al. 2026](https://doi.org/10.1007/s10212-026-01176-0) | q3 · causal · r2 | i2 · medium to large effects on moves, η2 = .38, .11 and .06 | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
+| [Jiang et al. 2026](https://doi.org/10.3389/fpsyg.2026.1692135) | q2 · causal · r1 | i? | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
 | [Kalyuga 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 · review · r2 | i? | [The review reports that the isolated-elements mixed instructional method benefits novices ](expertise-reversal-isolated-elements-and-imagination-review.md) (qualifies) |
-| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) (qualifies) |
+| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (qualifies) |
+| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (qualifies) |
 | [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q1 · theoretical · r3 | i? | [Skill develops through engaging in the target activity itself; drill of isolated component](skill-develops-through-engagement-not-drill.md) (counts against) |
 <!-- synthesis:end -->
 

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2011
 sources:
   - id: richard-e-mayer-2008
     resource: "https://doi.org/10.1037/0003-066x.63.8.760"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In 3 of 3 experiments, learners who received segmented lessons performed better on transfer tests than learners who received continuous lessons, median d = 0.98. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)

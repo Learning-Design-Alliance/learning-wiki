@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 1999
-source_checked: 2026-12-23
+newest_evidence: 2018
 sources:
   - id: kluge-1999
     resource: "https://eric.ed.gov/?id=ED437840"
@@ -19,14 +18,32 @@ sources:
     i: "?"
     kind: review
     rigour: 1
+  - id: donovan-et-al-2018
+    resource: "https://doi.org/10.1187/cbe.17-12-0283"
+    title: "Donovan, D. A., Connell, G. L., & Grunspan, D. Z. (2018). Student Learning Outcomes and Attitudes Using Three Methods of Group Formation in a Nonmajors Biology Class. *CBE—Life Sciences Education, 17*(4), ar60. [https://doi.org/10.1187/cbe.17-12-0283](https://doi.org/10.1187/cbe.17-12-0283)"
+    author: "Donovan, D. A., Connell, G. L., & Grunspan, D. Z."
+    q: 3
+    i: "?"
+    n: 302 undergraduates
+    kind: causal
+    rigour: 2
+  - id: jensen-lawson-2011
+    resource: "https://doi.org/10.1187/cbe.10-07-0089"
+    title: "Jensen, J. L., & Lawson, A. (2011). Effects of Collaborative Group Composition and Inquiry Instruction on Reasoning Gains and Achievement in Undergraduate Biology. *CBE—Life Sciences Education, 10*(1), 64–73. [https://doi.org/10.1187/cbe.10-07-0089](https://doi.org/10.1187/cbe.10-07-0089)"
+    author: "Jensen, J. L., & Lawson, A."
+    q: 2
+    i: "?"
+    n: 144 college biology students
+    kind: causal
+    rigour: 2
 ---
 
 # A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q1`
-> **Currency** · newest study 1999 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 2 causal `r2`, 1 review `r1` · `q1`–`q3`
+> **Currency** · newest study 2018 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q1 i?` Heterogeneously grouped cooperative teams show more benefits than homogeneously formed teams, per research the chapter cites. [→ Kluge 1999](#kluge-1999)

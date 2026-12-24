@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 1993
-source_checked: 2026-12-23
+newest_evidence: 2009
 sources:
   - id: blosser-1993
     resource: "https://eric.ed.gov/?id=ED351207"
@@ -35,14 +34,23 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: romero-2009
+    resource: "https://doi.org/10.25675/3.022543"
+    title: "Romero, C. C. (2009). *Cooperative learning instruction and science achievement for secondary and early post-secondary students: a systematic review* [Doctoral dissertation, Colorado State University]. [https://doi.org/10.25675/3.022543](https://doi.org/10.25675/3.022543)"
+    author: Romero, C. C.
+    q: 3
+    i: 1
+    n: 30 studies
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 1993 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 2 studies (4 entries) · 1 causal `r1`, 1 quant-synthesis `r2` · `q2`–`q3` · `i1` small · n=30 studies
+> **Currency** · newest study 2009 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` In Jones's grades 3-5 study on temperature misconceptions, the cooperative learning approach was no more effective than the control despite conflict training changing students' concepts. [→ Blosser 1993](#blosser-1993)

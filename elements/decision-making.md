@@ -13,7 +13,7 @@ generated:
 # Decision-Making
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (7 for, 5 mixed) · 18 studies (6 causal, 4 theoretical, 3 review, 2 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 1 of 18 report an effect size · 8 claims rest on one study
+> **Evidence** · 12 claims (7 for, 5 mixed) · 20 studies (7 causal, 4 theoretical, 3 quant-synthesis, 3 review, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 2 of 20 report an effect size · 6 claims rest on one study
 
 ## Description
 Decision-making as an instructional element places learners at a genuine choice point within a structured activity: they must weigh options, justify a selection, and experience the consequences of that selection. Rather than being told the correct course of action, learners construct the reasoning that connects evidence, constraints, and goals to a commitment — making the quality of reasoning, not just the choice itself, the object of instruction.

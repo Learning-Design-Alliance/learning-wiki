@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2016
+newest_evidence: 2017
 sources:
   - id: manu-kapur-2016
     resource: "https://doi.org/10.1080/00461520.2016.1155457"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r3`, 1 theoretical `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across meta-analyses, PBL underperforms or matches direct instruction on basic knowledge acquisition but outperforms it on knowledge application, conceptual understanding, and skills. [→ Manu Kapur 2016](#manu-kapur-2016)
@@ -104,16 +104,25 @@ A meta-analysis of Iranian studies compared problem-based learning, alone or mix
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For which outcomes: basic knowledge, application and transfer, or professional skills?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **8 distinct studies** (2 causal, 2 qualitative, 2 quant-synthesis, 1 theoretical, 1 review), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which outcomes: basic knowledge, application and transfer, or professional skills?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **17 distinct studies** (8 causal, 5 quant-synthesis, 2 qualitative, 1 theoretical, 1 review), `q2`–`q3`, 6 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | this claim |
-| Newell 2008 | q3 · causal · r2 | i? | [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](problem-based-larger-knowledge-gains.md) (qualifies); [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (qualifies); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (qualifies) |
+| [Smits et al. 2003](https://doi.org/10.5271/sjweh.732) | q3 · causal · r2 | i? | this claim |
+| [Zahid et al. 2016](https://doi.org/10.5116/ijme.5749.80f5) | q2 · causal · r1 | i? | this claim |
+| [Sayyah et al. 2017](https://doi.org/10.2147/amep.s143694) | q3 · quant-synthesis · r3 | i3 · large effect, SMD=0.80 | this claim |
+| Newell 2008 | q3 · causal · r2 | i? | [In one study of seventh and eighth graders, a problem-based group gained significantly mor](problem-based-larger-knowledge-gains.md) (qualifies); [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (qualifies); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (qualifies) |
+| [Coolen et al. 2012](https://doi.org/10.1155/2012/709569) | q3 · causal · r2 | i? | [In one study of seventh and eighth graders, a problem-based group gained significantly mor](problem-based-larger-knowledge-gains.md) (qualifies) |
+| [Ma et al. 2024](https://doi.org/10.2147/jmdh.s440333) | q3 · causal · r2 | i3 · large effect on specific clinical performance, d = 0.84767 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (qualifies) |
+| [Moliterno et al. 2024](https://doi.org/10.1016/j.jped.2024.03.007) | q2 · causal · r1 | i3 · large effects on the performance checklist, Hedges g 1.15 to 2.20 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (qualifies) |
+| [Larsen et al. 2020](https://doi.org/10.15694/mep.2020.000172.1) | q3 · causal · r2 | i? | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (qualifies) |
 | [Strobel 2009](https://doi.org/10.7771/1541-5015.1046) | q2 · qualitative · r? | i? | [PBL is superior to conventional instruction for long-term retention, according to a meta-s](pbl-superior-long-term-retention.md) (supports); [PBL is superior to conventional instruction for skill development and for satisfaction of ](pbl-superior-skill-development-satisfaction.md) (supports) |
 | [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q3 · quant-synthesis · r2 | i2 | [Problem-based learning shows a large positive pooled effect on academic achievement (REM E](pbl-large-positive-effect-academic-achievement.md) (qualifies) |
-| [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i? | [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with ](pbl-overall-effect-modest-large-heterogeneity.md) (qualifies); [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive r](massive-range-pbl-outcome-effect-sizes.md) (qualifies) |
-| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
+| [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i1; i? | [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with ](pbl-overall-effect-modest-large-heterogeneity.md) (qualifies); [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive r](massive-range-pbl-outcome-effect-sizes.md) (qualifies) |
+| [Funa & Prudente 2021](https://doi.org/10.29333/iji.2021.1445a) | q3 · quant-synthesis · r2 | i3 · large effect, Hedges' g = .871 | [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with ](pbl-overall-effect-modest-large-heterogeneity.md) (qualifies) |
+| [Mensour et al. 2025](https://doi.org/10.36834/cmej.77394) | q2 · quant-synthesis · r1 | i? | [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with ](pbl-overall-effect-modest-large-heterogeneity.md) (qualifies) |
+| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [Thomas 2026](https://doi.org/10.48550/arxiv.2606.18617) | q3 · causal · r1 | i? | [In one single-group pretest-posttest study with no comparison group, tutors' pooled scores](scenario-lessons-pooled-74-percent-gain.md) (qualifies) |
 | Sutcher 2017 | q2 · review · r2 | i? | [Problem-based learning connecting coursework and practice is associated with stronger cand](problem-based-principal-preparation-self-efficacy.md) (supports) |
 <!-- synthesis:end -->

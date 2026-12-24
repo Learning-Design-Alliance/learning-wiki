@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: pretesting-can-harm-motivation
 evidence_strength: weak
-newest_evidence: 2021
+newest_evidence: 2026
 sources:
   - id: janelli-lipnevich-2021
     resource: "https://doi.org/10.1016/j.compedu.2020.104076"
@@ -18,13 +18,22 @@ sources:
     n: 399
     kind: causal
     rigour: "?"
+  - id: motz-et-al-2026
+    resource: "https://doi.org/10.1037/edu0000978"
+    title: "Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., ... Fyfe, E. R. (2026). ManyClasses 2: The effects of prequestions on media interactions and learning. *Journal of Educational Psychology, 118*(2), 153-175. [https://doi.org/10.1037/edu0000978](https://doi.org/10.1037/edu0000978)"
+    author: Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., ... Fyfe, E. R.
+    q: 4
+    i: "?"
+    n: 1,571 students in 30 classes
+    kind: causal
+    rigour: 3
 ---
 
 # Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=399
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r3` · `q3`–`q4`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Pretesting Can Harm Motivation -->
 
 Pretesting — attempting to answer questions about not-yet-learned material before instruction — reduced persistence in one randomized MOOC experiment. The study measured persistence and post-test learning, not motivation itself; that pre-test failure discourages learners is the proposed explanation (see Discussion), not a recorded finding.
@@ -59,11 +68,12 @@ Students from sixth grade to college were assigned two online lecture videos, on
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What does failing first cost the learner: persistence, belief in the method, the effect of confusion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What does failing first cost the learner: persistence, belief in the method, the effect of confusion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Janelli & Lipnevich 2021](https://doi.org/10.1016/j.compedu.2020.104076) | q3 · causal · r? | i? | this claim |
+| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | this claim |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q2 · review · r3 | i? | [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least ef](metacognitive-illusion-pretesting-underrated.md) (qualifies) |
 | Maass 2016 | q2 · causal · r2 | i? | [Higher self-reported confusion predicts a much larger negative effect on future performanc](confusion-amplifies-negative-effect-of-incorrect-trials.md) (qualifies) |
 <!-- synthesis:end -->
@@ -76,7 +86,7 @@ Students from sixth grade to college were assigned two online lecture videos, on
 
 **Tension with the pretesting effect.** The literature on pretesting largely documents cognitive benefits — enhanced attention to relevant information and better retention of answers that were initially guessed wrong. The motivational claim does not contradict those findings; it identifies a cost that may co-occur with them. A designer's question is therefore not "pretest or not?" but "how do we capture the error-related learning benefit without the motivational cost?" — for example, by framing pretests as brain-teasers rather than assessments, keeping them short, and avoiding grades or public comparison.
 
-**Open questions.** The size, durability, and generality of the motivational harm remain unresolved. It is not established whether motivational effects translate into measurable differences in subsequent learning outcomes, or whether they dissipate once instruction begins. The one recorded study (Janelli & Lipnevich 2021) measured persistence, not motivation, and was read from its abstract; studies directly measuring motivation alongside retention in pretesting designs are still needed.
+**Open questions.** The size, durability, and generality of the motivational harm remain unresolved. It is not established whether motivational effects translate into measurable differences in subsequent learning outcomes, or whether they dissipate once instruction begins. The original study (Janelli & Lipnevich 2021) measured persistence, not motivation, and was read from its abstract; studies directly measuring motivation alongside retention in pretesting designs are still needed.
 
 Motz et al. 2026 found a similar pattern on a smaller scale: questions given first led some students to skip the video that followed, yet average learning improved. It measured one assignment in ordinary classes where watching counted for credit, not leaving a voluntary course, so it does not replicate the drop in course persistence. Neither study measured motivation directly.
 

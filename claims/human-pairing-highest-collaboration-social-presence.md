@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2025
-source_checked: 2026-12-10
+newest_evidence: 2026
 sources:
   - id: fan-2025
     resource: "https://doi.org/10.1186/s40594-025-00537-3"
@@ -19,13 +18,22 @@ sources:
     i: 2
     kind: causal
     rigour: 2
+  - id: daryanto-et-al-2026
+    resource: "https://doi.org/10.1145/3772318.3791773"
+    title: "Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E. H. (2026). Human-Human-AI Triadic Programming: Uncovering the Role of AI Agent and the Value of Human Partner in Collaborative Learning. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1-21. [https://doi.org/10.1145/3772318.3791773](https://doi.org/10.1145/3772318.3791773)"
+    author: "Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E. H."
+    q: 3
+    i: "?"
+    n: 20 computer science students in 10 pairs
+    kind: causal
+    rigour: 2
 ---
 
 # Human–human pair programming fostered the highest perceptions of collaboration and social presence, surpassing both AI-assisted and individual conditions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium · n=20 computer science students in 10 pairs
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Human–human pairs scored significantly higher than both AI-assisted groups on collaborative learning (η2p = 0.234) and higher than all other groups on social presence (η2p = 0.198). [→ Fan 2025](#fan-2025)

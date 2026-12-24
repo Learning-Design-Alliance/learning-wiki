@@ -17,7 +17,7 @@ sources:
 # Segment multimedia presentations into small alternating chunks of narration and animation (successive small bites)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 quant-synthesis), `q3`–`q4` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 2 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 A concrete implementation of cognitive contiguity: break the narration and animation into short corresponding segments and present them successively, animation segment then narration segment or the reverse. The article reports that "as long as the bite size does not exceed working memory capacity, small bite presentations foster the same opportunities for building referential connections as do concurrent presentations", so full physical simultaneity is not required.

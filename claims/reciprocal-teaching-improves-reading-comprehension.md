@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: reciprocal-teaching-improves-reading-comprehension
 evidence_strength:
-newest_evidence: 1994
+newest_evidence: 2023
 sources:
   - id: rosenshine-and-meister-1994
     resource: "https://doi.org/10.3102/00346543064004479"
@@ -18,13 +18,40 @@ sources:
     n: 16 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: juhkam-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1191103"
+    title: "Juhkam, M., Jõgi, A.-L., Soodla, P., & Aro, M. (2023). Development of reading fluency and metacognitive knowledge of reading strategies during reciprocal teaching: do these changes actually contribute to reading comprehension? *Frontiers in Psychology, 14*, 1191103. [https://doi.org/10.3389/fpsyg.2023.1191103](https://doi.org/10.3389/fpsyg.2023.1191103)"
+    author: "Juhkam, M., Jõgi, A.-L., Soodla, P., & Aro, M."
+    q: 2
+    i: 1
+    n: 301 Grade 3 students
+    kind: causal
+    rigour: 2
+  - id: decristan-et-al-2022
+    resource: "https://doi.org/10.1080/01434632.2022.2141757"
+    title: "Decristan, J., Bertram, V., Reitenbach, V., Schneider, K. M., Köhler, C., & Rauch, D. P. (2022). Linguistically responsive reciprocal teaching in primary school: effectiveness of an intervention study on students’ Reading competence. *Journal of Multilingual and Multicultural Development, 45*(10), 4102–4120. [https://doi.org/10.1080/01434632.2022.2141757](https://doi.org/10.1080/01434632.2022.2141757)"
+    author: "Decristan, J., Bertram, V., Reitenbach, V., Schneider, K. M., Köhler, C., & Rauch, D. P."
+    q: 2
+    i: "?"
+    n: 667 fourth graders
+    kind: causal
+    rigour: 2
+  - id: oo-et-al-2021
+    resource: "https://doi.org/10.1007/s12564-021-09707-8"
+    title: "Oo, T. Z., Magyar, A., & Habók, A. (2021). Effectiveness of the reflection-based reciprocal teaching approach for reading comprehension achievement in upper secondary school in Myanmar. *Asia Pacific Education Review, 22*(4), 675–698. [https://doi.org/10.1007/s12564-021-09707-8](https://doi.org/10.1007/s12564-021-09707-8)"
+    author: "Oo, T. Z., Magyar, A., & Habók, A."
+    q: 3
+    i: 3
+    n: 458 grade 9 students
+    kind: causal
+    rigour: 2
 ---
 
 # Reciprocal Teaching Improves Reading Comprehension
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i1` small · n=16 studies
-> **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q3` · `i1`–`i3`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Reciprocal teaching is a structured dialogue routine in which learners take turns leading discussions of a text using four strategies — predicting, questioning, clarifying, and summarizing — with the teacher modeling and gradually handing over responsibility.
 
@@ -78,11 +105,14 @@ In five upper secondary schools in Myanmar, intact grade 9 English classes were 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 review, 1 causal), `q2`–`q4`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 quant-synthesis, 3 review), `q2`–`q4`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Rosenshine and Meister 1994](https://doi.org/10.3102/00346543064004479) | q3 · quant-synthesis · r? | i1 · small effect, median d=.32 on standardized tests (d=.88 on experimenter-developed tests) | this claim |
+| [Juhkam et al. 2023](https://doi.org/10.3389/fpsyg.2023.1191103) | q2 · causal · r2 | i1 · small effect, partial eta squared = 0.015 | this claim |
+| [Decristan et al. 2022](https://doi.org/10.1080/01434632.2022.2141757) | q2 · causal · r2 | i? | this claim |
+| [Oo et al. 2021](https://doi.org/10.1007/s12564-021-09707-8) | q3 · causal · r2 | i3 · large effect, d = 0.881, on a test based on the taught textbook | this claim |
 | Emmanuel Imiere 2019 | q2 · review · r1 | i? | [The review reports reciprocal teaching of reading, an approach exemplifying cognitive appr](reciprocal-teaching-raises-reading-comprehension-poor-readers.md) (supports) |
 | [Rosenshine et al 1996](https://doi.org/10.3102/00346543066002181) | q3 · quant-synthesis · r? | i1 · small–medium effect, median d=0.36 (standardized tests) | [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) (supports) |
 | [Joseph et al. 2016](https://doi.org/10.1080/10573569.2014.891449) | q3 · review · r? | i? | [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) (supports) |

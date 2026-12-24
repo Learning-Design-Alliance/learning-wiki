@@ -66,7 +66,7 @@ Two hundred and eighteen third-year pre-service teachers were assigned to design
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 quant-synthesis, 1 review), `q2`–`q4`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,8 @@ Two hundred and eighteen third-year pre-service teachers were assigned to design
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (supports) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (supports) |
 | [Double et al. 2020](https://doi.org/10.1007/s10648-019-09510-3) | q4 · quant-synthesis · r2 | i0 · moderator effect below d=0.2, non-significant | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Yan et al. 2022](https://doi.org/10.1016/j.edurev.2022.100484) | q4 · quant-synthesis · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Gielen & De Wever 2015](https://doi.org/10.1016/j.compedu.2015.07.012) | q3 · causal · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
 | [Ying Zhan 2025](https://doi.org/10.1007/s10734-025-01588-9) | q2 · review · r2 | i? | [Students are typically passive users of assessment rubrics in authentic assessment designs](aa-students-passive-users-of-rubrics.md) (qualifies) |
 <!-- synthesis:end -->
 

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2022
+newest_evidence: 2024
 sources:
   - id: naval-2022
     resource: "https://doi.org/10.3390/educsci12040240"
@@ -26,20 +26,47 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 2
+  - id: filges-et-al-2022
+    resource: "https://doi.org/10.1002/cl2.1210"
+    title: "Filges, T., Dietrichson, J., Viinholt, B. C. A., & Dalgaard, N. T. (2022). Service learning for improving academic success in students in grade K to 12: A systematic review. *Campbell Systematic Reviews, 18*(1), e1210. [https://doi.org/10.1002/cl2.1210](https://doi.org/10.1002/cl2.1210)"
+    author: "Filges, T., Dietrichson, J., Viinholt, B. C. A., & Dalgaard, N. T."
+    q: 3
+    i: 0
+    n: 2 studies for self-esteem, 10 studies pooled in all
+    kind: quant-synthesis
+    rigour: 2
+  - id: rimm-kaufman-et-al-2021
+    resource: "https://doi.org/10.1016/j.appdev.2020.101236"
+    title: "Rimm-Kaufman, S. E., Merritt, E. G., Lapan, C., DeCoster, J., Hunt, A., & Bowers, N. (2021). Can service-learning boost science achievement, civic engagement, and social skills? A randomized controlled trial of Connect Science. *Journal of Applied Developmental Psychology, 74*, 101236. [https://doi.org/10.1016/j.appdev.2020.101236](https://doi.org/10.1016/j.appdev.2020.101236)"
+    author: "Rimm-Kaufman, S. E., Merritt, E. G., Lapan, C., DeCoster, J., Hunt, A., & Bowers, N."
+    q: 3
+    i: 0
+    n: 868 fourth graders in 41 classrooms
+    kind: causal
+    rigour: 2
+  - id: brozmanová-gregorová-et-al-2024
+    resource: "https://doi.org/10.37333/001c.127553"
+    title: "Brozmanová Gregorová, A., Heinzová, Z., Subasi Singh, S., Laven, R., Vamos-Karandish, M., Arco-Tirado, J., Fernández-Martín, F., Gleeson, T., & Ryan, P. (2024). The impact of service-learning on secondary school students’ social and civic competencies, and engagement and motivation in school - perspectives from Europe. *International Journal of Research on Service-Learning and Community Engagement, 12*(1). [https://doi.org/10.37333/001c.127553](https://doi.org/10.37333/001c.127553)"
+    author: "Brozmanová Gregorová, A., Heinzová, Z., Subasi Singh, S., Laven, R., Vamos-Karandish, M., Arco-Tirado, J., Fernández-Martín, F., Gleeson, T., & Ryan, P."
+    q: 2
+    i: "?"
+    n: 232 secondary students in five countries
+    kind: causal
+    rigour: 1
 ---
 
 # Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 2 causal `r1`–`r2`, 1 quant-synthesis `r2`, 1 review `r2` · `q2`–`q3` · `i0` negligible
+> **Currency** · newest study 2024 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in integrated quality projects using service-learning reported improvements in self-efﬁcacy, self-esteem, positive attitudes towards school, and increased community-participation behaviors. [→ Naval 2022](#naval-2022)
 `q2 i?` Students also showed greater social responsibility, community awareness, teamwork skills, commitment to their community, self-esteem, and personal satisfaction. [→ Naval 2022 (2)](#naval-2022-2)
 `q3 i0` Pooling the two sound school studies that measured self-esteem gave a small and unreliable difference in favour of service learning. [→ Filges et al. 2022](#filges-et-al-2022)
 `q3 i0` A service-learning science programme did not reliably raise fourth graders' general civic efficacy and skills or their social skills, though it raised energy-saving attitudes and behaviour. [→ Rimm-Kaufman et al. 2021](#rimm-kaufman-et-al-2021)
-`q2 i?` European secondary students in service-learning rated their civic responsibility and efficacy higher afterwards than students in ordinary classes, partly because their ratings fell less. [→ Brozmanová Gregorová et al. 2024](#brozmanová-gregorová-et-al-2024)
+`q2 i?` European secondary students in service-learning rated their civic responsibility and efficacy higher afterwards than students in ordinary classes, partly because their ratings fell less. [→ Brozmanová Gregorová et al. 2024](#brozmanova-gregorova-et-al-2024)
 
 ## Evidence
 
@@ -96,12 +123,18 @@ Brozmanová Gregorová, A., Heinzová, Z., Subasi Singh, S., Laven, R., Vamos-Ka
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does community-based or service learning change civic commitment, attitudes and self-reported growth?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (1 review, 1 associational, 1 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does community-based or service learning change civic commitment, attitudes and self-reported growth?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 associational, 1 review, 1 quant-synthesis), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | this claim |
-| Susan E. Sporte and Joseph E. Kahne 2007 | q2 · associational · r2 | i? | [In one Chicago study, service learning and in-class civic learning opportunities were more strongly associated with high school students' later commitment to civic participation than the other school, family and community factors studied](service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) (supports); [Students who witnessed concern for community and current events at home, in the neighborho](experiencing-civic-community-fosters-commitment.md) (supports) |
+| [Filges et al. 2022](https://doi.org/10.1002/cl2.1210) | q3 · quant-synthesis · r2 | i0 · pooled difference in self-esteem 0.13, not reliable | this claim |
+| [Rimm-Kaufman et al. 2021](https://doi.org/10.1016/j.appdev.2020.101236) | q3 · causal · r2 | i0 · d = 0.19 before adjustment, not reliable after it | this claim |
+| [Brozmanová Gregorová et al. 2024](https://doi.org/10.37333/001c.127553) | q2 · causal · r1 | i? | this claim |
+| Susan E. Sporte and Joseph E. Kahne 2007 | q2 · associational · r2 | i? | [In one Chicago study, service learning and in-class civic learning opportunities were more](service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) (supports); [Students who witnessed concern for community and current events at home, in the neighborho](experiencing-civic-community-fosters-commitment.md) (supports) |
+| [Dassonneville et al. 2012](https://doi.org/10.1080/10888691.2012.695265) | q2 · associational · r3 | i? | [In one Chicago study, service learning and in-class civic learning opportunities were more](service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) (supports) |
+| Billig et al. 2005 | q2 · causal · r1 | i? | [In one Chicago study, service learning and in-class civic learning opportunities were more](service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) (supports) |
+| [Lee & Cnaan 2025](https://doi.org/10.1007/s11266-024-00695-y) | q2 · causal · r2 | i? | [In one Chicago study, service learning and in-class civic learning opportunities were more](service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) (supports) |
 | Building Decision Skills 2006 | q2 · causal · r? | i? | [Building Decision Skills combined with service learning has potentially positive effects o](bds-service-learning-potentially-positive-kav.md) (supports); [Effects favoring the curriculum-plus-service-learning condition over service-learning alon](bds-curriculum-adds-beyond-service-learning-alone.md) (qualifies); [Building Decision Skills plus service learning showed no statistically significant effects](bds-null-self-esteem-general-responsibility.md) (counts against) |
 <!-- synthesis:end -->
 

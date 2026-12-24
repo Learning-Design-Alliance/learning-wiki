@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2025
+newest_evidence: 2026
 sources:
   - id: li-2025
     resource: "https://arxiv.org/abs/2507.07362"
@@ -18,13 +18,22 @@ sources:
     i: "?"
     kind: causal
     rigour: "?"
+  - id: shao-et-al-2026
+    resource: "https://doi.org/10.3390/bs16071247"
+    title: "Shao, X., Liu, F., Wu, J., & Sanmugam, M. (2026). AI Versus Human Feedback in Gamified Color Education: A Four-Arm Cluster Randomized Controlled Trial. *Behavioral Sciences, 16*(7), 1247. [https://doi.org/10.3390/bs16071247](https://doi.org/10.3390/bs16071247)"
+    author: "Shao, X., Liu, F., Wu, J., & Sanmugam, M."
+    q: 3
+    i: 0
+    n: 273 undergraduates in the two feedback arms (540 in the trial)
+    kind: causal
+    rigour: 2
 ---
 
 # GenAI chatbot support increased executive help-seeking but reduced metacognitive engagement compared to human expert support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible · n=273 undergraduates in the two feedback arms (540 in the trial)
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Learners who engaged more with GenAI-based chatbots often bypassed Diagnosing Question or Evaluating Help stages related to metacognition. [→ Li 2025](#li-2025)

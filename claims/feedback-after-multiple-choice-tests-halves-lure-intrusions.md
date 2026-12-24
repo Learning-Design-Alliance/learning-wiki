@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: marsh-et-al-2012
+    resource: "https://doi.org/10.1080/09658211.2012.708757"
+    title: "Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged children. *Memory, 20*(8), 899-906. [https://doi.org/10.1080/09658211.2012.708757](https://doi.org/10.1080/09658211.2012.708757)"
+    author: "Marsh, E. J., Fazio, L. K., & Goswick, A. E."
+    q: 3
+    i: 3
+    n: 36 second graders
+    kind: causal
+    rigour: 2
+  - id: james-storm-2025
+    resource: "https://doi.org/10.3390/bs15081060"
+    title: "James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)"
+    author: "James, K. K., & Storm, B. C."
+    q: 3
+    i: "?"
+    n: 408 undergraduates across three experiments
+    kind: causal
+    rigour: 2
 ---
 
 # Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2008) and Butler et al. (2007), that feedback cut lure intrusions from 20% to roughly 10%, and immediate and delayed feedback were equally effective. [→ Karpicke 2017](#karpicke-2017)

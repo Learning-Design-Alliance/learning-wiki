@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (48 for, 55 mixed, 7 against) · 120 studies (35 causal, 25 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 15 of 120 report an effect size · 99 claims rest on one study
+> **Evidence** · 110 claims (48 for, 55 mixed, 7 against) · 145 studies (53 causal, 26 review, 19 quant-synthesis, 19 theoretical, 13 associational, 8 qualitative, 7 design), `q1`–`q4` · 29 of 145 report an effect size · 89 claims rest on one study
 
 ## Conditional relationship
 

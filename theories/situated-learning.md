@@ -19,7 +19,7 @@ moved_from: [principle/situated-learning]
 # Situated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 35 claims (28 for, 5 mixed, 2 against) · 34 studies (13 qualitative, 8 causal, 5 review, 3 design, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 3 of 34 report an effect size · 33 claims rest on one study
+> **Evidence** · 35 claims (28 for, 5 mixed, 2 against) · 37 studies (13 qualitative, 10 causal, 5 review, 3 design, 2 quant-synthesis, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 37 report an effect size · 31 claims rest on one study
 
 ## Description
 Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used. Learning is strengthened when it happens through participation in authentic practices rather than only through abstract decontextualized instruction.

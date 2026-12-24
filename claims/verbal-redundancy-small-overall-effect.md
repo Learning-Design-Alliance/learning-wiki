@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2022
 sources:
   - id: adesope-2012
     resource: "https://doi.org/10.1037/a0026147"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i0`–`i2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Across 57 independent effect sizes, learning with spoken–written presentations shows a small, statistically detectable overall weighted mean effect (g = 0.15). [→ Adesope 2012](#adesope-2012)

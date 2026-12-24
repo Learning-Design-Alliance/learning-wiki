@@ -88,7 +88,7 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the positive comment and the assurance speak to the learner's ability, or to their work and effort?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (3 review, 1 causal, 1 theoretical), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the positive comment and the assurance speak to the learner's ability, or to their work and effort?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **6 distinct studies** (3 review, 2 causal, 1 theoretical), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -96,6 +96,7 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 | [Henderlong & Lepper 2002](https://doi.org/10.1037/0033-2909.128.5.774) | q3 · review · r? | i? | this claim |
 | Halpern 2007 | q3 · review · r2 | i? | this claim |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
+| Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
 | Walker 1989 | q2 · theoretical · r2 | i? | [Prolonged reading failure leads students to attribute failure to fixed low ability and def](reading-failure-fixed-ability-attribution.md) (supports) |
 <!-- synthesis:end -->
 

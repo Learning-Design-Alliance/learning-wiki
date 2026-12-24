@@ -13,7 +13,7 @@ generated:
 # Direct Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 11 claims (10 for, 1 mixed) · 24 studies (8 causal, 7 quant-synthesis, 5 review, 3 theoretical, 1 associational), `q2`–`q4` · 8 of 24 report an effect size · 2 claims rest on one study
+> **Evidence** · 11 claims (10 for, 1 mixed) · 27 studies (11 causal, 7 quant-synthesis, 5 review, 3 theoretical, 1 associational), `q2`–`q4` · 8 of 27 report an effect size
 
 ## Description
 Direct Instruction (DI) is a highly structured, teacher-led strategy in which content is broken into small sequential steps, modeled explicitly by the instructor, practiced with high rates of learner response, and followed by immediate corrective feedback. It encompasses both the formal Engelmann-style DI programs (e.g., *Reading Mastery*, *Corrective Mathematics*) and the broader family of explicit teaching routines described by Rosenshine — daily review, presentation in small units, guided practice, and independent practice.

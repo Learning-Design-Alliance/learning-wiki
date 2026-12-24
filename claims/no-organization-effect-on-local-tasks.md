@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1979
-source_checked: 2026-12-23
+newest_evidence: 2009
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -19,14 +18,23 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: amadieu-et-al-2009
+    resource: "https://doi.org/10.1016/j.chb.2008.12.017"
+    title: "Amadieu, F., Tricot, A., & Mariné, C. (2009). Prior knowledge in learning from a non-linear electronic document: Disorientation and coherence of the reading sequences. *Computers in Human Behavior, 25*(2), 381-388. [https://doi.org/10.1016/j.chb.2008.12.017](https://doi.org/10.1016/j.chb.2008.12.017)"
+    author: "Amadieu, F., Tricot, A., & Mariné, C."
+    q: 3
+    i: "?"
+    n: 54 trainee biology teachers
+    kind: causal
+    rigour: 2
 ---
 
 # Hierarchical versus single-level organization does not significantly affect performance on local tasks relying only on individual detailed steps
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1979 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=54 trainee biology teachers
+> **Currency** · newest study 2009 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` Composite scores on local tasks did not differ significantly between treatments in Experiment 1. [→ Eylon 1979](#eylon-1979)
@@ -65,6 +73,5 @@ Both studies found no significant difference on questions that rest on single fa
 - [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — related
 - [No hierarchical organization is best for every task: students given organization A did better on deductive tasks and those given organization B on historical tasks](organization-task-match-determines-benefit.md) — related
 - [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
-- [The review reports that students taught content with knowledge presented hierarchically performed significantly better on complex tasks than students taught the same content sequentially](hierarchical-organization-complex-task-performance-review.md) — related
 - [Children taught advance organizer lessons perform significantly better than controls on hierarchical classification and quantification-of-inclusion posttests](ao-facilitates-classification-posttest-lawton-1977.md) — related
 - [Neither textual change significantly improves recall of low-level idea units, contradicting the recall hypothesis](low-level-recall-null.md) — a neighbouring null: text changes did not improve recall of low-level idea units

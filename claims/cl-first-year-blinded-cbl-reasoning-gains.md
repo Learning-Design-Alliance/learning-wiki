@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-23
 sources:
   - id: waliany-s-2019
     resource: "https://doi.org/10.1186/s12909-019-1453-x"
@@ -35,13 +34,40 @@ sources:
     i: 3
     kind: causal
     rigour: 1
+  - id: johns-christensen-2018
+    resource: "https://doi.org/10.24926/jrmc.v1i1.1003"
+    title: "Johns, A., & Christensen, R. (2018). A preclinical course to develop clinical reasoning skills of first-year medical students. *Journal of Regional Medical Campuses, 1*(1). [https://doi.org/10.24926/jrmc.v1i1.1003](https://doi.org/10.24926/jrmc.v1i1.1003)"
+    author: "Johns, A., & Christensen, R."
+    q: 2
+    i: "?"
+    n: 54 first-year medical students and 55 from an earlier cohort
+    kind: causal
+    rigour: 1
+  - id: weidenbusch-et-al-2019
+    resource: "https://doi.org/10.1136/bmjopen-2018-025973"
+    title: "Weidenbusch, M., Lenzer, B., Sailer, M., Strobel, C., Kunisch, R., Kiesewetter, J., Fischer, M. R., & Zottmann, J. M. (2019). Can clinical case discussions foster clinical reasoning skills in undergraduate medical education? A randomised controlled trial. *BMJ Open, 9*(9), e025973. [https://doi.org/10.1136/bmjopen-2018-025973](https://doi.org/10.1136/bmjopen-2018-025973)"
+    author: "Weidenbusch, M., Lenzer, B., Sailer, M., Strobel, C., Kunisch, R., Kiesewetter, J., Fischer, M. R., & Zottmann, J. M."
+    q: 3
+    i: 3
+    n: 90 medical students in clinical semesters
+    kind: causal
+    rigour: 2
+  - id: goss-et-al-2011
+    resource: "https://doi.org/10.5116/ijme.4e64.055a"
+    title: "Goss, B., Reid, K., Dodds, A., & McColl, G. (2011). Comparison of medical students' diagnostic reasoning skills in a traditional and a problem based learning curriculum. *International Journal of Medical Education, 2*, 87-93. [https://doi.org/10.5116/ijme.4e64.055a](https://doi.org/10.5116/ijme.4e64.055a)"
+    author: "Goss, B., Reid, K., Dodds, A., & McColl, G."
+    q: 2
+    i: 1
+    n: 431 medical students
+    kind: associational
+    rigour: 2
 ---
 
 # First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 4 studies (6 entries) · 3 causal `r1`–`r2`, 1 associational `r2` · `q2`–`q3` · `i1`–`i3`
+> **Currency** · newest study 2019 · 3 of 6 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` First-year participants self-assessed significantly greater improvement than controls in understanding how clinicians work through patient cases step-by-step to arrive at a diagnosis (P = 0.049, d = 1.04). [→ Waliany S 2019](#waliany-s-2019)

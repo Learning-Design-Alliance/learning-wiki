@@ -17,7 +17,7 @@ sources:
 # Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (3 causal, 1 review), `q3` · 3 of 4 report an effect size
 
 ## Description
 The authors recommend using technology to concretize mathematical concepts that are hard to learn, so that learning becomes permanent. They write that classrooms should be satisfied with computers and visualization tools such as CAS and DGS software, and that researchers can develop teaching environments that do not allow misconceptions to form in hard subjects like derivative and integration.

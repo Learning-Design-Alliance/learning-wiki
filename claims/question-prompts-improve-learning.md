@@ -64,13 +64,15 @@ This paper synthesizes meta-analytic evidence on learning strategies into a mode
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the gain reach content the pre-questions did not ask about?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 review, 1 quant-synthesis), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the gain reach content the pre-questions did not ask about?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 review, 1 causal), `q2`–`q4`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Hamaker 1986](https://doi.org/10.3102/00346543056002212) | q3 · quant-synthesis · r? | i? | this claim |
 | [Hattie & Donoghue 2016](https://doi.org/10.1038/npjscilearn.2016.13) | q3 · review · r? | i2 · medium effect, d=0.42 | this claim |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q2 · review · r3 | i? | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [St. Hilaire et al. 2023](https://doi.org/10.3758/s13423-023-02353-8) | q4 · quant-synthesis · r3 | i0 · negligible average effect, g = 0.04 | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [Little & Bjork 2016](https://doi.org/10.3758/s13421-016-0621-z) | q3 · causal · r2 | i1 · small effect, d = 0.35 for multiple-choice pretests against reading only | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

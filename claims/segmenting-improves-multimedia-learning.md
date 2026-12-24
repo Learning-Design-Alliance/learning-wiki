@@ -8,8 +8,7 @@ generated:
 id: segmenting-improves-multimedia-learning
 aliases: [segmenting-principle-improves-multimedia-learning, segmenting-effect-retention-transfer-meta-analysis]
 evidence_strength:
-newest_evidence: 2019
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: rey-et-al-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -53,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Presenting continuous multimedia material (e.g., a narrated animation) in segments rather than as a continuous unit reduces cognitive load and improves retention and transfer. The segmenting effect is usually defined for learner-paced segments; the one meta-analysis recorded here reports that its effects on retention, transfer, cognitive load and learning time are confirmed for system-paced segmentation as well.
 <!-- deprecated (2026-10-14, misread "These four effects are confirmed for a system-paced segmentation" as "only"): The segmenting effect is usually defined for learner-paced segments, but in the one meta-analysis recorded here the effects on retention, transfer, cognitive load and learning time held specifically for system-paced segmentation. -->
@@ -124,12 +123,17 @@ Working airport security screeners were randomly assigned to a lesson shown as 2
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does breaking a continuous presentation into segments improve learning over presenting it whole?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **10 distinct studies** (3 review, 3 causal, 2 quant-synthesis, 1 qualitative, 1 associational), `q1`–`q4`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does breaking a continuous presentation into segments improve learning over presenting it whole?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **18 distinct studies** (8 causal, 4 associational, 3 review, 2 quant-synthesis, 1 qualitative), `q1`–`q4`, 6 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Rey et al. 2019](https://doi.org/10.1007/s10648-018-9456-4) | q3 / q4 · quant-synthesis · r? | i? | this claim; [Segmentation reduces overall cognitive load during multimedia learning](segmenting-reduces-cognitive-load.md) (supports); [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced s](segmenting-effects-confirmed-system-paced.md) (supports); [Segmentation increases learning time](segmenting-increases-learning-time.md) (qualifies); [Learners with high prior knowledge benefit more from segmenting in retention performance t](prior-knowledge-moderates-segmenting-retention.md) (qualifies) |
+| [Liu et al. 2021](https://doi.org/10.14742/ajet.7267) | q3 · causal · r2 | i2 · medium effects of learner pausing, d = 0.43 immediate and d = 0.54 one week later; d = 0.42 to 0.46 where automatic pauses helped | this claim |
+| [Thompson et al. 2021](https://doi.org/10.28945/4756) | q3 · causal · r2 | i? | this claim |
+| [Wyssenbach et al. 2025](https://doi.org/10.1007/s10055-025-01186-1) | q3 · causal · r2 | i1 · small effect favouring continuous presentation, partial eta squared = 0.04; i? | this claim; [Segmentation increases learning time](segmenting-increases-learning-time.md) (qualifies) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i3 | [Segmenting principle: learner-paced segments of narrated animation improve transfer over c](segmenting-principle-mayer-2008.md) (supports) |
+| [Tabbers & de Koeijer 2010](https://doi.org/10.1007/s11251-009-9119-4) | q3 · causal · r2 | i2 · medium effect, d = 0.50 (transfer, one-sided test) | [Segmenting principle: learner-paced segments of narrated animation improve transfer over c](segmenting-principle-mayer-2008.md) (supports) |
+| [Stiller et al. 2011](https://doi.org/10.14742/ajet.945) | q3 · causal · r2 | i1 · small effect, partial eta squared = .02 for transfer across the four groups (not significant) | [Segmenting principle: learner-paced segments of narrated animation improve transfer over c](segmenting-principle-mayer-2008.md) (supports) |
 | [Veronica Pimenova 2026](https://doi.org/10.48550/arxiv.2607.24612) | q3 · causal · r2 | i?; i3 | [Segmented videos reduce hesitations for participants with ADHD by approximately 79% compar](segmentation-reduces-hesitations-adhd-participants.md) (supports); [Segmentation reduces errors and hesitations for participants with and without ADHD, with l](segmentation-benefit-larger-for-adhd-group.md) (qualifies) |
 | Means 2020 | q1 · qualitative · r2 | i? | [Students reported that long recorded lectures impeded focus, and one student appreciated a](long-recorded-lectures-impeded-focus.md) (supports) |
 | [Paul Ginns & Jimmie Leppink 2019](https://doi.org/10.1007/s10648-019-09474-4) | q2 · quant-synthesis · r? | i? | [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced s](segmenting-effects-confirmed-system-paced.md) (supports) |
@@ -137,6 +141,9 @@ Working airport security screeners were randomly assigned to a lesson shown as 2
 | [Spanjers 2010](https://doi.org/10.1007/s10648-010-9135-6) | q3 · review · r2 | i? | [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) (qualifies); [Segmenting complex dynamic visualizations into pieces with pauses improves learning outcom](segmentation-improves-learning-dynamic-visualizations.md) (supports) |
 | [Guttormsen Schär 2007](https://doi.org/10.1080/15391523.2007.10782497) | q2 · causal · r1 | i? | [Learner flow control over animations is rarely used, and the authors report no correlation](flow-control-unused-no-learning-correlation.md) (qualifies); [Learners given static pictures made about four times as many navigation actions as learner](animations-pacify-learners-navigation-imbalance.md) (qualifies) |
 | [Kazuki Kawamura 2026](https://doi.org/10.48550/arxiv.2608.08990) | q2 · associational · r? | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Lagerstrom et al. 2015](https://doi.org/10.18260/p.24895) | q2 · associational · r2 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Xie et al. 2018](https://doi.org/10.48550/arxiv.1803.01698) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Haugsbakken 2026](https://doi.org/10.3389/feduc.2026.1895636) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
 | [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [Questions interpolated between video lecture segments improve subsequent test performance ](interpolated-questions-improve-video-learning.md) (supports) |
 <!-- synthesis:end -->
 

@@ -13,7 +13,7 @@ generated:
 # Contextualization
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 5 studies (2 causal, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 8 studies (5 causal, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 1 of 8 report an effect size · 4 claims rest on one study
 
 ## Description
 Contextualization is the element in which new ideas, texts, or tasks are framed within a meaningful situation, purpose, domain, or prior experience. It is useful when learners need to understand why something matters before they can engage with it deeply.

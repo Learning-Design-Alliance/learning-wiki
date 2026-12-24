@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2005
-source_checked: 2026-10-18
+newest_evidence: 2026
 sources:
   - id: ginns-2005
     resource: "https://doi.org/10.1016/j.learninstruc.2005.07.001"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2005 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: The modality effect is particularly strong for students learning through virtual reality media -->
 

@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2020
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -52,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Technical performance showed the highest effect (g = 1.06) while communication skills showed the lowest (g = 0.44). [→ Olga Chernikova 2020](#olga-chernikova-2020)

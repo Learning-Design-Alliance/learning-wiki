@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2018
+newest_evidence: 2026
 sources:
   - id: kraft-2018
     resource: "https://doi.org/10.3102/0034654318759268"
@@ -26,13 +26,31 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 2
+  - id: kabugo-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1945498"
+    title: "Kabugo, D. (2026). Structured Luganda literacy support and the added contribution of coaching. *Frontiers in Education, 11*, 1945498. [https://doi.org/10.3389/feduc.2026.1945498](https://doi.org/10.3389/feduc.2026.1945498)"
+    author: Kabugo, D.
+    q: 3
+    i: 0
+    n: 1,367 pupils in 30 schools
+    kind: causal
+    rigour: 2
+  - id: franklin-chang-2025
+    resource: "https://doi.org/10.3390/educsci15091156"
+    title: "Franklin, A. V., & Chang, M. (2025). Meta-Analysis for Math Teachers’ Professional Development and Students’ Achievement. *Education Sciences, 15*(9), 1156. [https://doi.org/10.3390/educsci15091156](https://doi.org/10.3390/educsci15091156)"
+    author: "Franklin, A. V., & Chang, M."
+    q: 3
+    i: "?"
+    n: 30 studies, 164 effect sizes
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 quant-synthesis `r2`, 1 causal `r2` · `q2`–`q3` · `i0` negligible
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 <!-- title before 2026-10-15: Pairing coaching with group trainings and instructional materials is associated with larger effects, while video libraries are associated with smaller effects -->
 
@@ -87,14 +105,20 @@ This meta-analysis pooled 164 effect sizes from 30 experimental or quasi-experim
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which features of a coaching programme go with larger effects: what it is paired with, its dose, its scale, its target or its mode?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **7 distinct studies** (3 review, 3 qualitative, 1 quant-synthesis), `q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which features of a coaching programme go with larger effects: what it is paired with, its dose, its scale, its target or its mode?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (4 quant-synthesis, 3 causal, 3 review, 3 qualitative), `q2`–`q4`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 · quant-synthesis · r2 | i? | this claim; [Coaching dosage shows precisely estimated null effects: more coaching hours are not associ](coaching-dosage-null-effect.md) (qualifies); [Coaching program effects shrink substantially at scale: effectiveness trials of larger pro](coaching-scale-up-diminishing-effects.md) (qualifies) |
+| [Kabugo 2026](https://doi.org/10.3389/feduc.2026.1945498) | q3 · causal · r2 | i0 · negligible for the coaching added, 0.106 SD | this claim |
+| [Franklin & Chang 2025](https://doi.org/10.3390/educsci15091156) | q3 · quant-synthesis · r2 | i? | this claim |
+| Clark et al. 2022 | q4 · causal · r3 | i0 · below 0.2, 0.06 SD in favour of fewer cycles in English | [Coaching dosage shows precisely estimated null effects: more coaching hours are not associ](coaching-dosage-null-effect.md) (qualifies) |
+| [Park et al. 2025](https://doi.org/10.3390/educsci15091177) | q3 · quant-synthesis · r2 | i? | [Coaching dosage shows precisely estimated null effects: more coaching hours are not associ](coaching-dosage-null-effect.md) (qualifies); [Roughly 50 hours of professional development in a specific area is often recommended, but ](fifty-hours-content-specific-pd.md) (qualifies) |
 | Carmouche 2018 | q2 · review · r3 | i? | [Research quality and outcome durability were highest when coaching targeted fidelity of sp](coaching-academic-task-fidelity-higher-quality.md) (qualifies) |
 | [Schachner 2024](https://doi.org/10.54300/984.909) | q2 · qualitative · r2 | i? | [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) (qualifies); [No specific coaching dosage is established as necessary; coaching outcomes appear more sen](coaching-dosage-quality-over-quantity.md) (qualifies); [In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coac](scaled-coaching-systems-case-study-findings.md) (qualifies) |
-| Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q2 · review · r3 | i? | [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) (qualifies) |
+| Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q2 · review · r3 | i? | [Roughly 50 hours of professional development in a specific area is often recommended, but ](fifty-hours-content-specific-pd.md) (qualifies) |
+| Yoon et al. 2007 | q3 · quant-synthesis · r2 | i? | [Roughly 50 hours of professional development in a specific area is often recommended, but ](fifty-hours-content-specific-pd.md) (qualifies) |
+| Garet et al. 2011 | q3 · causal · r2 | i0 · no effect, ES = -0.01 | [Roughly 50 hours of professional development in a specific area is often recommended, but ](fifty-hours-content-specific-pd.md) (qualifies) |
 | Gall 1994 | q2 · review · r2 | i? | [Effective skill training combines theory presentation, demonstration, practice with feedba](skill-training-effective-techniques.md) (supports) |
 | White 2015 | q2 · qualitative · r2 | i? | [Video-based self-observation of teaching was among the most powerful parts of the coaching](video-self-observation-powerful-coaching-component.md) (supports); [Teacher buy-in and willingness to engage are viewed as strong mediators of coaching benefi](teacher-buy-in-mediates-coaching-benefit.md) (supports) |
 | Hardy 2021 | q2 · qualitative · r1 | i? | [Time spent between teachers and coaches is one of the most important factors in a successf](coach-teacher-time-key-success-factor.md) (qualifies) |

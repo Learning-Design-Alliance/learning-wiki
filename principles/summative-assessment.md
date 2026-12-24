@@ -20,7 +20,7 @@ sources:
 # Summative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 77 claims (18 for, 47 mixed, 12 against) · 64 studies (19 associational, 15 theoretical, 9 causal, 8 review, 7 qualitative, 3 quant-synthesis, 3 design), `q1`–`q4` · 5 of 64 report an effect size · 75 claims rest on one study
+> **Evidence** · 77 claims (18 for, 47 mixed, 12 against) · 75 studies (21 associational, 16 causal, 15 theoretical, 8 review, 7 qualitative, 5 quant-synthesis, 3 design), `q1`–`q4` · 9 of 75 report an effect size · 70 claims rest on one study
 
 ## Conditional relationship
 

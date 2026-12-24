@@ -19,7 +19,7 @@ sources:
 # Guided Discovery
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 14 claims (9 for, 5 mixed) · 14 studies (5 quant-synthesis, 4 causal, 2 review, 2 design, 1 theoretical), `q2`–`q4` · 5 of 14 report an effect size · 10 claims rest on one study
+> **Evidence** · 14 claims (9 for, 5 mixed) · 17 studies (6 causal, 6 quant-synthesis, 2 review, 2 design, 1 theoretical), `q2`–`q4` · 7 of 17 report an effect size · 9 claims rest on one study
 
 ## Description
 Guided discovery is the element in which learners investigate, infer, or notice patterns for themselves, but with prompts, constraints, examples, or feedback that keep the exploration productive. It is useful when the goal is active sensemaking without leaving learners entirely unguided.

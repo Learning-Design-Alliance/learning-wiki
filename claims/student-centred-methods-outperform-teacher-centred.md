@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2018
-source_checked: 2026-11-05
+newest_evidence: 2019
 sources:
   - id: hassan-and-ibrahim-2018
     resource: "https://eric.ed.gov/?id=EJ1165738"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: bernard-et-al-2019
+    resource: "https://doi.org/10.1002/cl2.1017"
+    title: "Bernard, R. M., Borokhovski, E., Schmid, R. F., Waddington, D. I., & Pickup, D. I. (2019). Twenty-first century adaptive teaching and individualized learning operationalized as specific blends of student-centered instructional events: A systematic review and meta-analysis. *Campbell Systematic Reviews, 15*(1–2), e1017. [https://doi.org/10.1002/cl2.1017](https://doi.org/10.1002/cl2.1017)"
+    author: "Bernard, R. M., Borokhovski, E., Schmid, R. F., Waddington, D. I., & Pickup, D. I."
+    q: 4
+    i: 2
+    n: 43,175 students, 365 effect sizes from 299 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: oliver-et-al-2019
+    resource: "https://doi.org/10.1007/s11165-019-09901-0"
+    title: "Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595–616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)"
+    author: "Oliver, M., McConney, A., & Woods-McConney, A."
+    q: 2
+    i: "?"
+    n: 4520 to 20,058 students in each of six countries
+    kind: associational
+    rigour: 2
 ---
 
 # Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 1 quant-synthesis `r3`, 1 review `r2`, 1 associational `r2` · `q2`–`q4` · `i2` medium
+> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` PBL groups obtained higher scores and teamwork than control groups; guided inquiry showed significant supremacy over traditional teaching; cooperative learning enhanced mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)

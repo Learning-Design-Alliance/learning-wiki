@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -51,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Retrieval practice produces more learning than elaborative study techniques, including concept mapping and imagery-based strategies such as the keyword mnemonic -->
 
 ## Subclaims

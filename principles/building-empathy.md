@@ -22,7 +22,7 @@ sources:
 # Building Empathy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (21 for, 4 mixed, 1 against) · 36 studies (13 causal, 8 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 36 report an effect size · 20 claims rest on one study
+> **Evidence** · 26 claims (21 for, 4 mixed, 1 against) · 37 studies (13 causal, 9 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 8 of 37 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

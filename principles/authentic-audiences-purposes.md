@@ -13,7 +13,7 @@ generated:
 # Authentic Audiences & Purposes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (19 for, 5 mixed) · 33 studies (10 causal, 6 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 6 of 33 report an effect size · 17 claims rest on one study
+> **Evidence** · 24 claims (19 for, 5 mixed) · 41 studies (16 causal, 8 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 10 of 41 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 

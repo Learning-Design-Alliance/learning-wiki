@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: omarchevska-2022
     resource: "https://doi.org/10.1007/s10648-021-09652-3"
@@ -51,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 causal `r1`–`r3` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Omarchevska 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims

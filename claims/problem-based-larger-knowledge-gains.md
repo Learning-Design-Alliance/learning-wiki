@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2008
-source_checked: 2026-12-23
+newest_evidence: 2012
 sources:
   - id: newell-2008
     resource: "https://www.ala.org/aasl/slmr"
@@ -34,8 +33,8 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=43 medical students
-> **Currency** · newest study 2008 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Currency** · newest study 2012 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` PB learners' knowledge-section gains significantly exceeded PS learners' (T = -3.664, p = .00), and PS students made no knowledge gains over the four weeks. [→ Newell 2008](#newell-2008)

@@ -50,5 +50,5 @@ Authors' interpretation in the Discussion of null arithmetic-ability differences
 ## Related Claims
 
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
-- [Math anxiety correlates negatively with math performance at a pooled r = −.30 across 169 independent samples](math-anxiety-negative-correlation-math-performance.md) — reports the opposite
+- [Math anxiety correlates negatively with math performance at a pooled r = −.30 across 169 independent samples](math-anxiety-degrades-performance.md) — reports the opposite
 - [Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty](hma-avoid-high-difficulty-math-acceptance.md)

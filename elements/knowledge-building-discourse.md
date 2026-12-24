@@ -13,7 +13,7 @@ generated:
 # Knowledge-Building Discourse
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (15 for, 3 mixed, 3 against) · 24 studies (8 causal, 4 quant-synthesis, 4 associational, 3 qualitative, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 5 of 24 report an effect size · 18 claims rest on one study
+> **Evidence** · 21 claims (15 for, 3 mixed, 3 against) · 25 studies (9 causal, 4 quant-synthesis, 4 associational, 3 qualitative, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 5 of 25 report an effect size · 17 claims rest on one study
 
 ## Description
 Knowledge-building discourse is structured, sustained discussion in which learners collectively work to improve ideas rather than merely exchange opinions. Talk is treated as a medium for advancing community understanding — questioning, elaborating, and revising explanations — in the tradition of Scardamalia and Bereiter's knowledge-building pedagogy.

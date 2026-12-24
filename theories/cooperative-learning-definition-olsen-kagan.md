@@ -17,7 +17,7 @@ sources:
 # Cooperative learning as socially structured, mutually accountable group learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 review, 1 design), `q2` · 0 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 5 studies (2 causal, 2 review, 1 design), `q2`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The chapter defines cooperative learning using Olsen and Kagan's formulation: "Cooperative Learning is group learning activity organized so that learning is dependent on the socially structured exchange of information between learners in groups." Each learner "is held accountable for his or her own learning and is motivated to increase the learning of others." The chapter grounds this in Vygotsky's Zone of Proximal Development, Wittrock's Theory of Cognitive Elaboration, and Deutsch's theory of goal structures, and presents it as a method for language teachers whose typical group work disappoints.

@@ -8,8 +8,7 @@ generated:
 id: peer-feedback-improves-writing
 aliases: [peer-feedback-improves-writing-outcomes]
 evidence_strength:
-newest_evidence: 2019
-source_checked: 2026-12-04
+newest_evidence: 2022
 sources:
   - id: huisman-et-al-2019
     resource: "https://doi.org/10.1080/02602938.2018.1545896"
@@ -53,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Formative peer feedback improves higher-education students' academic writing performance: in one meta-analysis of 24 studies, students who gave and/or received peer feedback improved more than no-feedback controls (g = 0.91) and than students who only self-assessed (g = 0.33), and about as much as with teacher feedback (an interval crossing zero). The recorded evidence pools giving and receiving, so it does not show that giving feedback by itself strengthens the giver's own writing; that route is a proposed mechanism (see Discussion). The pooled studies were formative peer-feedback interventions with varying levels of guidance and structure, rather than informal comment exchange.
 
@@ -109,11 +108,14 @@ A quasi-experiment at an Indonesian university compared two classes writing argu
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 3 associational, 3 causal), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **13 distinct studies** (6 causal, 4 quant-synthesis, 3 associational), `q2`–`q4`, 4 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | this claim |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | this claim |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | this claim |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | this claim |
 | [Li et al. 2020](https://doi.org/10.1080/02602938.2019.1620679) | q4 · quant-synthesis · r? | i1 · small effect, d=0.291 | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (qualifies) |
 | [Li et al. 2010](https://doi.org/10.1111/j.1467-8535.2009.00968.x) | q2 · associational · r2 | i? | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (qualifies) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |

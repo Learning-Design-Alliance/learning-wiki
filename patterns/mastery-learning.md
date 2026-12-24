@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 33 studies (13 causal, 8 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 9 of 33 report an effect size · 35 claims rest on one study
+> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 12 of 45 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

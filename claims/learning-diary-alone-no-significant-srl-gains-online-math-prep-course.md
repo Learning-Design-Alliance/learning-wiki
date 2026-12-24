@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -19,13 +18,22 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: gentner-et-al-2024
+    resource: "https://doi.org/10.1007/s11251-024-09671-x"
+    title: "Gentner, N. M., Respondek, L., & Seufert, T. (2024). Effects of short- and long-term prompting in learning journals on strategy use, self-efficacy, and learning outcomes. *Instructional Science, 52*(6), 919-950. [https://doi.org/10.1007/s11251-024-09671-x](https://doi.org/10.1007/s11251-024-09671-x)"
+    author: "Gentner, N. M., Respondek, L., & Seufert, T."
+    q: 3
+    i: 3
+    n: 74 university students
+    kind: causal
+    rigour: 2
 ---
 
 # A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=74 university students
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Groups C and D showed no statistically significant increases in any dependent variable in the planned gain contrasts. [→ Bellhäuser 2022](#bellhauser-2022)

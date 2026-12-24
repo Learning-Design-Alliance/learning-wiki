@@ -38,7 +38,7 @@ sources:
 # Pre-training Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (10 for, 10 mixed, 1 against) · 28 studies (10 review, 8 causal, 8 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 28 report an effect size · 15 claims rest on one study
+> **Evidence** · 20 claims (10 for, 9 mixed, 1 against) · 45 studies (23 causal, 10 review, 9 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 45 report an effect size · 7 claims rest on one study
 
 ## Conditional relationship
 

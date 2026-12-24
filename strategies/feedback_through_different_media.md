@@ -12,7 +12,7 @@ generated:
 # Feedback Through Different Media
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q3`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 5 studies (3 causal, 2 quant-synthesis), `q3`–`q4` · 3 of 5 report an effect size
 
 ## Description
 Feedback can be delivered through text, audio, video, screencast, or face-to-face channels, and the choice of medium shapes how learners perceive and use it. Video and audio feedback carry paralinguistic cues — tone of voice, pacing, facial expression — that soften critique and convey instructor presence, whereas text is faster to scan, easier to reference, and better suited to precise, itemized corrections.

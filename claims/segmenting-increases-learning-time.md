@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2019
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: rey-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3` · n=130 airport security screeners in the four lesson groups
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Segmented multimedia instruction increases learning time relative to continuous presentation. [→ Rey 2019](#rey-2019)
@@ -65,13 +64,17 @@ At an airport, 130 security screeners were randomly assigned to a lesson on 3D s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What does segmenting cost, and where does it add little?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 associational), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What does segmenting cost, and where does it add little?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (4 associational, 2 quant-synthesis, 1 causal), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Rey 2019](https://doi.org/10.1007/s10648-018-9456-4) | q3 · quant-synthesis · r? | i? | this claim |
+| [Wyssenbach et al. 2025](https://doi.org/10.1007/s10055-025-01186-1) | q3 · causal · r2 | i? | this claim |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i2 | [Nonsegmented spoken–written presentations show a larger advantage over spoken-only present](segmentation-moderates-verbal-redundancy.md) (qualifies) |
 | [Kazuki Kawamura 2026](https://doi.org/10.48550/arxiv.2608.08990) | q2 · associational · r? | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (qualifies) |
+| [Lagerstrom et al. 2015](https://doi.org/10.18260/p.24895) | q2 · associational · r2 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (qualifies) |
+| [Xie et al. 2018](https://doi.org/10.48550/arxiv.1803.01698) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (qualifies) |
+| [Haugsbakken 2026](https://doi.org/10.3389/feduc.2026.1895636) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -64,7 +64,7 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does small-group work beat working alone, and how should groups be set up?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **27 distinct studies** (7 review, 5 quant-synthesis, 5 causal, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4`, 5 of 27 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does working jointly on a task raise achievement over working alone or instruction without group work?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **29 distinct studies** (7 quant-synthesis, 7 review, 5 causal, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4`, 7 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,6 +78,8 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 | [Siegel et al 1963](https://doi.org/10.1037/h0049171) | q3 · causal · r? | i? | [Discussion promotes more active thinking than lecture, though lecture is no worse for tran](discussion-promotes-more-active-thought-than-lecture.md) (qualifies) |
 | Bligh 2000 | q2 · review · r? | i? | [Discussion promotes more active thinking than lecture, though lecture is no worse for tran](discussion-promotes-more-active-thought-than-lecture.md) (qualifies) |
 | [Li 2025](https://doi.org/10.4236/ce.2025.1611114) | q2 · qualitative · r2 | i? | [Teachers report AI tools foster collaborative, socially constructed learning through share](ai-fosters-collaborative-social-construction.md) (qualifies) |
+| [Kalaian et al. 2018](https://doi.org/10.21061/jte.v29i2.a.2) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.45 | [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) (supports) |
+| [Xu et al. 2025](https://doi.org/10.1101/2025.06.01.657285) | q4 · quant-synthesis · r3 | i2 · medium effect, g = 0.5216 | [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) (supports) |
 | Johnson, Johnson & Stanne 2000 | q2 · quant-synthesis · r? | i3 · large effect, weighted d=0.91 (vs. individualistic) | [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) (supports) |
 | [Walls 2016](https://doi.org/10.14434/josotl.v16i2.19217) | q1 · theoretical · r2 | i? | [Active and collaborative approaches promote higher-order thinking and complex reasoning (a](active-collaborative-approaches-higher-order-thinking.md) (supports) |
 | [Graham and Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |

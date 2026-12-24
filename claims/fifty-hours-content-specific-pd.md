@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-10-13
+newest_evidence: 2025
 sources:
   - id: tina-ehsanipour-florencia-gomez-zaccarelli-2017
     resource: "https://digitalpromise.dspacedirect.org/items/2f8e7466-5d96-49c4-b8cc-5b70690e0db9"
@@ -19,14 +18,41 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: yoon-et-al-2007
+    resource: "https://eric.ed.gov/?id=ED498548"
+    title: "Yoon, K. S., Duncan, T., Lee, S. W.-Y., Scarloss, B., & Shapley, K. L. (2007). Reviewing the evidence on how teacher professional development affects student achievement (Issues & Answers Report, REL 2007-No. 033). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED498548](https://eric.ed.gov/?id=ED498548)"
+    author: "Yoon, K. S., Duncan, T., Lee, S. W.-Y., Scarloss, B., & Shapley, K. L."
+    q: 3
+    i: "?"
+    n: 9 studies in elementary schools
+    kind: quant-synthesis
+    rigour: 2
+  - id: garet-et-al-2011
+    resource: "https://eric.ed.gov/?id=ED519923"
+    title: "Garet, M. S., Wayne, A. J., Stancavage, F., Taylor, J., Eaton, M., Walters, K., Song, M., Brown, S., Hurlburt, S., Zhu, P., Sepanik, S., & Doolittle, F. (2011). Middle School Mathematics Professional Development Impact Study: Findings After the Second Year of Implementation. Executive Summary (NCEE 2011-4025). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED519923](https://eric.ed.gov/?id=ED519923)"
+    author: "Garet, M. S., Wayne, A. J., Stancavage, F., Taylor, J., Eaton, M., Walters, K., Song, M., Brown, S., Hurlburt, S., Zhu, P., Sepanik, S., & Doolittle, F."
+    q: 3
+    i: 0
+    n: 92 teachers and 2,132 students in 39 schools
+    kind: causal
+    rigour: 2
+  - id: park-et-al-2025
+    resource: "https://doi.org/10.3390/educsci15091177"
+    title: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T. (2025). Teacher Professional Development and Student Mathematics Achievement: A Meta-Analysis of the Effects and Moderators. *Education Sciences, 15*(9), 1177. [https://doi.org/10.3390/educsci15091177](https://doi.org/10.3390/educsci15091177)"
+    author: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T."
+    q: 3
+    i: "?"
+    n: 20 studies, 87 effect sizes
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-10-13 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 4 studies · 2 quant-synthesis `r2`, 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i0` negligible
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` Darling-Hammond and colleagues suggest professional development must consist of roughly 50 hours in a specific area to affect teaching and learning. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
@@ -80,11 +106,14 @@ This meta-analysis pooled 87 effect sizes from 20 studies of professional develo
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 associational, 1 review, 1 causal), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 associational, 2 quant-synthesis, 2 causal, 1 review), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q2 · review · r3 | i? | this claim |
+| Yoon et al. 2007 | q3 · quant-synthesis · r2 | i? | this claim |
+| Garet et al. 2011 | q3 · causal · r2 | i0 · no effect, ES = -0.01 | this claim |
+| [Park et al. 2025](https://doi.org/10.3390/educsci15091177) | q3 · quant-synthesis · r2 | i? | this claim |
 | Julia A. Gwynne and Sarah Cashdollar 2018 | q2 · causal · r2 | i? | [In elementary grades, students in schools with extensive standards-related professional de](extensive-pd-larger-instructional-improvements-elementary.md) (supports); [Math course passing rates improved significantly more in elementary schools with extensive](pass-rates-improved-extensive-pd-elementary.md) (supports) |
 | [Peters 2018](https://doi.org/10.51388/20.500.12265/53) | q2 · associational · r2 | i? | [Students whose teachers attended one or two PLI professional learning courses gained more ](pli-pd-dose-associated-with-student-gains.md) (supports) |
 | Mark A. Smylie 2001 | q2 · associational · r3 | i? | [Professional development frequency shows no significant relationship to didactic teaching,](pd-frequency-null-didactic-quality-content-positive.md) (qualifies) |

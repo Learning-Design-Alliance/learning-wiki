@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: simulation-based-education-improves-outcomes
 evidence_strength: none
-newest_evidence: 2011
+newest_evidence: 2017
 sources:
   - id: cook-et-al-2011
     resource: "https://doi.org/10.1001/jama.2011.1234"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Simulation-based education — structured practice in interactive representations of real tasks (mannequins, virtual patients, flight simulators, role-play) — improves learning and performance outcomes relative to instruction without deliberate practice in the simulated environment.
 
@@ -85,21 +85,35 @@ This registered review pooled randomised trials of simulation for teaching criti
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **11 distinct studies** (5 review, 2 quant-synthesis, 2 causal, 2 qualitative), `q2`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **25 distinct studies** (13 causal, 5 quant-synthesis, 5 review, 2 qualitative), `q1`–`q4`, 9 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Cook et al. 2011](https://doi.org/10.1001/jama.2011.1234) | q4 · quant-synthesis · r3 | i3 · large effect, pooled effect sizes 1.09–1.20 for knowledge and skills; 0.79–0.81 for behaviors | this claim |
+| [Kim et al. 2016](https://doi.org/10.1186/s12909-016-0672-7) | q3 · quant-synthesis · r3 | i2 · medium effect, SMD 0.70 | this claim |
+| [Beal et al. 2017](https://doi.org/10.1097/sih.0000000000000189) | q4 · quant-synthesis · r2 | i3 · large effect, SMD 0.84 against other teaching | this claim |
 | [McGaghie et al. 2011](https://doi.org/10.1097/acm.0b013e318217e119) | q3 · quant-synthesis · r? | i3 · large effect, pooled effect size correlation r=0.71 | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [De Mol et al. 2024](https://doi.org/10.1002/wjs.12439) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [Udani et al. 2014](https://doi.org/10.1155/2014/659160) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [Peltan et al. 2015](https://doi.org/10.1097/sih.0000000000000096) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that participants in simulation-game conditions had significantly highe](simulation-games-higher-skill-based-knowledge.md) (supports); [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (qualifies) |
 | [Deutscher 2026](https://doi.org/10.1016/j.caeai.2026.100628) | q2 · review · r2 | i? | [Intelligent Extended Reality interventions in VET show consistent positive effects on proc](ixr-vet-positive-effects-procedural-motivation.md) (supports) |
 | [Jiang Hongzhan 2026](https://doi.org/10.2196/95167) | q3 · review · r3 | i? | [AI-powered simulations show short-term gains in communication confidence and structured kn](ai-simulation-short-term-gains-nursing.md) (qualifies); [One RCT found AI-assisted simulation inferior to standardized patient simulation for breas](ai-simulation-inferior-bse-skills.md) (counts against) |
 | [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r3 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Haut et al. 2026](https://doi.org/10.2196/93034) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Dang et al. 2026](https://doi.org/10.1186/s12909-026-09305-5) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Wu et al. 2026](https://doi.org/10.1038/s41746-026-03372-0) | q3 · causal · r2 | i1 · small and not significant, d = 0.38 for AI against human patients | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
 | [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scor](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scor](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
+| [Riopel et al. 2019](https://doi.org/10.1080/03057267.2019.1722420) | q3 · quant-synthesis · r2 | i1 · small effect on delayed tests, d = 0.31 | [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (qualifies) |
+| [van der Linden et al. 2024](https://doi.org/10.1111/jcal.12966) | q1 · causal · r1 | i2 · medium gap between question types, d = .523 | [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (qualifies) |
+| [Rondon et al. 2013](https://doi.org/10.1186/1472-6920-13-30) | q3 · causal · r2 | i? | [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (qualifies) |
+| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [Muukkonen & Kajamaa 2024](https://doi.org/10.1080/10508406.2024.2344794) | q2 · qualitative · r3 | i? | [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) (qualifies) |
 | Newell 2008 | q3 · causal · r2 | i? | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (supports) |
+| [Ma et al. 2024](https://doi.org/10.2147/jmdh.s440333) | q3 · causal · r2 | i3 · large effect on specific clinical performance, d = 0.84767 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
+| [Moliterno et al. 2024](https://doi.org/10.1016/j.jped.2024.03.007) | q2 · causal · r1 | i3 · large effects on the performance checklist, Hedges g 1.15 to 2.20 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
+| [Larsen et al. 2020](https://doi.org/10.15694/mep.2020.000172.1) | q3 · causal · r2 | i? | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

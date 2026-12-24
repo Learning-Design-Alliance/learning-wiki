@@ -10,7 +10,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-06
 sources:
   - id: walker-2023
     resource: "https://doi.org/10.14434/ijpbl.v17i2.35844"
@@ -53,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r2`, 1 associational `r2` · `q1`–`q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, covered only one of the two findings after the fold): In a dummy-coded meta-regression of PBL tutor background, no tutor expertise category significantly predicts student learning -->
 
 ## Subclaims
@@ -114,11 +113,14 @@ At a polytechnic in Singapore, 223 second-year students rated how far their immu
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the helper's domain expertise, by itself, predict how much the learner gains or how good the help is?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 quant-synthesis), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the helper's domain expertise, by itself, predict how much the learner gains or how good the help is?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (4 associational, 2 causal, 1 quant-synthesis), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Peets et al. 2010](https://doi.org/10.1186/1472-6920-10-70) | q3 · causal · r2 | i? | this claim |
+| [De Rijdt et al. 2011](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | this claim |
+| [Chng et al. 2011](https://doi.org/10.1007/s10459-011-9282-7) | q2 · associational · r2 | i? | this claim |
 | [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | Gordon 2018 | q2 · associational · r2 | i? | [CPS mentor teachers were more qualified than other teachers, but their qualifications were](cps-mentor-teachers-more-qualified-qualifications-unrelated-to-outcomes.md) (supports) |

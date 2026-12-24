@@ -8,8 +8,7 @@ generated:
 id: process-writing-improves-writing-quality
 aliases: [process-writing-instruction-improves-writing-quality]
 evidence_strength: low
-newest_evidence: 2011
-source_checked: 2026-12-04
+newest_evidence: 2019
 sources:
   - id: graham-and-sandmel-2011
     resource: "https://doi.org/10.1080/00220671.2010.488703"
@@ -44,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r1`, 1 causal `r2` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.
 
@@ -87,13 +86,20 @@ Two grade 10 classes in Vietnam (57 students), equal in English writing at the s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **14 distinct studies** (6 causal, 4 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4`, 5 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **21 distinct studies** (11 causal, 6 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4`, 8 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Graham and Sandmel 2011](https://doi.org/10.1080/00220671.2010.488703) | q4 · quant-synthesis · r? | i1 · small-to-modest effect, ES=0.34 | this claim |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i0 · negligible and not significant, ES = +0.17; i? | this claim; [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| Ngo & Trinh 2011 | q2 · causal · r2 | i? | this claim |
 | [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95); i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports); [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) (supports) |
+| [MacArthur et al. 2022](https://doi.org/10.1037/edu0000705) | q3 · causal · r3 | i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| [Kim et al. 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i3 · large effect on writing quality, ES = 1.04 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
 | [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |
 | [Andrade et al. 2010](https://doi.org/10.1080/09695941003696172) | q2 · causal · r? | i? | [Self-assessing against a rubric improved the quality of student work in two non-randomised](rubrics-improve-student-work.md) (supports) |

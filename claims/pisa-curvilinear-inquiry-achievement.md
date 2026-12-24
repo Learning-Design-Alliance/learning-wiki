@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-06
 sources:
   - id: de-jong-2023
     resource: "https://doi.org/10.1016/j.edurev.2023.100536"
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 review `r2`–`r3`, 1 associational `r2` · `q2` · n=4,520 to 20,058 students in each of six countries
-> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` PISA 2015 data show a curvilinear relation between inquiry activity frequency and science achievement, positive up to a certain level. [→ de Jong 2023](#de-jong-2023)

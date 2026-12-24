@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2007
-source_checked: 2026-12-10
+newest_evidence: 2022
 sources:
   - id: wouters-2007
     resource: "https://doi.org/10.1007/s10648-007-9045-4"
@@ -19,13 +18,22 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: li-et-al-2022
+    resource: "https://doi.org/10.3389/fpsyg.2022.973758"
+    title: "Li, L., Wang, X., & Wallace, M. P. (2022). I determine my learning path, or not? A study of different learner control conditions in online video-based learning. *Frontiers in Psychology, 13*, 973758. [https://doi.org/10.3389/fpsyg.2022.973758](https://doi.org/10.3389/fpsyg.2022.973758)"
+    author: "Li, L., Wang, X., & Wallace, M. P."
+    q: 3
+    i: 2
+    n: 86 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2` medium · n=86 university students
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a study of learning nautical knotting from video, learners used pacing control heavily as knot difficulty increased, which resulted in better understanding of the underlying processes and less practice time needed. [→ Wouters 2007](#wouters-2007)

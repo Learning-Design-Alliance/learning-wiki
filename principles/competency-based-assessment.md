@@ -28,7 +28,7 @@ sources:
 # Competency-Based Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 78 claims (39 for, 38 mixed, 1 against) · 76 studies (20 design, 16 causal, 14 associational, 11 review, 10 theoretical, 3 qualitative, 2 quant-synthesis), `q1`–`q4` · 4 of 76 report an effect size · 73 claims rest on one study
+> **Evidence** · 78 claims (39 for, 38 mixed, 1 against) · 80 studies (20 design, 18 causal, 14 associational, 11 review, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 7 of 80 report an effect size · 71 claims rest on one study
 
 ## Conditional relationship
 

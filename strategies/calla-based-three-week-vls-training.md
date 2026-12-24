@@ -17,7 +17,7 @@ sources:
 # Deliver explicit three-week classroom training in guessing, keyword, and semantic mapping strategies within regular EFL lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 against) · 5 studies (4 causal, 1 review), `q2`–`q3` · 0 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (8 for, 1 against) · 7 studies (6 causal, 1 review), `q2`–`q3` · 1 of 7 report an effect size · 6 claims rest on one study
 
 ## Description
 An implementable intervention in which EFL students are explicitly trained in three vocabulary learning strategies — guessing from textual context, the keyword method, and semantic mapping — over three weeks inside regular English lessons. The article trained the experimental group 'based on the manual prepared by the researcher and the CALLA model', while keeping 'the same contexts' for both groups so training methodologies could be compared directly.

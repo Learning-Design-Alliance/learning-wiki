@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 1992
+newest_evidence: 2026
 sources:
   - id: woloshyn-1992
     resource: "https://eric.ed.gov/?id=ED356949"
@@ -18,18 +18,37 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: storck-et-al-2026
+    resource: "https://doi.org/10.1016/j.jsurg.2026.103915"
+    title: "Storck, A., Schönefeld, E., Bellstedt, M., Barbian, B., Janssen, M., Seifert, K. E., & Darici, D. (2026). Instructional Design Unlocks the Effects of Prior Knowledge Activation in Surgical Education. *Journal of Surgical Education, 83*(5), 103915. [https://doi.org/10.1016/j.jsurg.2026.103915](https://doi.org/10.1016/j.jsurg.2026.103915)"
+    author: "Storck, A., Schönefeld, E., Bellstedt, M., Barbian, B., Janssen, M., Seifert, K. E., & Darici, D."
+    q: 3
+    i: "?"
+    n: 151 fourth-year medical students
+    kind: causal
+    rigour: 2
+  - id: schmidt-patel-1987
+    resource: "https://eric.ed.gov/?id=ED320766"
+    title: "Schmidt, H. G., & Patel, V. L. (1987). Effects of prior knowledge activation through small-group discussion on the processing of science text. Paper presented at the annual meeting of the American Educational Research Association, Washington, DC. ERIC ED320766. [https://eric.ed.gov/?id=ED320766](https://eric.ed.gov/?id=ED320766)"
+    author: "Schmidt, H. G., & Patel, V. L."
+    q: 3
+    i: "?"
+    n: 88 Dutch secondary students (46 in grade 9, 42 in grade 10)
+    kind: causal
+    rigour: 2
 ---
 
 # Prior-knowledge activation instructions before study had little effect on retention in Experiment 2
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 3 causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` Activation of topic-relevant versus unrelated knowledge produced only one significant effect, a free-recall activation-by-fact interaction the authors urge caution about. [→ Woloshyn 1992](#woloshyn-1992)
 `q3 i?` Reviewing relevant anatomy before a surgery video made no reliable difference to immediate test scores on average; it helped only when the video included spoken explanation. [→ Storck et al. 2026](#storck-et-al-2026)
+`q3 i?` Discussing a relevant problem before reading raised ninth graders' recall of a science text, but not reliably that of tenth graders who had studied the topic. [→ Schmidt & Patel 1987](#schmidt-patel-1987)
 
 ## Evidence
 
@@ -53,9 +72,21 @@ Medical students were randomly assigned to review a labelled picture of pelvic a
 
 > "While students who completed the anatomical review before watching the training video achieved slightly higher scores (M = 57%, SE = 2.4) than those who did not (M = 53%, SE = 2.5), this 4-percentage-point difference was statistically"
 
+### Schmidt & Patel 1987
+
+Schmidt, H. G., & Patel, V. L. (1987). Effects of prior knowledge activation through small-group discussion on the processing of science text. Paper presented at the annual meeting of the American Educational Research Association, Washington, DC. ERIC ED320766. [https://eric.ed.gov/?id=ED320766](https://eric.ed.gov/?id=ED320766)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=88 Dutch secondary students (46 in grade 9, 42 in grade 10)` · `causal · r2`
+
+Dutch secondary students were randomly assigned to discuss, in small groups, a problem about a blood cell or an unrelated problem before reading a six-page text on osmosis. Ninth graders, who had not studied the topic, then recalled more correct clauses after discussing the relevant problem (26.0 against 18.5; F(1, 44) = 6.61, p < .01). Tenth graders, who had studied it, did not differ significantly in total recall. The activation was a group discussion that asked for explanations, which is more than an instruction to recall what one knows.
+
+> "A significant difference was found for the number of correct clauses recalled (F(1, 44)= 6.61, p< .01)."
+
 ## Discussion
 
 The two experiments agree that a short activation step did little on average, but they differ in almost everything else: Woloshyn et al. compared relevant with unrelated topics and tested recall of facts, while Storck et al. 2026 compared activation with none and tested an immediate skill. A result that is not significant does not show there is no effect, and Storck et al. found a benefit when the lesson itself was explained aloud. Other studies in this wiki found that discussing a problem before reading improved recall, so the kind of activation matters.
+
+A stronger form of activation gave a different result: in Schmidt and Patel (1987), a small-group discussion that asked for explanations raised the recall of ninth graders new to the topic.
 
 ## Related Claims
 

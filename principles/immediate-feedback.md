@@ -26,7 +26,7 @@ sources:
 # Immediate Feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (24 for, 22 mixed, 2 against) · 49 studies (20 causal, 12 review, 8 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 5 of 49 report an effect size · 42 claims rest on one study
+> **Evidence** · 48 claims (24 for, 22 mixed, 2 against) · 56 studies (27 causal, 12 review, 8 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 9 of 56 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 

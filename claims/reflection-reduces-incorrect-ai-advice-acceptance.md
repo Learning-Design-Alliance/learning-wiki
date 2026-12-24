@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: ren-s-2026
     title: Ren S 2026
@@ -17,18 +16,45 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: tao-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2609.23936"
+    title: "Tao, Y., Meyer, J., & Kizilcec, R. F. (2026). Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions? arXiv. [https://doi.org/10.48550/arxiv.2609.23936](https://doi.org/10.48550/arxiv.2609.23936)"
+    author: "Tao, Y., Meyer, J., & Kizilcec, R. F."
+    q: 3
+    i: "?"
+    n: 129 students in a data science course
+    kind: causal
+    rigour: 2
+  - id: buçinca-et-al-2021
+    resource: "https://doi.org/10.1145/3449287"
+    title: "Buçinca, Z., Malaya, M. B., & Gajos, K. Z. (2021). To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making. *Proceedings of the ACM on Human-Computer Interaction, 5*(CSCW1), 1-21. [https://doi.org/10.1145/3449287](https://doi.org/10.1145/3449287)"
+    author: "Buçinca, Z., Malaya, M. B., & Gajos, K. Z."
+    q: 3
+    i: 1
+    n: 199 online workers
+    kind: causal
+    rigour: 2
+  - id: vejandla-et-al-2025
+    resource: "https://doi.org/10.1038/s41598-025-30506-3"
+    title: "Vejandla, S., Ray, A., Sikstrom, L., Ratto, M., Zaheer, J., & Maslej, M. M. (2025). Impacts of cognitive forcing and need for cognition on biased AI-assisted decision making about mental health emergencies. *Scientific Reports, 16*(1), 818. [https://doi.org/10.1038/s41598-025-30506-3](https://doi.org/10.1038/s41598-025-30506-3)"
+    author: "Vejandla, S., Ray, A., Sikstrom, L., Ratto, M., Zaheer, J., & Maslej, M. M."
+    q: 3
+    i: "?"
+    n: 373 online workers (Experiment 2)
+    kind: causal
+    rigour: 2
 ---
 
 # A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r2` · `q3` · `i1` small
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Acceptance of incorrect ChatGPT recommendations was 62.4% under open support versus 39.7% under reflection, with reflection substantially reducing the odds of accepting incorrect advice (OR = 0.40). [→ Ren S 2026](#ren-s-2026)
 `q3 i?` Requiring students to justify each decision in writing lowered acceptance of flawed AI writing suggestions without lowering acceptance of sound ones. [→ Tao et al. 2026](#tao-et-al-2026)
-`q3 i1` Making adults decide first, ask for or wait for AI advice reduced their following of wrong advice on one part of a decision, but not on the overall decision. [→ Buçinca et al. 2021](#buçinca-et-al-2021)
+`q3 i1` Making adults decide first, ask for or wait for AI advice reduced their following of wrong advice on one part of a decision, but not on the overall decision. [→ Buçinca et al. 2021](#bucinca-et-al-2021)
 `q3 i?` Delaying AI advice, asking for a first decision or showing advice only on request did not reduce adults' biased decisions under biased AI advice. [→ Vejandla et al. 2025](#vejandla-et-al-2025)
 
 ## Evidence

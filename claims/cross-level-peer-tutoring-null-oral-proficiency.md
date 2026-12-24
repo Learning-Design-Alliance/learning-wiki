@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2007
+newest_evidence: 2018
 sources:
   - id: what-works-clearinghouse-2007
     resource: "https://ies.ed.gov/ncee/wwc"
@@ -18,13 +18,31 @@ sources:
     i: 0
     kind: causal
     rigour: "?"
+  - id: jennings-2004
+    resource: "https://doi.org/10.12794/metadc4696"
+    title: "Jennings, C. (2004). *The Reading Together cross-age tutoring program and its effects on the English language proficiency and reading achievement of English language learners* (Doctoral dissertation). University of North Texas. [https://doi.org/10.12794/metadc4696](https://doi.org/10.12794/metadc4696)"
+    author: Jennings, C.
+    q: 2
+    i: 1
+    n: 114 third-graders
+    kind: causal
+    rigour: 1
+  - id: cole-2018
+    resource: "https://doi.org/10.3897/rio.4.e29375"
+    title: "Cole, M. (2018). Effectiveness of peer-mediated learning for English language learners: A meta-analysis. *Research Ideas and Outcomes, 4*, e29375. [https://doi.org/10.3897/rio.4.e29375](https://doi.org/10.3897/rio.4.e29375)"
+    author: Cole, M.
+    q: 3
+    i: 3
+    n: 37 study reports; 13 oral language effect sizes, 5 of them from peer tutoring
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically significant effect on oral language proficiency (Serrano, 1987)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · `i0` negligible
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`, 1 quant-synthesis `r2` · `q2`–`q3` · `i0`–`i3`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Neither bilingual tutoring (effect size -0.16) nor English-only tutoring (effect size 0.05) produced a statistically significant effect on the IDEA Oral Language Proficiency Test. [→ What Works Clearinghouse 2007](#what-works-clearinghouse-2007)

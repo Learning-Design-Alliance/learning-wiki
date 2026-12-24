@@ -13,7 +13,7 @@ generated:
 # Summarization and Synthesis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (5 for, 5 mixed, 3 against) · 14 studies (7 causal, 3 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q2`–`q4` · 5 of 14 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (5 for, 5 mixed, 3 against) · 16 studies (8 causal, 4 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q2`–`q4` · 6 of 16 report an effect size · 9 claims rest on one study
 
 ## Description
 Summarization asks learners to condense material into their own words, selecting and restating the most important ideas. Synthesis goes further: learners integrate ideas across multiple sources or experiences into a new, coherent account. Both are generative activities — the learner must construct meaning rather than recognize it.

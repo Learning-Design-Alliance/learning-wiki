@@ -14,7 +14,7 @@ generated:
 # Observation Shadowing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 6 studies (3 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 6 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 7 studies (4 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 7 report an effect size · 2 claims rest on one study
 
 ## Description
 Observation shadowing pairs watching with immediate imitation: the learner observes someone else perform a task — an expert, a more capable peer, or a recorded model — and then reproduces the observed performance as closely as possible, often in real time or immediately after. It operationalizes Bandura's observational learning sequence (attention → retention → reproduction → motivation) by compressing the gap between observation and production, so the observed model is still fresh in working memory when the learner acts.

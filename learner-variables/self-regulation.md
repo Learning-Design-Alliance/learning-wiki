@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 329 claims (231 show a difference, 59 mixed, 39 no difference) · 248 studies (102 causal, 53 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 248 report an effect size · 317 claims rest on one study
+> **Evidence** · 329 claims (231 show a difference, 59 mixed, 39 no difference) · 253 studies (106 causal, 54 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 51 of 253 report an effect size · 315 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.

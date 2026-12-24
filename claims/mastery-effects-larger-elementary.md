@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1985
-source_checked: 2026-12-23
+newest_evidence: 2016
 sources:
   - id: guskey-1985
     resource: "https://eric.ed.gov/?id=ED262088"
@@ -43,8 +42,8 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q3` · `i0`–`i2`
-> **Currency** · newest study 1985 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
+> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i2` Average achievement effect sizes were .94 for elementary, .72 for high school, and .65 for college studies, a statistically significant difference. [→ Guskey 1985](#guskey-1985)

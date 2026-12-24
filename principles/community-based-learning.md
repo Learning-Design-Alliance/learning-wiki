@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (23 for, 11 mixed) · 29 studies (8 causal, 6 qualitative, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 4 of 29 report an effect size · 32 claims rest on one study
+> **Evidence** · 34 claims (23 for, 11 mixed) · 40 studies (15 causal, 6 associational, 6 qualitative, 5 review, 4 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 

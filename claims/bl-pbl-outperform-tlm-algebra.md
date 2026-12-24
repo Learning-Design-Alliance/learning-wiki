@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2018
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: ojaleye-2018
     resource: "https://doi.org/10.21890/ijres.428286"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: cavalluzzo-et-al-2012
+    resource: "https://eric.ed.gov/?id=ED530803"
+    title: "Cavalluzzo, L., Lowther, D., Mokher, C., & Fan, X. (2012). *Effects of the Kentucky Virtual Schools' hybrid program for algebra I on grade 9 student math achievement* (NCEE 2012-4020). National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. [https://eric.ed.gov/?id=ED530803](https://eric.ed.gov/?id=ED530803)"
+    author: "Cavalluzzo, L., Lowther, D., Mokher, C., & Fan, X."
+    q: 3
+    i: 0
+    n: 6,908 ninth graders in 47 schools
+    kind: causal
+    rigour: 3
+  - id: ajai-okwu-2013
+    resource: "https://doi.org/10.5281/zenodo.24247366"
+    title: "Ajai, J. T., & O'kwu, E. I. (2013). Problem-based learning and students' retention in algebra. *Journal of Research in Curriculum and Teaching, 7*(1), 557-565. [https://doi.org/10.5281/zenodo.24247366](https://doi.org/10.5281/zenodo.24247366)"
+    author: "Ajai, J. T., & O'kwu, E. I."
+    q: 2
+    i: 3
+    n: 844 senior secondary students in 10 schools
+    kind: causal
+    rigour: 1
+  - id: egara-mosimege-2024
+    resource: "https://doi.org/10.1007/s10639-024-12651-w"
+    title: "Egara, F. O., & Mosimege, M. (2024). Effect of blended learning approach on secondary school learners’ mathematics achievement and retention. *Education and Information Technologies, 29*(15), 19863-19888. [https://doi.org/10.1007/s10639-024-12651-w](https://doi.org/10.1007/s10639-024-12651-w)"
+    author: "Egara, F. O., & Mosimege, M."
+    q: 2
+    i: 3
+    n: 94 senior secondary students
+    kind: causal
+    rigour: 1
 ---
 
 # Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r1`–`r3` · `q2`–`q3` · `i0`–`i3`
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Bonferroni post-hoc comparisons showed BL and PBL each significantly outperformed TLM, but the BL-PBL difference was not statistically significant. [→ Ojaleye 2018](#ojaleye-2018)

@@ -26,19 +26,46 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 2
+  - id: arpacı-2016
+    resource: "https://doi.org/10.32601/ejal.460988"
+    title: "Arpacı, D. (2016). The effects of accessing L1 versus L2 definitional glosses on L2 learners’ reading comprehension and vocabulary learning. *Eurasian Journal of Applied Linguistics, 2*(1), 15–29. [https://doi.org/10.32601/ejal.460988](https://doi.org/10.32601/ejal.460988)"
+    author: Arpacı, D.
+    q: 3
+    i: 3
+    n: 81 high school students
+    kind: causal
+    rigour: 2
+  - id: yang-2024
+    resource: "https://doi.org/10.29140/dal.v1.2308"
+    title: "Yang, Q. (2024). The effects of multimedia gloss on incidental vocabulary learning: A meta-analysis. *Digital Applied Linguistics, 1*, 2308. [https://doi.org/10.29140/dal.v1.2308](https://doi.org/10.29140/dal.v1.2308)"
+    author: Yang, Q.
+    q: 3
+    i: 2
+    n: 22 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: boers-et-al-2017
+    resource: "https://doi.org/10.1016/j.system.2017.03.017"
+    title: "Boers, F., Warren, P., He, L., & Deconinck, J. (2017). Does adding pictures to glosses enhance vocabulary uptake from reading? *System, 66*, 113–129. [https://doi.org/10.1016/j.system.2017.03.017](https://doi.org/10.1016/j.system.2017.03.017)"
+    author: "Boers, F., Warren, P., He, L., & Deconinck, J."
+    q: 3
+    i: "?"
+    n: 48, 48 and 29 university students in three trials
+    kind: causal
+    rigour: 2
 ---
 
 # Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 2 causal `r2`, 2 quant-synthesis `r2` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-15: Glossing yields medium-to-large positive effects on L2 vocabulary learning, with multiple-mode glosses outperforming single-mode -->
 
 ## Subclaims
 `q2 i?` Meta-analyses report positive gloss effects on L2 vocabulary learning with medium to large effect sizes. [→ A. Pradheepa 2025](#a-pradheepa-2025)
 `q2 i?` Combined text-and-graphics glosses are more effective than single-mode glosses; effectiveness varies with proficiency, text type, and assessment task. [→ A. Pradheepa 2025 (2)](#a-pradheepa-2025-2)
-`q3 i3` Glosses in either language raised word learning over no glosses, with much of the gain lost after two weeks. [→ Arpacı 2016](#arpacı-2016)
+`q3 i3` Glosses in either language raised word learning over no glosses, with much of the gain lost after two weeks. [→ Arpacı 2016](#arpac-2016)
 `q3 i2` Across 22 studies, glosses with text and pictures beat text-only glosses on average, with very mixed results between studies. [→ Yang 2024](#yang-2024)
 `q3 i?` Adding pictures to text glosses did not improve recognition of word meanings in three trials and made recall of word forms worse in two. [→ Boers et al. 2017](#boers-et-al-2017)
 
@@ -97,12 +124,17 @@ In three trials, 48 Chinese, 48 Malaysian and 29 Belgian university students rea
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do glosses and look-up helps beside second-language material help learners learn its words and understand it, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do glosses and look-up helps beside second-language material help learners learn its words and understand it, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 quant-synthesis, 1 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [A. Pradheepa 2025](https://doi.org/10.29140/ajal.v8n1.2073) | q2 · quant-synthesis · r2 | i? | this claim |
-| [Cheng 2009](https://doi.org/10.64152/10125/66828) | q2 / q3 · causal · r2 | i? | [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss ](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) (supports); [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies); [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) (qualifies); [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-](l1-glosses-improve-immediate-vocabulary-recall.md) (supports); [L1 glosses do not significantly improve EFL reading comprehension compared with no glosses](l1-glosses-no-reading-comprehension-gain.md) (qualifies) |
+| [Arpacı 2016](https://doi.org/10.32601/ejal.460988) | q3 · causal · r2 | i3 · large main effect of gloss condition, partial eta squared = .33 | this claim |
+| [Yang 2024](https://doi.org/10.29140/dal.v1.2308) | q3 · quant-synthesis · r2 | i2 · medium effect, g = .727 | this claim |
+| [Boers et al. 2017](https://doi.org/10.1016/j.system.2017.03.017) | q3 · causal · r2 | i? | this claim |
+| [Cheng 2009](https://doi.org/10.64152/10125/66828) | q2 / q3 · causal · r2 | i? | [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss ](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) (supports); [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies); [Learners hold positive attitudes toward glosses, but whether they can judge which gloss ty](gloss-perceptions-mismatch-performance.md) (qualifies); [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-](l1-glosses-improve-immediate-vocabulary-recall.md) (supports); [L1 glosses do not significantly improve EFL reading comprehension compared with no glosses](l1-glosses-no-reading-comprehension-gain.md) (qualifies) |
+| [Hung & Hoang 2023](https://doi.org/10.63023/2525-2445/jfs.ulis.5052) | q3 · causal · r2 | i3 · large interaction of proficiency and gloss language, partial eta squared = .232 | [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies) |
+| [Zhu et al. 2023](https://doi.org/10.1007/s10639-023-11969-1) | q3 · quant-synthesis · r2 | i? | [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies) |
 | [Restrepo Ramos 2015](https://doi.org/10.15446/profile.v17n1.43957) | q2 / q3 · review · r2 | i? | [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) (supports); [Tasks with higher involvement load, involving search and evaluation, are conducive to bett](involvement-load-tasks-improve-word-retention.md) (supports) |
 <!-- synthesis:end -->
 

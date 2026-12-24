@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2025
-source_checked: 2026-12-05
+newest_evidence: 2026
 sources:
   - id: bastani-hamsa-2025
     resource: "https://doi.org/10.1073/pnas.2422633122"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 3
+  - id: polydoros-2026
+    resource: "https://doi.org/10.21203/rs.3.rs-9806549/v1"
+    title: "Polydoros, G. (2026). From AI-Generated Explanations to Algebraic Reasoning: Teacher-Mediated Revoicing, Justification, and Validation in Lower Secondary Algebra. Research Square preprint. [https://doi.org/10.21203/rs.3.rs-9806549/v1](https://doi.org/10.21203/rs.3.rs-9806549/v1)"
+    author: Polydoros, G.
+    q: 2
+    i: "?"
+    n: 396 seventh-grade students in nine schools (132 in each group)
+    kind: causal
+    rigour: 2
+  - id: huntington-klein-2026
+    resource: "https://doi.org/10.48550/arxiv.2605.08812"
+    title: "Huntington-Klein, N. (2026). Little Impact of ChatGPT on High School Test Scores. arXiv. [https://doi.org/10.48550/arxiv.2605.08812](https://doi.org/10.48550/arxiv.2605.08812)"
+    author: Huntington-Klein, N.
+    q: 2
+    i: "?"
+    n: 66,351 school-level test observations in the United States, 2022 to 2025
+    kind: associational
+    rigour: 2
+  - id: rismanchian-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2605.21629"
+    title: "Rismanchian, S., Uzun, H., Matayoshi, J., Cosyn, E., & Kurd-Misto, E. (2026). Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build. arXiv. [https://doi.org/10.48550/arxiv.2605.21629](https://doi.org/10.48550/arxiv.2605.21629)"
+    author: "Rismanchian, S., Uzun, H., Matayoshi, J., Cosyn, E., & Kurd-Misto, E."
+    q: 2
+    i: "?"
+    n: 6,698 supervised answers from a college mathematics placement test
+    kind: associational
+    rigour: 2
 ---
 
 # Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in high school mathematics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 associational `r2` · `q2`–`q3`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students in the GPT Base arm scored 0.054 lower (out of 1) on the unassisted exam than control students, a 17% reduction. [→ Bastani Hamsa 2025](#bastani-hamsa-2025)

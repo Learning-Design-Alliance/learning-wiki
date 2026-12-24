@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2025
 sources:
   - id: kraft-2018
     resource: "https://doi.org/10.3102/0034654318759268"
@@ -18,13 +18,31 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: "?"
+  - id: clark-et-al-2022
+    resource: "https://eric.ed.gov/?id=ED619742"
+    title: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S. (2022). Study of Teacher Coaching Based on Classroom Videos: Impacts on Student Achievement and Teachers' Practices. Appendix (NCEE 2022-006a). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED619742](https://eric.ed.gov/?id=ED619742)"
+    author: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S."
+    q: 4
+    i: 0
+    n: 107 schools in 14 districts
+    kind: causal
+    rigour: 3
+  - id: park-et-al-2025
+    resource: "https://doi.org/10.3390/educsci15091177"
+    title: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T. (2025). Teacher Professional Development and Student Mathematics Achievement: A Meta-Analysis of the Effects and Moderators. *Education Sciences, 15*(9), 1177. [https://doi.org/10.3390/educsci15091177](https://doi.org/10.3390/educsci15091177)"
+    author: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T."
+    q: 3
+    i: "?"
+    n: 20 studies, 87 effect sizes
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Coaching dosage shows precisely estimated null effects: more coaching hours are not associated with larger program effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r3` · `q2`–`q4` · `i0` negligible
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For both total coaching hours and total PD hours, the meta-analytic regressions find no evidence that higher dosage produces larger effects on instruction or achievement. [→ Kraft 2018](#kraft-2018)
@@ -66,11 +84,13 @@ This meta-analysis pooled 87 effect sizes from 20 studies of professional develo
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does more coaching time, or more frequent contact, go with larger effects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 quant-synthesis, 1 associational), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does more coaching time, or more frequent contact, go with larger effects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 quant-synthesis, 2 qualitative, 1 causal, 1 associational), `q2`–`q4`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 · quant-synthesis · r? | i? | this claim |
+| Clark et al. 2022 | q4 · causal · r3 | i0 · below 0.2, 0.06 SD in favour of fewer cycles in English | this claim |
+| [Park et al. 2025](https://doi.org/10.3390/educsci15091177) | q3 · quant-synthesis · r2 | i? | this claim |
 | [Schachner 2024](https://doi.org/10.54300/984.909) | q2 · qualitative · r2 | i? | [No specific coaching dosage is established as necessary; coaching outcomes appear more sen](coaching-dosage-quality-over-quantity.md) (supports) |
 | Hardy 2021 | q2 · qualitative · r1 | i? | [Time spent between teachers and coaches is one of the most important factors in a successf](coach-teacher-time-key-success-factor.md) (counts against) |
 | [Wechsler 2024](https://doi.org/10.54300/636.224) | q2 · associational · r2 | i? | [Frequency of coaching field support varies across California induction programs and is pos](coaching-frequency-related-to-induction-effectiveness.md) (counts against) |

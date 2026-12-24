@@ -8,7 +8,7 @@ generated:
 id: interleaving-improves-inductive-learning
 aliases: [interleaved-practice-improves-retention, interleaving-improves-learning, interleaving-improves-transfer, moderate-overall-interleaving-effect]
 evidence_strength:
-newest_evidence: 2019
+newest_evidence: 2026
 sources:
   - id: brunmair-richter-2019
     resource: "https://doi.org/10.1037/bul0000209"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence; the precise title came from interleaved-practice-improves-retention, folded in): Interleaving Improves Inductive Learning -->
 
 Interleaving — mixing different problem or category types within a practice sequence rather than blocking them by type — improves learners' ability to induce the distinguishing features of categories and classify new examples, for visual and mathematical materials; the one meta-analysis recorded here found no benefit for expository texts and a reversal for word categories, and it did not measure strategy selection or retention of practised problems. <!-- deprecated (2026-10-05, overstated: strategy selection is not tested by the recorded entry): improves learners' ability to induce the distinguishing features of concepts and select appropriate strategies. -->
@@ -119,11 +119,14 @@ Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilitie
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should examples or problems of confusable categories be met in blocks or interleaved, and for which materials?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 5 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should examples or problems of confusable categories be met in blocks or interleaved, and for which materials?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 7 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Brunmair & Richter 2019](https://doi.org/10.1037/bul0000209) | q4 · quant-synthesis · r? | i2 · medium effect, Hedges' g=0.42, 95% CI [0.34, 0.50]; i?; i2; i1 | this claim; [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports); [The interleaving effect generalizes to visual materials, with the largest effects for pain](interleaving-strongest-for-paintings-visual-materials.md) (supports); [Interleaving benefits are small for mathematical tasks and absent or reversed for exposito](interleaving-limited-for-math-texts-and-words.md) (qualifies); [Several candidate moderators show no reliable effects: retention interval, test type, pres](interleaving-null-moderators-retention-test-presentation.md) (qualifies); [Interleaving effects are larger in pure university student samples than in nonstudent samp](interleaving-larger-in-university-student-samples.md) (qualifies) |
+| [Donenfeld et al. 2026](https://doi.org/10.3758/s13423-026-02944-1) | q4 · causal · r3 | i2 · medium effect, dz = 0.48 | this claim |
+| [Rohrer et al. 2020](https://doi.org/10.1037/edu0000367) | q4 · causal · r3 | i3 · large effect, d = 0.83 | this claim |
+| [Park et al. 2023](https://doi.org/10.3389/fpsyg.2023.1199682) | q2 · causal · r1 | i? | this claim |
 | [Kornell & Bjork 2008](https://doi.org/10.1111/j.1467-9280.2008.02127.x) | q3 · causal · r? | i? | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |
 | [Rohrer & Taylor 2007](https://doi.org/10.1007/s11251-007-9015-8) | q3 · causal · r1 | i3 · large effect, d = 1.34 on the one-week test | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |
 | [Taylor & Rohrer 2010](https://doi.org/10.1002/acp.1598) | q3 · causal · r1 | i3 · large effect, d = 1.21 on the next-day test | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |

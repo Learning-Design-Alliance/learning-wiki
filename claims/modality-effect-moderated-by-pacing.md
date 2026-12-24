@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2005
-source_checked: 2026-10-15
+newest_evidence: 2023
 sources:
   - id: ginns-2005
     resource: "https://doi.org/10.1016/j.learninstruc.2005.07.001"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2005 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Presentation pacing moderates the modality effect: strong under system-paced conditions, reversed under self-paced conditions -->
 <!-- title before 2026-10-15: Presentation pacing moderates the modality effect: large under system-paced conditions and absent under self-paced conditions -->
@@ -88,12 +87,17 @@ In three Finnish classes, 54 fifth graders each studied one science topic as a v
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When does the effect hold: pacing, complexity, field and medium?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When does the effect hold: pacing, complexity, field and medium?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **9 distinct studies** (6 causal, 2 quant-synthesis, 1 review), `q2`–`q3`, 5 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Ginns 2005](https://doi.org/10.1016/j.learninstruc.2005.07.001) | q3 · quant-synthesis · r2 | i3 | this claim; [Modality effect sizes differ across fields of study, with social science effects negative ](modality-effect-field-of-study-moderator.md) (qualifies); [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays ](modality-effect-stronger-in-virtual-reality.md) (qualifies) |
+| [Stiller et al. 2009](https://doi.org/10.14742/ajet.1149) | q3 · causal · r2 | i1 · small pacing by modality interactions, partial eta squared = .05 | this claim |
+| [Haavisto et al. 2023](https://doi.org/10.1016/j.compedu.2023.104775) | q3 · causal · r2 | i1 · small to medium: 0.345 SD on immediate retention, 0.481 SD one week later | this claim |
+| [Albus & Seufert 2023](https://doi.org/10.1007/s11251-022-09611-7) | q3 · causal · r2 | i3 · large effect in the opposite direction for recall, partial η2 = 0.14 | [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays ](modality-effect-stronger-in-virtual-reality.md) (qualifies) |
+| [Candido et al. 2026](https://doi.org/10.1002/jcal.70185) | q3 · causal · r2 | i? | [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays ](modality-effect-stronger-in-virtual-reality.md) (qualifies) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies) |
+| [Opfermann et al. 2006](https://doi.org/10.65106/apubs.2006.2948) | q2 · causal · r1 | i? | [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies) |
 | [Hasler et al. 2007](https://doi.org/10.1002/acp.1345) | q3 · causal · r? | i? | [Letting learners pace instruction helped on complex material in one experiment, while lear](learner-paced-beats-system-paced-complex-material.md) (qualifies) |
 | [Karich et al. 2014](https://doi.org/10.3102/0034654314526064) | q3 · quant-synthesis · r? | i0 · negligible overall effect, g=0.05 | [Letting learners pace instruction helped on complex material in one experiment, while lear](learner-paced-beats-system-paced-complex-material.md) (qualifies) |
 <!-- synthesis:end -->

@@ -67,7 +67,7 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 quant-synthesis), `q3`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (5 quant-synthesis, 1 causal), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,8 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 | [Alegre-Ansuategui et al. 2017](https://doi.org/10.12973/ejmste/79805) | q4 · quant-synthesis · r? | i1 · small effect, Hedge's g = 0.333 | this claim |
 | [Ginsburg-Block et al. 2006](https://doi.org/10.1037/0022-0663.98.4.732) | q3 · quant-synthesis · r? | i? | [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) (supports) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i?; i2; i0 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
+| [Cole 2018](https://doi.org/10.3897/rio.4.e29375) | q3 · quant-synthesis · r2 | i2 · medium effect, mean effect size .578; i3 · large effect for peer tutoring, mean effect size .837 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
+| [Jennings 2004](https://doi.org/10.12794/metadc4696) | q2 · causal · r1 | i1 · small effect, 1 minus Wilks' lambda = .04 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -83,7 +83,7 @@ A systematic review of 41 comparisons from split-attention studies that also mea
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should related text and pictures be integrated rather than separated?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 review, 1 theoretical), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should related text and pictures be integrated rather than separated?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (3 quant-synthesis, 3 review, 1 theoretical, 1 causal), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -94,6 +94,7 @@ A systematic review of 41 comparisons from split-attention studies that also mea
 | [Paas 2020](https://doi.org/10.1177/0963721420922183) | q2 · review · r2 | i? | [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) (supports) |
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q3 · quant-synthesis · r3 | i2 | [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) (supports) |
 | Ceballos & Nutta 2022 | q2 · review · r2 | i? | [A narrative review cites one study in which simultaneous notes, worked example and explana](temporal-contiguity-lower-cognitive-load.md) (supports) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

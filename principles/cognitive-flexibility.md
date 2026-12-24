@@ -43,7 +43,7 @@ sources:
 # Cognitive Flexibility
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (16 for, 13 mixed, 2 against) · 37 studies (13 causal, 7 qualitative, 6 theoretical, 4 review, 3 quant-synthesis, 3 design, 1 associational), `q1`–`q4` · 6 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (16 for, 13 mixed, 2 against) · 40 studies (15 causal, 7 qualitative, 6 theoretical, 4 quant-synthesis, 4 review, 3 design, 1 associational), `q1`–`q4` · 7 of 40 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 

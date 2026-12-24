@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2017
+newest_evidence: 2019
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -26,13 +26,31 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: messineo-et-al-2015
+    resource: "https://doi.org/10.1186/s12909-015-0464-5"
+    title: "Messineo, L., Gentile, M., & Allegra, M. (2015). Test-enhanced learning: analysis of an experience with undergraduate nursing students. *BMC Medical Education, 15*(1), 182. [https://doi.org/10.1186/s12909-015-0464-5](https://doi.org/10.1186/s12909-015-0464-5)"
+    author: "Messineo, L., Gentile, M., & Allegra, M."
+    q: 3
+    i: "?"
+    n: 161 undergraduate nursing students (149 in the anxiety analysis)
+    kind: causal
+    rigour: 1
+  - id: tse-et-al-2019
+    resource: "https://doi.org/10.3389/fpsyg.2019.00969"
+    title: "Tse, C.-S., Chan, M. H.-M., Tse, W.-S., & Wong, S. W.-H. (2019). Can the Testing Effect for General Knowledge Facts Be Influenced by Distraction due to Divided Attention or Experimentally Induced Anxious Mood? *Frontiers in Psychology, 10*, 969. [https://doi.org/10.3389/fpsyg.2019.00969](https://doi.org/10.3389/fpsyg.2019.00969)"
+    author: "Tse, C.-S., Chan, M. H.-M., Tse, W.-S., & Wong, S. W.-H."
+    q: 3
+    i: "?"
+    n: 96 undergraduates (48 per mood condition)
+    kind: causal
+    rigour: 2
 ---
 
 # Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 causal `r1`–`r2`, 1 review `r2`–`r3` · `q2`–`q3`
+> **Currency** · newest study 2019 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Tse and Pu (2012) and Mok and Chan (2016), benefits regardless of anxiety scores, but smaller testing effects for higher trait anxiety. [→ Karpicke 2017](#karpicke-2017)

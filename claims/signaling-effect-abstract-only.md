@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2020
+newest_evidence: 2024
 sources:
   - id: kutbay-2020
     resource: "https://eric.ed.gov/?id=EJ1255527"
@@ -50,8 +50,8 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i1` The signaled written text group with abstract animation (Sg-A) significantly outperformed the non-signaled written text group (W-A), d = .35. [→ Kutbay 2020](#kutbay-2020)

@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2015
-source_checked: 2026-12-10
+newest_evidence: 2023
 sources:
   - id: zhang-yanqi-2015
     resource: "https://doi.org/10.1371/journal.pone.0120884"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` While applying PBL and LBL in combination can increase excellence rates and examination scores relative to LBL alone, there is no evidence that the combined approach is more effective than exclusive PBL application. [→ Zhang Yanqi 2015](#zhang-yanqi-2015)

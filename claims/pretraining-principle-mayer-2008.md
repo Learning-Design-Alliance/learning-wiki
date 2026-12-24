@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2026
 sources:
   - id: richard-e-mayer-2008
     resource: "https://doi.org/10.1037/0003-066x.63.8.760"
@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In 5 of 5 experiments, pretrained learners outperformed nonpretrained learners on transfer tests, median d = 0.85. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
@@ -84,7 +84,7 @@ Six whole classes in China were assigned to five minutes with 13 key terms and t
 
 ## Discussion
 
-The one entry is Mayer's summary of five experiments, all with computer-based lessons on mechanical and geological systems (brakes, pumps, geology). The entry gives no sample sizes, test delays or settings for them; [Pretraining learners on a system's key parts and terms](pretraining-improves-transfer.md) records a later randomised experiment in immersive VR.
+The first entry is Mayer's summary of five experiments, all with computer-based lessons on mechanical and geological systems (brakes, pumps, geology). The entry gives no sample sizes, test delays or settings for them; [Pretraining learners on a system's key parts and terms](pretraining-improves-transfer.md) records a later randomised experiment in immersive VR.
 
 Both independent studies favour pretraining, but neither repeats the original test of transfer from a lesson on a mechanical or geological system. One measured moves on the same puzzle (Zeitlhofer et al. 2026) and the other measured comprehension of a text (Jiang et al. 2026). In the reading study the benefit on inference questions was reliable only for the more proficient pupils, while pretraining is usually recommended for beginners.
 

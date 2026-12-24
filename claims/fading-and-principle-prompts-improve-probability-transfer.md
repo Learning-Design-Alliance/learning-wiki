@@ -5,7 +5,7 @@ title: "Backward fading and principle prompts supported transfer in probability 
 description: "Backward fading and principle prompts supported transfer in probability learning"
 status: review
 evidence_strength: moderate
-newest_evidence: 2003
+newest_evidence: 2026
 generated:
   by: claude/unspecified
   at: 2026-12-24
@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

@@ -8,7 +8,7 @@ generated:
 id: self-assessment-improves-self-regulated-learning
 aliases: [self-assessment-against-criteria-supports-self-regulated-learning]
 evidence_strength: unrated
-newest_evidence: 2017
+newest_evidence: 2026
 sources:
   - id: panadero-et-al-2017
     resource: "https://doi.org/10.1016/j.edurev.2017.08.004"
@@ -46,13 +46,22 @@ sources:
     n: 69 university students in three classes
     kind: causal
     rigour: 1
+  - id: karaman-2024
+    resource: "https://doi.org/10.1007/s10212-024-00867-w"
+    title: "Karaman, P. (2024). Effects of using rubrics in self-assessment with instructor feedback on pre-service teachers' academic performance, self-regulated learning and perceptions of self-assessment. *European Journal of Psychology of Education, 39*(3), 2551-2574. [https://doi.org/10.1007/s10212-024-00867-w](https://doi.org/10.1007/s10212-024-00867-w)"
+    author: Karaman, P.
+    q: 2
+    i: 3
+    n: 79 pre-service teachers
+    kind: causal
+    rigour: 2
 ---
 
 # Self Assessment Improves Self Regulated Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 When learners appraise the quality of their own work against criteria, they gain the evaluative information needed to plan, monitor, and adjust their studying — the core operations of [self-regulated learning](../theories/self-regulated-learning.md).
 
@@ -62,6 +71,7 @@ When learners appraise the quality of their own work against criteria, they gain
 `q3 i?` In a randomised experiment with 187 elementary school children, four weeks of self-assessment during maths exercises did not raise self-reported self-regulated learning. [→ Ebbes et al. 2026](#ebbes-et-al-2026)
 `q3 i?` In a school-randomised study of 695 sixth graders, self-assessment in writing lessons raised self-reported self-regulation, and peer assessment did so as well. [→ Beekman et al. 2021](#beekman-et-al-2021)
 `q2 i?` In one quasi-experiment, a university writing class that assessed its own paragraphs with a rubric reported more self-regulated learning than a class marked by the teacher. [→ Fathi et al. 2017](#fathi-et-al-2017)
+`q2 i3` Rubric-based self-assessment with instructor feedback raised self-reported self-regulated learning in one of two pre-service teacher classes. [→ Karaman 2024](#karaman-2024)
 
 ## Evidence
 
@@ -103,14 +113,28 @@ Three intact classes of Iranian students in a university English writing course 
 
 > "the mean differences between peer-assessment and self-assessment groups are not significant but the mean differences between peer-assessment and control groups and also between self-assessment and control groups are significant (p < .01)."
 
+### Karaman 2024
+
+Karaman, P. (2024). Effects of using rubrics in self-assessment with instructor feedback on pre-service teachers' academic performance, self-regulated learning and perceptions of self-assessment. *European Journal of Psychology of Education, 39*(3), 2551-2574. [https://doi.org/10.1007/s10212-024-00867-w](https://doi.org/10.1007/s10212-024-00867-w)
+
+`q2 · quasi-experiment, two existing classes assigned at random` · `i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together` · `n=79 pre-service teachers` · `causal · r2`
+
+Two existing classes of pre-service teachers in Turkey (79 students, one instructor) wrote essay assignments with or without a self-assessment rubric and instructor feedback on how they had used it. Adjusted for pretest scores, the self-assessment class reported more self-regulated learning (F(3,67) = 3.75, p = 0.015), on the scales for strategies during study and after study but not before study. Rehearsing and memorizing rose most, and self-monitoring did not differ. The outcome is self-reported, there was one class per condition, and the feedback came with the self-assessment, so the two cannot be separated.
+
+> "the experimental group significantly had a higher score than the control group on the during-study and after-study subscales"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **16 distinct studies** (7 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 3 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **20 distinct studies** (11 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 4 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Panadero et al. 2017](https://doi.org/10.1016/j.edurev.2017.08.004) | q4 · quant-synthesis · r? | i1 · small effect on Learning SRL, d=0.23; medium/non-significant on the other two SRL measures; large on self-efficacy, d=0.73 | this claim |
+| [Ebbes et al. 2026](https://doi.org/10.1007/s11409-026-09485-x) | q3 · causal · r2 | i? | this claim |
+| [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | this claim |
+| [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i? | this claim |
+| [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | this claim |
 | [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |

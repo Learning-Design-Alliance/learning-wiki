@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2019
-source_checked: 2026-12-05
+newest_evidence: 2020
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: snoder-2017
+    resource: "https://doi.org/10.18806/tesl.v34i3.1277"
+    title: "Snoder, P. (2017). Improving English Learners’ Productive Collocation Knowledge: The Effects of Involvement Load, Spacing, and Intentionality. *TESL Canada Journal, 34*(3), 140–164. [https://doi.org/10.18806/tesl.v34i3.1277](https://doi.org/10.18806/tesl.v34i3.1277)"
+    author: Snoder, P.
+    q: 3
+    i: 2
+    n: 45 upper-secondary students
+    kind: causal
+    rigour: 2
+  - id: zandieh-jafarigohar-2012
+    resource: "https://doi.org/10.5539/elt.v5n6p60"
+    title: "Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. *English Language Teaching, 5*(6), 60. [https://doi.org/10.5539/elt.v5n6p60](https://doi.org/10.5539/elt.v5n6p60)"
+    author: "Zandieh, Z., & Jafarigohar, M."
+    q: 2
+    i: "?"
+    n: 184 learners of English
+    kind: causal
+    rigour: 2
+  - id: sok-han-2020
+    resource: "https://doi.org/10.35869/vial.v0i17.1467"
+    title: "Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)"
+    author: "Sok, S., & Han, Z."
+    q: 3
+    i: "?"
+    n: 30 adult learners of English
+    kind: causal
+    rigour: 2
 ---
 
 # Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 2020 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Direct comparisons reviewed in the article indicate incidental vocabulary acquisition is less effective than intentional vocabulary learning, producing less and slower gains and worse retention. [→ Zou 2019](#zou-2019)

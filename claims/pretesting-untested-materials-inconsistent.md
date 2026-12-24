@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-23
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: st-hilaire-et-al-2023
+    resource: "https://doi.org/10.3758/s13423-023-02353-8"
+    title: "St. Hilaire, K. J., Chan, J. C. K., & Ahn, D. (2023). Guessing as a learning intervention: A meta-analytic review of the prequestion effect. *Psychonomic Bulletin & Review, 31*(2), 411–441. [https://doi.org/10.3758/s13423-023-02353-8](https://doi.org/10.3758/s13423-023-02353-8)"
+    author: "St. Hilaire, K. J., Chan, J. C. K., & Ahn, D."
+    q: 4
+    i: 0
+    n: 91 effect sizes
+    kind: quant-synthesis
+    rigour: 3
+  - id: little-bjork-2016
+    resource: "https://doi.org/10.3758/s13421-016-0621-z"
+    title: "Little, J. L., & Bjork, E. L. (2016). Multiple-choice pretesting potentiates learning of related information. *Memory & Cognition, 44*(7), 1085–1101. [https://doi.org/10.3758/s13421-016-0621-z](https://doi.org/10.3758/s13421-016-0621-z)"
+    author: "Little, J. L., & Bjork, E. L."
+    q: 3
+    i: 1
+    n: 72 participants (Experiment 3)
+    kind: causal
+    rigour: 2
 ---
 
 # Effects of pre-instruction testing on untested but studied materials are highly inconsistent across experiments and materials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r3`, 1 review `r3` · `q2`–`q4` · `i0`–`i1`
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Transfer benefits to untested presented materials appeared in only one of five similarly designed experiments in one study, while benefits for directly tested materials appeared in all experiments. [→ Steven C. Pan 2023](#steven-c-pan-2023)

@@ -17,7 +17,7 @@ sources:
 # Pair automated online problem-set quizzes with lectures, with rapid scored feedback and immediate posting of solutions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes replacing TA-led discussion sections with an on-line quiz system delivering mathematically intense problem sets: quizzes are "scored automatically, and the results (plus solutions) posted immediately after the deadline", providing students rapid evaluation. Deadlines fall several days after each lecture, allowing time to work solutions and seek assistance, while automatic tracking of scores eases analysis of achievement data.

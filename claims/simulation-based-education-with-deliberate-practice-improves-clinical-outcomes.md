@@ -7,8 +7,7 @@ generated:
   at: 2026-12-24
 id: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
 evidence_strength: moderate
-newest_evidence: 2011
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: mcgaghie-et-al-2011
     resource: "https://doi.org/10.1097/acm.0b013e318217e119"
@@ -52,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
-> **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-11-05 (the meta-analysis measured trainees' clinical skill acquisition, not patient-level clinical outcomes): Simulation Based Education With Deliberate Practice Improves Clinical Outcomes -->
 
 Simulation-based education that incorporates deliberate practice — repeated, goal-directed rehearsal with immediate feedback and increasing difficulty — improves trainees' clinical skill acquisition, mostly procedural and psychomotor skills. The meta-analysis recorded here did not pool patient-level outcomes; the authors discuss such studies only as related evidence outside it.
@@ -107,14 +106,22 @@ Medical interns were randomised to standard training for central venous catheter
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (5 quant-synthesis, 2 causal, 1 theoretical), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **16 distinct studies** (8 quant-synthesis, 7 causal, 1 theoretical), `q2`–`q4`, 8 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [McGaghie et al. 2011](https://doi.org/10.1097/acm.0b013e318217e119) | q3 · quant-synthesis · r? | i3 · large effect, pooled effect size correlation r=0.71 | this claim |
+| [De Mol et al. 2024](https://doi.org/10.1002/wjs.12439) | q3 · causal · r2 | i? | this claim |
+| [Udani et al. 2014](https://doi.org/10.1155/2014/659160) | q3 · causal · r2 | i? | this claim |
+| [Peltan et al. 2015](https://doi.org/10.1097/sih.0000000000000096) | q3 · causal · r2 | i? | this claim |
 | [Cook et al. 2011](https://doi.org/10.1001/jama.2011.1234) | q4 · quant-synthesis · r3 | i3 · large effect, pooled effect sizes 1.09–1.20 for knowledge and skills; 0.79–0.81 for behaviors | [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) (qualifies) |
-| Do 2024 | q2 · causal · r1 | i? | [Real estate students who chose a deliberate-practice review course passed a sample licensing exam more often than those who chose the usual lecture review (71% vs 50%)](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) (supports) |
+| [Kim et al. 2016](https://doi.org/10.1186/s12909-016-0672-7) | q3 · quant-synthesis · r3 | i2 · medium effect, SMD 0.70 | [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) (qualifies) |
+| [Beal et al. 2017](https://doi.org/10.1097/sih.0000000000000189) | q4 · quant-synthesis · r2 | i3 · large effect, SMD 0.84 against other teaching | [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) (qualifies) |
+| Do 2024 | q2 · causal · r1 | i? | [Real estate students who chose a deliberate-practice review course passed a sample licensi](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i0 · negligible on standardized tests, median ES = +.04 | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Masi et al. 2015](https://doi.org/10.18260/p.23719) | q2 · causal · r2 | i1 · small effect, 0.39 SD on the final exam | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
 | [Macnamara et al. 2014](https://doi.org/10.1177/0956797614535810) | q3 · quant-synthesis · r? | i? | [Accumulated deliberate practice is associated with performance, explaining a domain-depend](deliberate-practice-improves-performance.md) (qualifies) |
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r3 | i? | [Accumulated deliberate practice is associated with performance, explaining a domain-depend](deliberate-practice-improves-performance.md) (qualifies) |
 | [Dillon 2023](https://doi.org/10.15858/engtea.78.1.202303.3) | q2 · causal · r2 | i? | [Amount of ASR practice (days per week, session length) showed no observable difference in ](no-dose-response-asr-practice-time.md) (qualifies) |

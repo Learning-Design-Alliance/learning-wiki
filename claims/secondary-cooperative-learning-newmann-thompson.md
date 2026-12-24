@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1993
-source_checked: 2026-12-23
+newest_evidence: 2023
 sources:
   - id: blosser-1993
     resource: "https://eric.ed.gov/?id=ED351207"
@@ -27,14 +26,41 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: romero-2009
+    resource: "https://doi.org/10.25675/3.022543"
+    title: "Romero, C. C. (2009). *Cooperative learning instruction and science achievement for secondary and early post-secondary students: a systematic review* [Doctoral dissertation, Colorado State University]. [https://doi.org/10.25675/3.022543](https://doi.org/10.25675/3.022543)"
+    author: Romero, C. C.
+    q: 3
+    i: 1
+    n: 30 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: cochon-drouet-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1216437"
+    title: "Cochon Drouet, O., Lentillon-Kaestner, V., & Margas, N. (2023). Effects of the Jigsaw method on student educational outcomes: systematic review and meta-analyses. *Frontiers in Psychology, 14*, 1216437. [https://doi.org/10.3389/fpsyg.2023.1216437](https://doi.org/10.3389/fpsyg.2023.1216437)"
+    author: "Cochon Drouet, O., Lentillon-Kaestner, V., & Margas, N."
+    q: 4
+    i: 2
+    n: 43 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: berlyana-purwaningsih-2019
+    resource: "https://doi.org/10.24331/ijere.628311"
+    title: "Berlyana, M. D. P., & Purwaningsih, Y. (2019). Experimentation of STAD and Jigsaw Learning Models on Learning Achievements in terms of Learning Motivation. *International Journal of Educational Research Review, 4*(4), 517–524. [https://doi.org/10.24331/ijere.628311](https://doi.org/10.24331/ijere.628311)"
+    author: "Berlyana, M. D. P., & Purwaningsih, Y."
+    q: 2
+    i: "?"
+    n: 72 tenth graders
+    kind: causal
+    rigour: 1
 ---
 
 # In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q3`
-> **Currency** · newest study 1993 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 4 studies (5 entries) · 2 quant-synthesis `r2`–`r3`, 1 causal `r1`, 1 review `r3` · `q2`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2023 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` Newmann and Thompson's review of 27 high-quality secondary studies yielded 37 comparisons; cooperative learning was favored at the .05 level for 25 comparisons (68%), with effect sizes from .87 to 5.15. [→ Blosser 1993](#blosser-1993)

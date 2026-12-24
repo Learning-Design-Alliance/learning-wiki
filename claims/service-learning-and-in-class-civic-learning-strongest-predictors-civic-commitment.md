@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2007
-source_checked: 2026-10-16
+newest_evidence: 2025
 sources:
   - id: susan-e-sporte-and-joseph-e-kahne-2007
     resource: "https://consortium.uchicago.edu/publications/educating-democracy-lessons-chicago"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: dassonneville-et-al-2012
+    resource: "https://doi.org/10.1080/10888691.2012.695265"
+    title: "Dassonneville, R., Quintelier, E., Hooghe, M., & Claes, E. (2012). The relation between civic education and political attitudes and behavior: A two-year panel study among Belgian late adolescents. *Applied Developmental Science, 16*(3), 140-150. [https://doi.org/10.1080/10888691.2012.695265](https://doi.org/10.1080/10888691.2012.695265)"
+    author: "Dassonneville, R., Quintelier, E., Hooghe, M., & Claes, E."
+    q: 2
+    i: "?"
+    n: 4,235 adolescents surveyed at 16 and 18
+    kind: associational
+    rigour: 3
+  - id: billig-et-al-2005
+    resource: "https://eric.ed.gov/?id=ED495215"
+    title: "Billig, S., Root, S., & Jesse, D. (2005). *The impact of participation in service-learning on high school students’ civic engagement* (CIRCLE Working Paper 33). Center for Information and Research on Civic Learning and Engagement. [https://eric.ed.gov/?id=ED495215](https://eric.ed.gov/?id=ED495215)"
+    author: "Billig, S., Root, S., & Jesse, D."
+    q: 2
+    i: "?"
+    n: more than 1,000 high school students
+    kind: causal
+    rigour: 1
+  - id: lee-cnaan-2025
+    resource: "https://doi.org/10.1007/s11266-024-00695-y"
+    title: "Lee, H. P., & Cnaan, R. A. (2025). Is mandatory community service a catalyst for civic growth or fruitless servitude?: Evidence from a natural experiment in South Korea. *Voluntas: International Journal of Voluntary and Nonprofit Organizations, 36*(1), 98-112. [https://doi.org/10.1007/s11266-024-00695-y](https://doi.org/10.1007/s11266-024-00695-y)"
+    author: "Lee, H. P., & Cnaan, R. A."
+    q: 2
+    i: "?"
+    n: 36,310 Korean adults surveyed
+    kind: causal
+    rigour: 2
 ---
 
 # In one Chicago study, service learning and in-class civic learning opportunities were more strongly associated with high school students' later commitment to civic participation than the other school, family and community factors studied
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r1`–`r2`, 2 associational `r2`–`r3` · `q2`
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-14: Service learning experiences and in-class civic learning opportunities have a larger impact on high school students' commitment to civic participation than other school, family, or community influences -->
 
 ## Subclaims

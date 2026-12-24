@@ -18,7 +18,7 @@ sources:
 # Teach response precision and new associations with minimal errors, using mediators and stimulus fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (11 for, 8 mixed) · 27 studies (10 causal, 7 review, 5 theoretical, 4 quant-synthesis, 1 associational), `q1`–`q4` · 6 of 27 report an effect size · 13 claims rest on one study
+> **Evidence** · 19 claims (11 for, 8 mixed) · 37 studies (18 causal, 8 review, 5 quant-synthesis, 5 theoretical, 1 associational), `q1`–`q4` · 12 of 37 report an effect size · 10 claims rest on one study
 
 ## Conditional relationship
 

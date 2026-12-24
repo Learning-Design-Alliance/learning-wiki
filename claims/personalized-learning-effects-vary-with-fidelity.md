@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: personalized-learning-effects-vary-with-fidelity
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2026
 sources:
   - id: pane-et-al-2017
     resource: "https://doi.org/10.7249/rr2042"
@@ -18,13 +18,31 @@ sources:
     n: ~40 Next Generation Learning Challenges (NGLC) schools; 5,539 students (math) / 5,474 students (reading), 2014–15
     kind: causal
     rigour: 2
+  - id: gegenheimer-et-al-2024
+    resource: "https://eric.ed.gov/?id=ED660630"
+    title: "Gegenheimer, K., Kim, D., & Duffy, M. (2024). *Personalized, competency-based learning in Arizona: A preliminary report on implementation and student outcomes*. Research for Action. [https://eric.ed.gov/?id=ED660630](https://eric.ed.gov/?id=ED660630)"
+    author: "Gegenheimer, K., Kim, D., & Duffy, M."
+    q: 2
+    i: 0
+    n: 70 schools in four Arizona districts
+    kind: associational
+    rigour: 1
+  - id: eames-et-al-2026
+    resource: "https://doi.org/10.1073/pnas.2507708123"
+    title: "Eames, T., Brunskill, E., Yamkovenko, B., Weatherholtz, K., & Oreopoulos, P. (2026). Computer-assisted learning in the real world: How Khan Academy influences student math learning. *Proceedings of the National Academy of Sciences, 123*(1), e2507708123. [https://doi.org/10.1073/pnas.2507708123](https://doi.org/10.1073/pnas.2507708123)"
+    author: "Eames, T., Brunskill, E., Yamkovenko, B., Weatherholtz, K., & Oreopoulos, P."
+    q: 2
+    i: 0
+    n: 214,000 students of 11,000 teachers
+    kind: causal
+    rigour: 2
 ---
 
 # One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible · n=~40 Next Generation Learning Challenges (NGLC) schools; 5,539 students (math) / 5,474 students (reading), 2014–15
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 associational `r1` · `q2` · `i0` negligible
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 The measured benefits of personalized learning depend heavily on how faithfully a program is implemented — effects observed in efficacy trials often shrink or disappear when implementation drifts from the intended design.
 
@@ -67,11 +85,13 @@ This panel followed 214,000 students in school districts that licensed a Khan Ac
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 causal, 1 associational, 1 review, 1 design), `q1`–`q2`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 associational, 1 review, 1 design), `q1`–`q2`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | this claim |
+| Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | this claim |
+| [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | this claim |
 | Constantakis 2016 | q2 · associational · r1 | i? | [Adult education programs used product-generated learner data minimally, mostly tracking us](adult-ed-minimal-learner-data-use.md) (supports) |
 | [Tripathi 2026](https://doi.org/10.48550/arxiv.2605.21962) | q1 · review · r2 | i? | [An analytical chapter identifies reward hacking, engagement optimization over learning, an](rl-reward-misalignment-failure-modes.md) (supports) |
 | [Haley Noh 2026](https://doi.org/10.48550/arxiv.2605.21613) | q2 · design · r2 | i? | [In simulated mastery learning, system constraints left most other task-selection strategie](constraints-selectively-affect-inefficient-strategies.md) (qualifies) |

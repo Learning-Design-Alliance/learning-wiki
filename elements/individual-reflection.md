@@ -13,7 +13,7 @@ generated:
 # Individual Reflection
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (8 for, 5 mixed) · 18 studies (5 quant-synthesis, 5 review, 4 causal, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 3 of 18 report an effect size · 9 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 21 studies (7 causal, 5 quant-synthesis, 5 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 4 of 21 report an effect size · 8 claims rest on one study
 
 ## Description
 Individual reflection asks learners to step back from a task or experience and deliberately analyze their own thinking, decisions, and learning progress. It converts experience into articulated insight — learners examine *what* they did, *why* it worked or failed, and *what* to change next time — rather than simply moving on to the next activity.

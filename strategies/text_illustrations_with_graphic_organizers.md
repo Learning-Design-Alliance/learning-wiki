@@ -12,7 +12,7 @@ generated:
 # Text Illustrations With Graphic Organizers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 22 studies (11 causal, 6 review, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 6 of 22 report an effect size · 2 claims rest on one study
+> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 27 studies (14 causal, 7 review, 5 quant-synthesis, 1 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 1 claim rests on one study
 
 ## Description
 Text illustrations with graphic organizers pair written expository or argumentative text with a spatial diagram — a matrix, hierarchy, flowchart, or concept map — that represents the text's key ideas and their relationships. The organizer may be provided by the instructor as a reading aid or constructed by learners after reading as a summarization activity. Unlike decorative illustrations, these organizers encode relational structure (comparisons, sequences, classifications) that prose conveys only linearly.

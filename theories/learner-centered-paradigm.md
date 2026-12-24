@@ -13,7 +13,7 @@ generated:
 # Learner-Centered Paradigm of Education
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 33 studies (14 causal, 6 quant-synthesis, 6 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 9 of 33 report an effect size · 36 claims rest on one study
+> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 35 studies (15 causal, 7 quant-synthesis, 6 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 11 of 35 report an effect size · 35 claims rest on one study
 
 ## Description
 Watson and Reigeluth (2008) argue that most school systems are still organized on an Industrial-Age, sorting-based model: time is held constant (a fixed school year, fixed pace), so achievement is forced to vary — some students master the material, others fall behind and accumulate deficits, and the system's implicit function is to sort students into different tracks rather than ensure everyone reaches mastery. The learner-centered paradigm proposes inverting this: hold **attainment** constant (every learner reaches mastery of each standard) and let **time/pace** vary to fit the individual, alongside person-based (rather than group-based) progression, resource-based (rather than purely teacher-based) instruction, and criterion-based (rather than norm-based) assessment.

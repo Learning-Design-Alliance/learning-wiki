@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":106164,
+"claim":106162,
 "design":7778,
 "element":1086,
 "learner-variable":75,
@@ -42424,7 +42424,7 @@
 "hidden-variables-violate-bell-50-percent":"hidden-variables-violate-bell-50-percent",
 "hierarchical-level-differences-in-middle-manager-competency-perceptions":"hierarchical-level-differences-in-middle-manager-competency-perceptions",
 "hierarchical-model-omnibus-significant":"hierarchical-model-omnibus-significant",
-"hierarchical-organization-complex-task-performance-review":"hierarchical-organization-complex-task-performance-review",
+"hierarchical-organization-complex-task-performance-review":"hierarchical-organization-improves-complex-task-performance",
 "hierarchical-organization-improves-complex-task-performance":"hierarchical-organization-improves-complex-task-performance",
 "hierarchical-presentation-improves-problem-performance":"hierarchical-presentation-improves-problem-performance",
 "hierarchical-regression-conscientiousness-variance-increase":"hierarchical-regression-conscientiousness-variance-increase",
@@ -55504,7 +55504,7 @@
 "math-anxiety-mediation-teacher-support-achievement":"math-anxiety-mediation-teacher-support-achievement",
 "math-anxiety-mixed-algebra-relations":"math-anxiety-mixed-algebra-relations",
 "math-anxiety-negative-correlation-engagement-achievement":"math-anxiety-negative-correlation-engagement-achievement",
-"math-anxiety-negative-correlation-math-performance":"math-anxiety-negative-correlation-math-performance",
+"math-anxiety-negative-correlation-math-performance":"math-anxiety-degrades-performance",
 "math-anxiety-negative-correlation-third-graders":"math-anxiety-negative-correlation-third-graders",
 "math-anxiety-negative-correlations-achievement":"math-anxiety-negative-correlations-achievement",
 "math-anxiety-negative-math-achievement-young-children":"math-anxiety-negative-math-achievement-young-children",

@@ -14,7 +14,7 @@ grain_size: lesson
 # Staged Problem-Solving Heuristic Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (14 for, 13 mixed, 3 against) · 26 studies (18 causal, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 26 report an effect size · 30 claims rest on one study
+> **Evidence** · 30 claims (14 for, 13 mixed, 3 against) · 28 studies (20 causal, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 28 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

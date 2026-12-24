@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2003
-source_checked: 2026-12-23
+newest_evidence: 2018
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -27,14 +26,32 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: de-wever-et-al-2010
+    resource: "https://doi.org/10.1016/j.chb.2009.08.008"
+    title: "De Wever, B., Van Keer, H., Schellens, T., & Valcke, M. (2010). Roles as a structuring tool in online discussion groups: The differential impact of different roles on social knowledge construction. *Computers in Human Behavior, 26*(4), 516–523. [https://doi.org/10.1016/j.chb.2009.08.008](https://doi.org/10.1016/j.chb.2009.08.008)"
+    author: "De Wever, B., Van Keer, H., Schellens, T., & Valcke, M."
+    q: 3
+    i: "?"
+    n: 273 first-year students; 4816 messages from 20 groups coded
+    kind: causal
+    rigour: 2
+  - id: premo-et-al-2018
+    resource: "https://doi.org/10.1187/cbe.17-08-0176"
+    title: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)"
+    author: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P."
+    q: 3
+    i: 2
+    n: 483 undergraduates in 21 sections; 72 students coded on video
+    kind: causal
+    rigour: 2
 ---
 
 # In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2018 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` Significant differences in frequencies of cognitive, group process, and off task interactions occurred among the four treatment conditions. [→ Brewer 2003](#brewer-2003)

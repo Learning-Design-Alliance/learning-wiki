@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2000
+newest_evidence: 2006
 sources:
   - id: atkinson-2000
     resource: "https://doi.org/10.3102/00346543070002181"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 review `r3` · `q2` · n=196 high-school pupils in seven groups; 16 to 25 per compared group
-> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Under high-visual-search conditions, dual-mode presentation showed little or no effect relative to visual-only presentation. [→ Atkinson 2000](#atkinson-2000)

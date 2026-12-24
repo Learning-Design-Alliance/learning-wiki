@@ -17,7 +17,7 @@ sources:
 # Diversify online self-training media and apply online-learning strategies such as chunking to sustain teacher engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (3 causal), `q3` · 1 of 3 report an effect size
 
 ## Description
 The authors found that their modules "primarily present information in a reading format, which may lead to participant disengagement due to monotonous media", and recommend incorporating e-books, journals, videos, recorded lectures, quizzes, discussion forums, live question-and-answer sessions, and interviews, plus online learning strategies including a structured schedule, virtual peer interaction, and the chunking strategy to partition tasks.

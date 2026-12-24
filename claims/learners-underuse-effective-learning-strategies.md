@@ -8,9 +8,8 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2022
-source_checked: 2026-12-23
-recheck_by: 2027
+newest_evidence: 2024
+recheck_by: 2029
 sources:
   - id: carpenter-2022
     resource: "https://doi.org/10.1038/s44159-022-00089-1"
@@ -20,13 +19,40 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: hartwig-dunlosky-2012
+    resource: "https://doi.org/10.3758/s13423-011-0181-y"
+    title: "Hartwig, M. K., & Dunlosky, J. (2012). Study strategies of college students: Are self-testing and scheduling related to achievement? *Psychonomic Bulletin & Review, 19*(1), 126-134. [https://doi.org/10.3758/s13423-011-0181-y](https://doi.org/10.3758/s13423-011-0181-y)"
+    author: "Hartwig, M. K., & Dunlosky, J."
+    q: 2
+    i: "?"
+    n: 324 undergraduates
+    kind: associational
+    rigour: 1
+  - id: fergus-2022
+    resource: "https://doi.org/10.53761/1.19.2.8"
+    title: "Fergus, S. (2022). Are undergraduate students studying smart? Insights into study strategies and habits across a programme of study. *Journal of University Teaching & Learning Practice, 19*(2), 110-127. [https://doi.org/10.53761/1.19.2.8](https://doi.org/10.53761/1.19.2.8)"
+    author: Fergus, S.
+    q: 1
+    i: "?"
+    n: 192 pharmacy undergraduates
+    kind: associational
+    rigour: 1
+  - id: feenstra-et-al-2024
+    resource: "https://doi.org/10.1007/s44217-024-00312-6"
+    title: "Feenstra, J. S., Nwaelugo, C., Nibbelink, J., & De Noble, A. (2024). Awareness and use of spaced studying and self-testing: a replication-extension. *Discover Education, 3*(1), 203. [https://doi.org/10.1007/s44217-024-00312-6](https://doi.org/10.1007/s44217-024-00312-6)"
+    author: "Feenstra, J. S., Nwaelugo, C., Nibbelink, J., & De Noble, A."
+    q: 1
+    i: "?"
+    n: 95 undergraduates
+    kind: associational
+    rigour: 1
 ---
 
 # Learners underuse effective learning strategies such as spacing and retrieval practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: baselines and conditions change
+> **Evidence** · 4 studies · 3 associational `r1`, 1 review `r2` · `q1`–`q2`
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Effective learning strategies identified by research on the psychology of learning are underused by learners. [→ Carpenter 2022](#carpenter-2022)
@@ -79,14 +105,17 @@ Students at a small US college rated how often they used ten strategies from 1 (
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **11 distinct studies** (5 review, 4 causal, 1 associational, 1 theoretical), `q1`–`q3`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (5 review, 4 associational, 4 causal, 1 theoretical), `q1`–`q3`, 1 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q1 / q2 · review · r2 | i? | this claim; [Underuse of effective strategies may stem from false beliefs, lack of awareness, and the c](underuse-stems-from-false-beliefs-and-counterintuition.md) (supports) |
+| [Hartwig & Dunlosky 2012](https://doi.org/10.3758/s13423-011-0181-y) | q2 · associational · r1 | i? | this claim |
+| [Fergus 2022](https://doi.org/10.53761/1.19.2.8) | q1 · associational · r1 | i? | this claim |
+| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i? | this claim |
 | [Karpicke Butler Roediger 2009](https://doi.org/10.1080/09658210802647009) | q2 · associational · r1 | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
 | [Bjork Dunlosky Kornell 2013](https://doi.org/10.1146/annurev-psych-113011-143823) | q2 · review · r? | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
-| [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i2; i3; i1; i? | [Instructions increased self-testing and cumulative learning but not study choices or feedb](instructions-increase-self-testing-cumulative-learning.md) (qualifies); [Retrieval practice instructions led students to recall items to a criterion of about three](instructions-promote-three-recall-criterion.md) (qualifies); [Retrieval practice instructions improved final recall of translations in Experiment 1](retrieval-instructions-improve-final-recall-exp1.md) (qualifies); [Students given retrieval practice instructions spontaneously used a repeated retrieval str](spontaneous-strategy-transfer-one-week-delay.md) (qualifies); [Effects of instructions on some measures were inconsistent across experiments, and instruc](mixed-effects-across-experiments-criterion-failures.md) (qualifies); [Instructed students allocated more total time to learning, and time was correlated with su](instructions-increase-learning-time-allocation.md) (qualifies) |
+| [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i3; i2; i? | [Instructions increased self-testing and cumulative learning but not study choices or feedb](instructions-increase-self-testing-cumulative-learning.md) (qualifies); [Retrieval practice instructions led students to recall items to a criterion of about three](instructions-promote-three-recall-criterion.md) (qualifies); [Retrieval practice instructions improved final recall of translations in Experiment 1](retrieval-instructions-improve-final-recall-exp1.md) (qualifies); [Students given retrieval practice instructions spontaneously used a repeated retrieval str](spontaneous-strategy-transfer-one-week-delay.md) (qualifies); [Effects of instructions on some measures were inconsistent across experiments, and instruc](mixed-effects-across-experiments-criterion-failures.md) (qualifies); [Instructed students allocated more total time to learning, and time was correlated with su](instructions-increase-learning-time-allocation.md) (qualifies) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Most middle and high school students surveyed after classroom retrieval practice programs ](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) (qualifies) |
 | [Pooja K. Agarwal 2024](https://doi.org/10.1007/s10648-023-09839-w) | q2 · theoretical · r2 | i? | [Most middle and high school students surveyed after classroom retrieval practice programs ](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) (qualifies) |
 | [Kornell & Bjork 2008](https://doi.org/10.1111/j.1467-9280.2008.02127.x) | q3 · causal · r? | i? | [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) (supports) |

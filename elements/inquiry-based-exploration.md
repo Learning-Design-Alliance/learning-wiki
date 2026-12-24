@@ -13,7 +13,7 @@ generated:
 # Inquiry-Based Exploration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 24 studies (7 causal, 7 review, 5 quant-synthesis, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 15 claims rest on one study
+> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 28 studies (9 causal, 7 quant-synthesis, 7 review, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 28 report an effect size · 13 claims rest on one study
 
 ## Description
 Inquiry-based exploration places learners in front of an open-ended problem, question, or phenomenon and asks them to investigate it — gathering information, forming hypotheses, testing ideas, and generating solutions — rather than first receiving a fully worked explanation. The instructor's role shifts from transmitter to designer of the problem and facilitator of the investigation.

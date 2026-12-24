@@ -13,7 +13,7 @@ generated:
 # Part-task practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (3 for, 5 mixed) · 9 studies (5 causal, 2 review, 2 theoretical), `q2`–`q3` · 0 of 9 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (3 for, 5 mixed) · 12 studies (7 causal, 2 review, 2 theoretical, 1 quant-synthesis), `q2`–`q3` · 1 of 12 report an effect size · 5 claims rest on one study
 
 ## Description
 Part-task practice isolates recurring skill elements that must become automatic — such as typing, arithmetic facts, surgical procedures, or code syntax — and provides repeated, focused practice on them separately from whole-task performance. Its purpose is not conceptual understanding but *automation*: driving sub-skill execution below conscious control so working memory is freed for higher-order aspects of complex tasks.

@@ -25,7 +25,7 @@ sources:
 # Competency-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 80 claims (32 for, 41 mixed, 7 against) · 77 studies (23 causal, 13 quant-synthesis, 10 review, 10 associational, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 13 of 77 report an effect size · 72 claims rest on one study
+> **Evidence** · 80 claims (32 for, 41 mixed, 7 against) · 110 studies (46 causal, 20 quant-synthesis, 13 associational, 10 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 27 of 110 report an effect size · 56 claims rest on one study
 
 ## Description and scope
 

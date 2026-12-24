@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: mastery-learning-improves-outcomes
 evidence_strength: pending
-newest_evidence: 1990
+newest_evidence: 2018
 sources:
   - id: kulik-et-al-1990
     resource: "https://doi.org/10.3102/00346543060002265"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 quant-synthesis `r2` · `q2`–`q4` · `i0`–`i2`
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 When learners must demonstrate mastery of each unit before advancing, achievement improves relative to time-fixed, group-paced instruction. The mechanism is holding learning constant and varying time, rather than holding time constant and varying learning.
 
@@ -109,18 +109,25 @@ Engineering and science undergraduates took first-semester mechanics either as a
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (3 associational, 3 causal, 2 quant-synthesis), `q2`–`q4`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 associational, 3 quant-synthesis), `q2`–`q4`, 6 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i0 · negligible on standardized tests, median ES = +.04 | this claim |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Masi et al. 2015](https://doi.org/10.18260/p.23719) | q2 · causal · r2 | i1 · small effect, 0.39 SD on the final exam | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i? | [Group-based mastery learning programs yield positive achievement effects in every included](group-mastery-positive-achievement-all-studies.md) (supports) |
 | [Weatherholtz 2024](https://doi.org/10.1007/978-3-031-72315-5_32) | q2 · associational · r2 | i? | [Longitudinal within-student analysis of a mathematics mastery learning platform replicates](mastery-platform-longitudinal-positive-effects.md) (supports) |
 | Bonczar 1983 | q2 · associational · r1 | i? | [At one of the City Colleges of Chicago, mastery learning sections had higher earned credit](mastery-learning-higher-earned-credit-rates.md) (qualifies) |
-| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 | Person 2016 | q2 · causal · r1 | i? | [Gatekeeper course completion rates were slightly lower for CBE participants than for compa](cbe-gatekeeper-completion-lower-than-comparison.md) (counts against) |
 | Ann Person 2016 | q2 · associational · r? | i? | [Gatekeeper course completion rates were slightly lower for CBE participants than for compa](cbe-gatekeeper-completion-lower-than-comparison.md) (counts against) |
 | Fitzpatrick 1985 | q2 · causal · r2 | i? | [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enric](training-increases-feedback-corrective-loop-time.md) (qualifies) |
+| Fuchs et al. 1985 | q3 · causal · r2 | i? | [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| Jones 1974 | q3 · causal · r2 | i? | [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

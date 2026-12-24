@@ -18,7 +18,7 @@ sources:
 # Three-Lesson Web-Based SRL Training
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (11 for, 5 mixed, 3 against) · 13 studies (10 causal, 2 quant-synthesis, 1 associational), `q2`–`q3` · 4 of 13 report an effect size · 19 claims rest on one study
+> **Evidence** · 19 claims (11 for, 5 mixed, 3 against) · 16 studies (12 causal, 3 quant-synthesis, 1 associational), `q2`–`q4` · 6 of 16 report an effect size · 17 claims rest on one study
 
 ## Description
 A web-based training on self-regulated learning that "can be attended by virtually unlimited numbers of participants" choosing their own time and place. "The WBT comprises three lessons of approximately 90 min each", covering the pre-action, action and post-action phases, and using videos, presentations, self-tests, exercises and bulletin boards. In this study lessons unlocked at 1-week intervals, videos used real actors, and mean self-reported compliance was 82.18%.

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: zhao-j-2026
     resource: "https://doi.org/10.3389/feduc.2026.1907589"
@@ -27,13 +26,40 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: haut-et-al-2026
+    resource: "https://doi.org/10.2196/93034"
+    title: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E. (2026). Effects of a generative AI virtual patient on serious illness communication skills: Randomized controlled trial. *JMIR Medical Education, 12*, e93034. [https://doi.org/10.2196/93034](https://doi.org/10.2196/93034)"
+    author: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E."
+    q: 3
+    i: "?"
+    n: 51 health care students and clinicians
+    kind: causal
+    rigour: 2
+  - id: dang-et-al-2026
+    resource: "https://doi.org/10.1186/s12909-026-09305-5"
+    title: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)"
+    author: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H."
+    q: 3
+    i: "?"
+    n: 67 third-year medical students
+    kind: causal
+    rigour: 2
+  - id: wu-et-al-2026
+    resource: "https://doi.org/10.1038/s41746-026-03372-0"
+    title: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)"
+    author: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q."
+    q: 3
+    i: 1
+    n: 58 medical students analysed (21 AI patient, 18 human patient, 19 control)
+    kind: causal
+    rigour: 2
 ---
 
 # Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several controlled studies reported short-term objective gains for history taking, communication, and OSCE practice with GenAI patients. [→ Zhao J 2026](#zhao-j-2026)

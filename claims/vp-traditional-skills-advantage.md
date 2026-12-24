@@ -9,8 +9,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2019
-source_checked: 2026-12-23
+newest_evidence: 2023
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -44,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -54,7 +53,7 @@ sources:
 
 `q3 i3` Pooled analysis favors virtual patients over traditional education for skills (SMD=0.90, 95% CI 0.49 to 1.32), with improvements in clinical reasoning, procedural skills, and a mix of procedural and team skills. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 `q2 i?` A 12-week course with virtual patients gave slightly higher clinical, reasoning and communication scores than teacher-led case discussion. [→ Yang et al. 2023](#yang-et-al-2023)
-`q3 i?` Playing two virtual patient cases with debriefing improved nursing students' clinical reasoning no more than paper cases and a lecture. [→ Blanié et al. 2020](#blanié-et-al-2020)
+`q3 i?` Playing two virtual patient cases with debriefing improved nursing students' clinical reasoning no more than paper cases and a lecture. [→ Blanié et al. 2020](#blanie-et-al-2020)
 
 ## Evidence
 

@@ -26,15 +26,14 @@ sources:
     rigour: 2
 id: whole-task-performance-improves-transfer
 evidence_strength: strong
-newest_evidence: 2006
-source_checked: 2026-12-04
+newest_evidence: 2022
 ---
 
 # Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 theoretical `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2006 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Whole-task performance improves transfer of complex skills to real-world settings. -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Engaging in authentic, integrated tasks during training better prepares learners for the complexity and coordination required in professional practice compared to isolated part-task practice. -->
@@ -70,17 +69,20 @@ This meta-analysis pooled 12 studies of courses built with the 4C/ID model, whic
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 theoretical, 2 causal, 1 review, 1 qualitative), `q1`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | this claim |
+| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | this claim |
 | [Khan Abdus Salam 2025](https://doi.org/10.7759/cureus.94133) | q2 · causal · r1 | i2; i? | [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the diff](osce-advantage-4cid-not-significant.md) (qualifies); [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge s](no-knowledge-difference-lecture-vs-4cid-consent-training.md) (qualifies) |
 | [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 | [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q1 · theoretical · r3 | i? | [Skill develops through engaging in the target activity itself; drill of isolated component](skill-develops-through-engagement-not-drill.md) (supports) |
 | M. David Merrill 2007 | q1 · theoretical · r3 | i? | [In one trial, task-centered Entrepreneur course students analyzed a new business as well a](entrepreneur-course-trial-matches-business-majors.md) (supports) |
 | [Faramarz Samifanni 2020](https://doi.org/10.5539/elt.v13n3p100) | q1 · review · r2 | i? | [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and](authentic-tasks-meaningful-l2-learning.md) (supports) |
-| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
+| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

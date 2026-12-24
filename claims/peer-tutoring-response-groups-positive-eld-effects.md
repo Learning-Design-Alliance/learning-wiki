@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2007
-source_checked: 2026-10-15
+newest_evidence: 2018
 sources:
   - id: what-works-clearinghouse-2007
     resource: "https://ies.ed.gov/ncee/wwc"
@@ -27,13 +26,31 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 1
+  - id: cole-2018
+    resource: "https://doi.org/10.3897/rio.4.e29375"
+    title: "Cole, M. (2018). Effectiveness of peer-mediated learning for English language learners: A meta-analysis. *Research Ideas and Outcomes, 4*, e29375. [https://doi.org/10.3897/rio.4.e29375](https://doi.org/10.3897/rio.4.e29375)"
+    author: Cole, M.
+    q: 3
+    i: 2
+    n: 37 study reports; 13 oral language effect sizes, 5 of them from peer tutoring
+    kind: quant-synthesis
+    rigour: 2
+  - id: jennings-2004
+    resource: "https://doi.org/10.12794/metadc4696"
+    title: "Jennings, C. (2004). *The Reading Together cross-age tutoring program and its effects on the English language proficiency and reading achievement of English language learners* (Doctoral dissertation). University of North Texas. [https://doi.org/10.12794/metadc4696](https://doi.org/10.12794/metadc4696)"
+    author: Jennings, C.
+    q: 2
+    i: 1
+    n: 114 third-graders
+    kind: causal
+    rigour: 1
 ---
 
 # Peer Tutoring and Response Groups has positive effects on English language development for English language learners, with an average improvement index of +17 percentile points
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2007 · checked against its sources 2026-10-15 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 quant-synthesis `r1`–`r2`, 1 causal `r1` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2018 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The WWC rated Peer Tutoring and Response Groups as having positive effects on English language development based on three randomized controlled trials. [→ What Works Clearinghouse 2007](#what-works-clearinghouse-2007)

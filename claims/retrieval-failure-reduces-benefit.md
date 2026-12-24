@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: retrieval-failure-reduces-benefit
 evidence_strength:
-newest_evidence: 2014
+newest_evidence: 2020
 sources:
   - id: rowland-2014
     resource: "https://doi.org/10.1037/a0037559"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 When learners attempt retrieval practice but fail to successfully retrieve the target information, the learning benefit of the retrieval attempt is reduced compared with successful retrieval. The claim concerns the *quality* of the retrieval attempt, not the presence of failure per se — see Discussion for boundary conditions.
 
@@ -105,16 +105,20 @@ In seven sessions of a university psychology lecture, students reviewed key poin
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Rowland 2014](https://doi.org/10.1037/a0037559) | q4 · quant-synthesis · r? | i? | this claim; [The meta-analysis supports retrieval effort as a contributor to the testing effect](retrieval-effort-support-testing-effect.md) (qualifies) |
+| [Racsmány et al. 2020](https://doi.org/10.3758/s13421-020-01041-5) | q3 · causal · r2 | i? | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports) |
+| [Fiechter & Benjamin 2017](https://doi.org/10.3758/s13423-017-1366-9) | q3 · causal · r2 | i?; i2 · medium effect, d = 0.51, favouring cues that fade over no cues | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports); [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
+| [Greving & Richter 2018](https://doi.org/10.3389/fpsyg.2018.02412) | q3 · causal · r2 | i? | this claim; [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 / q3 · review · r3 | i? | [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports); [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies); [Inducing learners to recollect the prior study episode during retrieval practice enhances ](recollecting-the-prior-study-episode-during-retrieval-enhances-retention.md) (qualifies) |
+| [van Wijk et al. 2024](https://doi.org/10.1186/s12909-024-06538-0) | q3 · causal · r2 | i1 · η2 = 0.02, not significant | [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
 | [Steven C. Pan and Timothy C. Rickard 2018](https://doi.org/10.1037/bul0000151) | q4 · quant-synthesis · r3 | i? | [Response congruency, elaborated retrieval practice, and initial test performance strongly ](moderators-congruency-elaborated-retrieval-initial-test-performance.md) (supports) |
 | [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i2; i1 | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
 | [Ludwig Sascha 2018](https://doi.org/10.1186/s12916-018-1090-y) | q3 · causal · r2 | i? | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
-| Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) (supports) |
+| Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success le](unsuccessful-retrieval-smaller-benefit-than-successful.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

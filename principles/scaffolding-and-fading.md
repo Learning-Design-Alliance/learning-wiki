@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 52 studies (21 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 52 report an effect size · 44 claims rest on one study
+> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 63 studies (30 causal, 12 review, 8 theoretical, 4 quant-synthesis, 4 associational, 4 qualitative, 1 design), `q1`–`q4` · 10 of 63 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 

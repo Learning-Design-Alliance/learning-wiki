@@ -9,7 +9,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2022
 sources:
   - id: oliver-2011
     resource: "https://doi.org/10.4073/csr.2011.4"
@@ -19,13 +19,40 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: veenman-et-al-2018
+    resource: "https://doi.org/10.1371/journal.pone.0201779"
+    title: "Veenman, B., Luman, M., & Oosterlaan, J. (2018). Efficacy of behavioral classroom programs in primary school. A meta-analysis focusing on randomized controlled trials. *PLOS ONE, 13*(10), e0201779. [https://doi.org/10.1371/journal.pone.0201779](https://doi.org/10.1371/journal.pone.0201779)"
+    author: "Veenman, B., Luman, M., & Oosterlaan, J."
+    q: 4
+    i: 1
+    n: 19 trials, 18,074 children
+    kind: quant-synthesis
+    rigour: 3
+  - id: humphrey-et-al-2022
+    resource: "https://doi.org/10.3310/vkof7695"
+    title: "Humphrey, N., Hennessey, A., Troncoso, P., Panayiotou, M., Black, L., Petersen, K., Wo, L., Mason, C., Ashworth, E., Frearson, K., Boehnke, J. R., Pockett, R. D., Lowin, J., Foxcroft, D., Wigelsworth, M., & Lendrum, A. (2022). The Good Behaviour Game intervention to improve behavioural and other outcomes for children aged 7–8 years: a cluster RCT. *Public Health Research, 10*(7), 1-100. [https://doi.org/10.3310/vkof7695](https://doi.org/10.3310/vkof7695)"
+    author: "Humphrey, N., Hennessey, A., Troncoso, P., Panayiotou, M., Black, L., Petersen, K., Wo, L., Mason, C., Ashworth, E., Frearson, K., Boehnke, J. R., Pockett, R. D., Lowin, J., Foxcroft, D., Wigelsworth, M., & Lendrum, A."
+    q: 4
+    i: 0
+    n: 3,084 children in 77 schools
+    kind: causal
+    rigour: 3
+  - id: ford-et-al-2018
+    resource: "https://doi.org/10.1017/s0033291718001484"
+    title: "Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C. (2018). The effectiveness and cost-effectiveness of the Incredible Years® Teacher Classroom Management programme in primary school children: results of the STARS cluster randomised controlled trial. *Psychological Medicine, 49*(5), 828-842. [https://doi.org/10.1017/s0033291718001484](https://doi.org/10.1017/s0033291718001484)"
+    author: "Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C."
+    q: 4
+    i: "?"
+    n: 2,075 children in 80 schools
+    kind: causal
+    rigour: 3
 ---
 
 # Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r3`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i3`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -93,11 +120,14 @@ In England, 80 primary schools with 2,075 children were randomly assigned to hav
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q2`–`q4`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 causal, 1 review), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Oliver 2011](https://doi.org/10.4073/csr.2011.4) | q3 · quant-synthesis · r2 | i3 · large effect, mean classroom ES = 0.80 (ICC=.05); 0.71 (ICC=.10); i? | this claim; [Effect sizes across classroom management studies are homogeneous, with no significant mode](homogeneous-effect-sizes-classroom-management.md) (qualifies); [Manualized COMP programs and other classroom management approaches do not differ significa](comp-no-different-from-other-classroom-management.md) (qualifies) |
+| [Veenman et al. 2018](https://doi.org/10.1371/journal.pone.0201779) | q4 · quant-synthesis · r3 | i1 · small effect, d = -0.20 | this claim |
+| [Humphrey et al. 2022](https://doi.org/10.3310/vkof7695) | q4 · causal · r3 | i0 · negligible, ES = -0.091 for disruptive behaviour after 12 months | this claim |
+| [Ford et al. 2018](https://doi.org/10.1017/s0033291718001484) | q4 · causal · r3 | i? | this claim |
 | [Korpershoek 2016](https://doi.org/10.3102/0034654315626799) | q4 · quant-synthesis · r2 | i1 | [Classroom management interventions in primary education show small but significant average](classroom-management-small-significant-effects-g022.md) (qualifies) |
 | Walker 2000 | q2 · review · r1 | i? | [Teachers who effectively implement classroom management can engage students in learning ac](effective-classroom-management-engages-students-over-90-percent-of-time.md) (supports) |
 <!-- synthesis:end -->

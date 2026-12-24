@@ -17,7 +17,7 @@ sources:
 # Combine PBL with LBL as a dual-track teaching model in Chinese medical education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends administering problem-based learning together with lecture-based learning rather than either alone: the PBL+LBL teaching model is "student-centered and question-oriented, combining the advantages of both", inspiring students to learn autonomously while under teacher guidance. The meta-analysis of 23 RCTs supports improved scores and satisfaction, and the authors conclude its use "may be optimal for improving medical education in China".

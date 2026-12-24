@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1979
+newest_evidence: 1980
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -26,13 +26,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: meyer-mcconkie-1972
+    resource: "https://eric.ed.gov/?id=ED061015"
+    title: "Meyer, B. J. F., & McConkie, G. W. (1972). What is recalled after hearing a passage? Paper presented at the annual meeting of the American Educational Research Association, Chicago, IL. ERIC ED061015. [https://eric.ed.gov/?id=ED061015](https://eric.ed.gov/?id=ED061015)"
+    author: "Meyer, B. J. F., & McConkie, G. W."
+    q: 2
+    i: "?"
+    n: 69 undergraduates
+    kind: associational
+    rigour: 2
+  - id: bluestone-kerst-1980
+    resource: "https://eric.ed.gov/?id=ED189116"
+    title: "Bluestone, M. A., & Kerst, S. (1980). The effects of an advance organizer, text structure, and a preview of structure on the learning and retention of prose material. Paper presented at the annual meeting of the American Educational Research Association, Boston, MA. ERIC ED189116. [https://eric.ed.gov/?id=ED189116](https://eric.ed.gov/?id=ED189116)"
+    author: "Bluestone, M. A., & Kerst, S."
+    q: 2
+    i: "?"
+    n: 120 high school seniors, all girls
+    kind: associational
+    rigour: 1
+  - id: dunn-et-al-1979
+    resource: "https://eric.ed.gov/?id=ED181448"
+    title: "Dunn, B. R., Mathews, S. R., II, & Bieger, G. (1979). Individual differences in the recall of lower-level textual information (Technical Report No. 150). University of Illinois at Urbana-Champaign, Center for the Study of Reading. ERIC ED181448. [https://eric.ed.gov/?id=ED181448](https://eric.ed.gov/?id=ED181448)"
+    author: "Dunn, B. R., Mathews, S. R., II, & Bieger, G."
+    q: 2
+    i: "?"
+    n: 40 fourth graders, then 92 fourth and sixth graders
+    kind: associational
+    rigour: 2
 ---
 
 # Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 1979 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 associational `r1`–`r2`, 1 causal `r2` · `q2`
+> **Currency** · newest study 1980 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Enhance VR-based simulation debriefing with automated checklists, multiplayer platforms, and hybrid feedback approaches
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (3 for, 1 mixed, 2 against) · 2 studies (1 causal, 1 quant-synthesis), `q3` · 2 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (3 for, 1 mixed, 2 against) · 4 studies (3 causal, 1 quant-synthesis), `q3` · 3 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 Because VR's head-mounted displays prevented tutors from observing intern performance in real time, the article recommends future VR designs incorporate automated monitoring and richer feedback channels. Tutors "suggested the future integration of automated checklists and multiplayer platforms to enhance feedback and encourage peer learning," and the discussion proposes hybrid approaches such as AI-assisted feedback and real-time instructor input via integrated communication tools. Culturally adapted debriefing frameworks are also recommended for high-power-distance contexts.

@@ -9,7 +9,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2016
+newest_evidence: 2024
 sources:
   - id: lazonder-2016
     resource: "https://doi.org/10.3102/0034654315627366"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -120,11 +120,14 @@ Eighty university students outside science explored electric circuits in a simul
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **14 distinct studies** (4 quant-synthesis, 4 review, 3 causal, 2 qualitative, 1 theoretical), `q1`–`q4`, 3 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **20 distinct studies** (6 quant-synthesis, 6 causal, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4`, 7 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Lazonder 2016](https://doi.org/10.3102/0034654315627366) | q4 · quant-synthesis · r3 | i2 | this claim |
+| [Belland et al. 2016](https://doi.org/10.3102/0034654316670999) | q4 · quant-synthesis · r2 | i2 · medium effect, g = 0.46 | this claim |
+| [Halmo et al. 2020](https://doi.org/10.1187/cbe.19-11-0260) | q3 · causal · r2 | i3 · large effect on near transfer, d = 1.08; no difference in basic knowledge | this claim |
+| [Fukuda et al. 2024](https://doi.org/10.3389/feduc.2024.1446941) | q3 · causal · r2 | i1 · partial eta squared = 0.07 for inquiry prompts; self-explanation guidance not significant | this claim |
 | [Alfieri et al. 2011](https://doi.org/10.1037/a0021017) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Klahr & Nigam 2004](https://doi.org/10.1111/j.0956-7976.2004.00737.x) | q3 · causal · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Kirschner et al. 2006](https://doi.org/10.1207/s15326985ep4102_1) | q2 · review · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
@@ -136,8 +139,11 @@ Eighty university students outside science explored electric circuits in a simul
 | Obikwelu 2013 | q1 · theoretical · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Leonard Tetzlaff 2021](https://doi.org/10.1007/s10648-020-09570-w) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Podolefsky 2013](https://doi.org/10.48550/arxiv.1306.6544) | q2 · qualitative · r2 | i? | [A student began interacting with the sim within 10 seconds and verbalized sense-making wit](implicit-scaffolding-supports-immediate-exploration.md) (qualifies) |
-| Tao 1997 | q2 · qualitative · r2 | i? | [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) (qualifies) |
+| Tao 1997 | q2 · qualitative · r2 | i? | [In a case study of seven dyads in one class, collaborative learning with simulation progra](cscl-simulation-conceptual-change-cognitive-engagement.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

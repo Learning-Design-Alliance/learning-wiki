@@ -21,7 +21,7 @@ sources:
 # Skills Sprint
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 13 claims (3 for, 8 mixed, 2 against) · 26 studies (8 causal, 8 quant-synthesis, 4 review, 3 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 7 of 26 report an effect size · 5 claims rest on one study
+> **Evidence** · 13 claims (3 for, 8 mixed, 2 against) · 29 studies (10 causal, 9 quant-synthesis, 4 review, 3 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 8 of 29 report an effect size · 3 claims rest on one study
 
 ## Conditional relationship
 

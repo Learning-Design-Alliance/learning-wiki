@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: zara-contractor-and-germán-reyes-2026
     resource: "https://doi.org/10.48550/arxiv.2607.08849"
@@ -19,13 +18,40 @@ sources:
     i: 1
     kind: causal
     rigour: 3
+  - id: kalam-et-al-2025
+    resource: "https://doi.org/10.7759/cureus.85767"
+    title: "Kalam, K. A., Masoud, F. D., Muntaser, A., Ranga, R., Geng, X., & Goyal, M. (2025). ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial. *Cureus*. [https://doi.org/10.7759/cureus.85767](https://doi.org/10.7759/cureus.85767)"
+    author: "Kalam, K. A., Masoud, F. D., Muntaser, A., Ranga, R., Geng, X., & Goyal, M."
+    q: 3
+    i: "?"
+    n: 33 first-year medical students
+    kind: causal
+    rigour: 2
+  - id: padmavathi-et-al-2026
+    resource: "https://doi.org/10.7759/cureus.114362"
+    title: "Padmavathi, T., Rajavel Murugan, P., Sethuraman, K. R., & J, J. N. (2026). Artificial Intelligence-Assisted Versus Traditional Learning and Long-Term Knowledge Retention Among Undergraduate Medical Students: A Sequential, Explanatory Mixed-Methods Study. *Cureus*. [https://doi.org/10.7759/cureus.114362](https://doi.org/10.7759/cureus.114362)"
+    author: "Padmavathi, T., Rajavel Murugan, P., Sethuraman, K. R., & J, J. N."
+    q: 2
+    i: 3
+    n: 96 second-year medical students at the one-week test
+    kind: causal
+    rigour: 1
+  - id: bergh-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2609.21194"
+    title: "Bergh, C., Tag, B., Vassar, A., & Renzella, J. (2026). Your Programming Students' Cognition with ChatGPT: Higher Performance, Lower Retention, and Reduced Ownership. arXiv. [https://doi.org/10.48550/arxiv.2609.21194](https://doi.org/10.48550/arxiv.2609.21194)"
+    author: "Bergh, C., Tag, B., Vassar, A., & Renzella, J."
+    q: 3
+    i: 2
+    n: 55 first-year computer science students
+    kind: causal
+    rigour: 2
 ---
 
 # One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r1`–`r3` · `q2`–`q4` · `i1`–`i3`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-14: A smaller AI-access learning gain persists one week later on unaided assessments (3.9 pp, 0.21 SD) -->
 
 ## Subclaims

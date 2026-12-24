@@ -26,7 +26,7 @@ sources:
 # Co-presence of Text
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 15 claims (7 for, 8 mixed) · 14 studies (7 causal, 4 review, 2 quant-synthesis, 1 associational), `q2`–`q4` · 6 of 14 report an effect size · 13 claims rest on one study
+> **Evidence** · 15 claims (7 for, 8 mixed) · 18 studies (11 causal, 4 review, 2 quant-synthesis, 1 associational), `q2`–`q4` · 9 of 18 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 

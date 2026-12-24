@@ -17,7 +17,7 @@ sources:
 # Design curricula for long-term retention using spaced practice with expanding intervals, variable practice, and frequent comprehensive testing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 2 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 The review distills the retention literature into four key design issues: "make systematic use of distributed or spaced practice", an expanding ratio of intervals between sessions, as much variable practice as possible, and frequent testing, aiming at overlearning and accessibility of knowledge regardless of retrieval context. Concrete recommendations include brief appropriately spaced sessions, avoiding prolonged massed cramming, grading advanced courses to retroactively reinforce earlier knowledge, and cumulative end-of-course examinations.

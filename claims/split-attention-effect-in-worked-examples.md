@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2000
+newest_evidence: 2024
 sources:
   - id: atkinson-2000
     resource: "https://doi.org/10.3102/00346543070002181"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small · n=192 high school students (64 alone, 128 in pairs)
-> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Geometry worked examples requiring learners to mentally integrate separate diagram and text sources showed no advantage over conventional problem solving, and conventional practice was faster on posttest time-to-solution. [→ Atkinson 2000](#atkinson-2000)
@@ -83,11 +83,13 @@ In Ecuador, 192 high school students new to complex numbers were randomly assign
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How should a worked example be presented?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **2 distinct studies** (2 review), `q2`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How should a worked example be presented?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | this claim; [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies); [Lesson variability benefits transfer only in combination with worked-example instruction, ](example-variability-interaction-with-cognitive-load.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integrated format for partly worked examples on the delayed test, partial eta squared 0.05 | this claim |
+| [Opfermann et al. 2006](https://doi.org/10.65106/apubs.2006.2948) | q2 · causal · r1 | i? | [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies) |
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Variability of practice interacts with problem format: high variability aids learning from](variability-effect-format-interaction.md) (qualifies) |
 <!-- synthesis:end -->
 

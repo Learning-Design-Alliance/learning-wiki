@@ -13,7 +13,7 @@ generated:
 # Mental Models
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (10 for, 4 mixed, 1 against) · 33 studies (12 causal, 8 review, 7 quant-synthesis, 3 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 33 report an effect size · 7 claims rest on one study
+> **Evidence** · 15 claims (10 for, 4 mixed, 1 against) · 36 studies (13 causal, 9 review, 8 quant-synthesis, 3 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 7 of 36 report an effect size · 7 claims rest on one study
 
 ## Description
 A mental model is a learner's internal representation of how a system, process, or domain works — a runnable structure they can use to explain phenomena, predict outcomes, and simulate "what happens if…" scenarios. Instruction that targets mental models aims to build, refine, or repair these representations rather than only transmitting facts or procedures.

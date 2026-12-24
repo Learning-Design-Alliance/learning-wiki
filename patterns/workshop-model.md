@@ -16,7 +16,7 @@ grain_size: lesson, unit
 # Workshop Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 18 claims (12 for, 6 mixed) · 35 studies (10 causal, 10 quant-synthesis, 7 review, 3 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 10 of 35 report an effect size · 10 claims rest on one study
+> **Evidence** · 18 claims (12 for, 6 mixed) · 42 studies (13 causal, 13 quant-synthesis, 8 review, 3 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 14 of 42 report an effect size · 8 claims rest on one study
 
 ## Description and scope
 

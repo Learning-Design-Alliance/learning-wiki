@@ -13,7 +13,7 @@ generated:
 # Supporting Students with Intellectual Disabilities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (11 for, 5 mixed) · 24 studies (10 quant-synthesis, 6 review, 5 causal, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 9 claims rest on one study
+> **Evidence** · 16 claims (11 for, 5 mixed) · 29 studies (11 quant-synthesis, 7 causal, 6 review, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 29 report an effect size · 7 claims rest on one study
 
 ## Conditional relationship
 

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2018
 sources:
   - id: adesope-2012
     resource: "https://doi.org/10.1037/a0026147"
@@ -60,7 +60,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 4 causal `r1`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i0`–`i3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` System-paced studies showed a statistically detectable advantage of spoken–written over spoken-only presentations (g = 0.34), while learner-paced studies did not (g = 0.12). [→ Adesope 2012](#adesope-2012)

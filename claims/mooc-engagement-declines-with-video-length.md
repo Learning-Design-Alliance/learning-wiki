@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: kazuki-kawamura-2026
     resource: "https://doi.org/10.48550/arxiv.2608.08990"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: associational
     rigour: "?"
+  - id: lagerstrom-et-al-2015
+    resource: "https://doi.org/10.18260/p.24895"
+    title: "Lagerstrom, L., Johanes, P., & Ponsukcharoen, U. (2015). The Myth of the Six-Minute Rule: Student Engagement with Online Videos. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.1558.1-26.1558.17. [https://doi.org/10.18260/p.24895](https://doi.org/10.18260/p.24895)"
+    author: "Lagerstrom, L., Johanes, P., & Ponsukcharoen, U."
+    q: 2
+    i: "?"
+    n: two courses, 13,107 and 17,034 watching sessions
+    kind: associational
+    rigour: 2
+  - id: xie-et-al-2018
+    resource: "https://doi.org/10.48550/arxiv.1803.01698"
+    title: "Xie, Z., Xiao, X., Li, J., & Su, J. (2018). Profiling MOOCs from viewing perspective. *arXiv*. [https://doi.org/10.48550/arxiv.1803.01698](https://doi.org/10.48550/arxiv.1803.01698)"
+    author: "Xie, Z., Xiao, X., Li, J., & Su, J."
+    q: 2
+    i: "?"
+    n: eight MOOCs with 2,955 to 17,541 learners each
+    kind: associational
+    rigour: 1
+  - id: haugsbakken-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1895636"
+    title: "Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)"
+    author: Haugsbakken, H.
+    q: 2
+    i: "?"
+    n: 27 videos, two runs of one MOOC
+    kind: associational
+    rigour: 1
 ---
 
 # MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 associational `r1`–`r2` · `q2`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A large-scale analysis of 6.9 million MOOC video-viewing sessions found that the fraction viewed decreased as videos became longer and that median engagement was less than half of the duration for videos longer than nine minutes. [→ Kazuki Kawamura 2026](#kazuki-kawamura-2026)

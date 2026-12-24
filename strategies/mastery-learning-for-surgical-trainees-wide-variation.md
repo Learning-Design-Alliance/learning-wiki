@@ -17,7 +17,7 @@ sources:
 # Use personalized mastery-learning programs given wide individual variation in performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (3 causal, 1 quant-synthesis), `q3`–`q4` · 1 of 4 report an effect size
 
 ## Description
 The authors state that their "findings of wide variation in individual final-products scores emphasize the need for personalized approaches such as mastery-learning programs," in which trainees "advance based on demonstrated proficiency rather than on training duration or number of training attempts." This is a forward-looking recommendation grounded in the observed performance spread, not a tested intervention in this trial.

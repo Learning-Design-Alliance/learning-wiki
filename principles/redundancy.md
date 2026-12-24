@@ -50,7 +50,7 @@ sources:
 # Redundancy Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (8 for, 16 mixed) · 24 studies (9 causal, 7 review, 5 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 24 report an effect size · 19 claims rest on one study
+> **Evidence** · 24 claims (8 for, 16 mixed) · 44 studies (26 causal, 7 quant-synthesis, 7 review, 3 theoretical, 1 associational), `q1`–`q4` · 18 of 44 report an effect size · 6 claims rest on one study
 
 ## Conditional relationship
 

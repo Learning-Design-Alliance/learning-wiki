@@ -18,7 +18,7 @@ sources:
 # Community of Inquiry
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (10 for, 12 mixed, 1 against) · 27 studies (6 causal, 5 review, 4 associational, 4 qualitative, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 3 of 27 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (10 for, 12 mixed, 1 against) · 33 studies (8 associational, 7 causal, 5 review, 4 quant-synthesis, 4 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 8 of 33 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 

@@ -6,9 +6,9 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 id: math-anxiety-degrades-performance
+aliases: [math-anxiety-negative-correlation-math-performance]
 evidence_strength: moderate
-newest_evidence: 2021
-source_checked: 2026-12-04
+newest_evidence: 2022
 sources:
   - id: barroso-et-al-2021
     resource: "https://doi.org/10.1037/bul0000307"
@@ -19,13 +19,39 @@ sources:
     n: 332 independent samples (~385,441 participants) from 223 studies
     kind: quant-synthesis
     rigour: 2
+  - id: lau-et-al-2022
+    resource: "https://doi.org/10.1073/pnas.2115855119"
+    title: "Lau, N. T. T., Hawes, Z., Tremblay, P., & Ansari, D. (2022). Disentangling the individual and contextual effects of math anxiety: A global perspective. *Proceedings of the National Academy of Sciences, 119*(7), e2115855119. [https://doi.org/10.1073/pnas.2115855119](https://doi.org/10.1073/pnas.2115855119)"
+    author: "Lau, N. T. T., Hawes, Z., Tremblay, P., & Ansari, D."
+    q: 2
+    i: 1
+    n: 1,175,515 students
+    kind: associational
+    rigour: 3
+  - id: sorvo-et-al-2019
+    resource: "https://doi.org/10.1016/j.lindif.2018.12.005"
+    title: "Sorvo, R., Koponen, T., Viholainen, H., Aro, T., Räikkönen, E., Peura, P., Tolvanen, A., & Aro, M. (2019). Development of math anxiety and its longitudinal relationships with arithmetic achievement among primary school children. *Learning and Individual Differences, 69*, 173–181. [https://doi.org/10.1016/j.lindif.2018.12.005](https://doi.org/10.1016/j.lindif.2018.12.005)"
+    author: "Sorvo, R., Koponen, T., Viholainen, H., Aro, T., Räikkönen, E., Peura, P., Tolvanen, A., & Aro, M."
+    q: 2
+    i: "?"
+    n: 1,321 pupils
+    kind: associational
+    rigour: 2
+  - id: caviola-2022
+    resource: "https://doi.org/10.1007/s10648-021-09618-5"
+    title: "Caviola, S., Toffalini, E., Giofrè, D., Mercader Ruiz, J., Szűcs, D., & Mammarella, I. C. (2022). Math Performance and Academic Anxiety Forms, from Sociodemographic to Cognitive Aspects: a Meta-analysis on 906,311 Participants. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09618-5"
+    author: "Caviola, S., Toffalini, E., Giofrè, D., Mercader Ruiz, J., Szűcs, D., & Mammarella, I. C."
+    q: 4
+    i: 2
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium · n=332 independent samples (~385,441 participants) from 223 studies
-> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 2 associational `r2`–`r3` · `q2`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Math Anxiety Degrades Performance -->
 
 Math anxiety — feelings of tension, apprehension, or dread when manipulating numbers or solving mathematical problems — goes with lower mathematical achievement. The one synthesis recorded here pools correlations, so it shows the association and its moderators, not that anxiety causes the lower scores: the relation may run both ways. The usual causal account, that anxiety consumes working memory needed for computation and reasoning and so impairs performance most under evaluative pressure or high working memory demand, is discussed below as a mechanism no entry here tests.
@@ -37,6 +63,8 @@ Math anxiety — feelings of tension, apprehension, or dread when manipulating n
 `q3 i2` A meta-analysis of 223 studies (747 effect sizes, 332 independent samples, ~385,441 participants, 1992–2018) finds a significant small-to-moderate negative correlation between math anxiety and math achievement (r = −.28), significant across nearly every moderator subgroup examined. [→ Barroso et al. 2021](#barroso-et-al-2021)
 `q2 i1` Across three international assessments, students who reported more math anxiety scored lower in mathematics in nearly every country. [→ Lau et al. 2022](#lau-et-al-2022)
 `q2 i?` Among Finnish primary pupils, early math anxiety did not predict later arithmetic after controlling for earlier arithmetic, while weak arithmetic predicted later anxiety about failure. [→ Sorvo et al. 2019](#sorvo-et-al-2019)
+
+`q4 i2` Across 169 independent samples within 121 studies, math anxiety shows a moderate negative pooled correlation with math performance (r = −.30). [→ Caviola 2022](#caviola-2022)
 
 ## Evidence
 
@@ -68,14 +96,27 @@ Researchers followed 1,321 Finnish pupils in grades 2 to 5 from November 2013 to
 
 > "neither of the two math anxiety factors at T1 predicted arithmetic achievement at T2 when controlling for T1."
 
+### Caviola 2022
+
+Caviola, S., Toffalini, E., Giofrè, D., Mercader Ruiz, J., Szűcs, D., & Mammarella, I. C. (2022). Math Performance and Academic Anxiety Forms, from Sociodemographic to Cognitive Aspects: a Meta-analysis on 906,311 Participants. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09618-5
+
+`q4 · i2` · `quant-synthesis · r3`
+
+Random-effects meta-analysis of 169 independent samples from 121 studies on the math anxiety–math performance correlation. The pooled estimate was "r = − .30" with a 95% CI of [−.32, −.28], p < .001; heterogeneity was high (I2 = 98%).
+
+> "The overall correlation between math anxiety and math performance, calculated on 169 independent samples within 121 different studies, was r = − .30 [− .32, −.2 8 ; p <. 0 0 1 ] ."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners with higher anxiety about a subject or a test achieve less in it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **11 distinct studies** (3 review, 2 quant-synthesis, 2 associational, 2 causal, 1 qualitative, 1 theoretical), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners with higher anxiety about a subject or a test achieve less in it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **16 distinct studies** (4 associational, 4 causal, 3 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Barroso et al. 2021](https://doi.org/10.1037/bul0000307) | q3 · quant-synthesis · r2 | i2 · medium effect, r=-.28 | this claim |
+| [Lau et al. 2022](https://doi.org/10.1073/pnas.2115855119) | q2 · associational · r3 | i1 · small to medium effect, Δ = 0.390 to 0.524 | this claim |
+| [Sorvo et al. 2019](https://doi.org/10.1016/j.lindif.2018.12.005) | q2 · associational · r2 | i? | this claim |
+| [Caviola 2022](https://doi.org/10.1007/s10648-021-09618-5) | q4 · quant-synthesis · r3 | i2 | this claim |
 | [Yasser Teimouri 2019](https://doi.org/10.1017/s0272263118000311) | q3 / q4 · quant-synthesis · r2 | i2; i? | [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.](l2-anxiety-negative-correlation-achievement-meta-analysis.md) (supports); [The anxiety–achievement correlation varies across educational levels, target languages, an](anxiety-achievement-moderators-levels-languages-anxiety-types.md) (qualifies); [The anxiety–achievement correlation varies across types of language achievement measures](anxiety-achievement-varies-by-achievement-measure-type.md) (qualifies) |
 | [Conijn 2022](https://doi.org/10.1111/jcal.12651) | q2 · associational · r2 | i? | [Test anxiety is negatively associated with exam performance, and no moderation by proctori](test-anxiety-negative-exam-performance.md) (supports) |
 | [Fan 2025](https://doi.org/10.1186/s40594-025-00537-3) | q3 · causal · r2 | i? | [At semester end, intrinsic motivation was positively correlated and programming anxiety ne](motivation-anxiety-correlate-with-programming-performance.md) (supports) |
@@ -85,6 +126,8 @@ Researchers followed 1,321 Finnish pupils in grades 2 to 5 from November 2013 to
 | Maass 2016 | q2 · causal · r2 | i? | [No significant impact of frustration or boredom (or anxiousness, discouragement, distracte](frustration-boredom-no-significant-impact.md) (counts against) |
 | Learning Policy Institute & Turnaround for Children 2021 | q2 · review · r2 | i? | [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede lea](toxic-stress-impedes-learning.md) (supports) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
+| [Messineo et al. 2015](https://doi.org/10.1186/s12909-015-0464-5) | q3 · causal · r1 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
+| [Tse et al. 2019](https://doi.org/10.3389/fpsyg.2019.00969) | q3 · causal · r2 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
 | Murray 2017 | q2 · review · r? | i? | [Prolonged or overwhelming stress disrupts self-regulation development by physically changi](toxic-stress-disrupts-self-regulation-development.md) (supports) |
 <!-- synthesis:end -->
 
@@ -103,6 +146,7 @@ Researchers followed 1,321 Finnish pupils in grades 2 to 5 from November 2013 to
 The large international analysis agrees with the meta-analysis that math anxiety and achievement go together, but both describe scores taken together, not cause. In the Finnish longitudinal study, anxiety did not predict later basic arithmetic once earlier arithmetic was controlled, while weak arithmetic predicted later anxiety about failure. The association should not be read as showing that anxiety lowers achievement. That study tested only basic arithmetic in grades 2 to 5 over less than a year.
 
 ## Learner Variables
+
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
@@ -137,7 +181,6 @@ The large international analysis agrees with the meta-analysis that math anxiety
 - [The goal–internalizing relations are moderated by goal terminology, goal setting, education level, goal model, and cultural context](moderators-achievement-goals-internalizing.md) — related
 - [Trait test anxiety predicts performance-based goals, and in a path model state anxiety and worry, but not emotionality, link performance-avoidance goals to lower exam performance](test-anxiety-goal-complex-mediation.md) — related
 - [Age group significantly but weakly moderates the math anxiety–performance link (children r = −.31 vs adults r = −.25)](age-group-moderates-ma-link.md) — a narrower finding that bears on this claim
-- [Math anxiety correlates negatively with math performance at a pooled r = −.30 across 169 independent samples](math-anxiety-negative-correlation-math-performance.md) — related
 - [Type of math task moderates the math anxiety–performance link: basic numerical knowledge shows the weakest correlation (r = −.22) and applied math among the strongest (r = −.31)](math-task-type-moderates-ma-link.md) — a narrower finding that bears on this claim
 - [Test anxiety correlates negatively with math achievement at a pooled r = −.23, weaker than math anxiety's correlation](test-anxiety-negative-correlation-math-achievement.md) — related
 - [Academic buoyancy moderates the relation between anxiety and mathematics test performance, with performance highest when anxiety is low and buoyancy high](buoyancy-moderates-anxiety-performance.md) — related
@@ -156,3 +199,6 @@ The large international analysis agrees with the meta-analysis that math anxiety
 - [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — a narrower finding that bears on this claim
 - [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) — related
 - [After controlling for test anxiety, the negative MA-performance correlation remains significant only for girls](ma-performance-remains-after-ta-control-girls-only.md) — narrows the link once test anxiety is controlled
+- [MA correlates negatively with mathematics performance in the whole sample (rs = -.30) but not within the DD or DD+RD groups](ma-performance-correlation-dissociates-in-dd.md) — related
+- [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md) — a broader claim this one bears on
+- [Math avoidance motivation is independent of actual math performance, with subjective estimation of task difficulty the primary influencing factor](avoidance-independent-of-actual-math-performance.md) — reports the opposite

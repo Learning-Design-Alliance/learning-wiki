@@ -17,7 +17,7 @@ sources:
 # Use clinical simulation as a pedagogical strategy for developing cardiovascular assessment competencies in undergraduate nursing education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (3 quant-synthesis, 1 review), `q2`–`q4` · 3 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The review supports using clinical simulation in undergraduate nursing education as an active learning strategy that creates realistic clinical scenarios for practicing cardiovascular physical examination. It reports that simulation "demonstrated consistency in improving cardiovascular physical examination assessments, such as the enhancement of cognitive and psychomotor skills, increased confidence, and knowledge" compared with traditional strategies. The strategy involves scenarios using mannequins of varying fidelity, standardized patients, and 3D organ-overlay applications, with debriefing and repetition in a safe environment.

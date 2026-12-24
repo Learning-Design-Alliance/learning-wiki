@@ -12,7 +12,7 @@ generated:
 # Audio + Structured Activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 5 studies (2 causal, 2 quant-synthesis, 1 associational), `q2`–`q4` · 1 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 7 studies (4 causal, 2 quant-synthesis, 1 associational), `q2`–`q4` · 2 of 7 report an effect size
 
 ## Description
 Students engage with audio resources — podcasts, voice-recorded lectures, music, or dramatized audio — paired with a structured activity that requires them to process, apply, or respond to what they hear. The activity converts passive listening into active engagement: note-taking against a prompt, answering embedded questions, annotating a transcript, or applying the content to a task. Audio is also a low-bandwidth, low-cost medium, making it more accessible than video for learners with limited connectivity.

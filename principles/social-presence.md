@@ -13,7 +13,7 @@ generated:
 # Social Presence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 57 claims (40 for, 16 mixed, 1 against) · 47 studies (11 causal, 9 review, 8 qualitative, 7 associational, 7 design, 3 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 47 report an effect size · 54 claims rest on one study
+> **Evidence** · 57 claims (40 for, 16 mixed, 1 against) · 58 studies (16 causal, 12 associational, 9 review, 8 qualitative, 7 design, 3 quant-synthesis, 3 theoretical), `q1`–`q3` · 13 of 58 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 

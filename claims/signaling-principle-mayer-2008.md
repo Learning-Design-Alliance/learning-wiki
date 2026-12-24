@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2021
 sources:
   - id: richard-e-mayer-2008
     resource: "https://doi.org/10.1037/0003-066x.63.8.760"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r3`, 1 review `r2` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 6 of 6 experiments, learners who received signaled lessons performed better on transfer tests than students who received nonsignaled lessons, median d = 0.52. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)

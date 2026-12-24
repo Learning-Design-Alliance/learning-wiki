@@ -36,7 +36,7 @@ sources:
 # Elaborative Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 38 studies (22 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 15 of 38 report an effect size · 37 claims rest on one study
+> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 42 studies (26 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 18 of 42 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 

@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2018
-source_checked: 2026-12-23
+newest_evidence: 2026
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -19,14 +18,32 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: haugsbakken-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1895636"
+    title: "Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)"
+    author: Haugsbakken, H.
+    q: 2
+    i: "?"
+    n: 27 videos, two runs of one MOOC
+    kind: associational
+    rigour: 1
+  - id: lackmann-et-al-2021
+    resource: "https://doi.org/10.3390/brainsci11020128"
+    title: "Lackmann, S., Léger, P.-M., Charland, P., Aubé, C., & Talbot, J. (2021). The Influence of Video Format on Engagement and Performance in Online Learning. *Brain Sciences, 11*(2), 128. [https://doi.org/10.3390/brainsci11020128](https://doi.org/10.3390/brainsci11020128)"
+    author: "Lackmann, S., Léger, P.-M., Charland, P., Aubé, C., & Talbot, J."
+    q: 3
+    i: "?"
+    n: 26 adults
+    kind: causal
+    rigour: 1
 ---
 
 # Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 8 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 1 causal `r1`, 1 review `r2`, 1 associational `r1` · `q2`–`q3`
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` The review reports, citing Guo, Kim, and Rubin (2014), that students prefer short videos, slides should include a talking head, the Khan drawing style is more engaging than slides or coding sessions, and direct classroom recording does not work well online. [→ Chorianopoulos 2018](#chorianopoulos-2018)
@@ -68,13 +85,20 @@ Twenty-six people were randomly assigned to watch the same 14-minute psychology 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an instructional video's production style (presenter on screen, drawing or slides, human-recorded or AI-generated, length) change learners' engagement and preferences?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **5 distinct studies** (3 associational, 2 review), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an instructional video's production style (presenter on screen, drawing or slides, human-recorded or AI-generated, length) change learners' engagement and preferences?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (6 associational, 4 causal, 2 review), `q2`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Chorianopoulos 2018](https://doi.org/10.19173/irrodl.v19i1.2920) | q2 · review · r2 | i? | this claim; [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies); [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/en](mooc-video-styles-discipline-clusters.md) (qualifies) |
+| [Haugsbakken 2026](https://doi.org/10.3389/feduc.2026.1895636) | q2 · associational · r1 | i? | this claim; [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Lackmann et al. 2021](https://doi.org/10.3390/brainsci11020128) | q3 · causal · r1 | i? | this claim |
+| [Kühl et al. 2024](https://doi.org/10.1007/s11423-024-10435-0) | q3 · causal · r3 | i0 · negligible, partial η² < 0.003 in the larger experiment | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Heidig et al. 2024](https://doi.org/10.1007/s11423-024-10391-9) | q2 · causal · r1 | i1 · small and not reliable, partial η² = 0.04 for retention in Study 2 | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Gu et al. 2024](https://doi.org/10.1073/pnas.2309054121) | q3 · causal · r2 | i2 · medium to large, partial η² = 0.27 comprehension, 0.09 recall, 0.12 transfer | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
 | [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [Median student engagement with MOOC videos falls sharply as video length increases beyond ](video-length-mooc-engagement-declines.md) (supports) |
 | [Kazuki Kawamura 2026](https://doi.org/10.48550/arxiv.2608.08990) | q2 · associational · r? | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Lagerstrom et al. 2015](https://doi.org/10.18260/p.24895) | q2 · associational · r2 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
+| [Xie et al. 2018](https://doi.org/10.48550/arxiv.1803.01698) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
 | [Tomlinson 2026](https://doi.org/10.1038/s41598-026-52798-9) | q2 · associational · r1 | i? | [Students preferred human-recorded over AI-generated videos when personalization was held c](human-presence-preference-smaller-than-personalization.md) (qualifies); [Students preferred AI-generated personalized videos over human-recorded non-personalized v](ai-personalized-videos-preferred-over-human-non-personalized.md) (qualifies); [Mean rank ordering of the four video types was stable across both course offerings, with h](stable-mean-rank-ordering-four-video-types.md) (qualifies); [Nearly nine in ten students ranked a personalized video as their top choice](personalized-video-top-choice-88-percent.md) (qualifies) |
 | [Esse Ciego 2026](https://doi.org/10.48550/arxiv.2607.28203) | q2 · associational · r1 | i? | [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video](students-oppose-ai-videos-replacing-instructors.md) (supports); [Students view AI videos as appropriate for simple, visualizable, and supplemental learning](students-contextualize-ai-video-appropriateness.md) (qualifies) |
 <!-- synthesis:end -->

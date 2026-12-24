@@ -15,7 +15,7 @@ grain_size: unit
 # Learning-for-Use (LfU) Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 17 claims (8 for, 9 mixed) · 27 studies (7 causal, 7 quant-synthesis, 6 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 6 of 27 report an effect size · 12 claims rest on one study
+> **Evidence** · 17 claims (8 for, 9 mixed) · 41 studies (18 causal, 10 quant-synthesis, 6 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 16 of 41 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 

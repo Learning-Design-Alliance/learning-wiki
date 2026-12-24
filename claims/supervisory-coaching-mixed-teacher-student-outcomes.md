@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2018
-source_checked: 2026-12-23
+newest_evidence: 2026
 sources:
   - id: carmouche-2018
     resource: "https://eric.ed.gov/?id=EJ1254603"
@@ -19,18 +18,36 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: ertesvåg-et-al-2026
+    resource: "https://doi.org/10.1037/edu0000986"
+    title: "Ertesvåg, S. K., Vaaland, G. S., Tvedt, M. S., Virtanen, T. E., Idsoe, T., Panayiotou, M., Lerang, M. S., Sølvik, R. M., & Lerkkanen, M.-K. (2026). Teacher coaching in upper secondary school: Examining the effects on teacher–student interaction and student engagement. *Journal of Educational Psychology, 118*(1), 118-137. [https://doi.org/10.1037/edu0000986](https://doi.org/10.1037/edu0000986)"
+    author: "Ertesvåg, S. K., Vaaland, G. S., Tvedt, M. S., Virtanen, T. E., Idsoe, T., Panayiotou, M., Lerang, M. S., Sølvik, R. M., & Lerkkanen, M.-K."
+    q: 3
+    i: 1
+    n: 98 teachers and 1,341 students
+    kind: causal
+    rigour: 2
+  - id: clark-et-al-2022
+    resource: "https://eric.ed.gov/?id=ED619742"
+    title: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S. (2022). Study of Teacher Coaching Based on Classroom Videos: Impacts on Student Achievement and Teachers' Practices. Appendix (NCEE 2022-006a). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED619742](https://eric.ed.gov/?id=ED619742)"
+    author: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S."
+    q: 4
+    i: 0
+    n: 107 schools in 14 districts
+    kind: causal
+    rigour: 3
 ---
 
 # Supervisory teacher coaching shows mixed effects, with six of sixteen reviewed studies reporting improved teacher results and four reporting improved student behaviors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 2 causal `r2`–`r3`, 1 review `r2` · `q2`–`q4` · `i0`–`i1`
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` Across 16 reviewed quasi-experimental and single-subject studies, six reported improved teacher results and four reported improved student behaviors, and only six of sixteen met all quality indicators. [→ Carmouche 2018](#carmouche-2018)
-`q3 i1` Video-based coaching gave small gains in student-rated classroom interaction in Norwegian upper secondary schools, with little or no change in student engagement. [→ Ertesvåg et al. 2026](#ertesvåg-et-al-2026)
+`q3 i1` Video-based coaching gave small gains in student-rated classroom interaction in Norwegian upper secondary schools, with little or no change in student engagement. [→ Ertesvåg et al. 2026](#ertesvag-et-al-2026)
 `q4 i0` In a trial of video-based coaching, five cycles raised English language arts scores slightly while observed teaching did not improve, and eight cycles raised no scores and lowered the ratings of teaching. [→ Clark et al. 2022](#clark-et-al-2022)
 
 ## Evidence

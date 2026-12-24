@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 19 studies (5 causal, 5 theoretical, 4 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q4` · 6 of 19 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 25 studies (9 causal, 5 quant-synthesis, 5 theoretical, 3 associational, 2 review, 1 qualitative), `q1`–`q4` · 8 of 25 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 

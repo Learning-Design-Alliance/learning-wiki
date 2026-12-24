@@ -5,7 +5,7 @@ title: "Identical example–problem pairs showed an early order advantage but no
 description: "Identical example–problem pairs showed an early order advantage but no detected final-test difference"
 status: review
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2025
 generated:
   by: claude/unspecified
   at: 2026-12-24
@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

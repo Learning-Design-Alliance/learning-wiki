@@ -64,7 +64,7 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 design, 1 associational), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 associational, 1 design), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,6 +73,7 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 | [Crouch 2007](https://doi.org/10.1119/revperv1.1.3) | q2 · causal · r1 | i? | [In Harvard's introductory physics course, average FCI posttest scores and normalized gain ](fci-gain-increased-peer-instruction-harvard.md) (supports) |
 | Miller 2013 | q2 · design · r2 | i? | [Students attributed improved understanding to the discussion process of the implementation](learning-attributed-to-process-not-technology.md) (supports) |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Students answering both clicker votes correctly score significantly higher on isomorphic e](correct-correct-clicker-pattern-higher-exam-performance.md) (qualifies); [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker vote patterns show no significant effect on homework explanation quality, though c](clicker-vote-patterns-null-on-homework-explanations.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (qualifies) |
+| [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

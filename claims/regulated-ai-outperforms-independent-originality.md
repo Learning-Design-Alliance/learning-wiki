@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: wong-2026
     resource: "https://doi.org/10.1007/s10648-026-10118-7"
@@ -19,13 +18,31 @@ sources:
     i: 2
     kind: causal
     rigour: 2
+  - id: kumar-et-al-2025
+    resource: "https://doi.org/10.1145/3706598.3714198"
+    title: "Kumar, H., Vincentius, J., Jordan, E., & Anderson, A. (2025). Human Creativity in the Age of LLMs: Randomized Experiments on Divergent and Convergent Thinking. *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*, 1-18. [https://doi.org/10.1145/3706598.3714198](https://doi.org/10.1145/3706598.3714198)"
+    author: "Kumar, H., Vincentius, J., Jordan, E., & Anderson, A."
+    q: 4
+    i: "?"
+    n: 460 online participants (Experiment 1)
+    kind: causal
+    rigour: 3
+  - id: qin-et-al-2025
+    resource: "https://doi.org/10.1145/3706598.3713146"
+    title: "Qin, P., Yang, C.-L., Li, J., Wen, J., & Lee, Y.-C. (2025). Timing Matters: How Using LLMs at Different Timings Influences Writers' Perceptions and Ideation Outcomes in AI-Assisted Ideation. *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*, 1-16. [https://doi.org/10.1145/3706598.3713146](https://doi.org/10.1145/3706598.3713146)"
+    author: "Qin, P., Yang, C.-L., Li, J., Wen, J., & Lee, Y.-C."
+    q: 3
+    i: 2
+    n: 60 online participants
+    kind: causal
+    rigour: 2
 ---
 
 # The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r2`–`r3` · `q3`–`q4` · `i2` medium
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` On the unassisted product invention task, the regulated-AI group produced more original solutions than both the human-only group (d = 0.52) and the general-AI group (d = 0.48), despite not differing from the human-only group on the assisted task (d = 0.18). [→ Wong 2026](#wong-2026)

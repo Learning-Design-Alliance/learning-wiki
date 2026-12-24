@@ -27,7 +27,7 @@ sources:
 # Guide change efforts with systemic understanding, focusing interventions on one framework component at a time as needed
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (21 for, 7 mixed) · 24 studies (7 theoretical, 5 review, 4 qualitative, 3 causal, 3 associational, 2 design), `q1`–`q3` · 1 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (21 for, 7 mixed) · 26 studies (7 theoretical, 5 review, 4 causal, 4 associational, 4 qualitative, 2 design), `q1`–`q3` · 3 of 26 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 

@@ -18,7 +18,7 @@ sources:
 # Combine intentional and incidental vocabulary learning rather than relying on incidental learning alone
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 25 studies (12 causal, 7 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 5 of 25 report an effect size · 34 claims rest on one study
+> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 33 studies (19 causal, 8 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 10 of 33 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
+newest_evidence: 2024
 sources:
   - id: dana-l-kirkwood-watts-2022
     resource: "https://doi.org/10.1128/jmbe.00038-22"
@@ -26,13 +26,22 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: rosa-tavares-rodrigues-2024
+    resource: "https://doi.org/10.17918/00010620"
+    title: "Rosa Tavares Rodrigues, R. (2024). Impact of clicker usage in general chemistry. Doctoral dissertation, Drexel University. [https://doi.org/10.17918/00010620](https://doi.org/10.17918/00010620)"
+    author: Rosa Tavares Rodrigues, R.
+    q: 2
+    i: "?"
+    n: 417 general chemistry students, 44 matched exam questions
+    kind: associational
+    rigour: 2
 ---
 
 # Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3` · n=417 general chemistry students, 44 matched exam questions
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with any clicker vote pattern scored significantly higher on exam questions than absent students, with correct-correct students scoring highest. [→ Dana L. Kirkwood-Watts 2022](#dana-l-kirkwood-watts-2022)

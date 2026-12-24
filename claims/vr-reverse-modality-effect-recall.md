@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2023
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: patrick-albus-2023
     resource: "https://doi.org/10.1007/s11251-022-09611-7"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=104 male vocational students in Switzerland
-> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Participants learning in VR with visual-only text scored significantly higher on recall than those with audio-visual text. [→ Patrick Albus 2023](#patrick-albus-2023)

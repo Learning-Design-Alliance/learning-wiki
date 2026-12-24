@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2024
-source_checked: 2026-12-05
+newest_evidence: 2026
 sources:
   - id: angxuan-chen-2024
     resource: "https://doi.org/10.48550/arxiv.2412.15226"
@@ -19,13 +18,31 @@ sources:
     i: 3
     kind: causal
     rigour: 1
+  - id: xu-et-al-2026
+    resource: "https://doi.org/10.1145/3772318.3790298"
+    title: "Xu, Z., Zhang, J., Tang, A., & Lee, Y.-C. (2026). Who You Explain To Matters: Learning by Explaining to Conversational Agents with Different Pedagogical Roles. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1-24. [https://doi.org/10.1145/3772318.3790298](https://doi.org/10.1145/3772318.3790298)"
+    author: "Xu, Z., Zhang, J., Tang, A., & Lee, Y.-C."
+    q: 2
+    i: 1
+    n: 96 online adults
+    kind: causal
+    rigour: 2
+  - id: jin-et-al-2025
+    resource: "https://doi.org/10.48550/arxiv.2504.00636"
+    title: "Jin, L., Lin, B., Hong, M., Zhang, K., & So, H.-J. (2025). Exploring the Impact of an LLM-Powered Teachable Agent on Learning Gains and Cognitive Load in Music Education. arXiv. [https://doi.org/10.48550/arxiv.2504.00636](https://doi.org/10.48550/arxiv.2504.00636)"
+    author: "Jin, L., Lin, B., Hong, M., Zhang, K., & So, H.-J."
+    q: 2
+    i: 3
+    n: 28 university students
+    kind: causal
+    rigour: 1
 ---
 
 # In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2` · `i1`–`i3`
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` In a controlled experiment on the eight queens puzzle, the experimental group that taught a ChatGPT agent scored significantly higher on the knowledge post-test than the video-only control group (adjusted means 11.86 vs 10.53, η2 = 0.74). [→ Angxuan Chen 2024](#angxuan-chen-2024)

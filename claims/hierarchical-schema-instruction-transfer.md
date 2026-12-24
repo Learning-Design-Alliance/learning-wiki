@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-05
 sources:
   - id: slava-kalyuga-2010
     resource: "https://doi.org/10.1007/s10648-010-9132-9"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 3
+  - id: mestre-et-al-1988
+    resource: "https://eric.ed.gov/?id=ED310931"
+    title: "Mestre, J., Dufresne, R., Gerace, W., & Hardiman, P. T. (1988). Hierarchical problem solving as a means of promoting expertise. University of Massachusetts at Amherst. ERIC ED310931. [https://eric.ed.gov/?id=ED310931](https://eric.ed.gov/?id=ED310931)"
+    author: "Mestre, J., Dufresne, R., Gerace, W., & Hardiman, P. T."
+    q: 2
+    i: "?"
+    n: 42 undergraduates
+    kind: causal
+    rigour: 2
+  - id: frey-reigeluth-1981
+    resource: "https://eric.ed.gov/?id=ED217859"
+    title: "Frey, L., & Reigeluth, C. M. (1981). The use of sequence and synthesis for teaching concepts (IDD&E Working Paper No. 5). Syracuse University, School of Education. ERIC ED217859. [https://eric.ed.gov/?id=ED217859](https://eric.ed.gov/?id=ED217859)"
+    author: "Frey, L., & Reigeluth, C. M."
+    q: 3
+    i: "?"
+    n: 27 college students
+    kind: causal
+    rigour: 1
 ---
 
 # One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 theoretical `r3` · `q2`–`q3`
+> **Currency** · newest study 2010 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a study by Kalyuga and Hanham (in press at the time) that this theoretical article reports, hierarchically organized schema-based instruction proceeding from general to detailed descriptions produced better transfer posttest performance than single-level schema-based and conventional nonschema-based instruction in novices; no statistics are given. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)

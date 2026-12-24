@@ -17,7 +17,7 @@ sources:
 # Time management training can be delivered as structured sessions or daily digital goal-setting and monitoring tools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 causal, 1 associational), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The review describes two intervention formats for improving students' time management: weekly in-person training sessions and web-based tools for daily goal setting and monitoring. In one study, students "received six weekly 50-minute time management training sessions" and improved both time management and self-efficacy. In another, students used "a web-based intervention tool for setting goals for the next day and monitoring their time management daily over 2 weeks," improving time management strategy use. These offer implementable recipes for practitioners targeting study habits.

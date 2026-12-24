@@ -12,7 +12,7 @@ generated:
 # Reciprocal Questioning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 13 studies (6 quant-synthesis, 3 causal, 2 review, 1 associational, 1 qualitative), `q2`–`q4` · 4 of 13 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 16 studies (6 causal, 6 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q4` · 6 of 16 report an effect size
 
 ## Description
 Reciprocal questioning asks learners to formulate questions about material they have just read or studied and to pose those questions to peers, who answer and discuss. The questioner role rotates, so every learner alternates between generating questions and responding to them. It is a core component of [Reciprocal Teaching](../elements/reciprocal-teaching.md) (alongside predicting, clarifying, and summarizing) and can also be run standalone as "question generation" or "reQuest" activities.

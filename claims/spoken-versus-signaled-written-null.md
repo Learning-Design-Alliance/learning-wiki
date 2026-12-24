@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-23
 sources:
   - id: kutbay-2020
     resource: "https://eric.ed.gov/?id=EJ1255527"
@@ -42,8 +41,8 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q2`–`q3` · `i1` small · n=110 university students
-> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` Sp-A versus Sg-A and Sp-C versus Sg-C comparisons were not significant. [→ Kutbay 2020](#kutbay-2020)

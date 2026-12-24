@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 841 claims (592 for, 221 mixed, 28 against) · 557 studies (292 causal, 99 design, 83 review, 38 quant-synthesis, 22 associational, 20 qualitative, 3 theoretical), `q1`–`q4` · 91 of 557 report an effect size · 826 claims rest on one study
+> **Evidence** · 841 claims (592 for, 221 mixed, 28 against) · 569 studies (300 causal, 99 design, 84 review, 41 quant-synthesis, 22 associational, 20 qualitative, 3 theoretical), `q1`–`q4` · 97 of 569 report an effect size · 822 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.

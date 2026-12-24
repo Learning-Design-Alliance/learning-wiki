@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2015
-source_checked: 2026-12-22
+newest_evidence: 2025
 sources:
   - id: dyer-2015
     resource: "https://doi.org/10.1186/s12909-015-0308-3"
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i2` medium · n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Post-test conceptual knowledge showed a significant medium condition effect favoring the model concept map study condition. [→ Dyer 2015](#dyer-2015)

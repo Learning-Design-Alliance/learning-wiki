@@ -18,12 +18,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: lopez-1990
+    resource: "https://eric.ed.gov/?id=ED323939"
+    title: "Lopez, C. L. (1990). Personalizing math word problems. In *Proceedings of Selected Paper Presentations at the Convention of the Association for Educational Communications and Technology*. ERIC ED323939. [https://eric.ed.gov/?id=ED323939](https://eric.ed.gov/?id=ED323939)"
+    author: Lopez, C. L.
+    q: 3
+    i: "?"
+    n: 123 seventh-graders
+    kind: causal
+    rigour: 2
+  - id: bates-wiest-2004
+    resource: "https://doi.org/10.63301/tme.v14i2.1876"
+    title: "Bates, E. T., & Wiest, L. R. (2004). Impact of personalization of mathematical word problems on student performance. *The Mathematics Educator, 14*(2), 17–26. [https://doi.org/10.63301/tme.v14i2.1876](https://doi.org/10.63301/tme.v14i2.1876)"
+    author: "Bates, E. T., & Wiest, L. R."
+    q: 3
+    i: "?"
+    n: 42 fourth-graders
+    kind: causal
+    rigour: 2
 ---
 
 # Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 3 studies · 3 causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

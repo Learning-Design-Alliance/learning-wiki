@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: zhang-shuai-long-2024
     resource: "https://doi.org/10.1186/s12909-024-06291-4"
@@ -19,13 +18,31 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: ma-et-al-2024
+    resource: "https://doi.org/10.2147/jmdh.s440333"
+    title: "Ma, L., Yan, R., Wang, X., Gao, X., Fan, N., Liu, L., & Kang, H. (2024). Enhancing surgical nursing student performance: Comparative study of simulation-based learning and problem-based learning. *Journal of Multidisciplinary Healthcare, 17*, 991–1005. [https://doi.org/10.2147/jmdh.s440333](https://doi.org/10.2147/jmdh.s440333)"
+    author: "Ma, L., Yan, R., Wang, X., Gao, X., Fan, N., Liu, L., & Kang, H."
+    q: 3
+    i: "?"
+    n: 318 nursing students
+    kind: causal
+    rigour: 2
+  - id: couto-et-al-2015
+    resource: "https://doi.org/10.6061/clinics/2015%2806%2902"
+    title: "Couto, T. B., Farhat, S. C. L., Geis, G. L., Olsen, O., & Schvartsman, C. (2015). High-fidelity simulation versus case-based discussion for teaching medical students in Brazil about pediatric emergencies. *Clinics, 70*(6), 393–399. [https://doi.org/10.6061/clinics/2015(06)02](https://doi.org/10.6061/clinics/2015%2806%2902)"
+    author: "Couto, T. B., Farhat, S. C. L., Geis, G. L., Olsen, O., & Schvartsman, C."
+    q: 3
+    i: "?"
+    n: 163 medical students, 124 rated satisfaction
+    kind: causal
+    rigour: 1
 ---
 
 # SBL is the highest-ranked strategy for medical students' satisfaction, significantly exceeding PBL and TBL as well as LBL
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q3` · `i3` large
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In the network meta-analysis of 13 satisfaction studies (849 students), SBL ranked highest (SUCRA 96.2%), significantly outperforming PBL (SMD = 1.62), TBL (2.77), and LBL (2.64). [→ Zhang Shuai-Long 2024](#zhang-shuai-long-2024)

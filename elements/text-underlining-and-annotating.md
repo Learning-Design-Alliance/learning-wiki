@@ -26,7 +26,7 @@ sources:
 # Text underlining and annotating
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (6 for, 8 mixed, 5 against) · 14 studies (8 causal, 2 quant-synthesis, 2 associational, 1 review, 1 design), `q1`–`q4` · 6 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 19 claims (6 for, 8 mixed, 5 against) · 18 studies (11 causal, 3 quant-synthesis, 2 associational, 1 review, 1 design), `q1`–`q4` · 8 of 18 report an effect size · 14 claims rest on one study
 
 ## Description
 A study aid involving marking text to indicate importance. Underlining (or highlighting) designates important information within the text; annotating adds marginal notes or written responses that go beyond selection to interpretation. The two differ in cognitive depth: underlining is a selection activity, while annotating is a generative one.

@@ -64,7 +64,7 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **25 distinct studies** (14 causal, 4 review, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 8 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **29 distinct studies** (18 causal, 4 review, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 9 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,10 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (supports) |
 | [Hacker et al. 2000](https://doi.org/10.1037/0022-0663.92.1.160) | q2 · associational · r? | i? | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (supports) |
 | [Panadero et al. 2017](https://doi.org/10.1016/j.edurev.2017.08.004) | q4 · quant-synthesis · r? | i1 · small effect on Learning SRL, d=0.23; medium/non-significant on the other two SRL measures; large on self-efficacy, d=0.73 | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Ebbes et al. 2026](https://doi.org/10.1007/s11409-026-09485-x) | q3 · causal · r2 | i? | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i? | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
 | [Dai 2026](https://doi.org/10.3389/fpsyg.2026.1829268) | q3 · causal · r2 | i? | [In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activ](apca-improves-self-assessment-accuracy-overconfidence.md) (supports) |
 | [Fernandes 2026](https://doi.org/10.48550/arxiv.2605.25856) | q3 · causal · r2 | i? | [No trace format supported calibrated self-evaluation: perceived-achieved correlations were](no-trace-format-supported-calibrated-self-evaluation.md) (supports) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q3 · review · r1 | i? | [Peer and self-assessment both show significant effects on academic performance with no sig](peer-self-assessment-improve-performance-equally.md) (qualifies) |

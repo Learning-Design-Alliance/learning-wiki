@@ -28,7 +28,7 @@ sources:
 # Reflection
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (9 for, 1 mixed, 1 against) · 18 studies (6 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 5 of 18 report an effect size · 6 claims rest on one study
+> **Evidence** · 11 claims (9 for, 1 mixed, 1 against) · 22 studies (10 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 22 report an effect size · 4 claims rest on one study
 
 ## Description
 Reflection is the deliberate act of analyzing one's own experiences, actions, or decisions after (or during) a learning task in order to extract lessons and adjust future behavior. It converts raw experience into usable knowledge by prompting learners to examine what happened, why it happened, and what they would do differently. Schön (1983) distinguished *reflection-on-action* (after the fact) from *reflection-in-action* (during performance), and both forms are designable instructional elements.

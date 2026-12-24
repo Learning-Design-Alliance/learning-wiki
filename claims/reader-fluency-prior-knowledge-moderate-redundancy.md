@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2012
+newest_evidence: 2022
 sources:
   - id: adesope-2012
     resource: "https://doi.org/10.1037/a0026147"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Moderate and large effect sizes were found for L2 (g = 0.58) and nonfluent L1 (g = 0.82) learners, but only a small effect for fluent L1 learners (g = 0.24). [→ Adesope 2012](#adesope-2012)
@@ -105,11 +105,14 @@ Eleven classes of university second-language learners (214 students) were random
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do instructional supports and programmes help English learners more, less or as much as their fluent peers?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do instructional supports and programmes help English learners more, less or as much as their fluent peers?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **10 distinct studies** (7 causal, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i3 | this claim |
+| [Knoop-van Campen et al. 2018](https://doi.org/10.1002/dys.1585) | q3 · causal · r2 | i? | this claim |
+| [van der Zee et al. 2017](https://doi.org/10.1027/1864-1105/a000208) | q4 · causal · r3 | i? | this claim |
+| [Ramsin 2022](https://doi.org/10.58837/chula.pasaa.63.1.1) | q2 · causal · r2 | i2 · medium effect on gains, eta squared = 0.11 | this claim |
 | Jonathan Nakamoto 2015 | q3 · causal · r2 | i3 | [The A4L impact on grade 4 CCU outcomes differed significantly by ELL status in years 1 and](a4l-ell-subgroup-impact.md) (supports) |
 | [Swain 2025](https://doi.org/10.54300/541.498) | q3 · causal · r2 | i? | [Benefits of CCSPP community schools were largest for Black students, English learners, and](ccspp-largest-benefits-underserved-students.md) (supports) |
 | [Sussman 2022](https://doi.org/10.54300/422.974) | q3 · associational · r3 | i1 | [Multilingual learners gained more in higher-tier programs than non-multilingual learners, ](multilingual-learners-larger-gains-higher-tiers.md) (supports) |

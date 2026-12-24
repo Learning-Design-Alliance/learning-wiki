@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2023
-source_checked: 2026-12-23
+newest_evidence: 2026
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -19,13 +18,22 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: motz-et-al-2026
+    resource: "https://doi.org/10.1037/edu0000978"
+    title: "Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., . . . Fyfe, E. R. (2026). ManyClasses 2: The effects of prequestions on media interactions and learning. *Journal of Educational Psychology, 118*(2), 153–175. [https://doi.org/10.1037/edu0000978](https://doi.org/10.1037/edu0000978)"
+    author: Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., . . . Fyfe, E. R.
+    q: 4
+    i: "?"
+    n: 1,571 students in 30 classes, grade 6 to senior college
+    kind: causal
+    rigour: 3
 ---
 
 # Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 causal `r3`, 1 review `r3` · `q3`–`q4` · n=1,571 students in 30 classes, grade 6 to senior college
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students who took multiple-choice pretests at the start of lectures performed 8–9% better on final exam questions addressing pretested content (as reported by the review). [→ Steven C. Pan 2023](#steven-c-pan-2023)

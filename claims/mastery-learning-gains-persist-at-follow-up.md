@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1990
+newest_evidence: 1996
 sources:
   - id: kulik-et-al-1990
     resource: "https://doi.org/10.3102/00346543060002265"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1996 · not yet checked against its sources · not reviewed by a person
 
 Durability of the achievement effect of mastery learning programs (PSI and LFM), measured on follow-up examinations.
 
@@ -108,11 +108,14 @@ Twenty seventh-grade classes were randomly assigned to a self-instructional geog
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do the gains last after the course ends?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **2 distinct studies** (2 quant-synthesis), `q3`–`q4`, 2 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do the gains last after the course ends?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 2 causal), `q3`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium-to-large effect, mean ES = 0.71 SD at follow-up | this claim |
+| [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Laney et al. 1996](https://doi.org/10.1207/s15566935eed0703_4) | q3 · causal · r2 | i? | this claim |
+| Jones 1974 | q3 · causal · r2 | i? | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Group-based mastery learning improves retention of learned material, with an average effec](mastery-improves-retention.md) (supports) |
 <!-- synthesis:end -->
 

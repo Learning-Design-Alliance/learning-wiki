@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 90 claims (61 for, 29 mixed) · 87 studies (34 causal, 15 review, 14 quant-synthesis, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 23 of 87 report an effect size · 75 claims rest on one study
+> **Evidence** · 90 claims (61 for, 29 mixed) · 98 studies (44 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 27 of 98 report an effect size · 71 claims rest on one study
 
 ## Description
 

@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2003
-source_checked: 2026-12-23
+newest_evidence: 2020
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -19,14 +18,32 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: premo-et-al-2018
+    resource: "https://doi.org/10.1187/cbe.17-08-0176"
+    title: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)"
+    author: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P."
+    q: 3
+    i: "?"
+    n: 483 undergraduates
+    kind: causal
+    rigour: 2
+  - id: radkowitsch-et-al-2020
+    resource: "https://doi.org/10.1007/s11412-020-09316-4"
+    title: "Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for motivation? A meta-analysis on the effects of computer-supported collaboration scripts. *International Journal of Computer-Supported Collaborative Learning, 15*(1), 5–47. [https://doi.org/10.1007/s11412-020-09316-4](https://doi.org/10.1007/s11412-020-09316-4)"
+    author: "Radkowitsch, A., Vogel, F., & Fischer, F."
+    q: 3
+    i: 1
+    n: 5616 learners in 53 studies
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 9 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1` small
+> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 <!-- deprecated title (2026-10-05, overstated its evidence): Structuring positive interdependence (role, reward, or both) does not affect achievement for adult reentry students in asynchronous online small group work -->
 
 ## Subclaims
@@ -69,12 +86,16 @@ This meta-analysis pooled 53 experiments that compared online or computer-suppor
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structuring online group discussion (roles, group rewards, a student-led group task) raise achievement, or only participation and attitudes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **2 distinct studies** (1 causal, 1 design), `q2`–`q3`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structuring online group discussion (roles, group rewards, a student-led group task) raise achievement, or only participation and attitudes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 associational, 1 quant-synthesis, 1 design), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Brewer 2003 | q3 · causal · r2 | i? | this claim; [In one experiment with undergraduate business majors in asynchronous online small groups, ](reward-interdependence-benefit-attitudes.md) (qualifies); [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
-| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) (qualifies); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) (qualifies) |
+| [Premo et al. 2018](https://doi.org/10.1187/cbe.17-08-0176) | q3 · causal · r2 | i? | this claim |
+| [Radkowitsch et al. 2020](https://doi.org/10.1007/s11412-020-09316-4) | q3 · quant-synthesis · r2 | i1 · small effect, Hedges' g = 0.24 | this claim |
+| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [In one online unit, participation in an assessed student-led small-group discussion was ge](student-led-discussion-task-sustains-online-participation.md) (qualifies); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-e](web-conferences-support-online-community.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

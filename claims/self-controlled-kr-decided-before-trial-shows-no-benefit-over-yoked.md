@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2014
-source_checked: 2026-12-04
+newest_evidence: 2025
 sources:
   - id: carter-2014
     resource: "https://doi.org/10.3389/fpsyg.2014.01325"
@@ -27,13 +26,22 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: akizuki-et-al-2025
+    resource: "https://doi.org/10.3389/fpsyg.2025.1638827"
+    title: "Akizuki, K., Takeuchi, K., Yabuki, J., Yamaguchi, K., Yamamoto, R., & Kaneno, T. (2025). Effects of self-control of feedback timing on motor learning. *Frontiers in Psychology, 16*, 1638827. [https://doi.org/10.3389/fpsyg.2025.1638827](https://doi.org/10.3389/fpsyg.2025.1638827)"
+    author: "Akizuki, K., Takeuchi, K., Yabuki, J., Yamaguchi, K., Yamamoto, R., & Kaneno, T."
+    q: 3
+    i: "?"
+    n: 34 participants in Experiment 2
+    kind: causal
+    rigour: 2
 ---
 
 # Having control over the knowledge-of-results decision only before a motor trial (Self-Before) produced no statistically significant retention or transfer benefit over a yoked group receiving the same KR schedule.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3` · n=34 participants in Experiment 2
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On retention AE, the Self-Before and Yoked-Before (M = 27.35) groups did not differ significantly; equivalence was not tested. [→ Carter 2014](#carter-2014)

@@ -13,7 +13,7 @@ generated:
 # Classroom Space and Procedural Design
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (10 for, 7 mixed, 1 against) · 31 studies (9 review, 8 causal, 5 qualitative, 3 quant-synthesis, 3 associational, 3 theoretical), `q1`–`q4` · 4 of 31 report an effect size · 13 claims rest on one study
+> **Evidence** · 18 claims (10 for, 7 mixed, 1 against) · 37 studies (11 causal, 10 review, 5 quant-synthesis, 5 qualitative, 3 associational, 3 theoretical), `q1`–`q4` · 7 of 37 report an effect size · 12 claims rest on one study
 
 ## Conditional relationship
 

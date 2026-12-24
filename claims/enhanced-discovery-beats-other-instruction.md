@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: strong
-newest_evidence: 2011
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: alfieri-2011
     resource: "https://doi.org/10.1037/a0021017"
@@ -52,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Across 360 comparisons, outcomes favored enhanced discovery (generation, elicited explanation, guided discovery) over other instruction, d = 0.30, 95% CI [.23, .36]. [→ Alfieri 2011](#alfieri-2011)
@@ -105,13 +104,19 @@ Children aged 4 and 5 (93 in all) were randomly assigned to discovery learning s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does discovery with guidance (prompts, feedback, worked examples, elicited explanations) produce more learning than unassisted discovery or other instruction?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 quant-synthesis, 1 theoretical, 1 design), `q2`–`q4`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does discovery with guidance (prompts, feedback, worked examples, elicited explanations) produce more learning than unassisted discovery or other instruction?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **12 distinct studies** (6 quant-synthesis, 4 causal, 1 theoretical, 1 design), `q2`–`q4`, 8 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Alfieri 2011](https://doi.org/10.1037/a0021017) | q4 · quant-synthesis · r2 | i1 | this claim |
+| [Schuster et al. 2017](https://doi.org/10.1007/s11165-016-9573-3) | q3 · causal · r2 | i0 · negligible difference in raw gain, d = 0.07 | this claim |
+| [Skene et al. 2022](https://doi.org/10.1111/cdev.13730) | q3 · quant-synthesis · r2 | i0 · guided play versus direct instruction, g = 0.13, not significant | this claim |
+| [Grenell et al. 2024](https://doi.org/10.1080/10409289.2024.2360884) | q3 · causal · r2 | i? | this claim |
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q2 · theoretical · r3 | i? | [Guided discovery outperformed both unguided discovery and direct instruction in classic st](guided-discovery-outperformed-both-extremes.md) (supports) |
 | [Lazonder 2016](https://doi.org/10.3102/0034654315627366) | q2 / q4 · quant-synthesis · r3 | i2; i1; i0 | [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) (supports); [One review reports that more teacher guidance within inquiry is associated with larger adv](teacher-guided-inquiry-larger-effects.md) (supports) |
+| [Belland et al. 2016](https://doi.org/10.3102/0034654316670999) | q4 · quant-synthesis · r2 | i2 · medium effect, g = 0.46 | [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) (supports) |
+| [Halmo et al. 2020](https://doi.org/10.1187/cbe.19-11-0260) | q3 · causal · r2 | i3 · large effect on near transfer, d = 1.08; no difference in basic knowledge | [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) (supports) |
+| [Fukuda et al. 2024](https://doi.org/10.3389/feduc.2024.1446941) | q3 · causal · r2 | i1 · partial eta squared = 0.07 for inquiry prompts; self-explanation guidance not significant | [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) (supports) |
 | [Furtak et al. 2012](https://doi.org/10.3102/0034654312457206) | q4 · quant-synthesis · r? | i2 · the .40 is a difference between study groups: studies with teacher-led activities had mean effect sizes about .40 larger than studies with student-led conditions (abstract); the overall inquiry effect was .50 | [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) (supports) |
 | [Minner et al. 2010](https://doi.org/10.1002/tea.20347) | q3 · quant-synthesis · r? | i? | [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) (supports) |
 | [Suleiman 2026](https://doi.org/10.48550/arxiv.2607.11129) | q2 · design · r3 | i? | [Scaffolding must be balanced: too little led to confusion and overload, while too much red](scaffolding-balance-confusion-versus-critical-thinking.md) (qualifies) |

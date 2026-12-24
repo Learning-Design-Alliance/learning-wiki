@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 94 claims (63 for, 26 mixed, 5 against) · 91 studies (46 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 91 report an effect size · 79 claims rest on one study
+> **Evidence** · 94 claims (63 for, 26 mixed, 5 against) · 93 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 35 of 93 report an effect size · 78 claims rest on one study
 
 ## Description and scope
 

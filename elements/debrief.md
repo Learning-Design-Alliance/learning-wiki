@@ -14,7 +14,7 @@ generated:
 # Debrief
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (20 for, 6 mixed, 1 against) · 31 studies (11 quant-synthesis, 7 causal, 5 review, 4 qualitative, 3 design, 1 associational), `q1`–`q4` · 8 of 31 report an effect size · 21 claims rest on one study
+> **Evidence** · 27 claims (20 for, 6 mixed, 1 against) · 39 studies (13 causal, 13 quant-synthesis, 5 review, 4 qualitative, 3 design, 1 associational), `q1`–`q4` · 11 of 39 report an effect size · 18 claims rest on one study
 
 ## Description
 A debrief is a facilitated reflective conversation conducted after a learning experience — a simulation, role-play, case discussion, experiment, or complex task — in which learners reconstruct what happened, analyze why, and draw out transferable lessons. It converts raw experience into articulated understanding, functioning as the sense-making phase of experiential learning cycles.

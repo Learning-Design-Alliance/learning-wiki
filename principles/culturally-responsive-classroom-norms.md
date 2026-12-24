@@ -19,7 +19,7 @@ sources:
 # Culturally Responsive Classroom Norms
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (16 for, 6 mixed, 1 against) · 29 studies (7 causal, 7 quant-synthesis, 6 review, 5 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 6 of 29 report an effect size · 15 claims rest on one study
+> **Evidence** · 23 claims (16 for, 6 mixed, 1 against) · 31 studies (7 causal, 7 quant-synthesis, 6 review, 5 qualitative, 4 associational, 2 theoretical), `q1`–`q4` · 6 of 31 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 

@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: reflective-practice-evidence-mixed-in-professional-education
 evidence_strength: weak
-newest_evidence: 2022
+newest_evidence: 2025
 sources:
   - id: guo-2022
     resource: "https://doi.org/10.1080/14623943.2021.1995856"
@@ -18,13 +18,40 @@ sources:
     n: 2010 (23 studies, 23 effect sizes)
     kind: quant-synthesis
     rigour: "?"
+  - id: hoang-et-al-2025
+    resource: "https://doi.org/10.1007/s10459-025-10425-8"
+    title: "Hoang, A., Hepburn, S.-J., Morawska, A., & Sanders, M. R. (2025). The effect of self-reflection on the outcomes of online clinical skills training: a comparative study. *Advances in Health Sciences Education, 30*(5), 1621–1639. [https://doi.org/10.1007/s10459-025-10425-8](https://doi.org/10.1007/s10459-025-10425-8)"
+    author: "Hoang, A., Hepburn, S.-J., Morawska, A., & Sanders, M. R."
+    q: 3
+    i: 2
+    n: 88 health and social science students
+    kind: causal
+    rigour: 2
+  - id: van-der-loo-et-al-2019
+    resource: "https://doi.org/10.3389/feduc.2019.00019"
+    title: "van der Loo, J., Krahmer, E., & van Amelsvoort, M. (2019). Reflection in learning to write an academic text. How does reflection affect observational learning and learning-by-doing in a research synthesis task? *Frontiers in Education, 4*, 19. [https://doi.org/10.3389/feduc.2019.00019](https://doi.org/10.3389/feduc.2019.00019)"
+    author: "van der Loo, J., Krahmer, E., & van Amelsvoort, M."
+    q: 2
+    i: "?"
+    n: 111 first-year undergraduates
+    kind: causal
+    rigour: 2
+  - id: höbaus-schmidmaier-2025
+    resource: "https://doi.org/10.1007/s00508-025-02610-x"
+    title: "Höbaus, C., & Schmidmaier, R. (2025). Individual and group reflection in lecture-based large groups lead to comparable learning success. *Wiener klinische Wochenschrift, 138*(5–6), 179–185. [https://doi.org/10.1007/s00508-025-02610-x](https://doi.org/10.1007/s00508-025-02610-x)"
+    author: "Höbaus, C., & Schmidmaier, R."
+    q: 2
+    i: "?"
+    n: 656 medical students enrolled, 115 at follow-up
+    kind: causal
+    rigour: 2
 ---
 
 # Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=2010 (23 studies, 23 effect sizes)
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2` medium
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Reflective practice shows mixed evidence of effectiveness in professional education -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Structured reflection on one's own professional practice is widely embedded in professional education (teaching, nursing, medicine, social work), but the evidence that it improves learning or practice outcomes is mixed rather than consistently positive. [~W] -->
@@ -36,7 +63,7 @@ Structured reflection is widely embedded in professional education (teaching, nu
 `q4 i2` A meta-analysis of 23 controlled studies (n=2,010) finds reflective interventions produce a significant medium-sized average effect on learning outcomes, but the effect size varies substantially by intervention duration, whether peer interaction is included, and the specific reflective activity used — showing that the average effect is positive but varies with how reflection is implemented. [→ Guo 2022](#guo-2022)
 `q3 i2` In one short online training session, adding written reflection prompts gave students a medium-sized advantage on an immediate knowledge quiz over the same training without reflection. [→ Hoang et al. 2025](#hoang-et-al-2025)
 `q2 i?` Reflecting during two writing sessions did not reliably improve the academic writing of first-year students compared with the same sessions without reflection. [→ van der Loo et al. 2019](#van-der-loo-et-al-2019)
-`q2 i?` In large lectures, brief reflection with peers led to multiple-choice scores no different from brief reflection alone, so the peer-interaction moderator did not show up in this setting. [→ Höbaus & Schmidmaier 2025](#höbaus-schmidmaier-2025)
+`q2 i?` In large lectures, brief reflection with peers led to multiple-choice scores no different from brief reflection alone, so the peer-interaction moderator did not show up in this setting. [→ Höbaus & Schmidmaier 2025](#hobaus-schmidmaier-2025)
 
 ## Evidence
 
@@ -81,11 +108,14 @@ Quasi-experimental crossover with a year group of 656 fourth-year medical studen
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does reflecting on a performance improve later learning over no reflection or ordinary instruction?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4`, 4 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does reflecting on a performance improve later learning over no reflection or ordinary instruction?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **20 distinct studies** (13 causal, 4 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4`, 7 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Guo 2022](https://doi.org/10.1080/14623943.2021.1995856) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.56 (SE=0.06) | this claim |
+| [Hoang et al. 2025](https://doi.org/10.1007/s10459-025-10425-8) | q3 · causal · r2 | i2 · medium effect, d = 0.59 | this claim |
+| [van der Loo et al. 2019](https://doi.org/10.3389/feduc.2019.00019) | q2 · causal · r2 | i? | this claim |
+| [Höbaus & Schmidmaier 2025](https://doi.org/10.1007/s00508-025-02610-x) | q2 · causal · r2 | i? | this claim |
 | Star 2015 | q2 · review · r3 | i? | [Teaching reflective questioning or using graphical representations improves procedural and](reflective-questioning-graphical-representations-improve-algebra-outcomes.md) (supports) |
 | Kelly McNeil 2026 | q2 · review · r2 | i? | [The review reports that embedded analytics, timely feedback, and structured reflection str](analytics-feedback-reflection-strengthen-learning-gains.md) (supports) |
 | [Bangert-Drowns Hurley Wilkinson 2004](https://doi.org/10.3102/00346543074001029) | q4 · quant-synthesis · r? | i1 | [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) (supports); [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) (supports) |
@@ -93,8 +123,10 @@ Quasi-experimental crossover with a year group of 656 fourth-year medical studen
 | Ferraro 2000 | q2 · review · r2 | i? | [Reflective practice yields deeper understanding of teachers' own teaching style and greate](reflective-practice-deeper-understanding-effectiveness.md) (supports) |
 | [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q3 · causal · r2 | i? | [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre](journaling-system-improves-srl-all-groups.md) (supports) |
 | [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies); [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (counts against) |
+| [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies) |
+| [Gentner et al. 2024](https://doi.org/10.1007/s11251-024-09671-x) | q3 · causal · r2 | i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group) | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (counts against) |
 | Willower 1992 | q1 · theoretical · r3 | i? | [Reflective methods carry inherent dangers of overanalysis and of becoming ends rather than](reflective-methods-overanalysis-limits.md) (qualifies) |
-| [Mustafa Metin 2022](https://doi.org/10.17509/jsl.v5i1.33190) | q2 · causal · r1 | i? | [In one nonequivalent-groups study of pre-school prospective teachers, the group taught with formative assessment embedded in explicit-reflective instruction scored higher on post-test rating scales of their views of the nature of science and scientific knowledge than the group taught with explicit-reflective instruction alone](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) (qualifies); [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) (qualifies) |
+| [Mustafa Metin 2022](https://doi.org/10.17509/jsl.v5i1.33190) | q2 · causal · r1 | i? | [In one nonequivalent-groups study of pre-school prospective teachers, the group taught wit](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) (qualifies); [In one nonequivalent-groups study, the formative-assessment-embedded group still scored hi](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) (qualifies) |
 | [Menekse et al. 2022](https://doi.org/10.1080/00220973.2020.1786346) | q2 · causal · r? | i? | [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) (supports) |
 | [Nückles 2020](https://doi.org/10.1007/s10648-020-09541-1) | q3 · review · r2 | i2 | [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) (supports) |
 | [Yao X-C and Fan L 2026](https://doi.org/10.3389/fpsyg.2026.1905455) | q2 · causal · r1 | i? | [Diagnostic Review reflection records contained fewer misunderstanding codes and higher ref](reflective-uptake-fewer-misunderstandings.md) (supports) |

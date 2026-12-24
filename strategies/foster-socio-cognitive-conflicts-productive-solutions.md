@@ -17,7 +17,7 @@ sources:
 # Foster and, if necessary, enforce socio-cognitive conflicts that lead to productive solutions as a strategy to optimize learning outcomes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (2 review, 1 qualitative), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 6 studies (2 causal, 2 review, 1 quant-synthesis, 1 qualitative), `q2`–`q4` · 3 of 6 report an effect size · 3 claims rest on one study
 
 ## Description
 Arguing that socio-cognitive conflicts and productive friction are indispensable for learning and knowledge construction, the article recommends that fostering, and if necessary enforcing, such conflicts "that lead to a productive solution can be a fruitful strategy to optimize learning outcomes." It links this to productive failure in mathematics teaching (Kapur 2008), where learners first try out different, often false, solutions collaboratively before the correct solution is discovered. The article notes future research must show whether similar approaches work at large scale.

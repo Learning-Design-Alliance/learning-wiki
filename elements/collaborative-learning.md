@@ -13,7 +13,7 @@ generated:
 # Collaborative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (13 for, 11 mixed) · 29 studies (7 quant-synthesis, 6 causal, 6 review, 4 associational, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 8 of 29 report an effect size · 21 claims rest on one study
+> **Evidence** · 24 claims (13 for, 11 mixed) · 30 studies (8 quant-synthesis, 6 causal, 6 review, 4 associational, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 9 of 30 report an effect size · 20 claims rest on one study
 
 ## Description
 Collaborative learning organizes learners into structured teams that jointly solve problems, complete tasks, and construct shared understanding. The structure matters as much as the grouping: effective designs assign roles, interdependence, and individual accountability rather than simply seating learners together.

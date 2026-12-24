@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2023
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -27,13 +26,31 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: mera-et-al-2025
+    resource: "https://doi.org/10.5334/joc.455"
+    title: "Mera, Y., Dianova, N., & Marin-Garcia, E. (2025). The Pretesting Effect: Exploring the Impact of Feedback and Final Test Timing. *Journal of Cognition, 8*(1), 41. [https://doi.org/10.5334/joc.455](https://doi.org/10.5334/joc.455)"
+    author: "Mera, Y., Dianova, N., & Marin-Garcia, E."
+    q: 3
+    i: 2
+    n: 64 and 25 undergraduates
+    kind: causal
+    rigour: 2
+  - id: zawadzka-et-al-2023
+    resource: "https://doi.org/10.3758/s13421-022-01385-0"
+    title: "Zawadzka, K., Zaborowska, O., Butowska, E., Piątkowski, K., & Hanczakowski, M. (2023). Guessing can benefit memory for related word pairs even when feedback is delayed. *Memory & Cognition, 51*(5), 1235-1248. [https://doi.org/10.3758/s13421-022-01385-0](https://doi.org/10.3758/s13421-022-01385-0)"
+    author: "Zawadzka, K., Zaborowska, O., Butowska, E., Piątkowski, K., & Hanczakowski, M."
+    q: 3
+    i: 1
+    n: 120 students, 60 in each of two experiments
+    kind: causal
+    rigour: 2
 ---
 
 # A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2025 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Immediate correct answer feedback is necessary for pretesting benefits with paired associates, but delayed feedback suffices for more semantically detailed materials -->
 
@@ -88,13 +105,17 @@ Students read weakly related word pairs or guessed the second word first; all pa
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should corrective feedback come immediately after a response, or can it wait?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (6 review, 1 causal, 1 theoretical), `q1`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should corrective feedback come immediately after a response, or can it wait?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (6 review, 5 causal, 1 theoretical), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q2 · review · r3 | i? | this claim |
+| [Mera et al. 2025](https://doi.org/10.5334/joc.455) | q3 · causal · r2 | i2 · with delayed feedback, d = 0.82 at 24 hours and 0.63 at 48 hours | this claim |
+| [Zawadzka et al. 2023](https://doi.org/10.3758/s13421-022-01385-0) | q3 · causal · r2 | i1 · small effects, d = 0.31 and 0.41 with delayed feedback in the same picture context | this claim |
 | [Kenneth R. Koedinger 2007](https://doi.org/10.1007/s10648-007-9049-0) | q1 · review · r? | i? | [Immediate-feedback tutors allow learning from errors but deny learning from their downstre](immediate-feedback-limits-downstream-error-learning.md) (qualifies) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i? | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r? | i? | [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and](incidental-vocabulary-retention-problems.md) (qualifies) |
 | Weiss 1980 | q2 · causal · r? | i? | [Immediate knowledge of results during computerized achievement testing produces essentiall](knowledge-of-results-no-effect-achievement-test-dimensionality.md) (qualifies) |
 | Roschelle 2020 | q2 / q3 · review · r2 | i? | [Timely feedback on homework increases learning, and computer platforms providing immediate](timely-feedback-improves-homework-learning.md) (supports) |

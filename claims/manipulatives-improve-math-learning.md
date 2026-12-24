@@ -8,8 +8,7 @@ generated:
 id: manipulatives-improve-math-learning
 aliases: [hands-on-learning-improves-achievement]
 evidence_strength:
-newest_evidence: 2013
-source_checked: 2026-12-04
+newest_evidence: 2016
 sources:
   - id: carbonneau-et-al-2013
     resource: "https://doi.org/10.1037/a0031084"
@@ -20,13 +19,31 @@ sources:
     n: 7,237 students, k=55 studies
     kind: quant-synthesis
     rigour: 2
+  - id: holmes-2013
+    resource: "https://eric.ed.gov/?id=ED563072"
+    title: "Holmes, A. B. (2013). Effects of manipulative use on PK-12 mathematics achievement: A meta-analysis. Paper presented at the Society for Research on Educational Effectiveness Spring 2013 Conference. ERIC ED563072. [https://eric.ed.gov/?id=ED563072](https://eric.ed.gov/?id=ED563072)"
+    author: Holmes, A. B.
+    q: 3
+    i: 1
+    n: 1126 students in 14 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: kontas-2016
+    resource: "https://doi.org/10.5539/jel.v5n3p10"
+    title: "Kontas, H. (2016). The effect of manipulatives on mathematics achievement and attitudes of secondary school students. *Journal of Education and Learning, 5*(3), 10. [https://doi.org/10.5539/jel.v5n3p10](https://doi.org/10.5539/jel.v5n3p10)"
+    author: Kontas, H.
+    q: 2
+    i: "?"
+    n: 48 seventh-graders
+    kind: causal
+    rigour: 2
 ---
 
 # Manipulatives Improve Math Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · n=7,237 students, k=55 studies
-> **Currency** · newest study 2013 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q2`–`q4` · `i1` small
+> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Physical or visual objects that learners manipulate (counters, base-ten blocks, fraction tiles) can support mathematics learning by making abstract relationships concrete and actionable.
 
@@ -81,11 +98,13 @@ Two seventh-grade classes in Turkey, 48 students in all, studied circles for fou
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (5 causal, 3 review, 1 quant-synthesis, 1 qualitative, 1 design), `q2`–`q4`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **13 distinct studies** (6 causal, 3 review, 2 quant-synthesis, 1 qualitative, 1 design), `q2`–`q4`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carbonneau et al. 2013](https://doi.org/10.1037/a0031084) | q4 · quant-synthesis · r2 | i? | this claim |
+| Holmes 2013 | q3 · quant-synthesis · r2 | i1 · small effect, standardised mean difference 0.22 | this claim |
+| [Kontas 2016](https://doi.org/10.5539/jel.v5n3p10) | q2 · causal · r2 | i? | this claim |
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
 | [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
 | Kutbay 2020 | q2 · causal · r2 | i? | [Abstract and concrete animation representations do not differ significantly in middle scho](abstract-concrete-representation-no-difference.md) (qualifies) |

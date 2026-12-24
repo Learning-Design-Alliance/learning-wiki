@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2009
-source_checked: 2026-12-23
+newest_evidence: 2023
 sources:
   - id: cheng-2009
     resource: "https://doi.org/10.64152/10125/66828"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: hung-hoang-2023
+    resource: "https://doi.org/10.63023/2525-2445/jfs.ulis.5052"
+    title: "Hung, N. T., & Hoang, N. H. (2023). Effects of first language and second language glosses on learners’ reading comprehension and vocabulary retention. *VNU Journal of Foreign Studies, 39*(3), 65–84. [https://doi.org/10.63023/2525-2445/jfs.ulis.5052](https://doi.org/10.63023/2525-2445/jfs.ulis.5052)"
+    author: "Hung, N. T., & Hoang, N. H."
+    q: 3
+    i: 3
+    n: 180 eleventh graders
+    kind: causal
+    rigour: 2
+  - id: zhu-et-al-2023
+    resource: "https://doi.org/10.1007/s10639-023-11969-1"
+    title: "Zhu, T., Zhang, Y., & Irwin, D. (2023). Second and Foreign Language Vocabulary Learning through Digital Reading: A Meta-Analysis. *Education and Information Technologies, 29*(4), 4531–4563. [https://doi.org/10.1007/s10639-023-11969-1](https://doi.org/10.1007/s10639-023-11969-1)"
+    author: "Zhu, T., Zhang, Y., & Irwin, D."
+    q: 3
+    i: "?"
+    n: 21 studies
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i3` large
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Significant differences among gloss conditions on vocabulary recall tests were found only for Level 2 and Level 3 subjects, not for Levels 1 and 4. [→ Cheng 2009](#cheng-2009)

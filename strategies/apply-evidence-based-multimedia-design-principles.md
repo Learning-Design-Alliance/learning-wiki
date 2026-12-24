@@ -17,7 +17,7 @@ sources:
 # Educators should apply evidence-based multimedia design principles, prioritising the largest-effect strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (9 for) · 8 studies (4 quant-synthesis, 2 causal, 2 review), `q2`–`q4` · 4 of 8 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 18 studies (9 causal, 6 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 10 of 18 report an effect size · 3 claims rest on one study
 
 ## Description
 The article closes by highlighting "a range of evidence-based strategies that could be implemented by educators", drawn from the meta-meta-analytic comparison of design principles on a common metric. Educators and instructional designers can implement captioning for second-language video, integrated (contiguous) layouts, signaling, spoken rather than on-screen text when images accompany content, segmenting, personalisation, and removal of seductive details, matching the strategy to the medium's pacing and complexity.

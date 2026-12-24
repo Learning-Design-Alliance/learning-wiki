@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: chen-x-2026
     title: Chen X 2026
@@ -17,13 +16,31 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: li-2026
+    resource: "https://doi.org/10.3390/computers15110827"
+    title: "Li, S. (2026). Scaffold or Crutch? Immediate Benefits and an Unresolved Delayed Cost of LLM-Assisted Practice in Vocational Education. *Computers, 15*(11), 827. [https://doi.org/10.3390/computers15110827](https://doi.org/10.3390/computers15110827)"
+    author: Li, S.
+    q: 2
+    i: 1
+    n: 114 vocational students in the AI practice arm
+    kind: associational
+    rigour: 2
+  - id: fan-chang-2026
+    resource: "https://doi.org/10.3390/bs16091671"
+    title: "Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage, Offloading Tendency, and Error Detection in AI-Assisted Student Writing. *Behavioral Sciences, 16*(9), 1671. [https://doi.org/10.3390/bs16091671](https://doi.org/10.3390/bs16091671)"
+    author: "Fan, M., & Chang, P."
+    q: 3
+    i: "?"
+    n: 158 undergraduates in the arm where AI drafted and students evaluated
+    kind: associational
+    rigour: 2
 ---
 
 # Among AI-exposed students, open collaboration predicted higher aggregate offloading, which was associated with lower Week 8 higher-order thinking (indirect estimate −0.34)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 associational `r2`, 1 causal `r2` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Chen X 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

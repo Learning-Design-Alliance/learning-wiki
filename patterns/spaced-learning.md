@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 102 claims (46 for, 51 mixed, 5 against) · 77 studies (44 causal, 13 review, 7 quant-synthesis, 5 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 18 of 77 report an effect size · 97 claims rest on one study
+> **Evidence** · 101 claims (45 for, 51 mixed, 5 against) · 87 studies (50 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 22 of 87 report an effect size · 89 claims rest on one study
 
 ## Description
 

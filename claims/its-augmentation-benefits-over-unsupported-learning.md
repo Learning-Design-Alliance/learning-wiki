@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: bauer-2025
     resource: "https://doi.org/10.1007/s10648-025-10020-8"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: engebretsen-steif-2015
+    resource: "https://doi.org/10.18260/p.23723"
+    title: "Engebretsen, C., & Steif, P. (2015). Computer Tutor Versus Solving Problems by Hand: A Comparison in Statistics. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.384.1-26.384.10. [https://doi.org/10.18260/p.23723](https://doi.org/10.18260/p.23723)"
+    author: "Engebretsen, C., & Steif, P."
+    q: 2
+    i: "?"
+    n: 229 engineering students (111 with the tutor, 118 by hand)
+    kind: causal
+    rigour: 2
+  - id: iterbeke-et-al-2021
+    resource: "https://doi.org/10.1016/j.chb.2020.106666"
+    title: "Iterbeke, K., De Witte, K., & Schelfhout, W. (2021). The effects of computer-assisted adaptive instruction and elaborated feedback on learning outcomes. A randomized control trial. *Computers in Human Behavior, 120*, 106666. [https://doi.org/10.1016/j.chb.2020.106666](https://doi.org/10.1016/j.chb.2020.106666)"
+    author: "Iterbeke, K., De Witte, K., & Schelfhout, W."
+    q: 3
+    i: 0
+    n: 1,177 students in 32 schools
+    kind: causal
+    rigour: 2
+  - id: debeer-et-al-2021
+    resource: "https://doi.org/10.1111/bjet.13103"
+    title: "Debeer, D., Vanbecelaere, S., Van Den Noortgate, W., Reynvoet, B., & Depaepe, F. (2021). The effect of adaptivity in digital learning technologies. Modelling learning efficiency using data from an educational game. *British Journal of Educational Technology, 52*(5), 1881-1897. [https://doi.org/10.1111/bjet.13103](https://doi.org/10.1111/bjet.13103)"
+    author: "Debeer, D., Vanbecelaere, S., Van Den Noortgate, W., Reynvoet, B., & Depaepe, F."
+    q: 3
+    i: "?"
+    n: 81 first grade children
+    kind: causal
+    rigour: 2
 ---
 
 # ITS augmentation: meta-analyses find medium to large learning benefits of ITS over unsupported learning and small to medium gains over less adaptive computer-assisted learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i0` negligible
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-analyses found medium to large learning benefits for ITS providing feedback and targeted hints compared to self-reliant learning without support, and small to medium gains compared to non-adaptive or less adaptive computer-assisted learning. [→ Bauer 2025](#bauer-2025)

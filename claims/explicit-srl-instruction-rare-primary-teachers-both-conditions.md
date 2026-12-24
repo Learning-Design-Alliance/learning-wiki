@@ -8,9 +8,8 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2024
-source_checked: 2026-12-22
-recheck_by: 2029
+newest_evidence: 2025
+recheck_by: 2030
 sources:
   - id: patrick-sins-2024
     resource: "https://doi.org/10.1007/s11409-023-09368-5"
@@ -20,13 +19,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: dignath-veenman-2021
+    resource: "https://doi.org/10.1007/s10648-020-09534-0"
+    title: "Dignath, C., & Veenman, M. V. J. (2021). The Role of Direct Strategy Instruction and Indirect Activation of Self-Regulated Learning—Evidence from Classroom Observation Studies. *Educational Psychology Review, 33*(2), 489-533. [https://doi.org/10.1007/s10648-020-09534-0](https://doi.org/10.1007/s10648-020-09534-0)"
+    author: "Dignath, C., & Veenman, M. V. J."
+    q: 2
+    i: "?"
+    n: 17 observation studies, 541 teachers
+    kind: review
+    rigour: 2
+  - id: backers-van-keer-2025
+    resource: "https://doi.org/10.3390/bs15121627"
+    title: "Backers, L., & Van Keer, H. (2025). Implementing Self-Regulated Learning in Classrooms: Connecting What Primary School Teachers Think and Do Through Video-Based Observations and Interviews. *Behavioral Sciences, 15*(12), 1627. [https://doi.org/10.3390/bs15121627](https://doi.org/10.3390/bs15121627)"
+    author: "Backers, L., & Van Keer, H."
+    q: 1
+    i: "?"
+    n: 8 primary teachers, 16 lessons
+    kind: associational
+    rigour: 1
+  - id: vosniadou-et-al-2025
+    resource: "https://doi.org/10.3390/bs15111512"
+    title: "Vosniadou, S., Stephenson, H., Lawson, M. J., & Jeffries, D. (2025). A Professional Development Program That Combines Direct with Indirect Promotion of Self-Regulated Learning for Secondary School Teachers. *Behavioral Sciences, 15*(11), 1512. [https://doi.org/10.3390/bs15111512](https://doi.org/10.3390/bs15111512)"
+    author: "Vosniadou, S., Stephenson, H., Lawson, M. J., & Jeffries, D."
+    q: 1
+    i: "?"
+    n: 14 teachers at the start, 9 after the training
+    kind: causal
+    rigour: 1
 ---
 
 # Explicit instruction of SRL strategies is rare among primary teachers in both an iSELF-trained group and an untrained control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Evidence** · 4 studies · 2 causal `r1`, 1 review `r2`, 1 associational `r1` · `q1`–`q3`
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q3 i?` In a quasi-experimental observation study of primary teachers, explicit SRL strategy instruction was rare in both the experimental and the control condition. [→ Patrick Sins 2024](#patrick-sins-2024)

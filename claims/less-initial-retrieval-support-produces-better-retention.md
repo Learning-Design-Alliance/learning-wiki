@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2024
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -42,13 +42,40 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: greving-richter-2018
+    resource: "https://doi.org/10.3389/fpsyg.2018.02412"
+    title: "Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)"
+    author: "Greving, S., & Richter, T."
+    q: 3
+    i: "?"
+    n: 92 undergraduates
+    kind: causal
+    rigour: 2
+  - id: van-wijk-et-al-2024
+    resource: "https://doi.org/10.1186/s12909-024-06538-0"
+    title: "van Wijk, E. V., de Jonge, M., van Blankenstein, F. M., Janse, R. J., & Langers, A. M. J. (2024). The battle of question formats: a comparative study of retrieval practice using very short answer questions and multiple choice questions. *BMC Medical Education, 24*(1), 1547. [https://doi.org/10.1186/s12909-024-06538-0](https://doi.org/10.1186/s12909-024-06538-0)"
+    author: "van Wijk, E. V., de Jonge, M., van Blankenstein, F. M., Janse, R. J., & Langers, A. M. J."
+    q: 3
+    i: 1
+    n: 45 students, mostly in medicine
+    kind: causal
+    rigour: 2
+  - id: fiechter-benjamin-2017
+    resource: "https://doi.org/10.3758/s13423-017-1366-9"
+    title: "Fiechter, J. L., & Benjamin, A. S. (2017). Diminishing-cues retrieval practice: A memory-enhancing technique that works when regular testing doesn’t. *Psychonomic Bulletin & Review, 25*(5), 1868–1876. [https://doi.org/10.3758/s13423-017-1366-9](https://doi.org/10.3758/s13423-017-1366-9)"
+    author: "Fiechter, J. L., & Benjamin, A. S."
+    q: 3
+    i: 2
+    n: 60 to 184 adults in each experiment
+    kind: causal
+    rigour: 2
 ---
 
 # Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (7 entries) · 3 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2024 · 3 of 7 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Carpenter and DeLosh (2006, Experiment 1), that initial free recall enhanced retention more than initial recognition even though subjects recognized 89% and freely recalled 69% of words initially. [→ Karpicke 2017](#karpicke-2017)

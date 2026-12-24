@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: murray-2017
     resource: "https://www.acf.hhs.gov/opre/resource/self-regulation-and-toxic-stress-implications-for-programs-and-practice"
@@ -19,14 +18,32 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: pandey-et-al-2018
+    resource: "https://doi.org/10.1001/jamapediatrics.2018.0232"
+    title: "Pandey, A., Hale, D., Das, S., Goddings, A.-L., Blakemore, S.-J., & Viner, R. M. (2018). Effectiveness of Universal Self-regulation–Based Interventions in Children and Adolescents: A Systematic Review and Meta-analysis. *JAMA Pediatrics, 172*(6), 566. [https://doi.org/10.1001/jamapediatrics.2018.0232](https://doi.org/10.1001/jamapediatrics.2018.0232)"
+    author: "Pandey, A., Hale, D., Das, S., Goddings, A.-L., Blakemore, S.-J., & Viner, R. M."
+    q: 3
+    i: 2
+    n: 49 randomised trials, 23 098 participants
+    kind: quant-synthesis
+    rigour: 3
+  - id: galla-et-al-2024
+    resource: "https://doi.org/10.3389/fpsyg.2024.1384531"
+    title: "Galla, B., Karanam, A., Pelakh, A., & Goldberg, S. B. (2024). Adolescents do not benefit from universal school-based mindfulness interventions: a reanalysis of Dunning et al. (2022). *Frontiers in Psychology, 15*, 1384531. [https://doi.org/10.3389/fpsyg.2024.1384531](https://doi.org/10.3389/fpsyg.2024.1384531)"
+    author: "Galla, B., Karanam, A., Pelakh, A., & Goldberg, S. B."
+    q: 3
+    i: 1
+    n: 22 randomised trials, 16,558 adolescents
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 review `r2` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` Results from 60 studies of intervention with high schoolers and young adults show strong and consistent improvement in cognitive regulation, and small but significant improvements in health, mental health, and delinquency. [→ Murray 2017](#murray-2017)

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: grace-liu-2026
     resource: "https://doi.org/10.48550/arxiv.2604.04721"
@@ -27,13 +26,31 @@ sources:
     i: 1
     kind: causal
     rigour: 2
+  - id: maier-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2609.20143"
+    title: "Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S. (2026). Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants. arXiv. [https://doi.org/10.48550/arxiv.2609.20143](https://doi.org/10.48550/arxiv.2609.20143)"
+    author: "Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S."
+    q: 3
+    i: "?"
+    n: 283 adults in the two groups compared (704 in five groups)
+    kind: causal
+    rigour: 3
+  - id: kumar-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2604.02677"
+    title: "Kumar, H., Mu, J., Vincentius, J., & Anderson, A. (2026). Human Thinking under Plural LLM Assistance: Mathematical Problem Solving and Open-Ended Writing. arXiv. [https://doi.org/10.48550/arxiv.2604.02677](https://doi.org/10.48550/arxiv.2604.02677)"
+    author: "Kumar, H., Mu, J., Vincentius, J., & Anderson, A."
+    q: 3
+    i: "?"
+    n: 315 adults in four groups
+    kind: causal
+    rigour: 2
 ---
 
 # In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2`–`r3` · `q3` · `i1`–`i2`
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Grace Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims

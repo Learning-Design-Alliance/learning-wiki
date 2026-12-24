@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 71 claims (41 for, 28 mixed, 2 against) · 57 studies (31 causal, 16 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q2`–`q4` · 20 of 57 report an effect size · 63 claims rest on one study
+> **Evidence** · 71 claims (41 for, 28 mixed, 2 against) · 66 studies (36 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q2`–`q4` · 26 of 66 report an effect size · 57 claims rest on one study
 
 ## Conditional relationship
 

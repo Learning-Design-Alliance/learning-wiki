@@ -17,7 +17,7 @@ sources:
 # Three-dimensional computer-mediated participatory simulation for information problem-solving instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 5 studies (5 causal), `q2`–`q3` · 2 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 A 3D computer-generated participatory simulation built on sociocultural learning principles, in which students act as information literacy apprentices within a computer-generated community of information professionals called Cybrarians. The environment contains a middle school library, high school library, informal and electronic information contexts, and interactive virtual objects; students navigate with avatars, communicate by chat and gestures, and learn through scaffolds, a community of practice, and a cognitive process framework. Tasks were developed by the researcher and reviewed and augmented by the site's SLMS and technology teacher.

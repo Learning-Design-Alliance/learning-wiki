@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: small-group-learning-improves-stem-achievement
 evidence_strength: pending
-newest_evidence: 1999
+newest_evidence: 2025
 sources:
   - id: springer-et-al-1999
     resource: "https://doi.org/10.3102/00346543069001021"
@@ -18,13 +18,31 @@ sources:
     n: 39 studies (49 independent samples)
     kind: quant-synthesis
     rigour: 2
+  - id: kalaian-et-al-2018
+    resource: "https://doi.org/10.21061/jte.v29i2.a.2"
+    title: "Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. *Journal of Technology Education, 29*(2), 20–35. [https://doi.org/10.21061/jte.v29i2.a.2](https://doi.org/10.21061/jte.v29i2.a.2)"
+    author: "Kalaian, S. A., Kasim, R. M., & Nims, J. K."
+    q: 3
+    i: 2
+    n: 18 studies (26 independent samples)
+    kind: quant-synthesis
+    rigour: 2
+  - id: xu-et-al-2025
+    resource: "https://doi.org/10.1101/2025.06.01.657285"
+    title: "Xu, S., Velasco, V., Hill, M. J., Tran, E., Agrawal, S., Arroyo, E. N., … Theobald, E. J. (2025). Active learning’s impact on student course performance in STEM varies by type and intensity. *bioRxiv*. [https://doi.org/10.1101/2025.06.01.657285](https://doi.org/10.1101/2025.06.01.657285)"
+    author: Xu, S., Velasco, V., Hill, M. J., Tran, E., Agrawal, S., Arroyo, E. N., … Theobald, E. J.
+    q: 4
+    i: 2
+    n: 67 case studies of collaborative groups
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # Small-group learning improves undergraduate STEM achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i2` medium · n=39 studies (49 independent samples)
-> **Currency** · newest study 1999 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 3 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2` medium
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Small Group Learning Improves STEM Achievement -->
 
 Undergraduates working in small groups in science, mathematics, engineering and technology courses show higher achievement than those taught without cooperative or collaborative grouping. The one recorded meta-analysis covers North American postsecondary studies only, and compares small-group instruction with non-group instruction without separating structured from unstructured groups; that structure (positive interdependence, individual accountability, explicit roles) is what matters is argued in the Discussion, not shown by that entry.

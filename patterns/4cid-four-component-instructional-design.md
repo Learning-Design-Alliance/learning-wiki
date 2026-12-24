@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 31 studies (13 causal, 5 review, 5 theoretical, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 31 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 4 of 36 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 

@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2014
+newest_evidence: 2026
 sources:
   - id: carter-2014
     resource: "https://doi.org/10.3389/fpsyg.2014.01325"
@@ -34,13 +34,40 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: von-lindern-fairbrother-2022
+    resource: "https://doi.org/10.3389/fspor.2022.816571"
+    title: "von Lindern, A. D., & Fairbrother, J. T. (2022). Reduction of feedback availability limits self-control effects. *Frontiers in Sports and Active Living, 4*, 816571. [https://doi.org/10.3389/fspor.2022.816571](https://doi.org/10.3389/fspor.2022.816571)"
+    author: "von Lindern, A. D., & Fairbrother, J. T."
+    q: 3
+    i: "?"
+    n: 48 participants, 46 analysed
+    kind: causal
+    rigour: 2
+  - id: woodard-fairbrother-2020
+    resource: "https://doi.org/10.3389/fpsyg.2020.01046"
+    title: "Woodard, K. F., & Fairbrother, J. T. (2020). Cognitive loading during and after continuous task execution alters the effects of self-controlled knowledge of results. *Frontiers in Psychology, 11*, 1046. [https://doi.org/10.3389/fpsyg.2020.01046](https://doi.org/10.3389/fpsyg.2020.01046)"
+    author: "Woodard, K. F., & Fairbrother, J. T."
+    q: 3
+    i: "?"
+    n: 72 participants, 12 a group
+    kind: causal
+    rigour: 2
+  - id: yamaguchi-et-al-2026
+    resource: "https://doi.org/10.3390/bs16040517"
+    title: "Yamaguchi, K., Yamamoto, R., Yabuki, J., Nakano, W., & Akizuki, K. (2026). Effect of self-controlled feedback on motor learning and its association with metacognitive ability. *Behavioral Sciences, 16*(4), 517. [https://doi.org/10.3390/bs16040517](https://doi.org/10.3390/bs16040517)"
+    author: "Yamaguchi, K., Yamamoto, R., Yabuki, J., Nakano, W., & Akizuki, K."
+    q: 3
+    i: 2
+    n: 28 healthy adults
+    kind: causal
+    rigour: 1
 ---
 
 # Learners who could decide after a trial whether to receive knowledge of results (Self-After, Self-Both) were more accurate on a 24-h motor retention test than learners who decided before the trial (Self-Before) and than their yoked counterparts.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2014 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (6 entries) · 4 causal `r1`–`r2` · `q3` · `i2` medium
+> **Currency** · newest study 2026 · 1 of 6 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A significant Choice × Decision interaction (F(2,42) = 7.13, p = 0.002, ηp2 = 0.25) was found on retention absolute error. [→ Carter 2014](#carter-2014)
@@ -115,11 +142,14 @@ Twenty-eight adults practised golf putting without seeing where the ball stopped
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Who should decide when feedback arrives, and does the setting (in front of peers, mid-performance) matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 causal, 1 design), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Who should decide when feedback arrives, and does the setting (in front of peers, mid-performance) matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 qualitative, 1 design), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carter 2014](https://doi.org/10.3389/fpsyg.2014.01325) | q3 · causal · r1 | i? | this claim |
+| [von Lindern & Fairbrother 2022](https://doi.org/10.3389/fspor.2022.816571) | q3 · causal · r2 | i? | this claim |
+| [Woodard & Fairbrother 2020](https://doi.org/10.3389/fpsyg.2020.01046) | q3 · causal · r2 | i? | this claim |
+| [Yamaguchi et al. 2026](https://doi.org/10.3390/bs16040517) | q3 · causal · r1 | i2 · medium effect on the retention test, r = 0.44 | this claim |
 | [Gómez Argüelles 2019](https://doi.org/10.15446/profile.v21n1.69508) | q2 · qualitative · r3 | i? | [Instructors favored delayed over immediate oral corrective feedback, believing immediate c](teachers-favor-delayed-ocf-over-immediate.md) (qualifies) |
 | [Zhiqi Gao 2026](https://doi.org/10.48550/arxiv.2606.17512) | q2 · qualitative · r3 | i? | [Several medical students preferred a debrief after an AI patient consultation over in-sess](feedback-timing-post-session-debrief-preference.md) (qualifies) |
 | [Rienties 2026](https://doi.org/10.1016/j.caeai.2026.100607) | q2 · design · r3 | i? | [Distance students prefer an institution-embedded assistant offering 24/7 immediate, contex](aida-preferred-24-7-context-specific-feedback.md) (qualifies) |

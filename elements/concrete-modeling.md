@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 31 claims (20 for, 8 mixed, 3 against) · 22 studies (12 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 5 of 22 report an effect size · 31 claims rest on one study
+> **Evidence** · 31 claims (20 for, 8 mixed, 3 against) · 27 studies (16 causal, 4 review, 3 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 9 of 27 report an effect size · 29 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.

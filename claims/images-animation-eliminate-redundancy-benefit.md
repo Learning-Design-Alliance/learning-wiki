@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2026
 sources:
   - id: adesope-2012
     resource: "https://doi.org/10.1037/a0026147"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Spoken–written presentations without images showed a statistically detectable advantage over spoken-only (g = 0.45), but with images or animation included the advantage was not statistically detectable (g = 0.06 in both cases). [→ Adesope 2012](#adesope-2012)

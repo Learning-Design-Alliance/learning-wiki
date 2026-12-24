@@ -22,7 +22,7 @@ sources:
 # Mnemonic Device
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (15 for, 7 mixed, 3 against) · 29 studies (11 causal, 9 quant-synthesis, 9 review), `q2`–`q4` · 13 of 29 report an effect size · 20 claims rest on one study
+> **Evidence** · 25 claims (15 for, 7 mixed, 3 against) · 32 studies (13 causal, 10 quant-synthesis, 9 review), `q2`–`q4` · 15 of 32 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 

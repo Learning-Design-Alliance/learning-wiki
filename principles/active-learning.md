@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 121 claims (75 for, 42 mixed, 4 against) · 94 studies (52 causal, 11 quant-synthesis, 10 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 94 report an effect size · 113 claims rest on one study
+> **Evidence** · 121 claims (75 for, 42 mixed, 4 against) · 99 studies (54 causal, 13 quant-synthesis, 10 review, 9 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 20 of 99 report an effect size · 110 claims rest on one study
 
 ## Conditional relationship
 

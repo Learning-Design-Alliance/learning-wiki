@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1990
+newest_evidence: 2018
 sources:
   - id: kulik-et-al-1990
     resource: "https://doi.org/10.3102/00346543060002265"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 Who gains most from mastery learning programs: effects by prior aptitude, and on the spread of final examination scores.
 
@@ -108,12 +108,17 @@ Undergraduates in introductory psychology were randomly assigned to online cours
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (5 causal, 3 quant-synthesis), `q2`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim |
+| Fuchs et al. 1985 | q3 · causal · r2 | i? | this claim |
+| Jones 1974 | q3 · causal · r2 | i? | this claim |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies); [In one synthesis, mastery learning effects were smaller in science than in mathematics, so](mastery-science-smaller-effects.md) (qualifies) |
+| [Jerrim & Vignoles 2016](https://doi.org/10.1016/j.econedurev.2015.11.003) | q3 · causal · r2 | i0 · negligible effects, 0.099 SD in primary and 0.055 SD in secondary schools | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies) |
+| [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies) |
 | Guskey 1982 | q2 · causal · r1 | i? | [Female students show stronger academic self-confidence, more positive attitudes, higher ac](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
 <!-- synthesis:end -->
 

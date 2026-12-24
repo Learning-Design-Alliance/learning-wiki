@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-04
 sources:
   - id: lindquist-2024
     resource: "https://doi.org/10.1007/s11251-024-09680-w"
@@ -19,13 +18,22 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: bailey-et-al-2021
+    resource: "https://doi.org/10.1371/journal.pone.0250143"
+    title: "Bailey, E. G., Greenall, R. F., Tullis, M. M., & Williams, K. R. (2021). The retention benefits of cumulative versus non-cumulative midterms in introductory biology may depend on students’ reasoning skills. *PLOS ONE, 16*(4), e0250143. [https://doi.org/10.1371/journal.pone.0250143](https://doi.org/10.1371/journal.pone.0250143)"
+    author: "Bailey, E. G., Greenall, R. F., Tullis, M. M., & Williams, K. R."
+    q: 3
+    i: "?"
+    n: 62 undergraduates on the five-month retention exam
+    kind: causal
+    rigour: 2
 ---
 
 # Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=62 undergraduates on the five-month retention exam
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Lindquist 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

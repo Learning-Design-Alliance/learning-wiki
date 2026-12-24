@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (42 for, 6 mixed) · 40 studies (20 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 40 report an effect size · 47 claims rest on one study
+> **Evidence** · 48 claims (42 for, 6 mixed) · 41 studies (20 causal, 12 design, 3 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q4` · 5 of 41 report an effect size · 46 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.

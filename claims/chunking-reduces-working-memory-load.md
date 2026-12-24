@@ -90,7 +90,7 @@ Four experiments on how chunks help working memory. Chunking improved recall not
 | [Cowan 2001](https://doi.org/10.1017/s0140525x01003922) | q2 · review · r? | i? | this claim |
 | [Thalmann et al. 2019](https://doi.org/10.1037/xlm0000578) | q3 · causal · r? | i? | this claim |
 | Furukawa 1978 | q2 · causal · r1 | i1; i? | [Short chunking study outlines produce higher test performance than long chunking study out](short-cso-improves-test-performance.md) (supports); [High CPC students outperform low CPC students only on the delayed posttest under the chunk](cpc-difference-delayed-posttest-only.md) (qualifies) |
-| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) (qualifies) |
+| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice le](deliberate-practice-expands-memory-capacity.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

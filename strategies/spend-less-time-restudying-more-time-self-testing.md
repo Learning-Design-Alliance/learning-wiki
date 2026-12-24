@@ -17,7 +17,7 @@ sources:
 # Shift study time from input (restudying) to output (self-testing and generation)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 4 studies (2 review, 1 causal, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 6 studies (3 causal, 2 review, 1 theoretical), `q2`–`q3` · 1 of 6 report an effect size · 1 claim rests on one study
 
 ## Description
 The chapter closes with a concrete study recipe for learners: "try to spend less time on the input side and more time on the output side, such as summarizing what you have read from memory or getting together with friends and asking each other questions." Any activity requiring retrieval or generation—rather than re-presenting material—makes learning more durable and flexible. The authors also urge teachers and parents to consider how to introduce desirable difficulties into instruction, and students to abandon the tape-recorder model of memory.

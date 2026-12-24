@@ -8,8 +8,7 @@ generated:
 id: manipulatives-require-connection-to-concept
 aliases: [hands-on-without-conceptual-integration-insufficient, fading-advantages-beyond-sum]
 evidence_strength:
-newest_evidence: 2014
-source_checked: 2026-10-14
+newest_evidence: 2024
 sources:
   - id: fyfe-et-al-2014
     resource: "https://doi.org/10.1007/s10648-014-9249-3"
@@ -20,13 +19,40 @@ sources:
     n: N/A (review)
     kind: review
     rigour: "?"
+  - id: osana-et-al-2017
+    resource: "https://doi.org/10.3390/educsci7020052"
+    title: "Osana, H., Adrien, E., & Duponsel, N. (2017). Effects of instructional guidance and sequencing of manipulatives and written symbols on second graders’ numeration knowledge. *Education Sciences, 7*(2), 52. [https://doi.org/10.3390/educsci7020052](https://doi.org/10.3390/educsci7020052)"
+    author: "Osana, H., Adrien, E., & Duponsel, N."
+    q: 3
+    i: 1
+    n: 87 second-graders
+    kind: causal
+    rigour: 2
+  - id: kokkonen-et-al-2022
+    resource: "https://doi.org/10.1016/j.learninstruc.2021.101524"
+    title: "Kokkonen, T., Lichtenberger, A., & Schalk, L. (2022). Concreteness fading in learning secondary school physics concepts. *Learning and Instruction, 77*, 101524. [https://doi.org/10.1016/j.learninstruc.2021.101524](https://doi.org/10.1016/j.learninstruc.2021.101524)"
+    author: "Kokkonen, T., Lichtenberger, A., & Schalk, L."
+    q: 3
+    i: 0
+    n: 70 upper secondary students
+    kind: causal
+    rigour: 2
+  - id: lichtenberger-et-al-2024
+    resource: "https://doi.org/10.1002/tea.21947"
+    title: "Lichtenberger, A., Kokkonen, T., & Schalk, L. (2024). Learning with multiple external representations in physics: Concreteness fading versus simultaneous presentation. *Journal of Research in Science Teaching, 61*(9), 2258–2290. [https://doi.org/10.1002/tea.21947](https://doi.org/10.1002/tea.21947)"
+    author: "Lichtenberger, A., Kokkonen, T., & Schalk, L."
+    q: 3
+    i: 0
+    n: 187 students
+    kind: causal
+    rigour: 2
 ---
 
 # A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q3` · n=N/A (review)
-> **Currency** · newest study 2014 · checked against its sources 2026-10-14 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q3` · `i0`–`i1`
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Manipulatives Require Connection To Concept -->
 
@@ -96,11 +122,14 @@ Lichtenberger, A., Kokkonen, T., & Schalk, L. (2024). Learning with multiple ext
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (1 review, 1 theoretical, 1 qualitative), `q1`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 review, 1 theoretical, 1 qualitative), `q1`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Fyfe et al. 2014](https://doi.org/10.1007/s10648-014-9249-3) | q3 · review · r? | i? | this claim |
+| [Osana et al. 2017](https://doi.org/10.3390/educsci7020052) | q3 · causal · r2 | i1 · small effect, partial η2 = 0.05 for guidance on one regrouping task | this claim |
+| [Kokkonen et al. 2022](https://doi.org/10.1016/j.learninstruc.2021.101524) | q3 · causal · r2 | i0 · negligible effect, partial η2 = 0.001 | this claim |
+| [Lichtenberger et al. 2024](https://doi.org/10.1002/tea.21947) | q3 · causal · r2 | i0 · negligible effect, partial η2 = 0.004 | this claim |
 | Joseph Antonides 2022 | q2 · theoretical · r2 | i? | [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with con](fading-condition-outperformed-generic-and-concrete.md) (supports); [A cube-tower instructional sequence instantiated concreteness fading in an elaborated form](cube-tower-sequence-elaborated-cf-instantiation.md) (supports); [Students transferred cube-based permutation reasoning to permutation tasks not involving c](cube-reasoning-transfers-to-non-cube-permutation-tasks.md) (supports) |
 | Lili Zhou 2023 | q1 · qualitative · r2 | i? | [When a real-life quilt problem was turned into a contextualized mathematics task, its cont](contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) (qualifies) |
 <!-- synthesis:end -->

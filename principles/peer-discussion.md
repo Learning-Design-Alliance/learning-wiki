@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (14 for, 16 mixed, 1 against) · 38 studies (16 causal, 9 review, 8 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 11 of 38 report an effect size · 22 claims rest on one study
+> **Evidence** · 31 claims (14 for, 16 mixed, 1 against) · 44 studies (21 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 12 of 44 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

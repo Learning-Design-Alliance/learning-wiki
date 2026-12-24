@@ -26,12 +26,21 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: eckhardt-et-al-2012
+    resource: "https://doi.org/10.1007/s11251-012-9220-y"
+    title: "Eckhardt, M., Urhahne, D., Conrad, O., & Harms, U. (2012). How effective is instructional support for learning with computer simulations? *Instructional Science, 41*(1), 105–124. [https://doi.org/10.1007/s11251-012-9220-y](https://doi.org/10.1007/s11251-012-9220-y)"
+    author: "Eckhardt, M., Urhahne, D., Conrad, O., & Harms, U."
+    q: 2
+    i: 0
+    n: 124 eighth graders
+    kind: causal
+    rigour: 1
 ---
 
 # In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i3` large
+> **Evidence** · 2 studies (3 entries) · 1 causal `r1`, 1 quant-synthesis `r2` · `q2`–`q3` · `i0`–`i3` · n=124 eighth graders
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

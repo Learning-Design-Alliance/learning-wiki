@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2008
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: newell-2008
     resource: "https://www.ala.org/aasl/slmr"
@@ -19,14 +18,41 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: ma-et-al-2024
+    resource: "https://doi.org/10.2147/jmdh.s440333"
+    title: "Ma, L., Yan, R., Wang, X., Gao, X., Fan, N., Liu, L., & Kang, H. (2024). Enhancing surgical nursing student performance: Comparative study of simulation-based learning and problem-based learning. *Journal of Multidisciplinary Healthcare, 17*, 991–1005. [https://doi.org/10.2147/jmdh.s440333](https://doi.org/10.2147/jmdh.s440333)"
+    author: "Ma, L., Yan, R., Wang, X., Gao, X., Fan, N., Liu, L., & Kang, H."
+    q: 3
+    i: 3
+    n: 318 nursing students
+    kind: causal
+    rigour: 2
+  - id: moliterno-et-al-2024
+    resource: "https://doi.org/10.1016/j.jped.2024.03.007"
+    title: "Moliterno, N. V., Paravidino, V. B., Robaina, J. R., Lima-Setta, F., da Cunha, A. J. L. A., Prata-Barbosa, A., & de Magalhães-Barbosa, M. C. (2024). High-fidelity simulation versus case-based discussion for training undergraduate medical students in pediatric emergencies: a quasi-experimental study. *Jornal de Pediatria, 100*(4), 422–429. [https://doi.org/10.1016/j.jped.2024.03.007](https://doi.org/10.1016/j.jped.2024.03.007)"
+    author: "Moliterno, N. V., Paravidino, V. B., Robaina, J. R., Lima-Setta, F., da Cunha, A. J. L. A., Prata-Barbosa, A., & de Magalhães-Barbosa, M. C."
+    q: 2
+    i: 3
+    n: 33 medical students
+    kind: causal
+    rigour: 1
+  - id: larsen-et-al-2020
+    resource: "https://doi.org/10.15694/mep.2020.000172.1"
+    title: "Larsen, T., Jackson, N. J., & Napolitano, J. (2020). A comparison of simulation-based education and problem-based learning in pre-clinical medical undergraduates. *MedEdPublish, 9*, 172. [https://doi.org/10.15694/mep.2020.000172.1](https://doi.org/10.15694/mep.2020.000172.1)"
+    author: "Larsen, T., Jackson, N. J., & Napolitano, J."
+    q: 3
+    i: "?"
+    n: 162 medical students
+    kind: causal
+    rigour: 2
 ---
 
 # The participatory simulation group achieved significantly larger application gains than the problem-based group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2008 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` PS learners' application-section gains significantly exceeded PB learners' (T = 3.873, p = .00) after the four-week period. [→ Newell 2008](#newell-2008)

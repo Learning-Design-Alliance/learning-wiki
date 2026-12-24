@@ -13,7 +13,7 @@ generated:
 # Application
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (9 for, 1 mixed, 1 against) · 19 studies (7 causal, 4 theoretical, 3 quant-synthesis, 3 review, 1 associational, 1 qualitative), `q2`–`q4` · 2 of 19 report an effect size · 6 claims rest on one study
+> **Evidence** · 11 claims (9 for, 1 mixed, 1 against) · 23 studies (10 causal, 4 quant-synthesis, 4 theoretical, 3 review, 1 associational, 1 qualitative), `q2`–`q4` · 3 of 23 report an effect size · 3 claims rest on one study
 
 ## Description
 Application asks learners to use newly acquired knowledge and skills to perform meaningful tasks — solving problems, producing artifacts, or working through realistic scenarios — rather than merely recalling or recognizing content. It converts declarative knowledge into procedural competence by requiring learners to act on what they know under conditions that approximate real use.

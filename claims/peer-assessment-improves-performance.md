@@ -8,8 +8,7 @@ generated:
 id: peer-assessment-improves-performance
 aliases: [peer-assessment-improves-academic-performance, peer-assessment-improves-achievement, peer-feedback-improves-work-quality]
 evidence_strength: unverified
-newest_evidence: 2020
-source_checked: 2026-12-04
+newest_evidence: 2025
 sources:
   - id: double-et-al-2020
     resource: "https://doi.org/10.1007/s10648-019-09510-3"
@@ -53,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q2`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Peer Assessment Improves Performance -->
 
 When learners evaluate one another's work, their subsequent academic performance improves by a small average amount (g = 0.31 against no assessment in one meta-analysis of 54 control-group studies). The claim covers both directions of the exchange — assessing peers and being assessed by peers — and the recorded evidence does not separate them. <!-- deprecated (2026-10-05, stale and overstated: an entry had been added, and it does not test the mechanism): When learners evaluate one another's work against explicit criteria, the act of judging quality deepens their own understanding and can improve subsequent performance. The claim covers both directions of the exchange — gains from assessing peers and gains from being assessed by peers — and is currently unverified pending Evidence entries. -->
@@ -108,11 +107,15 @@ A preregistered field experiment randomly assigned 90 bachelor's students to rec
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can peers give the feedback, and how does peer feedback compare with none and with a teacher's?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **16 distinct studies** (5 quant-synthesis, 5 causal, 4 associational, 2 review), `q2`–`q4`, 6 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners assess each other's work, and does it need a rubric or script?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **22 distinct studies** (10 causal, 6 quant-synthesis, 4 associational, 2 review), `q2`–`q4`, 7 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Double et al. 2020](https://doi.org/10.1007/s10648-019-09510-3) | q4 · quant-synthesis · r? | i1 · small-to-medium effect, g=0.31; i0 · moderator effect below d=0.2, non-significant | this claim; [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Yan et al. 2022](https://doi.org/10.1016/j.edurev.2022.100484) | q4 · quant-synthesis · r2 | i2 · medium pooled effect, g = 0.613; small in group-comparison studies, g = 0.290; i? | this claim; [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | this claim; [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Weidlich et al. 2025](https://doi.org/10.1016/j.caeo.2025.100300) | q4 · causal · r2 | i? | this claim |
+| [Gielen & De Wever 2015](https://doi.org/10.1016/j.compedu.2015.07.012) | q3 · causal · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q3 · review · r1 | i? | [Peer and self-assessment both show significant effects on academic performance with no sig](peer-self-assessment-improve-performance-equally.md) (supports) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
@@ -120,7 +123,9 @@ A preregistered field experiment randomly assigned 90 bachelor's students to rec
 | [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | [Li et al. 2020](https://doi.org/10.1080/02602938.2019.1620679) | q4 · quant-synthesis · r? | i1 · small effect, d=0.291 | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (supports) |
 | [Li et al. 2010](https://doi.org/10.1111/j.1467-8535.2009.00968.x) | q2 · associational · r2 | i? | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (supports) |
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
 | [Peters 2018](https://doi.org/10.1007/s10212-017-0344-y) | q2 · causal · r2 | i? | [A formative assessment script increases the quantity and quality of peer feedback vocation](fas-improves-peer-feedback-generation.md) (supports) |
 | [Wisniewski B 2020](https://doi.org/10.3389/fpsyg.2019.03087) | q3 · quant-synthesis · r2 | i? | [Feedback direction moderates effects: student-to-student feedback is most effective (d = 0](feedback-direction-moderator-student-student-highest.md) (supports) |
 | [Sun DL 2015](https://doi.org/10.1371/journal.pone.0143177) | q3 · causal · r2 | i0; i? | [Participating in peer assessment produced a statistically significant but small improvemen](peer-assessment-improves-unit-quiz-achievement.md) (supports); [A significant but negligible benefit of peer assessment (d = .122) persisted to the final ](peer-assessment-gains-persist-to-final-exam.md) (supports); [Students' self-reported perception of peer assessment's benefit is virtually uncorrelated ](perception-of-peer-assessment-benefit-uncorrelated-with-actual-benefit.md) (qualifies); [The peer assessment effect size is comparable in magnitude to a substantial fraction of me](peer-assessment-effect-size-versus-achievement-gaps.md) (supports) |

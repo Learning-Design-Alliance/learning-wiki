@@ -8,7 +8,7 @@ generated:
 id: teacher-expectation-effects-on-achievement
 aliases: [teacher-expectancy-effects-influence-student-achievement]
 evidence_strength:
-newest_evidence: 2010
+newest_evidence: 2020
 sources:
   - id: de-boer-et-al-2010
     resource: "https://doi.org/10.1037/a0017289"
@@ -19,13 +19,31 @@ sources:
     n: large (about 11,000 students, followed for 5 years)
     kind: associational
     rigour: 2
+  - id: hinnant-et-al-2009
+    resource: "https://doi.org/10.1037/a0014306"
+    title: "Hinnant, J. B., O'Brien, M., & Ghazarian, S. R. (2009). The longitudinal relations of teacher expectations to achievement in the early school years. *Journal of Educational Psychology, 101*(3), 662-670. [https://doi.org/10.1037/a0014306](https://doi.org/10.1037/a0014306)"
+    author: "Hinnant, J. B., O'Brien, M., & Ghazarian, S. R."
+    q: 2
+    i: "?"
+    n: nearly 1,000 children
+    kind: associational
+    rigour: 2
+  - id: gentrup-et-al-2020
+    resource: "https://doi.org/10.1016/j.learninstruc.2019.101296"
+    title: "Gentrup, S., Lorenz, G., Kristen, C., & Kogan, I. (2020). Self-fulfilling prophecies in the classroom: Teacher expectations, teacher feedback and student achievement. *Learning and Instruction, 66*, 101296. [https://doi.org/10.1016/j.learninstruc.2019.101296](https://doi.org/10.1016/j.learninstruc.2019.101296)"
+    author: "Gentrup, S., Lorenz, G., Kristen, C., & Kogan, I."
+    q: 2
+    i: "?"
+    n: 1,026 first-grade students in 64 classrooms
+    kind: associational
+    rigour: 3
 ---
 
 # Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2` · n=large (about 11,000 students, followed for 5 years)
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 3 associational `r2`–`r3` · `q2`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Teacher expectation effects on achievement -->
 
 The proposition behind this page is that teacher expectations about individual students' ability can influence those students' subsequent achievement, in part through differences in instructional treatment and interaction quality (the self-fulfilling-prophecy pathway: expectation → differential treatment → achievement change), not the accuracy of teacher judgments per se. The one study recorded here is associational: it shows that the part of teachers' expectations not explained by measured student characteristics predicts later performance, but it did not manipulate expectations, so it cannot show that they cause the difference.
@@ -71,11 +89,13 @@ This German study followed 1,026 first-grade students in 64 classrooms over one 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (2 associational, 1 qualitative, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (4 associational, 1 qualitative, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [de Boer et al. 2010](https://doi.org/10.1037/a0017289) | q2 · associational · r2 | i? | this claim |
+| [Hinnant et al. 2009](https://doi.org/10.1037/a0014306) | q2 · associational · r2 | i? | this claim |
+| [Gentrup et al. 2020](https://doi.org/10.1016/j.learninstruc.2019.101296) | q2 · associational · r3 | i? | this claim |
 | Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | [Teachers who took part in funds of knowledge household research are reported to have come ](funds-of-knowledge-research-raises-teacher-expectations.md) (supports) |
 | Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about EL](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
 | Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (supports) |
@@ -91,7 +111,7 @@ This German study followed 1,026 first-grade students in 64 classrooms over one 
 
 **Constraints on interpretation.** Because expectations are largely correlated with prior achievement, isolating causal effects requires field experiments in which expectations are manipulated independently of actual student performance; most classroom evidence cannot do this, so correlational estimates conflate expectation effects with accurate prediction. Interventions that raise teacher expectations without changing day-to-day instructional behavior have shown little or no achievement impact — belief change is necessary but not sufficient. There is also a risk of overcorrection: uniformly high expressed expectations that ignore current skill levels can produce frustration and disengagement, particularly when task difficulty is not managed through [cognitive load reduction](../principles/cognitive-load-management.md) or [adaptive difficulty](../elements/adaptive-difficulty.md).
 
-**Open questions.** Most evidence comes from classroom-correlational designs and a small number of field experiments; the durability of expectation effects beyond one school year, and whether expectation-focused teacher interventions (e.g., brief messaging about malleable ability) produce lasting achievement gains, remain contested. The one study recorded above is a large Dutch longitudinal study in which teacher expectation bias predicted performance five years later after controls, but it is correlational and reports no standardized effect size.
+**Open questions.** Most evidence comes from classroom-correlational designs and a small number of field experiments; the durability of expectation effects beyond one school year, and whether expectation-focused teacher interventions (e.g., brief messaging about malleable ability) produce lasting achievement gains, remain contested. The first study recorded above is a large Dutch longitudinal study in which teacher expectation bias predicted performance five years later after controls, but it is correlational and reports no standardized effect size.
 
 *Merged from “Teacher Expectancy Effects Influence Student Achievement” (teacher-expectancy-effects-influence-student-achievement):* The expectancy effect operates as a self-fulfilling prophecy: when teachers believe a student is capable, they may unconsciously provide more wait time, more challenging material, richer feedback, and warmer interaction, and students respond in kind. Classic and subsequent reviews suggest the average classroom-level effect is small [~W], but effects can be consequential for individual students, particularly when expectations are systematically patterned by demographic group rather than by individual performance [-M].
 

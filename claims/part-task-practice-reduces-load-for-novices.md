@@ -35,14 +35,14 @@ sources:
     rigour: 2
 id: part-task-practice-reduces-load-for-novices
 evidence_strength: moderate
-newest_evidence: 2002
+newest_evidence: 2018
 ---
 
 # Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3`
-> **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 For learners with very low prior knowledge, the complexity of a whole task can exceed working memory capacity, making isolated practice of critical sub-skills beneficial before integration.
 

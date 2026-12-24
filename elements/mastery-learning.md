@@ -13,7 +13,7 @@ generated:
 # Mastery Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 6 studies (2 causal, 2 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 3 of 6 report an effect size · 2 claims rest on one study
 
 ## Description
 Mastery learning is the element in which progression depends on demonstrated understanding rather than time alone.

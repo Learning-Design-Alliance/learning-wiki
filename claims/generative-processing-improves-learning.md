@@ -8,7 +8,7 @@ generated:
 id: generative-processing-improves-learning
 aliases: [generative-learning-improves-retention, generative-learning-improves-comprehension, self-explanation-prompts-meta-analysis-g-055, elaborative-encoding-improves-retention]
 evidence_strength:
-newest_evidence: 2018
+newest_evidence: 2025
 sources:
   - id: bisra-et-al-2018
     resource: "https://doi.org/10.1007/s10648-018-9434-x"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Generative processing improves learning -->
 
 Generative processing means learners actively construct connections between new material and their prior knowledge, by summarizing, self-explaining, mapping or generating answers. The one entry recorded, a meta-analysis of 64 reports (Bisra et al. 2018), tests self-explanation prompts only, and finds a moderate average benefit (g = 0.55) over conditions without them; whether summarizing, mapping or generating answers do the same is not shown here. <!-- deprecated (2026-10-05, overstated its evidence): Learners who actively construct connections between new material and their prior knowledge — by summarizing, self-explaining, mapping, or generating answers — learn more than learners who passively receive the same material. --> The claim concerns the *act of generation itself*; comparisons must control for study time, since generative activities typically take longer than passive study.
@@ -133,13 +133,16 @@ In a Dutch critical-thinking course, 79 first-year students were taught to avoid
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **15 distinct studies** (5 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 5 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (8 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 7 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Bisra et al. 2018](https://doi.org/10.1007/s10648-018-9434-x) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.55 | this claim |
+| [Fuchs et al. 2016](https://doi.org/10.1037/edu0000073) | q3 · causal · r2 | i2 · medium effect on fraction comparison accuracy against word-problem practice, ES = 0.43 | this claim |
+| [Beege & Ploetzner 2025](https://doi.org/10.1007/s11251-024-09693-5) | q3 · causal · r2 | i? | this claim |
+| [van Peppen et al. 2018](https://doi.org/10.3389/feduc.2018.00100) | q3 · causal · r2 | i1 · small and not significant for learning gains, partial eta squared 0.020 | this claim |
 | [Xiong 2014](https://doi.org/10.5539/jel.v3n4p1) | q2 · causal · r2 | i? | [In one introductory accounting experiment, self-generated elaboration scored above instruc](self-generated-elaboration-improves-procedural-knowledge-accounting.md) (supports); [In one accounting classroom experiment, self-generated elaboration scored marginally above](self-generated-elaboration-improves-intellectual-skills.md) (supports); [Cognitive elaboration strategy significantly affects overall posttest performance, with se](elaboration-strategy-affects-posttest-performance.md) (supports); [Elaboration strategy does not significantly affect students' attitudes toward the learning](elaboration-strategy-no-attitude-effect.md) (qualifies); [GPA, pretest score, and self-generated elaboration jointly predict intellectual skills but](gpa-pretest-elaboration-interaction-intellectual-skills.md) (qualifies) |
-| Gagne 1981 | q2 · causal · r? | i2; i? | [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](elaborative-processing-enhances-retrieval.md) (supports); [Training seventh graders to elaborate produced better long-term recall than questions stim](trained-elaboration-beats-question-stimulated-elaboration.md) (supports) |
+| Gagne 1981 | q2 · causal · r? | i3; i? | [With original learning equated, students better recalled passages that drew on more prior ](elaborative-processing-enhances-retrieval.md) (supports); [Training seventh graders to elaborate produced better long-term recall than questions stim](trained-elaboration-beats-question-stimulated-elaboration.md) (supports) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Whether prompting students to construct explanations during retrieval adds benefit beyond ](adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) (qualifies) |
 | [Zhang et al. 2021](https://doi.org/10.1109/eitt53287.2021.00025) | q3 · quant-synthesis · r? | i1 · small effect vs. not drawing, g=0.362 | [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over oth](drawing-improves-learning.md) (supports) |
 | [Dunlosky et al. 2013](https://doi.org/10.1177/1529100612453266) | q3 · review · r? | i? | [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) (supports) |

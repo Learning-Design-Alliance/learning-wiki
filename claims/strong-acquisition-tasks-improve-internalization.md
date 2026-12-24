@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1979
+newest_evidence: 2025
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -18,14 +18,32 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: amante-et-al-2025
+    resource: "https://doi.org/10.1007/s11251-025-09764-1"
+    title: "Amante, C., Lucero, M., & Montanero, M. (2025). Learning with concept maps: the effect of activity structure and the type of task. *Instructional Science, 54*(1), 12. [https://doi.org/10.1007/s11251-025-09764-1](https://doi.org/10.1007/s11251-025-09764-1)"
+    author: "Amante, C., Lucero, M., & Montanero, M."
+    q: 3
+    i: 3
+    n: 226 undergraduates
+    kind: causal
+    rigour: 2
+  - id: soleimani-nabizadeh-2012
+    resource: "https://doi.org/10.5539/elt.v5n9p78"
+    title: "Soleimani, H., & Nabizadeh, F. (2012). The effect of learner constructed, fill in the map concept map technique, and summarizing strategy on Iranian pre-university students' reading comprehension. *English Language Teaching, 5*(9). [https://doi.org/10.5539/elt.v5n9p78](https://doi.org/10.5539/elt.v5n9p78)"
+    author: "Soleimani, H., & Nabizadeh, F."
+    q: 2
+    i: "?"
+    n: 90 girls in pre-university classes
+    kind: causal
+    rigour: 1
 ---
 
 # After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1979 · not yet checked against its sources · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` All subjects answered questions and marked items on an organizational chart while reading; those whose final tasks were more chart marking and arranging items into a chart (strong treatment) significantly outperformed those who instead wrote a structured summary (weak treatment). [→ Eylon 1979](#eylon-1979)

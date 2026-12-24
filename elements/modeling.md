@@ -13,7 +13,7 @@ generated:
 # Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 21 studies (12 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q3` · 6 of 21 report an effect size · 21 claims rest on one study
+> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 22 studies (13 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q3` · 6 of 22 report an effect size · 20 claims rest on one study
 
 ## Description
 Modeling is the instructional element in which an instructor, expert, or advanced peer demonstrates expert thinking and behavior — making both the actions and the reasoning behind them visible. It functions as the observational entry point to skill acquisition: learners study a competent performance, including its decision points and self-monitoring, before producing their own attempts.

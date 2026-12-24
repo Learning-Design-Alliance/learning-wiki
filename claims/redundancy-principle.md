@@ -8,8 +8,7 @@ generated:
 id: redundancy-principle
 aliases: [redundancy-harms-learning, redundancy-hurts-multimedia-learning, redundancy-principle-hurts-learning, redundancy-principle-on-screen-text-hurts-learning, redundant-on-screen-text-hurts-learning, redundancy-effect-impairs-learning]
 evidence_strength: moderate
-newest_evidence: 2023
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: trypke-et-al-2023
     resource: "https://doi.org/10.3389/fpsyg.2023.1148035"
@@ -53,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Adding on-screen text that duplicates narration to a narrated animation or diagram, or adding redundant text to an already comprehensible graphic, is thought to overload working memory and has typically lowered learning outcomes relative to narration-plus-graphics alone. Without a visualization, written text added to narration is the opposite case: the review below reports positive effects there.
 
@@ -119,15 +118,23 @@ Eleven classes of university second-language learners (214 students) were random
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 review, 2 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **13 distinct studies** (10 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Trypke et al. 2023](https://doi.org/10.3389/fpsyg.2023.1148035) | q3 · review · r? | i? | this claim |
-| [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer](redundancy-principle-mayer-2008.md) (supports) |
+| [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i? | this claim; [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Candido et al. 2026](https://doi.org/10.1002/jcal.70185) | q3 · causal · r2 | i? | this claim; [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Ramsin 2022](https://doi.org/10.58837/chula.pasaa.63.1.1) | q2 · causal · r2 | i2 · medium effect on gains, eta squared = 0.11 | this claim; [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports) |
+| [Kutbay & Akpınar 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i? | [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i? | [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
-| Kutbay 2020 | q2 · causal · r2 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
-| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Knoop‐van Campen et al. 2018](https://doi.org/10.1002/dys.1585) | q3 · causal · r2 | i1 · small and not reliable, partial eta squared = .026 for retention | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
+| [Gambari et al. 2014](https://doi.org/10.46504/09201407ga) | q2 · causal · r1 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
+| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Rop et al. 2018](https://doi.org/10.1002/acp.3445) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Micallef et al. 2012](https://doi.org/10.1109/tvcg.2012.199) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Ottley et al. 2016](https://doi.org/10.1109/tvcg.2015.2467758) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

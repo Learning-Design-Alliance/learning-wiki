@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (25 for, 22 mixed, 3 against) · 42 studies (13 causal, 7 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 42 report an effect size · 45 claims rest on one study
+> **Evidence** · 50 claims (25 for, 22 mixed, 3 against) · 53 studies (23 causal, 8 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 10 of 53 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 

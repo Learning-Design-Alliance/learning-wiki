@@ -90,7 +90,7 @@ A review of research on the cognitive and social processes of writing, conceptio
 | [Cohen & Riel 1989](https://doi.org/10.3102/00028312026002143) | q3 · causal · r2 | i? | this claim |
 | Block & Strachan 2019 | q3 · causal · r? | i? | this claim |
 | [Magnifico 2010](https://doi.org/10.1080/00461520.2010.493470) | q2 · review · r? | i? | this claim |
-| showcase | q1 · design · r2 | i? | [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) (supports) |
+| showcase | q1 · design · r2 | i? | [In one capstone, the authors report that public ePortfolio showcases gave students an auth](public-capstone-epportfolio-showcase-audience-effect.md) (supports) |
 | Yu-Ling You; Shih-Guey Joe 2001 | q2 · qualitative · r2 | i? | [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether t](skilled-writers-audience-awareness.md) (supports) |
 | de Beaugrande 1977 | q1 · theoretical · r3 | i? | [The prior knowledge of the intended audience determines a text's information density, rate](audience-prior-knowledge-determines-information-density.md) (qualifies) |
 | [Jiaojiao Zhao 2026](https://doi.org/10.48550/arxiv.2606.09041) | q1 · qualitative · r1 | i? | [Presenting prototypes to community partners created a sense of accountability among studen](community-presentation-created-accountability-pressure.md) (supports) |

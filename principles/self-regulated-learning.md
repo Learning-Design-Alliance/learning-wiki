@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 215 claims (100 for, 104 mixed, 11 against) · 153 studies (66 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 43 of 153 report an effect size · 202 claims rest on one study
+> **Evidence** · 215 claims (100 for, 104 mixed, 11 against) · 170 studies (80 causal, 28 review, 24 associational, 19 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 50 of 170 report an effect size · 193 claims rest on one study
 
 ## Conditional relationship
 

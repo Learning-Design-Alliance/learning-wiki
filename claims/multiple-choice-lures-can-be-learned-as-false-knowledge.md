@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2025
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -26,13 +26,40 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: fazio-et-al-2010
+    resource: "https://doi.org/10.3758/mc.38.4.407"
+    title: "Fazio, L. K., Agarwal, P. K., Marsh, E. J., & Roediger, H. L. (2010). Memorial consequences of multiple-choice testing on immediate and delayed tests. *Memory & Cognition, 38*(4), 407-418. [https://doi.org/10.3758/mc.38.4.407](https://doi.org/10.3758/mc.38.4.407)"
+    author: "Fazio, L. K., Agarwal, P. K., Marsh, E. J., & Roediger, H. L."
+    q: 3
+    i: 3
+    n: 72 undergraduates
+    kind: causal
+    rigour: 2
+  - id: marsh-et-al-2012
+    resource: "https://doi.org/10.1080/09658211.2012.708757"
+    title: "Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged children. *Memory, 20*(8), 899-906. [https://doi.org/10.1080/09658211.2012.708757](https://doi.org/10.1080/09658211.2012.708757)"
+    author: "Marsh, E. J., Fazio, L. K., & Goswick, A. E."
+    q: 3
+    i: 3
+    n: 14 second graders in the no-feedback group (36 in all)
+    kind: causal
+    rigour: 2
+  - id: james-storm-2025
+    resource: "https://doi.org/10.3390/bs15081060"
+    title: "James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)"
+    author: "James, K. K., & Storm, B. C."
+    q: 3
+    i: 2
+    n: 128 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Roediger and Marsh (2005), that on a later cued recall test students tended to produce incorrect responses they had selected on the initial multiple-choice test. [→ Karpicke 2017](#karpicke-2017)
@@ -96,11 +123,14 @@ In Experiment 1, undergraduates read two passages and took a true/false test, wi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **2 distinct studies** (1 review, 1 causal), `q2`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 4 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Fazio et al. 2010](https://doi.org/10.3758/mc.38.4.407) | q3 · causal · r2 | i3 · large effect on the immediate test, partial eta squared = .25 for number of answer choices | this claim |
+| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, d = 1.59 without feedback; i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i2 · medium effect, d = 0.75 against untested items; i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Andrew C. Butler and Henry L. Roediger III 2008](https://doi.org/10.3758/mc.36.3.604) | q3 · causal · r2 | i3; i?; i2 | [Taking a multiple-choice test produces a testing effect on later cued recall, but testing ](mc-testing-effect-and-net-harm-boundary.md) (supports); [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall ](feedback-reduces-lure-intrusions.md) (qualifies) |
 <!-- synthesis:end -->
 

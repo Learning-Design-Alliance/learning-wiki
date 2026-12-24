@@ -47,12 +47,14 @@ Attribution within a review: the paper describes itself as a systematic literatu
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners in personalized learning settings achieve more than peers taught the same content uniformly?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 1 causal, 1 quant-synthesis), `q2`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners in personalized learning settings achieve more than peers taught the same content uniformly?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 review, 2 causal, 1 associational, 1 quant-synthesis), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Meriem Zerkouk 2025](https://doi.org/10.48550/arxiv.2507.18882) | q2 · review · r2 | i? | this claim |
-| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 | [Ikram M 2026](https://doi.org/10.3389/feduc.2026.1782626) | q2 · review · r2 | i? | [Reviewed studies indicate AI-enabled personalization benefits both academic performance an](ai-personalization-benefits-performance-motivation.md) (supports) |
 | [Wenting Ma 2014](https://doi.org/10.1037/a0037123) | q4 · quant-synthesis · r3 | i2; i? | [ITS significantly outperform large-group human instruction, individual computer-based inst](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) (qualifies) |
 <!-- synthesis:end -->

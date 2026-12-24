@@ -44,12 +44,14 @@ Meta-analytic moderator analysis of control-condition strategy across classroom 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Is time spent elaborating on material better spent than the same time retrieving it?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **2 distinct studies** (1 quant-synthesis, 1 review), `q2`–`q4`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Is time spent elaborating on material better spent than the same time retrieving it?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 quant-synthesis, 1 review), `q2`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | this claim |
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
+| [Mayrhofer et al. 2023](https://doi.org/10.3389/fpsyg.2023.1258359) | q3 · causal · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
+| [Jaeger et al. 2024](https://doi.org/10.3758/s13421-024-01671-z) | q3 · causal · r2 | i3 · large effect in favour of imagery, d = 0.89 on associative memory in Experiment 1 | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

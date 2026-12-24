@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2014
-source_checked: 2026-12-22
+newest_evidence: 2025
 sources:
   - id: sturgill-2014
     resource: "https://doi.org/10.20343/teachlearninqu.2.1.81"
@@ -19,18 +18,54 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: yıldız-tokel-2022
+    resource: "https://doi.org/10.24106/kefdergi.894866"
+    title: "Yıldız, İ., & Tokel, S. T. (2022). Effects of question prompts in web-based video analysis system on pre-service teachers’ reflective thinking. *Kastamonu Eğitim Dergisi, 30*(3), 645–656. [https://doi.org/10.24106/kefdergi.894866](https://doi.org/10.24106/kefdergi.894866)"
+    author: "Yıldız, İ., & Tokel, S. T."
+    q: 3
+    i: 3
+    n: 55 pre-service teachers, 48 analysed
+    kind: causal
+    rigour: 2
+  - id: vogelsang-et-al-2025
+    resource: "https://doi.org/10.3390/educsci15070820"
+    title: "Vogelsang, C., Scholl, D., Meier, J., & Küth, S. (2025). Thoughts are free—Differences between unstructured and structured reflections of teachers with different levels of expertise. *Education Sciences, 15*(7), 820. [https://doi.org/10.3390/educsci15070820](https://doi.org/10.3390/educsci15070820)"
+    author: "Vogelsang, C., Scholl, D., Meier, J., & Küth, S."
+    q: 2
+    i: "?"
+    n: 22 student teachers and teachers
+    kind: causal
+    rigour: 1
+  - id: matheson-et-al-2018
+    resource: "https://doi.org/10.1119/perc.2017.pr.061"
+    title: "Matheson, A., Wood, L. A. H., Hane, E., & Franklin, S. V. (2018). Guided and unguided student reflections. *2017 Physics Education Research Conference Proceedings*, 264–267. [https://doi.org/10.1119/perc.2017.pr.061](https://doi.org/10.1119/perc.2017.pr.061)"
+    author: "Matheson, A., Wood, L. A. H., Hane, E., & Franklin, S. V."
+    q: 2
+    i: "?"
+    n: 40 journals, 20 per year
+    kind: associational
+    rigour: 1
+  - id: petko-et-al-2014
+    resource: "https://eric.ed.gov/?id=EJ1131003"
+    title: "Petko, D., Egger, N., & Graber, M. (2014). Supporting learning with weblogs in science education: A comparison of blogging and hand-written reflective writing with and without prompts. *Themes in Science & Technology Education, 7*(1), 3–17. [https://eric.ed.gov/?id=EJ1131003](https://eric.ed.gov/?id=EJ1131003)"
+    author: "Petko, D., Egger, N., & Graber, M."
+    q: 2
+    i: "?"
+    n: 104 secondary students
+    kind: causal
+    rigour: 2
 ---
 
 # In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 associational `r1` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Sturgill 2014: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 `q2 i?` In four sections of one graduate course, compared without experimental control, guided reflection contained more analytic and integrative paragraphs than free reflection; more than half of free reflections were descriptive only. The authors say the effects of the individual reflection characteristics cannot be separated and the results may not generalise. [→ Sturgill 2014](#sturgill-2014)
-`q3 i3` Pre-service teachers who practised reviewing lessons with specific questions later wrote reflections at a higher level than those who practised with general headings. [→ Yıldız & Tokel 2022](#yıldız-tokel-2022)
+`q3 i3` Pre-service teachers who practised reviewing lessons with specific questions later wrote reflections at a higher level than those who practised with general headings. [→ Yıldız & Tokel 2022](#yldz-tokel-2022)
 `q2 i?` Teachers and student teachers reached a higher level of spoken reflection with guiding questions than when reflecting freely, though the guided task always came second. [→ Vogelsang et al. 2025](#vogelsang-et-al-2025)
 `q2 i?` Journals written after seeing guiding questions were shorter and less narrative than unguided journals from the year before, with more evaluation but fewer statements giving reasons. [→ Matheson et al. 2018](#matheson-et-al-2018)
 `q2 i?` Secondary students given guiding questions wrote learning journals with more elaboration and self-monitoring than students given only a general instruction, and gained slightly more knowledge. [→ Petko et al. 2014](#petko-et-al-2014)

@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 81 claims (47 for, 30 mixed, 4 against) · 70 studies (40 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 70 report an effect size · 75 claims rest on one study
+> **Evidence** · 81 claims (47 for, 30 mixed, 4 against) · 74 studies (44 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 17 of 74 report an effect size · 73 claims rest on one study
 
 ## Conditional relationship
 

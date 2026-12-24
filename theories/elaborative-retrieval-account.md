@@ -18,7 +18,7 @@ sources:
 # Elaborative Retrieval Account
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (4 for, 4 mixed, 3 against) · 7 studies (2 quant-synthesis, 2 review, 1 causal, 1 theoretical), `q2`–`q4` · 2 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (4 for, 4 mixed, 3 against) · 15 studies (9 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q2`–`q4` · 7 of 15 report an effect size · 8 claims rest on one study
 
 ## Description
 Proposed by Carpenter (2009), this account holds that "semantic elaboration occurs during the process of retrieval and enhances subsequent recall". When given a cue, learners generate several semantically related items that are incorporated with the target into an elaborated, more recallable trace. The chapter credits it with a plausible mechanism and testable predictions.

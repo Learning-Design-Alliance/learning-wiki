@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: noetel-2022
     resource: "https://doi.org/10.3102/00346543211052329"
@@ -19,18 +18,36 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: reynolds-et-al-2022
+    resource: "https://doi.org/10.3390/systems10050133"
+    title: "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N. (2022). Vocabulary Acquisition through Viewing Captioned and Subtitled Video: A Scoping Review and Meta-Analysis. *Systems, 10*(5), 133. [https://doi.org/10.3390/systems10050133](https://doi.org/10.3390/systems10050133)"
+    author: "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N."
+    q: 3
+    i: 3
+    n: 20 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: pujadas-muñoz-2024
+    resource: "https://doi.org/10.14746/ssllt.38036"
+    title: "Pujadas, G., & Muñoz, C. (2024). When to switch captions off? Exploring the effects of L2 proficiency and vocabulary knowledge on comprehension of captioned and uncaptioned TV. *Studies in Second Language Learning and Teaching, 14*(3), 545–570. [https://doi.org/10.14746/ssllt.38036](https://doi.org/10.14746/ssllt.38036)"
+    author: "Pujadas, G., & Muñoz, C."
+    q: 2
+    i: "?"
+    n: 250 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Captioning videos improved second-language comprehension (g = 0.99) and vocabulary acquisition (g = 0.87). [→ Noetel 2022](#noetel-2022)
 `q3 i3` Across 20 controlled studies, on-screen text on second-language video had a large average effect on immediate receptive vocabulary tests. [→ Reynolds et al. 2022](#reynolds-et-al-2022)
-`q2 i?` Captions helped university learners of English understand a television series, by less as proficiency rose and with no reliable benefit at C2 level. [→ Pujadas & Muñoz 2024](#pujadas-muñoz-2024)
+`q2 i?` Captions helped university learners of English understand a television series, by less as proficiency rose and with no reliable benefit at C2 level. [→ Pujadas & Muñoz 2024](#pujadas-munoz-2024)
 
 ## Evidence
 

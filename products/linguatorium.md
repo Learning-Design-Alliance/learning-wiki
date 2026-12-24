@@ -19,7 +19,7 @@ sources:
 # Linguatorium
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Linguatorium is a web-based computer-assisted language-learning system that automatically generates and schedules vocabulary-learning activities under instructor curriculum control.

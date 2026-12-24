@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2023
 sources:
   - id: schwartz-2011
     resource: "https://doi.org/10.1037/a0025140"
@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 2 causal `r2`–`r3` · `q3` · `i1` small · n=199 seventh graders
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In Experiment 1, ICC students used ratio to describe surface pressure more often than T&P students on the immediate transfer task (d = .27). [→ Schwartz 2011](#schwartz-2011)

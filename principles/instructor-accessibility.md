@@ -26,7 +26,7 @@ sources:
 # Instructor Accessibility
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (9 for, 16 mixed) · 29 studies (6 causal, 5 review, 5 qualitative, 4 quant-synthesis, 4 associational, 4 design, 1 theoretical), `q1`–`q4` · 4 of 29 report an effect size · 20 claims rest on one study
+> **Evidence** · 25 claims (9 for, 16 mixed) · 36 studies (11 causal, 6 associational, 5 review, 5 qualitative, 4 quant-synthesis, 4 design, 1 theoretical), `q1`–`q4` · 10 of 36 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 

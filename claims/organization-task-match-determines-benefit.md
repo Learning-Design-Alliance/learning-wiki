@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1979
-source_checked: 2026-12-23
+newest_evidence: 1982
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -27,13 +26,31 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: mayer-1978
+    resource: "https://eric.ed.gov/?id=ED154376"
+    title: "Mayer, R. E. (1978). Can advance organizers counter the effects of text organization? Paper presented at the annual meeting of the American Educational Research Association, Toronto. ERIC ED154376. [https://eric.ed.gov/?id=ED154376](https://eric.ed.gov/?id=ED154376)"
+    author: Mayer, R. E.
+    q: 3
+    i: "?"
+    n: 96 college students
+    kind: causal
+    rigour: 2
+  - id: shanahan-1982
+    resource: "https://eric.ed.gov/?id=ED220536"
+    title: "Shanahan, T. (1982). Specific learning outcomes attributable to study procedures. Paper presented at the annual meeting of the American Educational Research Association, New York, NY. ERIC ED220536. [https://eric.ed.gov/?id=ED220536](https://eric.ed.gov/?id=ED220536)"
+    author: Shanahan, T.
+    q: 3
+    i: "?"
+    n: 50 undergraduates in the two groups compared
+    kind: causal
+    rigour: 2
 ---
 
 # No hierarchical organization is best for every task: students given organization A did better on deductive tasks and those given organization B on historical tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 1979 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q2`–`q3`
+> **Currency** · newest study 1982 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims

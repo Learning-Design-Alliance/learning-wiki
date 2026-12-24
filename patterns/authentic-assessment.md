@@ -21,7 +21,7 @@ sources:
 # Authentic Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 32 studies (10 quant-synthesis, 8 causal, 6 review, 4 qualitative, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 10 of 32 report an effect size · 18 claims rest on one study
+> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 42 studies (17 causal, 11 quant-synthesis, 6 review, 4 qualitative, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 14 of 42 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 

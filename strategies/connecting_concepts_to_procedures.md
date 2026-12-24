@@ -12,7 +12,7 @@ generated:
 # Connecting Concepts to Procedures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 18 studies (9 causal, 3 quant-synthesis, 3 review, 2 theoretical, 1 associational), `q1`–`q4` · 4 of 18 report an effect size · 2 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 24 studies (12 causal, 5 quant-synthesis, 4 review, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 24 report an effect size
 
 ## Description
 This strategy treats conceptual knowledge (why a procedure works) and procedural knowledge (how to execute it) as mutually reinforcing rather than separate instructional tracks. Instruction sequences and interleaves the two: procedures are introduced with explicit reference to the concepts that justify them, and conceptual discussion is grounded in the procedures learners are mastering. The relationship is iterative — procedural fluency creates material for conceptual reasoning, and conceptual insight improves procedural flexibility and error detection.

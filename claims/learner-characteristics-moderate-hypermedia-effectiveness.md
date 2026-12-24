@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2007
-source_checked: 2026-12-23
+newest_evidence: 2026
 sources:
   - id: scheiter-2007
     resource: "https://doi.org/10.1007/s10648-007-9046-3"
@@ -19,13 +18,40 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: amadieu-et-al-2009
+    resource: "https://doi.org/10.1016/j.chb.2008.12.017"
+    title: "Amadieu, F., Tricot, A., & Mariné, C. (2009). Prior knowledge in learning from a non-linear electronic document: Disorientation and coherence of the reading sequences. *Computers in Human Behavior, 25*(2), 381-388. [https://doi.org/10.1016/j.chb.2008.12.017](https://doi.org/10.1016/j.chb.2008.12.017)"
+    author: "Amadieu, F., Tricot, A., & Mariné, C."
+    q: 3
+    i: 2
+    n: 54 trainee biology teachers
+    kind: causal
+    rigour: 2
+  - id: wang-et-al-2026
+    resource: "https://doi.org/10.3390/bs16071200"
+    title: "Wang, C., Chen, Y., & Wang, G. (2026). Prior knowledge and integrated metacognitive support in hypermedia learning: Effects on self-regulated learning processes and outcomes. *Behavioral Sciences, 16*(7), 1200. [https://doi.org/10.3390/bs16071200](https://doi.org/10.3390/bs16071200)"
+    author: "Wang, C., Chen, Y., & Wang, G."
+    q: 3
+    i: 1
+    n: 103 undergraduates
+    kind: causal
+    rigour: 2
+  - id: egbedokun-adeyanju-2017
+    resource: "https://doi.org/10.5861/ijrset.2017.1838"
+    title: "Egbedokun, A. O., & Adeyanju, J. O. (2017). Effectiveness of cognitive style and learner control in hypermedia learning environments. *International Journal of Research Studies in Educational Technology, 6*(1). [https://doi.org/10.5861/ijrset.2017.1838](https://doi.org/10.5861/ijrset.2017.1838)"
+    author: "Egbedokun, A. O., & Adeyanju, J. O."
+    q: 2
+    i: "?"
+    n: 156 junior secondary students
+    kind: causal
+    rigour: 1
 ---
 
 # Learner characteristics — prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning — moderate hypermedia learning effectiveness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 review `r?` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Moderating learner characteristics, including prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning, make the potential effectiveness of self-controlled hypermedia learning difficult to demonstrate. [→ Scheiter 2007](#scheiter-2007)

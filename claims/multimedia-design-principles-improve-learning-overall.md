@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2025
 sources:
   - id: noetel-2022
     resource: "https://doi.org/10.3102/00346543211052329"
@@ -51,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 1 causal `r3`, 1 quant-synthesis `r3`, 1 associational `r1` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Multimedia design principles produce a moderate average improvement in learning (g = 0.38), with large differences between principles -->
 
@@ -106,14 +105,19 @@ In two offerings of a physics seminar (32 and 17 students), the authors compared
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much do the design principles add, and when do they matter most?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 causal), `q2`–`q4`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which material and pacing is a primer most worth its time?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 quant-synthesis, 1 associational, 1 review), `q2`–`q4`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q2 / q3 / q4 · quant-synthesis · r3 | i1; i?; i2; i1 · small-to-moderate average effect, g=0.38 (g=0.70 for complex materials) | this claim; [Design principle effects are larger in system-paced and in complex media, and learner prio](design-principle-effects-moderated-by-pacing-and-complexity.md) (qualifies); [Multimedia design interventions yield small average improvements in cognitive load managem](design-principles-improve-cognitive-load-management.md) (supports); [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
+| [Schmidt et al. 2025](https://doi.org/10.3389/fpsyg.2025.1718397) | q4 · causal · r3 | i0 · negligible, partial eta squared = 0.008 | this claim |
+| [Tarr & Alicea-Muñoz 2024](https://doi.org/10.1119/perc.2024.pr.tarr) | q2 · associational · r1 | i? | this claim |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i3 · large effect, median d = 0.85 | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
+| [Zeitlhofer et al. 2026](https://doi.org/10.1007/s10212-026-01176-0) | q3 · causal · r2 | i2 · medium to large effects on moves, η2 = .38, .11 and .06 | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
+| [Jiang et al. 2026](https://doi.org/10.3389/fpsyg.2026.1692135) | q2 · causal · r1 | i? | [Pretraining principle: pre-lessons on names, locations, and characteristics of key compone](pretraining-principle-mayer-2008.md) (supports) |
 | [Sweller 1988](https://doi.org/10.1207/s15516709cog1202_4) | q3 · causal · r? | i? | [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
 | [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 · quant-synthesis · r2 | i2 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

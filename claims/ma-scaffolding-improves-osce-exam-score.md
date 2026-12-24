@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: yang-2026
     resource: "https://doi.org/10.48550/arxiv.2609.10939"
@@ -27,13 +26,31 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: luo-et-al-2025
+    resource: "https://doi.org/10.1038/s41746-025-01841-6"
+    title: "Luo, M.-J., Bi, S., Pang, J., Liu, L., Tsui, C.-K., Lai, Y., Chen, W., Yang, Y., Xu, K., Zhao, L., Jin, L., Lin, D., Wu, X., Chen, J., Chen, R., Liu, Z., Zou, Y., Yang, Y., Li, Y., & Lin, H. (2025). A large language model digital patient system enhances ophthalmology history taking skills. *npj Digital Medicine, 8*(1), 502. [https://doi.org/10.1038/s41746-025-01841-6](https://doi.org/10.1038/s41746-025-01841-6)"
+    author: "Luo, M.-J., Bi, S., Pang, J., Liu, L., Tsui, C.-K., Lai, Y., Chen, W., Yang, Y., Xu, K., Zhao, L., Jin, L., Lin, D., Wu, X., Chen, J., Chen, R., Liu, Z., Zou, Y., Yang, Y., Li, Y., & Lin, H."
+    q: 4
+    i: "?"
+    n: 84 fourth-year medical students
+    kind: causal
+    rigour: 2
+  - id: wu-et-al-2026
+    resource: "https://doi.org/10.1038/s41746-026-03372-0"
+    title: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)"
+    author: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q."
+    q: 3
+    i: "?"
+    n: 58 medical students analysed (21 AI patient, 18 human patient, 19 control)
+    kind: causal
+    rigour: 2
 ---
 
 # Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3`–`q4` · `i3` large
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Students trained with the multi-agent AI standardized patient system achieved higher final examination scores than the structured control group, with a large standardized effect size. [→ Yang 2026](#yang-2026)

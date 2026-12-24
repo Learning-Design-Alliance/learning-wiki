@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-23
 sources:
   - id: walter-l-leite-2025
     resource: "https://arxiv.org/abs/2511.04997"
@@ -19,13 +18,31 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: mclaren-et-al-2008
+    resource: "https://doi.org/10.1007/978-3-540-69132-7_75"
+    title: "McLaren, B. M., Lim, S.-J., & Koedinger, K. R. (2008). When Is Assistance Helpful to Learning? Results in Combining Worked Examples and Intelligent Tutoring. *Intelligent Tutoring Systems, Lecture Notes in Computer Science*, 677-680. [https://doi.org/10.1007/978-3-540-69132-7_75](https://doi.org/10.1007/978-3-540-69132-7_75)"
+    author: "McLaren, B. M., Lim, S.-J., & Koedinger, K. R."
+    q: 3
+    i: "?"
+    n: 204 chemistry learners across three studies
+    kind: causal
+    rigour: 2
+  - id: long-2015
+    resource: "https://doi.org/10.1184/r1/6723413"
+    title: "Long, Y. (2015). *Supporting Learner-Controlled Problem Selection in Intelligent Tutoring Systems* [Doctoral dissertation, Carnegie Mellon University]. [https://doi.org/10.1184/r1/6723413](https://doi.org/10.1184/r1/6723413)"
+    author: Long, Y.
+    q: 3
+    i: 1
+    n: 200 students in grades 6 to 8
+    kind: causal
+    rigour: 2
 ---
 
 # In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q3` · `i1` small
+> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` ITS providing worked-out examples (g=0.324) and on-demand hints (g=0.316) showed statistically significant effect sizes; just-in-time hints (g=0.337) did not. [→ Walter L. Leite 2025](#walter-l-leite-2025)

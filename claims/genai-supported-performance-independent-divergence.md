@@ -16,12 +16,39 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: fan-chang-2026
+    resource: "https://doi.org/10.3390/bs16091671"
+    title: "Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage, Offloading Tendency, and Error Detection in AI-Assisted Student Writing. *Behavioral Sciences, 16*(9), 1671. [https://doi.org/10.3390/bs16091671](https://doi.org/10.3390/bs16091671)"
+    author: "Fan, M., & Chang, P."
+    q: 3
+    i: 1
+    n: 639 undergraduates analysed at the main site (744 randomised)
+    kind: causal
+    rigour: 2
+  - id: sankaranarayanan-2026
+    resource: "https://doi.org/10.48550/arxiv.2602.20206"
+    title: "Sankaranarayanan, S. (2026). Mitigating \"Epistemic Debt\" in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts. arXiv. [https://doi.org/10.48550/arxiv.2602.20206](https://doi.org/10.48550/arxiv.2602.20206)"
+    author: Sankaranarayanan, S.
+    q: 3
+    i: "?"
+    n: 78 novice programmers recruited online
+    kind: causal
+    rigour: 2
+  - id: bastani-et-al-2025
+    resource: "https://doi.org/10.1073/pnas.2422633122"
+    title: "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)"
+    author: "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R."
+    q: 3
+    i: "?"
+    n: nearly 1,000 high school students in about fifty classes
+    kind: causal
+    rigour: 3
 ---
 
 # Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 4 studies · 4 causal `r2`–`r3` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -8,8 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-05
+newest_evidence: 2026
 sources:
   - id: silva-2022
     resource: "https://doi.org/10.26822/iejee.2022.274"
@@ -19,13 +18,31 @@ sources:
     i: 3
     kind: causal
     rigour: 2
+  - id: aslan-2026
+    resource: "https://doi.org/10.14812/cuefd.1736673"
+    title: "Aslan, S. (2026). Enhancing Science Motivation, Critical Thinking, and Academic Achievement: The Impact of Cooperative Learning-Based STEM Activities on Primary School Students. *Cukurova University Faculty of Education Journal, 55*(1), 467–517. [https://doi.org/10.14812/cuefd.1736673](https://doi.org/10.14812/cuefd.1736673)"
+    author: Aslan, S.
+    q: 2
+    i: 2
+    n: 71 fourth graders
+    kind: causal
+    rigour: 2
+  - id: kaddoura-2013
+    resource: "https://eric.ed.gov/?id=EJ1061947"
+    title: "Kaddoura, M. (2013). Think Pair Share: A Teaching Learning Strategy to Enhance Students' Critical Thinking. *Educational Research Quarterly, 36*(4). https://eric.ed.gov/?id=EJ1061947 [https://eric.ed.gov/?id=EJ1061947](https://eric.ed.gov/?id=EJ1061947)"
+    author: Kaddoura, M.
+    q: 2
+    i: "?"
+    n: 91 nursing students
+    kind: causal
+    rigour: 2
 ---
 
 # Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2`–`i3`
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Silva 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

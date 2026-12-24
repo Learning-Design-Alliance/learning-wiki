@@ -34,7 +34,7 @@ sources:
 # Learning Mechanic
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 theoretical), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 A **game mechanic** is what a game lets you do — "the various actions, behaviors and control mechanisms afforded to the player within a game context" (Hunicke, LeBlanc, & Zubek, 2004, p. 3), or more narrowly the *core* mechanic, "the essential play activity players perform again and again and again" (Salen & Zimmerman, 2003, p. 316). A **learning mechanic** is the same idea asked of the learning, and Plass and colleagues define it in deliberate parallel:

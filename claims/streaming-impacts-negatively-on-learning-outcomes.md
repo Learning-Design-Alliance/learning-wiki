@@ -46,7 +46,7 @@ A conceptual article that develops a differentiated-instruction practice framewo
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does grouping learners by attainment (streaming, tracking, homogeneous groups) help or harm their learning compared with mixed groups?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 theoretical, 1 review), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does grouping learners by attainment (streaming, tracking, homogeneous groups) help or harm their learning compared with mixed groups?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 theoretical, 1 review), `q1`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,7 +54,9 @@ A conceptual article that develops a differentiated-instruction practice framewo
 | Elaine Allensworth and Takako Nomi 2014 | q2 · causal · r? | i? | [Sorting by ability affects grades and pass rates differently from test scores: high-skille](sorting-opposite-effects-grades-vs-test-scores.md) (qualifies) |
 | Takako Nomi 2010 | q3 · causal · r2 | i? | [In one Chicago study, above-norm students' post-policy algebra test gains were partly expl](above-norm-score-gains-peer-ability-spillover.md) (qualifies) |
 | [Takako Nomi and Elaine M. Allensworth 2013](https://doi.org/10.3102/0002831212469997) | q3 · causal · r2 | i? | [In one Chicago study, above-norm students' post-policy algebra test gains were partly expl](above-norm-score-gains-peer-ability-spillover.md) (qualifies); [Below-norm students' algebra test scores improved despite having lower-skill peers post-po](below-norm-scores-improved-despite-lower-peers.md) (qualifies) |
-| Kluge 1999 | q1 · review · r1 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |
+| Kluge 1999 | q1 · review · r1 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, bu](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |
+| [Donovan et al. 2018](https://doi.org/10.1187/cbe.17-12-0283) | q3 · causal · r2 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, bu](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |
+| [Jensen & Lawson 2011](https://doi.org/10.1187/cbe.10-07-0089) | q2 · causal · r2 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, bu](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |
 | Ediger 1995 | q1 · theoretical · r1 | i? | [Homogeneous grouping for reading instruction and heterogeneous grouping for discussion gro](mixed-homogeneous-heterogeneous-grouping.md) (qualifies) |
 <!-- synthesis:end -->
 

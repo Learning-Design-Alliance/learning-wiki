@@ -8,7 +8,7 @@ generated:
 id: strategy-instruction-improves-writing-quality
 aliases: [explicit-writing-strategy-instruction-improves-writing, writing-strategy-instruction-improves-writing-quality, self-regulated-learning-strategies-improve-writing]
 evidence_strength:
-newest_evidence: 2007
+newest_evidence: 2022
 sources:
   - id: graham-perin-2007
     resource: "https://doi.org/10.1037/0022-0663.99.3.445"
@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r3`, 1 causal `r3` · `q3` · `i3` large
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 Explicit instruction in planning, revising, and editing strategies — including self-regulation of the writing process — improves the quality of students' written compositions.
 

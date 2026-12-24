@@ -18,12 +18,39 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: riopel-et-al-2019
+    resource: "https://doi.org/10.1080/03057267.2019.1722420"
+    title: "Riopel, M., Nenciovici, L., Potvin, P., Chastenay, P., Charland, P., Sarrasin, J. B., & Masson, S. (2019). Impact of serious games on science learning achievement compared with more conventional instruction: An overview and a meta-analysis. *Studies in Science Education, 55*(2), 169-214. [https://doi.org/10.1080/03057267.2019.1722420](https://doi.org/10.1080/03057267.2019.1722420)"
+    author: "Riopel, M., Nenciovici, L., Potvin, P., Chastenay, P., Charland, P., Sarrasin, J. B., & Masson, S."
+    q: 3
+    i: 1
+    n: 8 studies with a delayed test, 79 in all
+    kind: quant-synthesis
+    rigour: 2
+  - id: van-der-linden-et-al-2024
+    resource: "https://doi.org/10.1111/jcal.12966"
+    title: "van der Linden, A., Meulenbroeks, R. F. G., & van Joolingen, W. R. (2024). Learning Newtonian mechanics with an intrinsically integrated educational game. *Journal of Computer Assisted Learning, 40*(4), 1500-1510. [https://doi.org/10.1111/jcal.12966](https://doi.org/10.1111/jcal.12966)"
+    author: "van der Linden, A., Meulenbroeks, R. F. G., & van Joolingen, W. R."
+    q: 1
+    i: 2
+    n: 223 children aged 10 to 15
+    kind: causal
+    rigour: 1
+  - id: rondon-et-al-2013
+    resource: "https://doi.org/10.1186/1472-6920-13-30"
+    title: "Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R. (2013). Computer game-based and traditional learning method: A comparison regarding students’ knowledge retention. *BMC Medical Education, 13*(1), 30. [https://doi.org/10.1186/1472-6920-13-30](https://doi.org/10.1186/1472-6920-13-30)"
+    author: "Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R."
+    q: 3
+    i: "?"
+    n: 25 undergraduates analysed
+    kind: causal
+    rigour: 2
 ---
 
 # The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 4 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r2`, 1 review `r2` · `q1`–`q3` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

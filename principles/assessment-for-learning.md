@@ -31,7 +31,7 @@ sources:
 # Assessment for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (18 for, 14 mixed, 2 against) · 41 studies (15 causal, 8 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 41 report an effect size · 27 claims rest on one study
+> **Evidence** · 34 claims (18 for, 14 mixed, 2 against) · 53 studies (26 causal, 9 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 53 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 

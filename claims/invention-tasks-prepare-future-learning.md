@@ -7,7 +7,7 @@ generated:
   at: 2026-12-24
 id: invention-tasks-prepare-future-learning
 evidence_strength: low
-newest_evidence: 2004
+newest_evidence: 2025
 sources:
   - id: schwartz-martin-2004
     resource: "https://doi.org/10.1207/s1532690xci2202_1"
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 Asking learners to invent solutions to problems before receiving canonical instruction prepares them to learn better from that subsequent instruction, even when their invented solutions are incorrect.
 

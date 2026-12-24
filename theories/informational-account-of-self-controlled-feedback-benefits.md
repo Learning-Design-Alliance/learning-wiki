@@ -18,7 +18,7 @@ sources:
 # Informational (error-estimation) account of self-controlled feedback benefits
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 10 claims (6 for, 4 mixed) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 10 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 6 studies (6 causal), `q3` · 2 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 The article contrasts two explanations for why self-controlled knowledge of results (KR) aids motor learning. The motivational explanation says self-control "satisfies the basic psychological needs of autonomy and competence"; the information processing perspective says benefits are driven by "performance-dependent KR strategies". The authors conclude that error estimation, available when the KR decision follows the movement, is the more critical mechanism.

@@ -35,7 +35,7 @@ sources:
 # Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 67 claims (53 for, 12 mixed, 2 against) · 54 studies (24 causal, 11 review, 9 theoretical, 7 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 8 of 54 report an effect size · 65 claims rest on one study
+> **Evidence** · 67 claims (53 for, 12 mixed, 2 against) · 69 studies (37 causal, 11 review, 9 theoretical, 8 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 13 of 69 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 

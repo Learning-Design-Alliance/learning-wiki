@@ -8,7 +8,7 @@ generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: strong
-newest_evidence: 2018
+newest_evidence: 2026
 sources:
   - id: kraft-2018
     resource: "https://doi.org/10.3102/0034654318759268"
@@ -26,13 +26,40 @@ sources:
     i: 0
     kind: quant-synthesis
     rigour: 3
+  - id: cilliers-et-al-2018
+    resource: "https://doi.org/10.35489/bsg-rise-wp_2018/024"
+    title: "Cilliers, J., Fleisch, B., Prinsloo, C., & Taylor, S. (2018). How to Improve Teaching Practice? Experimental Comparison of Centralized Training and In-classroom Coaching (RISE Working Paper 18/024). Research on Improving Systems of Education. [https://doi.org/10.35489/bsg-rise-wp_2018/024](https://doi.org/10.35489/bsg-rise-wp_2018/024)"
+    author: "Cilliers, J., Fleisch, B., Prinsloo, C., & Taylor, S."
+    q: 4
+    i: 1
+    n: 180 schools, 20 pupils sampled in each
+    kind: causal
+    rigour: 3
+  - id: clark-et-al-2022
+    resource: "https://eric.ed.gov/?id=ED619742"
+    title: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S. (2022). Study of Teacher Coaching Based on Classroom Videos: Impacts on Student Achievement and Teachers' Practices. Appendix (NCEE 2022-006a). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED619742](https://eric.ed.gov/?id=ED619742)"
+    author: "Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S."
+    q: 4
+    i: 0
+    n: 107 schools in 14 districts
+    kind: causal
+    rigour: 3
+  - id: kabugo-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1945498"
+    title: "Kabugo, D. (2026). Structured Luganda literacy support and the added contribution of coaching. *Frontiers in Education, 11*, 1945498. [https://doi.org/10.3389/feduc.2026.1945498](https://doi.org/10.3389/feduc.2026.1945498)"
+    author: Kabugo, D.
+    q: 3
+    i: 0
+    n: 1,367 pupils in 30 schools
+    kind: causal
+    rigour: 2
 ---
 
 # Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q4` · `i0` negligible
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`–`r3`, 1 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q4 i0` Across causal studies, coaching raised student performance on standardized tests by 0.18 SD, with substantial between-program variation (random-effect SD 0.18). [→ Kraft 2018](#kraft-2018)
@@ -96,11 +123,14 @@ Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual te
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 review, 1 quant-synthesis, 1 causal, 1 design), `q2`–`q4`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (4 causal, 3 review, 1 quant-synthesis, 1 design), `q2`–`q4`, 5 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 / q4 · quant-synthesis · r2 | i0 · d=0.18 (below 0.2); i0 · d=0.12 (below 0.2); i? | this claim; [Coaching effects on instruction and achievement are positively correlated, but large instr](instruction-achievement-weak-link-coaching.md) (qualifies) |
+| [Cilliers et al. 2018](https://doi.org/10.35489/bsg-rise-wp_2018/024) | q4 · causal · r3 | i1 · small effect, 0.24 SD | this claim |
+| Clark et al. 2022 | q4 · causal · r3 | i0 · below 0.2, 0.08 SD in English and 0.07 SD in maths for five cycles | this claim |
+| [Kabugo 2026](https://doi.org/10.3389/feduc.2026.1945498) | q3 · causal · r2 | i0 · negligible for the coaching added, 0.106 SD | this claim |
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q3 · review · r2 | i? | [A practitioner review reports a meta-analysis of causal coaching studies as finding positi](coaching-meta-analysis-positive-effects-instruction-achievement.md) (supports) |
 | [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i1 | [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary an](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
 | [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 / q4 · review · r2 | i? | [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing ](pd-coaching-expert-support-gains.md) (supports) |
