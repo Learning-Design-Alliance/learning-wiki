@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Groups creating games for both units wrote a greater percentage of higher-order questions than first-time groups, but the difference was not statistically significant. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q2 i?` Groups creating games for both units wrote a greater percentage of higher-order questions than first-time groups, but the difference was not statistically significant. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072 [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q2 · i?` · `associational · r?`
 

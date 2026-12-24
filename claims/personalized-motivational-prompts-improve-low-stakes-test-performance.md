@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: hawthorne-2015
     resource: "https://eric.ed.gov/?id=EJ1064767"
-    title: "Hawthorne, K. A., Bol, L., Pribesh, S., & Suh, Y. (2015). Effects of Motivational Prompts on Motivation, Effort, and Performance on a Low-Stakes Standardized Test. Journal of General Education, 64(2). https://eric.ed.gov/?id=EJ1064767"
+    title: "Hawthorne, K. A., Bol, L., Pribesh, S., & Suh, Y. (2015). Effects of Motivational Prompts on Motivation, Effort, and Performance on a Low-Stakes Standardized Test. Research & Practice in Assessment, 10. https://eric.ed.gov/?id=EJ1064767"
     author: "Hawthorne, K. A., Bol, L., Pribesh, S., & Suh, Y."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Hawthorne 2015
 
-Hawthorne, K. A., Bol, L., Pribesh, S., & Suh, Y. (2015). Effects of Motivational Prompts on Motivation, Effort, and Performance on a Low-Stakes Standardized Test. Journal of General Education, 64(2). https://eric.ed.gov/?id=EJ1064767
+Hawthorne, K. A., Bol, L., Pribesh, S., & Suh, Y. (2015). Effects of Motivational Prompts on Motivation, Effort, and Performance on a Low-Stakes Standardized Test. Research & Practice in Assessment, 10. https://eric.ed.gov/?id=EJ1064767
 
 `q2 · i?` · `causal · r2`
 

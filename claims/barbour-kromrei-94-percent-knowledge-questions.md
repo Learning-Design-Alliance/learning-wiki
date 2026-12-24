@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In an analysis of over 1,900 questions, the overwhelming majority were Knowledge-level questions per Bloom's taxonomy. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q1 i?` In an analysis of over 1,900 questions, the overwhelming majority were Knowledge-level questions per Bloom's taxonomy. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072 [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q1 · i?` · `design · r?`
 

@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Schools with a low fidelity rating had improved outcomes relative to schools that had not implemented the programme, but this was not consistent across the Medium and High fidelity groups. [→ Quest: Evaluation report and Executive summary 2015](#quest-evaluation-report-and-executive-summary-2015)
+`q2 i?` Schools with a low fidelity rating had improved outcomes relative to schools that had not implemented the programme, but this was not consistent across the Medium and High fidelity groups. [→ Biggart 2015](#biggart-2015)
 
 ## Evidence
 
-### Quest: Evaluation report and Executive summary 2015
+### Biggart 2015
 
-Quest: Evaluation report and Executive summary. (2015). Education Endowment Foundation. https://eric.ed.gov/?id=ED581287
+Biggart, A. (2015). Quest: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581287
 
 `q2 · i?` · `causal · r2`
 

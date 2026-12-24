@@ -28,13 +28,13 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` When mapping tasks impose too great a cognitive load, benefits may be reduced; the study limited term lists to optimize cognitive demands. [→ Jonassen 1984](#jonassen-1984)
+`q1 i?` When mapping tasks impose too great a cognitive load, benefits may be reduced; the study limited term lists to optimize cognitive demands. [→ Jonassen 1993](#jonassen-1993)
 
 ## Evidence
 
-### Jonassen 1984
+### Jonassen 1993
 
-Jonassen, D. H. (1984). Semantic relationships and structural knowledge acquisition in introductory psychology. https://eric.ed.gov/?id=ED258538
+Jonassen, D. H., & Cole, P. (1993). Learner-Generated vs. Instructor-Provided Analysis of Semantic Relationships. https://eric.ed.gov/?id=ED362170
 
 `q1 · i?` · `theoretical · r?`
 

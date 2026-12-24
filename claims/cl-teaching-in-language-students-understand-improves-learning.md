@@ -28,14 +28,14 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Teaching in a language students understand benefits their learning of that language and their broader learning. [→ Foundational Learning 2023](#foundational-learning-2023)
-`q2 i?` Early-exit policies that teach other subjects in a second language may hamper student learning in those subjects. [→ Foundational Learning 2023](#foundational-learning-2023)
+`q2 i?` Teaching in a language students understand benefits their learning of that language and their broader learning. [→ Bullard 2023](#bullard-2023)
+`q2 i?` Early-exit policies that teach other subjects in a second language may hamper student learning in those subjects. [→ Bullard 2023](#bullard-2023)
 
 ## Evidence
 
-### Foundational Learning 2023
+### Bullard 2023
 
-Foundational Learning. (2023). World Bank. https://www.worldbank.org/en/topic/education/brief/foundational-learning
+Bullard, K. (2023). Evidence for System Transformation Brief: Foundational Learning. Global Partnership for Education. https://eric.ed.gov/?id=ED646979
 
 `q2 · i? · no source text available to check; the entry prints no effect size` · `review · r?`
 

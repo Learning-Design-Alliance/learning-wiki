@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All published studies to date, including a roughly 150-student chemistry study, found no statistically significant performance difference between treatment and control groups. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q2 i?` All published studies to date, including a roughly 150-student chemistry study, found no statistically significant performance difference between treatment and control groups. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q2 · i?` · `causal · r?`
 

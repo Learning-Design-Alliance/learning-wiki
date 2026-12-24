@@ -31,13 +31,13 @@ sources:
 <!-- title before 2026-10-15: National Board certification identifies teachers who are more expert and whose students achieve deeper learning -->
 
 ## Subclaims
-`q3 i?` The Bond et al. (2000) validity study provides strong initial evidence that the certification system identifies teachers who are significantly more expert in their teaching practices and whose students achieve deeper learning. [→ National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System 2000](#national-board-for-professional-teaching-standards-national-teacher-certification-and-a-performance-based-assessment-system-2000)
+`q3 i?` The Bond et al. (2000) validity study provides strong initial evidence that the certification system identifies teachers who are significantly more expert in their teaching practices and whose students achieve deeper learning. [→ Harman 2001](#harman-2001)
 
 ## Evidence
 
-### National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System 2000
+### Harman 2001
 
-National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System. (2000). ERIC Digest. https://eric.ed.gov/?id=ED460126
+Harman, A. E. (2001). National Board for Professional Teaching Standards' National Teacher Certification. ERIC Digest. https://eric.ed.gov/?id=ED460126
 
 `q3 · i?` · `review · r1`
 
