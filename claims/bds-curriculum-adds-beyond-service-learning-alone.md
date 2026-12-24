@@ -45,7 +45,7 @@ The WWC reports (footnote to Appendix A3) that Leming (2001) also compared the c
 
 ## Related Claims
 
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Building Decision Skills plus service learning significantly improved twelfth-graders' ethical perspective relative to a no-character-education comparison](bds-improves-ethical-perspective.md) — related
 - [Building Decision Skills plus service learning showed no statistically significant effects on self-esteem, general social responsibility, or anticipated community participation](bds-null-self-esteem-general-responsibility.md) — related
 - [Building Decision Skills combined with service learning has potentially positive effects on high school students' knowledge, attitudes, and values](bds-service-learning-potentially-positive-kav.md) — a broader claim this one bears on

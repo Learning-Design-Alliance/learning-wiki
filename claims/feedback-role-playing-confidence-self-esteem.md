@@ -45,7 +45,7 @@ The article's own review finding, stated in the abstract and echoed in the concl
 
 
 ## Related Claims
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [The interactive training program did not develop planning, locus of control, or self-confidence, which the authors attribute to prior knowledge and insufficient activities](program-failed-planning-locus-self-confidence.md) — reports the opposite
 - [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related

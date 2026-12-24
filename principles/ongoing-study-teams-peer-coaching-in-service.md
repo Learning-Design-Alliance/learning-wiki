@@ -465,7 +465,7 @@ The report argues that the traditional pattern of one-shot workshops, without fo
 
 - [Only 20 Percent Teachers Prepared Integrate Technology](../claims/only-20-percent-teachers-prepared-integrate-technology.md) [+M]
 - [Technology Training Spending Inadequate](../claims/technology-training-spending-inadequate.md) [+M]
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](../claims/fifty-hours-content-specific-pd.md) [+W]
 - [Tutor engagement in Ubuntu professional learning sessions was high in both districts, with 82 percent of District A tutors and 94 percent of District B tutors attending all three sessions](../claims/air-tutors-tutor-ubuntu-attendance-high.md) [~W]
 - [Coached teachers report greater impact of their technology use on student engagement and learning](../claims/coaching-increases-perceived-itu-impact-engagement-learning.md) [+W]
 

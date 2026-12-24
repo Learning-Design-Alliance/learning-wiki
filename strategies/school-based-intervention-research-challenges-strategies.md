@@ -39,7 +39,7 @@ The article's discussion of challenges yields implementable guidance for classro
 ## Claims
 
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](../claims/wide-variability-foi-early-language-curricula.md) [+W]
-- [Personalized Learning Effects Vary With Fidelity](../claims/personalized-learning-effects-vary-with-fidelity.md) [+W]
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](../claims/personalized-learning-effects-vary-with-fidelity.md) [+W]
 
 ## Related Strategies
 

@@ -1,12 +1,12 @@
 ---
 type: claim
-title: Heterogeneously grouped teams show more benefits than homogeneously formed teams
-description: Heterogeneously grouped teams show more benefits than homogeneously formed teams
+title: "A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning"
+description: "A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning"
 id: heterogeneous-teams-more-benefits-than-homogeneous
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 1999
 source_checked: 2026-12-23
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Heterogeneously grouped teams show more benefits than homogeneously formed teams
+# A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q1`
@@ -30,6 +30,8 @@ sources:
 
 ## Subclaims
 `q1 i?` Heterogeneously grouped cooperative teams show more benefits than homogeneously formed teams, per research the chapter cites. [→ Kluge 1999](#kluge-1999)
+`q3 i?` In a randomised comparison, mixed-ability groups helped the lowest-scoring biology students, made no overall difference to learning, and improved attitudes to group work. [→ Donovan et al. 2018](#donovan-et-al-2018)
+`q2 i?` In a college biology course, mixed-ability groups did better on some measures under lecture-based teaching, showed no overall advantage under inquiry teaching, and did worse for low-reasoning students' reasoning gains there. [→ Jensen & Lawson 2011](#jensen-lawson-2011)
 
 ## Evidence
 
@@ -43,7 +45,29 @@ In the Team Formation element discussion, the chapter states that "heterogeneous
 
 > "Research shows that heterogeneously grouped teams show more benefits than homogeneously formed teams (Dishon & O'Leary, 1984)."
 
+### Donovan et al. 2018
+
+Donovan, D. A., Connell, G. L., & Grunspan, D. Z. (2018). Student Learning Outcomes and Attitudes Using Three Methods of Group Formation in a Nonmajors Biology Class. *CBE—Life Sciences Education, 17*(4), ar60. [https://doi.org/10.1187/cbe.17-12-0283](https://doi.org/10.1187/cbe.17-12-0283)
+
+`q3 · randomised assignment to mixed or similar groups` · `i? · no effect size reported` · `n=302 undergraduates` · `causal · r2`
+
+In a large biology class for non-majors, 302 students were ranked by a pretest and randomly placed in mixed or similar-ability groups for the whole term. There was no overall difference in posttest score (0.126 points out of 60, p = 0.876). The lowest-scoring students did better in mixed groups, by about 3.2 points, while middle and high scorers did about as well in either. Students in mixed groups were also more satisfied with their group mates and with the quality of the group's work.
+
+> "We found that low-competence students had higher learning outcomes when they were in heterogeneous groups, while mid- and high-competence students performed equally well in both group types."
+
+### Jensen & Lawson 2011
+
+Jensen, J. L., & Lawson, A. (2011). Effects of Collaborative Group Composition and Inquiry Instruction on Reasoning Gains and Achievement in Undergraduate Biology. *CBE—Life Sciences Education, 10*(1), 64–73. [https://doi.org/10.1187/cbe.10-07-0089](https://doi.org/10.1187/cbe.10-07-0089)
+
+`q2 · quasi-experiment, eight class sections` · `i? · no effect size reported` · `n=144 college biology students` · `causal · r2`
+
+In eight sections of a college biology course, 144 students worked all semester in groups of three to four that were either similar or mixed in reasoning ability, and took the final exam individually. In the inquiry sections the two kinds of group did equally well on higher-level questions (69.4% for similar, 68.6% for mixed, not significant). In the lecture-based sections mixed groups scored higher on lower-level questions (71.8% against 58.5%, p < 0.01) but not reliably on higher-level ones (p = 0.08). Low-reasoning students gained more in reasoning when grouped with each other in the inquiry sections (8.67 against 2.67 points, p = 0.03), but only 3 and 9 students are compared there.
+
+> "Low-reasoning students made significantly greater reasoning gains within inquiry instruction when grouped with other low reasoners than when grouped with either medium or high reasoners."
+
 ## Discussion
+
+Two controlled studies in college biology do not support a general advantage for mixed groups. In one, only the lowest-scoring students learned more in mixed groups, although all students liked them better. In the other, mixed groups had an advantage in lecture-based sections, none in inquiry sections, and low-reasoning students there gained more when grouped together, a result that rests on very few students. Both concern undergraduates and mix by prior ability, not by gender, ethnicity or other traits. The main meta-analysis of grouping within school classes (Lou et al., 1996) could not be read.
 
 ## Related Claims
 
@@ -62,3 +86,6 @@ In the Team Formation element discussion, the chapter states that "heterogeneous
 - [Self-formed laboratory groups show demographic homogeneity varying by section: a physics-major section split by gender while a teacher-major section formed heterogeneous groups](lab-group-composition-demographic-variation.md) — related
 - [Simulations predict higher final knowledge when students form clusters than when working individually, with low-achieving students most favored](cluster-formation-improves-simulated-achievement.md) — related
 - [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — related
+- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — no difference between deliberately mixed and random groups
+- [Between- or within-class homogeneous ability grouping has a small negative effect on low-ability primary students but no effect on other students](homogeneous-ability-grouping-negative-low-ability.md) — consistent: similar-ability grouping slightly harms low-ability primary pupils
+- [Homogeneous-high groups showed the highest productivity; heterogeneous groups outperformed homogeneous-average and homogeneous-low groups, and low-activity students were more productive in homogeneous groups](group-composition-productivity-effects.md) — mixed: the result depends on the activity level of members

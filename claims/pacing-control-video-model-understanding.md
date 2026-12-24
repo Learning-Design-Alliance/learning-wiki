@@ -5,8 +5,8 @@ description: Learner-controlled pacing of a video model was heavily used and ass
 id: pacing-control-video-model-understanding
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-21
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2007
 source_checked: 2026-12-10
@@ -29,6 +29,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In a study of learning nautical knotting from video, learners used pacing control heavily as knot difficulty increased, which resulted in better understanding of the underlying processes and less practice time needed. [→ Wouters 2007](#wouters-2007)
+`q3 i2` In a statistics video course, wider learner control helped on the harder videos and not the easier ones, and it took more time. [→ Li et al. 2022](#li-et-al-2022)
 
 ## Evidence
 
@@ -42,11 +43,25 @@ The review reports a study by Schwan and Riempp (2004) in which learners saw a v
 
 > "This control of pacing was heavily used, especially with increasing knot difficulty. The more difficult the knots became, the more use of control options was made, which resulted in a better understanding of the underlying processes and less practice time was needed."
 
+### Li et al. 2022
+
+Li, L., Wang, X., & Wallace, M. P. (2022). I determine my learning path, or not? A study of different learner control conditions in online video-based learning. *Frontiers in Psychology, 13*, 973758. [https://doi.org/10.3389/fpsyg.2022.973758](https://doi.org/10.3389/fpsyg.2022.973758)
+
+`q3 · randomised experiment` · `i2 · medium on the difficult videos, partial η² = 0.08` · `n=86 university students` · `causal · r2`
+
+Eighty-six students with no statistics course behind them were randomly assigned to two versions of a four-video statistics course. One group chose the order and could skip; the other followed a set order. Both could pause, slow down and replay, so the study tests control over the path, not over pace alone. The group with full control scored higher on the two harder videos (15.43 against 13.53, p = 0.007) but not on the two easier ones (p = 0.361). It also spent more time, not less (5243.70 against 4175.58 seconds).
+
+> "the participants in FLC obtained similar scores in the easy section to but significantly higher scores in the difficult section than those in HLC."
+
 ## Discussion
 
+The original study, reported here through a review, let people learn nautical knots at their own pace and found they needed less practice time. A study of statistics videos agrees that control matters more when material is harder, but it varied the choice of path and not pace alone, and learners with more control took more time.
 
 ## Related Claims
 - [Segmenting complex dynamic visualizations into pieces with pauses improves learning outcomes, especially transfer performance, at least for novices, compared with non-segmented presentations](segmentation-improves-learning-dynamic-visualizations.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — a broader claim this one bears on
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related
 - [Multimedia learning materials supported self-paced review of difficult concepts, with auscultation skills highlighted as especially challenging](multimedia-materials-self-paced-review.md) — related
+- [Learner control over pace and order of an animated multimedia instruction improves transfer performance compared with system control](learner-control-improves-transfer-animated-instruction.md) — learner control helped transfer in a slideshow lesson, from one of the authors of this page’s review
+- [Learner control substantially increases time-on-task in animated multimedia instruction](learner-control-increases-time-on-task.md) — in that study control took more time, not less
+- [Video-watching sequences involving pausing and rewinding are negatively correlated with math task performance in a flipped precalculus lesson](video-pause-rewind-sequences-negative-performance.md) — pausing and rewinding went with lower scores in a maths lesson

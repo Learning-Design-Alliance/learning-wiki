@@ -5,8 +5,8 @@ description: "Coaching dosage shows precisely estimated null effects: more coach
 id: coaching-dosage-null-effect
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
@@ -28,6 +28,8 @@ sources:
 
 ## Subclaims
 `q2 i?` For both total coaching hours and total PD hours, the meta-analytic regressions find no evidence that higher dosage produces larger effects on instruction or achievement. [→ Kraft 2018](#kraft-2018)
+`q4 i0` Eight cycles of coaching in a year did not raise achievement more than five, and gave slightly lower English language arts scores, in a trial that randomised the number of cycles. [→ Clark et al. 2022](#clark-et-al-2022)
+`q3 i?` Across 20 studies of mathematics professional development of all kinds, the number of days was not related to the effect on student achievement. [→ Park et al. 2025](#park-et-al-2025)
 
 ## Evidence
 
@@ -40,6 +42,26 @@ Kraft, M.A., Blazar, D., Hogan, D. (2018). The effect of teacher coaching on ins
 Exploratory meta-analytic regressions across the 60 studies; the authors call the dosage measure exploratory due to inconsistent reporting of hours across studies. No effect size is printed for this null finding.
 
 > "for both measures of dosage – total hours of coaching, and total hours of PD when coaching is paired with other program features – we fail to find any evidence in support of the hypothesis that coaching must be high-dosage to be effective. We find very precisely estimate null effects for both instruction and achievement outcomes."
+
+### Clark et al. 2022
+
+Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S. (2022). Study of Teacher Coaching Based on Classroom Videos: Impacts on Student Achievement and Teachers' Practices. Appendix (NCEE 2022-006a). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED619742](https://eric.ed.gov/?id=ED619742)
+
+`q4 · pre-registered cluster randomised trial` · `i0 · below 0.2, 0.06 SD in favour of fewer cycles in English` · `n=107 schools in 14 districts` · `causal · r3`
+
+This trial randomly assigned 107 United States elementary schools to five cycles of video-based coaching in a school year, to eight, or to none from the study. Teachers in the eight-cycle schools spent more time in coaching conferences (279.6 minutes against 178.5). Their students did not do better. They scored 0.06 SD lower in English language arts than students in five-cycle schools (p = 0.03), and 0.05 SD lower in mathematics, which was not reliable (p = 0.14). The eight cycles were fitted into the same year, so each was shorter, and the trial cannot separate more coaching from faster coaching.
+
+> "Students in the eight-cycle group had similar math and English language arts test scores as students whose teachers did not receive the coaching."
+
+### Park et al. 2025
+
+Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T. (2025). Teacher Professional Development and Student Mathematics Achievement: A Meta-Analysis of the Effects and Moderators. *Education Sciences, 15*(9), 1177. [https://doi.org/10.3390/educsci15091177](https://doi.org/10.3390/educsci15091177)
+
+`q3 · meta-analysis of 20 studies` · `i? · no effect size reported` · `n=20 studies, 87 effect sizes` · `quant-synthesis · r2`
+
+This meta-analysis pooled 87 effect sizes from 20 studies of professional development for mathematics teachers from preschool to grade 12. Longer programmes, counted in days, did not have larger effects on student mathematics achievement (b = −0.01, SE = 0.01, p = 0.54). The programmes were professional development of all kinds, only some of it coaching, and effects varied widely between studies. At least one of its studies is a trial of mathematics coaches, so it may share studies with the Kraft review; this could not be checked.
+
+> "PD days ( b = −0.01, SE = 0.01, 95% CI = [−0.03, 0.02], p = 0.54) did not significantly moderate the effect size"
 
 ## Studies bearing on this claim
 
@@ -56,6 +78,8 @@ Exploratory meta-analytic regressions across the 60 studies; the authors call th
 
 ## Discussion
 
+The review compares programmes that differ in many ways besides hours. The one trial that randomised the amount of coaching points the same way: more was not better, and in English it was slightly worse. It compared only five and eight cycles in one year, a narrow range, with the longer version also run faster. None of this shows that very little coaching would work as well.
+
 ## Related Claims
 
 - [Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction](coaching-complementary-elements-moderators.md) — the general claim this finding bears on, with the studies behind it
@@ -69,3 +93,6 @@ Exploratory meta-analytic regressions across the 60 studies; the authors call th
 - [Intervention creativity ratings relate to practice frequency, session duration and teacher qualification, but not intervention duration or intensity](intervention-characteristics-associated-with-creativity-rating.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — reports the opposite
 - [Teacher check-in frequency and supervisor contact intensity were not independently associated with SRL change, and did not materially alter estimated intervention effects](human-oversight-null-association.md) — related
+- [Professional development contact hours and timespan show no significant association with student outcomes](pd-contact-hours-no-significant-association.md) — the same null for professional development in mathematics and science
+- [Short-term mathematics teacher PD (one-time or less than 1 year) is associated with a higher student achievement effect size than PD lasting one academic year.](short-duration-math-pd-higher-effect-than-one-year.md) — shorter mathematics programmes had larger effects
+- [In-service training of sufficient duration and intensity (roughly 15 to 80+ hours) was associated with positive outcomes, with replication in 12 of 15 research syntheses](pd-duration-intensity-15-to-80-hours.md) — a review that reports the opposite for in-service training

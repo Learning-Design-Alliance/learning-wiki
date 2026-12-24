@@ -45,5 +45,5 @@ On-treatment analysis of 931 observations using lesson-observation fidelity rati
 
 
 ## Related Claims
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Teachers implemented the PACT components with generally high fidelity, and PACT elements appeared only at low rates in comparison classrooms](pact-implementation-fidelity-high-limited-bau-contamination.md) — related

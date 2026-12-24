@@ -5,8 +5,8 @@ description: Higher numbers of interactions are associated with higher posttest 
 id: interaction-quantity-correlates-posttest-online-groups
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2003
 source_checked: 2026-12-23
@@ -30,6 +30,8 @@ sources:
 
 ## Subclaims
 `q3 i?` A significant positive correlation was found between quantity of interactions and posttest score. [→ Brewer 2003](#brewer-2003)
+`q2 i2` In asynchronous high school courses, students who wrote more posts had higher final grades, but participation was part of the grade and attendance was a stronger correlate. [→ Lowes et al. 2015](#lowes-et-al-2015)
+`q2 i2` In one small class, the number of interactions was related to exam grades only when discussion was collaborative, and then for replies received, not reliably for messages sent. [→ Saqr et al. 2020](#saqr-et-al-2020)
 
 ## Evidence
 
@@ -43,7 +45,29 @@ Correlational analysis within the same experiment relating observed interaction 
 
 > "A correlation analysis was conducted to determine the relationship between posttest score and quantity of interactions and revealed a significant positive correlation, indicating that participants with higher numbers of interactions attained higher posttest scores."
 
+### Lowes et al. 2015
+
+Lowes, S., Lin, P., & Kinghorn, B. (2015). Exploring the Link between Online Behaviours and Course Performance in Asynchronous Online High School Courses. *Journal of Learning Analytics, 2*(2), 169-194. [https://doi.org/10.18608/jla.2015.22.13](https://doi.org/10.18608/jla.2015.22.13)
+
+`q2 · observational study of platform logs` · `i2 · medium, r = .365 for posts written` · `n=689 high school students` · `associational · r2`
+
+Logs from 12 fully asynchronous two-year courses for high school students covered 689 students who completed the year. The number of posts written correlated with final grade (r = .365), and more strongly for males (.454) than for females (.287). Reading posts was related less strongly (.244), and days online more strongly (.565). Forum participation was part of the grade, which by itself would create some of the link. Discussions were in class sections, not small groups.
+
+> "These provide statistical evidence that all five behaviours are correlated with final grades (p < .001 for all), but that the interactivity behaviours are not as strongly correlated as the attendance behaviours."
+
+### Saqr et al. 2020
+
+Saqr, M., Nouri, J., Vartiainen, H., & Tedre, M. (2020). Robustness and rich clubs in collaborative learning groups: a learning analytics study using network science. *Scientific Reports, 10*(1), 14445. [https://doi.org/10.1038/s41598-020-71483-z](https://doi.org/10.1038/s41598-020-71483-z)
+
+`q2 · observational network analysis` · `i2 · medium, rs = 0.47 for replies received in the collaborative phase` · `n=one class of medical students (31 degrees of freedom in the correlations)` · `associational · r1`
+
+One class of medical students discussed clinical cases in an online forum over four months, and their interactions were set against exam grades. In the first half, led by the teacher, neither messages sent (rs = 0.20, p = 0.27) nor replies received (rs = 0.07, p = 0.67) was related to grades. In the second half, after training in collaboration, replies received were related to grades (rs = 0.47, p = 0.01), but messages sent were not reliably so (rs = 0.44, p = 0.07). More than a dozen network measures were tested on a very small class.
+
+> "Our findings indicate that there was no statistically significant correlation among the grades and the thirteen centrality measures studied in the teaching network."
+
 ## Discussion
+
+All three studies are correlational, so more able or more motivated students may simply post more. They count different things: interactions within small groups, posts in class sections, and links in a discussion network. They also use different outcomes: a posttest, a final grade that includes participation, and an exam. One of them found no link at all while the teacher led the discussion. The original paper found a positive correlation but does not print its size.
 
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — predictor: learners who differ on it differ in outcomes
@@ -54,9 +78,11 @@ Correlational analysis within the same experiment relating observed interaction 
 
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — the general claim this finding bears on, with the studies behind it
 - [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
-- [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
+- [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related
 - [Posting quantity does not reflect the cognitive quality of online discussion](posting-quantity-does-not-reflect-cognitive-quality.md) — reports the opposite
+- [Simple participation quantity measures (total and reply message counts) correlate with project grades](message-frequency-correlates-grades.md) — message counts and project grades, a weak link (r = .17)
+- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — perceived presence, not counts, and performance

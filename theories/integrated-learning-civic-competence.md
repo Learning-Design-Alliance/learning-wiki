@@ -42,7 +42,7 @@ Integrated Learning is proposed as a way of educating students and promoting civ
 ### Claims
 
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](../claims/civic-subject-alone-insufficient.md) [+W]
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
 - [Traditional student participation mechanisms in Spain have been shown to be inefficient for promoting civic commitment](../claims/traditional-student-participation-inefficient-spain.md) [-W]
 
 ## Related Theories

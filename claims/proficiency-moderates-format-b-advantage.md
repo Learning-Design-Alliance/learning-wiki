@@ -65,5 +65,5 @@ Problems in the article itself, found on checking this page against it: Tables 4
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](reader-fluency-prior-knowledge-moderate-redundancy.md) — related
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](high-proficiency-largest-gloss-gains.md) — related
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Adding Reading Sportsman materials to LPA yielded no significant meta-analytic advantage for low-performing readers, with nonsignificant trends in reading fluency and intrinsic reading motivation](lpa-rs-meta-trends-fluency-intrinsic-motivation.md) — related

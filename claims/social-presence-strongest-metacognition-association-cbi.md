@@ -5,8 +5,8 @@ description: Social presence shows the strongest association with metacognition 
 id: social-presence-strongest-metacognition-association-cbi
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-26
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
 source_checked: 2026-12-04
@@ -30,6 +30,8 @@ sources:
 ## Subclaims
 `q2 i?` Social presence demonstrated the strongest association with both self-regulation and co-regulation, followed by cognitive presence. [→ Sadaf 2022](#sadaf-2022)
 `q2 i?` Teaching presence revealed no statistically significant relationship with metacognition (values of .096 for self-regulation and .228 for co-regulation). [→ Sadaf 2022](#sadaf-2022)
+`q2 i3` In blended courses at one university, students who reported more teaching presence also reported more self-regulation and shared regulation. [→ Al-Salti et al. 2025](#al-salti-et-al-2025)
+`q2 i3` In a short online interprofessional course, both social and teaching presence were related to regulation, and cognitive presence had the strongest correlations. [→ Zheng et al. 2023](#zheng-et-al-2023)
 
 ## Evidence
 
@@ -42,6 +44,26 @@ Sadaf, A., Kim, S. Y., & Olesova, L. (2022). Relationship between metacognition 
 Correlational analysis under RQ3 in the survey of 47 graduate students in the online CBI course. The article reports "social presence demonstrated the strongest association with both self-regulation and co-regulation, followed by cognitive presence."
 
 > "teaching presence revealed no statistically significant relationship with metacognition with its value of .096 and .228 for self-regulation and co-regulation, respectively"
+
+### Al-Salti et al. 2025
+
+Al-Salti, A. S., Abu Awwad, F. M., Ayyoub, H. Y., & Al-Serhan, A. (2025). Shared Metacognition and Its Relationship to Cognitive and Teaching Presence in the Blended Learning Environment among Bachelor’s Students at the University of Jordan. *International Journal of Information and Education Technology, 15*(10). [https://doi.org/10.18178/ijiet.2025.15.10.2413](https://doi.org/10.18178/ijiet.2025.15.10.2413)
+
+`q2 · cross-sectional survey` · `i3 · large, multiple R = 0.593 for teaching presence` · `n=948 undergraduates` · `associational · r2`
+
+A survey of 948 undergraduates in blended courses at one Jordanian university measured shared metacognition, cognitive presence and teaching presence. Teaching presence was related to self-regulation (r = 0.561) and to shared regulation (r = 0.434). Cognitive presence was related to them a little more strongly (0.616 and 0.569). Social presence was not measured, and the courses were blended and not case-based, so the study bears only on the teaching presence half of the claim.
+
+> "Statistically significant positive correlations were found between shared metacognition and cognitive presence (r = 0.692) and between shared metacognition and teaching presence (r = 0.593)."
+
+### Zheng et al. 2023
+
+Zheng, B., Ganotice, F. A., Lin, C.-H., & Tipoe, G. L. (2023). From self-regulation to co-regulation: refining learning presence in a community of inquiry in interprofessional education. *Medical Education Online, 28*(1), 2217549. [https://doi.org/10.1080/10872981.2023.2217549](https://doi.org/10.1080/10872981.2023.2217549)
+
+`q2 · cross-sectional survey with path analysis` · `i3 · large, r = 0.634 to 0.796 for teaching and social presence` · `n=110 undergraduates` · `associational · r2`
+
+A survey of 110 students in a two-week online course for health and other professions in Hong Kong measured the three presences, self-regulation and co-regulation. Social presence was related to self-regulation (r = 0.796) and co-regulation (0.646). Teaching presence was too (0.713 and 0.634). Cognitive presence had the strongest correlations of the three (0.832 and 0.707). With the presences modelled together, social presence predicted both kinds of regulation, while teaching presence predicted only co-regulation (β = .30, p < .05).
+
+> "SP had a significantly positive effect on both SR (β=.60, p < .001) and CR (β=.39, p < .01), while TP only had a significant positive effect on CR (β=.30, p < .05)."
 
 ## Studies bearing on this claim
 
@@ -60,7 +82,10 @@ Correlational analysis under RQ3 in the survey of 47 graduate students in the on
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: Table 3 is headed Pearson with n = 17, while the text says Spearman with n = 47; the printed significance levels fit n = 47.
+
+The original survey had 47 students, so it could easily miss a modest link with teaching presence. Two larger surveys, one of blended courses and one of a two-week interprofessional course, both found such a link. In one of them cognitive presence, not social presence, had the largest correlations, although social presence predicted regulation when the presences were modelled together. All three studies rest on students’ own ratings collected at one time, so none shows that presence changes metacognition.
 
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
@@ -76,3 +101,4 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [SRL sub-constructs correlate substantially with all three CoI presences, and a seven-factor OSLQ model fits better than the original six-factor model](srl-coi-correlations-seven-factor-oslq.md) — reports the opposite
 - [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related
 - [Experimental-group students reported a high level of social presence, with feeling respected and valued by the Web learning community scoring highest and perceived group-project quality benefit scoring lowest](vba-high-social-presence-scores.md) — related
+- [Learner presence often mediates the effects of teaching and social presence on cognitive presence in technology-mediated learning (as reported by Chang et al., 2025)](learner-presence-mediates-presence-effects.md) — learner regulation as the link between teaching, social and cognitive presence

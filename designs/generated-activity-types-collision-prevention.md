@@ -40,7 +40,7 @@ During each training session the algorithm selects target words from the P, S, a
 
 - [Posttest scores increase monotonically across the tutoring algorithm's acquisition stages, supporting its stage criteria, though control-group items did not differ from items still in active acquisition](../claims/tutoring-stage-thresholds-validated-by-posttest.md) [+W]
 - [Lexical units brought to the 'fully learned' stage by the tutor scored significantly lower on the posttest than units students already knew before introduction](../claims/learned-units-below-previously-known-units.md) [-W]
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
 
 ## Related Patterns
 

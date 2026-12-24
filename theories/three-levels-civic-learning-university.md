@@ -41,7 +41,7 @@ The article proposes that universities can foster civic competence through three
 ### Claims
 
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](../claims/civic-subject-alone-insufficient.md) [+M]
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
 - [Traditional student participation mechanisms in Spain have been shown to be inefficient for promoting civic commitment](../claims/traditional-student-participation-inefficient-spain.md) [+M]
 - [Service-learning students with a SLAM peer mentor scored higher on posttest civic action than non-mentored students, in a non-randomised comparison](../claims/peer-mentoring-increases-civic-action-service-learning.md) [+W]
 

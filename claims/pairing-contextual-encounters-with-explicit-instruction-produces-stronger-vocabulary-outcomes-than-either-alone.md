@@ -4,7 +4,7 @@ title: Pairing Contextual Encounters With Explicit Instruction Produces Stronger
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone
 evidence_strength: weak
 newest_evidence: 1986
@@ -32,6 +32,9 @@ Vocabulary learning is strongest when learners meet words in meaningful contexts
 ## Subclaims
 
 `q3 i?` A model-based meta-analysis of vocabulary-instruction studies found that the most effective teaching methods combined definitional (explicit) and contextual information, gave learners more than one or two exposures to target words, and involved deeper processing — outperforming methods relying on either component alone. [→ Stahl Fairbanks 1986](#stahl-fairbanks-1986)
+`q3 i?` Adult learners of English gained more words from a word list plus reading than from either alone. [→ Sok & Han 2020](#sok-han-2020)
+`q3 i3` Explicit teaching added to coursebook encounters helped learners recognise set phrases, but adding example sentences to that teaching did not. [→ Le-Thi et al. 2017](#le-thi-et-al-2017)
+`q2 i?` Adding explicit teaching to in-context activities raised word learning for four young deaf or hard-of-hearing children. [→ Antia et al. 2021](#antia-et-al-2021)
 
 ## Evidence
 
@@ -42,6 +45,36 @@ Stahl, S. A., & Fairbanks, M. M. (1986). The Effects of Vocabulary Instruction: 
 `q3 · meta-analysis of vocabulary-instruction studies (not pre-registered)` · `i? · no effect size for combined versus single methods in the abstract; overall d=0.97 (taught-word passages) and d=0.30 (global comprehension)` · `n=? (meta-analysis; component-study count not stated in the abstract read)` · `quant-synthesis · r?`
 
 This meta-analysis synthesized studies on the effects of vocabulary instruction on word-meaning learning and text comprehension. It found a mean effect size of .97 for comprehension of passages containing the taught words and .30 for global comprehension measures, both reliably different from zero. Comparing instructional approaches, the authors concluded that the most effective methods combined definitional and contextual information rather than relying on either alone, involved learners in deeper processing of word meanings, and provided more than one or two exposures to the words being taught This supports the claim, but as the authors' conclusion from comparing methods; the abstract reports no effect size for combined against single methods.
+
+### Sok & Han 2020
+
+Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)
+
+`q3 · within-subject experiment` · `i? · no effect size reported` · `n=30 adult learners of English` · `causal · r2`
+
+Thirty adult learners of English in New York each learned 30 words, ten in each of three ways: studying a word list, meeting the words while reading a graded reader, or studying the list and then reading. Nine days after learning, on a test of word knowledge, the gain was 25.3% for list plus reading, 10.7% for the list alone and 11.3% for reading alone. The combination beat each single mode (p = 0.006 for both), but it also gave learners more time and more meetings with each word. There was no later test.
+
+> "In other words, the IT-IC condition led to significantly greater vocabulary gains than either the IT condition or the IC condition."
+
+### Le-Thi et al. 2017
+
+Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A. (2017). Teaching Formulaic Sequences in an English-Language Class: The Effects of Explicit Instruction Versus Coursebook Instruction. *TESL Canada Journal, 34*(3), 111–139. [https://doi.org/10.18806/tesl.v34i3.1276](https://doi.org/10.18806/tesl.v34i3.1276)
+
+`q3 · classroom experiment, quasi-random assignment` · `i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679` · `n=60 Vietnamese university students` · `causal · r2`
+
+In a six-week English course, 60 Vietnamese university students with low proficiency met 56 set phrases in their coursebook. Two groups also had 160 minutes of explicit teaching of the phrases, one with example sentences and one without. Both groups did much better than the coursebook-only group on recognition tests at the end and three weeks later (partial eta squared .443 to .679). Teaching with example sentences did no better than teaching without them. No group had explicit teaching alone, so the study cannot show that the combination beats teaching by itself.
+
+> "Importantly, there was no significant difference between the two experimental conditions, that is, sentence-context and no-context groups."
+
+### Antia et al. 2021
+
+Antia, S. D., Catalano, J. A., Rivera, M. C., & Creamer, C. (2021). Explicit and Contextual Vocabulary Intervention: Effects on Word and Definition Learning. *The Journal of Deaf Studies and Deaf Education, 26*(3), 381–394. [https://doi.org/10.1093/deafed/enab002](https://doi.org/10.1093/deafed/enab002)
+
+`q2 · single-case experiment (multiple baseline)` · `i? · no effect size reported` · `n=4 deaf or hard-of-hearing children` · `causal · r2`
+
+In a single-case experiment, four deaf or hard-of-hearing children in kindergarten to second grade learned words over three units. Some words were met only in book reading, conversation and related activities; others were also taught explicitly with practice games. Each child learned more words with explicit teaching added: 14, 15, 15 and 10 words, against 11, 3, 7 and 6 with context alone. There was no condition with explicit teaching alone, and explicitly taught words also had extra practice time.
+
+> "This multiple baseline across content study showed that children learned more words rapidly in the explicit + in-context condition."
 
 ## Studies bearing on this claim
 
@@ -75,6 +108,8 @@ This meta-analysis synthesized studies on the effects of vocabulary instruction 
 **Practical form.** In classrooms, the pairing typically appears as pre-teaching a small set of target words before a text, followed by rich encounters during reading and discussion, with [annotating](../claims/annotating-improves-learning.md) or glossing used to bind the explicit definition to each contextual occurrence. Published curricula built on this logic include robust vocabulary instruction programs (e.g., Beck, McKeown, & Kucan's *Bringing Words to Life* / Text Talk approach) that combine taught word meanings with wide reading and structured word talk. The key design constant is that neither component is optional: instruction without encounters yields fragile knowledge, and encounters without instruction yield slow, error-prone acquisition.
 
 **Single-source limitation.** The one entry above is a 1986 meta-analysis read as an abstract, whose conclusion that combined methods were most effective comes from comparing methods, with no effect size reported for that comparison. No study recorded here tests context-only, explicit-only and combined instruction against each other. Replication across age groups, second-language vs. first-language learners, and supportive vs. unsupportive text contexts would substantially strengthen confidence.
+
+One small experiment with adults learning English compared context alone, explicit study alone and both, and the combination did best, though it also gave the most exposure. The other two studies support only one side: explicit teaching added to encounters in context beats the encounters alone. Whether context adds to explicit teaching is less clear, since example sentences made no reliable difference for low-proficiency learners. The added studies involve second-language learners and a few deaf or hard-of-hearing children, so they extend the claim to other learners rather than repeat the 1986 comparison.
 
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it

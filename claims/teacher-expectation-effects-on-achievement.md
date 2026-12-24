@@ -4,7 +4,7 @@ title: "Teacher expectation bias predicted Dutch secondary students' performance
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: teacher-expectation-effects-on-achievement
 aliases: [teacher-expectancy-effects-influence-student-achievement]
 evidence_strength:
@@ -35,6 +35,8 @@ The proposition behind this page is that teacher expectations about individual s
 ## Subclaims
 
 `q2 i?` A large-scale Dutch longitudinal multilevel study found that teacher expectation bias — the gap between a teacher's predicted and actual (model-estimated) expectation for a student — significantly predicted student performance up to 5 years later, after controlling for prior achievement, IQ and achievement motivation, with the bias effect partly dissipating in the first two years but then remaining stable through secondary school. [→ de Boer et al. 2010](#de-boer-et-al-2010)
+`q2 i?` First-grade teachers' expectation bias predicted mathematics scores four years later by a small amount, but did not predict later reading, in a United States cohort. [→ Hinnant et al. 2009](#hinnant-et-al-2009)
+`q2 i?` Inaccurate teacher expectations predicted German first graders' reading and, more weakly, mathematics at the end of the same school year, after controls for prior achievement, ability and motivation. [→ Gentrup et al. 2020](#gentrup-et-al-2020)
 
 ## Evidence
 
@@ -45,6 +47,26 @@ de Boer, H., Bosker, R. J., & Van der Werf, M. P. C. (2010). Sustainability of t
 `q2 · quasi-experimental/observational study with statistical controls (large-scale multilevel regression, not a manipulated field experiment)` · `i? · no standardized effect size (d/r) reported; raw regression coefficients and a "months of education" metric given instead` · `n=large (about 11,000 students, followed for 5 years)` · `associational · r2`
 
 A Dutch cohort of roughly 11,000 students entering secondary school in 1999 was followed for 5 years. Teacher expectation bias was operationalized as the residual from a multilevel model predicting teachers' secondary-track recommendations from students' prior achievement, IQ, and achievement motivation — i.e., the part of the expectation not explained by actual student characteristics. In the full model, severe negative expectation bias was associated with a coefficient of −0.479 and severe positive bias with +0.426 on the Year-5 performance ("education ladder") score, controlling for prior achievement, IQ, socioeconomic status, gender, ethnicity, achievement motivation, parents' aspirations and grade repetition; the bias-performance link also mediated much of the effect of parents' aspirations on performance. The bias effect on performance was larger for students with higher prior achievement and higher parental aspirations than for those with lower scores on these variables, and effects were partly dissipated (but not eliminated) in the first two years before stabilizing.
+
+### Hinnant et al. 2009
+
+Hinnant, J. B., O'Brien, M., & Ghazarian, S. R. (2009). The longitudinal relations of teacher expectations to achievement in the early school years. *Journal of Educational Psychology, 101*(3), 662-670. [https://doi.org/10.1037/a0014306](https://doi.org/10.1037/a0014306)
+
+`q2 · longitudinal study with statistical controls` · `i? · no effect size reported` · `n=nearly 1,000 children` · `associational · r2`
+
+This United States study followed nearly 1,000 children from first to fifth grade. Expectation bias was the part of a teacher's rating not explained by the child's test score. After controls for test scores before school entry, family background and social skills, first-grade bias in mathematics still predicted mathematics scores four years later, with a small effect (β = .091, p < .01). In third grade the link held for children from low-income (β = .20) and average-income families (β = .12) but not high-income ones (β = .04). In reading, earlier teachers' expectations did not predict later scores in the sample as a whole.
+
+> "teacher expectations in first and third grades were unrelated to later child reading performance."
+
+### Gentrup et al. 2020
+
+Gentrup, S., Lorenz, G., Kristen, C., & Kogan, I. (2020). Self-fulfilling prophecies in the classroom: Teacher expectations, teacher feedback and student achievement. *Learning and Instruction, 66*, 101296. [https://doi.org/10.1016/j.learninstruc.2019.101296](https://doi.org/10.1016/j.learninstruc.2019.101296)
+
+`q2 · longitudinal study with statistical controls` · `i? · no effect size reported` · `n=1,026 first-grade students in 64 classrooms` · `associational · r3`
+
+This German study followed 1,026 first-grade students in 64 classrooms over one school year. Expectation inaccuracy was the part of a teacher's expectation not explained by achievement, general cognitive ability and motivation. With those and family background controlled, it predicted end-of-year achievement in reading (β = 0.21, p < .001) and, more weakly, in mathematics (β = 0.09, p = .001). Expectations that were too low went with lower reading but not reliably lower mathematics. The follow-up was within one year, so it says nothing about lasting effects.
+
+> "Teacherexpectationinaccuracysignificantlypredictedgainsinend-of- year mathematical achievement (model 3, β = 0.09, p = .001)"
 
 ## Studies bearing on this claim
 
@@ -79,6 +101,8 @@ A critical open question is the direction and durability of effects: most eviden
 
 For learning designers, the practical implication is risk management, not exploitation. Expectancy effects cannot be prescribed as a technique because they arise from uncontrolled teacher cognition; instead, design should reduce the channels through which biased expectations become differential treatment: bias-aware grading practices, structured feedback protocols with explicit criteria, and evidence-grounded judgment via [assessment for learning](../principles/assessment-for-learning.md). Framing ability as malleable (growth mindset in teacher beliefs) is one documented lever for shifting the expectations themselves, though the student-facing mindset literature carries its own replication caveats and should not be treated as settled [~W].
 
+Three observational studies define expectation bias in a similar way, as the part of a teacher's judgement that a student's measured achievement does not explain. The Dutch study measured the school level students reached, and the others used tests. All three find a link, but over four years the United States study finds it in mathematics only, while the German study finds it stronger in reading within one year. None manipulated expectations. A teacher may also see things tests miss, so the link need not be a self-fulfilling prophecy.
+
 ## Related Claims
 
 - [Belonging interventions improve outcomes.](belonging-interventions-improve-outcomes.md) — students' sense of belonging mediates how expectation climates translate into engagement
@@ -102,3 +126,5 @@ For learning designers, the practical implication is risk management, not exploi
 - [Rosenthal and Jacobson's classroom experiment found manipulated teacher expectations raised late-bloomer students' IQ scores](pygmalion-classroom-experiment-iq-gains.md) — related
 - [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related
 - [Interventions on teachers’ expectations have a small positive average effect on student achievement, with mixed results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related
+- [Teacher expectation effects are conditional: some teachers exhibit markedly different behavior and opportunities based on perceived student ability while others do not](teacher-expectation-effects-conditional-brophy-good.md) — expectation effects differ between teachers
+- [Teacher expectancy effects: seeded expectations led treated students to outperform peers (as reported by the review)](teacher-expectancy-self-fulfilling-prophecy.md) — a review account of the same effect

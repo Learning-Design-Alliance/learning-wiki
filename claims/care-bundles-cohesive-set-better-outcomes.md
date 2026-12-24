@@ -46,6 +46,6 @@ The review's Care Bundles section defines care bundles and reports, citing cited
 
 ## Related Claims
 - [Three fidelity components—completing Apply It problems, following up on Time-Sensitive Interventions, and having Automated Messages on—differentiate classes with better-vs-poorer-than-expected grades.](three-key-fidelity-components-achievement.md) — related
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [The five MUSIC model motivational climate components are positively related to students' engagement, domain identification, course ratings, and achievement, per a recent meta-analysis](music-model-components-positive-relations.md) — related
 - [The Uncommon Schools whole-school model, typically built from the earliest grades in new schools, produced substantial positive achievement effects when applied in a turnaround setting](uncommon-model-effective-turnaround-setting.md) — related

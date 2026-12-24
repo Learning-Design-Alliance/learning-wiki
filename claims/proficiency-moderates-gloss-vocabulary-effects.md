@@ -1,12 +1,12 @@
 ---
 type: claim
-title: "Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4"
-description: "Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4"
+title: "In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4"
+description: "In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4"
 id: proficiency-moderates-gloss-vocabulary-effects
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-27
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2009
 source_checked: 2026-12-23
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4
+# In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q3 i?` Significant differences among gloss conditions on vocabulary recall tests were found only for Level 2 and Level 3 subjects, not for Levels 1 and 4. [→ Cheng 2009](#cheng-2009)
+`q3 i3` Intermediate learners recalled more words with first-language glosses and advanced learners more with second-language glosses. [→ Hung & Hoang 2023](#hung-hoang-2023)
+`q3 i?` Digital reading support, including glosses, helped both beginning and intermediate learners, and intermediate learners more. [→ Zhu et al. 2023](#zhu-et-al-2023)
 
 ## Evidence
 
@@ -42,8 +44,29 @@ One-way ANOVA by proficiency level: VocTest 1 p = .011 (Level 2) and p = .003 (L
 
 > "Table 4 shows that significant differences within levels were found only for Level 2 and Level 3 subjects"
 
+### Hung & Hoang 2023
+
+Hung, N. T., & Hoang, N. H. (2023). Effects of first language and second language glosses on learners’ reading comprehension and vocabulary retention. *VNU Journal of Foreign Studies, 39*(3), 65–84. [https://doi.org/10.63023/2525-2445/jfs.ulis.5052](https://doi.org/10.63023/2525-2445/jfs.ulis.5052)
+
+`q3 · experiment with two proficiency levels` · `i3 · large interaction of proficiency and gloss language, partial eta squared = .232` · `n=180 eleventh graders` · `causal · r2`
+
+In this Vietnamese experiment, 90 intermediate and 90 advanced eleventh graders read an English text with first-language glosses, English glosses or none, for 20 invented words. Proficiency changed which gloss worked better on the immediate recall test (partial eta squared .232). Intermediate learners recalled more words with first-language glosses (17.47 against 16.03), and advanced learners recalled more with English glosses (18.23 against 17.11). The group without glosses took no vocabulary test, so the study cannot show whether glosses helped one level more than the other. The two levels also read different texts.
+
+> "there was an interaction between the effects of L2 proficiency and glossing language, leading to a difference in test performance between intermediate and advanced learners"
+
+### Zhu et al. 2023
+
+Zhu, T., Zhang, Y., & Irwin, D. (2023). Second and Foreign Language Vocabulary Learning through Digital Reading: A Meta-Analysis. *Education and Information Technologies, 29*(4), 4531–4563. [https://doi.org/10.1007/s10639-023-11969-1](https://doi.org/10.1007/s10639-023-11969-1)
+
+`q3 · meta-analysis of 21 studies (not pre-registered)` · `i? · no effect size reported` · `n=21 studies` · `quant-synthesis · r2`
+
+This meta-analysis pooled 21 studies of second-language reading on screen, many with glosses, and tested proficiency as a moderator of word learning. In studies with a comparison group, effects were large for beginning (d = 1.42) and intermediate learners (d = 3.73), and they differed by proficiency (Q = 78.63, p < 0.01). In studies without one, beginners gained less (d = 0.40) than intermediate learners (d = 1.35). The analysis covers digital reading as a whole and not glosses alone, and some single effects were implausibly large (up to 11.18). No: Cheng and Good (2009) is not cited anywhere in the text, and this analysis covers reading on screen only.
+
+> "digital reading had a statistically significant and large effect on learners at both the beginning (d = 1.42, p < 0.01) and intermediate (d = 3.73, p < 0.01) levels of L2 proficiency"
+
 ## Discussion
 
+No independent study read here repeats the pattern of benefits at the two middle levels only. That pattern came from separate tests within each level, and a significant result at one level and a non-significant one at another do not show that the levels differ. One experiment found that proficiency decides which gloss language works better, and it did not test vocabulary without glosses. A meta-analysis of reading on screen found gains for beginners as well as intermediate learners, larger for the latter, but it did not separate glosses from other support.
 
 ## Related Claims
 - [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss control on all three vocabulary recall tests](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) — related

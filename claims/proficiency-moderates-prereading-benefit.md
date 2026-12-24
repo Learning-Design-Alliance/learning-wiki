@@ -46,4 +46,4 @@ Narrative review reporting Chang's (1990) conclusion second-hand; the article al
 
 ## Related Claims
 - [For high-proficiency L2 readers, feedback type had no significant effect on online reading comprehension](high-proficiency-no-feedback-type-effect.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related

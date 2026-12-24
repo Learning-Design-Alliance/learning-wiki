@@ -38,7 +38,7 @@ Experience in the pilot revealed the importance of team composition: teams divid
 
 ## Claims
 
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]
 
 ## Related Strategies
 

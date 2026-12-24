@@ -6,7 +6,7 @@ id: self-controlled-kr-decided-after-trial-improves-motor-retention
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2014
 sources:
@@ -46,6 +46,9 @@ sources:
 `q3 i?` A significant Choice × Decision interaction (F(2,42) = 7.13, p = 0.002, ηp2 = 0.25) was found on retention absolute error. [→ Carter 2014](#carter-2014)
 `q3 i?` Self-After (M = 10.04) and Self-Both (M = 12.45) did not differ significantly, but both were significantly more accurate in retention than Self-Before (M = 29.18). [→ Carter 2014 (2)](#carter-2014-2)
 `q3 i?` Self-After and Self-Both had significantly less retention AE than their Yoked counterparts (Yoked-After M = 24.87; Yoked-Both M = 35.66). [→ Carter 2014 (3)](#carter-2014-3)
+`q3 i?` Asking for results after a trial, when they were available half the time, gave no retention advantage over matched schedules, but gave better transfer. [→ von Lindern & Fairbrother 2022](#von-lindern-fairbrother-2022)
+`q3 i?` Control over feedback after each trial made next-day performance faster than a yoked schedule, not more accurate, and only without an added mental task. [→ Woodard & Fairbrother 2020](#woodard-fairbrother-2020)
+`q3 i2` Adults who could ask for results after each putting trial scored higher a day later than yoked partners. [→ Yamaguchi et al. 2026](#yamaguchi-et-al-2026)
 
 ## Evidence
 
@@ -79,6 +82,36 @@ Self versus yoked post hoc comparisons on retention AE: "both the Self-After and
 
 > "(1) both the Self-After and Self-Both groups had significantly less AE than their Yoked counterparts (Yoked-After: M = 24.87, SE = 3.04; Yoked-Both: M = 35.66, SE = 3.55); and (2) the Self-Before and the Yoked-Before (M = 27.35, SE = 3.66) groups did not differ significantly."
 
+### von Lindern & Fairbrother 2022
+
+von Lindern, A. D., & Fairbrother, J. T. (2022). Reduction of feedback availability limits self-control effects. *Frontiers in Sports and Active Living, 4*, 816571. [https://doi.org/10.3389/fspor.2022.816571](https://doi.org/10.3389/fspor.2022.816571)
+
+`q3 · experiment with quasi-random assignment` · `i? · no effect size reported` · `n=48 participants, 46 analysed` · `causal · r2`
+
+Participants practised a timed key-pressing sequence. One group could ask for its movement time after any trial, but the virtual coach was available on only half of the trials; other groups had feedback on a matched schedule or after every trial. On the retention test about 24 hours later the groups did not differ significantly on any measure (absolute constant error, F(2, 43) = 1.11; p = 0.340). On a transfer test with new target times the self-control group was more accurate than the others (p = 0.025). Control over feedback was partly restricted, which may have weakened its effect.
+
+> "There were no significant effects for group observed in any of the measures, F(2, 43) = 0.05; p = 0.950, for CE, F(2, 43) = 1.11; p = 0.340, for ACE,"
+
+### Woodard & Fairbrother 2020
+
+Woodard, K. F., & Fairbrother, J. T. (2020). Cognitive loading during and after continuous task execution alters the effects of self-controlled knowledge of results. *Frontiers in Psychology, 11*, 1046. [https://doi.org/10.3389/fpsyg.2020.01046](https://doi.org/10.3389/fpsyg.2020.01046)
+
+`q3 · experiment with quasi-random assignment` · `i? · no effect size reported` · `n=72 participants, 12 a group` · `causal · r2`
+
+Participants (12 in each of six groups) learned to trace a star with a two-handed device. Some could ask for their time and errors after any trial; yoked partners received feedback on the same trials. A day later, those who had control and no extra task were faster than their yoked partners (p = 0.002), but the groups made a similar number of errors. When a number-guessing task was added during or after each trial, control gave no significant advantage. The gain was in speed, not accuracy, and deciding before a trial was not tested.
+
+> "participants in the SC group performed significantly faster than those in the YK group during the retention test (p = 0.002)"
+
+### Yamaguchi et al. 2026
+
+Yamaguchi, K., Yamamoto, R., Yabuki, J., Nakano, W., & Akizuki, K. (2026). Effect of self-controlled feedback on motor learning and its association with metacognitive ability. *Behavioral Sciences, 16*(4), 517. [https://doi.org/10.3390/bs16040517](https://doi.org/10.3390/bs16040517)
+
+`q3 · experiment with two groups matched by sex` · `i2 · medium effect on the retention test, r = 0.44` · `n=28 healthy adults` · `causal · r1`
+
+Twenty-eight adults practised golf putting without seeing where the ball stopped. Half could ask for the result after each trial; the other half received results on the schedule of a partner. On a retention test 24 hours later the group with control scored higher (p = 0.02, r = 0.44). This matches the part of the claim about yoked partners. The study had no group that decided before the trial.
+
+> "the self-control group scored significantly higher than the yoked group on the retention test (U = 51, p = 0.02, r = 0.44)."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -94,6 +127,8 @@ Self versus yoked post hoc comparisons on retention AE: "both the Self-After and
 
 ## Discussion
 
+Only Carter and colleagues compared deciding before with deciding after a trial, so that part of the claim has no independent readable test here. The other studies bear on control after a trial against a yoked schedule, and they disagree: one found better retention in golf putting, one found faster but not more accurate tracing, and one found no difference in retention with a gain only on transfer. Groups were small in all of them, and a 2022 meta-analysis by a team including Carter (10.15626/mp.2021.2803) found a clear benefit of self-controlled practice only among published experiments.
+
 ## Related Claims
 
 - [Feedback is more effective for cognitive and physical outcomes than for motivational and behavioral outcomes](feedback-outcome-measure-moderator-cognitive-physical.md) — the general claim this finding bears on, with the studies behind it
@@ -106,3 +141,4 @@ Self versus yoked post hoc comparisons on retention AE: "both the Self-After and
 - [Having control over the knowledge-of-results decision only before a motor trial (Self-Before) produced no statistically significant retention or transfer benefit over a yoked group receiving the same KR schedule.](self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked.md) — related
 - [On a motor transfer test, self-controlled knowledge-of-results groups estimated their outcomes more accurately than yoked groups, and among self-controlled groups Self-After and Self-Both were more accurate than Self-Before.](self-controlled-kr-groups-estimate-transfer-outcomes-more-accurately-than-yoked.md) — related
 - [In this experiment, self-controlled learners showed no difference in error between trials on which they requested knowledge of results and trials on which they did not, whereas yoked learners had lower error on no-KR trials.](self-controlled-learners-do-not-show-lower-error-on-requested-kr-trials.md) — related
+- [Self-directed access to instruction or feedback during practice has been shown to produce more learning than externally controlled access in motor skills research](self-directed-feedback-access-motor-learning.md) — a broader claim about learner control of feedback in motor learning

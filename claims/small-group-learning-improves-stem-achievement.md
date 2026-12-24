@@ -4,7 +4,7 @@ title: "Small-group learning improves undergraduate STEM achievement"
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: small-group-learning-improves-stem-achievement
 evidence_strength: pending
 newest_evidence: 1999
@@ -33,6 +33,8 @@ Undergraduates working in small groups in science, mathematics, engineering and 
 ## Subclaims
 
 `q4 i2` A meta-analysis of 39 undergraduate SMET studies found students in small structured groups achieved significantly higher than students taught without cooperative or collaborative grouping (d=0.51). [→ Springer et al. 1999](#springer-et-al-1999)
+`q3 i2` Across 18 later studies of undergraduate engineering and technology courses, small-group learning raised achievement by about d = 0.45, with almost no effect in unpublished dissertations. [→ Kalaian et al. 2018](#kalaian-et-al-2018)
+`q4 i2` In 67 cases from 2010 to 2017, undergraduate STEM students taught with collaborative groups scored about half a standard deviation higher on equivalent exams than students who were lectured. [→ Xu et al. 2025](#xu-et-al-2025)
 
 ## Evidence
 
@@ -43,6 +45,26 @@ Springer, L., Stanne, M. E., & Donovan, S. S. (1999). Effects of small-group lea
 `q4 · peer-reviewed meta-analysis` · `i2 · medium effect, d=0.51` · `n=39 studies (49 independent samples)` · `quant-synthesis · r2`
 
 A meta-analysis of research on undergraduate science, mathematics, engineering, and technology (SMET) courses and programs published from 1980 onward. Of 383 reports located, 39 studies (10.2%) met inclusion criteria (quantitative, research-based, conducted at accredited North American postsecondary institutions, comparing small-group instruction against a non-group condition). Based on 49 independent samples from 37 of those studies (116 separate findings), students who learned in small groups showed significantly greater achievement than students exposed to instruction without cooperative or collaborative grouping (weighted d = 0.51); small-group learning was also associated with greater persistence (d = 0.46, 9 studies) and more favorable attitudes (d = 0.55, 11 studies). Effect sizes for achievement were significantly larger when the investigator was also the instructor (d = 0.73 vs. 0.41), in two-sample experimental/control designs versus pre-post single-sample designs (d = 0.57 vs. 0.30), and at four-year institutions versus two-year colleges (d = 0.54 vs. 0.21, the latter one of only two non-significant results in the study). No significant difference in achievement effects was found across SMET subfields (allied health, mathematics/computer science, sciences) and no evidence of publication bias was apparent.
+
+### Kalaian et al. 2018
+
+Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. *Journal of Technology Education, 29*(2), 20–35. [https://doi.org/10.21061/jte.v29i2.a.2](https://doi.org/10.21061/jte.v29i2.a.2)
+
+`q3 · meta-analysis of 18 comparison studies` · `i2 · medium effect, d = 0.45` · `n=18 studies (26 independent samples)` · `quant-synthesis · r2`
+
+This meta-analysis pooled 26 independent samples from 18 studies that compared small-group learning (cooperative, collaborative, problem-based or peer-led) with lectures or individual work in undergraduate engineering and technology courses. Achievement was higher with small groups (d = 0.45). Results varied widely, from -0.28 to +1.40. The average was 0.58 in published articles but 0.05, and not significant, in dissertations, so the overall figure may be too high. Its studies date from 1995 to 2010, after most of those in Springer et al. (studies from 1980, review published 1999). A few late-1990s studies could be in both pools; the article does not say.
+
+> "the overall weighted average of the 26 effect sizes was positive and significant (d = 0.45, p < 0.00)"
+
+### Xu et al. 2025
+
+Xu, S., Velasco, V., Hill, M. J., Tran, E., Agrawal, S., Arroyo, E. N., … Theobald, E. J. (2025). Active learning’s impact on student course performance in STEM varies by type and intensity. *bioRxiv*. [https://doi.org/10.1101/2025.06.01.657285](https://doi.org/10.1101/2025.06.01.657285)
+
+`q4 · meta-analysis of 134 studies with exam scores` · `i2 · medium effect, g = 0.5216` · `n=67 case studies of collaborative groups` · `quant-synthesis · r3`
+
+This meta-analysis pooled studies from 2010 to 2017 that compared active learning with lecturing in the same undergraduate STEM course, using identical or equivalent exams. In the 67 cases that used collaborative groups, exam scores were higher than with lecturing (g = 0.5216, 95% CI 0.3349 to 0.7082). Effects differed between types of active learning and between studies, and the authors urge caution about comparing types. The text read is the preprint; a peer-reviewed version has since appeared.
+
+> "Collab groups 67 0.5216 0.0952 <.0001 [0.3349, 0.7082]"
 
 ## Discussion
 
@@ -60,6 +82,8 @@ A meta-analysis of research on undergraduate science, mathematics, engineering, 
 
 **Open questions.** One meta-analysis is recorded (Springer et al. 1999: 39 undergraduate studies, d = 0.51, larger when the investigator was the instructor and at four-year institutions). Still missing: school-age STEM studies, studies after the 1990s, and comparisons of structured with unstructured groups.
 <!-- deprecated (2026-10-05, stale beside a recorded entry): **Open questions.** The evidence base for this claim still needs to be populated with specific meta-analytic and experimental studies, including their effect sizes, sample sizes, and boundary conditions. Until then, treat the claim as a broad directional hypothesis rather than a calibrated effect. -->
+
+Two later meta-analyses, one of engineering and technology courses and one of undergraduate STEM courses from 2010 to 2017, find average gains close to the 1999 figure. The agreement is about the average only: results vary widely between studies, and in the engineering review unpublished dissertations showed almost no gain, so published figures may be too high. All three compare group work with lectures or individual work, not one way of running groups with another. A critique of the 1999 meta-analysis written for medical education (Colliver et al., 2003) could not be read.
 
 ## Related Claims
 
@@ -115,3 +139,5 @@ A meta-analysis of research on undergraduate science, mathematics, engineering, 
 - [Cooperative goal structures are associated with higher achievement and more positive peer relationships than competitive or individualistic structures](cooperative-goal-structures-achievement-peer-relationships.md) — related
 - [A prior Chemistry laboratory study found no learning-gain difference between collaborative and individual laboratory work but more positive attitudes under collaboration](cl-chemistry-lab-attitude-no-gain-difference.md) — related
 - [Undergraduates' gains in English chart-description writing do not differ significantly between one session of cooperative triads and individual study](undergraduates-triads-vs-individual-ielts-writing-gains-no-difference.md) — related
+- [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — broader: any active learning against lecture
+- [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — narrower: one structured group method, small gain

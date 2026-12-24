@@ -80,7 +80,7 @@ This meta-analysis synthesised 45 correlations from 26 second-language studies (
 | [Pellicer-Sánchez 2016](https://doi.org/10.1017/s0272263115000224) | q3 · causal · r1 | i3 | [Reading times for unknown words decrease significantly after three to four encounters, and](reading-times-drop-three-four-encounters.md) (supports) |
 | [Aline Godfroid 2017](https://doi.org/10.1017/s1366728917000219) | q3 · associational · r? | i? | [Reading times on unfamiliar words decrease non-linearly, following an S-shaped curve, as e](s-shaped-reading-time-decrease-repeated-exposure.md) (supports) |
 | [Zhao 2016](https://doi.org/10.64152/10125/66903) | q2 · associational · r2 | i? | [Participants incidentally acquired an average of 3.19 of 20 target words after reading two](incidental-acquisition-rate-3-of-20-words.md) (qualifies) |
-| [Evgeny Chukharev-Hudilainen and Tatiana A. Klepikova 2016](https://doi.org/10.1558/cj.v33i3.26055) | q3 · causal · r2 | i? | [Supplemental computer-based spaced repetition activities nearly triple long-term vocabular](spaced-repetition-supplement-triples-vocabulary-retention.md) (supports) |
+| [Evgeny Chukharev-Hudilainen and Tatiana A. Klepikova 2016](https://doi.org/10.1558/cj.v33i3.26055) | q3 · causal · r2 | i? | [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](spaced-repetition-supplement-triples-vocabulary-retention.md) (supports) |
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r? | i? | [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign](spaced-retrieval-multiyear-vocabulary-retention.md) (supports) |
 <!-- synthesis:end -->
 

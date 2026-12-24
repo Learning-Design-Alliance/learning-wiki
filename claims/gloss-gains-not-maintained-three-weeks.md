@@ -47,7 +47,7 @@ Descriptive analysis of productive test means across immediate and delayed tests
 ## Related Claims
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — reports the opposite
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Students of different proficiency levels use computer textual glosses in a similar pattern, with no statistically significant difference in number of clicks](gloss-use-no-proficiency-difference-clicks.md) — related
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](high-proficiency-largest-gloss-gains.md) — related
 - [English proficiency moderated only the immediate task effects: for high-proficiency students Task B beat Task S immediately, but the two tasks did not differ for low-proficiency students](proficiency-moderates-immediate-task-effects.md) — related

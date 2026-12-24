@@ -5,8 +5,8 @@ description: "A 2018 review reports, citing Guo, Kim and Rubin (2014), that enga
 id: guo-video-style-engagement-findings
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-26
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2018
 source_checked: 2026-12-23
@@ -30,6 +30,8 @@ sources:
 
 ## Subclaims
 `q2 i?` The review reports, citing Guo, Kim, and Rubin (2014), that students prefer short videos, slides should include a talking head, the Khan drawing style is more engaging than slides or coding sessions, and direct classroom recording does not work well online. [→ Chorianopoulos 2018](#chorianopoulos-2018)
+`q2 i?` In one MOOC for teachers, talking-head and interview videos did not differ reliably in how many viewers reached the end. [→ Haugsbakken 2026](#haugsbakken-2026)
+`q3 i?` In a small laboratory experiment, attention fell during a classroom recording and rose during an infographic video, but average attention did not differ. [→ Lackmann et al. 2021](#lackmann-et-al-2021)
 
 ## Evidence
 
@@ -42,6 +44,26 @@ Chorianopoulos, K. (2018). A Taxonomy of Asynchronous Instructional Video Styles
 Narrative review attributing these findings to Guo, Kim, and Rubin (2014), described as the largest study of instructional video formats, which identified six basic video production styles. The review notes the limitation that "all the courses were from the same platform (EdX) and all the courses are from science and engineering."
 
 > "students prefer short videos, slides should include a talking head, the Khan drawing style is more engaging than slides or coding sessions, and the direct classroom recording does not work well online"
+
+### Haugsbakken 2026
+
+Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)
+
+`q2 · observational log data, no controls` · `i? · no effect size reported` · `n=27 videos, two runs of one MOOC` · `associational · r1`
+
+This study used completion data for the 27 videos of one FutureLearn course for teachers, over two runs. It compared 16 talking-head videos with 11 interview videos. On average 41.20% of viewers of the talking-head videos did not reach the end, against 43.60% for the interview videos, and the difference was not reliable (p = .490). It did not test slides, drawing, coding or classroom recordings, so it speaks only to whether style in general changes viewing.
+
+> "A two-tailed Welch independent-samples t-test showed that this difference was not statistically significant, t(24.01) = −0.70, p = .490."
+
+### Lackmann et al. 2021
+
+Lackmann, S., Léger, P.-M., Charland, P., Aubé, C., & Talbot, J. (2021). The Influence of Video Format on Engagement and Performance in Online Learning. *Brain Sciences, 11*(2), 128. [https://doi.org/10.3390/brainsci11020128](https://doi.org/10.3390/brainsci11020128)
+
+`q3 · small randomised experiment` · `i? · no effect size reported` · `n=26 adults` · `causal · r1`
+
+Twenty-six people were randomly assigned to watch the same 14-minute psychology content as a classroom lecture recording or as an animated infographic video. Engagement was read from brain activity, skin conductance and facial expression, not from how long people chose to watch. Average attention did not differ (p = 0.81), but it rose over time with the infographic and fell with the recording (p = 0.03). The recording drew more arousal at the start. Overall test gains did not differ reliably (p = 0.20); gains on difficult questions were larger with the infographic (38% against 18%, p = 0.04).
+
+> "While the attention of subjects in infographic condition increased, it decreased for those in lecture condition."
 
 ## Studies bearing on this claim
 
@@ -58,6 +80,8 @@ Narrative review attributing these findings to Guo, Kim, and Rubin (2014), descr
 <!-- synthesis:end -->
 
 ## Discussion
+
+The studies do not test the same styles. A small laboratory experiment agrees with the point that a plain classroom recording holds attention less well over time, although average attention was the same and the comparison was an animated infographic. Data from one MOOC show no reliable difference between talking-head and interview videos. No study found here repeats the comparison of drawing, slides and coding videos, and the original finding is reported on this page only through a review.
 
 ## Related Claims
 
@@ -77,3 +101,4 @@ Narrative review attributing these findings to Guo, Kim, and Rubin (2014), descr
 - [Students preferentially accessed lecture slides and practical videos over other repository resource types, with video uptake rising and slide uptake falling between 2009 and 2010](lecture-slides-videos-most-accessed.md) — related
 - [Guo et al. identified six basic video production styles and found engagement differences among them (as reported by the review)](guo-six-video-styles-engagement-findings.md) — possibly the same claim (merge candidate)
 - [More than 75% of remote-learning students wanted continued access to recorded lectures, review sessions, and online course materials after classes return to face-to-face format](students-want-recorded-lectures-kept.md) — related
+- [No effects of visible instructor on motivation across three field studies](no-visible-instructor-motivation-effects.md) — showing the instructor did not change motivation in three field studies

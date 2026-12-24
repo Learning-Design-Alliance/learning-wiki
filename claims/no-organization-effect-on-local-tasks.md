@@ -6,7 +6,7 @@ id: no-organization-effect-on-local-tasks
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1979
 source_checked: 2026-12-23
@@ -30,6 +30,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Composite scores on local tasks did not differ significantly between treatments in Experiment 1. [→ Eylon 1979](#eylon-1979)
+`q3 i?` A hierarchical and a network concept map gave gains in factual knowledge that did not differ significantly. [→ Amadieu et al. 2009](#amadieu-et-al-2009)
 
 ## Evidence
 
@@ -43,7 +44,19 @@ Experiment 1 null result: t-tests on the composite scores for all local tasks, w
 
 > "The application of t-tests indicates that these scums do not differ significantly between the different treatments."
 
+### Amadieu et al. 2009
+
+Amadieu, F., Tricot, A., & Mariné, C. (2009). Prior knowledge in learning from a non-linear electronic document: Disorientation and coherence of the reading sequences. *Computers in Human Behavior, 25*(2), 381-388. [https://doi.org/10.1016/j.chb.2008.12.017](https://doi.org/10.1016/j.chb.2008.12.017)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=54 trainee biology teachers` · `causal · r2`
+
+Fifty-four trainee biology teachers studied an electronic document on virus multiplication through either a hierarchical or a network concept map. Right after studying, they judged statements that each rested on a single section of the document. Gains on these 11 factual statements showed no significant effect of structure or of prior knowledge (all p > .10). Gains on conceptual statements did not differ significantly by structure either, so the study does not show a benefit limited to complex tasks. The comparison was a network map, not a single-level organization, and equivalence was not tested.
+
+> "yielded no significant effects (all p > .10)."
+
 ## Discussion
+
+Both studies found no significant difference on questions that rest on single facts or steps, and neither tested whether the conditions were equivalent. The comparisons differ: Eylon and Reif set a hierarchy against a single-level account of a physics argument, while Amadieu and colleagues set a hierarchical map against a network map of a biology text. In the second study the structure also made no significant difference to conceptual questions, though it helped learners with low prior knowledge on free recall.
 
 ## Related Claims
 
@@ -54,3 +67,4 @@ Experiment 1 null result: t-tests on the composite scores for all local tasks, w
 - [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
 - [The review reports that students taught content with knowledge presented hierarchically performed significantly better on complex tasks than students taught the same content sequentially](hierarchical-organization-complex-task-performance-review.md) — related
 - [Children taught advance organizer lessons perform significantly better than controls on hierarchical classification and quantification-of-inclusion posttests](ao-facilitates-classification-posttest-lawton-1977.md) — related
+- [Neither textual change significantly improves recall of low-level idea units, contradicting the recall hypothesis](low-level-recall-null.md) — a neighbouring null: text changes did not improve recall of low-level idea units

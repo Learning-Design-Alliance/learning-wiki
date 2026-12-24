@@ -5,8 +5,8 @@ description: Teacher coaching raises student achievement on standardized tests b
 id: coaching-pooled-achievement-effect-0-18-sd
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: strong
 newest_evidence: 2018
 sources:
@@ -37,6 +37,9 @@ sources:
 ## Subclaims
 `q4 i0` Across causal studies, coaching raised student performance on standardized tests by 0.18 SD, with substantial between-program variation (random-effect SD 0.18). [→ Kraft 2018](#kraft-2018)
 `q4 i0` On state standardized tests, which assess broad domains, the pooled effect is smaller at 0.12 SD (p=.04, k=31, n=10). [→ Kraft 2018 (2)](#kraft-2018-2)
+`q4 i1` In-class coaching with lesson plans and materials raised early reading by 0.24 SD after two years in South African schools, against usual support. [→ Cilliers et al. 2018](#cilliers-et-al-2018)
+`q4 i0` In a large trial on state tests, five cycles of video-based coaching raised English language arts scores by 0.08 SD, and eight cycles had no reliable effect. [→ Clark et al. 2022](#clark-et-al-2022)
+`q3 i0` Coaching added to a materials package did not raise early literacy reliably beyond the package alone in 30 Ugandan schools (0.106 SD, p = 0.2295). [→ Kabugo 2026](#kabugo-2026)
 
 ## Evidence
 
@@ -60,6 +63,36 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 
 > "In supplemental analyses, we estimate a more moderate pooled effect on student achievement on state standardized tests of 0.12 SD (p=.04, k=31, n=10), although the associated 95% confidence interval includes 0.18 SD."
 
+### Cilliers et al. 2018
+
+Cilliers, J., Fleisch, B., Prinsloo, C., & Taylor, S. (2018). How to Improve Teaching Practice? Experimental Comparison of Centralized Training and In-classroom Coaching (RISE Working Paper 18/024). Research on Improving Systems of Education. [https://doi.org/10.35489/bsg-rise-wp_2018/024](https://doi.org/10.35489/bsg-rise-wp_2018/024)
+
+`q4 · school-randomised trial with a registered analysis plan` · `i1 · small effect, 0.24 SD` · `n=180 schools, 20 pupils sampled in each` · `causal · r3`
+
+In 180 South African primary schools, teachers were randomly assigned to regular visits from a reading coach, to centralised training, or to usual support. Both programmes supplied the same lesson plans and reading materials. After two years, pupils tested one to one in reading scored 0.24 SD higher than the control group with coaching (p = 0.001) and 0.12 SD higher with training (p = 0.175). The coaching estimate includes the materials, so it is not the effect of coaching alone. The test was made for the study, not a state examination.
+
+> "Training and Coaching improved aggregate learning by 0.12 and 0.24 standard deviations respectively (p = 0.175 and p = 0.001)."
+
+### Clark et al. 2022
+
+Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P., & Malick, S. (2022). Study of Teacher Coaching Based on Classroom Videos: Impacts on Student Achievement and Teachers' Practices. Appendix (NCEE 2022-006a). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED619742](https://eric.ed.gov/?id=ED619742)
+
+`q4 · pre-registered cluster randomised trial` · `i0 · below 0.2, 0.08 SD in English and 0.07 SD in maths for five cycles` · `n=107 schools in 14 districts` · `causal · r3`
+
+In 14 United States districts, 107 elementary schools were randomly assigned to five cycles of video-based coaching in a year, eight cycles, or no coaching from the study. On state tests, five cycles raised English language arts scores by 0.08 SD (p = 0.01). The gain in mathematics was 0.07 SD and not reliable (p = 0.07). Eight cycles made no reliable difference in either subject (0.02 SD in both).
+
+> "Students in the eight-cycle group had similar math and English language arts test scores as students whose teachers did not receive the coaching."
+
+### Kabugo 2026
+
+Kabugo, D. (2026). Structured Luganda literacy support and the added contribution of coaching. *Frontiers in Education, 11*, 1945498. [https://doi.org/10.3389/feduc.2026.1945498](https://doi.org/10.3389/feduc.2026.1945498)
+
+`q3 · cluster randomised trial, three arms` · `i0 · negligible for the coaching added, 0.106 SD` · `n=1,367 pupils in 30 schools` · `causal · r2`
+
+Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual teaching, to a package of Luganda teacher guides, pupil materials and a brief orientation, or to the same package plus six fortnightly coaching cycles. The trial assessed 1,367 Primary 1 to 4 pupils after one term. Compared with usual teaching, literacy scores were 0.244 SD higher with the package alone and 0.350 SD higher with the package plus coaching. The difference made by adding coaching was 0.106 SD and was not reliable (95% CI −0.075 to 0.287, p = 0.2295), so the trial can rule out neither no benefit nor a useful one.
+
+> "The coaching increment was 0.106 SD (95% CI −0.075– 0.287; p = 0.2295)."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -77,6 +110,8 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 
 ## Discussion
 
+Later independent trials fit a small average effect that varies between programmes. The South African gain of 0.24 SD came from coaching together with lesson plans and books. When materials were held constant in Uganda, the part due to coaching was smaller and not reliable. On United States state tests the larger trial found gains below 0.1 SD, close to the smaller estimate the review gives for such tests, and only with five coaching cycles.
+
 ## Related Claims
 
 - [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
@@ -92,3 +127,6 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — related
 - [Rigorously evaluated K–12 mathematics teacher PD programs show a statistically significant small effect (g = 0.228) on students' math achievement.](pd-math-pooled-effect-g-0-228.md) — related
 - [Students rated their teachers' coaching behavior significantly higher after teachers applied the program](coach-program-student-ratings-significantly-higher.md) — related
+- [The EGRS RCT found that the structured pedagogy model combining on-site coaching, quality materials, and scripted lesson plans was the most effective of the tested models for improving early grade reading outcomes](egrs-coaching-model-most-effective-rct.md) — the South African trial, compared across its programmes
+- [Coaching program effects shrink substantially at scale: effectiveness trials of larger programs show only a fraction of efficacy-trial effects](coaching-scale-up-diminishing-effects.md) — smaller effects in larger programmes
+- [Coaching dosage shows precisely estimated null effects: more coaching hours are not associated with larger program effects](coaching-dosage-null-effect.md) — whether more coaching gives more achievement

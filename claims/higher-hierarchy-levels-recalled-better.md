@@ -6,7 +6,7 @@ id: higher-hierarchy-levels-recalled-better
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1979
 sources:
@@ -38,6 +38,9 @@ sources:
 ## Subclaims
 `q2 i?` In Experiment 2 free-recall summaries, recall was 50%, 50%, 27% and about 5% from the highest to the lowest level for subjects given organization A, and 65%, 47% and 44% for the first three levels for those given organization B. [→ Eylon 1979](#eylon-1979)
 `q2 i?` In Experiment 3 oral-recall protocols, the highest level was recalled best in both organizations ("Higher levels ... were usually recalled better than lower levels"): recall declined across levels in the deductive organization (63%, 45%, 9%), but in the historical organization the third level (43%) was recalled better than the second (36%). [→ Eylon 1979 (2)](#eylon-1979-2)
+`q2 i?` Undergraduates recalled ideas high in the logical hierarchy of a passage more often than lower ones, with no consistent difference between middle and low levels. [→ Meyer & McConkie 1972](#meyer-mcconkie-1972)
+`q2 i?` High school seniors learned, and eight days later retained, more of the superordinate than of the subordinate ideas in a hierarchically arranged text. [→ Bluestone & Kerst 1980](#bluestone-kerst-1980)
+`q2 i?` High-ability fourth graders recalled ideas at several lower levels of a passage as well as ideas at higher levels, unlike average readers. [→ Dunn et al. 1979](#dunn-et-al-1979)
 
 ## Evidence
 
@@ -61,8 +64,39 @@ Experiment 3: eight paid volunteers from an introductory college physics course,
 
 > "the average proportion of knowledge units recalled was 63% from the first or highest level, 45% from the second level, and 9% from the third level."
 
+### Meyer & McConkie 1972
+
+Meyer, B. J. F., & McConkie, G. W. (1972). What is recalled after hearing a passage? Paper presented at the annual meeting of the American Educational Research Association, Chicago, IL. ERIC ED061015. [https://eric.ed.gov/?id=ED061015](https://eric.ed.gov/?id=ED061015)
+
+`q2 · comparison of idea units within texts` · `i? · no effect size reported` · `n=69 undergraduates` · `associational · r2`
+
+Sixty-nine undergraduates heard two passages of about 500 words one, two or three times and wrote down all they could remember straight away. Ideas high in the logical hierarchy of each passage were recalled more often than ideas lower down (p < .001 for both passages), however many times the passage was heard. There was no consistent difference between the middle and low levels. The hierarchy was that of the passage itself, not one the students had been trained to use, and recall was immediate.
+
+> "are recalled more frequently than those lower in the hierarchy, with no consistent difference between units in the middle and low in the hierarchy."
+
+### Bluestone & Kerst 1980
+
+Bluestone, M. A., & Kerst, S. (1980). The effects of an advance organizer, text structure, and a preview of structure on the learning and retention of prose material. Paper presented at the annual meeting of the American Educational Research Association, Boston, MA. ERIC ED189116. [https://eric.ed.gov/?id=ED189116](https://eric.ed.gov/?id=ED189116)
+
+`q2 · comparison of question levels within a randomised experiment, conference paper` · `i? · no effect size reported` · `n=120 high school seniors, all girls` · `associational · r1`
+
+High school seniors (120, from one Catholic girls' school) read a 1215-word text on the geography of the Soviet Union arranged from general to specific ideas. They took a 30-item multiple-choice test straight away and again 8 days later. Under both arrangements of the text they learned and retained significantly more of the superordinate than of the subordinate ideas. The paper prints no means or test values for this result, and the test asked students to choose answers rather than recall.
+
+> "Students reading hierarchially structured prose learned and retained Significantly more of the superordinate ideas contained in the material than the subordinate ideas."
+
+### Dunn et al. 1979
+
+Dunn, B. R., Mathews, S. R., II, & Bieger, G. (1979). Individual differences in the recall of lower-level textual information (Technical Report No. 150). University of Illinois at Urbana-Champaign, Center for the Study of Reading. ERIC ED181448. [https://eric.ed.gov/?id=ED181448](https://eric.ed.gov/?id=ED181448)
+
+`q2 · comparison of idea units and reader groups` · `i? · no effect size reported` · `n=40 fourth graders, then 92 fourth and sixth graders` · `associational · r2`
+
+In the first of two experiments, 40 fourth graders read a 174-word passage twice and wrote down what they remembered. Average readers tended to recall more of the higher-level ideas, but high-ability students recalled more items at the fifth and sixth levels than average students did, and their recall at some low levels matched their recall at higher ones. In the second experiment, with 92 fourth and sixth graders, recall fell with level more steadily in fourth than in sixth graders. Many of the well-recalled low-level ideas were parts of cause-and-effect statements.
+
+> "superior-ability students' mean proportional recall.at severalsubordinate levels of the content structure was equal to their recall at more superordi- nate levels."
+
 ## Discussion
 
+In these studies ideas at the top of a hierarchy were generally remembered best, but the pattern is not a steady decline: Eylon and Reif's historical organization and Meyer and McConkie's passages showed no consistent difference among lower levels, and skilled fourth graders recalled some low-level ideas as well as higher ones. The later entries concern the structure of a text that was read or heard, not an organization students were trained to acquire. None of the studies separates an idea's level from what it says, so importance or familiarity could explain part of the difference.
 
 ## Related Claims
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
@@ -76,3 +110,4 @@ Experiment 3: eight paid volunteers from an introductory college physics course,
 - [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
 - [Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests](ta-improves-basic-and-added-value-gains-fourth-grade.md) — related
 - [Concept maps suit deep hierarchical integration tasks while mind maps suit organization and rapid recall, with mean score gains of 5–15%](concept-versus-mind-maps-fit-learning-goal.md) — related
+- [Ten-year-old readers predominantly underline subordinate passage details rather than superordinate conceptual material, even when conceptual postquestions focus attention on topic sentences](children-underline-subordinate-details-not-superordinate-material.md) — neighbouring finding on which level of a text young readers attend to

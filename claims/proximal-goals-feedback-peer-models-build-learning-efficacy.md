@@ -5,8 +5,8 @@ description: "Proximal goals and ability attributional feedback for early learni
 id: proximal-goals-feedback-peer-models-build-learning-efficacy
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-25
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1996
 source_checked: 2026-12-23
@@ -40,6 +40,7 @@ sources:
 ## Subclaims
 `q2 i?` Close-at-hand proximal goals led to higher self-efficacy, motivation, and skillful performance compared with temporally distant goals. [→ Schunk 1996](#schunk-1996)
 `q2 i?` Ability attributional feedback for rapid or early learning enhanced self-efficacy and skillful performance more than effort feedback. [→ Schunk 1996 (2)](#schunk-1996-2)
+`q3 i?` Among Indian eighth graders weak in mathematics, effort feedback raised rated self-efficacy more than ability feedback did. [→ Jain et al. 2007](#jain-et-al-2007)
 
 ## Evidence
 
@@ -62,6 +63,16 @@ Schunk, D. H. (1996). Self-Efficacy for Learning and Performance. https://eric.e
 Empirical evidence section reporting Schunk (1984) on attributional feedback. The perception of lower initial effort required to learn can lead students to believe they are capable of further learning; for difficult tasks high initial effort is facilitative.
 
 > "Ability anributional feedback given for rapid or early learning enhances self-efficacy and skillful performance more than does effort feedback (Schunk, 1984)"
+
+### Jain et al. 2007
+
+Jain, S., Bruce, M. A., Stellern, J., & Srivastava, N. (2007). Self-efficacy as a function of attributional feedback. *Journal of School Counseling, 5*(4). [https://eric.ed.gov/?id=EJ901165](https://eric.ed.gov/?id=EJ901165)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=192 eighth graders weak in mathematics` · `causal · r2`
+
+192 eighth graders in India who were weak in mathematics solved problems over 3 days. They were randomly assigned to hear that they were good at this (ability), that they had been working hard (effort), both, or only "OK". Rated self-efficacy after the training was highest with effort feedback (77.63 on a 100 point scale), then ability feedback (69.89), then both together (62.16), then no attributional feedback (46.37). Every gap was reported as reliable. The students were older than the children in the earlier studies that favoured ability feedback, and goals were not studied.
+
+> "When different feedback conditions were compared, it was found that the effort feedback affected the self efficacy judgments most positively; ability feedback was second, and ability + effort was in the third position."
 
 ## Studies bearing on this claim
 
@@ -93,6 +104,8 @@ Empirical evidence section reporting Schunk (1984) on attributional feedback. Th
 ## Discussion
 
 Both entries come from one narrative review (Schunk 1996), which reports the findings of Bandura & Schunk (1981) on proximal goals and Schunk (1984) on attributional feedback; neither primary study has been read here, and the review prints no effect sizes. No recorded entry covers peer versus teacher models, so that part of the original title is untested on this page.
+
+The studies disagree about attributional feedback. The review by Schunk reports that ability feedback beat effort feedback for early success, while Jain et al. (2007) found that effort feedback raised self-efficacy most. Their students were older and had been chosen because they were weak in mathematics, which may matter, but no study here tests that explanation. No independent study of proximal against distant goals could be read, so that part still rests on the review.
 
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
