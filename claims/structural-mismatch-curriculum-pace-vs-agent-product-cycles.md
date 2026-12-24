@@ -50,5 +50,5 @@ Conceptual argument about institutional timescales: the author contrasts multi-y
 - [No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served](equity-gap-ai-literacy-scales-cross-cultural-validity.md) — related
 - [Prompt injection attacks on agents (OpenClaw walletdrain, EchoLeak) bypass the user entirely, and no public AI literacy curriculum addresses this vector](prompt-injection-attacks-bypass-user-literacy.md) — related
 - [AI agents can now navigate and complete tasks within learning management systems](ai-agents-navigate-and-complete-lms-tasks.md) — related
-- [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
+- [Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
 - [Many agentic multi-agent implementations remain at prototype or conceptual stage with limited large-scale deployment and empirical validation](agentic-multi-agent-systems-lack-empirical-validation.md) — related

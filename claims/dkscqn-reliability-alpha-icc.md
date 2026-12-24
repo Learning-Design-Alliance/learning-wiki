@@ -50,7 +50,7 @@ Test-retest reliability was assessed with 46 nurses across two administrations s
 - [Convergent validity is supported by strong correlations between DKSCQ-N subdomains and the Knowledge of Dysphagia Scale.](dkscqn-convergent-validity-kds-correlations.md) — related
 - [CMS shows acceptable test-retest reliability and internal consistency](cms-reliability-icc-alpha.md) — related
 - [The HLC-N shows high internal consistency (total α = 0.958) and temporal stability (test–retest = 0.927)](hlc-n-reliability-alpha-retest.md) — related
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](if-at-exams-good-reliability.md) — related
 - [CTAT shows robust psychometric properties for higher education CS/AI students, with reliable internal consistency and adequate IRT item parameters](ctat-robust-psychometric-properties.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related

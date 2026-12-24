@@ -47,5 +47,5 @@ Repeat of the algorithmic procedure with score changes as output, covering 968 s
 ## Related Claims
 - [Combining tutor talk moves with student ITS metrics predicts math assessment scores better than either feature source alone (AUC 0.77 vs 0.63 and 0.66)](combined-talk-moves-its-predict-math-achievement.md) — related
 - [High tutor use of Press for Reasoning is associated with higher assessment scores for students with high ITS mastery](press-for-reasoning-predictive-high-mastery.md) — a narrower finding that bears on this claim
-- [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](revoicing-predictive-low-mastery-students.md) — a narrower finding that bears on this claim
+- [Among tutored 9th graders with low mastery on a math tutoring system, high tutor use of Revoicing is associated with higher math assessment scores](revoicing-predictive-low-mastery-students.md) — a narrower finding that bears on this claim
 - [Extracting a decision tree from a random forest outperformed traditional DT, RFC, and RFR classifiers on this prediction task](dt-from-rfc-outperforms-standard-classifiers.md) — related

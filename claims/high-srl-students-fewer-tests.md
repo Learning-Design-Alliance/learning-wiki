@@ -46,4 +46,4 @@ ANOVA on in-game resource use across SRL groups. High SRL students "run signific
 
 ## Related Claims
 - [High SRL students report significantly more immersion and involvement than Medium or Low SRL students](high-srl-higher-presence-involvement.md) — related
-- [BEAGLE's HIGH and LOW performer profiles differentiate by SRL strategy: HIGH performers allocate 72% of steps to PLANNING and MONITORING while LOW performers spend 50.8% trapped in ENACTING](beagle-profile-strategy-differentiation.md) — related
+- [In BEAGLE, a student simulator, runs set to a HIGH performer profile spent 72% of steps planning and monitoring, while runs set to a LOW profile spent 50.8% enacting](beagle-profile-strategy-differentiation.md) — related

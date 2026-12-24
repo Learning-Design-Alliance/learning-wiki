@@ -23,7 +23,7 @@ sources:
 # National Board Certification
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (3 associational, 1 review), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (3 associational, 1 review), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 A rigorous professional certification programme run by the National Board for Professional Teaching Standards in which teachers demonstrate advanced practice through a portfolio and assessment-centre examinations.

@@ -48,6 +48,6 @@ Analysis of detector likelihood scores for 854 real short-answer submissions ver
 ## Related Claims
 - [A graded likelihood detector prompt produced more consistent separation than a binary yes/no detector prompt](likelihood-prompt-beats-binary-detection.md) — related
 - [LLM-generated responses were substantially longer than authentic student submissions, suggesting response length as a signal the detector may exploit](llm-response-length-detection-cue.md) — reports the opposite
-- [LLM self-detection performance is strongly task-dependent: reliable for programming tasks and longer reflective responses but poor for short-answer questions](llm-self-detection-task-dependent.md) — related
+- [An LLM asked to detect LLM-written work separated it from student work better for programming tasks and longer reflections than for short answers, where real student answers looked more LLM-like](llm-self-detection-task-dependent.md) — related
 - [Baseline LLM reflective responses were highly detectable, and persona and typo prompts progressively reduced separability from real student responses](reflection-prompt-reduces-detectability.md) — reports the opposite
 - [LLM-generated programming code was reliably detected, but inserting beginner bugs had an inconsistent effect across the two programming questions](programming-detection-robust-bugs-inconsistent.md) — related

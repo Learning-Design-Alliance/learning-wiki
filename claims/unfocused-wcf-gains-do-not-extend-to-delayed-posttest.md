@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: khanlarzadeh-and-nemati-2016
-    resource: "https://www.urmia.ac.ir/ijltr"
-    title: "Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://www.urmia.ac.ir/ijltr"
+    resource: "https://eric.ed.gov/?id=EJ1127349"
+    title: "Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://eric.ed.gov/?id=EJ1127349"
     author: Mobin Khanlarzadeh, Majid Nemati
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Khanlarzadeh and Nemati 2016
 
-Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://www.urmia.ac.ir/ijltr
+Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://eric.ed.gov/?id=EJ1127349
 
 `q2 · i?` · `causal · r1`
 

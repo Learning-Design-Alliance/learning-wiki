@@ -51,4 +51,4 @@ The paper reports, citing Henkel and Hills (2023), two experiments comparing cat
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [Gemini-2.5-Pro can effectively replicate human expert judgments when answering SLM-generated MCQs](gemini-surrogate-judge-replicates-human-answers.md) — related
 - [The LLM-judge scoring pipeline for the two metrics aligns with human labels and human raters](llm-judge-pipeline-validated-against-human-raters.md) — related
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related

@@ -45,6 +45,6 @@ Instructor's concluding assessment of the Phys 634 course, based on evaluation o
 
 
 ## Related Claims
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related
 - [Focus groups identified interaction, small class size, active in-class activities, and pre-class online engagement as factors in positive learning experiences, with students unsure the model would work in larger classes](flipped-focus-group-positive-experience-factors.md) — related
 - [A tailored SIMBA programme significantly increases LEDs' self-reported confidence in managing acute medical scenarios, with greater gains in simulated than non-simulated cases](simba-boosts-led-confidence-acute-care.md) — related

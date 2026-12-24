@@ -38,7 +38,7 @@ As next steps, the authors plan to "use individual sections of the show, in comb
 
 ## Claims
 
-- [A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W]
+- [After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional](../claims/dark-tour-of-universe-pilot-success.md) [+W]
 - [The authors report the talk-questions-tactile-consolidation methodology as effective, evidenced by participants' positive responses at the end of each workshop](../claims/astrobvi-workshop-methodology-reported-effective.md) [+W]
 
 ## Related Strategies

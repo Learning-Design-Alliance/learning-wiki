@@ -70,4 +70,4 @@ Survey question on household chores (Fig. 3), showing a similar pattern to child
 - [Women Ph.D. students report difficulty meeting professional expectations more often than men, with health-related problems cited far more often](women-phd-health-related-difficulty-gap.md) — related
 - [Physics Ph.D. students report three main areas of difficulty: professional, economic and personal](physics-phd-three-difficulty-areas.md) — related
 - [Women physics Ph.D. students carry a greater burden of childcare and family work than their male colleagues](women-phd-physics-greater-childcare-family-burden.md) — possibly the same claim (merge candidate)
-- [Girls faced disadvantaged access when household phones were shared, and women shouldered a larger household-work burden than men during online teaching](gendered-device-access-and-household-burden.md) — related
+- [Teachers' panel discussions in India reported that girls had less access to shared household phones and that women carried more of the household work during online teaching](gendered-device-access-and-household-burden.md) — related

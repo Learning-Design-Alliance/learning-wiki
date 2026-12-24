@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who implemented code without AI (usage level 0) maintained consistently high code comprehension, while level-3 AI users showed very little comprehension in the Mid period
-description: Students who implemented code without AI (usage level 0) maintained consistently high code comprehension, while level-3 AI users showed very little comprehension in the Mid period
+title: "In a software project course, students reporting no AI use kept high code comprehension and level-3 AI users showed very little mid-course, but no clear overall trend linked AI use to comprehension"
+description: "In a software project course, students reporting no AI use kept high code comprehension and level-3 AI users showed very little mid-course, but no clear overall trend linked AI use to comprehension"
 id: no-ai-use-high-comprehension-level3-low
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students who implemented code without AI (usage level 0) maintained consistently high code comprehension, while level-3 AI users showed very little comprehension in the Mid period
+# In a software project course, students reporting no AI use kept high code comprehension and level-3 AI users showed very little mid-course, but no clear overall trend linked AI use to comprehension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students at AI usage level 0 maintained consistently high code comprehension levels throughout all periods, whereas students at AI level 3 implemented code with very little comprehension, especially during lec09–10. [→ Hidetake Tanaka 2026](#hidetake-tanaka-2026)
+`q2 i?` Students at AI usage level 0 maintained consistently high code comprehension levels throughout all periods, whereas students at AI level 3 implemented code with very little comprehension, especially during lec09–10; across all students, no clear statistical trend linked AI usage level to comprehension. [→ Hidetake Tanaka 2026](#hidetake-tanaka-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hidetake Tanaka, Hiroshi Igaki, Kazumasa Shimari, Kiyoshi Honda, and Naoki Fukuy
 
 `q2 · i?` · `design · r2`
 
-Descriptive analysis (RQ3) plotting average instructor-assessed code comprehension (0–3 scale) by AI usage level during the Implementation phase across Early (lec07–08), Mid (lec09–10), and Late (lec11–12) periods, shown in Figure 6a; level 1 omitted as unreported.
+Descriptive analysis (RQ3) plotting average instructor-assessed code comprehension (0–3 scale) by AI usage level during the Implementation phase across Early (lec07–08), Mid (lec09–10), and Late (lec11–12) periods, shown in Figure 6a; level 1 omitted as unreported. AI usage levels were self-reported in weekly surveys. The authors state that "no clear statistical trend was confirmed between AI usage levels and code comprehension" and note the small sample and high individual variability.
 
 > "we can see that students at AI level 0, that is, students who implemented code without using AI, maintained consistently high code comprehension levels throughout all periods. On the other hand, students at AI level 3 impleme nted code with very little comprehension, especially during the Mid perio d (lec09–10)."
 

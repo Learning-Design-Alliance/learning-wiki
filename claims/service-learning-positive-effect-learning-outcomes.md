@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: jami-l-warren-2012
-    resource: "https://quod.lib.umich.edu/m/mjcsl"
-    title: "Jami L. Warren. (2012). Does Service-Learning Increase Student Learning?: A Meta-Analysis. Michigan Journal of Community Service Learning. https://quod.lib.umich.edu/m/mjcsl"
+    resource: "https://eric.ed.gov/?id=EJ988320"
+    title: "Jami L. Warren. (2012). Does Service-Learning Increase Student Learning?: A Meta-Analysis. Michigan Journal of Community Service Learning. https://eric.ed.gov/?id=EJ988320"
     author: Jami L. Warren
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Jami L. Warren 2012
 
-Jami L. Warren. (2012). Does Service-Learning Increase Student Learning?: A Meta-Analysis. Michigan Journal of Community Service Learning. https://quod.lib.umich.edu/m/mjcsl
+Jami L. Warren. (2012). Does Service-Learning Increase Student Learning?: A Meta-Analysis. Michigan Journal of Community Service Learning. https://eric.ed.gov/?id=EJ988320
 
 `q3 · i1` · `quant-synthesis · r2`
 

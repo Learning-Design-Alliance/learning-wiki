@@ -45,7 +45,7 @@ Regrade-request audit across the eight Winter 2026 assignments: the instructor c
 
 
 ## Related Claims
-- [Students reported first-pass false-positive deductions at a mean of 2.94 per term, normalising to about 0.6% of rubric items](student-reported-grading-errors-lata.md) — related
+- [Students perceived about 0.6% of an AI autograder's first-pass rubric decisions as wrong deductions (a mean of 2.94 per term), roughly ten times the rate the instructor confirmed](student-reported-grading-errors-lata.md) — related
 - [An on-premises LLM autograder graded a 200-student course at 1–3 minutes wall-clock time per submission across a full term](lata-onprem-autograder-throughput.md) — related
 - [Students rated regular announcements/e-mail reminders and grading rubrics for all assignments as the most beneficial learner-to-instructor strategies](announcements-rubrics-top-learner-instructor-strategies.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related

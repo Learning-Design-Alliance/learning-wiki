@@ -65,7 +65,7 @@ The same observational analysis of Chemistry course AGAs reports that during pos
 
 ## Related Claims
 - [Average grade anomalies had the smallest magnitude during remote instruction, and most courses had larger-magnitude grade anomalies post-remote than pre-remote](aga-smallest-during-remote-larger-post.md) — a broader claim this one bears on
-- [Gender differences were more pronounced in grade anomalies than in grades, with men having smaller grade penalties than women in most courses](gender-differences-more-in-agas-than-grades.md) — related
+- [Gender differences were more common in grade anomalies than in grades, with men having smaller grade penalties than women in about half of the courses](gender-differences-more-in-agas-than-grades.md) — related
 - [Course grades for bioscience and health-related majors were generally highest during COVID-19 remote instruction, and post-remote grades tended to be the same or a fraction of a letter grade lower than pre-remote grades](grades-highest-during-remote-bioscience-majors.md) — related
 - [During post-remote instruction, all statistically significant gendered grade differences (Calculus 1, Biology 1, Organic Chemistry 1 and 2, and Physics 1) favored men](post-remote-grade-differences-favor-men.md) — a broader claim this one bears on
 - [Women earn higher grades than men in foundational mathematics, engineering, and chemistry courses, while men earn higher grades only in the two introductory physics courses](grade-gender-differences-vary-by-discipline.md) — related

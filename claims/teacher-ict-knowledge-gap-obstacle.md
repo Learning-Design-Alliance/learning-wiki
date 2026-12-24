@@ -46,7 +46,7 @@ Background literature statement in the Introduction; the article attributes this
 
 
 ## Related Claims
-- [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — possibly the same claim (merge candidate)
+- [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — possibly the same claim (merge candidate)
 - [Only 18 percent of schools strongly agree teachers are sufficiently trained to use technology for instruction](schools-teacher-technology-training-insufficient.md) — possibly the same claim (merge candidate)
 - [College leaders identify educator unfamiliarity with GenAI, lack of training infrastructure, and institutional unpreparedness as key challenges](educator-ai-literacy-professional-learning-gaps.md) — related
 - [Most principals face obstacles to professional learning—time, coverage, and funds—with funding obstacles concentrated in schools serving many students of color](principal-pd-obstacles-time-coverage-funds.md) — related

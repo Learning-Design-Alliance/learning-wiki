@@ -45,6 +45,6 @@ Theoretical/pedagogical argument in the article: obtaining the standard formula 
 
 
 ## Related Claims
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
 - [The sense-making and interpretation steps of teacher inquiry models proved confusing for teachers](sense-making-interpretation-steps-confusing-for-teachers.md) — related
 - [Using the finite-range heuristic may lead students to misremember the uncertainty relation with an inverted inequality.](heuristic-induces-uncertainty-relation-misconception.md) — related

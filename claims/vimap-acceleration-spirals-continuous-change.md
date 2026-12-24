@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size
-description: Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size
+title: "In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size"
+description: "In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size"
 id: vimap-acceleration-spirals-continuous-change
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size
+# In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using speed-up and slow-down commands to generate spirals enabled learners to formally articulate continuous change in terms of repeated, discrete increments or decrements of step sizes. [→ Pratim Sengupta 2012](#pratim-sengupta-2012)
+`q2 i?` While using speed-up and slow-down commands to generate spirals, learners formally articulated continuous change in terms of repeated, discrete increments or decrements of step sizes. [→ Pratim Sengupta 2012](#pratim-sengupta-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Pratim Sengupta, Amy Voss Farris, Mason Wright. (2012). From Agents to Continuou
 
 `q2 · i?` · `design · r2`
 
-Qualitative observation across the two studies of Activity 1.2, in which students used speed-up and slow-down commands to create growing and shrinking spirals, articulating change as "repeated, discrete increments or decrements of step  sizes." The authors illustrate with the case of Nathan, who debugged his program using the delay and code step-through scaffolds.
+Qualitative observation across the two studies of Activity 1.2, in which students used speed-up and slow-down commands to create growing and shrinking spirals, articulating change as "repeated, discrete increments or decrements of step  sizes." The studies had fourteen children in Grades 3 and 4 and seven ninth-grade students, with no comparison group. The authors illustrate with the case of Nathan, who debugged his program after the instructor pointed out the slow-down command and showed him the delay and code step-through scaffolds.
 
 > "Our studies show that this activity can enable learners to formally articulate their intuitive understanding of a continuous process of change in terms of repeated, discrete increments or decrements of step  sizes."
 

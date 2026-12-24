@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time
-description: Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time
+title: "In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported"
+description: "In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported"
 id: feynman-bot-higher-learning-gain
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1109/tale62452.2024.10834370"
     title: "Akshaya Rajesh, Sumbul Khan. (2024). Learn Like Feynman: Developing and Testing an AI-Driven Feynman Bot. Singapore University of Technology and Design. [doi:10.1109/tale62452.2024.10834370](https://doi.org/10.1109/tale62452.2024.10834370)"
     author: Akshaya Rajesh, Sumbul Khan
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time
+# In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a three-day controlled experiment with 14 working adults, the Feynman Bot group had a higher mean learning gain (3.83) than the Passive Learners control group (2.17). [→ Akshaya Rajesh 2024](#akshaya-rajesh-2024)
+`q3 i?` In a three-day controlled experiment with 14 working adults, the Feynman Bot group had a higher mean learning gain (3.83) than the Passive Learners control group (2.17); no significance test is reported, and final scores were close (6.8 vs 6.5 out of 10). [→ Akshaya Rajesh 2024](#akshaya-rajesh-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Akshaya Rajesh, Sumbul Khan. (2024). Learn Like Feynman: Developing and Testing an AI-Driven Feynman Bot. Singapore University of Technology and Design. [doi:10.1109/tale62452.2024.10834370](https://doi.org/10.1109/tale62452.2024.10834370)
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Controlled experiment, 14 working adults randomly split into Passive Learners (CG) and Feynman Bot Learners (FB), studying two edX justice lectures; learning gain was summative minus formative MCQ score. The article reports mean gains of "( CG= 2.17, FB =3.83)"; no effect size is printed.
+Controlled experiment, 14 working adults randomly split into Passive Learners (CG) and Feynman Bot Learners (FB), studying two edX justice lectures; learning gain was summative minus formative MCQ score. The article reports mean gains of "( CG= 2.17, FB =3.83)". Mean final scores were 6.8 (SD 1.3) for the bot group and 6.5 (SD 1.9) for the passive group. No significance test or effect size is printed.
 
 > "We found that the Feynman Bot group experienced a higher mean learning gain as compared to the Passive Learners while studying the same material for the same length of time ( CG= 2.17, FB =3.83)."
 

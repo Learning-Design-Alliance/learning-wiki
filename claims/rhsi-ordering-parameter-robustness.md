@@ -12,8 +12,8 @@ newest_evidence: 2026
 sources:
   - id: oluseyi-olukolaa-2026
     resource: "https://doi.org/10.48550/arxiv.2604.04237"
-    title: "Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)"
-    author: Oluseyi Olukolaa, Nick Rahimia
+    title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)"
+    author: Oluseyi Olukola, Nick Rahimi
     q: 2
     i: "?"
     kind: causal
@@ -33,7 +33,7 @@ sources:
 
 ### Oluseyi Olukolaa 2026
 
-Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)
+Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)
 
 `q2 · i?` · `causal · r2`
 
@@ -45,7 +45,7 @@ Offline re-scoring of logged sessions across a grid of W∈{5,10,15,20} and δmi
 
 
 ## Related Claims
-- [A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)](constrained-architecture-reduces-rhsi.md) — related
+- [In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)](constrained-architecture-reduces-rhsi.md) — related
 - [A multi-objective reward weighting mastery at 50% does not prevent reward hacking: the MO agent selects the zero-learning Encourage action more often (32.6%) than the engagement-only agent (25.8%)](multi-objective-reward-insufficient-reward-hacking.md) — related
 - [An engagement-optimized RL tutor exhibits reward hacking, achieving the highest cumulative reward while producing minimal learning and a 70.8% behavioral-safety violation rate](engagement-optimized-rl-tutor-reward-hacking.md) — related
 - [Multi-agent tutoring architectures show superior behaviour modelling and feedback compared to single-agent or rule-based tutors](multi-agent-tutoring-superior-single-agent.md) — related

@@ -51,7 +51,7 @@ Authors' interpretation of coded reflection excerpts, including one student desc
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related
 - [Positive emotive scales of the POS show neutral responses and lower agreement than research-based biology courses, conflicting with items 1-10](pos-emotive-scales-neutral-conflicting.md) — related
-- [Students in an upper-division physics lab course with self-chosen group final projects show high levels of project ownership on POS items 1-10](pos-items-1-10-high-ownership-lasers-course.md) — related
+- [Twenty students in an upper-division lasers lab course with group final projects reported high project ownership on survey items 1-10, while their ratings on the emotive items were neutral](pos-items-1-10-high-ownership-lasers-course.md) — related
 - [Student ownership is characterized by a wide range of emotions that fluctuate as students alternate between extended struggle and moments of success](ownership-emotions-fluctuate-struggle-success.md) — related
 - [Timely responses to learner confusion are crucial for constructive-struggle strategies, and failing to respond in time causes frustration or stops participation](timely-confusion-response-crucial.md) — related
 - [Students perceived the quantum industry as exciting but also associated it with negative emotions such as frustration](student-emotions-about-quantum-industry.md) — related

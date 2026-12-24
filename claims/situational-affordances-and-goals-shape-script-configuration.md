@@ -65,6 +65,6 @@ Study in which "118 university students collaborated in small groups in a chat e
 
 ## Related Claims
 - [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — related
-- [Representation-alignment tension between expert externalization and novice comprehension](representation-alignment-tension-expert-novice.md) — related
+- [The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful](representation-alignment-tension-expert-novice.md) — related
 - [Macro scripts foster knowledge-productive interactions: argumentation, explanations and mutual regulation](macro-scripts-foster-productive-interactions.md) — related
 - [Measuring the influence of collaboration scripts on specific argumentative processes is needed to refine process-oriented instructional support](measure-script-influence-to-refine-support.md) — related

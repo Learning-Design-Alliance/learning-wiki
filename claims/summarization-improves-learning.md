@@ -24,7 +24,7 @@ sources:
     title: "McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magliano, J. P. (2024). Summarizing versus rereading multiple documents. *Contemporary Educational Psychology, 76*, 102238. [doi:10.1016/j.cedpsych.2023.102238](https://doi.org/10.1016/j.cedpsych.2023.102238)"
     author: "McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magliano, J. P."
     q: 3
-    i: "?"
+    i: 1
     n: 295 adults
     kind: causal
     rigour: "?"
@@ -33,7 +33,7 @@ sources:
 # Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Summarization Improves Learning -->
 
@@ -45,7 +45,7 @@ Writing summaries of to-be-learned material means identifying main ideas and con
 
 `q2 i?` Group-based training in identifying a text's hierarchical structure (thesis, major concepts, supporting details) substantially improves developmental college students' summary quality relative to untrained active-reading practice, with the training effect holding equally across cognitive-ability levels, but the gain does not reliably transfer to delayed recall of the passage or to a standardized reading-comprehension test. [→ Selinger et al. 1993](#selinger-et-al-1993)
 
-`q3 i?` In a multiple-document integrated-writing task, prompting readers to summarize each source text did not improve integrated-essay quality relative to simply rereading the texts twice — rereaders scored higher on holistic essay quality and on source use/inferencing — though within the group that summarized, higher-quality summaries predicted better essays. [→ McNamara et al. 2024](#mcnamara-et-al-2024)
+`q3 i1` In a multiple-document integrated-writing task, prompting readers to summarize each source text did not improve integrated-essay quality relative to simply rereading the texts twice — rereaders scored higher on holistic essay quality and on source use/inferencing — though within the group that summarized, higher-quality summaries predicted better essays. [→ McNamara et al. 2024](#mcnamara-et-al-2024)
 
 ## Evidence
 
@@ -61,9 +61,9 @@ Selinger, B., Hutson, B., & Fortune, J. (1993). *Starting at the top: Using hier
 
 McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magliano, J. P. (2024). Summarizing versus rereading multiple documents. *Contemporary Educational Psychology, 76*, 102238. [doi:10.1016/j.cedpsych.2023.102238](https://doi.org/10.1016/j.cedpsych.2023.102238)
 
-`q3 · peer-reviewed randomized experiment` · `i? · no d/g/r/OR reported (η²/Pillai's trace on a multivariate omnibus test only)` · `n=295 adults` · `causal · r?`
+`q3 · peer-reviewed randomized experiment` · `i1 · small effect favouring rereading, η²=0.020 for holistic score and for source use and inferencing` · `n=295 adults` · `causal · r?`
 
-295 adult participants were randomly assigned to either summarize or reread five short texts on sun exposure and radiation, then wrote an integrated essay drawing on all five texts, which expert raters scored on holistic quality, argumentation, source use/inferencing, language sophistication and organization. A MANCOVA (controlling for topic/science prior knowledge and vocabulary) found a significant overall effect of condition, but in the direction opposite the claim: participants who reread scored higher than those who summarized on holistic essay score and on source use/inferencing, with no group difference on argumentation, language sophistication or organization. Within the summarizing group only, higher average summary quality (rated on inclusion of main points, details, cohesion, etc.) was a significant positive predictor of essay scores over and above prior-knowledge covariates. The authors explicitly frame this as consistent with prior work that summarization aids single-document comprehension but can hinder multi-document *integration* by biasing readers toward processing each source independently.
+295 adult participants were randomly assigned to either summarize or reread five short texts on sun exposure and radiation, then wrote an integrated essay drawing on all five texts, which two raters scored on holistic quality, argumentation, source use/inferencing, language sophistication and organization. A MANCOVA (controlling for topic/science prior knowledge and vocabulary) found a significant overall effect of condition, but in the direction opposite the claim: participants who reread scored higher than those who summarized on holistic essay score (3.13 against 2.86 on a 6-point scale) and on source use/inferencing (2.54 against 2.30 on a 4-point scale), with no group difference on argumentation, language sophistication or organization. Within the summarizing group only, higher average summary quality (rated on inclusion of main points, details, cohesion, etc.) was a significant positive predictor of essay scores over and above prior-knowledge covariates. The authors explicitly frame this as consistent with prior work that summarization aids single-document comprehension but can hinder multi-document *integration* by biasing readers toward processing each source independently.
 
 ## Studies bearing on this claim
 
@@ -84,6 +84,7 @@ McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magli
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The multivariate η² and Pillai's trace are printed as 0.43 (and 0.5), which cannot go with F(5,289) = 2.58; that F gives about 0.043, so a decimal has slipped. The univariate values in Table 4 are consistent.
 
 **The recorded evidence qualifies the claim.** Training in text structure improved the quality of summaries (Selinger et al. 1993, an unpublished conference paper), but in a multi-document writing task, summarizing each source led to worse integrated essays than simply rereading (McNamara et al. 2024). The benefit depends on what learners are asked to do with the material afterwards.
 

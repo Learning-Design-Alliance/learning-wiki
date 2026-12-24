@@ -45,7 +45,6 @@ Pearson correlation analysis of the 12 encoded survey questions (28 valid respon
 
 
 ## Related Claims
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](lpq-aided-lecture-comprehension.md) — related
 - [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
 - [LPQs were broadly reported to keep most students engaged and to motivate participation in in-person lectures](lpq-kept-students-engaged-motivated.md) — related
 - [LPQs showed limited positive impact on studying outside class, and students attending LPQ lectures more often did not feel LPQs encouraged out-of-class study](lpq-limited-out-of-class-study-impact.md) — related

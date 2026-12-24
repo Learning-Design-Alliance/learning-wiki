@@ -45,5 +45,5 @@ PIV analysis of 100 image pairs behind a 15 mm cylinder at flow velocity 0.19 m/
 
 
 ## Related Claims
-- [Students' first graphs from camcorder data had only three experimental points with no errors, improving later to about seven points with 15-20% uncertainties](student-graphs-three-points-then-fifteen-percent-uncertainty.md) — related
+- [Talented high school students' first wave graphs from their own videos had only three points, and their next had about seven with 15-20% uncertainty because the videos lacked a usable time and length calibration](student-graphs-three-points-then-fifteen-percent-uncertainty.md) — related
 - [Students compare radiation measurements as point numbers without the ±σ range, so overlapping successive measurements are treated as errors rather than as valid within statistical uncertainty](students-compare-measurements-as-point-numbers.md) — related

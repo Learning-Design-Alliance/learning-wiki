@@ -67,6 +67,6 @@ Subgroup comparison by school racial composition reported in the key findings, s
 ## Related Claims
 - [Most teachers and principals reported satisfaction with professional opportunities, school environment, and the TIF program](tif-most-educators-satisfied.md) — related
 - [Far fewer elementary principals participate in authentic, job-embedded professional learning than have access to professional development content](principals-lack-authentic-job-embedded-learning.md) — related
-- [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — related
+- [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — related
 - [Schools where principals reported fewer technology barriers had higher student access and use and higher teacher access, use, assignments, and professional development](principal-barrier-reports-track-teacher-student-technology.md) — related
 - [Teachers' lack of ICT knowledge and skills is reported as a major obstacle to ICT implementation, pointing to the need for further teacher training](teacher-ict-knowledge-gap-obstacle.md) — related

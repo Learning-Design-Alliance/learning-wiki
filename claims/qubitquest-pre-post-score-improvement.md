@@ -45,7 +45,7 @@ Phase Two evaluation with 11 undergraduate CS/SE participants completing identic
 
 
 ## Related Claims
-- [Participants who completed more levels and in-game quizzes achieved higher post-game scores](qubitquest-completion-linked-higher-scores.md) — related
+- [In an 11-person trial of QubitQuest, the four players who finished nearly all levels and all in-game quizzes averaged higher post-game scores than the group as a whole](qubitquest-completion-linked-higher-scores.md) — related
 - [The mini-game participants played most was typically the one they rated most motivating, suggesting a motivation–engagement relationship](qubitquest-motivation-engagement-relationship.md) — related
 - [The Bloch sphere mini-game ranked highest for preference, teaching effectiveness and motivation, while quantum circuits ranked lowest across all criteria](qubitquest-mini-game-rankings.md) — related
 - [Playing VENOMventure produced significant pre-to-post gains on a five-item tree-annotation knowledge quiz among 446 family participants at informal science sites.](venomventure-prepost-quiz-gains.md) — related

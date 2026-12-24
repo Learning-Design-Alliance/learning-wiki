@@ -71,7 +71,7 @@ The review attributes to Makransky et al. (2025) that a chatbot prompting studen
 - [Review reports a field experiment in which GPT access improved supported practice but was followed by poorer unaided test performance, mitigated by a guarded tutor](gpt4-access-harms-learning-after-withdrawal.md) — a narrower finding that bears on this claim
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](ai-output-error-rates-fabricated-unsafe.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
-- [Strategic cognitive offloading can support transformative learning only when the offloading decision is intentional](strategic-offloading-intentional-transformative-learning.md) — related
+- [A conceptual paper, citing one mixed-methods study, reports that strategic cognitive offloading supports transformative learning only when the decision to offload is intentional](strategic-offloading-intentional-transformative-learning.md) — related
 - [Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning](gpt-base-crutch-mechanism.md) — related
 - [Teachers experienced AI as expanding design possibilities while increasing the burden of verification and professional responsibility](ai-opportunities-and-verification-burden.md) — related
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — a narrower finding that bears on this claim

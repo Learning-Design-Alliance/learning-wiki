@@ -86,7 +86,6 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — related
 - [Students rated the VR-IWS highly usable, with a mean SUS score of 85.36](vr-iws-sus-usability-85.md) — related
 - [The VR trauma simulation is well accepted by medical students, with good usability, moderate immersion, balanced workload, and high satisfaction and technology acceptance.](vr-trauma-simulation-well-accepted.md) — related
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [MetaRoundWorm produced more positive emotional and game-experience outcomes, including higher positive affect and lower negative mood states](vr-condition-better-emotional-and-game-experience.md) — related
 - [Medical students rate immersive VR simulation for chest tube insertion training as highly usable (median SUS 82.5 of 100)](immersive-vr-chest-tube-high-usability-sus.md) — related
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related

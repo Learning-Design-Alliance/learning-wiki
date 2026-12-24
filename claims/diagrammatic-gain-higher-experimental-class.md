@@ -50,4 +50,4 @@ Descriptive results in Table 3/4 of the field testing: experimental class pretes
 ## Related Claims
 - [Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class](android-local-culture-media-improves-representation-competence.md) — related
 - [The difference in argumentative representation competence between the experimental and control classes was not significant](argumentative-difference-not-significant.md) — related
-- [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](media-scaffolding-effective-geometry-concepts.md) — related
+- [A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it](media-scaffolding-effective-geometry-concepts.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Highlighted institutions attribute Pell success to deliberate support strategies, with peer mentoring and fixed tuition associated with gains
-description: Highlighted institutions attribute Pell success to deliberate support strategies, with peer mentoring and fixed tuition associated with gains
+title: "Two colleges profiled for serving Pell students credit deliberate supports, reporting higher science-degree completion among peer-mentored students of color and higher retention after fixed tuition"
+description: "Two colleges profiled for serving Pell students credit deliberate supports, reporting higher science-degree completion among peer-mentored students of color and higher retention after fixed tuition"
 id: institutional-support-strategies-pell-success
 status: review
 generated:
@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: andrew-howard-nichols-2015
-    resource: "https://www.edtrust.org/resource/pellgradrates"
-    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates"
+    resource: "https://eric.ed.gov/?id=ED566658"
+    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1
     i: "?"
     kind: associational
     rigour: 2
   - id: andrew-howard-nichols-2015-2
-    resource: "https://www.edtrust.org/resource/pellgradrates"
-    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates"
+    resource: "https://eric.ed.gov/?id=ED566658"
+    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1
     i: "?"
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Highlighted institutions attribute Pell success to deliberate support strategies, with peer mentoring and fixed tuition associated with gains
+# Two colleges profiled for serving Pell students credit deliberate supports, reporting higher science-degree completion among peer-mentored students of color and higher retention after fixed tuition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q1`
@@ -43,7 +43,7 @@ sources:
 
 ### Andrew Howard Nichols 2015
 
-Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates
+Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658
 
 `q1 · i?` · `associational · r2`
 
@@ -53,11 +53,11 @@ Case-study profile of Smith College's AEMES program, which pairs upperclassman m
 
 ### Andrew Howard Nichols 2015 (2)
 
-Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates
+Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658
 
 `q1 · i?` · `associational · r2`
 
-Case-study profile of Western Oregon University's Western Tuition Promise Program, guaranteeing fixed tuition for four years, with about one-third of each incoming class participating. The report states "Retention rates have increased by 4 percentage points — to 72 percent"; no causal test is reported.
+Case-study profile of Western Oregon University's Western Tuition Promise Program, guaranteeing fixed tuition for four years, with about one-third of each incoming class participating. The report states "Retention rates have increased by 4 percentage points — to 72 percent"; the rate is not reported separately for Pell students or for program participants, and no causal test is reported.
 
 > "Retention rates have increased by 4 percentage points — to 72 percent — and they hope it only continues to climb as more students participate."
 

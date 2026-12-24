@@ -48,4 +48,4 @@ Pretest-posttest evaluation, with no comparison group, of a 75-minute lesson wit
 - [After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions](embedded-game-lesson-transfer-matches-game-related-performance.md) — related
 - [Fifteen minutes of playing Newton's Race produces a small but statistically significant improvement in children's conceptual understanding of Newtonian mechanics](newtons-race-small-significant-learning-effect.md) — related
 - [Older players show higher posttest and transfer scores, suggesting the game fosters learning more for older students](newtons-race-age-positive-correlation-posttest.md) — related
-- [Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations](newtons-race-transfer-limited-to-game-like-situations.md) — related
+- [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](newtons-race-transfer-limited-to-game-like-situations.md) — related

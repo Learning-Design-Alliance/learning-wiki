@@ -65,7 +65,7 @@ Process examination of intervention 1 students' written work: some drew no FBD, 
 
 
 ## Related Claims
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.](explicit-analogy-instruction-insufficient-friction.md) — related
 - [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — related
 - [Bottom calculus-based intervention 1 students scored 8.2 on reproducing the solved problem and 4.6 on the quiz problem within intervention 1](reproduction-not-transfer-bottom-students.md) — related

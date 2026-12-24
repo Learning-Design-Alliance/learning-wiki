@@ -45,7 +45,7 @@ Primary ANCOVA in this pilot randomized between-subjects study (24 undergraduate
 
 
 ## Related Claims
-- [Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly](interactive-conditions-outperform-lecture-only.md) — a narrower finding that bears on this claim
+- [Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly](interactive-conditions-outperform-lecture-only.md) — a narrower finding that bears on this claim
 - [In a 24-participant three-modality user study, learners' workflows and engagement with fundamental mechanics problems varied across instructional modalities](workflows-vary-across-mr-et-tc-modalities.md) — related
 - [Mixed Reality showed the largest normalized learning gain (g = .57), and only the MR group improved reliably from baseline to post-test](mr-largest-normalized-gain-within-group.md) — related
 - [ET and MR conditions produced the highest quiz scores, though no statistical test is reported](et-mr-highest-quiz-scores.md) — related

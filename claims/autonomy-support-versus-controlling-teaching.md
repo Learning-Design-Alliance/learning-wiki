@@ -12,16 +12,16 @@ newest_evidence: 2017
 source_checked: 2026-11-05
 sources:
   - id: jennifer-d-moss-2017
-    resource: "https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
-    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
+    resource: "https://eric.ed.gov/?id=EJ1251923"
+    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923"
     author: Jennifer D. Moss
     q: 1
     i: "?"
     kind: theoretical
     rigour: 2
   - id: jennifer-d-moss-2017-2
-    resource: "https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
-    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
+    resource: "https://eric.ed.gov/?id=EJ1251923"
+    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923"
     author: Jennifer D. Moss
     q: 1
     i: "?"
@@ -44,7 +44,7 @@ sources:
 
 ### Jennifer D. Moss 2017
 
-Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/
+Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923
 
 `q1 · i?` · `theoretical · r2`
 
@@ -54,7 +54,7 @@ The article's SDT section presents autonomy-supportive strategies, attributed to
 
 ### Jennifer D. Moss 2017 (2)
 
-Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/
+Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923
 
 `q1 · i?` · `theoretical · r2`
 

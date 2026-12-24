@@ -48,7 +48,7 @@ Iterative calibration runs over the scripted-persona suites (§5, Results), summ
 ## Related Claims
 - [The first billed calibration run failed both pedagogy gates badly, with a 43% earnest revise rate and 54% reported hint-ceiling compliance](first-run-failed-pedagogy-gates.md) — related
 - [Classroom deployments report faster help and higher perceived understanding when assistance emphasizes explanation, pseudocode, and staged hints while withholding final solutions by default](tutoring-deployment-outcome-signals.md) — a broader claim this one bears on
-- [An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance](llm-tutor-full-compliance-four-gates.md) — related
+- [After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved](llm-tutor-full-compliance-four-gates.md) — related
 - [On the same frozen base, TEI@4 beats both DTR@4 and Greedy on Δ Solve Rate, leak rate, and composite R_total at no training cost](tei4-beats-dtr4-and-greedy-same-base.md) — related
 - [Ped. Think Reward achieves the best tutoring performance among trained models, and Thinking Reward is most effective when combined with pedagogical prompting](thinking-reward-needs-pedagogical-prompting.md) — related
 - [Half of the apparent ceiling violations in the first run were auditor grounding rejections, not over-help; real ceiling compliance was about 77%](auditor-artifact-real-compliance-77.md) — related

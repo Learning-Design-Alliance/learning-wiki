@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2502.14217"
     title: "Saniya Vahedian Movahed and Fred Martin. (2025). Ask Me Anything: Exploring children's attitudes toward an age-tailored AI-powered chatbot. arXiv. https://arxiv.org/abs/2502.14217 [doi:10.48550/arxiv.2502.14217](https://doi.org/10.48550/arxiv.2502.14217)"
     author: Saniya Vahedian Movahed and Fred Martin
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Some children in a K-8 school study used a 'trust test' strategy, asking a chatbot questions they already knew the answers to, to evaluate it as a credible information source
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some of the 63 K-8 students who used the chatbot at one school posed questions to AMA for which they already knew the answers, which the authors interpret as first-hand experimentation that potentially reinforced their trust in the chatbot when it answered correctly. [→ Saniya Vahedian Movahed and Fred Martin 2025](#saniya-vahedian-movahed-and-fred-martin-2025)
+`q1 i?` Some of the 63 K-8 students who used the chatbot at one school posed questions to AMA for which they already knew the answers, which the authors interpret as first-hand experimentation that potentially reinforced their trust in the chatbot when it answered correctly. [→ Saniya Vahedian Movahed and Fred Martin 2025](#saniya-vahedian-movahed-and-fred-martin-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Saniya Vahedian Movahed and Fred Martin. (2025). Ask Me Anything: Exploring children's attitudes toward an age-tailored AI-powered chatbot. arXiv. https://arxiv.org/abs/2502.14217 [doi:10.48550/arxiv.2502.14217](https://doi.org/10.48550/arxiv.2502.14217)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative analysis of conversation transcripts and observations from the exploratory K-8 study found that when children queried AMA with questions to which they already knew the answers, they "engaged in a form of first-hand experimentation, potentially reinforcing their trust in the chatbot when it provided correct responses."
 

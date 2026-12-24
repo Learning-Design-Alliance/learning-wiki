@@ -64,7 +64,7 @@ A quasi-experimental classroom study in which 109 seventh-grade mathematics stud
 - [Students often possess relevant mathematical knowledge but fail to apply or interpret it in physics problem contexts](math-knowledge-fails-to-transfer-to-physics.md) — related
 - [Net force performance declined from pre-test to post-test in one uncontrolled pre-post study; classroom-analogous questions were answered correctly, distant transfer questions were answered incorrectly, and the context-bound state of reasoning was absent by post-test](net-force-context-bound-decline.md) — related
 - [Students cannot reliably solve complex well-structured problems by reasoning without applying memorized algorithms](algorithms-required-complex-problems.md) — reports the opposite
-- [FCP produced significantly higher post-test scores than CTM for rational expressions, while CTM produced significantly higher scores for factorization](fcp-beats-ctm-rational-expressions-loses-factorization.md) — related
+- [In a two-class comparison in college algebra, the flipped class scored higher than the conventionally taught class on rational expressions but lower on factorization](fcp-beats-ctm-rational-expressions-loses-factorization.md) — related
 - [PF students show better knowledge retention than DI students on a delayed post-test two weeks later](pf-better-retention-delayed-post-test-python.md) — related
 - [Only a subset of prior productive failure studies varied instruction order while varying nothing else](prior-pf-studies-confounded-order.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — related

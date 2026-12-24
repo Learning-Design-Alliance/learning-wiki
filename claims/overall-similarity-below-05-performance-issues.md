@@ -44,4 +44,4 @@ Figure 3 analysis of overall similarity (coefficient-significance weighted, cost
 ## Related Claims
 - [Selecting a pre-trained model from the most contextually similar training institution (MSTI) improves predictive performance over random model selection without improving fairness](msti-selection-improves-performance-over-random.md) — related
 - [Sequential training over two institutions selected by demographic similarity improves model fairness without compromising performance, and the larger the initial unfairness the stronger the mitigation](sequential-training-improves-fairness-without-performance-loss.md) — related
-- [Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)](transfer-depends-on-context-closeness.md) — related
+- [Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer](transfer-depends-on-context-closeness.md) — related

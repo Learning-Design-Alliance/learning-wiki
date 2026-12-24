@@ -68,8 +68,7 @@ Same five-run reliability analysis computed at the rubric-cell (item×student) l
 ## Related Claims
 - [The benchmark procedure is stable under stochastic decoding, with a maximum accuracy standard deviation of 0.43% over 20 repeated runs](cdpk-benchmark-stability-0-43-percent-sd.md) — related
 - [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned totals (R2 = 0.91), while per-problem agreement is lower (R2 = 0.61–0.85)](ai-total-scores-align-with-ta-grades-chemistry-exam.md) — related
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
 - [Multimodal LLMs grading handwritten student work achieved κ = 0.90 on arithmetic but κ ≈ 0.47 on interpreting student illustrations](multimodal-llm-grading-kappa-arithmetic-illustrations.md) — related
 - [AI scoring consistency approaches or exceeds 90% for most rubric items, but spelling is replaced by a deterministic LanguageTool-based approach achieving 68% accuracy with 100% consistency](ai-consistency-high-except-spelling-languagetool-replacement.md) — related
@@ -86,7 +85,7 @@ Same five-run reliability analysis computed at the rubric-cell (item×student) l
 - [AI-assisted grading achieves high precision for identifying passing exams but low recall, meaning failing grades still require human grading](high-precision-low-recall-ai-pass-fail.md) — related
 - [Psychometric measures can be used, without reference to ground truth, to iteratively improve an AI grading rubric by identifying outlier rubric items](psychometric-rubric-refinement-ai-grading.md) — related
 - [Self-consistency mode scores outperform individual grading runs for all three problems](self-consistency-mode-beats-individual-runs.md) — related
-- [AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load](ai-grading-accuracy-workload-tradeoff.md) — related
+- [On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth](ai-grading-accuracy-workload-tradeoff.md) — related
 - [A configured AI agent produces highly consistent Angoff ratings across six repeated runs (Cronbach's α = 0.911, average-measure ICC = 0.963)](ai-agent-consistent-angoff-ratings-across-runs.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Repeat AI scoring of the same transcripts is stable for history taking and total score but less stable for communication](ai-scoring-repeat-stability-communication-weaker.md) — a narrower finding that bears on this claim

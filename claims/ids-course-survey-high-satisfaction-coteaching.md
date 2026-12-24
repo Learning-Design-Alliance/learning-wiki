@@ -45,5 +45,4 @@ End-of-course survey administered to registered students, with perception items 
 
 
 ## Related Claims
-- [Second-year students rate a co-taught interdisciplinary biophysics course highly, with 91% positive overall ratings over six years](current-topics-biophysics-high-student-satisfaction.md) — related
 - [Students responded positively, but more weakly, to the course's collaborative learning than to its other aspects, which the authors attribute to cross-major interaction challenges.](ids-course-collaborative-learning-weaker-rating.md) — related

@@ -101,7 +101,7 @@ This pattern is scoped to restructuring content across disciplines. It is not a 
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](../claims/section-counts-show-interleaved-checkpoints.md) [~W]
+- [A redesigned introductory programming course interleaved short concept and procedure sections with coding practice throughout its main phase (33 application, 25 procedure and 17 concept sections); effects on learning were not measured](../claims/section-counts-show-interleaved-checkpoints.md) [~W]
 - [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W]
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](../claims/gcc-teaching-themes-program-director-survey.md) [~M]
 - [First-year students exposed to a new curriculum outperformed old-curriculum counterparts in basic sciences on pooled pretested Progress Test items](../claims/new-curriculum-basic-sciences-pooled-superiority.md) [~M]

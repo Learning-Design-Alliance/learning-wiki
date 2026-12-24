@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking"
-description: "In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking"
+title: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
+description: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
 id: classroom-activities-interventions-improve-divergent-thinking
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking
+# In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
@@ -67,7 +67,7 @@ The review cites a large-scale review identifying pedagogical features that "app
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related
 - [Research-led creativity training for teachers enhances children's divergent thinking and moves teachers' conceptions closer to researchers' definitions](teacher-creativity-training-enhances-children-divergent-thinking.md) — a broader claim this one bears on

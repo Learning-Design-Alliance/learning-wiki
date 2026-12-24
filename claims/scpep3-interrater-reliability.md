@@ -50,7 +50,7 @@ Inter-rater reliability analysis on a subsample of 59 children with ASD (ages 2�
 - [sCPEP-3 scores show convergent validity, correlating positively and in expected directions with the GDO-R and VABS and negatively with most CARS subscales](scpep3-convergent-validity.md) — related
 - [The sCPEP-3 subtests and composites show acceptable-to-good internal consistency in a mainland Chinese ASD sample, with Cronbach's alphas from 0.77 to 0.96 for Performance subtests and 0.94 to 0.98 for composites](scpep3-internal-consistency-mainland-china.md) — related
 - [sCPEP-3 Performance Test scores are stable over time, with test-retest correlations from 0.73 to 0.98 in a subsample of 62 children with ASD](scpep3-test-retest-reliability.md) — related
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [Confirmatory factor analysis supports the three-factor structure (Communication, Motor, Maladaptive Behavior) of the sCPEP-3 Performance Test, though RMSEA (0.16) exceeded the stated cutoff](scpep3-factorial-validity-cfa.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related

@@ -44,7 +44,7 @@ The article's implementable recipe is to run "2 weekly lessons of sciences of th
 
 ## Claims
 
-- [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](../claims/active-breaks-improve-objective-study-tests.md) [+W]
+- [A 12-week program of classroom physical activity breaks with nutrition education improved adolescents' objective study-test performance (comprehension and memorization) compared with regular science lessons](../claims/active-breaks-improve-objective-study-tests.md) [+W]
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](../claims/active-breaks-improve-physical-fitness.md) [+W]
 - [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](../claims/active-breaks-improve-study-approach-qas.md) [+W]
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](../claims/active-breaks-increase-scholastic-self-efficacy.md) [+W]

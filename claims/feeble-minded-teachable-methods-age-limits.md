@@ -46,6 +46,6 @@ The reviewer reports Major's position in this 1909 monograph: that "weak-minded 
 
 
 ## Related Claims
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](high-dosage-tutoring-accelerated-growth-at-risk.md) — related
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](high-dosage-tutoring-accelerated-growth-at-risk.md) — related
 - [Grouping pupils by mental age is not a reliable means of ensuring proper educational treatment](mental-age-grouping-unreliable-for-educational-treatment.md) — related
 - [Feeble-mindedness physically represents arrested development of the entire organism and is distinct from mental disease](feeble-mindedness-arrested-development-distinct-from-disease.md) — related

@@ -51,5 +51,4 @@ Questionnaire survey administered to all 23 students of the Experimental class, 
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [Most surveyed participants reported they had not enjoyed mathematics classes in the past](past-math-class-enjoyment-negative.md) — related
-- [In an A-level mechanics revision lesson using multiple representations, the majority of the 25 surveyed students agreed the lesson deepened their understanding and recommended the strategy](mr-mechanics-revision-lesson-positive-feedback.md) — related
 - [Students agreeing that virtual experiments make practical work more enjoyable tend to obtain higher module grades, and students replying that remote experiments are not effective for teaching collaboration tend to obtain lower grades](enjoyment-grade-correlation.md) — related

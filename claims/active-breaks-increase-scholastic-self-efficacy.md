@@ -46,7 +46,7 @@ Controlled study of 100 students (EG n = 50, CG n = 50) randomly assigned; two-w
 
 ## Related Claims
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
-- [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](active-breaks-improve-objective-study-tests.md) — related
+- [A 12-week program of classroom physical activity breaks with nutrition education improved adolescents' objective study-test performance (comprehension and memorization) compared with regular science lessons](active-breaks-improve-objective-study-tests.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Twelve weeks of daily active breaks significantly improved psychological resilience in management students, with a significant Group × Time interaction favouring the experimental group](active-breaks-improve-resilience-management-students.md) — related

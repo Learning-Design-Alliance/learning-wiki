@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed
-description: Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed
+title: "A review of blogging studies found mostly positive student feelings and interest, but largely from self-report, and one of four controlled studies found no gain in motivation"
+description: "A review of blogging studies found mostly positive student feelings and interest, but largely from self-report, and one of four controlled studies found no gain in motivation"
 id: blogging-positive-engagement-mixed-experimental
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed
+# A review of blogging studies found mostly positive student feelings and interest, but largely from self-report, and one of four controlled studies found no gain in motivation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -56,7 +56,7 @@ Carlos R. del Blanco, Ivan García-Magariño. (2018). The use of blogs in the ed
 
 `q2 · i?` · `review · r3`
 
-Review synthesis of the four experimental engagement studies. Three (Yang & Chang, Papastergiou et al., Chhabra & Sharma) found positive perceptions, but the review states Hsu & Wang "showed that the use of blogs did not improve the students’ learning motivation".
+Review synthesis of the four experimental engagement studies. Three (Yang & Chang, Papastergiou et al., Chhabra & Sharma) found positive perceptions, although in Yang & Chang both groups blogged and only the comment feature differed. The review states Hsu & Wang "showed that the use of blogs did not improve the students’ learning motivation".
 
 > "However, the study conducted by Hsu & Wang (2011) showed that the use of blogs did not improve the students’ learning motivation."
 

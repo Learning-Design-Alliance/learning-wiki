@@ -47,6 +47,6 @@ Focus group finding coded under the domain specific expertise factor; students s
 ## Related Claims
 - [In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this](student-tutors-cognitive-congruency-focus-group.md) — related
 - [No achievement difference between staff- and peer-tutored groups in the first curriculum year](no-achievement-difference-year-one-peer-staff.md) — related
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Students taught by rigorously selected and well trained student tutors show no significant achievement differences from students taught by staff tutors in first-year PBL courses](student-tutors-no-achievement-difference-pbl.md) — related
 - [High-attendance, high-achieving students made good use of tutor feedback to explain automated feedback that was difficult to understand](hh-group-tutor-feedback-explains-automatic-feedback.md) — related

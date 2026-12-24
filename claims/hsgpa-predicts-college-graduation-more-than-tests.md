@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A one standard deviation increase in unweighted high school GPA, controlling for test scores and advanced coursework, was associated with a 15 percentage point increase in four-year college graduation, versus 7 percentage points for test scores. [→ Melissa Roderick 2009](#melissa-roderick-2009)
+`q2 i?` Among Chicago graduates who enrolled in a four-year college immediately after high school, a one standard deviation increase in unweighted high school GPA, controlling for test scores and advanced coursework, was associated with a 15 percentage point increase in four-year college graduation, versus 7 percentage points for test scores. [→ Melissa Roderick 2009](#melissa-roderick-2009)
 `q2 i?` An unweighted GPA of 3.0 is a key college readiness benchmark, giving students a 50 percent or greater likelihood of graduating from a four-year college within six years. [→ Melissa Roderick 2009 (2)](#melissa-roderick-2009-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Melissa Roderick, Jenny Nagaoka, and Vanessa Coca. (2009). College Readiness for
 
 `q2 · i?` · `associational · r2`
 
-The authors' own analysis of Chicago Public Schools graduates used National Student Clearinghouse data on four-year enrollment and six-year graduation, modeled on unweighted GPA, honors/AP course-taking, and eleventh-grade test scores. GPA's association (15 percentage points) exceeded test scores' (7 percentage points); no standardized effect size is printed.
+The authors' own analysis of Chicago Public Schools graduates used National Student Clearinghouse data on four-year enrollment and on six-year graduation among those who enrolled in a four-year college immediately after high school, modeled on unweighted GPA, honors/AP course-taking, and eleventh-grade test scores. GPA's association (15 percentage points) exceeded test scores' (7 percentage points); no standardized effect size is printed.
 
 > "A one standard deviation increase in GPA, controlling for test scores and participation in advanced coursework, was associated with a 15 percentage point increase in the chances of four-year college graduation, while a one standard deviation increase in achievement test scores was linked with only a 7 percentage point increase in those chances."
 

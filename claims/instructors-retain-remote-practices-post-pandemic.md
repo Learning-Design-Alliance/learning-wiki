@@ -46,7 +46,7 @@ Qualitative coding of open-response survey data; the article reports "Eight inst
 
 ## Related Claims
 - [Home-based Arduino experiments with video-call support were found easier for supporting open inquiry than structured inquiry would have been, though some support types were less efficient remotely](video-call-support-open-inquiry-easier-than-cookbook.md) — related
-- [Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
+- [In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
 - [Simulations were the most commonly referenced successful strategy in the emergency remote transition of physics labs](simulations-most-common-remote-lab-success.md) — related
 - [Instructors judged the open projects a good introduction to experimentation but noted students under-analyzed their data and mentoring difficulty](instructors-report-upsides-and-mentoring-difficulty.md) — related
 - [The authors identify three course-design factors as vital to pandemic resilience: fully open inquiry, Arduinos as measurement tools, and flipped instruction](three-factors-pandemic-resilience-lab-course.md) — related

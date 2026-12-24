@@ -5,6 +5,20 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (night) · The claim check behind principle and pattern pages is finished
+
+- **630 more articles read** (arXiv and ERIC finds), 718 claim readings: 279 faithful, 399 corrected, 40 removed. With part 1 that is
+  **4,452 of 5,370 studies and 6,250 claims: 37% faithful, 59% corrected, 4% removed.** 915 studies could not be fetched. 464 edits on principle
+  and pattern pages follow the claims; markers with no claim link beside them fell from 180 to 64.
+- **Blind check of the corrections:** 60 corrected claims drawn at random (40 from part 1, 20 from part 2) were judged against their
+  articles by five fresh readers who did not know what had been changed. 49 faithful, 11 with a minor slip, none that would mislead (so
+  probably under 6% of corrected claims do). The six slips worth fixing are fixed.
+- **Eight claims counted one study twice**, as a preprint and its later version or as two articles on one experiment; each now has it once.
+- **Still unchecked:** `pd-implemented-with-high-fidelity-95-hour-contrast`, `pthv-home-visits-improve-attendance-slightly`,
+  `smtv-better-retention-test` and four `pals-*` claims (the text found was another document); about 15 entries that cite a journal
+  editorial for another paper's finding (`eval/source-validity/reader-notes.ndjson` names the originals); at least 328 entries on 274
+  claims that rest on an abstract.
+
 ## 2026-12-24 (later) · Pages that lean on claims with a contrary study reread
 
 - 33 of the 224 claims above met an independent study with an opposite result. The **84 principle and pattern pages** that cite them were

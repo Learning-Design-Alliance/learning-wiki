@@ -46,5 +46,5 @@ Author's stated rationale (type e) for including such problems in an introductor
 
 ## Related Claims
 - [A class of kinematic problems whose general analysis lies beyond undergraduate level can still play an important role in introductory courses because symmetry features allow easy solutions](symmetry-features-easy-solutions-introductory-kinematics.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related
 - [Students at all levels struggled drawing kinematics graphs for the cycloid descent: only 𝑥(𝑡) was drawn well by every group, many treated the accelerations as constant, and the 𝑎𝑦 sign flip was rarely recognized](kinematics-graphing-difficulties-brachistochrone.md) — related

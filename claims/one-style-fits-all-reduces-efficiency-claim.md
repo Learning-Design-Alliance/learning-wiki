@@ -45,7 +45,7 @@ A theoretical argument in the introduction, not an empirical test: the authors a
 
 
 ## Related Claims
-- [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — related
+- [A proposed web-based tutor is designed to adapt content, presentation method and learner level during training from learner feedback; it was not tested](dynamic-adaptation-during-training-feedback.md) — related
 - [Goddard's book argues that intelligence level is the determining factor in human efficiency, with other traits treated as subsidiary](goddard-intelligence-determining-factor-efficiency.md) — related
 - [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
 - [Metacognitive awareness is weakly correlated with intelligence and independently predicts performance (review-reported)](metacognitive-awareness-independently-predicts-performance.md) — related

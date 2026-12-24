@@ -46,7 +46,7 @@ Course-level outcome data from the online mechanics course launched Summer 2018,
 
 ## Related Claims
 - [Introducing Physics Invention Tasks into a large-enrollment calculus-based mechanics course coincided with an improvement in FCI normalized gain in a historical comparison](pit-introduction-improved-fci-normalized-gain.md) — related
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](ipls-biological-focus-no-fci-decrease.md) — related
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](ipls-biological-focus-no-fci-decrease.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Traditional curriculum students significantly outperform Matter & Interactions students on the FCI post-test in introductory mechanics.](traditional-curriculum-higher-fci-posttest-than-mi.md) — related

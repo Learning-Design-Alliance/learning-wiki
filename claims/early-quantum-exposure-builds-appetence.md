@@ -46,7 +46,7 @@ The article's stated rationale, offered as an assertion in the abstract with no 
 
 ## Related Claims
 - [Scaffolded play in Quantum Odyssey enables learners to intuitively work with established QIS topics without prior mathematics or physics exposure](visual-intuition-without-mathematics-quantum-concepts.md) — possibly the same claim (merge candidate)
-- [Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills](games-quantum-literacy-engagement.md) — related
+- [Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it](games-quantum-literacy-engagement.md) — related
 - [The authors posit that QP's entirely visual nature enhances understanding of quantum theory by lowering the technical barrier, making it suitable for high-school introduction](qp-visual-approach-lowers-technical-barrier.md) — related
 - [High school students reported that exploring quantum optical phenomena before mathematical models were introduced helped their understanding and mastery of quantum computing material](experiments-before-mathematics-student-reported-mastery.md) — related
 - [Teaching quantum computing is reported to face challenges including counter-intuitive principles, advanced mathematics, scarce beginner materials, and misconceptions](quantum-computing-teaching-challenges.md) — related

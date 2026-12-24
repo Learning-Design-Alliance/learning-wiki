@@ -12,8 +12,8 @@ newest_evidence: 2026
 source_checked: 2026-10-20
 sources:
   - id: mohammad-amanlou-2026
-    resource: "https://github.com/MohammadAmanlou/Guided-LLM-Scaffolding"
-    title: "Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://github.com/MohammadAmanlou/Guided-LLM-Scaffolding"
+    resource: "https://doi.org/10.48550/arXiv.2606.01375"
+    title: "Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://doi.org/10.48550/arXiv.2606.01375"
     author: Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak
     q: 2
     i: 3
@@ -37,7 +37,7 @@ sources:
 
 ### Mohammad Amanlou 2026
 
-Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://github.com/MohammadAmanlou/Guided-LLM-Scaffolding
+Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://doi.org/10.48550/arXiv.2606.01375
 
 `q2 · i3` · `causal · r2`
 
@@ -52,7 +52,7 @@ Manipulation check comparing the two LLM-access groups across Practices 2–4, w
 - [A scaffolded AI Study Coach produced no assignment-performance or concept-inventory advantage over unrestricted AI use in a master's programming course pilot](scaffolded-coach-no-assignment-performance-advantage.md) — related
 - [Unguarded answer-giving AI harmed unaided exam performance while a guarded version of the same model erased the harm (Bastani et al., 2025, as reported)](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [The Coach's hint budget was managed poorly: students split into early-spenders and savers, and within the Coach condition only those with a deliberate hint strategy scored higher](hint-budget-mismanaged-two-patterns.md) — related
-- [Learning-by-teaching an LLM improved assignment and project performance versus historical cohorts, but not exam performance, in an undergraduate CS course](learning-by-teaching-llm-improves-assignments-projects.md) — related
+- [An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts](learning-by-teaching-llm-improves-assignments-projects.md) — related
 - [In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training](studentsim-socratic-case-beats-prompted-frontier-llm.md) — related
 - [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) — related
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related

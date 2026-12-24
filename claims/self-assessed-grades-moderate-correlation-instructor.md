@@ -66,6 +66,6 @@ Distribution analysis of self-assessed versus instructor-assigned grades (Fig. 2
 ## Related Claims
 - [Self-assessed creative performance and self-assessed idea creativity are moderately correlated but empirically distinct judgments](performance-and-idea-self-assessments-moderately-related.md) — related
 - [Teacher-assigned grades show moderate-to-strong correlations with external performance measures and predict long-term outcomes (review-reported)](grades-correlate-external-measures-review.md) — related
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [Approximately two-thirds of simulation participants assigned themselves lower scores than their instructors assigned them in formative self-assessment](simulation-self-assessment-lower-than-instructor.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation
-description: Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation
+title: "One of two undergraduate classes using a tutorial that combined conceptual and quantitative reasoning outscored the conceptual-only class on most questions, and the class with weaker pre-test scores did not"
+description: "One of two undergraduate classes using a tutorial that combined conceptual and quantitative reasoning outscored the conceptual-only class on most questions, and the class with weaker pre-test scores did not"
 id: undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation
+# One of two undergraduate classes using a tutorial that combined conceptual and quantitative reasoning outscored the conceptual-only class on most questions, and the class with weaker pre-test scores did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Undergraduate results from the hybrid QuILT showed differences for different classes, with benefit from integration depending on prior conceptual understanding. [→ Paul D. Justice 2025](#paul-d-justice-2025)
+`q2 i?` On most post-test questions, undergraduate class B, which had the higher pre-test scores, did better with the hybrid tutorial than the class using the conceptual tutorial, while class A, with low pre-test scores, did worse on many of the harder questions; the authors suggest cognitive overload in the less prepared class. [→ Paul D. Justice 2025](#paul-d-justice-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Paul D. Justice, Emily Marshman and Chandralekha Singh. (2025). A Framework for 
 
 `q2 · i?` · `causal · r1`
 
-Comparison of junior/senior physics majors across two hybrid QuILT course groups and a conceptual QuILT group using identical conceptual pre-/post-tests; the article reports that for undergraduates "the results showed differences for different classes" and interprets weaker-preparation classes as lacking a sufficient first coat from lecture-based instruction.
+Comparison of junior/senior physics majors across two hybrid QuILT course groups and a conceptual QuILT group using identical conceptual pre-/post-tests; the article reports that for undergraduates "the results showed differences for different classes" and interprets the weaker class as lacking a sufficient first coat from lecture-based instruction. The classes had 15 to 26 students, came from different years and had different instructors, and the authors reported descriptive statistics without significance tests. From pre-test to post-test, class A rose from 27% to 70% and class B from 48% to 88%.
 
 > "For undergraduates, the results showed differences for different classes."
 

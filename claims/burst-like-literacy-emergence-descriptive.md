@@ -43,6 +43,6 @@ Descriptive thematic finding from the single-site observational pilot (54 episod
 
 
 ## Related Claims
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — a broader claim this one bears on
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](equifinality-metacognitive-trajectories.md) — a broader claim this one bears on
 - [Emotional variability in L2 learning episodes is primarily intraindividual (62–68%), with modest lag-1 inertia (r ≈ .17–.19) and weak long-term trends or weekly cycles](l2-emotion-variability-within-person-inertia-modest.md) — related
 - [Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion](affective-reinforcement-stabilizes-engagement-structure.md) — related

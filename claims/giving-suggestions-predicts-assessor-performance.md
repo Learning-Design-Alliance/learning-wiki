@@ -48,7 +48,7 @@ In the same hierarchical multiple regression (Table 4 is headed N = 187, althoug
 ## Related Claims
 - [Receiving positive affective feedback from peers is a significant predictor of assessees' project performance](receiving-positive-affective-feedback-predicts-assessee-performance.md) — related
 - [Giving feedback that identifies problems in peers' work is a significant predictor of assessors' own project performance](giving-problem-identification-feedback-predicts-assessor-performance.md) — related
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Giving cognitive feedback to peers was associated with assessors' own project scores, while receiving it was not associated with assessees' scores](cognitive-feedback-benefits-assessors-not-assessees.md) — related
 - [Peer grading behaviors do not significantly predict project performance for assessors or assessees](peer-grading-not-significant-predictor.md) — related
 - [The act of giving peer feedback has greater impact on student learning gain than the mark or feedback received from a peer assessor](giving-peer-feedback-outweighs-receiving.md) — a broader claim this one bears on

@@ -40,7 +40,7 @@ The article proposes a project-based learning framework in which students work i
 
 ### Claims
 
-- [In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints](../claims/student-team-built-ros2-disassembly-ecosystem-seven-sprints.md) [+W]
+- [A one-semester robotics project paired front-loaded short teaching sessions ('schools') with seven two-week Scrum sprints in which a student team built a robot disassembly system; learning outcomes were not measured](../claims/student-team-built-ros2-disassembly-ecosystem-seven-sprints.md) [+W]
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running the semester-spanning Scrum project courses as team projects launched from industry-relevant problems, sustained through incremental MVP development across sprints with milestone feedback, culminating in a working product such as the ROS2 disassembly ecosystem

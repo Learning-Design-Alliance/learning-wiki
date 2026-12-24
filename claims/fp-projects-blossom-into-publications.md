@@ -45,7 +45,6 @@ The authors' account of program outcomes, illustrated by enumerated examples: mu
 
 
 ## Related Claims
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — a narrower finding that bears on this claim
 - [Capstone projects produced scholarly outputs including conference presentations and publications](capstone-scholarly-outputs.md) — related
 - [Mentoring FP projects helped a new faculty member integrate into the department and expand her research network](fp-faculty-integration-moses-vignette.md) — related
 - [Early research involvement integrated a former student into the physics community and supported her path to a research career](fp-vignette-community-and-career-integration.md) — related

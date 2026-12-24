@@ -47,5 +47,5 @@ Qualitative survey excerpts and informal interviews from the pilot classroom les
 ## Related Claims
 - [Students reported that the 3D simulation improved their visualization and understanding of satellite motion](ejs-3d-simulation-improved-student-visualization.md) — related
 - [Focus group students attributed the value of the EJS model to visualizing the 1st Law and questioned its connection to real-life situations](fgd-simulation-visualization-first-law-not-real-life.md) — related
-- [Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences](direct-interactive-visualization-effective-pilot.md) — a broader claim this one bears on
+- [In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure](direct-interactive-visualization-effective-pilot.md) — a broader claim this one bears on
 - [Interactive gravity simulations with student-proposed models helped fifteen grade 11 students understand that a mass creates the gravitational field and potential, which paper representations had not made clear](gravity-simulation-shows-mass-creates-field-grade11.md) — related

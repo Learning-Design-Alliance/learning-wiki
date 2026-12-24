@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student-proposed course projects turn out to be the most successful projects
-description: Student-proposed course projects turn out to be the most successful projects
+title: "Lecturers on data science courses for engineers noticed that projects proposed by the students themselves tended to be the most successful"
+description: "Lecturers on data science courses for engineers noticed that projects proposed by the students themselves tended to be the most successful"
 id: student-proposed-projects-most-successful
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Student-proposed course projects turn out to be the most successful projects
+# Lecturers on data science courses for engineers noticed that projects proposed by the students themselves tended to be the most successful
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In project-oriented DS courses, projects proposed by the students themselves are the most successful. [→ Felipe Tobar 2021](#felipe-tobar-2021)
+`q1 i?` The lecturers of project-oriented data science courses report noticing that projects proposed by the students themselves turned out the most successful, which they put down to motivation. [→ Felipe Tobar 2021](#felipe-tobar-2021)
 
 ## Evidence
 

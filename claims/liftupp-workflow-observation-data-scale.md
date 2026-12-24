@@ -47,5 +47,5 @@ Descriptive report from the Liverpool dentistry deployment of the workflow-based
 
 ## Related Claims
 - [Student satisfaction with assessment & feedback and organization & management markedly improved after LiftUpp's introduction](liftupp-nss-satisfaction-improvement.md) — related
-- [Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
+- [Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [Simulated Human-in-the-Loop workflow reduces required full human scoring of written productions by at least 50%](hitl-workflow-reduces-human-scoring-workload-50-percent.md) — related

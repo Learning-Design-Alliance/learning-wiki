@@ -46,8 +46,8 @@ Analytical discussion in the reliability section of the paper, drawing on classi
 
 
 ## Related Claims
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
-- [Standardized test data proved too statistically unreliable for determining individual teacher effectiveness, and support for its use is waning](test-based-teacher-effectiveness-unreliable.md) — related
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](if-at-exams-good-reliability.md) — related
+- [A policy brief states that standardized test data are too statistically unreliable for judging individual teachers' effectiveness and that support for this use is waning](test-based-teacher-effectiveness-unreliable.md) — related
 - [Mood-related measures (contentedness, smiling, fidgetiness) did not vary systematically across the reliable and unreliable conditions](mood-measures-did-not-vary-across-conditions.md) — related
 - [A low alpha for the dependent variable leaves the unstandardized regression coefficient unbiased but attenuates the standardized coefficient and reduces statistical power](low-alpha-dependent-variable-bias-and-power.md) — possibly the same claim (merge candidate)
 - [Defining facilitation as speech produced by facilitators imposes a low performance ceiling on predictive facilitative models](facilitator-speech-definition-performance-ceiling.md) — a narrower finding that bears on this claim

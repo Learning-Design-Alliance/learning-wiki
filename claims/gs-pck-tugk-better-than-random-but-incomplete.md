@@ -45,7 +45,7 @@ Summary analysis of the PCK task in which 25 graduate students selected the most
 
 
 ## Related Claims
-- [Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties](group-work-improves-gs-pck-tugk.md) — related
+- [Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty](group-work-improves-gs-pck-tugk.md) — related
 - [Graduate students' ability to identify common introductory difficulties was context dependent, e.g., for area-under-curve difficulties](gs-pck-context-dependent-tugk.md) — a narrower finding that bears on this claim
 - [Graduate students identified moderate introductory difficulties better than major ones on the TUG-K](major-difficulties-identified-worse-than-moderate.md) — related
 - [Very few graduate students identified the common introductory difficulty that graphs of time dependence of variables corresponding to the same motion should look the same](same-motion-graph-difficulty-rarely-identified.md) — related

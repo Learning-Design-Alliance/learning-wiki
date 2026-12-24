@@ -31,7 +31,7 @@ sources:
 
 `q2 i?` After the policy, math classes became more homogeneous in incoming math ability for both low- and high-ability students, with the largest decline in heterogeneity among students just below the national median. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
 
-`q3 i?` The policy induced a change in school organization: algebra classes were tracked by students' entering math skills. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
+`q2 i?` The policy induced a change in school organization: algebra classes were tracked by students' entering math skills. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
 
 ## Evidence
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3102/0013189x20902110"
     title: "Allensworth, E. M., & Clark, K. (2020). High School GPAs and ACT Scores as Predictors of College Completion: Examining Assumptions about Consistency across High Schools. *Educational Researcher, 49*(3), 198–211. https://consortium.uchicago.edu/publications/high-school-gpas-and-act-scores-as-predictors-of-college-completion [doi:10.3102/0013189x20902110](https://doi.org/10.3102/0013189x20902110)"
     author: "Allensworth, E. M., & Clark, K."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
@@ -32,12 +32,12 @@ sources:
 # Students with the same HSGPA or the same ACT score graduate from college at different rates depending on which high school they attended
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` There is significant high school variance in graduation rates within every HSGPA bin and considerable variance within ACT bins. [→ Allensworth 2019](#allensworth-2019)
+`q2 i?` There is significant high school variance in graduation rates within every HSGPA bin tested, and smaller but still considerable variance within ACT bins. [→ Allensworth 2019](#allensworth-2019)
 
 `q2 i?` College graduation rates six years after initial enrollment vary substantially across high schools among students with identical HSGPAs or ACT scores. [→ Allensworth 2020](#allensworth-2020)
 
@@ -47,7 +47,7 @@ sources:
 
 Allensworth, E. M., & Clark, K. (2020). High School GPAs and ACT Scores as Predictors of College Completion: Examining Assumptions about Consistency across High Schools. *Educational Researcher, 49*(3), 198–211. https://consortium.uchicago.edu/publications/high-school-gpas-and-act-scores-as-predictors-of-college-completion [doi:10.3102/0013189x20902110](https://doi.org/10.3102/0013189x20902110)
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
 Binned nonparametric HLM models (Table 3) estimating school-level random effects for CPS graduates of 2006-2009 cohorts. Students with a 3.25-3.5 HSGPA at schools one SD below the mean graduate at rates similar to students with 2.75-3.0 HSGPAs at typical schools.
 

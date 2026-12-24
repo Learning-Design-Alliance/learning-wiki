@@ -13,8 +13,8 @@ newest_evidence: 2013
 sources:
   - id: r-brian-cobb-2013
     resource: "https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
-    title: "R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
-    author: R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg
+    title: "R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
+    author: R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg
     q: 2
     i: "?"
     kind: review
@@ -45,7 +45,7 @@ sources:
 
 ### R. Brian Cobb 2013
 
-R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review
+R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review
 
 `q2 · i?` · `review · r?`
 
@@ -70,5 +70,5 @@ WWC review finding from one quasi-experimental study (215 students) examining po
 ## Related Claims
 
 - [Outcomes of students with disabilities improve when they receive specially designed instruction responsive to assessment data](specially-designed-instruction-responsive-to-assessment-data-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [Community-based work programs for transition-age students with disabilities show mixed effects on employment outcomes](community-based-work-programs-mixed-employment-effects.md) — related
+- [Community-based work experience programs show mixed effects on employment for students with disabilities: one of three quasi-experiments found a gain and two found no significant effect](community-based-work-programs-mixed-employment-effects.md) — related
 - [Functional life-skills development programs show potentially positive effects on independent living outcomes, with a small extent of evidence](functional-life-skills-independent-living-potentially-positive.md) — related

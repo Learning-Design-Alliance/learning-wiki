@@ -17,7 +17,7 @@ sources:
 # Ask students to explain why wrong multiple-choice answers are wrong and why they chose their answer, then have an AI bot analyze the explanations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 qualitative, 1 design), `q1` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 This strategy adapts existing multiple-choice or concept-inventory questions by adding an explanation step: students explain why they chose their answer and why the other answers are wrong, and a discipline-trained AI bot analyzes those explanations for the instructor. The authors write that they "recommend asking students to explain why 'wrong' choices are wrong and why they chose their answer." The bot's analysis and instructional suggestions are generated essentially immediately, giving instructors time to adapt instruction, introduce background material, and pose targeted in-class questions.
@@ -39,11 +39,11 @@ This strategy adapts existing multiple-choice or concept-inventory questions by 
 
 ## Claims
 
-- [In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.](../claims/ai-analyzed-explanations-proof-of-concept.md) [+W]
+- [In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy](../claims/ai-analyzed-explanations-proof-of-concept.md) [+W]
 - [Dewey's analysis of the second BCI question revealed misconceptions about gene dosage, dominance in homozygous organisms, and the functional roles of genes.](../claims/dewey-gene-deletion-analysis.md) [+W]
 - [The Dewey bot's analysis of student explanations of a genetic drift/diffusion BCI question identified misconceptions about directed movement, barriers, and direction in diffusion, with bot-estimated percentages.](../claims/dewey-genetic-drift-diffusion-analysis.md) [+W]
 - [Multiple-choice tests are intrinsically limited: unreflective distractors can be ignored and choosing the correct answer does not guarantee understanding.](../claims/multiple-choice-intrinsic-limits.md) [+W]
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
 
 ## Related Strategies
 

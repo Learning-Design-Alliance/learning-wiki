@@ -48,7 +48,7 @@ The review reports Clement's protocol studies of physicists on atypical problems
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [General heuristics act as weak methods that yield weak results in complex domains, with a power-generality tradeoff](weak-methods-power-generality-tradeoff.md) — a broader claim this one bears on
 - [Problem solvers rely on experience-built heuristics, including some that engage the unconscious mind](problem-solving-heuristics-experience-built.md) — a broader claim this one bears on
 - [Physicians revert to basic biomedical knowledge when faced with challenging clinical problems](physicians-revert-to-biomedical-knowledge-on-challenging-problems.md) — related

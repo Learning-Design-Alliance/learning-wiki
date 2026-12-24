@@ -40,7 +40,7 @@ To convert the course to remote teaching, the instructors used a Slack workspace
 
 ## Claims
 
-- [Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region](../claims/tan-q-online-mentoring-sustainability.md) [+W]
+- [The Tan-Q programme supports student research in schools across regions with dedicated mentors, daily Slack contact and regular Zoom mentoring](../claims/tan-q-online-mentoring-sustainability.md) [+W]
 
 ## Related Patterns
 - [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins

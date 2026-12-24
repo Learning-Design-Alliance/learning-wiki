@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.0802.4034"
     title: "John Belcher and Carolann Koleci. (2007). Using Animated Textures to Visualize Electromagnetic Fields and Energy Flow. [doi:10.48550/arXiv.0802.4034](https://doi.org/10.48550/arXiv.0802.4034)"
     author: John Belcher and Carolann Koleci
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The physics education research literature generally agrees that representations matter for learning and that students taught with more representations are less affected by problem-statement format. [→ John Belcher and Carolann Koleci 2007](#john-belcher-and-carolann-koleci-2007)
+`q1 i?` The physics education research literature generally agrees that representations matter for learning and that students taught with more representations are less affected by problem-statement format. [→ John Belcher and Carolann Koleci 2007](#john-belcher-and-carolann-koleci-2007)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 John Belcher and Carolann Koleci. (2007). Using Animated Textures to Visualize Electromagnetic Fields and Energy Flow. [doi:10.48550/arXiv.0802.4034](https://doi.org/10.48550/arXiv.0802.4034)
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
-Narrative review statement citing the physics education research literature on multiple representations (Rosengrant, Etkina, and Van Heuvelen). The article reports this consensus without printing effect sizes or individual study designs.
+The article describes a technique for animating electromagnetic fields and is not a review. In its discussion it states this consensus in one sentence, citing an overview of research on multiple representations by Rosengrant, Etkina and Van Heuvelen. The article reports this consensus without printing effect sizes or individual study designs.
 
 > "The general consensus is that representations are important for student learning and those students who learn the material in an environment that uses more representations are less affected by the representational format of problem statements."
 

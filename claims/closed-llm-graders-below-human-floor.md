@@ -25,7 +25,7 @@ sources:
     title: "Habibullah, A., Alshoibi, Y., Alshiekh, M., Khan, S., & Khan, N. (2026). Where LLM graders succeed and break: Evidence from two computer-science exams. arXiv. https://arxiv.org/abs/2609.29333. [doi:10.48550/arxiv.2609.29333](https://doi.org/10.48550/arxiv.2609.29333)"
     author: "Habibullah, A., Alshoibi, Y., Alshiekh, M., Khan, S., & Khan, N."
     q: 2
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -33,12 +33,12 @@ sources:
 # Six closed-model configurations grade at or below the human inter-grader floor of 2.61/35 on the CV exam, with the best reaching MAE 1.64
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across 570 dual-graded submissions the two human graders' totals agree to MAE 2.61/35 (95% CI [2.37, 2.85]; Pearson r=0.868), treated as the human-grader floor. [→ Habibullah 2026](#habibullah-2026)
-`q2 i2` Six full-cohort closed-model configurations meet or undercut the floor; in a paired third-grader test three are significantly better than a human grader (e.g. D01 d=−0.54 [−0.71,−0.36]). [→ Habibullah 2026 (2)](#habibullah-2026-2)
+`q2 i?` Six full-cohort closed-model configurations meet or undercut the floor; in a paired third-grader test three are significantly better than a human grader (e.g. D01, whose error is 0.54 points out of 35 lower, 95% CI [0.36, 0.71]). [→ Habibullah 2026 (2)](#habibullah-2026-2)
 
 ## Evidence
 
@@ -56,9 +56,9 @@ Observational analysis of the CV exam's dual grading by 20 graders in 10 fixed p
 
 Habibullah, A., Alshoibi, Y., Alshiekh, M., Khan, S., & Khan, N. (2026). Where LLM graders succeed and break: Evidence from two computer-science exams. arXiv. https://arxiv.org/abs/2609.29333. [doi:10.48550/arxiv.2609.29333](https://doi.org/10.48550/arxiv.2609.29333)
 
-`q2 · i2` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Configuration-grid evaluation of closed models on the CV exam. Retested with the paired third-grader statistic, three configurations are better than a human grader — "D01 d=−0.54 [−0.71,−0.36]" — while Flash-Lite with thinking and both gpt-5.5 runs sit at parity.
+Configuration-grid evaluation of closed models on the CV exam. Retested with the paired third-grader statistic, three configurations are better than a human grader — "D01 d=−0.54 [−0.71,−0.36]" — while Flash-Lite with thinking and both gpt-5.5 runs sit at parity. Here d is the difference in mean absolute error in exam points, not a standardised effect size.
 
 > "Six full-cohort configurations meet or undercut the human floor of 2.61 with CI upper bounds below it (Table 10, Appendix C): D01 (gemini-3-flash-preview, neutral,t= 0 )at MAE= 1.64 (bound 1.79);"
 

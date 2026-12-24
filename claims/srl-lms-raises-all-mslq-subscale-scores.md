@@ -45,7 +45,7 @@ Mann–Whitney tests on MSLQ subscale scores (reported non-normally distributed)
 
 
 ## Related Claims
-- [MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains](ssc-improved-mslq-learning-strategies.md) — related
+- [Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain](ssc-improved-mslq-learning-strategies.md) — related
 - [Postgraduate students using the Bashayer chatbot practiced more cognitive and metacognitive self-regulation learning strategies than control-group peers](bashayer-cognitive-metacognitive-strategies.md) — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related

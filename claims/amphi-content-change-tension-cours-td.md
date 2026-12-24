@@ -45,4 +45,4 @@ Cross-tabulation of questionnaire variables on the 81-respondent survey. "plus d
 
 
 ## Related Claims
-- [Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality](td-rejected-tutorat-cours-td-approved.md) — related
+- [Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format](td-rejected-tutorat-cours-td-approved.md) — related

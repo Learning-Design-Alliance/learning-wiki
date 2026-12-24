@@ -45,7 +45,7 @@ Emergent coding of students' reasoning about perceived ease across the second-gr
 
 
 ## Related Claims
-- [Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance](cognitive-noncognitive-integration-adapts-ai-explanations.md) — related
+- [In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding](cognitive-noncognitive-integration-adapts-ai-explanations.md) — related
 - [Perceived ease-of-use based on simplicity and familiarity with common chart types heavily influenced teachers' visualization preferences](simplicity-familiarity-drive-dashboard-preference.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [The article attributes students' sign struggles to the complexity of choosing blends with an appropriate meaning for each sign, not to choosing input spaces or running blends](blend-choice-attributed-struggles.md) — related

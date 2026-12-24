@@ -47,5 +47,5 @@ In the Spring 2019 course, almost all class sessions included a 5-minute index-c
 ## Related Claims
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — a broader claim this one bears on
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [College biology students are mostly religious while biologists, especially evolutionary biologists, are markedly irreligious](instructor-student-religious-culture-gap.md) — related

@@ -48,7 +48,7 @@ Faculty survey question #9 (Table 2) lists topics faculty identified for skill e
 
 ## Related Claims
 - [During Spring 2020 online instruction, fully online LMS exams and open-book/open-note exams were the most used assessment methods among engineering faculty](engineering-faculty-online-assessment-methods-prevalence.md) — related
-- [Edtech coaches frequently helped teachers use video conferencing tools, LMS platforms, and asynchronous instruction during closures](coach-support-to-teachers-closures.md) — related
+- [Edtech coaches reported frequently helping teachers use video conferencing tools, LMS platforms, and asynchronous instruction during closures](coach-support-to-teachers-closures.md) — related
 - [Students struggle to manage math assignments alongside busy schedules, and faculty need efficient grading, due-date, and extension tools](task-time-management-gateway-math.md) — related
 - [Well-designed courseware enhances efficiency, supports independent student navigation, and lets faculty focus on teaching rather than technical challenges](courseware-efficiency-usability-gateway-math.md) — related
 - [Edtech coaches significantly supported administrators by providing teacher PD and implementing LMS tools during closures](coach-support-to-administrators-closures.md) — related

@@ -61,7 +61,7 @@ Results section naming group size among the moderator variables examined: "task 
 > "this meta-analysis found that task type, group size, participants' educational level, CMC mode, CMC tool and outcome measures were potential moderators that would affect the overall effectiveness of CMC intervention"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Five-page proceedings paper: moderator results are not reported ("due to the limitation of space"), and it labels both 34% and 46% of studies as having "large" effects, an evident misprint for small.
 
 ## Related Claims
 - [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](cmc-79-percent-positive-21-negative.md) — related

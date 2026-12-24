@@ -46,6 +46,6 @@ Student self-report SPSI-A Problem Orientation outcome in the Mplus pre–post p
 
 ## Related Claims
 - [Students taught I Control gained more curricular knowledge than controls on Units 1–3, with Unit 4 knowledge gains for students with lower pretest knowledge](i-control-improves-curricular-knowledge.md) — related
-- [I Control reduced externalizing and internalizing behavior problems, with significant effects concentrated among students with higher baseline risk](i-control-reduces-behavior-problems-high-baseline-risk.md) — related
+- [I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk](i-control-reduces-behavior-problems-high-baseline-risk.md) — related
 - [I Control improved teacher-reported executive function behaviors, with the largest effects for students with the highest baseline deficits on the BRIEF Behavior Regulation Index](i-control-improves-teacher-reported-executive-function.md) — related
 - [Students taught I Control reported better emotional control than controls regardless of pretest score, and teacher-reported gains appeared for students with the highest pretest deficits](i-control-improves-emotional-control.md) — related

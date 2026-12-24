@@ -13,7 +13,7 @@ generated:
 # Adapted System Usability Scale (SUS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 design, 1 causal, 1 qualitative), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (1 causal, 1 qualitative, 1 design), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A ten-item, five-point Likert self-report instrument adapted from Brooke's System Usability Scale to measure users' perceived usability of an interactive learning environment.
@@ -27,7 +27,6 @@ A ten-item, five-point Likert self-report instrument adapted from Brooke's Syste
 
 ### Claims
 
-- [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](../claims/icub-storytelling-sus-76-good-usability.md) [+W]
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](../claims/factria-chatbot-usability-sus-70-84.md) [+W]
 - [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](../claims/thermos-lad-sus-good-excellent-usability.md) [+W]
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](../claims/tibetcpr-high-usability-sus-84-3.md) [+W]

@@ -52,7 +52,7 @@ Cumulative final exams leverage the testing effect: retrieving knowledge from ea
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks](../claims/summative-assessment-dual-function-measure-and-support-learning.md) [+W]
+- [Authors argue that summative examinations should support learning through engagement with tasks as well as measure what was learned](../claims/summative-assessment-dual-function-measure-and-support-learning.md) [+W]
 - [Cheat sheet type was not significantly associated with exam performance on either exam, though a moderate non-significant trend favoured self-created sheets on the final](../claims/cheatsheet-type-no-significant-performance-difference.md) [~W]
 - [Across both institutions, GATs showed no significant effect on long-term summative exam performance](../claims/gats-no-long-term-exam-effect.md) [~W]
 - [Substantial proportions of students self-report cheating and misconduct during exams, with higher rates in high schools than colleges](../claims/self-reported-cheating-rates-college-high-school.md) [-W]

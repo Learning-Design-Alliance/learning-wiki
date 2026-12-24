@@ -80,11 +80,11 @@ A third interview theme concerned high expectations: in segregated settings teac
 > "In inclusive settings, teaching staff regularly gave children feedback on their class work, grading activities, suggesting correct answers, and gener- ally holding all children to a standard of accuracy."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The two t values look too small for the figures printed: means of 4.7 (range 3 to 5) and 1.9 (range 1 to 4) with 90 degrees of freedom should give a t far above 2.66, and likewise 4.3 against 3.1 for the climate rating (t = 2.01). The direction is not in doubt. Two subclaims of inclusive-classrooms-higher-membership-and-climate are also written twice, and the second membership line links to the climate entry.
 
 ## Related Claims
 - [Among CARS-matched pairs, children placed in inclusive kindergartens significantly outperformed peers in segregated settings on achievement, language, cognition, adaptive behavior, autism symptoms, and prosocial skills four years later](cars-matched-pairs-inclusive-outperform-segregated.md) — related
-- [Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate](inclusive-classrooms-higher-membership-and-climate.md) — related
+- [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](inclusive-classrooms-higher-membership-and-climate.md) — related
 - [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](remediation-alone-insufficient-summer-learning.md) — a broader claim this one bears on
 - [Teachers provided targeted extra support, immediate feedback, and reinforcers to learners with DD](targeted-support-feedback-reinforcers-dd.md) — related
 - [Prompting a learning disability shifts feedback toward word- and sentence-level remediation, simplified vocabulary, and lowered expectations](learning-disability-feedback-lowered-expectations.md) — related

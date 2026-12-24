@@ -59,7 +59,7 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](cooperative-team-competition-group-work-enjoyment.md) — reports the opposite
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
-- [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
+- [Pupils' use of a gamified Hijaiyah letter app peaked in week 3, when weekly leaderboard competitions were introduced, with diminishing returns afterwards](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Students prefer Kahoot questionnaires at the end of sessions, of 5–15 minutes' length, and combined with theoretical explanation and practical exercises](kahoot-format-preferences-end-of-session.md) — related
 - [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related
 - [Kahoot! use raised post-intervention general motivation, self-efficacy, and interest and enjoyment, but not connection to daily life or importance to the student](kahoot-post-motivation-self-efficacy-interest-gains.md) — related

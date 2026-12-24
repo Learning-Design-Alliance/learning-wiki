@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Retrofitting an AIAS level to an unchanged assessment task creates a validity risk in which the assessment measures use of the scale rather than intended learning outcomes
-description: Retrofitting an AIAS level to an unchanged assessment task creates a validity risk in which the assessment measures use of the scale rather than intended learning outcomes
+title: "Teaching staff accounts suggest that adding an AI Assessment Scale (AIAS) level to an unchanged task risks assessing how students use the scale rather than the intended learning outcomes"
+description: "Teaching staff accounts suggest that adding an AI Assessment Scale (AIAS) level to an unchanged task risks assessing how students use the scale rather than the intended learning outcomes"
 id: aias-retrofit-validity-risk-compliance-layer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Retrofitting an AIAS level to an unchanged assessment task creates a validity risk in which the assessment measures use of the scale rather than intended learning outcomes
+# Teaching staff accounts suggest that adding an AI Assessment Scale (AIAS) level to an unchanged task risks assessing how students use the scale rather than the intended learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When the AIAS level becomes the object of design rather than a means of aligning GenAI use with learning outcomes, assessment may no longer generate the intended evidence of learning. [→ Perkins 2026](#perkins-2026)
+`q2 i?` The authors conclude from staff accounts that when the AIAS level becomes the object of design rather than a means of aligning GenAI use with learning outcomes, assessment may no longer generate the intended evidence of learning. [→ Perkins 2026](#perkins-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Perkins, M., Postma, D., Roe, J., Sisay, S., & Holdcroft, C. (2026). 'A bit of c
 
 `q2 · i?` · `qualitative · r3`
 
-Theme 6 (Reframing Pedagogy) of the thematic analysis. One participant reported carrying assessments over with little redesign while assigning a level, while others used the scale to redesign tasks toward authentic research evidence; the authors say this empirically confirms an anticipated failure mode.
+Theme 6 (Reframing Pedagogy) of a thematic analysis of five focus groups with 30 teaching staff at two universities, in Vietnam and the UK. One lecturer said the scale's higher tiers assessed how students use the scale rather than the stated outcomes. One participant reported carrying assessments over with little redesign while assigning a level, while others used the scale to redesign tasks toward authentic research evidence; the authors say this empirically confirms an anticipated failure mode.
 
 > "when the AIAS level is treated as the object of design rather than as a means of aligning GenAI use with learning outcomes, the assessment may no longer generate the evidence of learning it was intended to capture."
 

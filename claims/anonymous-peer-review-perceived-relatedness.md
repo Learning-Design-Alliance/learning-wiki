@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it"
-description: "Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it"
+title: "Students in an anonymous peer review said they learned from peers' perspectives, but some distrusted peer markers and not all completed their reviews"
+description: "Students in an anonymous peer review said they learned from peers' perspectives, but some distrusted peer markers and not all completed their reviews"
 id: anonymous-peer-review-perceived-relatedness
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2108.09955"
     title: "Petersen, F., & Groenewald, B. (2021). Students' Engagement in an Anonymous Peer Review: Using the Open-Source Sakai Platform. Proceedings of the 1st Virtual Conference on Implications of Information and Digital Technologies for Development, 2021. [doi:10.48550/arXiv.2108.09955](https://doi.org/10.48550/arXiv.2108.09955)"
     author: "Petersen, F., & Groenewald, B."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2108.09955"
     title: "Petersen, F., & Groenewald, B. (2021). Students' Engagement in an Anonymous Peer Review: Using the Open-Source Sakai Platform. Proceedings of the 1st Virtual Conference on Implications of Information and Digital Technologies for Development, 2021. [doi:10.48550/arXiv.2108.09955](https://doi.org/10.48550/arXiv.2108.09955)"
     author: "Petersen, F., & Groenewald, B."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it
+# Students in an anonymous peer review said they learned from peers' perspectives, but some distrusted peer markers and not all completed their reviews
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The majority of students (78 quotations) indicated the anonymous peer review allowed them to learn from their peers and see different perspectives. [→ Petersen 2021](#petersen-2021)
-`q2 i?` Students did not trust their peers enough to review each other's work, and not all students completed the review by the deadline, requiring motivation. [→ Petersen 2021 (2)](#petersen-2021-2)
+`q1 i?` The majority of students (78 quotations) indicated the anonymous peer review allowed them to learn from their peers and see different perspectives. [→ Petersen 2021](#petersen-2021)
+`q1 i?` Some students did not trust their peers enough to review each other's work, and not all students completed the review by the deadline, so they had to be motivated to finish. [→ Petersen 2021 (2)](#petersen-2021-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Petersen, F., & Groenewald, B. (2021). Students' Engagement in an Anonymous Peer Review: Using the Open-Source Sakai Platform. Proceedings of the 1st Virtual Conference on Implications of Information and Digital Technologies for Development, 2021. [doi:10.48550/arXiv.2108.09955](https://doi.org/10.48550/arXiv.2108.09955)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Perceived-relatedness theme from the 179-student qualitative case study: students reported seeing how others tackled the problem, exposure to different perspectives, and understanding how peers thought and learnt.
 
@@ -54,7 +54,7 @@ Perceived-relatedness theme from the 179-student qualitative case study: student
 
 Petersen, F., & Groenewald, B. (2021). Students' Engagement in an Anonymous Peer Review: Using the Open-Source Sakai Platform. Proceedings of the 1st Virtual Conference on Implications of Information and Digital Technologies for Development, 2021. [doi:10.48550/arXiv.2108.09955](https://doi.org/10.48550/arXiv.2108.09955)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Same case study: distrust of peer markers, uncertainty about doing the review correctly, perceptions that peers put in less effort, and non-completion by deadline meant some students did not receive results, negatively impacting perceived relatedness.
 

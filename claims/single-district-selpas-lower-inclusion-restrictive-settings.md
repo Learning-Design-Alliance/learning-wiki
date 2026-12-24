@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day
-description: Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day
+title: "In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)"
+description: "In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)"
 id: single-district-selpas-lower-inclusion-restrictive-settings
 status: review
 generated:
@@ -11,33 +11,33 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: doutre-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED616506"
+    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
-    i: "?"
+    i: 3
     kind: associational
     rigour: 2
 ---
 
-# Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day
+# In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Compared to multidistrict SELPAs, single-district SELPAs had a meaningfully higher proportion of students with disabilities spending less than 40 percent of the school day in general education (25 versus 18 percent). [→ Doutre 2021](#doutre-2021)
+`q2 i3` Compared to multidistrict SELPAs, single-district SELPAs had a meaningfully higher proportion of students with disabilities spending less than 40 percent of the school day in general education (25 versus 18 percent). [→ Doutre 2021](#doutre-2021)
 
 ## Evidence
 
 ### Doutre 2021
 
-Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs
+Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506
 
-`q2 · i?` · `associational · r2`
+`q2 · i3` · `associational · r2`
 
-Descriptive SELPA-level comparison (N = 42 single-district, N = 83 multidistrict) of 2016/17 IDEA Section 618 LRE data; table 2 reports means of "25 (8–39)" versus "18 (2–34)" with a printed difference statistic of 0.92, marked as meaningful above the 0.50 SD threshold. The authors interpret this as a more restrictive environment for some K–12 students.
+Descriptive SELPA-level comparison (N = 42 single-district, N = 83 multidistrict) of 2016/17 IDEA Section 618 LRE data; table 2 reports means of "25 (8–39)" versus "18 (2–34)" with a difference of 0.92 (Cohen's d or h), marked as meaningful above the 0.50 SD threshold. The authors interpret this as a more restrictive environment for some K–12 students. The two types did not differ meaningfully on the other inclusion measures, including the share spending 80 percent or more of the day in general education (53 versus 56 percent), or on academic outcomes, and the report draws no causal conclusion.
 
 > "K–12 – percent of students who spend less than 40 percent of the school day in a general education setting  21 (2–39)  25 (8–39) 18 (2–34) 0.92*"
 

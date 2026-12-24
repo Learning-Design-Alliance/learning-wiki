@@ -46,4 +46,4 @@ Design assertion in the article's introduction about how ORSEE addresses the aut
 
 ## Related Claims
 - [Forum reputation system increases speed and volume of responses but does not improve grades, retention, or sense of community](reputation-system-responses-not-grades.md) — related
-- [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](strict-ai-prohibition-intensifies-moral-conflict.md) — related
+- [A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described](strict-ai-prohibition-intensifies-moral-conflict.md) — related

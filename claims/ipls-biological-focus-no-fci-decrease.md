@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding
-description: Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental phys...
+title: "FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content"
+description: "FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content"
 id: ipls-biological-focus-no-fci-decrease
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-05
 sources:
   - id: david-p-smith-2018
     resource: "https://doi.org/10.1119/1.5058685"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding
+# FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` FCI average normalized gains in the transformed Lecture/Studio course, introduced in Fall 2014, were at least as high as in an interactive-engagement class with traditional content; across the course's semesters, gains have been above 0.3 (Hake moderate-gain) since Spring 2014, one semester before the transformation. [→ David P. Smith 2018](#david-p-smith-2018)

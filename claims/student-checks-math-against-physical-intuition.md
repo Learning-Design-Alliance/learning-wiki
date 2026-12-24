@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.
-description: A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.
+title: "A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree"
+description: "A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree"
 id: student-checks-math-against-physical-intuition
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.
+# A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The case-study student admirably checked his mathematical responses against his physical intuition, connecting the coordinate system, the algebraic equation, and the physical situation. [→ Kate Hayes and Michael C. Wittmann 2009](#kate-hayes-and-michael-c-wittmann-2009)
+`q1 i?` The case-study student admirably checked his mathematical responses against his physical intuition, connecting the coordinate system, the algebraic equation, and the physical situation, but he assumed acceleration was positive and added a minus sign to make the answer fit, which gave an equation that violates Newton's second law. [→ Kate Hayes and Michael C. Wittmann 2009](#kate-hayes-and-michael-c-wittmann-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kate Hayes and Michael C. Wittmann. (2009). The role of sign in students' modeli
 
 `q1 · i?` · `qualitative · r2`
 
-Authors' analysis of the interview transcript, describing valuable habits of mind: the student "checks his mathematical responses against his physical intuition" and used equation terms like ma and mg as manipulable chunks. No effect size is reported.
+Authors' analysis of the interview transcript, describing valuable habits of mind: the student "checks his mathematical responses against his physical intuition" and used equation terms like ma and mg as manipulable chunks. They also report that he treated variables as positive constants and so defended the incorrect equation -ma = mg - cv, which 6 of the 11 students in the class had written. No effect size is reported.
 
 > "Max admirably checks his mathematical responses against his physical intuition, carefully interpreting the results of his work in ways that are not necessarily common even for sophomore physics majors."
 

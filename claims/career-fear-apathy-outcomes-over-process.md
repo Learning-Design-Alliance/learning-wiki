@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students express fear and apathy about AI's impact on their careers, shifting focus toward outcomes over process and questioning effort investment in learning computer science"
-description: "Students express fear and apathy about AI's impact on their careers, shifting focus toward outcomes over process and questioning effort investment in learning computer science"
+title: "Computing students often voiced fear about AI's impact on their careers, and some described peers who care more about the degree than the learning"
+description: "Computing students often voiced fear about AI's impact on their careers, and some described peers who care more about the degree than the learning"
 id: career-fear-apathy-outcomes-over-process
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Students express fear and apathy about AI's impact on their careers, shifting focus toward outcomes over process and questioning effort investment in learning computer science
+# Computing students often voiced fear about AI's impact on their careers, and some described peers who care more about the degree than the learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students frequently expressed fear about AI taking jobs and pessimism that justified AI use, with some questioning whether to continue majoring in computer science. [→ Kate Hamilton 2026](#kate-hamilton-2026)
+`q2 i?` Students frequently expressed fear about AI's effect on their careers; one said peers use this pessimism to justify AI use, and one questioned whether to stay in computer science. [→ Kate Hamilton 2026](#kate-hamilton-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kate Hamilton, Irene Hou, Dev Patel, Sheena Nnam, Hena Patel, and Stephen MacNei
 
 `q2 · i?` · `qualitative · r3`
 
-Results on fear and apathy: the interview study reports "students frequently expressed fear, particularly in relation to its impact on their career paths," with one participant considering switching majors and others describing an outcomes-over-process focus.
+Results on fear and apathy: the interview study reports "students frequently expressed fear, particularly in relation to its impact on their career paths," with one participant considering switching majors and another describing peers who "just want to get the degree". The authors add that participants often doubted that their own effort would affect their learning or career outcomes.
 
 > "When asked about their potential future AI use, students frequently expressed fear, particularly in relation to its impact on their career paths."
 

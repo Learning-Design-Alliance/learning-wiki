@@ -49,5 +49,5 @@ Subgroup analysis of 50 first-generation and 195 non-first-generation students c
 
 ## Related Claims
 - [No reduction in the EOP/non-EOP score gap is observed on the student-created problem assessment](problem-project-no-eop-gap-reduction.md) — related
-- [The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups](problem-project-reduces-urg-score-gap.md) — related
+- [In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams](problem-project-reduces-urg-score-gap.md) — related
 - [The gender gap in scores between female and male students is significantly reduced on a student-created problem assessment compared to traditional exams](problem-project-reduces-gender-score-gap.md) — related

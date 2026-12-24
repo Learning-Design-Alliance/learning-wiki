@@ -62,7 +62,7 @@ Sekundärzitat im selben Abschnitt: Studierende, die die eigene Meinungsbildung 
 > "Diese Strategie weist aber nicht den gleichen Lernerfolg auf (vgl. CROUCH et al., 2004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Title, subclaims and evidence are written in German; an English version may be wanted. The Crouch et al. (2004) paper the article cites is about classroom demonstrations, not the first Peer Instruction vote.
 
 ## Related Claims
 - [PI begründet sich u.a. im Expertenproblem: Kommilitonen, die ein Konzept gerade erst verstanden haben, erklären es im Partnergespräch erfolgreicher als der Fachexperte](expert-blind-spot-peer-explanations.md) — related

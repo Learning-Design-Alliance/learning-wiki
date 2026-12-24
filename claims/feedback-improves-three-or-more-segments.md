@@ -47,4 +47,4 @@ Consensus ratings across three generated lessons per segmentation approach (Tabl
 ## Related Claims
 - [Task decomposition into three segments yields the highest-rated LLM-generated tutor training lessons, while single-step generation yields the lowest](three-segment-decomposition-highest-rated-llm-lessons.md) — related
 - [Lesson designers identify generic feedback and unclear title-page and instruction sections as key weaknesses of LLM-generated lessons](llm-lesson-weaknesses-generic-feedback-clarity.md) — related
-- [The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition](five-segment-decomposition-slightly-worse-than-three.md) — related
+- [LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons](five-segment-decomposition-slightly-worse-than-three.md) — related

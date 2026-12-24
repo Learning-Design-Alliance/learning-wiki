@@ -92,7 +92,7 @@ The two studies with a gain are very small (41 and 28 students) and compare teac
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — the general claim this finding bears on, with the studies behind it
-- [Teaching a ChatGPT agent yields significantly higher code clearness and readability scores than learning from online videos, but not higher code correctness](chatgpt-teachable-agent-code-clearness-readability.md) — related
+- [University students who taught a ChatGPT agent after watching instructional videos scored higher on pseudocode clearness and readability, but not correctness, than students who had only the videos](chatgpt-teachable-agent-code-clearness-readability.md) — related
 - [Students teaching the ChatGPT agent passed the online judge with fewer code submission attempts than control students](chatgpt-teachable-agent-fewer-submission-attempts.md) — related
 - [Teaching a ChatGPT agent does not significantly improve code correctness compared with writing code independently from videos](chatgpt-teachable-agent-no-correctness-gain.md) — related
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related
@@ -110,6 +110,6 @@ The two studies with a gain are very small (41 and 28 students) and compare teac
 - [ChatGPT-assisted students excelled in advanced topics such as recursion and dynamic programming, scoring 15-20% higher than the TA-only group](chatgpt-assisted-advanced-topics-15-20-percent-higher.md) — related
 - [Students who analyzed music with the LLM-based teachable agent Chat Melody achieved significantly higher adjusted post-test scores than students who analyzed independently](chat-melody-higher-music-theory-posttest.md) — a narrower finding that bears on this claim
 - [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
-- [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](feynman-bot-higher-learning-gain.md) — a narrower finding that bears on this claim
+- [In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported](feynman-bot-higher-learning-gain.md) — a narrower finding that bears on this claim
 - [In basic programming courses, students using ChatGPT-assisted flipped learning achieved a significantly greater mean normalized learning gain than students using video-based flipped learning](chatgpt-flipped-higher-normalized-learning-gain.md) — related
 - [Teaching a basic LLM tutee produced knowledge-telling rather than knowledge-building](basic-llm-tutee-yields-knowledge-telling.md) — learners who taught a basic chatbot mostly repeated what they knew

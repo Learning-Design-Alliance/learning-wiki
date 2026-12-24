@@ -55,7 +55,7 @@ Instruction that confronts learners with evidence or ideas conflicting with thei
 
 `q3 i?` An earlier meta-analysis of reading- and science-education interventions on misconceptions found that the strategies that worked had one thing in common: they produced conceptual conflict. [→ Guzzetti et al. 1993](#guzzetti-et-al-1993)
 
-`q3 i?` Contradictions staged between tutoring agents did not raise learning on their own; learners gained only when the contradiction actually made them confused. This is a heavy qualification: conflict alone is not enough. [→ Lehman et al. 2013](#lehman-et-al-2013)
+`q3 i?` Contradictions staged between tutoring agents did not raise learning on their own; posttest scores were higher only in cases where learners reported more confusion, and significantly so in only one of the three contradiction conditions. This is a heavy qualification: conflict alone is not enough. [→ Lehman et al. 2013](#lehman-et-al-2013)
 
 ## Evidence
 
@@ -81,7 +81,7 @@ Lehman, B., D'Mello, S., Strain, A., Mills, C., Gross, M., Dobbins, A., Wallace,
 
 `q3 · peer-reviewed within-subjects laboratory experiment` · `i? · no standardized effect size reported; interaction F(3, 240) = 2.56, p = .028` · `n=32` · `causal · r1`
 
-Thirty-two undergraduates took part in eight computer-based "trialogues" about research-methods case studies with an animated tutor agent and an animated student agent. The researchers induced disequilibrium by having the agents disagree or state false information, then asking the learner to decide between them. The contradictions increased self-reported confusion, but on their own they did not improve posttest scores (p = 1.00). In a follow-up analysis that split cases by how confused learners reported being (a median split), learners scored higher after contradictions only in the high-confusion cases. Disequilibrium helped only when it was actually experienced, and the study gave no scaffolding to help learners resolve it.
+Thirty-two undergraduates took part in eight computer-based "trialogues" about research-methods case studies with an animated tutor agent and an animated student agent. The researchers induced disequilibrium by having the agents disagree or state false information, then asking the learner to decide between them. Compared with no contradiction, learners reported significantly more confusion only when the tutor agent was right and the student agent disagreed. On their own the contradictions did not improve posttest scores (p = 1.00). In a follow-up analysis that split cases by how confused learners reported being (a median split), learners scored higher after contradictions only in the high-confusion cases; this was significant when the tutor agent was right and the student agent wrong, and fell short of significance in the reverse case (p = .091). Confusion was reported and not assigned, so this split does not show that confusion caused the gain, and the study gave no scaffolding to help learners resolve it.
 
 ## Studies bearing on this claim
 

@@ -19,7 +19,7 @@ sources:
 # Open Source Physics (OSP) toolkit
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 6 studies (4 design, 2 qualitative), `q1`–`q2` · 0 of 6 report an effect size · 8 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (3 design, 2 qualitative), `q1`–`q2` · 0 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 A free, open-source physics software toolkit, including Easy Java Simulations and Tracker, developed for creating, customizing, analyzing, and sharing computer models and video-based investigations.
@@ -33,8 +33,6 @@ A free, open-source physics software toolkit, including Easy Java Simulations an
 - **OSP 3Ps scaling-up framework: Product, Process, People**: The article adapts Dede's (2007) scaling-up process into a three-dimension framework for spreading modelling practice using OSP. Product: EJS produces "free download and use accurate scientific models that can be traced from the open source codes, remixed, and reused." Process: many EJS models serve as a virtual laboratory supporting experiential learning, aligning with existing laboratory practice. People: passionate educators adapt or create customized computer models suited to their technology, pedagogy, content, and context knowledge, releasing models with activity worksheets for all. (Kwan et al. (2015))
 
 ### Claims
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](../claims/osp-overcomes-ict-barriers.md) [+W]
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](../claims/collision-carts-simulation-lesson-positive-student-feedback.md) [+W]
 - [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](../claims/video-modeling-suits-active-deep-learning.md) [+W]
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](../claims/creating-computational-literature-develops-computational-literacy.md) [+W]
@@ -77,8 +75,6 @@ Open Source Physics (OSP) focuses on the design of computer models, such as Easy
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](../claims/osp-overcomes-ict-barriers.md) [+W]
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](../claims/collision-carts-simulation-lesson-positive-student-feedback.md) [+W]
 - [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](../claims/video-modeling-suits-active-deep-learning.md) [+W]
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](../claims/creating-computational-literature-develops-computational-literacy.md) [+W]

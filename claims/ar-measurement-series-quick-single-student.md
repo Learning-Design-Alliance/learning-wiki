@@ -45,4 +45,3 @@ Authors' report on their implemented AR measurement workflow, in which air tappi
 
 
 ## Related Claims
-- [The demonstration set yields a fair estimate of air permeability µair from coil data](tablet-demo-set-estimates-air-permeability.md) — related

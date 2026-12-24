@@ -413,7 +413,7 @@ actions:
         in:
         - included
     - claim: ipls-biological-focus-no-fci-decrease
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:
@@ -450,7 +450,7 @@ actions:
       quote: Keep a context-free concept check beside the contextual items
     evidence:
     - claim: ipls-biological-focus-no-fci-decrease
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

@@ -85,5 +85,5 @@ Mixed-effects linear model of rate of feature use found teacher was a significan
 ## Related Claims
 - [Feature use related to a slight increase in multiple choice accuracy, larger for lower-Lexile students and for easier articles](readworks-feature-use-accuracy-gains.md) — related
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](readworks-features-raise-teacher-assignment-ambitions.md) — related
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
 - [Using at least one feature raised students' multiple choice question attempt rate to 89 percent and eliminated the drop on hard assignments, with a significant feature-use × difficulty interaction](readworks-feature-use-engagement-attempts.md) — related

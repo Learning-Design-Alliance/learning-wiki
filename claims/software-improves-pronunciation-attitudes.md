@@ -46,5 +46,5 @@ Paired-samples t test on attitude survey scores for Group 2 (n = 20): presurvey 
 
 ## Related Claims
 - [Gains in pronunciation performance correlated positively with gains in attitudes towards pronunciation](attitude-gain-correlates-performance-gain.md) — related
-- [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related
-- [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](combined-instruction-best-for-attitudes.md) — related
+- [Students taught by teacher plus software gained more in pronunciation than software-only students on a planned contrast, but no more than teacher-only students, and the overall difference between modes was not significant](combined-instruction-beats-software-alone.md) — related
+- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](combined-instruction-best-for-attitudes.md) — related

@@ -17,7 +17,7 @@ sources:
 # Close the workshop with open questions in particle physics, confronting students with the limits of the Standard Model
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 At the end of the session students sit again in a circle and a discussion introduces open questions: the Standard Model particles discussed during the workshop make up only about 4.6% of the matter-energy content of the universe, with the majority attributed to Dark Matter and Dark Energy. The article reports student reactions vary — most are excited and interested, some disappointed, and one student got upset, almost angry, not being able to accept the revelation.
@@ -40,7 +40,7 @@ At the end of the session students sit again in a circle and a discussion introd
 
 - [Students reported learning what is inside the atom and that particles can be created or disappear through interactions](../claims/particle-dance-atom-learning-outcomes.md) [+W]
 - [Pilot workshop feedback indicates increased interest in physics among KS4 students after an art-based particle physics workshop](../claims/art-workshop-increased-physics-interest-ks4.md) [+W]
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W]
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](../claims/informal-growing-understanding-detector-particles.md) [+W]
 - [Students were surprised at how physics and dance came together and valued the plushies, collaboration, and final end product](../claims/student-feedback-physics-dance-connection.md) [+W]
 - [Students showed increased confidence in expressing opinions and discussing what they learned by the end of the workshop](../claims/increased-confidence-after-particle-dance.md) [+W]
 

@@ -46,5 +46,5 @@ Self-report preference comparison among the 255 participants reported in the Par
 
 ## Related Claims
 - [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Mean rank ordering of the four video types was stable across both course offerings, with hypothetical human-recorded personalized videos ranked highest and AI-generated non-personalized lowest](stable-mean-rank-ordering-four-video-types.md) — related

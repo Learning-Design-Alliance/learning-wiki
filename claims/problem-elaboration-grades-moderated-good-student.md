@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: j-pulgar-2019
-    resource: "https://arxiv.org/abs/1912.06923"
-    title: "J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. https://arxiv.org/abs/1912.06923"
+    resource: "https://doi.org/10.48550/arXiv.1912.06923"
+    title: "J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. [doi:10.48550/arXiv.1912.06923](https://doi.org/10.48550/arXiv.1912.06923)"
     author: J. Pulgar, Cristian Candia, P. Leonardi
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### J. Pulgar 2019
 
-J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. https://arxiv.org/abs/1912.06923
+J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. [doi:10.48550/arXiv.1912.06923](https://doi.org/10.48550/arXiv.1912.06923)
 
 `q2 · i?` · `associational · r?`
 

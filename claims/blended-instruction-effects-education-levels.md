@@ -47,7 +47,7 @@ Moderator analysis of the meta-analysis comparing pooled effect sizes across fiv
 ## Related Claims
 - [Blended instruction most strongly improves learning motivation (SMD = 0.936), with effects across six performance dimensions not significantly different](blended-instruction-dimension-effects-motivation-strongest.md) — related
 - [Blended instruction effects are above moderate in all class sizes, largest for 51-100 students (SMD = 0.752), with no significant between-group difference](blended-instruction-effects-class-sizes.md) — related
-- [Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect](blended-instruction-teaching-methods-effect-differences.md) — related
+- [In blended instruction, task-driven learning, role-playing, inquiry-based and case-based teaching have pooled effects above 0.8 and Q&A teaching no significant effect, but the differences among methods are not significant](blended-instruction-teaching-methods-effect-differences.md) — related
 - [Group learning yields a larger effect (SMD = 0.678) than independent learning (SMD = 0.584) in blended instruction, without significant between-group difference](group-learning-larger-effect-than-individual-in-blended-instruction.md) — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — related
 - [EdTech effects vary by school stage and subject, with science showing the largest subject-level effect (d = 0.893)](edtech-effects-vary-stage-subject.md) — related

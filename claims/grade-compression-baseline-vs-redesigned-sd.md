@@ -46,4 +46,4 @@ Discussion-section quantitative comparison of grade distributions across three c
 
 ## Related Claims
 - [Rubric-based collaborative evaluation increased grade dispersion and Shannon entropy across three cohorts](rubric-collab-eval-increased-grade-entropy.md) — related
-- [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](section-counts-show-interleaved-checkpoints.md) — related
+- [A redesigned introductory programming course interleaved short concept and procedure sections with coding practice throughout its main phase (33 application, 25 procedure and 17 concept sections); effects on learning were not measured](section-counts-show-interleaved-checkpoints.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases"
-description: "Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs."
+title: "When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases"
+description: "When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases"
 id: student-pressure-shifts-ai-toward-answers
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases
+# When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i1` When students directly requested answers, the likelihood of the AI providing a direct answer rose 13.6 percentage points (26.1% vs. 12.5%; r = 0.14, p<.001). [→ Alex Liu 2026](#alex-liu-2026)
+`q2 i1` When students directly requested answers, the AI was 13.6 percentage points more likely to give a direct answer (26.1% vs. 12.5%; r = 0.14, p<.001). [→ Alex Liu 2026](#alex-liu-2026)
 
 ## Evidence
 

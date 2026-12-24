@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting
-description: A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting
+title: "After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts"
+description: "After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts"
 id: single-video-exposure-marginal-advantage-esp-comprehension
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting
+# After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The video group (mean 5.73) scored marginally higher than the text/image group (mean 5.29) on the main test, with a t-test significant at p<0.1 but not at p<0.05. [→ Milosevic 2017](#milosevic-2017)
-`q2 i?` The video group wrote longer, more elaborate answers to the comprehension questions than the text/image group. [→ Milosevic 2017 (2)](#milosevic-2017-2)
+`q2 i?` The video group (mean 5.73) and the text/image group (mean 5.29) did not differ at the usual p<0.05 level on the main test, scored out of 18.5; the author reports p<0.1. [→ Milosevic 2017](#milosevic-2017)
+`q2 i?` The video group wrote longer answers than the text/image group on three of the four comprehension questions and shorter ones on the other. [→ Milosevic 2017 (2)](#milosevic-2017-2)
 
 ## Evidence
 
@@ -61,7 +61,7 @@ Descriptive comparison of average words per answer across four comprehension ite
 > "This finding is supported by measures of average length of responses: the video group wrote longer, more elaborate answers to the questions in the comprehension exercise, as shown in Table 3."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 does not support its own t-test: means 5.73 (SD 1.88, n=27) and 5.29 (SD 1.14, n=26) give t of about 1.0, p of about .3, not p<0.1. Its score bands also sum to 26 and 27 rather than 27 and 26, and disagree with Table 4 (19 and 24 below the pass mark against 18 and 25).
 
 ## Related Claims
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related

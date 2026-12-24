@@ -61,7 +61,7 @@ The authors' review of Cronbach's alpha for relevant scales of existing online S
 - [Cronbach's alpha is below 0.7 for every competency scale, which the authors attribute to the heterogeneity of SJT domains](sjt-cronbach-alpha-below-07-per-competency.md) — related
 - [The EBMQ shows strong internal consistency, with overall Cronbach's alpha of 0.909](ebmq-internal-consistency-alpha-0909.md) — related
 - [CCMI Cronbach's alpha of 0.77 falls just below the 0.80 low-stakes cutoff, but is argued to underestimate true internal consistency](ccmi-cronbach-alpha-internal-consistency.md) — related
-- [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
+- [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](fasci-cronbach-alpha-below-target.md) — related
 - [The ten-item interferometry test showed acceptable reliability: average α = 0.675 with post-test discriminations within accepted limits except item 10 in fall 2016](interferometry-test-alpha-0-675-reliability.md) — related
 - [The MPI's inter-interview reliability of 0.56 falls below accepted standards of 0.70–0.90, supporting only moderate confidence in consistent candidate discrimination](mpi-inter-interview-reliability-0-56-below-standards.md) — a narrower finding that bears on this claim
 - [Existing epistemic-belief measures show low predictive validity for learning outcomes and substantial psychometric problems](low-predictive-validity-epistemic-belief-measures.md) — related

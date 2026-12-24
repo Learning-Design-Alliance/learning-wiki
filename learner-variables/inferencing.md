@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 71 claims (54 show a difference, 9 mixed, 8 no difference) · 48 studies (31 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 70 claims rest on one study
+> **Evidence** · 70 claims (53 show a difference, 9 mixed, 8 no difference) · 47 studies (30 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 12 of 47 report an effect size · 69 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -76,7 +76,6 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [The prw group scored higher on six of seven inferential-comprehension sub-skills, but only the sequence sub-skill difference was statistically significant](../claims/prw-subskill-performance-mixed-significance.md) [~M] — instruction changes it
 - [The study rejects the null hypothesis that writing-based pre-reading tasks have no impact on sub-skills of inferential reading comprehension](../claims/prw-null-hypothesis-rejected.md) [+M] — instruction changes it
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](../claims/istart-transfer-bridging-inference-gains.md) [+M] — instruction changes it
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [+M] — instruction changes it
 - [Within the eco-hunt group, all six science process skill dimensions improved significantly, with classifying improving most (39.3%) and predicting least (9.2%)](../claims/sps-dimension-gains-classifying-most-predicting-least.md) [+M] — instruction changes it
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](../claims/strategies-training-improves-inferential-comprehension-efl.md) [+M] — instruction changes it
 - [Students began making estimates and inferences during the project interviews, suggesting growth in scientific process skills](../claims/deaf-students-process-skills-growth-interviews.md) [+W] — instruction changes it

@@ -16,7 +16,7 @@ sources:
 # Five techniques for helping students build the storytelling tool
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article enumerates five classroom techniques: scaffold building a story tied to blended symbols and based on principles; foster coherence by telling a story in graphs with multiple variables; remove the scaffold with problems requiring both a story and fundamental principles; use essay questions to get students to think about their thinking; and blend two independent stories to reconcile personal experience with physical reasoning. Variation — "changing situations and perspectives to see how the results change" — helps students focus on process rather than answers.
@@ -39,7 +39,6 @@ The article enumerates five classroom techniques: scaffold building a story tied
 ### Claims
 - [Answer Focus Blocks Story Building](../claims/answer-focus-blocks-story-building.md) [+W]
 - [Students Fail To Value Stories](../claims/students-fail-to-value-stories.md) [+W]
-- [Essay Question Story Value Satisfactory Answers](../claims/essay-question-story-value-satisfactory-answers.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

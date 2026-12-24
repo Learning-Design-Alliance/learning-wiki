@@ -47,6 +47,6 @@ Heterogeneity finding from the lottery-based experiment as stated in the article
 ## Related Claims
 - [Hispanic students realize large full-day kindergarten literacy effects (0.70 s.d.) that are statistically different from those of non-Hispanic students](full-day-kindergarten-hispanic-0-70sd-heterogeneity.md) — related
 - [Assignment to full-day kindergarten raises end-of-kindergarten literacy skills by 0.31 standard deviations relative to half-day assignment within the same school](full-day-kindergarten-assignment-literacy-0-31sd.md) — related
-- [Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — related
+- [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — related
 - [Children from low-income families enter kindergarten one full standard deviation (15 standard score points) behind higher-income peers in literacy and mathematics (ECLS-K, attributed to Zill & West, 2001)](ecls-kindergarten-literacy-math-gap-one-sd.md) — related
 - [Peer ability is important, complementary to full-day kindergarten participation, in determining end-of-kindergarten literacy skills](peer-ability-complementary-full-day-kindergarten-literacy.md) — related

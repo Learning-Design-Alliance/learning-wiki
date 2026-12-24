@@ -49,7 +49,7 @@ The article's review of recent sector frameworks (traffic light systems, the two
 ## Related Claims
 
 - [Unclear policy, workload pressure, and lack of mechanisms to monitor student AI use undermined staff confidence and perceived fairness during AIAS implementation](aias-implementation-facilitating-conditions.md) — related
-- [Retrofitting an AIAS level to an unchanged assessment task creates a validity risk in which the assessment measures use of the scale rather than intended learning outcomes](aias-retrofit-validity-risk-compliance-layer.md) — related
+- [Teaching staff accounts suggest that adding an AI Assessment Scale (AIAS) level to an unchanged task risks assessing how students use the scale rather than the intended learning outcomes](aias-retrofit-validity-risk-compliance-layer.md) — related
 - [Academic staff experienced the AIAS as a shared language that legitimised GenAI use in teaching and assessment](aias-shared-language-legitimises-genai-use.md) — a narrower finding that bears on this claim
 - [Existing AI literacy assessment instruments poorly cover Stages 0–1 and Stage 4 of the continuum](assessment-instruments-gap-stages-0-1-4.md) — related
 - [GenAI-era assessment reform should move beyond defensive approaches focused primarily on preventing misconduct or detecting AI use](beyond-defensive-assessment-genai-era.md) — related

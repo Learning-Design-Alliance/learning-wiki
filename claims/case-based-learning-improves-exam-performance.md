@@ -95,7 +95,7 @@ A Best Evidence Medical Education review of case-based learning in prequalificat
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — most case-based formats are collaborative; the group process may mediate exam gains
 - [Activation improves learning.](activation-improves-learning.md) — effective case analysis depends on learners activating relevant prior knowledge before and during case work
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [A flexible hypertext course group averaged 76% on achievement tests against 59% for a direct-design group that studied different software, so the contrast confounds design with content](cft-hypertext-design-higher-achievement-scores.md) — related
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related

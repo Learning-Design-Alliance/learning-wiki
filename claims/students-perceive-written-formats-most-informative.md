@@ -45,7 +45,7 @@ Problem Format Survey administered to 91 students in the calculus-based class in
 
 
 ## Related Claims
-- [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](correct-choice-incorrect-explanation-common-in-fr-formats.md) — related
+- [On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation](correct-choice-incorrect-explanation-common-in-fr-formats.md) — related
 - [CI responses decreased dramatically when the quiz used a Ranking Task problem requiring explicit ranking, and the straight-calculation version also showed no significant percentage of CI answers](explicit-ranking-task-reduces-ci-responses.md) — related
 - [CMR format captures most but not all FR reasoning: about 74% of FR responses matched CMR reasoning elements](cmr-captures-three-quarters-of-fr-reasoning.md) — related
 - [Lower-performing students give more unclear FR answers, making FR questions less diagnostic for them](fr-unclear-answers-lower-performing-students.md) — related

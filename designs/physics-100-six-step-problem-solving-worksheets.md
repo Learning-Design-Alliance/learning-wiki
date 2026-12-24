@@ -39,7 +39,7 @@ In UBC's Physics 100, a six-step strategy (Interpret the Problem; Identify Relev
 ### Claims
 
 - [Sensemaking Prompts Low Conceptual Discussion](../claims/sensemaking-prompts-low-conceptual-discussion.md) [+M]
-- [Assumptions Prompt Most Conceptual Discussion](../claims/assumptions-prompt-most-conceptual-discussion.md) [+M]
+- [Assumptions Prompt Most Conceptual Discussion](../claims/assumptions-prompt-most-conceptual-discussion.md) [+W]
 - [Conceptual Discussion during the Error-Checking and Sensemaking segment was low despite explicitly taught sensemaking strategies, with some groups sensemaking before the prompt](../claims/error-checking-prompt-low-sensemaking.md) [~W]
 - [Prescribed problem-solving prompts are not, in general, effective at promoting sensemaking during group problem solving](../claims/prescribed-prompts-not-sufficient-for-sensemaking.md) [-W]
 - [A well-functioning group spent an estimated 38% of its time in Conceptual Discussion while working on a quantitative context-rich problem](../claims/conceptual-discussion-benchmark-38-percent.md) [+W]

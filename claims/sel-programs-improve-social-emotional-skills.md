@@ -81,7 +81,7 @@ A systematic review of experimental and quasi-experimental studies of universal 
 | Cardichon 2019 | q3 · review · r1 | i? | [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high](sel-meta-analysis-graduation-increases.md) (supports) |
 | Fronius 2019 | q2 · review · r3 | i? | [A two-year quasi-experimental study in Hong Kong found full-implementation restorative who](rwsa-hong-kong-less-bullying-empathy-gains.md) (supports) |
 | Building Decision Skills 2006 | q2 · causal · r? | i3 | [Building Decision Skills plus service learning significantly improved twelfth-graders' eth](bds-improves-ethical-perspective.md) (supports) |
-| Bergen 2002 | q2 · review · r2 | i? | [High-quality pretend play is an important facilitator of perspective taking and later abst](pretend-play-facilitates-perspective-taking-abstract-thought.md) (supports) |
+| Bergen 2002 | q2 · review · r2 | i? | [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

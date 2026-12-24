@@ -12,7 +12,7 @@ newest_evidence: 2013
 sources:
   - id: alexandru-maries-and-chandralekha-singh-2013
     resource: "https://doi.org/10.48550/arXiv.1307.7177"
-    title: "Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. Originally published 1995. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)"
+    title: "Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)"
     author: Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: alexandru-maries-and-chandralekha-singh-2013-2
     resource: "https://doi.org/10.48550/arXiv.1307.7177"
-    title: "Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. Originally published 1995. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)"
+    title: "Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)"
     author: Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Alexandru Maries and Chandralekha Singh 2013
 
-Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. Originally published 1995. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)
+Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)
 
 `q2 · i?` · `associational · r1`
 
@@ -52,7 +52,7 @@ Comparison of 15 instructors who had taught introductory mechanics in the past s
 
 ### Alexandru Maries and Chandralekha Singh 2013 (2)
 
-Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. Originally published 1995. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)
+Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content Knowledge of Physics Instructors and Teaching Assistants Using the Force Concept Inventory. Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1307.7177](https://doi.org/10.48550/arXiv.1307.7177)
 
 `q2 · i?` · `associational · r1`
 

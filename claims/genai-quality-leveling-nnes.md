@@ -53,6 +53,6 @@ Subgroup analysis within the same classroom study: NNES students' median grade r
 - [GenAI assistance after targeted instruction reduces graduate students' professional writing time by 56.7%](genai-instruction-writing-time-reduction.md) — related
 - [NNES graduate students perceive genAI as more useful for writing and report marginally increased writing self-efficacy](genai-nnes-perceived-usefulness-competency.md) — related
 - [GenAI assistance narrows the productivity gap between native and non-native English speaking students](genai-productivity-leveling-nnes.md) — related
-- [Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission](students-recognize-writing-improvement-ai-feedback.md) — related
+- [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](students-recognize-writing-improvement-ai-feedback.md) — related
 - [AI access raises unaided essay quality in both sessions, while AI-generated text detectable in Session One essays disappears by Session Two](genai-raises-unaided-essay-quality.md) — a broader claim this one bears on
 - [GenAI-assisted education produces significantly higher academic achievement than non-GenAI-assisted approaches (g = 0.40)](genai-higher-academic-achievement-g040.md) — a broader claim this one bears on

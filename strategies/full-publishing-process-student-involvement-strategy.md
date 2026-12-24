@@ -40,7 +40,7 @@ The final course step was getting the document into publishable form, which the 
 
 ## Claims
 
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
 - [The instructor reports spectacular learning outcomes in student confidence on the topic, attributed to extensive in-class and online discussion and boosted by journal acceptance](../claims/student-confidence-gain-from-publication-course.md) [+W]
 
 ## Related Strategies

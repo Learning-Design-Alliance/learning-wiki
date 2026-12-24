@@ -48,4 +48,4 @@ Exploratory correlations within each arm of the trial: "No significant correlati
 - [Home Doll Play Improves False Belief Reasoning Over Tablet](home-doll-play-improves-false-belief-reasoning-over-tablet.md)
 - [Parents report that children more often play alone with tablets and more often play with family or friends with dolls](children-play-more-socially-with-dolls-than-tablets-parent-report.md) — related
 - [Children with more parent-reported peer problems show larger false belief gains after doll play, but not after tablet play](peer-problems-correlate-with-false-belief-gain-doll-play.md) — related
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on

@@ -47,5 +47,5 @@ Online experiment with 28 Chinese university students; the experimental group (n
 ## Related Claims
 - [Students using the teachable agent reported significantly lower overall cognitive load during music analysis than students analyzing independently](chat-melody-lower-overall-cognitive-load.md) — related
 - [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
-- [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — a broader claim this one bears on
+- [In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — a broader claim this one bears on
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related

@@ -43,7 +43,7 @@ The strategy is to stage an occultation-like event in which a landmark (a buildi
 ## Claims
 
 - [A landmark-based simulated stellar occultation of Arcturus behind St. Peter's Basilica dome can be recorded with an ordinary camcorder and used to introduce occultation astronomy to students up to university level](../claims/arcturus-vatican-dome-occultation-demonstration.md) [+W]
-- [Students' first graphs from camcorder data had only three experimental points with no errors, improving later to about seven points with 15-20% uncertainties](../claims/student-graphs-three-points-then-fifteen-percent-uncertainty.md) [+W]
+- [Talented high school students' first wave graphs from their own videos had only three points, and their next had about seven with 15-20% uncertainty because the videos lacked a usable time and length calibration](../claims/student-graphs-three-points-then-fifteen-percent-uncertainty.md) [+W]
 
 ## Related Strategies
 

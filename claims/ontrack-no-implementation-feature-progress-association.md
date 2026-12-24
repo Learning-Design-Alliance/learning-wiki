@@ -48,7 +48,7 @@ Multilevel regression analysis of 622 at-risk students in 54 school-based tutori
 - [Slightly fewer than half (42 percent) of students who started the year in the at risk DIBELS category moved to a lower risk category after a full year of Project On-Track tutoring](ontrack-42-percent-at-risk-improved-category.md) — related
 - [Schools using only teachers, administrators, or paraprofessionals as tutors were more likely to serve students with higher baseline DIBELS scores](ontrack-tutor-qualifications-baseline-selection.md) — related
 - [Timing of tutoring was significantly associated with tutor qualifications and with student grade level and baseline risk](ontrack-timing-associations-qualifications-grade-risk.md) — related
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](high-dosage-tutoring-accelerated-growth-at-risk.md) — a broader claim this one bears on
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](high-dosage-tutoring-accelerated-growth-at-risk.md) — a broader claim this one bears on
 - [Sites offering tutoring during school were much more likely than out-of-school-hours sites to offer tutoring more than twice a week](ontrack-timing-frequency-association.md) — related
 - [A greater percentage of KITS children than services-as-usual children moved into the low-risk category for reading difficulties on DIBELS and CAPT benchmarks over the summer.](kits-benchmark-risk-category-shifts.md) — related
 - [Tutors' formal qualifications showed only partial effects on tutoring quality dimensions](tutor-qualification-partial-quality-effects.md) — related

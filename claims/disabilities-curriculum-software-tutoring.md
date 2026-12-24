@@ -46,4 +46,4 @@ Descriptive tests (mean comparisons, chi-square cross-tabulations) and logistic 
 
 ## Related Claims
 - [English-language learners and students with disabilities were less likely to receive synchronous (live) digital tutoring](ell-disabilities-less-synchronous-tutoring.md) — related
-- [Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
+- [In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related

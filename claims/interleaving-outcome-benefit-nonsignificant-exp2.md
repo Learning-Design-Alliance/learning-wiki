@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Experime
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [At a 1-day test delay, interleaved practice yields a moderate benefit over blocked practice (d = 0.42)](interleaved-benefit-one-day-delay-d042.md) — related
 - [The interleaving benefit appears in three of four problem-type-by-delay comparisons; the slope-problem effect at 1 day was not statistically significant](interleaving-benefit-by-problem-type-and-delay.md) — related
-- [The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)](interleaving-benefit-persists-thirty-days.md) — related
+- [Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days](interleaving-benefit-persists-thirty-days.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — a broader claim this one bears on
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Interleaved practice shows no statistically significant benefit for metacognitive monitoring accuracy compared with blocked practice](no-interleaving-benefit-metacognitive-accuracy.md) — related

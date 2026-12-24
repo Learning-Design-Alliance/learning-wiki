@@ -49,6 +49,6 @@ Ethnographic observation of test-review sessions, e.g. Dan reciting masthead-lig
 - [Participation in the quasi-community pedagogy was followed by very high success in the certification examination](quasi-community-high-certification-success.md)
 - [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [Question prompts improve learning](question-prompts-improve-learning.md) — related
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Children give more disempowering help (right answers) to peers portrayed as incompetent and more empowering help (hints) to competent peers](children-disempowering-help-incompetent-peers.md) — related
 - [Giving every student a different dataset enabled peer helping and feedback between classmates](different-datasets-enable-peer-feedback.md) — a narrower finding that bears on this claim

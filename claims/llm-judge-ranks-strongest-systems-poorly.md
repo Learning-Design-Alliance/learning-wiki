@@ -50,5 +50,4 @@ Comparison of Layer 1 judge ranking against Layer 2 crowd Elo ranking for the te
 - [Only the challenge winner clearly beat the organizer baselines; most shortlisted systems have not yet improved on a commercial generator or well-chosen human-made video](only-winner-beat-organizer-baselines.md) — related
 - [Independent LLM evaluators agreed on agent rankings but differed markedly in leniency, with ceiling effects compressing between-agent discrimination](llm-evaluator-leniency-ceiling-effects.md) — related
 - [Human raters' preferences align with the LLM judge on TutorBench (Pearson r = 0.82 across metric-level win rates)](human-llm-judge-preference-alignment-deeptutor.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
 - [Structural knowledge deficits in LLMs remain invisible to accuracy-based and LLM-as-judge reasoning evaluations](psr-invisible-to-accuracy-and-llm-judge-evaluation.md) — related

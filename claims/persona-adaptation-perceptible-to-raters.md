@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Raters identified the intended learner of shortlisted-system videos well above the 33.3% chance baseline, and the gap held in a mixed-effects logistic regression. [→ Lin 2026](#lin-2026)
+`q2 i?` Raters identified the intended learner of shortlisted-system videos well above the rate for persona-independent baseline videos, which sat at chance (33.3%), and the gap held in a mixed-effects logistic regression. [→ Lin 2026](#lin-2026)
 `q2 i?` Human-made videos were identified more often than system videos, but the difference was not statistically significant. [→ Lin 2026 (2)](#lin-2026-2)
 
 ## Evidence

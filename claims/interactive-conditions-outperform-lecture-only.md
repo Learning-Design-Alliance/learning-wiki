@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly
-description: Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly
+title: "Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly"
+description: "Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly"
 id: interactive-conditions-outperform-lecture-only
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.03896"
     title: "Sharmin Akter, Mohammad Abu Nasir Rakib, Eshwara Prasad Sridhar, Somik Biswas, Mahmudur Rahman, and Md Rassel Raihan. (2026). Post-Lecture Interactive Environments for Conceptual Learning: A Randomized Comparison of Mixed Reality and Tangible Instruction in Undergraduate STEM Education. [doi:10.48550/arXiv.2607.03896](https://doi.org/10.48550/arXiv.2607.03896)"
     author: Sharmin Akter, Mohammad Abu Nasir Rakib, Eshwara Prasad Sridhar, Somik Biswas, Mahmudur Rahman, and Md Rassel Raihan
-    q: 2
+    q: 3
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly
+# Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Mixed Reality outperformed Traditional instruction (d = 1.24) and Engineering Toolkit outperformed Traditional instruction (d = 1.06) in Holm-corrected planned contrasts. [→ Sharmin Akter 2026](#sharmin-akter-2026)
-`q2 i?` The Mixed Reality versus Engineering Toolkit comparison was not statistically significant (p > .05). [→ Sharmin Akter 2026](#sharmin-akter-2026)
+`q3 i3` Mixed Reality outperformed Traditional instruction (d = 1.24, p = .046) and Engineering Toolkit outperformed Traditional instruction (d = 1.06, p = .050) in Holm-corrected planned contrasts. [→ Sharmin Akter 2026](#sharmin-akter-2026)
+`q3 i?` The Mixed Reality versus Engineering Toolkit comparison was not statistically significant (p > .05). [→ Sharmin Akter 2026](#sharmin-akter-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Sharmin Akter, Mohammad Abu Nasir Rakib, Eshwara Prasad Sridhar, Somik Biswas, Mahmudur Rahman, and Md Rassel Raihan. (2026). Post-Lecture Interactive Environments for Conceptual Learning: A Randomized Comparison of Mixed Reality and Tangible Instruction in Undergraduate STEM Education. [doi:10.48550/arXiv.2607.03896](https://doi.org/10.48550/arXiv.2607.03896)
 
-`q2 · i3` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Planned contrasts from the ANCOVA in the pilot randomized study, Holm-corrected, comparing each interactive condition with lecture-only. Adjusted means at grand-mean baseline 6.46 were Traditional M = 6.04, ET M = 7.95, MR M = 8.27; Cohen's d values of 1.24 and 1.06 indicate large effects. The article concludes "the main difference in learning outcomes was between interactive and non-interactive instruction."
+Pilot study in which 24 undergraduates were randomly assigned, eight per group, to a recorded lecture on beam bending alone, or the lecture followed by a mixed reality (MR) activity or a hands-on Engineering Toolkit (ET) activity. Holm-corrected planned contrasts from the ANCOVA compared each interactive condition with lecture-only (Traditional). Adjusted means at grand-mean baseline 6.46 were Traditional M = 6.04, ET M = 7.95, MR M = 8.27; Cohen's d values of 1.24 and 1.06 indicate large effects. The article concludes "the main difference in learning outcomes was between interactive and non-interactive instruction."
 
 > "Mixed Reality outperformed Traditional instruction, t(20) = 2.46, p = .046, d = 1.24. Engineering Toolkit also outperformed Traditional instruction, t(20) = 2.09, p = .050, d = 1.06. The comparison between Mixed Reality and Engineering Toolkit was not statistically significant (p > .05)."
 

@@ -38,7 +38,7 @@ For low-achieving students the article recommends moving beyond staff responsive
 
 ## Claims
 
-- [Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group](../claims/feedback-use-expertise-varies-by-student-group.md) [+W]
+- [In interviews on a first-year programming module, the three low-achieving students seemed less able to elicit or use feedback than the seven students with high attendance and high achievement](../claims/feedback-use-expertise-varies-by-student-group.md) [+W]
 - [High-attendance, high-achieving students made good use of tutor feedback to explain automated feedback that was difficult to understand](../claims/hh-group-tutor-feedback-explains-automatic-feedback.md) [+W]
 - [Two of three high-attendance, medium-achievement students would not ask the tutor for help because they were shy](../claims/hm-group-shyness-avoided-tutor-help.md) [+W]
 

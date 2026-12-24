@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1304.7547"
     title: "Khare, R., Sahai, E., Pramanick, I. (2013). Remote Mentoring Young Females in STEM through MAGIC. [doi:10.48550/arXiv.1304.7547](https://doi.org/10.48550/arXiv.1304.7547)"
     author: Khare, R., Sahai, E., Pramanick, I.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1304.7547"
     title: "Khare, R., Sahai, E., Pramanick, I. (2013). Remote Mentoring Young Females in STEM through MAGIC. [doi:10.48550/arXiv.1304.7547](https://doi.org/10.48550/arXiv.1304.7547)"
     author: Khare, R., Sahai, E., Pramanick, I.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Remote mentoring of young females in STEM was reported to build mentees' skills, confidence, scientific visibility, and career awareness, with a minority reporting discontent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Twelve of 23 mentees reported feeling more confident about their skills and personal attributes, and eight reported significant improvement in STEM skills, through remote mentoring. [→ Khare 2013](#khare-2013)
-`q2 i?` Several mentees gained scientific visibility and career awareness, while three mentees reported discontent due to the remote aspect. [→ Khare 2013 (2)](#khare-2013-2)
+`q1 i?` Twelve of 23 mentees reported feeling more confident about their skills and personal attributes, and eight reported significant improvement in STEM skills, through remote mentoring. [→ Khare 2013](#khare-2013)
+`q1 i?` Several mentees gained scientific visibility and career awareness, while three mentees reported discontent due to the remote aspect. [→ Khare 2013 (2)](#khare-2013-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Khare, R., Sahai, E., Pramanick, I. (2013). Remote Mentoring Young Females in STEM through MAGIC. [doi:10.48550/arXiv.1304.7547](https://doi.org/10.48550/arXiv.1304.7547)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Five-year retrospective analysis of 23 MAGIC mentor-mentee pairs, with narrative data coded qualitatively. The authors report that "12 mentees reported feeling more confident about their skills and personal attributes" and that eight mentees felt significant STEM skill improvement. No effect sizes are reported.
+Five-year retrospective analysis of 23 MAGIC mentor-mentee pairs, with narrative data coded qualitatively and no comparison group. The authors report that "12 mentees reported feeling more confident about their skills and personal attributes" and that eight mentees felt significant STEM skill improvement. No effect sizes are reported.
 
 > "Overall, 12 mentees reported feeling more confident about their skills and personal attributes as a result of the MAGIC interactions."
 
@@ -54,7 +54,7 @@ Five-year retrospective analysis of 23 MAGIC mentor-mentee pairs, with narrative
 
 Khare, R., Sahai, E., Pramanick, I. (2013). Remote Mentoring Young Females in STEM through MAGIC. [doi:10.48550/arXiv.1304.7547](https://doi.org/10.48550/arXiv.1304.7547)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 In the same retrospective study, the impact section reports career-awareness outcomes, including that "At least five mentees reported that they gained significant improvement in career awareness and advancement". Six mentees attended the Grace Hopper Conference, two won a 2013 NCWIT award, and three reported discontent with the remote format.
 

@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-11
 evidence_strength: weak
-newest_evidence: 2025
+newest_evidence: 2026
 sources:
-  - id: gibson-2025
+  - id: gibson-2026
     resource: "https://doi.org/10.48550/arxiv.2605.24142"
-    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
+    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
     author: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M."
     q: 2
     i: "?"
     kind: theoretical
     rigour: 2
-  - id: gibson-2025-2
+  - id: gibson-2026-2
     resource: "https://doi.org/10.48550/arxiv.2605.24142"
-    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142. [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
+    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142. [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
     author: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M."
     q: 2
     i: "?"
@@ -32,17 +32,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Formal concept analysis of the scenario taxonomy found self-monitoring present in all scenarios beyond foundational novice, and that bidirectional integration and bottom-up specialization represent viable alternative routes to expertise. [→ Gibson 2025](#gibson-2025)
-`q2 i?` Developmental progression in the mainstream pathway involves accumulation rather than replacement of attributes (S1→S6→S7→S14→S17). [→ Gibson 2025 (2)](#gibson-2025-2)
+`q2 i?` Formal concept analysis of the scenario taxonomy found self-monitoring present in all scenarios beyond foundational novice, and that bidirectional integration and bottom-up specialization represent viable alternative routes to expertise. [→ Gibson 2026](#gibson-2026)
+`q2 i?` Developmental progression in the mainstream pathway involves accumulation rather than replacement of attributes (S1→S6→S7→S14→S17). [→ Gibson 2026 (2)](#gibson-2026-2)
 
 ## Evidence
 
-### Gibson 2025
+### Gibson 2026
 
-Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
+Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
 
 `q2 · i?` · `theoretical · r2`
 
@@ -50,9 +50,9 @@ Formal concept analysis (Wille, 1982) applied as an initial validation step, des
 
 > "1. Self-monitoring serves as the primary developmental gateway, present in all scenarios beyond foundational novice (S1) 2. Multiple pathways to expertise exist, with bidirectional integration (S17, S24) and bottom-up specialization (S19) representing viable alternatives"
 
-### Gibson 2025 (2)
+### Gibson 2026 (2)
 
-Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142. [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
+Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142. [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
 
 `q2 · i?` · `theoretical · r2`
 
@@ -67,7 +67,7 @@ Third key FCA finding, printed in the Formal Concept Analysis section. The latti
 - [Metacognition](../learner-variables/metacognition.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — possibly the same claim (merge candidate)
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](equifinality-metacognitive-trajectories.md) — possibly the same claim (merge candidate)
 - [Three internal arrangements of Processes and Structures (P→S, S→P, P⇄S) form the basis of scenario differentiation](three-internal-arrangements-monitoring-control.md) — related
 - [Feedback topology matters differentially across development: novices use simpler external topologies while experts use richer connectivity](feedback-topology-differential-across-development.md) — related
 - [Multiple sufficient configurations lead to high AI literacy performance (equifinality)](fsqca-multiple-pathways-high-ai-literacy.md) — related

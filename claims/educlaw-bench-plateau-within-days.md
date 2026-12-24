@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Almost no model-and-harness combination sustains tutoring over the full 30-day horizon, as learning plateaus within 5–10 days
-description: Almost no model-and-harness combination sustains tutoring over the full 30-day horizon, as learning plateaus within 5–10 days
+title: "In a benchmark with simulated learners, almost no combination of model and agent harness sustained tutoring gains over 30 virtual days, as accuracy plateaued within 5–10 days"
+description: "In a benchmark with simulated learners, almost no combination of model and agent harness sustained tutoring gains over 30 virtual days, as accuracy plateaued within 5–10 days"
 id: educlaw-bench-plateau-within-days
 status: review
 generated:
@@ -30,7 +30,7 @@ sources:
     rigour: 2
 ---
 
-# Almost no model-and-harness combination sustains tutoring over the full 30-day horizon, as learning plateaus within 5–10 days
+# In a benchmark with simulated learners, almost no combination of model and agent harness sustained tutoring gains over 30 virtual days, as accuracy plateaued within 5–10 days
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
@@ -58,7 +58,7 @@ Lee, U.; Lee, S.; Jeong, Y.; Lee, E.; Shin, M.; Kwon, H. (2026). EduClaw-Bench: 
 
 `q2 · i?` · `design · r2`
 
-Analysis of four pedagogical failure modes across runs on the Codex tier. "thedominantfailuresarestructural" with no-curriculum affecting 48.5% and no-learning-gain affecting 53.3% of runs. metaclaw is the only adapter to mostly escape the no-curriculum mode (10% of runs).
+Analysis of four pedagogical failure modes across benchmark runs with simulated learners. "thedominantfailuresarestructural" with no-curriculum affecting 48.5% and no-learning-gain affecting 53.3% of runs. metaclaw is the only adapter to mostly escape the no-curriculum mode (10% of runs).
 
 > "butthedominantfailuresarestructural, with48.5%of runs showing no curriculum (Gagné below 1.5) and53.3%producing no learning gain (∆Solve≤0)"
 

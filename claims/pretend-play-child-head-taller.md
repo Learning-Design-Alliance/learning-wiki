@@ -46,6 +46,6 @@ Theoretical claim reported in this review paper, attributed to Vygotsky (1978), 
 
 
 ## Related Claims
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Children, unlike animals, can imitate actions beyond their independent capabilities and profit from instruction](children-imitate-beyond-independent-capability.md) — related
 - [Middle-school students progress through zones of mathematical play in a designed digital game, taking varied conceptual paths to the same goal](students-progress-through-zones-of-mathematical-play.md) — a narrower finding that bears on this claim

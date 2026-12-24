@@ -17,7 +17,7 @@ sources:
 # 3P Framework: full integration of Pedagogy, Physics, and Professional Development for GTA preparation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The 3P Framework is the organizing model the article develops for comprehensive GTA preparation. It posits that a program must fully integrate pedagogical knowledge, physics content, and professional development, visualized as a Venn diagram whose intersections matter as much as the circles. The article states that there must be full integration between pedagogical knowledge, physics content, and professional development strategies, because pedagogy alone, physics alone, or professional development alone is insufficient for novice physics instructors. The Pedagogy-Physics intersection is grounded in the Pedagogical Content Knowledge framework.
@@ -42,7 +42,7 @@ The 3P Framework is the organizing model the article develops for comprehensive 
 - professional identity and transferable skills
 
 ### Claims
-- [Curriculum Mapping Revealed Physics Gap](../claims/curriculum-mapping-revealed-physics-gap.md) [+M]
+- [Curriculum Mapping Revealed Physics Gap](../claims/curriculum-mapping-revealed-physics-gap.md) [+W]
 
 ## Related Designs
 - 

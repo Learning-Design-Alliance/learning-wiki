@@ -13,10 +13,10 @@ source_checked: 2026-10-20
 recheck_by: 2029
 sources:
   - id: ye-2026
-    resource: "https://github.com/visortown/bert-self-affirm"
-    title: "Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm"
+    resource: "https://eric.ed.gov/?id=EJ1506380"
+    title: "Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://eric.ed.gov/?id=EJ1506380"
     author: "Ye, C., Borman, T. H., & Borman, G. D."
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -25,20 +25,20 @@ sources:
 # A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q3 i?` The fine-tuned BERT model reached Cohen's Kappa of 0.85 with both original and double human coders, compared to 0.83 between human coders. [→ Ye 2026](#ye-2026)
+`q2 i?` The fine-tuned BERT model reached Cohen's Kappa of 0.85 with both original and double human coders, compared to 0.83 between human coders. [→ Ye 2026](#ye-2026)
 
 ## Evidence
 
 ### Ye 2026
 
-Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm
+Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://eric.ed.gov/?id=EJ1506380
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Interrater reliability analysis on an out-of-sample comparison dataset of 134 double-coded essays from a randomized trial of 7th graders. The article reports "Cohen ’s Kappa values of 0.85" for BERT versus both coder sets, against 0.83 human-human agreement; Naive Bayes reached 0.76 and 0.69.
 
@@ -49,7 +49,7 @@ Interrater reliability analysis on an out-of-sample comparison dataset of 134 do
 
 ## Related Claims
 
-- [The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups](bert-consistent-performance-across-student-subgroups.md) — related
+- [A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility](bert-consistent-performance-across-student-subgroups.md) — related
 - [The fine-tuned BERT model generalizes to an external dataset collected by a different research team, maintaining almost perfect agreement with human coders](bert-generalizes-external-self-affirmation-dataset.md) — related
 - [NLP models in LA studies typically reach moderate agreement (mean Cohen's kappa 0.54) and mean accuracy 0.79, with deep learning models outperforming others in most studies from 2021 onward](nlp-la-performance-kappa-accuracy-benchmarks.md) — related
 - [Back-translation evaluation outperforms LLM-as-a-Judge (code+image) in agreement with human raters across four models](backtranslation-outperforms-llm-judge-diagram-agreement.md) — related

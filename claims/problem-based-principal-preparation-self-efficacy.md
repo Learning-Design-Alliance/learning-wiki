@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy
-description: Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy
+title: "A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy"
+description: "A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy"
 id: problem-based-principal-preparation-self-efficacy
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy
+# A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -47,7 +47,7 @@ Sutcher, L., Podolsky, A., & Espinoza, D. (2017). Supporting principals' learnin
 
 `q2 · i?` · `review · r2`
 
-The report's review of principal preparation research describes problem-based learning methods, including group discussions, role-playing, video case studies, and simulations, as grounding candidates' learning in authentic experiences while broadening problem-framing skills.
+The report's review of principal training describes case- and problem-based teaching, together with internships and coaching, as grounding participants' learning in authentic experiences while broadening their problem-framing skills. It gives no measured comparison for this statement.
 
 > "Effective programs use context-specific problems to connect coursework and practice to enrich candidates' skill development."
 
@@ -57,7 +57,7 @@ Sutcher, L., Podolsky, A., & Espinoza, D. (2017). Supporting principals' learnin
 
 `q2 · i?` · `review · r2`
 
-The report describes San Diego State University's redesigned 18-month comprehensive fieldwork project focused on improving achievement for a candidate-selected target group of students, with coursework supporting each project stage.
+The report describes San Diego State University's redesigned 18-month comprehensive fieldwork project focused on improving achievement for a candidate-selected target group of students, with coursework supporting each project stage. The self-efficacy finding concerns this one program and is cited from another study, with no figures given.
 
 > "Researchers have noted that the restructuring was effective in providing candidates opportunities to connect program experiences with genuine school leadership responsibilities and in improving candidates' sense of self-efficacy."
 

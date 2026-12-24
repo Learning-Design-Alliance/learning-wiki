@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Two-thirds of students reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification"
-description: "Two-thirds of students reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification"
+title: "In a study of 60 university students, 36 reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification"
+description: "In a study of 60 university students, 36 reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification"
 id: data-comics-perceived-limitations-overload-design-dependence
 status: review
 generated:
@@ -20,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Two-thirds of students reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification
+# In a study of 60 university students, 36 reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thirty-six participants cited limitations, most commonly information overload (N=18), with busy layouts that distract and slow reading. [→ Zirui Shan 2026](#zirui-shan-2026)
-`q2 i?` Participants also judged comics less suitable for complex multi-dimensional comparisons and formal contexts, and highly dependent on author design choices. [→ Zirui Shan 2026](#zirui-shan-2026)
+`q2 i?` Thirty-six of 60 participants cited limitations; information overload, with busy layouts that distract and slow reading, was raised by 18. [→ Zirui Shan 2026](#zirui-shan-2026)
+`q2 i?` Some participants also judged comics less suitable for complex multi-dimensional comparisons and formal contexts (N=18), and highly dependent on author design choices (N=15). [→ Zirui Shan 2026](#zirui-shan-2026)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Thematic analysis of the same open-ended responses (kappa 0.81 for limitations) 
 > "Two-thirds of participants (N=36) highlighted limitations in data comics, primarily citing information overload (N=18)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says "two-thirds of participants (N=36)", but 36 of its 60 participants is 60%.
 
 ## Related Claims
 - [Students perceived data comics as more accessible, more engaging, and easier to retain information from than conventional visualisations](students-perceive-data-comics-accessible-engaging-memorable.md) — related

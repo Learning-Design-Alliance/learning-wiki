@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
-description: Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
+title: "Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP"
+description: "Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP"
 id: gpa-most-predictive-attainment-english-learners
 aliases: [gpa-most-predictive-indicator-el-groups]
 status: review
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
+# Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -31,7 +31,7 @@ sources:
 
 ## Subclaims
 
-`q2 i?` GPAs predicted high school graduation, college enrollment, and degree completion better than attendance, course failure rates, English proficiency level, test scores, suspensions, and background characteristics for all English Learner groups. [→ Allensworth 2025](#allensworth-2025)
+`q2 i?` Ninth grade GPA predicted high school graduation, college enrollment, and degree completion better than attendance, course failure rates, English proficiency level, test scores, and suspensions for former, late-arriving, and long-term English Learners without an IEP; for long-term English Learners with an IEP every indicator predicted weakly, and attendance predicted college enrollment and degree completion better than GPA. [→ Allensworth 2025](#allensworth-2025)
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying I
 
 `q2 · i?` · `associational · r2`
 
-Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that "GPAs were the most predictive" of all three attainment outcomes, followed by attendance and course failures.
+Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders, about 67,600 of them former or active English Learners, compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that "GPAs were the most predictive" of all three attainment outcomes, followed by attendance and course failures. Its table of ninth grade indicators shows an exception: for long-term English Learners with an IEP, attendance had a higher pseudo-R2 than GPA for college enrollment (0.068 against 0.033) and degree completion (0.067 against 0.059).
 
 > "GPAs were the most predictive of high school graduation, college enrollment, and degree completion for all English Learner groups, followed by attendance and course failure rates."
 

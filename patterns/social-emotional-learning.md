@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 93 claims (61 for, 27 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 77 claims rest on one study
+> **Evidence** · 93 claims (60 for, 28 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 77 claims rest on one study
 
 ## Description and scope
 
@@ -195,7 +195,7 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [SEL programs are associated with an 11 percentile-point improvement in academic performance](../claims/sel-programs-improve-academic-performance.md) [+W]
 - [A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices](../claims/sel-requires-educative-inclusive-environments.md) [~W]
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](../claims/paths-csrp-addon-ef-improvement.md) [+W]
-- [There was no clear pattern to the relationship between student, teacher, and school characteristics and the effectiveness of the interventions.](../claims/no-clear-pattern-characteristics-and-effectiveness.md) [~W]
+- [In a randomised study of four supplemental reading comprehension curricula for fifth graders, student, teacher and school characteristics showed no clear pattern with how effective the curricula were](../claims/no-clear-pattern-characteristics-and-effectiveness.md) [~W]
 - [Middle school growth in growth mindset, self-efficacy and self-management did not significantly predict 9th-grade chronic absenteeism](../claims/sel-no-prediction-chronic-absenteeism.md) [~W]
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](../claims/sel-meta-analysis-graduation-increases.md) [+M]
 - [Zoo U subscales are intercorrelated in patterns the authors attribute to real-world overlap among social skills competencies](../claims/zoo-u-subscale-intercorrelations-expected-overlap.md) [~W]
@@ -216,9 +216,9 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](../claims/paths-dosage-shortfall-time.md) [~W]
 - [Classes with 90–99% of pupils present at PATHS lessons had better academic outcomes than classes with lower attendance, but classes with full attendance did not](../claims/paths-reach-associated-outcomes.md) [+W]
 - [Implementation fidelity and dosage of PATHS were unrelated to academic outcomes in this trial](../claims/paths-fidelity-dosage-unrelated.md) [~W]
-- [In the Chicago trial, Positive Action improved a range of social-emotional, mental health and health-related outcomes](../claims/positive-action-improves-social-emotional-health-outcomes.md) [+W]
+- [In the randomized Chicago trial, students in Positive Action schools reported better social-emotional, mental health and some health-related outcomes](../claims/positive-action-improves-social-emotional-health-outcomes.md) [+W]
 - [Second-grade control teachers showed greater improvement in TCI Competence ratings than second-grade intervention teachers](../claims/iyt-tci-competent-second-grade-reversed.md) [-W]
-- [Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys](../claims/positive-action-improves-academic-outcomes.md) [+M]
+- [Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys](../claims/positive-action-improves-academic-outcomes.md) [~M]
 - [A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation](../claims/transmedia-math-supplement-no-htks-effect.md) [-W]
 - [Modeling games and conflict resolution skills alone was insufficient to increase children's confidence to overcome barriers to active recess play](../claims/modeling-games-alone-insufficient-recess-self-efficacy.md) [~W]
 - [Schools and volunteers welcomed the programme, but full school engagement and parental engagement were challenging to secure](../claims/sarp-implementation-challenges.md) [~W]

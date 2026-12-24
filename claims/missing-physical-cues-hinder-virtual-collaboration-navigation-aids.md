@@ -47,6 +47,6 @@ The literature review, citing Khalid et al., argues that when cues such as a par
 ## Related Claims
 - [First-year AI simulation deployment faced operational challenges: unstable Wi-Fi disrupted sessions, background noise interfered with speech recognition, and missing dynamic nonverbal cues reduced realism](ai-sim-operational-challenges-uae.md) — related
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
-- [Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills](games-quantum-literacy-engagement.md) — related
+- [Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it](games-quantum-literacy-engagement.md) — related
 - [Visual-haptic training reduces the frequency of missed targets in collaborative needle insertion](vh-training-reduces-missed-targets.md) — related
 - [With depth cues added, the phantom cubes in the moving-dice visualization are perceived as sheared rather than rotated](phantom-cubes-sheared-with-depth-cues.md) — related

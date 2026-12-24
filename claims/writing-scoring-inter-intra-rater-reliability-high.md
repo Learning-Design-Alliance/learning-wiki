@@ -12,8 +12,8 @@ newest_evidence: 2010
 recheck_by: 2013
 sources:
   - id: javaherbakhsh-2010
-    resource: "https://www.ccsenet.org/elt"
-    title: "Javaherbakhsh, M. R. (2010). The Impact of Self-Assessment on Iranian EFL Learners' Writing Skill. English Language Teaching, 3(2). https://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081613"
+    title: "Javaherbakhsh, M. R. (2010). The Impact of Self-Assessment on Iranian EFL Learners' Writing Skill. English Language Teaching, 3(2). https://eric.ed.gov/?id=EJ1081613"
     author: Javaherbakhsh, M. R.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Javaherbakhsh 2010
 
-Javaherbakhsh, M. R. (2010). The Impact of Self-Assessment on Iranian EFL Learners' Writing Skill. English Language Teaching, 3(2). https://www.ccsenet.org/elt
+Javaherbakhsh, M. R. (2010). The Impact of Self-Assessment on Iranian EFL Learners' Writing Skill. English Language Teaching, 3(2). https://eric.ed.gov/?id=EJ1081613
 
 `q2 · i?` · `causal · r1`
 

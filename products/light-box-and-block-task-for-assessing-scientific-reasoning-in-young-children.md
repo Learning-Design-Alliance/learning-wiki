@@ -22,7 +22,7 @@ A researcher-built wooden-box and block assessment task developed by Dejonckheer
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W]
+- [Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -74,7 +74,7 @@ Comparison of weekly computational homework scores against analytic homework sco
 ## Related Claims
 
 - [After a semester of computational homework, about 60% of introductory mechanics students successfully modeled a novel central force problem in a proctored individual evaluation](computational-evaluation-majority-success-intro-mechanics.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related
 - [Using videos and 3D animations in classroom activities versus as homework produced no statistically significant difference in post-test conceptual understanding scores](videos-3d-animations-classroom-vs-homework-no-difference.md) — related
 - [After computational tasks were sandwiched between analytical work in homework problems, 80-90% of students completed them, against completion 25-40% of the time in earlier semesters](sandwiching-computational-tasks-raises-completion.md) — related
 - [Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — related

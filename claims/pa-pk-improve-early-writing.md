@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2021
 sources:
   - id: sarah-herrera-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 2
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-2
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 2
@@ -42,7 +42,7 @@ sources:
 
 ### Sarah Herrera 2021
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -52,7 +52,7 @@ Figure 8 synthesis across 11 early writing interventions in high-quality impact 
 
 ### Sarah Herrera 2021 (2)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -66,7 +66,7 @@ Figure 8 comparison of 6 interventions teaching phonological awareness and print
 ## Related Claims
 - [Of 132 early literacy interventions evaluated by high-quality impact studies, 38 demonstrated effectiveness in at least one language or literacy outcome domain and 93 showed inconclusive effects](38-of-132-early-literacy-interventions-effective.md) — a broader claim this one bears on
 - [Teaching phonological awareness and print knowledge improved decoding performance even without decoding instruction, and adding decoding instruction more than doubled the weighted effect size](pa-pk-improve-decoding-without-decoding-instruction.md) — related
-- [Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types](researcher-developed-measures-larger-language-effects.md) — related
+- [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) — related
 - [Phonological awareness training plus letter knowledge training has potentially positive effects on preschoolers' early reading/writing](pat-lk-potentially-positive-early-reading-writing.md) — related
 - [Phonological awareness training plus letter knowledge training has positive effects on preschoolers' print knowledge](pat-lk-positive-print-knowledge-preschool.md) — related
 - [Instruction in language, phonological awareness, and decoding improved performance in the taught domain, while interventions teaching print knowledge or early writing exclusively did not](taught-domain-instruction-improves-taught-domain.md) — related

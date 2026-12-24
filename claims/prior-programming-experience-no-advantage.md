@@ -45,7 +45,7 @@ Analysis of proctored assignment outcomes by prior programming background (about
 
 
 ## Related Claims
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related
 - [Computing education has historically excluded marginalized student populations, and large inequities in access persist](computing-education-historic-exclusion-inequity.md) — related
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](computational-evaluation-majority-success-intro-mechanics.md) — related
 - [Within the usual-teaching group, students with no prior training achieved a higher first-attempt success rate than those with some prior informal training](no-prior-training-higher-first-attempt-success.md) — related

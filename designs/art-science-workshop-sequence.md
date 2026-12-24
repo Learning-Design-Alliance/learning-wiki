@@ -17,7 +17,7 @@ sources:
 # Art-science workshop sequence progressing from traditional to experimental art activities with a cumulative ideas sheet
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 design, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 design, 1 theoretical), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 This pattern structures a one-day workshop as a progression of visual art activities — an "initial range of drawing exercises, gradually developing from a traditional base to increasingly experimental, is followed by sculpture, photography and performance" — interleaved with physics discussions and critiques. Outcomes accumulate on a single A1 "ideas" sheet, and cross-connections between activities reinforce scientific concepts from one activity to another. The article presents the sequence as a model for art and science teachers.

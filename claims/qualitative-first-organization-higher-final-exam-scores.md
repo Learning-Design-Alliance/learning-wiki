@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic
-description: Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic
+title: "A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic"
+description: "A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic"
 id: qualitative-first-organization-higher-final-exam-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic
+# A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ D. J. Webb. (2012). A class where qualitative discussions, coming weeks before c
 
 `q2 · i?` · `causal · r2`
 
-Controlled comparison of two sections with the same instructor, textbook, homework, lecture questions, discussion questions, and labs, differing only in content organization. The exam was written by other instructors and blind to the author; the analysis controlled for GPA, entering FCI, and previous physics classes, finding an "exam gain by the treatment group (section I)" of 6.2 ± 2.3 of 120 points.
+Controlled comparison of two sections with the same instructor, textbook, homework, lecture questions, discussion questions, and labs, differing only in content organization; the article does not report random assignment of students to sections. The exam was written by other instructors and blind to the author; the analysis controlled for GPA, entering FCI, and previous physics classes, finding an "exam gain by the treatment group (section I)" of 6.2 ± 2.3 of 120 points.
 
 > "the treatment group performed better on the final exam. The exam gain by the treatment group (section I) was found to be 6.2 ± 2.3 points out of the 120 total points on the final exam."
 

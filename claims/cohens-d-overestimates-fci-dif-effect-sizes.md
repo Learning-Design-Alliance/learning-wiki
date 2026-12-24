@@ -45,7 +45,7 @@ Appendix D presents item-level DIF effect sizes computed both ways for the LASSO
 
 
 ## Related Claims
-- [14 of 30 FCI items exhibit high DIF between US and South African cohorts after controlling for latent skill mastery](fci-14-of-30-items-high-dif-us-south-africa.md) — related
+- [14 of 30 Force Concept Inventory items show high differential item functioning between US and South African students, with severity rated from the gap in success rates](fci-14-of-30-items-high-dif-us-south-africa.md) — related
 - [DIF severity classifications are 100% invariant across alternative FCI Q-matrix specifications](fci-dif-severity-invariant-across-q-matrices.md) — related
 - [Rewording FCI questions with feminine and everyday contexts does not change the gender gap, and DIF analyses show no consistent pattern of items favoring men](question-wording-not-a-gap-factor.md) — related
 - [DIF analysis identifies eight FCI items with large differential item functioning in Sample 1, six unfair to women and two biased in favor of women](fci-dif-large-items-sample1.md) — related

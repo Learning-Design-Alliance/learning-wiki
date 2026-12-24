@@ -47,4 +47,4 @@ Independent-samples t-test on holistic post-writing scores of 15 experimental vs
 ## Related Claims
 - [Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- [Self-assessment checklist treatment significantly improves Iranian EFL learners' writing post-test performance compared with a no-feedback control group](self-assessment-checklist-improves-efl-writing-posttest.md) — related
+- [Iranian EFL learners who assessed their own writing with a checklist and received the teacher's written comments on it scored higher on a writing post-test than learners who received no feedback](self-assessment-checklist-improves-efl-writing-posttest.md) — related

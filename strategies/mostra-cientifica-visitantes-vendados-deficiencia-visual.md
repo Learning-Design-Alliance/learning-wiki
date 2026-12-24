@@ -38,7 +38,7 @@ Estratégia de aplicação do equipamento: em sala completamente vedada durante 
 
 ## Claims
 
-- [A maquete demonstrou ser um bom recurso didático, capaz de tornar palpáveis conceitos sobre o Sistema Solar](../claims/maquete-bom-recurso-didatico-palpavel.md) [+W]
+- [Os autores consideram a maquete tátil com controle de temperatura um bom recurso didático para tornar palpáveis conceitos do Sistema Solar a alunos com deficiência visual, sem apresentar dados de aprendizagem](../claims/maquete-bom-recurso-didatico-palpavel.md) [+W]
 
 ## Related Strategies
 - 

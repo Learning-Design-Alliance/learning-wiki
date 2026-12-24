@@ -115,8 +115,8 @@ Learners, settings and outcomes differ across these claims (graduate and MBA stu
 
 Claims and sources this page touches that have not been read against the model above, with what each is and how far it bears on the page.
 
-- The earlier page's line "Social presence correlates with satisfaction and perceived learning in online courses [+S] (Richardson et al., 2017 meta-analysis)" has **no claim page in the wiki**; it is listed under Key Sources. Its reported correlations (r ≈ .54 and .45, from the old page) are with self-reported outcomes.
-- The earlier page's line "Instructor social presence behaviors (responsiveness, personal communication) improve online learner outcomes [+M]" cites **no claim and no source**; nothing in the wiki records that finding.
+- The earlier page's line "Social presence correlates with satisfaction and perceived learning in online courses (Richardson et al., 2017 meta-analysis)" has **no claim page in the wiki**; it is listed under Key Sources. Its reported correlations (r ≈ .54 and .45, from the old page) are with self-reported outcomes.
+- The earlier page's line "Instructor social presence behaviors (responsiveness, personal communication) improve online learner outcomes" cites **no claim and no source**; nothing in the wiki records that finding.
 - [In one accelerated online MBA program, the authors credit a program-wide course template with high course-organization ratings and support for learner intentions, without a comparison course](../claims/course-template-supports-learner-presence.md) [+W] — read 2026-10-15: about teaching presence and course organisation (the authors' interpretation, one MBA programme), not social presence; it bears on [Community of Inquiry](community-of-inquiry.md) and [Online Course Design](../patterns/online-course-design.md) rather than on this model.
 - [In an online case-based course, students perceive cognitive presence as highest and least variable, and teaching presence as the most variable](../claims/cognitive-presence-highest-least-variable-online-cbi.md) [~W] — read 2026-10-15: descriptive ratings from the same 47-student survey as the metacognition claim above; it describes how the CoI presences were rated and predicts nothing about participation or learning, so it does not enter the model.
 - [Danmaku interaction is predominantly socio-emotional while discussion-board interaction tilts cognitive, and the tools share only four content categories](../claims/danmaku-socio-emotional-vs-board-cognitive-categories.md) [+W] — attached 2026-10-18 from Bo Yang (2024), which proposed "Combine danmaku with discussion boards so MOOC environments serve both large-community connectedness and small-group exchange".
@@ -185,7 +185,7 @@ Perceived presence, participation, satisfaction, persistence and individual lear
 - [Posting exercise responses in the online conference chat for lecturer-selected sharing](../strategies/chat-posting-of-responses-online-lecture.md)
 
 ### Validated
-- Richardson, Maeda, Lv & Caskurlu (2017) meta-analyzed 51 studies of online courses and found social presence significantly related to student satisfaction (r ≈ .54) and perceived learning (r ≈ .45), with instructor presence behaviors among the strongest predictors [+S].
+- Richardson, Maeda, Lv & Caskurlu (2017) meta-analyzed 51 studies of online courses and found social presence significantly related to student satisfaction (r ≈ .54) and perceived learning (r ≈ .45), with instructor presence behaviors among the strongest predictors.
 
 ### Illustrative
 - **Introductions with media profiles** — a standard first-week activity in online courses (e.g., Canvas or Moodle introduction forums) where learners post a short video or annotated photo; establishes identity cues that text alone omits.

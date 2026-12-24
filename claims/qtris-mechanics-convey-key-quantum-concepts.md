@@ -46,7 +46,7 @@ Authors' design-based interpretation in the structural-analogy section: die roll
 
 
 ## Related Claims
-- [A QTris-based stand-alone educational activity with about 150 high-school students provided encouraging preliminary indications that the game promotes immediate understanding of key Quantum Mechanics concepts](qtris-activity-150-students-preliminary-indications.md) — related
+- [High-school students given a one-hour Quantum Mechanics seminar and an hour of playing QTris averaged 9.15 out of 12 on an immediate questionnaire, scoring higher on concepts (90.5%) than on game problems (56.3%)](qtris-activity-150-students-preliminary-indications.md) — related
 - [Most every interviewed student rejected deterministic ideas in quantum physics, invoking inherent probabilistic behavior or the Uncertainty Principle](students-reject-determinism-uncertainty-principle-tool.md) — related
 - [The historical approach to teaching QM at high school stops before the mature framework of QM, omitting its postulates and key consequences](historical-approach-omits-qm-postulates.md) — related
 - [Almost all interviewed students express distaste for deterministic ideas in quantum physics despite realist preferences](students-distaste-determinism-quantum-physics.md) — related

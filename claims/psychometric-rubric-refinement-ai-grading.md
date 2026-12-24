@@ -67,7 +67,6 @@ Each rubric item was graded in ten independent GPT-4-Turbo runs; the article pro
 ## Related Claims
 - [IRT-predicted partial credit provides a ground-truth-free, per-student-per-item uncertainty measure for AI grading judgements](ground-truth-free-irt-grading-uncertainty.md) — a narrower finding that bears on this claim
 - [AI grading of the exam is highly stable across five independent runs at the total-score level (ICC(A,1) = 0.967), with lower but still strong cell-level stability (ICC(A,1) = 0.836)](ai-grading-run-to-run-reliability-icc.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](pooling-repeated-llm-grades-does-not-improve-agreement.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
 - [The 2024 dispersion-based confidence filter retained 84.1% of exams, but repeatability was not sufficient evidence of scoring correctness](repeatability-not-evidence-of-correctness.md) — related

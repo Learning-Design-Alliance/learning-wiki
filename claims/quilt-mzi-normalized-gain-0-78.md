@@ -51,7 +51,7 @@ In-class pre/posttest evaluation of the QuILT with upper-level undergraduates (N
 - [Students hold the incorrect model that BS1 splits a photon into two half-energy photons, and this difficulty was reduced after the QuILT (39% to 17% on Q2)](mzi-quilt-photon-splitting-difficulty-reduced.md) — related
 - [Think-aloud interviews with 15 upper-level undergraduate and graduate students identified common difficulties with single-photon MZI concepts](think-aloud-interviews-mzi-common-difficulties.md) — related
 - [Many students incorrectly claim that inserting or removing BS2 does not change detector probabilities, and this difficulty was reduced after the QuILT (56% to 17% on Q3 and Q4)](mzi-quilt-bs2-role-difficulty-reduced.md) — related
-- [Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework](quilt-student-survey-effectiveness.md) — related
+- [In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness](quilt-student-survey-effectiveness.md) — related
 - [The DPT QuILT significantly improved pretest-to-posttest performance for both undergraduates and graduate students](quilt-improves-dpt-prepost-scores.md) — related
 - [Undergraduates taught with research-based learning tools scored significantly higher on the QMFPS than those who were not](research-based-learning-tools-higher-qmfps-scores.md) — related
 - [The QuILT on representations of quantum states produces large learning gains: average normalized gain 0.75 for undergraduates and 0.76 for Ph.D. students, with Cohen's d of 1.6 and 0.60 respectively](quilt-effectiveness-quantum-state-representations.md) — related

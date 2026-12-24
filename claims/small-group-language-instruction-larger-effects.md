@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: sarah-herrera-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 2
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-2
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 2
@@ -42,7 +42,7 @@ sources:
 
 ### Sarah Herrera 2021
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -52,7 +52,7 @@ Weighted effect size comparison among the 38 interventions that taught language 
 
 ### Sarah Herrera 2021 (2)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -66,7 +66,7 @@ Figure 2 comparison of 27 interventions using one-on-one or small-group instruct
 
 - [Small group instruction is associated with significantly larger effect sizes than CAI and incentive components in targeted secondary interventions](small-group-instruction-outperforms-cai-incentives.md) — the general claim this finding bears on, with the studies behind it
 - [Common strategies across reviewed Tier 2 interventions include structured curriculum, small group instruction, and progress-monitoring assessment tools](common-strategies-structured-curriculum-small-group-progress-monitoring.md) — related
-- [Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types](researcher-developed-measures-larger-language-effects.md) — related
+- [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) — related
 - [Instruction in language, phonological awareness, and decoding improved performance in the taught domain, while interventions teaching print knowledge or early writing exclusively did not](taught-domain-instruction-improves-taught-domain.md) — related
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](cooperative-learning-language-class-outcomes.md) — related
 - [Small group sizes produced the largest CMC effect compared with no grouping or groups of more than 3 students](cmc-small-group-sizes-largest-effect.md) — related

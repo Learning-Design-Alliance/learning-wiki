@@ -45,7 +45,7 @@ End-of-path assessment of students' personal worksheets in the pilot vocational 
 
 
 ## Related Claims
-- [A successor vocational-school path connecting physics measures to a professional instrument fully achieved its aim of increasing students' attention on physics](professional-instrument-connection-raised-vocational-students-attention.md) — related
+- [Authors report that connecting physics measurements to an instrument from students' future profession met their aim of increasing attention to physics in a vocational school](professional-instrument-connection-raised-vocational-students-attention.md) — related
 - [Students compare radiation measurements as point numbers without the ±σ range, so overlapping successive measurements are treated as errors rather than as valid within statistical uncertainty](students-compare-measurements-as-point-numbers.md) — related
 - [More than 80% of non-physics-major students fail to calculate the statistical uncertainty correctly in the gamma-attenuation experiment because they underestimate or ignore background radiation](students-ignore-background-in-uncertainty-calculation.md) — related
 - [A well-tested introductory physics laboratory path adapted to a vocational school produced learning not comparable to that in other upper secondary schools](vocational-school-physics-lab-pilot-unsatisfactory-results.md) — a broader claim this one bears on

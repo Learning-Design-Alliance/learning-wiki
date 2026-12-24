@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)"
-description: "A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)"
+title: "A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)"
+description: "A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)"
 id: gemini-autorater-creativity-real-students
 status: review
 generated:
@@ -24,20 +24,20 @@ sources:
     title: "Globerson, A., Keeling, A., Choudhury, A., et al. (2026). Towards Scalable Measurement of Durable Skills. https://arxiv.org/abs/2609.15864. [doi:10.48550/arxiv.2609.15864](https://doi.org/10.48550/arxiv.2609.15864)"
     author: Globerson, A., Keeling, A., Choudhury, A., et al
     q: 2
-    i: 3
+    i: "?"
     kind: design
     rigour: 2
 ---
 
-# A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)
+# A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Item-level agreement between autorater and expert raters on 0-2 scores was Cohen's Kappa 0.66, described as good agreement. [→ Globerson 2026](#globerson-2026)
-`q2 i3` Autorater total scores correlated with human expert total scores at Pearson's r = 0.88 on held-out student submissions. [→ Globerson 2026 (2)](#globerson-2026-2)
+`q2 i?` Autorater total scores correlated with human expert total scores at Pearson's r = 0.88 on held-out student submissions. [→ Globerson 2026 (2)](#globerson-2026-2)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Lab study with OpenMic: 280 students designed a news segment from a story; 100 s
 
 Globerson, A., Keeling, A., Choudhury, A., et al. (2026). Towards Scalable Measurement of Durable Skills. https://arxiv.org/abs/2609.15864. [doi:10.48550/arxiv.2609.15864](https://doi.org/10.48550/arxiv.2609.15864)
 
-`q2 · i3` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Same OpenMic lab study, evaluated on 180 held-out submissions: autorater overall scores vs human expert scores gave "Pearson’s correlation of0.88" (r = 0.88), a large correlation; Figure 11 shows the scatter plot of the two raters' scores.
 

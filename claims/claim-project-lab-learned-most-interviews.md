@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs"
-description: "Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs"
+title: "Seven of eight interviewed students said they learned the most in the student-defined project lab; six would assign the project lab and two a mix of the project and virtual-experiment labs"
+description: "Seven of eight interviewed students said they learned the most in the student-defined project lab; six would assign the project lab and two a mix of the project and virtual-experiment labs"
 id: claim-project-lab-learned-most-interviews
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-22
 sources:
   - id: saumya-shivam-and-kasey-wagoner-2020
     resource: "https://doi.org/10.48550/arXiv.2008.04499"
@@ -37,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs
+# Seven of eight interviewed students said they learned the most in the student-defined project lab; six would assign the project lab and two a mix of the project and virtual-experiment labs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` All but one interviewed student said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)
-`q1 i?` 75% of interviewed students said they would assign the project lab, and the remaining 25% a mix of the project and virtual experiment labs. [→ Saumya Shivam and Kasey Wagoner 2020 (2)](#saumya-shivam-and-kasey-wagoner-2020-2)
-`q1 i?` 75% of interviewed students found the process of the project lab the most interesting. [→ Saumya Shivam and Kasey Wagoner 2020 (3)](#saumya-shivam-and-kasey-wagoner-2020-3)
+`q1 i?` Seven of the eight interviewed students said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)
+`q1 i?` 75% of the eight interviewed students said they would assign the project lab, and the remaining 25% a mix of the project and virtual experiment labs. [→ Saumya Shivam and Kasey Wagoner 2020 (2)](#saumya-shivam-and-kasey-wagoner-2020-2)
+`q1 i?` 75% of the eight interviewed students found the process of the project lab the most interesting. [→ Saumya Shivam and Kasey Wagoner 2020 (3)](#saumya-shivam-and-kasey-wagoner-2020-3)
 
 ## Evidence
 
@@ -56,7 +55,7 @@ Saumya Shivam and Kasey Wagoner. (2020). How Well do Remote Labs Work? A Case St
 
 `q1 · i?` · `qualitative · r2`
 
-End-of-semester Zoom interviews asked in which lab students thought they learned the most; those choosing the project lab said it made them "understand all details of the lab, and be involved in every step".
+Zoom interviews with eight students (13% of the course) after the semester ended asked in which of three remote labs students thought they learned the most; those choosing the project lab said it made them "understand all details of the lab, and be involved in every step".
 
 > "The students that said they learned the most in the project lab indicated that this was because it made them understand all details of the lab, and be involved in every step."
 

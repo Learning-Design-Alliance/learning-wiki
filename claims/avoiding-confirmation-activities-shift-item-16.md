@@ -50,6 +50,6 @@ Post-test comparison of Item 16 between Spring 2017 and Spring 2018; Table II pr
 - [Student views on the purpose of experiments are internally contradictory across similar statements](contradictory-student-views-experiment-purpose.md) — related
 - [Favorable responses to the confirmatory-purpose E-CLASS item fluctuate little with grade in the first-year lab but show a downward trend in the BFY labs](q16-favorable-responses-grade-trend.md) — related
 - [Students' views about measurement uncertainty, distinct from conceptual understanding, shifted favorably after the transformed course](measurement-uncertainty-views-shift-item-5.md) — related
-- [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](rubric-guided-revision-shifts-inquiry-proportions.md) — related
+- [Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes](rubric-guided-revision-shifts-inquiry-proportions.md) — related
 - [In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
 - [Confirmation framing can support productive disciplinary engagement, including troubleshooting, when students encounter discrepant data](confirmation-framing-supports-productive-engagement.md) — related

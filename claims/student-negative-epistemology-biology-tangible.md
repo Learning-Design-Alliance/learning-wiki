@@ -49,7 +49,7 @@ Interview evidence from one student, Ashlyn, conducted after the diffusion-equat
 ## Related Claims
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](biology-equations-as-referents-not-problem-solving.md) — related
 - [In the studied organismal biology course, instructors' uses of mathematics and physics fell into four categories: recalling, synthesizing data, calculating, and making sense of biological phenomena](four-categories-math-physics-use-biology-course.md) — related
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [A second interviewed student responded positively to equations, viewing them as tools for sense-making and communication of biological concepts](student-equations-sense-making-communication.md) — related
 - [Student expectations about learning biology can be dynamic and shift within a single course in response to specific activities](student-expectations-dynamic-shift.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — a broader claim this one bears on

@@ -50,5 +50,5 @@ Summary of Weinstein's plenary paper 'Critical Thinking Across the Disciplines' 
 - [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](critical-science-education-philosophy-of-science.md) — related
 - [Principles of reason assessment are both subject-neutral and subject-specific](reason-assessment-principles-both-neutral-and-specific.md) — a broader claim this one bears on
 - [Epistemic games reveal unacknowledged disciplinary differences in interdisciplinary teams](epistemic-games-reveal-unacknowledged-disciplinary-differences-in-teams.md) — related
-- [The universality of a single computational thinking framework is problematic when applying it to a different context](ct-framework-universality-problematic-across-contexts.md) — related
+- [Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class](ct-framework-universality-problematic-across-contexts.md) — related
 - [Disciplinary egocentrism hinders student-centric approaches in undergraduate education](disciplinary-egocentrism-undergraduate-barrier.md) — related

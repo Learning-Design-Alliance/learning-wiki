@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology
-description: Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology
+title: "Emphasizing scientific modeling as a shared practice is proposed as a way to help students reach an integrated understanding across physics and biology"
+description: "Emphasizing scientific modeling as a shared practice is proposed as a way to help students reach an integrated understanding across physics and biology"
 id: modeling-shared-practice-bridges-physics-biology
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology
+# Emphasizing scientific modeling as a shared practice is proposed as a way to help students reach an integrated understanding across physics and biology
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Teaching science courses with an overarching emphasis on scientific practices, particularly modeling, will help students achieve an integrated and coherent understanding applicable across disciplines. [→ Anne-Marie Hoskinson 2013](#anne-marie-hoskinson-2013)
+`q1 i?` The authors propose, without testing it, that teaching science courses with an overarching emphasis on scientific practices, particularly modeling, will help students achieve an integrated and coherent understanding they can use in the interdisciplinary sciences. [→ Anne-Marie Hoskinson 2013](#anne-marie-hoskinson-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Anne-Marie Hoskinson, Brian A. Couch, Benjamin M. Zwickl, Kathleen A. Hinko, and
 
 `q1 · i?` · `theoretical · r3`
 
-Theoretical argument in the introduction of this conceptual paper: the authors propose that teaching with an overarching emphasis on scientific practices, particularly modeling, yields integrated understanding. No empirical data are reported for this proposition.
+Theoretical argument in the introduction of this conceptual paper: the authors propose that teaching with an overarching emphasis on scientific practices, particularly modeling, will help students reach an integrated understanding. No empirical data are reported for this proposition.
 
 > "we propose that teaching science courses with an overarching emphasis on scientiﬁc practices, particularly modeling, will help students achieve an integrated and coherent understanding that will allow them to drive discovery in the interdisciplinary sciences."
 

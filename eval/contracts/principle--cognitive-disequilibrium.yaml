@@ -294,7 +294,7 @@ actions:
       reactive: true
       source:
         anchor: Fitting the design to a situation
-        quote: Ask for confidence with each answer, and give immediate, clear, non-punitive correction
+        quote: Ask for confidence with each answer, and give clear, non-punitive correction, at once or later
     guard:
       all:
       - slot: confidence_recorded
@@ -305,7 +305,7 @@ actions:
         - recorded-inaccurate
     source:
       anchor: Fitting the design to a situation
-      quote: confident errors are then corrected best
+      quote: confident errors are then more likely than hesitant ones to be corrected on a later test
     evidence:
     - claim: high-confidence-errors-improve-retention
       marker: +M

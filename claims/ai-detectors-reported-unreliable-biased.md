@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse
-description: AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse
+title: "In Reddit discussions of AI detection in education, detectors are described as linguistically biased, unreliable, and psychologically damaging"
+description: "In Reddit discussions of AI detection in education, detectors are described as linguistically biased, unreliable, and psychologically damaging"
 id: ai-detectors-reported-unreliable-biased
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse
+# In Reddit discussions of AI detection in education, detectors are described as linguistically biased, unreliable, and psychologically damaging
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Sample analysis of AI Detection & False Accusations discourse shows detectors are reported as linguistically biased, unreliable, and psychologically damaging, with the most upvoted detection posts all from students. [→ Pelin Yüce 2026](#pelin-yuce-2026)
+`q2 i?` In a sample of Reddit posts on AI detection and false accusations, from both faculty and students, detectors are described as linguistically biased, unreliable, and psychologically damaging, with the most upvoted detection posts all from students. [→ Pelin Yüce 2026](#pelin-yuce-2026)
 
 ## Evidence
 

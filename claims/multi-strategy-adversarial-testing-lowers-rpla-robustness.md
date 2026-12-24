@@ -52,4 +52,4 @@ Automated multi-agent experiments comparing a single-strategy baseline (Role Dri
 - [Under multi-strategy attack on a role-playing healthcare agent, overall robustness scores were 0.63 to 0.71 across three LLM families, with Claude-3.5-Haiku significantly more robust than Llama-3.3-70B](cross-model-rpla-degradation-consistent.md) — related
 - [RPLA failures are temporally distributed: ethical violations are rare in the first three turns and become significantly more frequent after turn 6](rpla-failure-onset-second-half-of-dialogue.md) — related
 - [Passive backdoor defense (SBD) effectiveness is distillation-dependent, degrading under persona-centric abstraction](passive-sbd-defense-distillation-dependent.md) — related
-- [RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure](residencyrl-reduces-missed-red-flags.md) — related
+- [RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases](residencyrl-reduces-missed-red-flags.md) — related

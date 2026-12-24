@@ -47,4 +47,4 @@ ITS-only decision tree (Figure 2b, AUC 0.68 whole dataset; 0.66 average 5-fold):
 
 ## Related Claims
 - [Combining tutor talk moves with student ITS metrics predicts math assessment scores better than either feature source alone (AUC 0.77 vs 0.63 and 0.66)](combined-talk-moves-its-predict-math-achievement.md) — related
-- [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](revoicing-predictive-low-mastery-students.md) — related
+- [Among tutored 9th graders with low mastery on a math tutoring system, high tutor use of Revoicing is associated with higher math assessment scores](revoicing-predictive-low-mastery-students.md) — related

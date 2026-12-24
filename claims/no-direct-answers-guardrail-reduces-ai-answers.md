@@ -46,4 +46,4 @@ Stratified examination of AI safeguard-related behaviors by teacher-authored gua
 
 ## Related Claims
 - [Prompt specificity changes AI tutor pedagogy: a no-direct-answer guardrail alone produces uniform questioning, while a detailed guided protocol produces varied, impasse-sensitive responses](prompt-specificity-shapes-tutor-pedagogy.md) — related
-- [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
+- [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related

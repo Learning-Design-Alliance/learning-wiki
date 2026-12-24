@@ -17,7 +17,7 @@ sources:
 # Replace the pre-defined lab script with a student-proposed experimental project
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 In the proposal seminar stage, the student "must present the necessary materials, as well as procedures and methodology to be used", designing a project to verify theoretical concepts. The article frames this as a shift in which "The old 'script' takes on a more professional role with the concept of developing a 'project'", with the teacher acting as tutor, assessing feasibility and risks while leaving protagonism with the student.
@@ -44,7 +44,6 @@ In the proposal seminar stage, the student "must present the necessary materials
 ## Claims
 
 - [Students hold mixed views on whether the project's high degree of freedom facilitates failures such as lack of responsibility](../claims/survey-freedom-risk-mixed-perception.md) [+W]
-- [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](../claims/survey-job-market-and-transferability-perceptions.md) [+W]
 - [Students report the activities as highly motivating and time management as essential to project success](../claims/survey-motivation-and-time-management.md) [+W]
 - [Students report that the active lab methodology supports content fixation, creativity and protagonism](../claims/survey-positive-perceptions-fixation-creativity-protagonism.md) [+W]
 

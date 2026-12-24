@@ -59,7 +59,7 @@ The report cites survey statistics on teacher training and technology reliance i
 | Isabel Callaway 2023 | q2 · qualitative · r? | i? | [Teachers need tailored technical support and time to understand how to use Ecree and integ](teachers-need-tailored-support-time-ecree-integration.md) (supports) |
 | Tareena Musaddiq 2023 | q2 · associational · r? | i? | [Teachers used Ecree less than intended, and some reported they did not have enough time to](teachers-used-ecree-less-than-intended-lacking-time.md) (qualifies) |
 | [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) (qualifies) |
-| Niess 2018 | q2 · qualitative · r1 | i? | [In-service mathematics teachers in the online TPACK program shifted from teacher-centered ](online-tpack-program-shift-student-centered-strategies.md) (supports) |
+| Niess 2018 | q2 · qualitative · r1 | i? | [Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

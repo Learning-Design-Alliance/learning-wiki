@@ -66,4 +66,4 @@ Follow-up analysis of the nine students in Question 1; the article reports "Two 
 ## Related Claims
 - [Most interviewed students correctly identified which superposition states are unchanged by CNOT when applying CNOT procedurally to all four states](nineteen-of-29-correctly-identified-unchanged-cnot-states.md) — related
 - [Eleven students conceptually argued CNOT is its own inverse using the control-target definition, and two spontaneously formed this conceptual argument out of procedural reasoning](resource-b-conceptual-cnot-inverse-blended-processing.md) — related
-- [Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; six corrected themselves, all after using measurement correlation](resource-c-overrides-conflicting-information.md) — related
+- [Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation](resource-c-overrides-conflicting-information.md) — related

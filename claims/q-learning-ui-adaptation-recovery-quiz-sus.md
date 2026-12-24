@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: Table II
 ## Related Claims
 - [SUS scores for the telesonography GUI were slightly higher for the static prototype than the functional implementation, with no significant difference between phases](telesonography-sus-slight-decrease-nonsignificant.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related

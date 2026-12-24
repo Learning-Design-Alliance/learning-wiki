@@ -17,7 +17,7 @@ sources:
 # Stand-alone lab course design optimized for reinforcing lecture-course concepts
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The studied lab courses were one-credit pass-fail courses with nine two-hour experiments, closely coordinated in timing and content with the lecture course, with goals explicitly focused on improving understanding of key lecture concepts. Design features include pre-lab activities with prediction questions, standard simple apparatus, "regular, explicit prompts for students to compare their observations to predictions, or to look for discrepancies or surprises in their data and to explain their causes", minimal error analysis, worksheet write-ups, and Logger Pro for efficient data collection. TAs received a teaching seminar, weekly meetings, and used Socratic questioning.

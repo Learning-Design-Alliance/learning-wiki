@@ -65,7 +65,7 @@ The consensus statement enumerates social, emotional, and academic capacities to
 - [Learning happens best when students feel a sense of belonging, while alienation and exclusion create cognitive barriers](belonging-reduces-cognitive-barriers.md) — related
 - [Cognitive, emotional, and social skills should be taught alongside content because learning is integrated in the brain](integrated-skills-habits-mindsets-instruction.md) — related
 - [Sense of mathematics belonging predicts algebra learning, even after controlling for prior knowledge and background factors](mathematics-belonging-predicts-algebra-learning.md) — a narrower finding that bears on this claim
-- [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](problem-based-principal-preparation-self-efficacy.md) — related
+- [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) — related
 - [66% of Los Padillas students reported a sense of belonging in 2023–24, well above the 44% for students in the rest of the district](los-padillas-student-belonging-above-district.md) — a narrower finding that bears on this claim
 - [Peacock and Cowan argue that a sense of belonging can help promote and consolidate online learning](sob-promotes-consolidates-online-learning.md) — a narrower finding that bears on this claim
 - [IPS implemented with adult support and regular review may increase students’ academic engagement, agency, career-relevant knowledge and skills, and college/career drive](ips-with-adult-support-and-review-associated-outcomes.md) — related

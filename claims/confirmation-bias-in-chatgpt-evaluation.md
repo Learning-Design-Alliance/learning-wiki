@@ -45,7 +45,7 @@ Qualitative analysis of students who increased (+1) or maintained their quality 
 
 
 ## Related Claims
-- [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
+- [Prospective physics teachers given four criteria criticised ChatGPT’s answers to a grade-7 energy-and-power planning task for lacking clarity, correctness, appropriateness, and precision](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
 - [Better awareness calibration co-occurs with lower incorrect-advice acceptance and lower attribution bias, interpreted associationally only](calibration-negatively-associated-overreliance.md) — related
 - [Students’ perception of ChatGPT’s helpfulness also decreased slightly after criterion-based evaluation, without statistical significance](criterion-evaluation-lowers-chatgpt-helpfulness-ratings.md) — related

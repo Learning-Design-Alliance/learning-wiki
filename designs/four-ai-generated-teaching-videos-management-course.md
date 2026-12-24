@@ -17,7 +17,7 @@ sources:
 # Four AI-generated short teaching videos for a management course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 against) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 against) · 2 studies (1 causal, 1 associational), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The study's materials are "four short teaching videos for a management course" developed with generative AI tools, compared against human-generated videos on the same subjects. Each video served as a treatment unit in the online experiment, with participants rating learning experiences after each video and completing a multiple-choice exam at the end.
@@ -38,7 +38,7 @@ The study's materials are "four short teaching videos for a management course" d
 
 ### Claims
 
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](../claims/students-oppose-ai-videos-replacing-instructors.md) [-W]
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](../claims/students-oppose-ai-videos-replacing-instructors.md) [-W]
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](../claims/human-made-videos-small-advantage-learning-experience.md) [-W]
 
 ## Sequence

@@ -47,6 +47,6 @@ Intra-group comparisons across the three assessments used one-way ANOVA or Krusk
 ## Related Claims
 - [Non-radiology residents taught with an image case database in gastroenterology scored higher at mid-term (P = 0.006) and exit (P = 0.002) examinations than residents taught conventionally, with no admission difference (P = 0.728)](spark-case-database-higher-midterm-exit-scores-gastroenterology-residents.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Post-training scores homogenize across training stages that differed significantly before training](ultrasound-curriculum-homogenizes-scores-across-stages.md) — related
 - [In the experimental group, total hits on Rejilla 1.0 exercises differed across initial, midterm and final assessments, with differences at every pairwise comparison](rejilla-total-hits-increased-across-assessments.md) — possibly the same claim (merge candidate)

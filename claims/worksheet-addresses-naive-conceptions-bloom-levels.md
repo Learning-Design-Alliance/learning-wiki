@@ -47,6 +47,6 @@ Design description (type d) of the worksheet in Section V: the article lists nai
 ## Related Claims
 - [The author argues that learning quantum mechanics is difficult and counter-intuitive and is much like learning a new language requiring solid mastery before fluency](learning-quantum-mechanics-like-learning-a-language.md) — related
 - [Most every interviewed student rejected deterministic ideas in quantum physics, invoking inherent probabilistic behavior or the Uncertainty Principle](students-reject-determinism-uncertainty-principle-tool.md) — related
-- [Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills](games-quantum-literacy-engagement.md) — related
+- [Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it](games-quantum-literacy-engagement.md) — related
 - [Photon polarization offers an accessible entry-level two-level system for introducing quantum concepts in outreach and education](photon-polarization-entry-level-quantum-teaching.md) — related
 - [Student realist perspectives on quantum mechanics are nuanced, with some students distinguishing intuition from perceived correct answers](student-realist-perspectives-nuanced-intuition-versus-authority.md) — related

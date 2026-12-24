@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students
-description: Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students
+title: "Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students"
+description: "Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students"
 id: conditional-reliability-low-at-score-tails
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students
+# Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2009 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2012**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Conditional reliability follows a downward curve as scores move away from the average or cut-scores, so reliability for very high or very low scores can be much worse. [→ May 2009](#may-2009)
+`q2 i?` For most assessments, conditional reliability follows a downward curve as scores move away from the average or cut-scores, so reliability for very high or very low scores can be much worse. [→ May 2009](#may-2009)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ May, Henry, Irma Perez-Johnson, Joshua Haimson, Samina Sattar, and Phil Gleason 
 
 `q2 · i?` · `review · r2`
 
-Psychometric discussion in the reliability section, citing Lord and Novick and Hambleton and Swaminathan. The paper notes conditional reliabilities are rarely published in technical manuals, so researchers should consult the state assessment office about whether the test is unusually hard or easy for the target population.
+Psychometric discussion in the reliability section, citing Hambleton, Swaminathan and Rogers (1991); no reliability figures for particular state tests are given. The paper notes conditional reliabilities are rarely published in technical manuals, so researchers should consult the state assessment office about whether the test is unusually hard or easy for the target population.
 
 > "For most assessments, reliability is maximized near the average score on norm-referenced tests or near performance cut-scores on criterion referenced tests, with a downward curve as scores move away from the average or cut-scores"
 

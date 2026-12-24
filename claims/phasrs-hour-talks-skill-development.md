@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with faculty mentor pairing credited for their success
-description: Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with faculty mentor pairing credited for their success
+title: "Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with some crediting faculty mentors for their success"
+description: "Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with some crediting faculty mentors for their success"
 id: phasrs-hour-talks-skill-development
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1119/5.0100363"
     title: "Sidney L. Johnson, Athanasios Hatzikoutelis, and Christopher L. Smallwood. (2023). Reflections on the Physics and Astronomy Student Reading Society (PhASRS) at San José State University. [doi:10.1119/5.0100363](https://doi.org/10.1119/5.0100363)"
     author: Sidney L. Johnson, Athanasios Hatzikoutelis, and Christopher L. Smallwood
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with faculty mentor pairing credited for their success
+# Students reported that hour-long presentations, though initially intimidating, built presentation and discussion-leadership skills, with some crediting faculty mentors for their success
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students found filling an hour-long talk daunting at first but reported the structure gave them expertise in longer presentations and discussion leadership, attributing success partly to faculty mentors. [→ Sidney L. Johnson 2023](#sidney-l-johnson-2023)
+`q1 i?` Students found filling an hour-long talk daunting at first but reported the structure gave them expertise in longer presentations and discussion leadership, with success attributed in some cases to faculty mentors. [→ Sidney L. Johnson 2023](#sidney-l-johnson-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sidney L. Johnson, Athanasios Hatzikoutelis, and Christopher L. Smallwood. (2023). Reflections on the Physics and Astronomy Student Reading Society (PhASRS) at San José State University. [doi:10.1119/5.0100363](https://doi.org/10.1119/5.0100363)
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
-Interview-based findings from fall 2021 participant interviews. The hour-long talk structure provided "important expertise in giving longer presentations, as well as being leaders of discussions"; students initially found filling the hour daunting and credited faculty mentor pairing for their success.
+Interview-based findings from fall 2021 participant interviews. The hour-long talk structure provided "important expertise in giving longer presentations, as well as being leaders of discussions"; students initially found filling the hour daunting and success was attributed in some cases to the pairing with a faculty mentor.
 
 > "Though at ﬁrst intimidating to students, the hour-long structure of the talks provided many students with im- portant expertise in giving longer presentations, as well as being leaders of discussions."
 

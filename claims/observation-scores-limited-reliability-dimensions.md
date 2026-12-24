@@ -66,4 +66,4 @@ Dimension-level reliability analysis of the two observation rubrics. The article
 
 ## Related Claims
 - [A two-year performance feedback intervention improved teachers' classroom practice on one of two observation rubrics (50th to 57th percentile) but had no impact on practice as measured by the other rubric](feedback-intervention-improved-practice-one-rubric-only.md) — related
-- [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](observation-scores-reliable-overall-not-dimension.md) — possibly the same claim (merge candidate)
+- [Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)](observation-scores-reliable-overall-not-dimension.md) — possibly the same claim (merge candidate)

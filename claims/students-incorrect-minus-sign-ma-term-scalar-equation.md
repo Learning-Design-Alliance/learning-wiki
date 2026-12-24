@@ -47,7 +47,7 @@ Instructor observation during a small-group tutorial in a sophomore mechanics co
 
 ## Related Claims
 - [A student conflated a written minus sign with a quantity taking negative values, and this conflation appears when the variable is used to solve for something else.](outer-inner-minus-conflation-context-dependent.md) — related
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](student-checks-math-against-physical-intuition.md) — related
 - [Intermediate mechanics students start the semester more familiar with the integration constants (+C) method than with the limits method, and the +C method remains preferred by at least one student even after instruction modeling the limits method](students-start-semester-more-familiar-with-integration-constants-method-than-limits-method.md) — related
 - [Five of 14 M&I students misapplied F = ma on the falling balls problem, concluding a force difference implies a different fall time](mi-students-misapply-fma-falling-balls.md) — related
 - [Introductory physics students often treat centripetal force as a new physical force of nature rather than a component of the net force, leading them to incorrectly conclude apparent weight increases at the top of a curved path](centripetal-force-misconception-new-force.md) — related

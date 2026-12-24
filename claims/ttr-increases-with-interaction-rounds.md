@@ -48,6 +48,6 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related
 - [Pseudo-interactive responses showed significantly more repetition: a lower type-token ratio than interactive responses (t = 3.371, p = .001)](pseudo-interactive-repetition-type-token.md) — related
-- [Tutoring performance increases with dialogue rounds from 4 to 20 and saturates thereafter](learning-gain-saturates-twenty-rounds.md) — a broader claim this one bears on
+- [With LLM-simulated students, normalized learning gain from an LLM maths tutor rose from 4 to 20 dialogue rounds and levelled off thereafter](learning-gain-saturates-twenty-rounds.md) — a broader claim this one bears on
 - [Type-token ratio showed a non-monotonic relationship with predicted difficulty, with both very low and very high lexical diversity increasing predicted text difficulty](ttr-nonmonotonic-difficulty-pattern.md) — reports the opposite
 - [GPT-assisted writing shows higher lexical diversity, richness, and noun/non-stopword ratios, while independently authored writing shows higher adverb ratio and sentence-length variability](stylometric-feature-differences-gpt-vs-human.md) — related

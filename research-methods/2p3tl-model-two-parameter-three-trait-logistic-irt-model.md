@@ -22,7 +22,7 @@ The 2P3TL model extends the standard two-parameter logistic IRT model by introdu
 - **The 2P3TL model: a two-parameter three-trait logistic IRT model for open-ended online homework**: The 2P3TL model extends the standard two-parameter logistic IRT model by introducing two learner traits beyond ability: a copying trait χj, which lifts the lower limit of the item characteristic curve so that even low-ability students can appear to solve problems, and a guessing trait γj, which lowers the probability that even high-ability students answer correctly. The article states that "The copying trait χj allows even low-ability students to "solve" problems, as it lifts the lower limit of the item characteristic curve." The guessing trait models random guessing, i.e., inputting answers without truly figuring out the solution, and is explicitly distinguished from the item-level guessing parameter ci of 3PL models. (Emre Gönülateş et al. (2015))
 
 ### Claims
-- [Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability](../claims/copying-trait-improves-homework-ability-prediction.md) [+M]
+- [Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability](../claims/copying-trait-improves-homework-ability-prediction.md) [+M]
 - [Adding a guessing trait alone does not improve the correlation between homework-derived and exam-derived ability](../claims/guessing-trait-does-not-improve-ability-correlation.md) [~M]
 
 ## Related Research Methods

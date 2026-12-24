@@ -56,7 +56,7 @@ Process-level analysis addressing RQ2 in the same within-subjects study: JVA agg
 - [Gaze-based assistance produced a significantly higher follow-up fixation rate on the spoken secondary AOI than the baseline](gaze-assistance-higher-secondary-aoi-followup.md) — related
 - [Adaptive AI support directs regulatory activity toward monitoring while static AI support produces strategy-focused, procedural regulation](adaptive-ai-monitoring-static-strategy-networks.md) — related
 - [High joint visual attention can hide a free-rider effect in collaborative dyads](high-jva-hides-free-rider-effect.md) — related
-- [Proactive multimodal feedback significantly increases feedback uptake compared to control](propact-feedback-increases-feedback-uptake.md) — related
+- [Pairs of programmers made more code changes in response to proactive AI feedback than in a no-feedback control condition](propact-feedback-increases-feedback-uptake.md) — related
 - [Levels of joint visual attention are correlated with collaboration quality across collaborative groups](jva-correlated-with-collaboration-quality.md) — related
 - [Proactive multimodal feedback significantly reduces debugging time on task compared to control](propact-feedback-reduces-debugging-time.md) — related
 - [Joint visual attention correlates with collaboration quality, but unbalanced visual participation is negatively correlated with learning gains](joint-visual-attention-correlates-collaboration-quality.md) — related

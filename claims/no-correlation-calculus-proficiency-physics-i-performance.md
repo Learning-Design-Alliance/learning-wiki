@@ -48,4 +48,4 @@ Comparison of first-week survey background data with final-exam pass rates in SP
 - [Students' calculus transfer proficiency in introductory physics improved over the semester on a prototype assessment](calculus-transfer-gains-over-semester.md) — related
 - [Student performance in calculus-based physics I correlates with prior conceptual physics background more than with calculus-I proficiency](conceptual-physics-background-correlates-with-physics-i-performance.md) — related
 - [The chapter-quiz semester (SP21) showed about a 20% drop in students finishing below 70% and a bell-shaped final grade distribution](chapter-quiz-semester-20-percent-lower-failure-rate.md) — related
-- [Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
+- [A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related

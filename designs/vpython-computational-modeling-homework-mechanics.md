@@ -38,7 +38,7 @@ A suite of computational homework activities in which students in the Matter & I
 
 ### Claims
 
-- [Computational Homework Novel Situation Modeling](../claims/computational-homework-novel-situation-modeling.md) [+M]
+- [Computational Homework Novel Situation Modeling](../claims/computational-homework-novel-situation-modeling.md) [+W]
 - [Student Program Errors Few Procedural Patterns](../claims/student-program-errors-few-procedural-patterns.md) [~M]
 - [Introductory physics students' COMPASS scores became less favorable after instruction across mechanics and electromagnetism courses using computational modeling](../claims/compass-scores-less-favorable-post-instruction.md) [-W]
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](../claims/computational-evaluation-majority-success-intro-mechanics.md) [+M]

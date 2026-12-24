@@ -48,4 +48,4 @@ Case evaluation of the third phase, evolving static visual analogies into dynami
 - [Children in a UK study had poor understanding of water flow itself, and beginning physics students lack the water-flow understanding the analogy presupposes](poor-water-flow-understanding-limits-analogy.md) — related
 - [Texture-based visualizations expose MLLM difficulty in decoding local flow direction from animated vector fields, a difficulty specific to dense texture-based motion rather than directional reasoning generally](mllm-flow-direction-interpretation-error-texture-based.md) — related
 - [Image generation frequently failed to represent all components of multi-component STEM analogies](image-generation-misses-analogy-components.md) — related
-- [The tool generates informative text-based analogies from STEM concepts in preliminary trials](tool-generates-informative-text-analogies.md) — related
+- [In its developers' own trials, a GPT-4 tool wrote informative text analogies for STEM concepts, but its image versions often left out parts of the analogy](tool-generates-informative-text-analogies.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups
-description: The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups
+title: "In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams"
+description: "In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams"
 id: problem-project-reduces-urg-score-gap
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups
+# In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -37,7 +37,7 @@ Bruce A. Schumm, Joy Ishii, and Colin G. West. (2022). Student-created physics p
 
 `q2 · i?` · `design · r2`
 
-Table 2 subgroup comparison for 48 URG and 197 non-URG students. The exam gap of -9.0 ± 2.1 versus the Problem Project gap of "- 0.2 ± 2.9" supports the conclusion that "the Problem Project performance is the same (within statistical uncertainty) between the groups".
+Table 2 subgroup comparison for 48 URG and 197 non-URG students in one online physics course, with the same students' exam and project scores compared. The exam gap of -9.0 ± 2.1 versus the Problem Project gap of "- 0.2 ± 2.9" supports the conclusion that "the Problem Project performance is the same (within statistical uncertainty) between the groups". The instructor graded the projects with names visible, and the authors say this could have affected the results, which cannot be easily generalized. The gap for first-generation students did not shrink significantly, and the gap for Educational Opportunity Program students did not shrink.
 
 > "URG 61.9 ± 2.0 73.5 ± 2.5 Non-URG 70.9 ± 1.2 73.8 ± 1.4 Difference - 9.0 ± 2.1 - 0.2 ± 2.9"
 

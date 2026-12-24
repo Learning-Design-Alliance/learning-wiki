@@ -51,5 +51,5 @@ Multi-turn simulation experiment in which models first generate first-turn reaso
 - [Supervised fine-tuning on misconception-faithful demonstrations sharply improves SFS (up to +0.555 on Malrule for Qwen3-4B)](sft-improves-selective-update-behavior.md) — related
 - [SFS-aligned post-training generalizes out-of-domain: models trained on one dataset retain substantial SFS gains on the other](sfs-post-training-cross-domain-generalization.md) — related
 - [In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training](studentsim-socratic-case-beats-prompted-frontier-llm.md) — related
-- [The competence paradox: broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices](competence-paradox-llm-student-simulation.md) — related
+- [The authors argue that broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices (the competence paradox)](competence-paradox-llm-student-simulation.md) — related
 - [SLM physics failure modes shift with model capability: weaker models fail primarily at interpretation/modeling while stronger models fail during execution](slm-failure-stage-shifts-with-capability.md) — related

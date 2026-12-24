@@ -29,7 +29,7 @@ KWiK is a teacher-coaching and computer-assisted learning programme developed an
 
 ### Claims
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](../claims/cal-gains-require-35-minutes-weekly-practice.md) [~W]
-- [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations](../claims/cal-teacher-coaching-itt-math-gains-012-022-sd.md) [+W]
+- [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](../claims/cal-teacher-coaching-itt-math-gains-012-022-sd.md) [+W]
 - [Teachers who achieve high-dosage CAL practice show strong initial buy-in, a clear implementation strategy for practice timing, and close monitoring with follow-up](../claims/high-dosage-cal-teachers-buy-in-strategy-monitoring.md) [+W]
 
 ## Related Products and Programmes
@@ -65,7 +65,7 @@ The KWiK program encourages mastery learning through technology paired with proa
 ## Claims
 
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](../claims/cal-gains-require-35-minutes-weekly-practice.md) [~W]
-- [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations](../claims/cal-teacher-coaching-itt-math-gains-012-022-sd.md) [+W]
+- [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](../claims/cal-teacher-coaching-itt-math-gains-012-022-sd.md) [+W]
 - [Teachers who achieve high-dosage CAL practice show strong initial buy-in, a clear implementation strategy for practice timing, and close monitoring with follow-up](../claims/high-dosage-cal-teachers-buy-in-strategy-monitoring.md) [+W]
 
 ## Related Elements

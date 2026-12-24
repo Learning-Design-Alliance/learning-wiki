@@ -47,4 +47,4 @@ Artifact analysis of the 19 demonstrated learning objects using operationalized 
 
 ## Related Claims
 - [Receptivity frequently intersects with freedom of action in tools affording learner creativity and exploration](receptivity-freedom-of-action-intersection.md) — a narrower finding that bears on this claim
-- [Strategic cognitive offloading can support transformative learning only when the offloading decision is intentional](strategic-offloading-intentional-transformative-learning.md) — related
+- [A conceptual paper, citing one mixed-methods study, reports that strategic cognitive offloading supports transformative learning only when the decision to offload is intentional](strategic-offloading-intentional-transformative-learning.md) — related

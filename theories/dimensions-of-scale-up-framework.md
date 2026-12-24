@@ -17,7 +17,7 @@ sources:
 # Framework of the dimensions of scale-up explaining why effect sizes might decrease as scale increases
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article develops a framework of the dimensions of scale-up, an explanatory account of why intervention effect sizes might shrink as interventions move from small studies to broader adoption. The authors state: "we develop a framework of the dimensions of scale-up to explain why effect sizes might decrease as scale increases." They then use this framework to organize a comparison of causal estimates from the present state-level study with those from earlier, smaller studies of Pre-K Mathematics, and report the observed decline as consistent with it.

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Philosophy subject, the Personalized condition scored significantly higher than both the Generalized and Textbook conditions. [→ Tiffany D. Do 2025](#tiffany-d-do-2025)
+`q2 i?` In the Philosophy subject, the Personalized condition scored significantly higher than both the Generalized and Textbook conditions; no pairwise difference was significant in Psychology, and content style had no significant effect in Government. [→ Tiffany D. Do 2025](#tiffany-d-do-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Tiffany D. Do, Usama Bin Shafqat, Elsie Ling, and Nikhil Sarda. (2025). PAIGE: E
 
 `q2 · i?` · `causal · r2`
 
-In the 3x3 user study of 180 U.S. college students, the Philosophy subject showed a significant main effect of content style on test score, and the post-hoc test revealed that "the Personalized condition (M=7.30, SD=1.45) had significantly higher scores than both the Generalized condition" and the Textbook condition. No effect size is printed.
+In the 3x3 user study of 180 U.S. college students (60 per subject, 20 per condition), the Philosophy subject showed a significant main effect of content style on test score, and the post-hoc test revealed that "the Personalized condition (M=7.30, SD=1.45) had significantly higher scores than both the Generalized condition" and the Textbook condition on a 10-question test taken straight after study. In Psychology no pairwise comparison was significant, and in Government content style had no significant effect. No effect size is printed.
 
 > "a post-hoc test revealed that the Personalized condition (M=7.30, SD=1.45) had significantly higher scores than both the Generalized condition (M=5.85, SD=1.35),𝑝 < 0.01, and the Textbook condition (M=5.95, SD=1.57),𝑝 = 0.01."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints F(4,171)=2.27, p<0.01 for the style by subject interaction; that F gives p of about .06.
 
 ## Related Claims
 - [AI-generated podcasts, both personalized and generalized, received significantly higher Attractiveness ratings than textbook reading](ai-podcasts-more-attractive-than-textbook.md) — related

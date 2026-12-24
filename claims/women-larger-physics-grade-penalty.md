@@ -65,5 +65,5 @@ The review reports an analogous study with engineering majors showing students t
 
 ## Related Claims
 - [Women earn higher grades than men in foundational mathematics, engineering, and chemistry courses, while men earn higher grades only in the two introductory physics courses](grade-gender-differences-vary-by-discipline.md) — related
-- [Gender differences were more pronounced in grade anomalies than in grades, with men having smaller grade penalties than women in most courses](gender-differences-more-in-agas-than-grades.md) — possibly the same claim (merge candidate)
+- [Gender differences were more common in grade anomalies than in grades, with men having smaller grade penalties than women in about half of the courses](gender-differences-more-in-agas-than-grades.md) — possibly the same claim (merge candidate)
 - [Women who drop STEM majors earn statistically significantly higher STEM GPAs than men who drop the same majors](women-drop-stem-majors-higher-gpa-than-men-who-drop.md) — related

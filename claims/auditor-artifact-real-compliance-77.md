@@ -46,6 +46,6 @@ Offline diagnostic of the auditor in the calibration loop (§5, Rung 0). The art
 
 
 ## Related Claims
-- [An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance](llm-tutor-full-compliance-four-gates.md) — related
+- [After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved](llm-tutor-full-compliance-four-gates.md) — related
 - [The first billed calibration run failed both pedagogy gates badly, with a 43% earnest revise rate and 54% reported hint-ceiling compliance](first-run-failed-pedagogy-gates.md) — related
 - [Withholding failures of a capable LLM tutor form a descending over-help ladder, from blatant solution leaks to naming the exact bug to over-citing general facts](over-help-ladder-gross-to-subtle.md) — related

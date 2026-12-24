@@ -52,11 +52,11 @@ The wiki's direct evidence is one paper with two small experiments ([Wiley 2001]
 
 A proposal. The wiki has one study that varies layout, and it tested two windows and two documents only; the LearnLab page notes the same limit. Steps not tested are labelled.
 
-1. **Start from the task.** Pose a question whose answer needs information from more than one source (an argument about causes, a comparison), not a summary of each. Evidence: the argument-task claim [+M], both experiments.
+1. **Start from the task.** Pose a question whose answer needs information from more than one source (an argument about causes, a comparison), not a summary of each. Evidence: [the argument-task claim](../claims/argument-writing-task-better-understanding-electronic-text.md) [+M], both experiments.
 2. **Show two sources at once, tiled, not overlapping.** Untested here beyond two windows; the paper cites earlier work finding tiled windows used more efficiently than overlapping ones for search, which measured speed, not learning.
-3. **Say why there are two windows** and what to do with them ("open the rent figures beside the emigration account and look for a link"). Evidence: the window effect appeared only with explicit instructions in Experiment 1 [~M]; without them most learners kept to one window [~W].
+3. **Say why there are two windows** and what to do with them ("open the rent figures beside the emigration account and look for a link"). Evidence: in Experiment 1 [the window effect](../claims/two-window-browser-instructions-history-not-science.md) [~M] appeared only with explicit instructions; in a failed pilot [many learners never used the second window](../claims/student-reluctance-two-window-browsers.md) [~W].
 4. **Make both windows necessary:** split the document list across them, so a learner cannot finish in one. Evidence: part of the condition that worked; not separated from steps 2 and 3 in the study.
-5. **Plan a second reading pass.** After a first pass through each document, ask learners to return to pairs of documents for the sentences that bear on the question. Evidence: four learners in an eye-tracking pilot, where only those with the argument task made this second pass [+W].
+5. **Plan a second reading pass.** After a first pass through each document, ask learners to return to pairs of documents for the sentences that bear on the question. Evidence: four learners in an eye-tracking pilot, where [those with the argument task made this second pass](../claims/argument-second-phase-selective-rereading.md) [+W].
 6. **Progression across sessions: from directed to chosen.** Pair specific documents for learners at first; later leave the pairing to them and check whether they still open sources side by side. Untested as a schedule.
 
 ## Observation, state and explanation

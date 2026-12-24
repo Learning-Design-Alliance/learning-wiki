@@ -44,7 +44,7 @@ The authors develop concept tests through an iterative process and organize ques
 
 - [Experimental-group quiz performance improved continuously from 2008 to 2010 as the concept tests were refined](../claims/concept-test-refinement-yearly-improvement.md) [+W]
 - [In a class of 18, student accuracy dropped across a concept-test sequence from mostly correct on a verbal question to only 33% correct on the harder graphical version](../claims/concept-test-sequence-accuracy-drop-ct2-ct3.md) [+W]
-- [Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view](../claims/concept-tests-spur-active-peer-discussion.md) [+W]
+- [In one quantum mechanics class, a hard concept test question was met with active peer discussion, and students who found their ideas were wrong were eager to resolve the discrepancy](../claims/concept-tests-spur-active-peer-discussion.md) [+W]
 - [Junior-senior level QM classes using concept tests as peer instruction tools significantly outperform a traditionally taught comparison class on a conceptual quiz](../claims/qm-concept-tests-outperform-traditional-instruction.md) [+W]
 - [Recall from bar graphs is more accurate when the recall format matches the studied graph format, a small effect that the content's thematic emphasis can override](../claims/mismatched-graphic-organizers-increase-extraneous-load.md) [+W]
 

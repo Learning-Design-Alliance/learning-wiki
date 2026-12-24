@@ -56,7 +56,7 @@ Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Siz
 
 `q2 · i?` · `design · r2`
 
-LongTutor knowledge-state diagnosis results in Section 4.4. The article reports OmniEdu-27B and OmniEdu-9B ranking first and second at 54.04% and 53.55%, while noting "knowledge-state diagnosis remains comparatively challenging".
+LongTutor knowledge-state diagnosis results in Section 5.4. The article reports OmniEdu-27B and OmniEdu-9B ranking first and second at 54.04% and 53.55%, while noting "knowledge-state diagnosis remains comparatively challenging".
 
 > "OmniEdu also performs particularly well on knowledge-state diagnosis, with OmniEdu-27B and OmniEdu-9B ranking first and second in diagnosis accuracy at54.04%and53.55%, respectively. However, the relatively low accuracies indicate that knowledge-state diagnosis remains comparatively challenging."
 

@@ -17,7 +17,7 @@ sources:
 # Three-phase ViMAP-Tangible STEM design curriculum
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The curriculum unfolds in three phases: individual agent-based programming of open and closed geometric shapes in ViMAP; using those shapes as computational models of continuous change over time, using events from The Lorax; and a dyadic STEM design challenge to build a hybrid physical-computational drawing machine. The article states the activities "were designed to integrate multiple domain-specific learning goals" spanning science, math, engineering and technology.
@@ -42,7 +42,7 @@ The curriculum unfolds in three phases: individual agent-based programming of op
 - Multiplicative, rate and coordinate reasoning
 
 ### Claims
-- [Claim User Testing Generative Communicative Designs](../claims/claim-user-testing-generative-communicative-designs.md) [+M]
+- [Claim User Testing Generative Communicative Designs](../claims/claim-user-testing-generative-communicative-designs.md) [+W]
 - [Claim Multiplicative Proportionality Designs](../claims/claim-multiplicative-proportionality-designs.md) [+M]
 
 ## Sequence

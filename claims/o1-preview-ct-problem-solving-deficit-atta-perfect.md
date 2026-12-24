@@ -70,4 +70,4 @@ Five-round ATTA administration to o1-preview reported in Section 3.3 and Table 6
 - [o1-preview outperformed undergraduate and postgraduate human benchmarks on the EWCTET critical thinking essay test](o1-preview-exceeds-human-ewctet-benchmarks.md) — related
 - [o1-preview significantly outperformed undergraduates on systematic thinking, with the largest advantage on feedback-loop identification](o1-preview-systematic-thinking-luv-advantage.md) — related
 - [o1-preview achieved a near-perfect TOSLS score surpassing all human cohorts including biology experts](o1-preview-tosls-near-perfect.md) — related
-- [Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
+- [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related

@@ -44,7 +44,7 @@ The article frames LLM-assisted VR instruction as a mediation process connecting
 ### Claims
 
 - [LLM assistance shifts instructor effort from manual setup toward pedagogical expression](../claims/llm-assistance-shifts-effort-toward-pedagogical-expression.md) [+W]
-- [Representation-alignment tension between expert externalization and novice comprehension](../claims/representation-alignment-tension-expert-novice.md) [~W]
+- [The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful](../claims/representation-alignment-tension-expert-novice.md) [~W]
 
 ## Related Designs
 

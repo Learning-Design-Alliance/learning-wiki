@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling
-description: Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling
+title: "Classical analogies are reported to hinder learning of quantum topics such as wave–particle duality and tunnelling"
+description: "Classical analogies are reported to hinder learning of quantum topics such as wave–particle duality and tunnelling"
 id: classical-analogies-hinder-quantum-topics
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2605.08361"
     title: "James Day and Simone Williamson. (2026). From Floors to Electrons: Using a Building Analogy and Cartooning to Teach Quantum Numbers. [doi:10.48550/arXiv.2605.08361](https://doi.org/10.48550/arXiv.2605.08361)"
     author: James Day and Simone Williamson
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling
+# Classical analogies are reported to hinder learning of quantum topics such as wave–particle duality and tunnelling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught with classical analogies can do worse on topics like wave–particle duality and tunnelling than students taught without them, because classical intuitions about fixed trajectories, positions, and hard boundaries get in the way. [→ James Day and Simone Williamson 2026](#james-day-and-simone-williamson-2026)
+`q1 i?` The authors, citing one earlier publication, say that students taught with classical analogies can do worse on topics like wave–particle duality and tunnelling than students taught without them, because classical intuitions about fixed trajectories, positions, and hard boundaries get in the way. [→ James Day and Simone Williamson 2026](#james-day-and-simone-williamson-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 James Day and Simone Williamson. (2026). From Floors to Electrons: Using a Building Analogy and Cartooning to Teach Quantum Numbers. [doi:10.48550/arXiv.2605.08361](https://doi.org/10.48550/arXiv.2605.08361)
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 Narrative review attribution: the authors cite prior work (their reference [10]) reporting that "students taught with classical analogies can do worse" on wave–particle duality and tunnelling; the reviewed study's design is not described in the present article, so the claim is second-hand and weak.
 

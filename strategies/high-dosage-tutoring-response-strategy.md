@@ -10,7 +10,7 @@ generated:
 sources:
   - id: davison-2024
     resource: "https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/"
-    title: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/"
+    title: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/"
     author: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K"
 ---
 
@@ -38,7 +38,7 @@ The brief presents high dosage tutoring as "one strategy to address the needs" o
 
 ## Claims
 
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](../claims/high-dosage-tutoring-accelerated-growth-at-risk.md) [+W]
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](../claims/high-dosage-tutoring-accelerated-growth-at-risk.md) [+W]
 
 ## Related Strategies
 - 
@@ -47,4 +47,4 @@ The brief presents high dosage tutoring as "one strategy to address the needs" o
 -
 
 ## Key Sources
-- Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/
+- Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/

@@ -46,5 +46,5 @@ Reduced 2P3TL model (χj ≡ 0) fitted to first-attempt homework data from the 2
 
 
 ## Related Claims
-- [Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability](copying-trait-improves-homework-ability-prediction.md) — related
+- [Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability](copying-trait-improves-homework-ability-prediction.md) — related
 - [Introducing the learner traits stabilizes item parameter estimates: difficulty divergence is absorbed and more items show positive discrimination](learner-traits-stabilize-item-parameters.md) — related

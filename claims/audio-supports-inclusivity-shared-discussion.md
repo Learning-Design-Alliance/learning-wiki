@@ -46,4 +46,4 @@ From the same three-teacher interview study of the redesigned ReadWorks platform
 
 ## Related Claims
 - [Teachers valued leveled articles on shared topics as supporting a cohesive classroom experience across reading levels](leveled-articles-shared-topics-cohesion.md) — related
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related

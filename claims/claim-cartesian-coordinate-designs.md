@@ -66,4 +66,4 @@ Case of Ken and Yang: during user-testing they realized "it is much easier for u
 ## Related Claims
 - [Drawing machines that multiplied sensor readings via program parameters supported multiplicative and proportionality-based reasoning](claim-multiplicative-proportionality-designs.md) — related
 - [Distributing control of one computational agent across two sensors and two students fostered positive interdependence among elementary dyads](claim-distributed-control-positive-interdependence.md) — related
-- [User testing led students to refine both software and hardware, making final drawing-machine designs more generative and communicative](claim-user-testing-generative-communicative-designs.md) — related
+- [After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback](claim-user-testing-generative-communicative-designs.md) — related

@@ -39,7 +39,7 @@ The author transferred Tracker's video-modeling pedagogy into EjsS simulations: 
 
 ## Claims
 
-- [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](../claims/tracker-video-modeling-iterative-self-invented-models.md) [+W]
+- [The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis](../claims/tracker-video-modeling-iterative-self-invented-models.md) [+W]
 - [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](../claims/video-modeling-suits-active-deep-learning.md) [+W]
 - [Interactive gravity simulations with student-proposed models helped fifteen grade 11 students understand that a mass creates the gravitational field and potential, which paper representations had not made clear](../claims/gravity-simulation-shows-mass-creates-field-grade11.md) [+W]
 - [The authors argue that setting dynamic particle models with incorrect force values against real video data prompts students to rethink their force assumptions in projectile motion](../claims/dynamic-particle-model-refutes-impetus-misconceptions.md) [+W]

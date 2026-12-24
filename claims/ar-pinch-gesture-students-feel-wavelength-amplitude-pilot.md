@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.24709"
     title: "Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)"
     author: Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # In a pilot with 29 introductory radiation physics students, students reported that the pinch-and-spread gesture helped them feel wavelength and amplitude, with amplitude receiving the highest mean rating of 4.59
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` All 29 students agreed the pinch-and-spread motion helped them feel what wavelength is (mean 4.52), and the amplitude statement received the highest mean, 4.59. [→ Ofek Levy 2026](#ofek-levy-2026)
+`q1 i?` All 29 students agreed the pinch-and-spread motion helped them feel what wavelength is (mean 4.52), and the amplitude statement received the highest mean, 4.59. [→ Ofek Levy 2026](#ofek-levy-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Pilot attitude survey in a class of 29 second-year medical imaging majors in an introductory radiation physics course in 2026, on a 1-to-5 scale. The article reports "the pinch-and-spread motion of the fingers helped them \"feel\" what wavelength is (mean 4.52)" and a 4.59 mean for amplitude; the survey measured perceptions, not understanding or achievement.
 

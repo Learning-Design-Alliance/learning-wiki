@@ -47,6 +47,6 @@ Corpus analysis of 8 foundational postulates across 36 textbooks (Table IV), wit
 
 ## Related Claims
 - [In a purposively selected 36-textbook corpus, qubits appear explicitly in the vast majority of post-2000 university QM textbooks, but their contextualization follows two distinct patterns](qm-textbook-qubit-contextualization-patterns.md) — related
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](textbooks-fail-postulate-attribution.md) — related
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](textbooks-fail-postulate-attribution.md) — related
 - [A topic's pedagogical role in QM instruction is not intrinsic to the topic but depends on its sequencing and cross-dimensional contextualization](qm-topic-role-depends-on-contextualization.md) — a broader claim this one bears on
 - [The historical approach to teaching QM at high school stops before the mature framework of QM, omitting its postulates and key consequences](historical-approach-omits-qm-postulates.md) — related

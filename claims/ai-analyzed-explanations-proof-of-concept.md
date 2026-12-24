@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking."
-description: "In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking."
+title: "In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy"
+description: "In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy"
 id: ai-analyzed-explanations-proof-of-concept
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.
+# In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` A small proof-of-concept study found that AI-based analysis of student explanations of correct and incorrect BCI answers was rapid, informative, and actionable. [→ Klymkowsky 2024](#klymkowsky-2024)
+`q1 i?` In a small proof-of-concept study, the authors judged AI-based analysis of student explanations of correct and incorrect BCI answers to be rapid, informative, and actionable. [→ Klymkowsky 2024](#klymkowsky-2024)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Klymkowsky, M.W. & Cooper, M.M. (2024). The end of multiple choice tests: using 
 
 `q1 · i?` · `design · r2`
 
-Proof-of-concept study in which a small group of molecular biology graduate students explained their answers to two BCI questions; the authors report the analysis "was rapid, informative, and provided actionable feedback on student thinking." No effect sizes are reported.
+Proof-of-concept study in which a small group of molecular biology graduate students explained their answers to two BCI questions; the authors report the analysis "was rapid, informative, and provided actionable feedback on student thinking." No comparison with human analysis of the same explanations is reported, and no effect sizes.
 
 > "In a "proof of concept" study, we asked a small group of graduate students in molecular biology to explain their choice of the correct answer and why the incorrect responses to two questions from the Biology Concepts Instrument"
 

@@ -47,4 +47,4 @@ Thematic-content analysis of online survey responses from 179 third-year Informa
 ## Related Claims
 - [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, leadership, teamwork, and empowerment](peer-tutor-role-benefits-to-tutors.md) — a broader claim this one bears on
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
-- [Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it](anonymous-peer-review-perceived-relatedness.md) — related
+- [Students in an anonymous peer review said they learned from peers' perspectives, but some distrusted peer markers and not all completed their reviews](anonymous-peer-review-perceived-relatedness.md) — related

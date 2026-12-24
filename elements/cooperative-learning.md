@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (29 for, 12 mixed, 2 against) · 34 studies (20 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 34 report an effect size · 41 claims rest on one study
+> **Evidence** · 42 claims (28 for, 12 mixed, 2 against) · 33 studies (19 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 33 report an effect size · 40 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -80,7 +80,6 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [No significant difference in interest between male and female students taught electrochemistry with Round-robin](../claims/round-robin-electrochemistry-interest-no-gender-difference.md) [~W]
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](../claims/stad-cooperative-learning-higher-math-achievement-than-pbl.md) [+W]
 - [In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class](../claims/buzz-group-improves-descriptive-writing-scores.md) [~W]
-- [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](../claims/lt-student-satisfaction-high-french-literature.md) [+W]
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](../claims/jigsaw-and-control-both-gain-significantly-pre-to-post.md) [+W]
 - [Average and low achievers taught with the structural method outperformed their counterparts taught with the contextual method on the posttest](../claims/structural-method-better-average-low-achievers-posttest.md) [+W]
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](../claims/cooperative-learning-higher-general-science-achievement.md) [+W] — attached 2026-11-03 from Qaisara Parveen (2012), which proposed "Cooperative learning material package: five lesson plans, five worksheets and five quizzes with Slavin-style group scoring"; tests this page's relationship.

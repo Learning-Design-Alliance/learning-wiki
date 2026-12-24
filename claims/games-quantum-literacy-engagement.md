@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills
-description: Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills
+title: "Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it"
+description: "Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it"
 id: games-quantum-literacy-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills
+# Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors argue that incorporating visual clues into games makes them a powerful tool for engaging learners and building analytical thinking, problem-solving, and team-building skills, addressing quantum literacy. [→ Maninder Kaur 2022](#maninder-kaur-2022)
+`q1 i?` The authors argue that incorporating visual clues into games makes them a powerful tool for engaging learners and building analytical thinking, problem-solving, and team-building skills, addressing quantum literacy; they report no test of this. [→ Maninder Kaur 2022](#maninder-kaur-2022)
 
 ## Evidence
 

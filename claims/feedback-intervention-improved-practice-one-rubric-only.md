@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: garet-2017
-    resource: "http://ies.ed.gov/ncee"
-    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee"
+    resource: "https://eric.ed.gov/?id=ED578873"
+    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873"
     author: Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Garet 2017
 
-Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873
 
 `q3 · i?` · `causal · r2`
 
@@ -47,6 +47,6 @@ Year 2 impact analysis in a randomized experiment in which the study team video-
 ## Related Claims
 - [The feedback intervention improved teachers' classroom practice as measured by the CLASS rubric (50th to 57th percentile) but had no statistically significant impact on practice measured by the FFT rubric](feedback-improved-classroom-practice-class-not-fft.md) — possibly the same claim (merge candidate)
 - [The performance feedback intervention positively impacted both examined measures of principal leadership, including moving teachers from the 50th to the 60th percentile on teacher-principal trust in Year 1](feedback-intervention-improved-principal-leadership.md) — related
-- [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](observation-scores-reliable-overall-not-dimension.md) — related
+- [Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)](observation-scores-reliable-overall-not-dimension.md) — related
 - [Year-averaged classroom observation scores gave some reliable information on which teachers needed support, but single observations and dimension-level differences were too unreliable to guide improvement](observation-scores-limited-reliability-dimensions.md) — related
 - [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — related

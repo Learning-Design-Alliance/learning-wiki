@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial"
-description: "A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial"
+title: "In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one"
+description: "In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one"
 id: engineering-tutorial-reduces-engineering-errors
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial
+# In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Lilin Zhu and Gang Xiang 2020: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-19)
 
 ## Subclaims
-`q2 i?` The Xiang class, which received a voluntary tutorial emphasizing engineering aspects, had an engineering error ratio smaller by approximately 20% than the Wu and Zhu classes. [→ Lilin Zhu and Gang Xiang 2021](#lilin-zhu-and-gang-xiang-2021)
+`q2 i?` The Xiang class, which received a voluntary tutorial emphasizing engineering aspects, had an engineering error ratio of 52.1%, against 71.8% in the Wu class and 71.4% in the Zhu class. [→ Lilin Zhu and Gang Xiang 2021](#lilin-zhu-and-gang-xiang-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Lilin Zhu and Gang Xiang. (2021). Investigating student understanding of heat en
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison across three separately taught classes; only the Xiang class received the voluntary tutorial, which did not cover the Stirling cycle itself. The article also reports "more students got correct answer in Xiang class (above 40%) than the other two classes (∼ 20%)". No significance test or effect size is printed.
+Comparison across three intact classes taught by different instructors, without random assignment; only the Xiang class received the voluntary tutorial, which did not cover the Stirling cycle itself. The article also reports "more students got correct answer in Xiang class (above 40%) than the other two classes (∼ 20%)". No significance test or effect size is printed.
 
 > "Although the engineering errors were high for the three classes, there was a big diﬀerence between Xiang class and the other two classes: the engineering ratio of Xiang class was smaller by approximately 20% than those of the other two."
 

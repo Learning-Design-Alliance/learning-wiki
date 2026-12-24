@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction"
-description: "Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction"
+title: "An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries"
+description: "An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries"
 id: ddl-semantic-prosody-improves-vocabulary-choice
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction
+# An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The interaction between test occasion and group in a repeated-measures ANOVA was highly significant, indicating the DDL treatment group improved more than the control group. [→ Mansoory 2014](#mansoory-2014)
+`q2 i?` The interaction between test occasion and group in a repeated-measures ANOVA was highly significant, indicating the DDL class improved more than the class taught the same verbs from dictionaries. [→ Mansoory 2014](#mansoory-2014)
 `q2 i?` The treatment group's mean vocabulary choice appropriateness score rose from 8.14 to 13.43 while the control group's rose only from 7.85 to 8.65. [→ Mansoory 2014 (2)](#mansoory-2014-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Mansoory, N. & Jafarpour, M. (2014). Teaching Semantic Prosody of English Verbs 
 
 `q2 · i?` · `causal · r2`
 
-Repeated-measures ANOVA on pretest-posttest scores of two intact classes (n=41) in a quasi-experiment. The article reports the TEST × GROUP interaction was "highly significant: F=59.33, df=1, 39, p<0.05"; no effect size is printed.
+Repeated-measures ANOVA on pretest-posttest scores of two intact classes (n=41), one picked at random for DDL. Both had the same teacher, the same verbs and equal time, and the control class was also taught semantic prosody, using dictionary definitions and Persian equivalents. The article reports the TEST × GROUP interaction was "highly significant: F=59.33, df=1, 39, p<0.05"; no effect size is printed.
 
 > "The result also showed that the interaction was highly significant: F=59.33, df=1, 39, p<0.05 (in the repeated-measures ANOVA) (tables 3 and 4), and the differences were larger than what was expected."
 

@@ -65,6 +65,6 @@ Same interview study, Q2: "12 students provided an incorrect explanation for cho
 
 ## Related Claims
 - [Prompting students to explain every multiple-choice option uncovers a wide diversity of alternative explanations that cluster around a common subset](explanation-for-every-choice-uncovers-alternatives.md) — related
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](wrong-answer-students-generate-correct-explanations.md) — related
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](wrong-answer-students-generate-correct-explanations.md) — related
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — related
 - [All 16 interviewed students explained that the closer target would be hit first, a reasoning pattern reflecting a valid physical relationship that is incomplete for projectile motion](more-distance-more-time-resource-in-student-explanations.md) — related

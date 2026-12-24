@@ -13,7 +13,7 @@ generated:
 # AstroTutor
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 AstroTutor is a Gemini-based multi-agent retrieval-augmented tutoring chatbot developed for astronomy education, combining course notes, textbook, and research-literature knowledge sources with moderated Socratic dialogue.
@@ -24,7 +24,6 @@ AstroTutor is a Gemini-based multi-agent retrieval-augmented tutoring chatbot de
 
 ### Claims
 - [ChatGPT was the dominant LLM tool with AstroTutor second, used in complementary roles for coding versus theory](../claims/chatgpt-dominant-astrotutor-complementary.md) [+M]
-- [Post-course survey medians indicated maintained problem-solving independence despite LLM use and a positively impactful documentation requirement](../claims/survey-medians-ai-literacy-dimensions.md) [+M]
 - [AstroTutor exhibited role drift toward unstable authority, including a grade-like mark suggestion and hallucinated or dimensionally problematic physics formulations, creating a verification burden](../claims/genai-unstable-authority-role-drift.md) [-M]
 
 ## Related Products and Programmes

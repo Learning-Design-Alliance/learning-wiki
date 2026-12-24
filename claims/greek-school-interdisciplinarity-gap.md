@@ -45,4 +45,4 @@ The author's own observation about Greek secondary education practice. He attrib
 
 
 ## Related Claims
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related

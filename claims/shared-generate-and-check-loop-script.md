@@ -64,7 +64,7 @@ Waiting-economics decomposition of generation intervals across the recorded sess
 
 
 ## Related Claims
-- [Originality is almost never invoked in builders' spoken acceptance verdicts, and defects as well as defaults exit the loop by acceptance without verification](shallow-acceptance-originality-rarely-invoked.md) — related
+- [Students building websites with an AI tool named originality in only 3.4% of 440 spoken verdicts on its output, and 37% of the problems they voiced were never confirmed fixed](shallow-acceptance-originality-rarely-invoked.md) — related
 - [Builders' perceived control, satisfaction, and perceived quality show no detectable association with their measured visual atypicality, so convergence goes unnoticed from the inside](perception-uncorrelated-with-measured-originality.md) — related
 - [Vibe-coded websites built for 73 distinct businesses converge into roughly a dozen recurring visual designs despite an explicit originality incentive](vibe-coding-cohort-visual-concentration.md) — related
 - [Low comment rewriting does not imply a smooth process: students describe the main effort as verifying generated code rather than revising prompts](verification-burden-shifts-work-from-rewriting-to-reviewing.md) — related

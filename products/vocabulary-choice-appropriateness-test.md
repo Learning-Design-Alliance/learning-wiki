@@ -22,7 +22,7 @@ A 30-item three-choice receptive vocabulary assessment developed by Mansoory et 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](../claims/ddl-semantic-prosody-improves-vocabulary-choice.md) [+M]
+- [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](../claims/ddl-semantic-prosody-improves-vocabulary-choice.md) [+M]
 
 ## Related Products and Programmes
 -

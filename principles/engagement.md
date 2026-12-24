@@ -26,7 +26,7 @@ sources:
 
 ## Conditional relationship
 
-"Engagement" names three different things, and this page keeps them apart because they are observed differently and move independently: **behavioural engagement** (is the learner on task, starting, finishing, coming back), **emotional engagement** (interest, enjoyment, willingness to stay with the work) and **cognitive engagement** (what the learner is thinking with). Only the first can be observed directly. The last is the least well defined of the three and is usually measured by self-report (Cognitive engagement is the least well-defined engagement perspective and conflates with motivational constructs [~M]).
+"Engagement" names three different things, and this page keeps them apart because they are observed differently and move independently: **behavioural engagement** (is the learner on task, starting, finishing, coming back), **emotional engagement** (interest, enjoyment, willingness to stay with the work) and **cognitive engagement** (what the learner is thinking with). Only the first can be observed directly. The last has to be inferred, so say what the learner would do or say that would show it.
 
 The relationship this page states has two links, and they are tested separately:
 
@@ -171,7 +171,7 @@ On-task behaviour, interest, completion, voluntary persistence and learning of t
 - [Active engagement was positively and significantly associated with the Achiever state in most, but not all, courses](../claims/active-engagement-achiever-most-courses.md) [+W]
 - [Student-perceived cognitive activation partially mediates the relation between student-observed learning activities and students' effort in learning](../claims/cognitive-activation-mediates-icap-effort-relation-distance-teaching.md) [~W]
 - [In a scoping review of active learning classrooms, all five studies measuring learning engagement reported it was higher, mostly by student questionnaire, while the two measuring academic performance gave mixed results](../claims/alc-engagement-increased.md) [+W]
-- [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](../claims/blogging-positive-engagement-mixed-experimental.md) [+W]
+- [A review of blogging studies found mostly positive student feelings and interest, but largely from self-report, and one of four controlled studies found no gain in motivation](../claims/blogging-positive-engagement-mixed-experimental.md) [+W]
 - [PTR-YC increases preschool children's directly observed engaged time more than business-as-usual](../claims/ptr-yc-increases-engaged-time-vs-bau.md) [+W]
 - [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](../claims/mobile-use-increases-classroom-engagement.md) [+W]
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](../claims/marble-game-student-interest-participation.md) [~W]

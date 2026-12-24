@@ -46,7 +46,7 @@ The disaggregated gain HLM compared each group's predicted gains to White males 
 
 
 ## Related Claims
-- [Collaborative learning courses produced gains 3.06 percentage points larger than lecture-based courses for all demographic groups, achieving Equity of Individuality with proportional improvements of 20.1% to 30.8%](collaborative-learning-equity-of-individuality.md) — related
+- [Collaborative physics courses had predicted concept gains about 3 percentage points larger than lecture courses, a difference just short of statistical significance that is proportionally larger for groups with smaller gains](collaborative-learning-equity-of-individuality.md) — related
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — related
 - [As the Bloom's level of introductory biology exams increases, female students' performance declines more rapidly than male students' of equal prior academic ability, creating a gender-based achievement gap](higher-blooms-exams-widen-gender-gap-intro-biology.md) — related
 - [After controlling for pretest scores, White and Hispanic female students had significantly lower gains than male peers, while Asian, Black, and Pacific Islander female students had gains similar to male peers](intersectional-gain-differences-college-physics.md) — related

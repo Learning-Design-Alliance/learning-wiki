@@ -47,7 +47,7 @@ Authors' summary of the three-group recitation-quiz comparison, in which interve
 
 ## Related Claims
 - [About a quarter of algebra-based comparison students scored zero by incorrectly connecting tension directly to gravitational potential energy](algebra-comparison-zero-scores-tension-energy-link.md) — related
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](intervention-2-most-effective-scaffold.md) — reports the opposite
 - [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](intervention-3-course-type-moderation.md) — related
 - [Only intervention 1 in the algebra-based course produced a statistically significant decrease in students using the fs = μsN misconception](misconception-decrease-significant-only-algebra-intervention1.md) — related

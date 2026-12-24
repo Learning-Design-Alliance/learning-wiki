@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: zhang-et-al-2014
-    resource: "http://www.aabri.com/copyright.html"
-    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html"
+    resource: "https://eric.ed.gov/?id=EJ1055303"
+    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: zhang-et-al-2014-2
-    resource: "http://www.aabri.com/copyright.html"
-    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html"
+    resource: "https://eric.ed.gov/?id=EJ1055303"
+    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2
     i: "?"
@@ -42,17 +42,17 @@ sources:
 
 ### Zhang et al. 2014
 
-Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html
+Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303
 
 `q2 · i?` · `causal · r1`
 
-Summary statistics (Table 1) from the matched-sample study of 128 at-risk students, of whom 26 (20.3%) sought advising; these are descriptive means, and the t-test confirmed a higher passing rate for advising students.
+Summary statistics (Table 1) from a study of 128 at-risk students in multi-section business-college classes, of whom 26 (20.3%) chose to seek advising; these are descriptive means, and the t-test confirmed a higher passing rate for advising students. Advised students also had higher prior GPAs and were more often women, and with GPA, gender, major and ethnicity controlled the advising effect was no longer significant at the 5% level (odds ratio 2.05, p=.107).
 
 > "The passing rate is much higher (57.7%) for students who received additional advising compared to students without the benefit of advising (33.3%)."
 
 ### Zhang et al. 2014 (2)
 
-Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html
+Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303
 
 `q2 · i?` · `associational · r2`
 

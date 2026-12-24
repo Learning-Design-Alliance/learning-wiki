@@ -14,7 +14,7 @@ grain_size: course
 # Learner Experience Design (LXD)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 35 claims (20 for, 13 mixed, 2 against) · 46 studies (17 causal, 10 design, 9 review, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 46 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (19 for, 13 mixed, 2 against) · 45 studies (17 causal, 9 review, 9 design, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 30 claims rest on one study
 
 ## Description
 Learner Experience Design imports the methods of user-centred design — user research, personas and scenarios, prototyping, usability testing, heuristic evaluation — into instructional design, and makes one substantive claim while doing it: **usability is not polish applied after the instruction, it is part of the instruction.**
@@ -67,8 +67,7 @@ LXD inherits the empathize-and-test moves from [Design Thinking](design-thinking
 
 - [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](../claims/hero-elementary-game-loading-time-navigation-issues.md) [~W]
 - [In a usability study, 12 U.S. STEM teachers rated all generated learning interactives 7 or above for usability, averaging above 8.1, with 3 of 36 requests deemed too low quality to present](../claims/teacher-usability-study-average-rating-above-8-1.md) [+W]
-- [Making year-over-year change salient helped users identify which schools improved most but lowered usability and satisfaction ratings](../claims/year-over-year-salience-mixed-effects.md) [~W]
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](../claims/bloom-ui-low-workload-high-usability.md) [+W]
+- [Showing year-over-year change on school report cards slightly raised the share of users who identified the most improved school but lowered usability ratings and willingness to recommend the site](../claims/year-over-year-salience-mixed-effects.md) [~W]
 - [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](../claims/hero-elementary-ebooks-not-user-friendly-images-covering-text.md) [-W]
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [~W]
 - [Qualitative analysis confirms the agent can identify confusing lesson content and provide actionable feedback for designers](../claims/agent-identifies-confusing-content-actionable-feedback.md) [+W]

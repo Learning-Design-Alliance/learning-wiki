@@ -68,13 +68,13 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [88% of students said hands-on activities helped them understand Einsteinian concepts, and 70% wanted to learn more Einsteinian physics](hands-on-activities-helped-clarity-einsteinian-concepts.md) — related
 - [Out-of-school science learning offers show consistently high enjoyment and appreciation across countries, ages and disciplines](out-of-school-science-offers-high-enjoyment.md) — related
 - [Most students in a redesigned project-based physics lab reported satisfaction with their team's project achievements](project-lab-majority-satisfaction.md) — related
-- [Student-proposed course projects turn out to be the most successful projects](student-proposed-projects-most-successful.md) — related
+- [Lecturers on data science courses for engineers noticed that projects proposed by the students themselves tended to be the most successful](student-proposed-projects-most-successful.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [A significant majority of interns expressed willingness to share their research experience with prospective interns during future informational webinars](interns-willing-share-experience-webinars.md) — related
 - [The GenAI evaluation laboratory fostered high engagement, initiative, and voluntary continuation beyond classroom requirements among non-science majors](genai-astronomy-lab-high-engagement-voluntary-continuation.md) — related
 - [Students rated Particle Builder more enjoyable and more effective for learning than regular classroom lessons](particle-builder-higher-enjoyment-than-lessons.md) — related
-- [Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections](ksp-project-student-reflections.md) — related
+- [An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers](ksp-project-student-reflections.md) — related
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](positive-feedback-extra-credit-physics-humanities-projects.md) — related
 - [Student feedback indicated a preference for the physical board game over the online version](students-prefer-physical-particle-builder-over-online.md) — related
 - [Students rated arts-based entropy exercises as interesting and helpful for understanding key concepts, though somewhat complex](entropy-arts-qualitative-questionnaire.md) — related

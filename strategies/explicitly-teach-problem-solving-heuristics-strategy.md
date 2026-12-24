@@ -42,7 +42,7 @@ The article recommends designing instruction that makes expert heuristics explic
 
 ## Claims
 
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](../claims/expert-systematic-heuristics-under-intuition-failure.md) [+W]
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](../claims/expert-systematic-heuristics-under-intuition-failure.md) [+W]
 - [Twenty physics professors displayed nearly universal lack of useful intuition on an introductory rolling-motion problem, with seventeen of twenty focusing on only one of two essential factors](../claims/professors-lack-intuition-rolling-friction-problem.md) [+W]
 - [Of 67 introductory students given the same problem, only 10.5% gave the correct response that final speed is independent of the friction coefficient, and only one gave qualitatively correct reasoning](../claims/students-correct-response-rolling-problem-10-5-percent.md) [+W]
 - [Professors specify multiple solution methods and multiple categories per problem more often than Ph.D. students and introductory students, who often place two-principle problems in only one category](../claims/faculty-multiple-categories-two-principle-problems.md) [+W]

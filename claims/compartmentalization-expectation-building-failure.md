@@ -51,5 +51,5 @@ Venn-diagram probability analysis of the 28 students' responses. The article rep
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](isomorphic-friction-tension-overlooked-similarity.md) — a broader claim this one bears on
 - [Students fail to combine amplitudes of identical basis states before taking the absolute square when computing measurement probabilities](probability-coefficient-combination-difficulty.md) — related
 - [Success on the descriptive question guaranteed success on binary and computational questions, but the converse did not hold](descriptive-success-predicts-other-types.md) — related
-- [Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations](computation-without-conceptual-understanding.md) — related
+- [In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words](computation-without-conceptual-understanding.md) — related
 - [Most American sixth-graders failed a realistic bus-division problem, indicating compartmentalized school mathematics knowledge](bus-problem-compartmentalization-sixth-graders.md) — related

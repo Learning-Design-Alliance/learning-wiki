@@ -70,7 +70,7 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Barriers to integrating AAC into daily routines and accessing AAC programs are frequently reported despite high perceived benefits](aac-access-and-integration-barriers-frequent.md)
 - [In a pilot of a digital recovery-narrative programme, the number of narratives viewed showed no clear association with changes in self-reported recovery outcomes among 14 users](story-mine-engagement-outcome-null-association.md) — related
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](fast-no-subgroup-differential-impact.md) — related
-- [There was no clear pattern to the relationship between student, teacher, and school characteristics and the effectiveness of the interventions.](no-clear-pattern-characteristics-and-effectiveness.md) — related
+- [In a randomised study of four supplemental reading comprehension curricula for fifth graders, student, teacher and school characteristics showed no clear pattern with how effective the curricula were](no-clear-pattern-characteristics-and-effectiveness.md) — related
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — related
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — related
 - [Children's self-efficacy for planning did not significantly moderate plan quality improvements after feedback](self-efficacy-does-not-moderate-feedback-gains.md) — related

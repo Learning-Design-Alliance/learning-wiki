@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-quality pretend play is an important facilitator of perspective taking and later abstract thought
-description: High-quality pretend play is an important facilitator of perspective taking and later abstract thought
+title: "A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them"
+description: "A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them"
 id: pretend-play-facilitates-perspective-taking-abstract-thought
 status: review
 generated:
@@ -12,16 +12,16 @@ newest_evidence: 2002
 source_checked: 2026-11-05
 sources:
   - id: bergen-2002
-    resource: "http://ecrp.uiuc.edu/v4n1/bergen.htm"
-    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm"
+    resource: "https://eric.ed.gov/?id=ED464763"
+    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763"
     author: Bergen, Doris
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: bergen-2002-2
-    resource: "http://ecrp.uiuc.edu/v4n1/bergen.htm"
-    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm"
+    resource: "https://eric.ed.gov/?id=ED464763"
+    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763"
     author: Bergen, Doris
     q: 2
     i: "?"
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# High-quality pretend play is an important facilitator of perspective taking and later abstract thought
+# A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -37,13 +37,13 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The research on pretense and theory of mind suggests that high-quality pretend play facilitates perspective taking and later abstract thought. [→ Bergen 2002](#bergen-2002)
+`q2 i?` The review concludes that research on pretense and theory of mind suggests high-quality pretend play supports perspective taking and later abstract thought, while raising many questions that need further study. [→ Bergen 2002](#bergen-2002)
 
 ## Evidence
 
 ### Bergen 2002
 
-Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm
+Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r2`
 
@@ -53,11 +53,11 @@ The review's synthesis of theory-of-mind and pretense research (false-belief stu
 
 ### Bergen 2002 (2)
 
-Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm
+Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r3`
 
-The review reports, citing Jenkins and Astington, a longitudinal study in which children's theory of mind "predicted the extensiveness" of joint planning and role assignments during social pretense; theory of mind is described as a gradual acquisition from ages 2 to 6.
+The review reports, citing Jenkins and Astington, a longitudinal study in which children's theory of mind "predicted the extensiveness" of joint planning and role assignments during social pretense; this result runs from theory of mind to play, not from play to theory of mind. Theory of mind is described as a gradual acquisition from ages 2 to 6.
 
 > "In a longitudinal study, Jenkins and Astington (2000) observed children's joint planning and role assignments during social pretense and found that their level of TOM predicted the extensiveness of these abilities."
 
@@ -75,7 +75,7 @@ The review reports, citing Jenkins and Astington, a longitudinal study in which 
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [The home environment plays an important role in early childhood development](home-environment-role-early-childhood-development.md) — related
 - [Studies measuring the amount of pretend play yield lower correlations with social competence than studies measuring the quality of pretend play](pretend-play-amount-lower-correlations-than-quality.md) — related
-- [In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — related
+- [In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children](classroom-activities-interventions-improve-divergent-thinking.md) — related
 - [The findings contradict Piaget's thesis that children under six or seven cannot decenter, supporting that preschoolers can take the perspective of others](preschoolers-decenter-contradicting-piaget.md) — related
 - [Preschool children's drawing task scores rose significantly from pre-test to post-test in one single-group pre-test/post-test study of a role play program with symbolic elements, with a medium–large average effect size of 0.45](role-play-symbolic-elements-improves-drawing-scores.md) — a narrower finding that bears on this claim
 - [Sports skills development plays a unique role in decentralization during the preschool period](sports-skills-decentralization-early-childhood.md) — related

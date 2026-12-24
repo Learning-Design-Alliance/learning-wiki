@@ -64,4 +64,4 @@ Survey analysis of students whose t′-scores exceeded 3 found nearly identical 
 
 
 ## Related Claims
-- [Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future](student-trust-and-experience-survey-findings.md) — related
+- [Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future](student-trust-and-experience-survey-findings.md) — related

@@ -12,15 +12,15 @@ newest_evidence: 2015
 sources:
   - id: vani-2015
     resource: "https://doi.org/10.26634/jelt.5.3.3562"
-    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
+    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370 [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
     author: V. Vijaya Vani
     q: 2
     i: "?"
     kind: design
     rigour: 2
   - id: vani-2015-2
-    resource: "https://www.teachingenglish.org.uk/article/peer-observation"
-    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation"
+    resource: "https://eric.ed.gov/?id=EJ1097370"
+    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370"
     author: V. Vijaya Vani
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Vani 2015
 
-V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)
+V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370 [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)
 
 `q2 · i?` · `design · r2`
 
@@ -52,7 +52,7 @@ In the second spell, each of 10 presenters was observed by one peer observer usi
 
 ### Vani 2015 (2)
 
-V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation
+V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370
 
 `q2 · i?` · `design · r2`
 

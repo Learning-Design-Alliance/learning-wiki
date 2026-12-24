@@ -48,5 +48,5 @@ Authors' interpretation (type e) comparing the two studies: Study II treated war
 
 ## Related Claims
 - [Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic](simulations-beat-experiments-complex-content-knowledge.md) — related
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — related
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — related
 - [Same-context advantage may account for the benefit of simulation-based traditional learning over e-learning](same-context-advantage-simulation-benefit.md) — related

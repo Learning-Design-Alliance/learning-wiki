@@ -46,6 +46,6 @@ Correlational analysis comparing self-reported PGRE percentiles to first-author 
 
 
 ## Related Claims
-- [A 60th-percentile PGRE cutoff would have eliminated 43.6% of prize fellows overall and 60.4% of female fellows](pgre-cutoff-eliminates-fellows-disproportionately-women.md) — related
+- [A 60th-percentile PGRE cutoff would have eliminated 43.6% of surveyed prize fellows overall and 60.4% of the female fellows](pgre-cutoff-eliminates-fellows-disproportionately-women.md) — related
 - [Undergraduate GPA is a stronger predictor of graduate outcomes than GRE scores](undergrad-gpa-stronger-predictor-than-gre.md) — related
 - [GRE verbal and quantitative scores correlated with course average, first-year graduate GPA, and exit exam scores in a medical physics graduate cohort](gre-quantitative-verbal-correlated-coursework-outcomes.md) — related

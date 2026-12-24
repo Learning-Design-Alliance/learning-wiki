@@ -40,7 +40,7 @@ QuILT development is a cyclical iterative process. Preliminary tutorials are dra
 ## Claims
 
 - [Working through the Mach-Zehnder interferometer QuILT improved average performance from 48% to 83%, with all but one of 12 students earning perfect scores on three polarizer questions](../claims/quilt-mach-zehnder-pre-post-gain.md) [+W]
-- [Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework](../claims/quilt-student-survey-effectiveness.md) [+W]
+- [In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness](../claims/quilt-student-survey-effectiveness.md) [+W]
 - [Working through the time-development QuILT improved average performance from 53% to 85% on pre-/post-tests in an advanced quantum mechanics course](../claims/quilt-time-development-pre-post-gain.md) [+W]
 - [Working through the uncertainty principle QuILT improved average performance from 42% to 83%, with 10 of 12 students correctly sketching the Fourier transform of a delta function on the post-test](../claims/quilt-uncertainty-pre-post-gain.md) [+W]
 

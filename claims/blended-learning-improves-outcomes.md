@@ -20,8 +20,8 @@ sources:
     kind: quant-synthesis
     rigour: "?"
   - id: means-2009
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    resource: "https://eric.ed.gov/?id=ED505824"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: 1
@@ -51,13 +51,13 @@ Means, B., Toyama, Y., Murphy, R., & Bakia, M. (2013). The Effectiveness of Onli
 
 `q3 · meta-analysis of experimental and quasi-experimental studies (not pre-registered)` · `i2 · medium effect, g+=0.35, p<.0001` · `n=23 contrasts` · `quant-synthesis · r?`
 
-A meta-analysis (part of a US Department of Education-commissioned review) synthesized studies published 1996–2008 comparing online or blended instruction with face-to-face instruction: 50 effects from 45 experimental or quasi-experimental studies, whose learners were, in the abstract's words, "about evenly split between students in college or earlier years of education and learners in graduate programs or professional training" (average learner age 13 to 44). Of the corpus, 23 independent contrasts specifically compared a blended condition (face-to-face instruction supplemented or partly replaced by online activities) against a face-to-face-only control; the mean effect size for these was g+ = +0.35 (p < .0001), significantly larger than the g+ = +0.14 found for purely-online-vs-face-to-face contrasts (Q = 4.98, p < .05). The authors caution that blended conditions in these studies typically also included additional learning time and instructional resources not given to the control condition, so the advantage cannot be cleanly attributed to the blended format itself rather than to these confounded extras.
+A meta-analysis (part of a US Department of Education-commissioned review) synthesized studies published 1996–2008 comparing online or blended instruction with face-to-face instruction: 50 effects from 45 experimental or quasi-experimental studies, whose learners were, in the abstract's words, "about evenly split between students in college or earlier years of education and learners in graduate programs or professional training" (average learner age 13 to 44). Of the corpus, 23 independent contrasts specifically compared a blended condition (face-to-face instruction supplemented or partly replaced by online activities) against a face-to-face-only control; the mean effect size for these was g+ = +0.35 (p < .0001), significantly larger than the g+ = +0.05 (p = .46, not significant) found for the 27 purely-online-vs-face-to-face contrasts (Q = 8.37, p < .01). The authors caution that blended conditions in these studies typically also included additional learning time and instructional resources not given to the control condition, so the advantage cannot be cleanly attributed to the blended format itself rather than to these confounded extras.
 
 *Note on the citation:* the fourth author is Marianne Bakia, as the ERIC record of the underlying report (ED505824) gives it; the Crossref record for this DOI misspells the surname as "Baki".
 
 ### Means 2009
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i1` · `quant-synthesis · r2`
 

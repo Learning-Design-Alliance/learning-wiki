@@ -47,7 +47,6 @@ The abstract reports that kindergarten-entry data tell "a story of both declinin
 
 
 ## Related Claims
-- [Many children enter kindergarten without the foundational mathematics skills needed to succeed](children-enter-kindergarten-without-foundational-math-skills.md) — related
 - [Children's academic achievement at kindergarten entry has declined, per the article's abstract](declining-achievement-kindergarten-entry.md) — related
 - [Inequalities at kindergarten entry by school poverty level decreased between 2010 and 2017](school-poverty-entry-gaps-narrowed-2010-2017.md) — a narrower finding that bears on this claim
 - [Inequalities at kindergarten entry by race/ethnicity decreased between 2010 and 2017](kindergarten-entry-racial-ethnic-gaps-narrowed-2010-2017.md) — a narrower finding that bears on this claim

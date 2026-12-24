@@ -46,5 +46,5 @@ Handicapping aspect reported in §3.3.2 from the group interviews; one student s
 
 
 ## Related Claims
-- [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — a broader claim this one bears on
+- [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) — a broader claim this one bears on
 - [Students favour video-recorded experiments as a supplementary tool for pre-lab preparation rather than as a replacement for the real exercise](video-favoured-for-prelab-preparation-not-replacement.md) — related

@@ -17,7 +17,7 @@ sources:
 # RL-based access-timing agent with pedagogically shaped reward (PPO over BKT-simulated students)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's central framework models the question of when to grant GenAI access as a Markov decision process solved with reinforcement learning. "The RL agent utilizes Proximal Policy Optimization (PPO) [82] to learn a policy that determines when students should be allowed to use GenAI during the learn-ing task." States include failed attempts, time on task, prior GenAI use, and current understanding; actions are allowing or denying usage. The reward is a sum of components grounded in learning goals, efficiency, metacognition, productive failure, and cognitive load, and the agent is trained on Bayesian Knowledge Tracing simulations of student behaviour.

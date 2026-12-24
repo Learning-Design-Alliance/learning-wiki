@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first
-description: Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first
+title: "In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first"
+description: "In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first"
 id: maker-lab-two-round-projects-second-round-smoother
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2006.06881"
     title: "Bradbury, F. R., & Pols, C. F. J. (2020). A Pandemic-Resilient Open-Inquiry Physical Science Lab Course Which Leverages the Maker Movement. Electronic Journal for Research in Science & Mathematics Education, 24(3), 60-67. [doi:10.48550/arXiv.2006.06881](https://doi.org/10.48550/arXiv.2006.06881)"
     author: "Bradbury, F. R., & Pols, C. F. J."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first
+# In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Second-round open-inquiry projects were completed start-to-finish under social distancing restrictions and were observed to be generally much smoother for students than the first round. [→ Bradbury 2020](#bradbury-2020)
+`q1 i?` Second-round open-inquiry projects were completed start-to-finish under social distancing restrictions and were observed by the instructors to be generally much smoother for students than the first round. [→ Bradbury 2020](#bradbury-2020)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Bradbury, F. R., & Pols, C. F. J. (2020). A Pandemic-Resilient Open-Inquiry Physical Science Lab Course Which Leverages the Maker Movement. Electronic Journal for Research in Science & Mathematics Education, 24(3), 60-67. [doi:10.48550/arXiv.2006.06881](https://doi.org/10.48550/arXiv.2006.06881)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Instructor observations of two successive rounds of paired open-inquiry projects, each spanning 5.5 weeks within a four-month course. The authors attribute the second-round improvement to "the feedback provided on the first projects and/or the experience the students had gained". No quantitative measures are printed.
+Instructor observations of two successive rounds of paired open-inquiry projects, each spanning 5.5 weeks within a four-month course. The authors attribute the second-round improvement to "the feedback provided on the first projects and/or the experience the students had gained". The first round also fell in the most stressful period of the pandemic, which delayed several students. No quantitative measures are printed.
 
 > "The inquiry process for the second round projects was observed to be generally much smoother for students than the first round, where there were a couple false-starts and some misunderstandings in the construction of scientific evidence."
 

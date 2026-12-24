@@ -50,7 +50,7 @@ Interview-based study by the UMD BERG and PERG of students in biology and physic
 
 ## Related Claims
 - [Biology students' resistance to using mathematics in biology is context-dependent, improving when they perceive the activity as doing work for them](biology-students-math-attitudes-context-dependent.md) — related
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
 - [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — a narrower finding that bears on this claim
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](biologically-authentic-sense-making-prevalent.md) — related
 - [A second interviewed student responded positively to equations, viewing them as tools for sense-making and communication of biological concepts](student-equations-sense-making-communication.md) — a narrower finding that bears on this claim

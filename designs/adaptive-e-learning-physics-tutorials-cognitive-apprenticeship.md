@@ -17,7 +17,7 @@ sources:
 # Research-based adaptive interactive e-learning physics tutorials based on cognitive apprenticeship
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 4 studies (2 causal, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 4 studies (2 causal, 1 review, 1 design), `q1`–`q3` · 1 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 Three adaptive tutorials (Newton's second law, conservation of energy/work-energy theorem, conservation of angular momentum), from a set of twenty covering mechanics, electricity and magnetism, were developed via cognitive task analysis and iterative student interviews. Per the article, "The e-learning tutorials are developed to model and coach students to learn physics content and develop useful skills and wean students as they develop self-reliance." Each tutorial starts with a quantitative overarching problem broken into research-guided multiple-choice sub-problems whose incorrect options elicit common difficulties and trigger difficulty-specific feedback and help sessions.
@@ -44,7 +44,7 @@ Three adaptive tutorials (Newton's second law, conservation of energy/work-energ
 - [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](../claims/instructor-quality-matters-with-prior-knowledge.md) [~W]
 - [Newton's laws, conservation of energy, and geometrical optics are the three physics concepts that are simultaneously pivotal, present in all four examined state standards, and particularly difficult to learn](../claims/three-pivotal-physics-concepts-standards.md) [+W]
 - [For novel material (impulse-momentum theorem), no statistical difference emerges among group-based styles with verbal TA interaction; the tutorial material itself dominates](../claims/novel-material-instructor-support-less-important.md) [~W]
-- [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](../claims/post-tutorial-near-far-transfer-success.md) [+W]
+- [After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally](../claims/post-tutorial-near-far-transfer-success.md) [+W]
 - [Students perform significantly better on conservation-of-energy problems where the height change is salient than on nearly identical problems with superfluous angle information, with learning gains about three times larger](../claims/surface-features-block-energy-conservation-transfer.md) [~W]
 
 ## Patterns Used

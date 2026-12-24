@@ -47,4 +47,4 @@ Technical evaluation in which the lead author manually segmented three 20-minute
 
 ## Related Claims
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
-- [In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast](tutorly-within-subject-post-test-gain.md) — related
+- [After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)](tutorly-within-subject-post-test-gain.md) — related

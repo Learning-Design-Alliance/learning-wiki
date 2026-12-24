@@ -45,5 +45,5 @@ Systematic review of 23 studies on VR in education in Türkiye (2013-2022, SCOPU
 
 
 ## Related Claims
-- [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — a narrower finding that bears on this claim
+- [Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even "tech-savvy" students wanted clear and concise instructions for using the system](vr-positive-student-reactions.md) — a narrower finding that bears on this claim
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related

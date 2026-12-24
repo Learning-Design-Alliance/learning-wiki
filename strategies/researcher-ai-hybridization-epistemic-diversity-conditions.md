@@ -46,7 +46,7 @@ L'article définit les conditions d'une hybridation chercheur/IA respectueuse de
 
 ## Claims
 
-- [Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
+- [Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
 
 ## Related Strategies
 

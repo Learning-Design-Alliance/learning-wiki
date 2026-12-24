@@ -37,7 +37,7 @@ D. R. Dounas-Frazer, D. Gillen, C. M. Herne, E. Howard, R. S. Lindell, G I. McGr
 
 `q1 · i?` · `theoretical · r2`
 
-A definitional claim from the report's Section 3 framework. Proactive investment is defined as unprompted changes made to increase accessibility before a course begins; the report defines its counterpart as changes "after being prompted by an individual or a group seeking accommodations" and states neither type eliminates the need for the other.
+A definitional claim from the report's Section 3 framework. Proactive investment is defined as unprompted changes made to increase accessibility, such as adopting Universal Design for Learning before a lab starts or regularly asking students what they need. The report says these strategies benefit all learners but does not test this. It defines its counterpart as changes "after being prompted by an individual or a group seeking accommodations" and states neither type eliminates the need for the other.
 
 > "Reactive investment, by contrast, is defined as changes made to increase accessibility after being prompted by an individual or a group seeking accommodations."
 

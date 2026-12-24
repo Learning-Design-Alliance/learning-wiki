@@ -59,7 +59,7 @@ Review supports learning because evaluating work requires comparing it against a
 
 ## The evidence by question
 - *Should learners assess each other's work, and does it need a rubric or script?* [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
-- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
+- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
 
 ## Related Elements
 - Peer Review — the social form of review; peers exchange work and apply criteria to each other's drafts

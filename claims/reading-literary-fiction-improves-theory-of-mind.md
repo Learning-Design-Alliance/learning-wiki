@@ -127,7 +127,7 @@ In five experiments, adults read a short passage and then took tests of affectiv
 - [Brief intervention improves empathic discipline and cuts suspensions.](brief-intervention-empathic-discipline-cuts-suspensions.md) — empathy can be shifted by brief interventions in educational settings
 - [Case-based learning improves exam performance.](case-based-learning-improves-exam-performance.md) — narrative cases as a vehicle for perspective-taking and situated understanding
 - [Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)](perspective-taking-increases-dyad-creativity.md) — related
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Expressively oriented literary programs improved ToM, emotion understanding, and self-reported insight in children and adolescents](expressive-literary-programs-improve-tom-empathy.md) — related
 - [Lifetime exposure to narrative fiction correlates with ToM and empathy, but correlational designs preclude causal conclusions](fiction-exposure-correlates-tom-empathy.md) — related
 - [Fiction-transportation interaction on one-week empathy replicated in Study 2 with a different story, controlling for reading emotions](saramago-fiction-transportation-empathy-replication.md) — related

@@ -45,6 +45,6 @@ Independent-samples t test comparing score-change means of Group 1 (human-aided 
 
 
 ## Related Claims
-- [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related
-- [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](combined-instruction-best-for-attitudes.md) — related
+- [Students taught by teacher plus software gained more in pronunciation than software-only students on a planned contrast, but no more than teacher-only students, and the overall difference between modes was not significant](combined-instruction-beats-software-alone.md) — related
+- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](combined-instruction-best-for-attitudes.md) — related
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](software-alone-improves-pronunciation-young-efl.md) — related

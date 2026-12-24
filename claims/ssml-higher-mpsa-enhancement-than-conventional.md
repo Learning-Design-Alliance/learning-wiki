@@ -12,8 +12,8 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: murni-2013
-    resource: "https://jurnal.unila.ac.id/index.php/jme"
-    title: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://jurnal.unila.ac.id/index.php/jme"
+    resource: "https://eric.ed.gov/?id=EJ1078950"
+    title: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://eric.ed.gov/?id=EJ1078950"
     author: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Murni 2013
 
-Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://jurnal.unila.ac.id/index.php/jme
+Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://eric.ed.gov/?id=EJ1078950
 
 `q2 · i?` · `causal · r2`
 
@@ -51,5 +51,5 @@ Quasi-experimental pretest-posttest control group study of 135 grade VII student
 ## Related Claims
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and school level (high vs middle) on enhancement of MPSA](no-interaction-approach-school-level-mpsa.md) — related
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related

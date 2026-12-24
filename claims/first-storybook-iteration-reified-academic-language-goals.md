@@ -37,7 +37,7 @@ Ashlyn Pierson, D. Teo Keifert, Bethany Daniel, Sarah Lee, Tessaly Jen, Adam Bel
 
 `q1 · i?` · `qualitative · r2`
 
-Case-study analysis of the French storybook debrief from the second summer PD with Cohort 1. Teachers connected multimodal strategies to preparing for state English assessments; discussion of the term academic language led teachers to describe academic English as an essential goal, not critical reexamination.
+Case-study analysis of the French storybook debrief from the second summer PD with Cohort 1. Teachers connected multimodal strategies to preparing for state English assessments; discussion of the term academic language led teachers to describe academic English as an essential goal, not critical reexamination. The article also says the discussion helped teachers challenge monolingual ideologies in some ways and see students' multilingual resources as assets.
 
 > "this reflection during the first Summer PD 2 workshop did not adequately disrupt teachers' deficit ideologies, leading to reification rather than rearticulation of monolingual language ideologies and maintaining a conceptualization of equity-as-access rather than equity-as-transformation."
 

@@ -240,7 +240,7 @@ actions:
       quote: Put information where the user makes the decision it serves.
     evidence:
     - claim: star-link-beneath-score-improves-usability
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:
@@ -248,7 +248,7 @@ actions:
         in:
         - usability
     - claim: points-possible-improves-score-understanding
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:
@@ -311,9 +311,9 @@ actions:
       quote: Test on the devices and connections users have, and fix the plumbing first.
     evidence:
     - claim: mobile-access-increases-report-card-difficulty
-      marker: ~M
+      marker: ~W
       anchor: Default design, while the relationship is untested
-      contrast: causal
+      contrast: descriptive
       scope:
         slot: device_context
         in:

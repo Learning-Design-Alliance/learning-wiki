@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1088/0143-0807/35/3/035018"
     title: "Erdmann M, Fischer R, Glaser C, Klingebiel D, Krause R, Kuempel D, Müller G, Rieger M, Steggemann J, Urban M, Walz D, Weidenhaupt K, Winchen T, Weltermann B. (2014). A field study of data analysis exercises in a bachelor physics course using the internet platform VISPA. [doi:10.1088/0143-0807/35/3/035018](https://doi.org/10.1088/0143-0807/35/3/035018)"
     author: Erdmann M, Fischer R, Glaser C, Klingebiel D, Krause R, Kuempel D, Müller G, Rieger M, Steggemann J, Urban M, Walz D, Weidenhaupt K, Winchen T, Weltermann B.
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Two-thirds of surveyed students appreciated that the data analysis exercises gave them insight into actual research
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 67% of students (40 of 63 respondents) agreed that the exercises provide insight into actual research, valued as their first contact with research in their university career. [→ Erdmann M 2014](#erdmann-m-2014)
+`q1 i?` 67% of the students who answered the item (40 students) agreed that the exercises provide insight into actual research, valued as their first contact with research in their university career. [→ Erdmann M 2014](#erdmann-m-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Erdmann M, Fischer R, Glaser C, Klingebiel D, Krause R, Kuempel D, Müller G, Rieger M, Steggemann J, Urban M, Walz D, Weidenhaupt K, Winchen T, Weltermann B. (2014). A field study of data analysis exercises in a bachelor physics course using the internet platform VISPA. [doi:10.1088/0143-0807/35/3/035018](https://doi.org/10.1088/0143-0807/35/3/035018)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Survey item on learning benefit (figure 5b); table 1 shows 40 students, 67% positive answers, for "Provides insight into actual research". The authors note the curriculum so far includes actual research only in the following semester term. Percentage only; no effect size.
+Survey item on learning benefit (figure 5b); table 1 shows 40 students, 67% positive answers, for "Provides insight into actual research". The questionnaire was answered by 63 of the 188 registered students. The authors note the curriculum so far includes actual research only in the following semester term. Percentage only; no effect size.
 
 > "Two-thirds of the students appreciated that they were approaching actual research with the exercises (figure 5b)."
 

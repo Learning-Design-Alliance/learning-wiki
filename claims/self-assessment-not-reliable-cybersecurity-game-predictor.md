@@ -45,7 +45,7 @@ Regression analyses of the G1 sessions (67 participants overall in the experimen
 
 
 ## Related Claims
-- [The prerequisite test model did not statistically significantly predict performance in the second game, G2, limiting generalizability](g2-model-not-significant-generalizability-limited.md) — related
+- [A short prerequisite quiz predicted players' performance in one cybersecurity game but not in a second, so its predictive value may not generalize](g2-model-not-significant-generalizability-limited.md) — related
 - [A well-designed prerequisite test statistically significantly predicts game score and levels completed in cybersecurity game G1, and adding confidence assessment roughly doubles the model's R²](prerequisite-test-predicts-cybersecurity-game-performance.md) — reports the opposite
 - [In a cross-sectional model of adults, memory self-efficacy is positively associated with memory performance and carries a significant indirect path from learning goals and a marginal one (p = .07) from performance goals](memory-self-efficacy-predicts-performance-mediation.md) — related
 - [Pretest scores correlate moderately with game score and finished levels, and all performance predictors negatively correlate with perceived game difficulty](pretest-correlations-game-score-difficulty.md) — related

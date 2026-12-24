@@ -43,7 +43,7 @@ The article recommends an implementable sequencing recipe for research-based cur
 ## Claims
 
 - [Physics graduate students who engaged with the hybrid QuILT performed at least as well or better on conceptual post-test problems than those who engaged with the conceptual-only QuILT](../claims/graduate-students-hybrid-quilt-better-conceptual-posttest.md) [+W]
-- [Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation](../claims/undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation.md) [~W]
+- [One of two undergraduate classes using a tutorial that combined conceptual and quantitative reasoning outscored the conceptual-only class on most questions, and the class with weaker pre-test scores did not](../claims/undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation.md) [~W]
 
 ## Related Strategies
 

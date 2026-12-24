@@ -26,7 +26,7 @@ The article operationalizes Accountable Talk theory (O'Connor et al., 2015) as f
 ### Claims
 - [Connecting, the least frequent talk move, correlates most positively with attendance, section ratings, and assignment completion](../claims/connecting-talk-move-most-positive-correlation.md) [+M]
 - [Combining tutor talk moves with student ITS metrics predicts math assessment scores better than either feature source alone (AUC 0.77 vs 0.63 and 0.66)](../claims/combined-talk-moves-its-predict-math-achievement.md) [+M]
-- [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](../claims/revoicing-predictive-low-mastery-students.md) [+M]
+- [Among tutored 9th graders with low mastery on a math tutoring system, high tutor use of Revoicing is associated with higher math assessment scores](../claims/revoicing-predictive-low-mastery-students.md) [+M]
 - [High tutor use of Press for Reasoning is associated with higher assessment scores for students with high ITS mastery](../claims/press-for-reasoning-predictive-high-mastery.md) [+M]
 - [LLM reliability on instructional moves varies by construct: stronger on explicit, structurally constrained moves and weaker on socially and metacognitively demanding ones](../claims/llm-reliability-varies-by-talk-move-construct.md) [+M]
 

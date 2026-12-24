@@ -46,7 +46,7 @@ Rather than replacing a whole laboratory course with an authentic research-based
 - [Revised-section students scored significantly higher on the rock and mineral portion of the midterm exam despite identifying half as many samples](../claims/higher-inquiry-labs-improve-midterm-scores.md) [+W]
 - [Students in revised higher-inquiry rock and mineral laboratory sections scored significantly higher than traditional-section students on postlab assessments](../claims/higher-inquiry-labs-improve-postlab-scores.md) [+W]
 - [Students in the revised geologic time laboratory scored significantly higher on the final exam Earth history question](../claims/revised-geologic-time-lab-improves-final-exam.md) [+W]
-- [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [+W]
+- [Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [+W]
 
 ## Related Strategies
 

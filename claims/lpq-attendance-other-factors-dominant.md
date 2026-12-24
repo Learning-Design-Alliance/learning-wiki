@@ -45,7 +45,6 @@ Descriptive result for attendance question Q5, comparing attendance in modules w
 
 
 ## Related Claims
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](lpq-aided-lecture-comprehension.md) — related
 - [LPQs showed limited positive impact on studying outside class, and students attending LPQ lectures more often did not feel LPQs encouraged out-of-class study](lpq-limited-out-of-class-study-impact.md) — related
 - [Students were mixed on whether LPQs should be used more frequently in lectures](lpq-frequency-increase-mixed-overuse-risk.md) — related
 - [LPQs were broadly reported to keep most students engaged and to motivate participation in in-person lectures](lpq-kept-students-engaged-motivated.md) — related

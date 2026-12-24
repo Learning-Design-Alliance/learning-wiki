@@ -109,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](../claims/create-immediate-originality-gain.md) [+M]
 - [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](../claims/create-omnibus-immediate-effect-creative-thinking.md) [+M]
 - [Research-led creativity training for teachers enhances children's divergent thinking and moves teachers' conceptions closer to researchers' definitions](../claims/teacher-creativity-training-enhances-children-divergent-thinking.md) [+M]
-- [ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes](../claims/ed-outperforms-rpq-especially-concrete-thinkers.md) [~M]
+- [Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item](../claims/ed-outperforms-rpq-especially-concrete-thinkers.md) [~W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): organised around a problem, as here. This arc adds an explicit generate-many-ideas phase before selection and criteria-based revision of a product.

@@ -47,5 +47,5 @@ Unimodal results from the same teacher-independent nested 5-fold cross-validatio
 
 ## Related Claims
 - [Text-audio fusion yields the best discourse-quality prediction (average QWK 0.384), exceeding human inter-rater reliability of 0.326 on the GTI Germany dataset](text-audio-fusion-qwk-0-384-exceeds-human-irr.md) — related
-- [Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
+- [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
 - [Video features underperform for discourse-quality assessment, with an average QWK of 0.138 across components](video-modality-underperforms-discourse-assessment.md) — related

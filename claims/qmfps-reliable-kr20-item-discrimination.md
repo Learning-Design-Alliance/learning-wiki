@@ -53,5 +53,5 @@ Reliability analysis during large-scale administration of the final survey form.
 - [GenAI-assisted items showed weaker corrected point-biserial discrimination and more negative discrimination than educator-crafted items](genai-mcq-weaker-discrimination.md) — related
 - [Advanced undergraduate and graduate students average only 45% on the QMS, with good reliability and item discrimination](qms-average-score-45-percent-reliability-0-91.md) — related
 - [The student-generated exam showed higher internal consistency than the AI-generated exam, though both exceeded the KR-20 ≥ 0.50 threshold](student-gen-exam-higher-kr20.md) — related
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](if-at-exams-good-reliability.md) — related
 - [QMFPS scores correlate strongly with QMS scores, supporting construct validity](qmfps-qms-correlation-construct-validity.md) — related

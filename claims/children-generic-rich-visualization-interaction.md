@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Older children generalized more than younger children (b = 0.09). [→ David Menendez 2023](#david-menendez-2023)
+`q3 i?` When the statement was generic, children generalized more with the rich picture than with the bland one; with the other two statement types the pictures made no difference (interaction b = 0.13, 95% interval -0.01 to 0.26). Older children also generalized more than younger children (b = 0.09). [→ David Menendez 2023](#david-menendez-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ David Menendez. (2023). Cues to generality: Integrating linguistic and visual in
 
 `q3 · i?` · `causal · r2`
 
-In Study 8's best-fitting model, grade as a continuous variable predicted broader generalization, b = 0.09 [0.03, 0.14]; the b is a posterior median in log odds, with no standardized effect size printed.
+In Study 8, 108 children in grades 1 to 5 watched narrated videos stating facts about animals and said how many other animals shared each fact. The best-fitting model included an interaction between text type and visualization type: for generic versus non-generic statements b = 0.13 [-0.01, 0.26], with a 96.76% probability that the effect is positive, although the interval includes zero. Grade also predicted broader generalization, b = 0.09 [0.03, 0.14]. Each b is a posterior median in log odds, with no standardized effect size printed.
 
 > "Finally, there was also evidence for an effect of grade, such that older children generalized more than younger children, b = 0.09 [0.03, 0.14]."
 

@@ -17,7 +17,7 @@ sources:
 # Teacher-led networked learning: remixing peer-reviewed Open Source Physics templates and contributing models back to digital libraries
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors describe a teacher-led professional development process begun in 2007 of immersing in the NTNU Java Virtual Lab and OSP discussion forums and networked learning with computational physicists, deriving or remixing community models as templates, and submitting customized models to the peer-reviewed OSP library and IOP Physics Education. They report being active contributors since 2009 with 10 of the 550 computer models shared worldwide through the OSP website for free, and encourage other teachers to customize the models and contribute back.
@@ -38,10 +38,9 @@ The authors describe a teacher-led professional development process begun in 200
 
 ## Claims
 
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
 - [Teachers can deepen their professional practice in physics education through informal professional learning with the Open Source Physics and Easy Java Simulation community, with remixing simulations as a form of self-directed professional learning](../claims/ejs-remixing-as-self-directed-professional-learning.md) [+W]
 - [A teacher reports that changing simulation source code deepened his own learning of computational physics and the physics concepts being modelled](../claims/remixing-simulation-source-code-deepens-teacher-physics-learning.md) [+W]
-- [Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding](../claims/ejs-simulations-support-inquiry-learning.md) [+W]
+- [A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own](../claims/ejs-simulations-support-inquiry-learning.md) [+W]
 
 ## Related Strategies
 

@@ -53,7 +53,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Media comparison results favor games in some studies but favor slideshows for games with intrusive narrative themes](../claims/media-comparison-game-versus-conventional-media-mixed.md) [~W]
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](../claims/media-rich-videos-more-engaging-than-text-only.md) [+W]
 - [Evidence of publication bias exists, but the pooled video effects are robust to it](../claims/publication-bias-present-but-effects-robust.md) [~W]
-- [In retrospective within-subject comparison, no core metric distinguished synthesized TTS narration from recorded instructor voice, and equivalence testing supported non-inferiority](../claims/tts-narration-equivalent-instructor-voice-retrospective.md) [~W]
+- [High school students looking back on three video lessons with different content rated the synthesized-voice lessons and the instructor-voice lesson about the same](../claims/tts-narration-equivalent-instructor-voice-retrospective.md) [~W]
 - [Adding supplementary video to existing teaching produces strong learning benefits (g = 0.88)](../claims/supplementary-video-strong-benefit.md) [+W]
 - [In Yoshii's study, text + picture glosses beat text-only glosses only on a definition-supply test, with no L1 versus L2 gloss difference](../claims/yoshii-text-picture-definition-supply-only.md) [+W]
 - [All four original multimedia experiments showed a main effect favoring the dynamic visualization, especially for transfer tasks](../claims/four-experiments-dynamic-visualization-main-effect.md) [+W]

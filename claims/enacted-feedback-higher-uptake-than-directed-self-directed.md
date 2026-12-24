@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows
-description: Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows
+title: "Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows"
+description: "Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows"
 id: enacted-feedback-higher-uptake-than-directed-self-directed
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.11625"
     title: "Omar Alsaiari, Nilufar Baghaei, Jason M. Lodge, Naomi Winstone, Dragan Gašević, Hassan Khosravi. (2026). Making AI-Generated Feedback Matter: A Large-Scale Study of Feedback Workflows and Student Enactment. https://arxiv.org/abs/2608.11625 [doi:10.48550/arxiv.2608.11625](https://doi.org/10.48550/arxiv.2608.11625)"
     author: Omar Alsaiari, Nilufar Baghaei, Jason M. Lodge, Naomi Winstone, Dragan Gašević, Hassan Khosravi
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows
+# Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Omar Alsaiari 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Uptake was significantly higher in Enacted Feedback (estimated 26.2%) than in Directed Feedback (14.1%) and Self-Directed Feedback (0.1%), with Enacted vs Directed OR = 2.16; no standardised effect size was printed. [→ Omar Alsaiari 2026](#omar-alsaiari-2026)
+`q2 i?` Uptake was significantly higher in the Enacted Feedback cohort (model-estimated 26.2%) than in the Directed Feedback (14.1%) and Self-Directed Feedback (0.1%) cohorts, with Enacted vs Directed OR = 2.16; the cohorts were not randomised, and no standardised effect size was printed. [→ Omar Alsaiari 2026](#omar-alsaiari-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Omar Alsaiari, Nilufar Baghaei, Jason M. Lodge, Naomi Winstone, Dragan Gašević, Hassan Khosravi. (2026). Making AI-Generated Feedback Matter: A Large-Scale Study of Feedback Workflows and Student Enactment. https://arxiv.org/abs/2608.11625 [doi:10.48550/arxiv.2608.11625](https://doi.org/10.48550/arxiv.2608.11625)
 
-`q3 · i?` · `causal · r?`
+`q2 · i?` · `causal · r?`
 
-Binomial GLMM on log data from 51,296 resources across the three workflow conditions, with student ID as random intercept. The omnibus likelihood-ratio test was significant, and the Enacted/Directed contrast gave OR = 2.16, a model-estimated difference of 12.1 percentage points. Observed uptake was "26.2%" versus 14.1% and 0.1%.
+Quasi-experimental sequential cohorts: each workflow ran in a different semester, and the Enacted Feedback semester also used a newer AI model (GPT-5 mini in place of GPT-4o mini). A binomial GLMM was fitted to log data from 51,296 resources, with student ID as random intercept. The omnibus likelihood-ratio test was significant, and the Enacted/Directed contrast gave OR = 2.16, a model-estimated difference of 12.1 percentage points. Observed uptake was 28.9% versus 18.8% and 0.2%. Uptake was defined differently in each workflow (an immediate edit in Directed Feedback, any later edit in Enacted Feedback), and the logs do not show whether an edit used the feedback.
 
 > "Model-estimated probabilities followed the same pattern:Enacted Feedback, 26.2% (95% CI [25.3%, 27.2%]);Directed Feedback, 14.1% (95% CI [13.3%, 15.0%]); andSelf-Directed Feedback, 0.1% (95% CI [0.1%, 0.2%])."
 

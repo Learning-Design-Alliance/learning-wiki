@@ -46,7 +46,7 @@ Degen, P.-B., & Asanov, I. (2025). Beyond Automation: Socratic AI, Epistemic Age
 
 `q2 · i?` · `causal · r2`
 
-Multi-level analysis (random intercepts, 65 students, 123 observations) of the reflection item in the between-subjects feasibility study. The Socratic condition differed significantly from the uninstructed chatbot condition; the article prints a significant group effect (b = –0.66, p = .004) with a standardised coefficient of β = –0.54, which the article reports but does not label as an effect size magnitude.
+Multi-level analysis (random intercepts, 65 students, 123 observations) of the reflection item in the between-subjects feasibility study. The Socratic condition differed significantly from the uninstructed chatbot condition; the article prints a significant group effect (b = –0.66, p = .004) on a scale where 1 means complete agreement, so the negative sign favours the Socratic tutor. The standardised coefficient is β = –0.54 in the text and –0.57 in the article's table. Four seminars, two per condition, were allocated at random; individual students were not.
 
 > "revealed a statistically significant difference in participants' ratings of how thought-provoking the chatbot responses were, with model yielding a significant group effect (b = –0.66, SE = 0.22, t(62.48) = –2.97, p = .004)) and a standardised coefficient of β = –0.54, 95% CI [–0.94, –0.13]"
 
@@ -61,7 +61,7 @@ Linear mixed-effects model on the critical-thinking item from the post-intervent
 > "we found statistically significant difference in students' agreement with the statement  "The chatbot fosters my critical thinking",  the Socratic group again reported significantly higher perceived support ( b = –0.61, SE = 0.23, t(65.27) = –2.62, p = .011), with a standardised effect of β = –0.54, 95% CI [–0.94, –0.13]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives β = –0.54, 95% CI [–0.94, –0.13] for both the reflection and the critical-thinking items; Table 3 gives –0.57 [–0.95, –0.19] for reflection, so the text value looks like a copying error.
 
 ## Related Claims
 - [Timing of participation did not systematically influence perceived support for thinking in the Socratic Tutor experiment](session-timing-null-perceived-support.md) — related

@@ -16,7 +16,7 @@ sources:
 # The ten-step Algoritmo-Rayuela for kinematics: an explicit, re-readable, step-listed exercise-resolution sequence used throughout a first-year course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The Algoritmo-Rayuela is a ten-step algorithm presented as one of many possible aids for tackling physics exercises: it starts with step 1) "Leer detenidamente todo el enunciado del problema" and runs through drawing the initial schema, defining the reference system, writing general and then particular horarias laws, symbolic development, tandem graphs, checking, exhausting the problem, to step 10) ¡Disfrutar!. The first algorithm was presented in the first class and every board-solved exercise referenced its steps. A schematic representation of the kinematics steps appears in Figure 1.
@@ -40,7 +40,7 @@ The Algoritmo-Rayuela is a ten-step algorithm presented as one of many possible 
 - ordered and clear written communication of solutions
 
 ### Claims
-- [Algoritmos Rayuela Positively Valued Testimonies](../claims/algoritmos-rayuela-positively-valued-testimonies.md) [+M]
+- [Algoritmos Rayuela Positively Valued Testimonies](../claims/algoritmos-rayuela-positively-valued-testimonies.md) [+W]
 - [Exam Resolutions Ordered Graphs Postponed Numerics](../claims/exam-resolutions-ordered-graphs-postponed-numerics.md) [+M]
 
 ## Patterns Used

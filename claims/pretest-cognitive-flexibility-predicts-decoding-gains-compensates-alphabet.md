@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher pretest cognitive flexibility predicted greater decoding gains and compensated for lower pretest alphabet knowledge
-description: Higher pretest cognitive flexibility predicted greater decoding gains and compensated for lower pretest alphabet knowledge
+title: "Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge"
+description: "Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge"
 id: pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1080/02702711.2023.2166636"
     title: "Vadasy, P. F., & Sanders, E. A. (2023). Cognitive flexibility + phonics intervention effects on reading gains. Reading Psychology. https://doi.org/10.1080/02702711.2023.2166636"
     author: "Vadasy, P. F., & Sanders, E. A."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1080/02702711.2023.2166636"
     title: "Vadasy, P. F., & Sanders, E. A. (2023). Cognitive flexibility + phonics intervention effects on reading gains. Reading Psychology. https://doi.org/10.1080/02702711.2023.2166636"
     author: "Vadasy, P. F., & Sanders, E. A."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Higher pretest cognitive flexibility predicted greater decoding gains and compensated for lower pretest alphabet knowledge
+# Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students with higher pretest cognitive flexibility made significantly greater gains on both decoding measures (taught-letter and Word Attack). [→ Vadasy 2023](#vadasy-2023)
-`q3 i?` A significant interaction between pretest cognitive flexibility and pretest alphabetics appeared on all three reading measures, with the positive effect of cognitive flexibility apparent for children with lower pretest alphabetics. [→ Vadasy 2023 (2)](#vadasy-2023-2)
+`q2 i?` Students with higher pretest cognitive flexibility made significantly greater gains on both decoding measures (taught-letter and Word Attack). [→ Vadasy 2023](#vadasy-2023)
+`q2 i?` A significant interaction between pretest cognitive flexibility and pretest alphabetics appeared on all three reading measures, with the positive effect of cognitive flexibility apparent for children with lower pretest alphabetics. [→ Vadasy 2023 (2)](#vadasy-2023-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Vadasy, P. F., & Sanders, E. A. (2023). Cognitive flexibility + phonics intervention effects on reading gains. Reading Psychology. https://doi.org/10.1080/02702711.2023.2166636
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-In the multilevel gain models, pretest cognitive flexibility uniquely predicted gains on both decoding measures; the article reports students with higher pretest cognitive flexibility "made significantly greater gains on the two decoding measures." No effect size is printed for this predictor.
+The study followed 57 kindergarteners randomly assigned to two versions of phonics tutoring, which did not differ in reading gains. Pretest cognitive flexibility was measured, not assigned; the discussion reports that students with higher pretest cognitive flexibility "made significantly greater gains on the two decoding measures." No coefficient or effect size is printed for this predictor, and the article's model table does not include it.
 
 > "students with higher pretest cognitive flexibility made significantly greater gains on the two decoding measures – both taught-letter (experimenter) and norm-referenced (Word Attack)."
 
@@ -54,13 +54,14 @@ In the multilevel gain models, pretest cognitive flexibility uniquely predicted 
 
 Vadasy, P. F., & Sanders, E. A. (2023). Cognitive flexibility + phonics intervention effects on reading gains. Reading Psychology. https://doi.org/10.1080/02702711.2023.2166636
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-The models included treatment-by-covariate and covariate interactions; the article reports "a significant interaction was observed between pretest cognitive flexibility and alphabetics on all three reading measures," which the authors interpret as cognitive flexibility compensating in part for limited pretest alphabet knowledge.
+The article's discussion reports "a significant interaction was observed between pretest cognitive flexibility and alphabetics on all three reading measures," from which the authors suggest that cognitive flexibility may compensate in part for limited pretest alphabet knowledge. The interaction's coefficients are not printed.
 
 > "a significant interaction was observed between pretest cognitive flexibility and alphabetics on all three reading measures: the positive effect of pretest cognitive flexibility was apparent for children with lower pretest alphabetics."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The discussion reports effects of pretest cognitive flexibility on decoding gains and an interaction with alphabetics, but the methods, results and Table 3 describe models without those terms.
 
 ## Learner Variables
 - [Executive Function](../learner-variables/executive-function.md) — predictor: learners who differ on it differ in outcomes

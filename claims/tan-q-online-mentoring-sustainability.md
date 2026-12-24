@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region
-description: Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region
+title: "The Tan-Q programme supports student research in schools across regions with dedicated mentors, daily Slack contact and regular Zoom mentoring"
+description: "The Tan-Q programme supports student research in schools across regions with dedicated mentors, daily Slack contact and regular Zoom mentoring"
 id: tan-q-online-mentoring-sustainability
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region
+# The Tan-Q programme supports student research in schools across regions with dedicated mentors, daily Slack contact and regular Zoom mentoring
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Tan-Q reports that assigning dedicated mentors and maintaining daily Slack contact and regular Zoom mentoring sustains student research activities without depending on the region. [→ Takeshi Nakamori 2021](#takeshi-nakamori-2021)
+`q1 i?` Tan-Q assigns dedicated mentors to each student research group and keeps in touch through daily Slack contact and regular Zoom mentoring; its organisers say these tools make the activities sustainable without depending on the region, but report no evaluation. [→ Takeshi Nakamori 2021](#takeshi-nakamori-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Takeshi Nakamori, Mika Takanashi, Rikako Kono, Ryuta Saito, Kyoka Ozaki, Haruki 
 
 `q1 · i?` · `design · r1`
 
-This is a program description (type d/e) from the Tan-Q framework section of the conference report, not a controlled comparison: the authors state that by making full use of these online tools, "we realize sustainable activities without depending on the region." No evaluation data accompany the statement.
+This is a program description from the Tan-Q framework section of the conference report, not a controlled comparison: the authors state that by making full use of these online tools, "we realize sustainable activities without depending on the region." No evaluation data accompany the statement.
 
 > "We contact each other through Slack daily and provide regular mentoringthroughZoomtocontinuouslysupportthestudents’research. Inaddition,weshareﬁles and meeting logs via Notion and Goole Drive."
 

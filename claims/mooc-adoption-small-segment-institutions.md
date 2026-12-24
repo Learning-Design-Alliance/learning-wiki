@@ -12,16 +12,16 @@ newest_evidence: 2016
 recheck_by: 2021
 sources:
   - id: i-elaine-allen-and-jeff-seaman-with-russell-poulin-and-terri-taylor-straut-2016
-    resource: "https://onlinelearningconsortium.org"
-    title: "I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://onlinelearningconsortium.org"
+    resource: "https://eric.ed.gov/?id=ED572777"
+    title: "I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://eric.ed.gov/?id=ED572777"
     author: I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut
     q: 2
     i: "?"
     kind: associational
     rigour: "?"
   - id: i-elaine-allen-and-jeff-seaman-with-russell-poulin-and-terri-taylor-straut-2016-2
-    resource: "https://onlinelearningconsortium.org"
-    title: "I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://onlinelearningconsortium.org"
+    resource: "https://eric.ed.gov/?id=ED572777"
+    title: "I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://eric.ed.gov/?id=ED572777"
     author: I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut
     q: 2
     i: "?"
@@ -44,7 +44,7 @@ sources:
 
 ### I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut 2016
 
-I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://onlinelearningconsortium.org
+I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://eric.ed.gov/?id=ED572777
 
 `q2 · i?` · `associational · r?`
 
@@ -54,7 +54,7 @@ National survey of institutions on MOOC activity, 2015 administration. The repor
 
 ### I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut 2016 (2)
 
-I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://onlinelearningconsortium.org
+I. Elaine Allen and Jeff Seaman with Russell Poulin and Terri Taylor Straut. (2016). Online Report Card - Tracking Online Education in the United States. Babson Survey Research Group. https://eric.ed.gov/?id=ED572777
 
 `q2 · i?` · `associational · r?`
 

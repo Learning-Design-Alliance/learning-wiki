@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability
-description: Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability
+title: "Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability"
+description: "Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability"
 id: copying-trait-improves-homework-ability-prediction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 recheck_by: 2018
 sources:
   - id: emre-gönülateş-and-gerd-kortemeyer-2015
@@ -22,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability
+# Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In a reduced 2P3TL model with the guessing trait suppressed, absorbing copying into a learner trait makes homework-derived ability a better predictor of exam-derived ability than even the 2PL analysis of the final homework attempt. [→ Emre Gönülateş and Gerd Kortemeyer 2015](#emre-gonulates-and-gerd-kortemeyer-2015)
+`q2 i?` In a reduced 2P3TL model with the guessing trait suppressed, absorbing copying into a learner trait makes homework-derived ability a better predictor of exam-derived ability than the 2PL analysis of either the first or the final homework attempt. [→ Emre Gönülateş and Gerd Kortemeyer 2015](#emre-gonulates-and-gerd-kortemeyer-2015)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Gönülateş, E., & Kortemeyer, G. (2015). A New Item Response Theory Model for 
 
 `q2 · i?` · `associational · r1`
 
-Modeling study of first-attempt homework data from a 256-student physics course, comparing a reduced 2P3TL model (γj ≡ 0) against exam-based 2PL ability. The copying-only fit shows R² = 0.53253 versus R² = 0.37713 for the final-attempt 2PL model, so "the predictive power of student ability improved by absorbing copying into another trait."
+Modeling study of first-attempt homework data from a 256-student physics course, comparing a reduced 2P3TL model (γj ≡ 0) against exam-based 2PL ability. The copying-only fit shows R² = 0.53253 versus R² = 0.50004 for the first-attempt 2PL model and R² = 0.37713 for the final-attempt 2PL model; adding a guessing trait as well lowered it to R² = 0.43042. The authors conclude for the copying-only model that "the predictive power of student ability improved by absorbing copying into another trait."
 
 > "the predictive power of student ability improved by absorbing copying into another trait, since at least in theory, students are not able to copy on exams. In fact, remarkably, the predictive power is now better than the estimates based on the 2PL analysis of the final homework attempt"
 

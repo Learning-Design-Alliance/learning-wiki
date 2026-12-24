@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "BEAGLE's HIGH and LOW performer profiles differentiate by SRL strategy: HIGH performers allocate 72% of steps to PLANNING and MONITORING while LOW performers spend 50.8% trapped in ENACTING"
-description: "BEAGLE's HIGH and LOW performer profiles differentiate by SRL strategy: HIGH performers allocate 72% of steps to PLANNING and MONITORING while LOW performers spend 50.8% trapped in ENACTING"
+title: "In BEAGLE, a student simulator, runs set to a HIGH performer profile spent 72% of steps planning and monitoring, while runs set to a LOW profile spent 50.8% enacting"
+description: "In BEAGLE, a student simulator, runs set to a HIGH performer profile spent 72% of steps planning and monitoring, while runs set to a LOW profile spent 50.8% enacting"
 id: beagle-profile-strategy-differentiation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# BEAGLE's HIGH and LOW performer profiles differentiate by SRL strategy: HIGH performers allocate 72% of steps to PLANNING and MONITORING while LOW performers spend 50.8% trapped in ENACTING
+# In BEAGLE, a student simulator, runs set to a HIGH performer profile spent 72% of steps planning and monitoring, while runs set to a LOW profile spent 50.8% enacting
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -37,7 +37,7 @@ Hanchen David Wang, Clayton Cohn, Zifan Xu, Siyuan Guo, Gautam Biswas, Meiyi Ma.
 
 `q2 · i?` · `design · r2`
 
-Performance-differentiation analysis in the RQ1 behavioral-fidelity evaluation, comparing BEAGLE runs configured with HIGH versus LOW behavioral profiles. The paper reports profile-driven solve-rate gaps that scale with backbone capability (e.g., +40% on Gemini 2.5 Flash), whereas vanilla LLMs show no profile sensitivity (+0%).
+Performance-differentiation analysis in the RQ1 behavioral-fidelity evaluation, comparing BEAGLE runs configured with HIGH versus LOW behavioral profiles. All performers are simulated, not real students. The solve-rate gap between HIGH and LOW runs was +40% on Gemini 2.5 Flash but between -4% and +4% on the other five language models tested; an unmodified language model showed no gap (+0%).
 
 > "HIGHperformers allocate 72% of steps to PLANNING and MONITORING , while LOWperformers spend 50.8% trapped in ENACTING (Fig. 6), reproducing the "wheel-spinning" pattern documented in SRL literature [3]."
 

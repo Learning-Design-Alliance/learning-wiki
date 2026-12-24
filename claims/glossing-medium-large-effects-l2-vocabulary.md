@@ -158,7 +158,7 @@ The two halves of this claim now stand differently. Glosses of either language b
 - [A second-order synthesis of 12 CALL meta-analyses yields a mean effect size of d=.64, a medium effect of CALL on learning](call-meta-analyses-mean-effect-d-064.md) — related
 - [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](multiple-glosses-large-positive-effect-l2-vocabulary.md) — a narrower finding that bears on this claim
 - [PBL, including PBL combined with VR, improves EFL vocabulary acquisition](pbl-improves-efl-vocabulary-acquisition.md) — related
-- [A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
+- [After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
 - [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](multimedia-improves-size-vocabulary-thai-third-grade.md) — a narrower finding that bears on this claim
 - [Task type significantly influences vocabulary learning and may marginally affect reading comprehension performance](task-type-significantly-influences-vocabulary-learning.md) — related
 - [Five of the six largest effect sizes in the meta-analysis came from CALL glossing studies](call-studies-dominate-top-effect-sizes.md) — related

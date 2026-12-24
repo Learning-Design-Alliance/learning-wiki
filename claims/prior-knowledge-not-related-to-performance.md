@@ -61,7 +61,7 @@ Nist, S. L., & Hogrebe, M. C. (1985). The Effects of High and Low Relevant Text 
 - [Prior knowledge activation improves learning.](activation-improves-learning.md) — the positive general finding this null result must be read against
 - [Worked examples can become redundant or counterproductive for advanced learners.](worked-examples-less-effective-with-expertise.md) — prior knowledge as a moderator of strategy effectiveness
 - [Analogical reasoning improves transfer.](comparing-contrasting-cases-improves-learning.md) — transfer depends on relevant prior knowledge being available
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — related
 - [PS-I effectiveness did not depend on the breadth of prior knowledge activated, but on activation of relevant prior knowledge](relevant-not-breadth-prior-knowledge-activation.md) — related

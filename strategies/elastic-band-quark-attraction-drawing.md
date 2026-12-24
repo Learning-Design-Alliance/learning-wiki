@@ -17,7 +17,7 @@ sources:
 # Elastic-band resisted drawing to embody the increasing attractive force between separated quarks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Students draw with a pencil while an elastic band wound around the pencil and their other hand provides increasing resistance, physically enacting the strong interaction. The article explains that "The increase in attractive force between two quarks as they are separated is explored by drawing against the restrictive properties of an elastic band wound around the pencil and other hand." Students use different colours and multiple pens to express the increasing attraction, and discussion introduces colour as the charge mediating the strong interaction.
@@ -38,7 +38,7 @@ Students draw with a pencil while an elastic band wound around the pencil and th
 
 ## Claims
 
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W]
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](../claims/informal-growing-understanding-detector-particles.md) [+W]
 - [Embodied and cognitive hands-on rely on different feedback sources and are not educationally equivalent](../claims/hands-on-forms-different-feedback-sources.md) [+W]
 
 ## Related Strategies

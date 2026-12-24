@@ -13,7 +13,7 @@ generated:
 # Discourse Completion Test (DCT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A written situational assessment instrument developed and used by language-education researchers to elicit and evaluate learners' pragmatic speech-act production.
@@ -25,7 +25,7 @@ A written situational assessment instrument developed and used by language-educa
 - **Open-ended Discourse Completion Test (DCT) with 12 compliment situations**: The study's primary instrument is an open-ended Discourse Completion Test adopted from Chen and Boonkongsaen's (2012) study, which took its 12 situations from Yuan (2002). As the abstract puts it, "The items in the DCT included 12 situations based on which the participants were required to give or respond to compliments". Part one (8 items) measures complimenting and part two measures responding to compliments; it was administered as pre-test and post-test, with contextual variables neutralized in analysis. (Saman Ebadi (2015))
 
 ### Claims
-- [Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels](../claims/explicit-apology-instruction-improves-pragmatic-appropriateness.md) [+M]
+- [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels](../claims/explicit-apology-instruction-improves-pragmatic-appropriateness.md) [+M]
 
 ## Related Products and Programmes
 -

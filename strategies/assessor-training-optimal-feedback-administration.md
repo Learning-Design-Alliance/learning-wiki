@@ -43,7 +43,7 @@ The review reports that several studies suggested maximising opportunities for t
 - [Feedback usefulness from multisource feedback is enhanced by increasing its specificity, and specific, patient-sourced feedback on communication skills is most consistently used](../claims/msf-feedback-specificity-enhances-usefulness.md) [+W]
 - [Giving feedback that identifies problems in peers' work is a significant predictor of assessors' own project performance](../claims/giving-problem-identification-feedback-predicts-assessor-performance.md) [+W]
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+W]
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [+W]
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [+W]
 - [Generating peer feedback prior to internal feedback does not improve the quality of assessors' subsequent internal feedback](../claims/peer-feedback-first-no-effect-internal-feedback.md) [-W]
 - [Giving cognitive feedback to peers was associated with assessors' own project scores, while receiving it was not associated with assessees' scores](../claims/cognitive-feedback-benefits-assessors-not-assessees.md) [+W]
 

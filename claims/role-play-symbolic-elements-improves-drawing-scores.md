@@ -47,4 +47,4 @@ Pre-experimental pre-test/post-test study of 26 preschool children (mean age 5.5
 ## Related Claims
 - [The qualitative parameter Maintains the objective scores rose significantly on all drawing tasks from pre-test to post-test in one group with no comparison group after the role play program](maintains-objective-parameter-significant-increase.md) — possibly the same claim (merge candidate)
 - [After the role play program, children's verbal reports of their drawings became complete sentences with nouns, verbs and prepositions](verbal-reports-drawings-complete-sentences.md) — related
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on

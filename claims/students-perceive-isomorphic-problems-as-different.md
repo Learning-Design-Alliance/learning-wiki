@@ -46,12 +46,12 @@ An unpublished independent categorization study in which introductory-level stud
 
 
 ## Related Claims
-- [Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
+- [Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
 - [All groups performed better on the near-transfer midterm problem than on the quiz problem and performed roughly equivalently across scaffolding groups](near-transfer-midterm-better-than-quiz-all-groups.md) — reports the opposite
 - [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — a broader claim this one bears on
 - [Introductory students, unlike faculty and Ph.D. students, create surface-feature categories such as ramps, pulleys, and categories named for requested quantities like speed](students-surface-feature-categories-ramps-pulleys.md) — related
 - [Think-aloud interviews show students sometimes deliberately chose surface or moderate categories like friction despite knowing the relevant physics principle](students-deliberate-moderate-categories.md) — related
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Students given a complete worked-out solution during self-diagnosis fared worse on a subsequent isomorphic midterm problem than students with only notes and textbooks, plausibly because the elaborated solution permitted superficial diagnosis](minimal-support-group-outperformed-worked-example-on-transfer.md) — related
 - [Distinguishing fundamental physical principles from surface features is a critical aspect of problem solving](distinguish-principles-from-surface-features.md) — related
 - [Evidence for the surface-feature specificity hypothesis was mixed: mismatched versions correlated more in Study 1 and for the near transfer pair, but matched versions correlated more for the far transfer pair](surface-feature-specificity-effect-mixed.md) — related

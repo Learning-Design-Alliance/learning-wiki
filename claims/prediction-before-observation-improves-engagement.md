@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)
-description: Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)
+title: "A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes"
+description: "A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes"
 id: prediction-before-observation-improves-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)
+# A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The article cites evidence that recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes. [→ Boris Kiefer 2026](#boris-kiefer-2026)
+`q1 i?` The article, which tests no learners, cites evidence that recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes. [→ Boris Kiefer 2026](#boris-kiefer-2026)
 
 ## Evidence
 

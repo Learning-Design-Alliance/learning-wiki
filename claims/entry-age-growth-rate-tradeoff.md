@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades
-description: Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades
+title: "Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows"
+description: "Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows"
 id: entry-age-growth-rate-tradeoff
 aliases: [school-entry-age-early-advantage-fades-by-later-grades]
 status: review
@@ -10,31 +10,30 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-04
 sources:
   - id: johnson-kuhfeld-2021
     resource: "https://doi.org/10.1080/19345747.2021.1894519"
     title: "Johnson, A., & Kuhfeld, M. (2021). Impacts of school entry age on academic growth through 2nd grade: A multi-state regression discontinuity analysis. *Journal of Research on Educational Effectiveness, 14*(3), 543–569. [doi:10.1080/19345747.2021.1894519](https://doi.org/10.1080/19345747.2021.1894519)"
     author: "Johnson, A., & Kuhfeld, M."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades
+# Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` A year of additional age at entry is associated with faster kindergarten growth but slower growth during 1st and 2nd grades. [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
+`q2 i?` Entering a year older raised monthly growth in kindergarten (by 0.14 test-scale points in math and 0.24 in reading) but lowered it in 1st grade (by 0.15 and 0.14) and 2nd grade (by 0.11 and 0.10). [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
 
-`q2 i?` Being a year older at entry leads to higher initial achievement and faster kindergarten growth, but slower growth in 1st and 2nd grades; the abstract does not say whether the achievement advantage itself closes by 2nd grade. [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
+`q2 i?` The older entrants' lead over children born just before the cutoff shrank from 0.66 to 0.37 standard deviations in math and from 0.57 to 0.35 in reading between the fall of kindergarten and the end of 2nd grade, so it narrowed but did not close. [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
 
-`q2 i?` The finding comes from a multi-state regression discontinuity analysis of academic growth through second grade. [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
+`q2 i?` The effects on growth did not differ by gender, and the slower growth after kindergarten generally did not differ by race or ethnicity. [→ Johnson Kuhfeld 2021](#johnson-kuhfeld-2021)
 
 ## Evidence
 
@@ -42,9 +41,9 @@ sources:
 
 Johnson, A., & Kuhfeld, M. (2021). Impacts of school entry age on academic growth through 2nd grade: A multi-state regression discontinuity analysis. *Journal of Research on Educational Effectiveness, 14*(3), 543–569. [doi:10.1080/19345747.2021.1894519](https://doi.org/10.1080/19345747.2021.1894519)
 
-`q3 · i?` · `causal · r?`
+`q2 · i?` · `causal · r?`
 
-Regression discontinuity estimates from a piecewise multilevel growth model applied to three-state assessment data. The abstract reports "higher kindergarten growth rates but lower growth rates during 1st and 2nd grades"; no effect sizes are printed in the available text.
+Regression discontinuity estimates from a piecewise multilevel growth model applied to three-state assessment data. Children born within 30 days either side of the kindergarten cutoff date were compared. Older entrants started 5.47 points higher in math and 4.10 in reading, and the growth effects are given in test-scale points per month, not as standardised effect sizes.
 
 > "Being a year older leads to higher initial achievement and higher kindergarten growth rates but lower growth rates during 1st and 2nd grades."
 

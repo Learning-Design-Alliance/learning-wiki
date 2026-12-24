@@ -17,7 +17,7 @@ sources:
 # Play the BB84 quantum cryptography protocol using only part 1 of the game
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The game extends to quantum cryptography: one student plays Alice, another Bob, and the rest play quantum particles. Alice randomly sends the four states as body positions (legs left, legs right, arms front, arms back), Bob measures in a randomly chosen leg or arm basis, and bases are then announced publicly to build the key. An eavesdropper, Eve, can be added.
@@ -40,7 +40,6 @@ The game extends to quantum cryptography: one student plays Alice, another Bob, 
 
 ## Claims
 
-- [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](../claims/entangle-game-high-acceptance-survey.md) [+W]
 
 ## Related Patterns
 - [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Enact the system

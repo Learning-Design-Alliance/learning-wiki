@@ -47,4 +47,4 @@ Pearson correlation over all 60 participants between test-score increases and at
 ## Related Claims
 - [Positive attitudes towards English and high motivation are associated with better pronunciation outcomes](motivation-associated-better-pronunciation-outcomes.md) — a broader claim this one bears on
 - [Instructional software alone significantly improved learners' attitudes towards pronunciation](software-improves-pronunciation-attitudes.md) — related
-- [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](combined-instruction-best-for-attitudes.md) — related
+- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](combined-instruction-best-for-attitudes.md) — related

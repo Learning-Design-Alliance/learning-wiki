@@ -17,7 +17,7 @@ sources:
 # Custom-built online waves module with simulations integrated with a chatbot
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 10-page extra-credit online activity on wave concepts, built for a large-enrollment calculus-based physics course for future engineers using the Matter and Interactions textbook. Each content page presented "an interactive simulation and followed by four questions", with a chatbot integrated throughout. The first page collected anticipated chatbot preferences among three options, and the last page collected student ID, a 5-point activity rating, perceived learning, qualitative feedback, and retrospective reflections on content familiarity and chatbot preferences. Estimated completion time was around 30-45 minutes.
@@ -38,7 +38,7 @@ A 10-page extra-credit online activity on wave concepts, built for a large-enrol
 
 ### Claims
 
-- [Most introductory physics students preferred a combination chatbot (guidance first, answers when stuck), while few preferred pure guided Q&A](../claims/students-prefer-combination-chatbot-over-guided-qa.md) [+W]
+- [Just over half of introductory physics students (52%) preferred a combination chatbot (guidance first, answers when stuck), while few (7.6%) preferred pure guided Q&A](../claims/students-prefer-combination-chatbot-over-guided-qa.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -49,4 +49,4 @@ Paired samples t-test within the posttest of the same case study, comparing thre
 
 ## Related Claims
 - [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
-- [Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations](newtons-race-transfer-limited-to-game-like-situations.md) — reports the opposite
+- [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](newtons-race-transfer-limited-to-game-like-situations.md) — reports the opposite

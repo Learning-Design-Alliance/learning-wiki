@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations
-description: Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations
+title: "A class with conceptual tutorials did better than a recitation class on a quantitative optics exam problem, but about the same on a heat transfer problem its tutorials had not covered"
+description: "A class with conceptual tutorials did better than a recitation class on a quantitative optics exam problem, but about the same on a heat transfer problem its tutorials had not covered"
 id: tutorials-improve-quantitative-problem-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations
+# A class with conceptual tutorials did better than a recitation class on a quantitative optics exam problem, but about the same on a heat transfer problem its tutorials had not covered
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Sabella 1999: the intervention came bundled with another change (read from the study by two models, 2026-12-01)
 
 ## Subclaims
-`q2 i?` In a comparison of two instructional modes on quantitative problems, the tutorial population outperformed the traditional recitation population. [→ Sabella 1999](#sabella-1999)
+`q2 i?` The tutorial class scored significantly higher than the recitation class on a physical optics problem that its tutorials had prepared it for; on a heat transfer problem covered only in the recitations, the two classes scored about the same. [→ Sabella 1999](#sabella-1999)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mel Stephan Sabella. (1999). Using the Context of Physics Problem Solving to Eva
 
 `q2 · i?` · `causal · r1`
 
-Comparison study of quantitative exam performance between a class using Tutorials in Introductory Physics in its discussion sections and a class using traditional one-hour problem-solving recitations, on heat transfer and physical optics exam problems. Tutorial students "performed much better."
+Comparison study of quantitative exam performance between a class using Tutorials in Introductory Physics in its discussion sections and a class using traditional one-hour problem-solving recitations, on one heat transfer and one physical optics exam problem. Students were not randomly assigned to the classes. On physical optics, where the tutorial class (117 students) had more instruction on the topic than the recitation class (165 students), tutorial students "performed much better." On heat transfer, which the recitations covered and the tutorials did not, the tutorial class (111 students) and the recitation class (73 students) performed about the same. The author concludes that the benefit depends on the type of question.
 
 > "In this study we observed that students in the tutorial section performed much better than students in a problem-solving recitation."
 

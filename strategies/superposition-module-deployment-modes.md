@@ -38,7 +38,7 @@ The article specifies a 50-minute implementation: 5-minute prediction-first warm
 
 ## Claims
 
-- [Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)](../claims/prediction-before-observation-improves-engagement.md) [+W]
+- [A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes](../claims/prediction-before-observation-improves-engagement.md) [+W]
 
 ## Related Strategies
 

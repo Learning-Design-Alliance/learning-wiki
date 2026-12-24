@@ -64,7 +64,6 @@ Pearson correlation analysis of the 12 encoded multiple-choice questions from 28
 
 
 ## Related Claims
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](lpq-aided-lecture-comprehension.md) — related
 - [LPQs may have encouraged lecture attendance, but most students were neutral and other factors likely contributed more](lpq-attendance-other-factors-dominant.md) — related
 - [Students were mixed on whether LPQs should be used more frequently in lectures](lpq-frequency-increase-mixed-overuse-risk.md) — related
 - [93% of surveyed students reported LPQs helped them identify areas needing further study](lpq-identified-focus-study-areas.md) — related

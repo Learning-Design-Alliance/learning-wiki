@@ -46,4 +46,4 @@ The authors' retrospective identification of their 1995 paper's key contribution
 
 ## Related Claims
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](card-sort-diagrammatic-reasoning-differences.md) — a narrower finding that bears on this claim
-- [Representation-alignment tension between expert externalization and novice comprehension](representation-alignment-tension-expert-novice.md) — related
+- [The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful](representation-alignment-tension-expert-novice.md) — related

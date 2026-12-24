@@ -48,6 +48,5 @@ Second evaluation phase (UE2) involving ten IT undergraduates after the interfac
 
 ## Related Claims
 - [Task success in a walkthrough of an English learning app was 89.23% on the first prototype and 96.92% after clearer prompts, navigation and buttons were added](cw-success-rate-89-23-to-96-92.md) — related
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related

@@ -47,4 +47,4 @@ Inductive thematic analysis (Braun and Clarke) of 13 substantive comments from 1
 ## Related Claims
 - [Nursing academics hold divergent attitudes toward GenAI, from scepticism to pragmatic acceptance, and worry it may replace rather than support student learning](divergent-academic-attitudes-genai-nursing.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
-- [Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control](four-qualitative-themes-genai-practice-feedback.md) — related
+- [In open comments on a generative AI maths practice platform, engineering students valued immediate feedback and having their mistake pinpointed, accepted that it could be wrong, and wanted more control and progress tracking](four-qualitative-themes-genai-practice-feedback.md) — related

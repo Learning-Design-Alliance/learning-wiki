@@ -377,7 +377,7 @@ actions:
         in:
         - ai-assisted
     - claim: ai-scoring-underestimates-linguistically-weak-physics-explanations
-      marker: -M
+      marker: -W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2007.13014"
     title: "Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2020). What do equitable physics lab groups look like in light of inchargeness?. Originally published 2018. [doi:10.48550/arXiv.2007.13014](https://doi.org/10.48550/arXiv.2007.13014)"
     author: Sophia Jeon, Eleanor Sayre, N.G. Holmes
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # In an equitable trio, the highest-inchargeness student uses her inchargeness to acknowledge her partners' bids
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Group 2, Janelle had the highest inchargeness, explaining progress to the TA 12 times versus five for Charles and none for Veronica, and used it to acknowledge almost all of her partners' bids. [→ Sophia Jeon 2020](#sophia-jeon-2020)
+`q1 i?` In Group 2, Janelle had the highest inchargeness, explaining progress to the TA 12 times versus five for Charles and none for Veronica, and used it to acknowledge almost all of her partners' bids. [→ Sophia Jeon 2020](#sophia-jeon-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2020). What do equitable physics lab groups look like in light of inchargeness?. Originally published 2018. [doi:10.48550/arXiv.2007.13014](https://doi.org/10.48550/arXiv.2007.13014)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Video-based case analysis of Group 2 (Charles, Janelle, Veronica) working on a pendulum lab at the start of the semester. The group "acknowledge almost all of each other’s bids", and Janelle asks partners questions such as "What do you think?" before her bids are followed through.
 

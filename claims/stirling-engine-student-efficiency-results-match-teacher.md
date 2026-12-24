@@ -47,5 +47,5 @@ Regression analysis of data gathered by two students and a teacher, each using i
 ## Related Claims
 - [The vast majority of first-year undergraduate students complete the Stirling Engine experiment within three hours](stirling-engine-experiment-completed-within-three-hours.md) — related
 - [Most students associate Carnot's theorem only with the Carnot cycle, not with other reversible cycles such as the Stirling cycle](carnot-theorem-tied-to-carnot-cycle-only.md) — related
-- [A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial](engineering-tutorial-reduces-engineering-errors.md) — related
+- [In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one](engineering-tutorial-reduces-engineering-errors.md) — related
 - [Upper-division physics students show high engineering error ratios (above 50%) but low science error ratios (~10%) on a Stirling-cycle efficiency test](stirling-test-high-engineering-error-ratios.md) — related

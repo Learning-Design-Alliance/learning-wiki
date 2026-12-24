@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)
-description: IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)
+title: "In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82"
+description: "In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82"
 id: if-at-exams-good-reliability
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.1308.4365"
     title: "Slepkov, A. D. (2013). Integrated Testlets and the Immediate Feedback Assessment Technique. https://arxiv.org/abs/1308.4365 [doi:10.48550/arxiv.1308.4365](https://doi.org/10.48550/arxiv.1308.4365)"
     author: Slepkov, A. D.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)
+# In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The IF-AT-administered midterm and final examinations yielded Cronbach's alpha of 0.71 and 0.82 respectively, rising to 0.86 and 0.90 when adjusted to a standard 50-item test length, which the author calls very reliable for classroom exams. [→ Slepkov 2013](#slepkov-2013)
+`q1 i?` The IF-AT-administered midterm and final examinations yielded Cronbach's alpha of 0.71 and 0.82 respectively, rising to 0.86 and 0.90 when adjusted to a standard 50-item test length, which the author calls very reliable for classroom exams. [→ Slepkov 2013](#slepkov-2013)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Slepkov, A. D. (2013). Integrated Testlets and the Immediate Feedback Assessment Technique. https://arxiv.org/abs/1308.4365 [doi:10.48550/arxiv.1308.4365](https://doi.org/10.48550/arxiv.1308.4365)
 
-`q2 · i? · the article prints no effect size for this finding` · `design · r2`
+`q1 · i? · the article prints no effect size for this finding` · `design · r2`
 
-Reliability analysis of the two case-study examinations, whose unadjusted Cronbach's alpha values were 0.71 (midterm) and 0.82 (final). The author reports "very reliable for classroom exams" after length adjustment to 50 items.
+Reliability analysis of two examinations in one course (20 questions taken by 51 students, and 25 questions taken by 49), whose unadjusted Cronbach's alpha values were 0.71 (midterm) and 0.82 (final). The author reports "very reliable for classroom exams" after length adjustment to 50 items.
 
 > "When our exam reliabilities are adjusted to correspond to a test length of 50 items (see Reference 24 for formulas), our obtained values of α 50 = 0. 86 and 0.90 allow for comparisons with a wide group of other MC tests,20 and are found to be very reliable for classroom exams."
 

@@ -47,7 +47,7 @@ Null results from the repeated measure ANOVAs (Tables 3, 4, 7, 8): Change x Prof
 ## Related Claims
 - [L2 reading strategy instruction raised self-reported Persian (L1) reading strategy awareness and use](l2-strategy-instruction-raises-persian-strategy-questionnaire-scores.md) — related
 - [Reading strategy instruction in L2 (English) transferred to improve L1 (Persian) reading comprehension](l2-strategy-instruction-transfers-to-l1-reading-comprehension.md) — related
-- [Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
+- [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
 - [L2 proficiency level significantly influences Iranian EFL learners' overall appropriateness of apology speech act production](l2-proficiency-influences-apology-appropriateness.md) — related
 - [Input-based FFI was more effective than output-based FFI at both beginner and intermediate proficiency levels, and both types showed larger effects for intermediate learners](input-ffi-effective-across-proficiency-levels.md) — related
 - [Proactive intensive FFI benefits intermediate EFL learners' grammatical knowledge more than advanced learners'](ffi-more-beneficial-intermediate-than-advanced.md) — related

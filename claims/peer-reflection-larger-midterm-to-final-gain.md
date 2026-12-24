@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups
-description: Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups
+title: "In one physics course, exam averages fell less from midterm to final in peer-reflection recitations than in traditional ones, and final exam averages were essentially equal"
+description: "In one physics course, exam averages fell less from midterm to final in peer-reflection recitations than in traditional ones, and final exam averages were essentially equal"
 id: peer-reflection-larger-midterm-to-final-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups
+# In one physics course, exam averages fell less from midterm to final in peer-reflection recitations than in traditional ones, and final exam averages were essentially equal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The averaged student performance improvement from the midterm to the final exam was larger for the PR group than for the traditional group, though final exam scores were essentially equal. [→ Andrew J. Mason and Chandralekha Singh 2015](#andrew-j-mason-and-chandralekha-singh-2015)
+`q2 i?` Exam averages fell from midterm to final in both groups, by less in the peer-reflection (PR) group (74.3% to 57.8%) than in the traditional group (78.8% to 58.1%), and final exam averages were essentially equal. [→ Andrew J. Mason and Chandralekha Singh 2015](#andrew-j-mason-and-chandralekha-singh-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Andrew J. Mason and Chandralekha Singh. (2015). Impact of guided reflection with
 
 `q2 · i?` · `causal · r1`
 
-Observational comparison of exam averages across course sections: the previous year the evening section scored lower (midterm 65.8% vs 72.0%), but in the study year final averages were 57.8% (PR) vs 58.1% (traditional). No statistical test or effect size is printed for the gain comparison.
+Comparison of intact recitation sections in one algebra-based course: 93 evening students reflected with peers on homework solutions, and 107 daytime students had traditional recitations with quizzes. Midterm averages were 74.3% (PR) and 78.8% (traditional), and final averages 57.8% and 58.1%. The year before, without peer reflection, the evening section also fell less (65.8% to 52.7%, against 72.0% to 55.7% for the daytime section), so the difference cannot be credited to peer reflection. No statistical test or effect size is printed for the gain comparison.
 
 > "the improvement in the averaged student performance from the midterm to the final exam was larger for the PR group than for the traditional group"
 

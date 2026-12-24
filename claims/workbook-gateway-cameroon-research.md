@@ -45,5 +45,5 @@ Authors' account of how Lesson 6, designed to train a PhD student (AP) in molecu
 
 
 ## Related Claims
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — a broader claim this one bears on
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — a broader claim this one bears on
 - [A third-year undergraduate with minimal background could install and run deMon2k and complete guided basis-set lessons using only her personal computer](undergraduate-beta-test-lessons-0-1.md) — related

@@ -50,4 +50,4 @@ Quasi-experimental comparison of the two classes on the end-of-unit geometry tes
 ## Related Claims
 - [Experimental class showed a larger gain on the state standardized geometry assessment than the control class](state-assessment-gain-experimental-larger.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — reports the opposite
-- [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](media-scaffolding-effective-geometry-concepts.md) — related
+- [A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it](media-scaffolding-effective-geometry-concepts.md) — related

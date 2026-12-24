@@ -47,5 +47,5 @@ Null correlational finding in Study 2 immediately after the tasks: the article r
 ## Related Claims
 - [After the task, the high-level task group's belief of understanding was significantly lower than the control group's and more closely aligned with actual knowledge](task-group-belief-lower-than-control-aligned-with-knowledge.md) — reports the opposite
 - [High-level tasks reduce the illusion of understanding more effectively than low-level tasks immediately after the intervention](high-level-tasks-beat-low-level-tasks-immediately.md) — reports the opposite
-- [Over the long term, both high- and low-level tasks are similarly effective, with belief of understanding aligning with knowledge at follow-up only in the task groups](long-term-both-task-types-similarly-effective.md) — related
+- [About a month after an explainer video, students given low- or high-level tasks did not differ in belief of understanding, and belief matched knowledge only in the task groups](long-term-both-task-types-similarly-effective.md) — related
 - [Learners' belief of understanding decreased from after the explainer video to after the high-level learning task, in one pre-post study with no comparison group](high-level-task-reduces-belief-of-understanding-immediately.md) — related

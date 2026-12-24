@@ -45,5 +45,5 @@ Instructor-reported observation of student writing in the Carleton reflection es
 
 
 ## Related Claims
-- [Framing EDI activities as coming from the broader physics community reduces student pushback](community-authority-framing-reduces-pushback.md) — related
+- [An instructor reports less student pushback after framing EDI activities as coming from the broader physics community](community-authority-framing-reduces-pushback.md) — related
 - [Adding the reflection essay assignment did not decrease the percentage of students choosing to major in physics](reflection-essays-no-decline-majors.md) — related

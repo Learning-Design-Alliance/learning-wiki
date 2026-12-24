@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants"
-description: "Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants"
+title: "Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants"
+description: "Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants"
 id: llm-as-a-judge-twelve-bias-types
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants
+# Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`

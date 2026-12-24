@@ -64,6 +64,6 @@ Descriptive results from the same 35-instructor interview study reported alongsi
 
 
 ## Related Claims
-- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)](instructors-identify-all-modeling-subtasks-important.md) — related
 - [About two-thirds of instructors listed three or more modeling subtasks as important](two-thirds-three-or-more-subtasks.md) — related
 - [Modeling is taken up differently in optics than in electronics lab courses, particularly for the comparisons subtask](domain-differences-optics-electronics-modeling.md) — related

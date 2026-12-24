@@ -98,7 +98,7 @@ Belonging uncertainty — doubt about whether one fits in a setting — dispropo
 - [Exceptionalism as a script of acceptance carries psychological costs for marginalized high-achieving students](../claims/exceptionalism-script-psychological-costs.md) [~W]
 - [Peer acceptance measured by commensality is significantly negatively associated with failed-subject ratio, and positively with major ranking and negatively with failed-subject counts](../claims/commensality-negatively-associated-failed-subjects.md) [+W]
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](../claims/weight-teasing-pe-adolescent-girls-obesity.md) [-W]
-- [Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
+- [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
 - [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](../claims/facebook-course-engagement-perceptions.md) [+W]
 
 ## The evidence by question

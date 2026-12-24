@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: shih-yin-lin-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1609.00018"
-    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
+    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
     author: Shih-Yin Lin and Chandralekha Singh
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Shih-Yin Lin and Chandralekha Singh 2016
 
-Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
+Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
 
 `q2 · i?` · `causal · r1`
 

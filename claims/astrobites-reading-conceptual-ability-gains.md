@@ -48,7 +48,7 @@ Same paired pre/post Likert analysis of 52 students; Table II reports Conceptual
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature](astrobites-reading-jargon-perception-improved.md) — related
+- [Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it](astrobites-reading-jargon-perception-improved.md) — related
 - [No evidence of change in students' perceived science communication ability or sense of belonging in astronomy](astrobites-reading-no-change-communication-belonging.md) — related
 - [Students self-reported increased conceptual understanding of the physical systems they modeled, including mechanisms, vector-field intuition, and physically reasonable magnitudes](self-reported-conceptual-gains-from-essays.md) — related
 - [The reading assignment produced the largest perceived gains in students' ability to extract main takeaways of a paper](astrobites-reading-main-takeaways-largest-gain.md) — related

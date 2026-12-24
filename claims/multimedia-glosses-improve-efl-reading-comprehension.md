@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test"
-description: "Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test"
+title: "EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day"
+description: "EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day"
 id: multimedia-glosses-improve-efl-reading-comprehension
 status: review
 generated:
@@ -11,33 +11,33 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: babaie-shalmani-2010
-    resource: "https://www.ccsenet.org/elt"
-    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081980"
+    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test
+# EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` All three experimental groups obtained higher mean scores on the post-test than on the pre-test, which the authors take to imply the glosses improved comprehension. [→ Babaie Shalmani 2010](#babaie-shalmani-2010)
+`q1 i?` All three experimental groups obtained higher mean scores on the post-test than on the pre-test, which the authors take to imply the glosses improved comprehension; no group reread the passages without glosses. [→ Babaie Shalmani 2010](#babaie-shalmani-2010)
 
 ## Evidence
 
 ### Babaie Shalmani 2010
 
-Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt
+Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Post-test phase of the randomized three-condition experiment on five academic reading passages treated with picto-textual, pictorial, or textual glosses. The article reports "all the three groups obtained higher mean scores on the post-test as compared with the pre-test means", implying the glosses improved comprehension.
+Post-test phase of the randomized three-condition experiment on five academic reading passages treated with picto-textual, pictorial, or textual glosses. The article reports "all the three groups obtained higher mean scores on the post-test as compared with the pre-test means", implying the glosses improved comprehension. Means out of 50 rose from 12.17 to 47.97 (picto-textual), 12.47 to 44.47 (pictorial) and 13.43 to 39.33 (textual). The post-test followed the pre-test after a one-hour break and used the same passages, and there was no group without glosses, so practice cannot be separated from the glosses. The randomised comparison is between gloss types: all three post-test means differed significantly, with picto-textual highest and textual lowest.
 
 > "As shown in table 2, all the three groups obtained higher mean scores on the post-test as compared with the pre-test means. This implies that the glosses were effective enough to improve the subjects' comprehension."
 

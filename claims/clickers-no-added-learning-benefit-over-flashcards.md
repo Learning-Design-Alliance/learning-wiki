@@ -45,6 +45,5 @@ Randomized comparison of two sections of an algebra-based mechanics course taugh
 
 
 ## Related Claims
-- [Clicker and flashcard groups did not differ significantly in FCI score at the start or end of the semester](clicker-flashcard-fci-pre-post-no-difference.md) — possibly the same claim (merge candidate)
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](fci-gains-similar-not-significant.md) — related
 - [Courses dominated by Worksheets or Other Groupwork show larger pooled conceptual learning gains than Lecture or Clickers courses, but the heterogeneity test is not significant](student-centered-profiles-larger-gains-not-significant.md) — related

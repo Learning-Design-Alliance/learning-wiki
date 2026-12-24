@@ -67,7 +67,7 @@ Observational analysis of the same 43 lesson enactments found CoV was addressed 
 ## Related Claims
 - [Delayed Treatment teachers more frequently simplified GC/CoV-lean lessons in ways that removed opportunities for figuring out, while Treatment teachers added graphing-skill opportunities](lesson-modifications-differed-by-group.md) — related
 - [Many teachers' knowledge of students' GC and CoV increased in sophistication over the school year, and teachers reported the professional learning and just-in-time supports were helpful](teacher-knowledge-and-pl-supports-grew.md) — related
-- [Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and sensemaking activities were strongly associated with open-ended questioning](data-routine-sensemaking-least-common-open-questioning.md) — related
+- [Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and activities with sensemaking more often used open-ended questioning](data-routine-sensemaking-least-common-open-questioning.md) — related
 - [Treatment-group students increased significantly more than Delayed Treatment students on math-in-science-context tasks from pretest to midtest and pretest to posttest](treatment-greater-gains-math-in-science-context-tasks.md) — related
 - [Observed classroom implementation promoted science practices and core ideas, with Observing and Describing most frequent and coverage varying by unit](nico-nor-classroom-science-practices-coverage.md) — related
 - [Video analysis showed teachers enacted the same MDP in different ways and situations, while perceiving barriers to consistent implementation](m-plans-enactment-variation-and-implementation-barriers.md) — related

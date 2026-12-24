@@ -45,5 +45,5 @@ Seventy-two tourism students were randomly distributed to Second Life or in-clas
 
 
 ## Related Claims
-- [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](problem-based-principal-preparation-self-efficacy.md) — a broader claim this one bears on
+- [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) — a broader claim this one bears on
 - [Despite restrictions and differences from traditional simulators, Second Life shows itself as a viable and flexible platform for microworlds and simulations](sl-viable-flexible-platform-microworlds.md) — related

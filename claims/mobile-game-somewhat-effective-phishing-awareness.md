@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The mobile game is somewhat effective in enhancing the user's phishing awareness"
-description: "The mobile game is somewhat effective in enhancing the user's phishing awareness"
+title: "Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed"
+description: "Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed"
 id: mobile-game-somewhat-effective-phishing-awareness
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-05
 sources:
   - id: arachchilage-2016
     resource: "https://doi.org/10.48550/arXiv.1610.09511"
@@ -21,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# The mobile game is somewhat effective in enhancing the user's phishing awareness
+# Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The mixed-method evaluation of the deployed mobile game prototype found it somewhat effective in enhancing users' phishing awareness. [→ Arachchilage 2016](#arachchilage-2016)
+`q2 i?` Twenty participants who played the game for 15 minutes went from 55% to 84% correct at telling phishing from legitimate websites; 20 who read an anti-phishing education website went from 60% to 62.5%, which was not a significant change. [→ Arachchilage 2016](#arachchilage-2016)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Arachchilage, N. A. G. (2016). A game design framework to protect computer users
 
 `q2 · i?` · `design · r?`
 
-Second study evaluating the game design framework through the prototype deployed on a HTC One X touch screen smart phone, using a usability questionnaire and a think-aloud study with pre- and post-test. The book "found that the mobile game is somewhat effective in enhancing the user’s phishing awareness".
+Two groups of 20 people aged 18 to 25 from two UK universities judged ten websites before and ten after either 15 minutes with the mobile game or reading a public anti-phishing education website. The book does not say that assignment was random. Scores rose from 55% to 84% in the game group (paired t(19) = -7.97) and from 60% to 62.5% in the website group (not significant); each group was tested only against its own pretest. The book "found that the mobile game is somewhat effective in enhancing the user’s phishing awareness".
 
 > "Finally, the research reported in this book found that the mobile game is somewhat effective in enhancing the user’s phishing awareness."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The book prints t(19) = -0.036 for the website group's change from 60.00 to 62.50, which looks like a misprint; non-significance is unaffected.
 
 ## Related Claims
 - [The mobile game was more effective than traditional online learning at teaching computer users to identify fraudulent websites](mobile-game-more-effective-than-website-learning.md) — related

@@ -50,8 +50,8 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 |---|---|---|---|
 | High-Quality Early Child Education is Associated With 2023 | q2 · review · r? | i? | this claim |
 | Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) (supports) |
-| Ehrlich 2014 | q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good attendance is more strongly related to academic gains for students who enter preschoo](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
-| [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q3 · associational · r? | i? | [Pre-K benefits at the start of kindergarten diminish by a little more than half during the](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
+| Ehrlich 2014 | q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
+| [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q3 · associational · r? | i? | [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -66,7 +66,7 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 - [Full-day pre-k attendance is associated with stronger pre-k attendance and kindergarten readiness in English language development and early literacy for ELs](full-day-prek-associated-el-kindergarten-readiness.md) — a narrower finding that bears on this claim
 - [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) — a narrower finding that bears on this claim
 - [Enrolling in CPS pre-k before age four is associated with stronger kindergarten readiness in English language development and early reading for ELs](earlier-prek-enrollment-el-kindergarten-readiness.md) — a narrower finding that bears on this claim
-- [Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
+- [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — related
 - [Negative psychosocial effects of preschool concentrate in full-day programs, with no academic difference between full- and part-day attendance and no program-type differences](preschool-dosage-full-day-behavioral-effects.md) — related
 - [Attending full-day kindergarten predicts significantly higher reading and math scores at the end of the kindergarten year](full-day-kindergarten-initial-academic-gains.md) — related

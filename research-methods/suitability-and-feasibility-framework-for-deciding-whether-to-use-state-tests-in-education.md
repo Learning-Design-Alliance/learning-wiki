@@ -28,7 +28,7 @@ The paper organizes the decision of whether to use state assessment data in an R
 - **Suitability and feasibility framework for deciding whether to use state tests in education experiments**: The paper organizes the decision of whether to use state assessment data in an RCT around two concepts from measurement theory. Suitability concerns whether the assessment yields accurate, useful information about intervention effects, and is further divided into validity (the degree to which the assessment measures the outcomes targeted by the intervention) and reliability (the degree to which scores are free of random measurement error). Feasibility concerns the practical task of gaining access to the necessary state test data. The authors note the two concepts are interdependent: an unreliable score is too noisy to be valid, and a reliable measure that misses the outcome of interest is no (May et al. (2009))
 
 ### Claims
-- [Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students](../claims/conditional-reliability-low-at-score-tails.md) [+W]
+- [Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students](../claims/conditional-reliability-low-at-score-tails.md) [+W]
 - [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](../claims/multiple-choice-state-tests-limits-high-low-performers.md) [+W]
 - [Gaining access to state test data involves FERPA constraints and data-request processes typically taking one to six months for review and approval](../claims/state-test-data-access-timeline-ferpa.md) [+W]
 - [Participation rates for state assessments are generally very high and exceed RCT minimum participation requirements](../claims/state-test-participation-rates-high.md) [+W]
@@ -66,7 +66,7 @@ The paper organizes the decision of whether to use state assessment data in an R
 
 ### Claims
 
-- [Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students](../claims/conditional-reliability-low-at-score-tails.md) [+W]
+- [Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students](../claims/conditional-reliability-low-at-score-tails.md) [+W]
 - [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](../claims/multiple-choice-state-tests-limits-high-low-performers.md) [+W]
 - [Gaining access to state test data involves FERPA constraints and data-request processes typically taking one to six months for review and approval](../claims/state-test-data-access-timeline-ferpa.md) [+W]
 - [Participation rates for state assessments are generally very high and exceed RCT minimum participation requirements](../claims/state-test-participation-rates-high.md) [+W]

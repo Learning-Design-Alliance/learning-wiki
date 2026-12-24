@@ -84,5 +84,5 @@ Pre/post COMPASS survey at North Carolina State University (Table 16) reports "O
 
 ## Related Claims
 - [Students who passed the final computational evaluation held more favorable COMPASS scores than students who failed it](passed-computational-evaluation-more-favorable-compass.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](computational-evaluation-majority-success-intro-mechanics.md) — related

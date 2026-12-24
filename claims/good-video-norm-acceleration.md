@@ -46,4 +46,4 @@ Qualitative analysis of the acceleration modeling cycle, in which students recor
 
 ## Related Claims
 - [An emphasis on communicativity acted as a selective pressure for model improvement, leading students to adopt progressively more sophisticated computational abstractions such as loops and conditionals](communicativity-selective-pressure-computational-abstractions.md) — related
-- [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related
+- [The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related

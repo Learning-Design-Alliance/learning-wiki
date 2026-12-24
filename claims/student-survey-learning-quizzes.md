@@ -45,5 +45,5 @@ A survey of 60 tutor-web students found 53 reported less difficulty with last qu
 
 
 ## Related Claims
-- [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — related
+- [LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures
-description: Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures
+title: "In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters"
+description: "In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters"
 id: unexpected-dark-matter-discovery-icm-activity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures
+# In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` After testing the Bremsstrahlung hypothesis for ICM X-ray emission, students applying their own model found gas temperatures on the order of 10 million degrees Kelvin, leading them to conclude much more matter than visible must be present, implying dark matter. [→ Cantalupo 2022](#cantalupo-2022)
+`q1 i?` After testing the Bremsstrahlung hypothesis for ICM X-ray emission, students applying their own model find gas temperatures on the order of 10 million degrees Kelvin and, by the instructor's account, conclude that much more matter than is visible must be present, which could imply dark matter. [→ Cantalupo 2022](#cantalupo-2022)
 
 ## Evidence
 

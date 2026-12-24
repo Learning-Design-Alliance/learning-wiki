@@ -29,7 +29,7 @@ A scale-based framework developed by Perkins et al. for guiding universities, st
 ### Claims
 
 - [Academic staff experienced the AIAS as a shared language that legitimised GenAI use in teaching and assessment](../claims/aias-shared-language-legitimises-genai-use.md) [+M]
-- [Retrofitting an AIAS level to an unchanged assessment task creates a validity risk in which the assessment measures use of the scale rather than intended learning outcomes](../claims/aias-retrofit-validity-risk-compliance-layer.md) [~M]
+- [Teaching staff accounts suggest that adding an AI Assessment Scale (AIAS) level to an unchanged task risks assessing how students use the scale rather than the intended learning outcomes](../claims/aias-retrofit-validity-risk-compliance-layer.md) [~M]
 - [Existing GenAI assessment frameworks (traffic light, two-lane, AIAS) remain broad, lack discipline-specific applicability, and are unvalidated in authentic settings](../claims/existing-genai-frameworks-lack-discipline-specificity.md) [-W]
 
 ## Related Products and Programmes

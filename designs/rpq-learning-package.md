@@ -41,7 +41,7 @@ RPQ is a learning package combining a teaching method with modern-physics topics
 ### Claims
 
 - [Rpq Shifts Attitudes Logical Creative Thinking](../claims/rpq-shifts-attitudes-logical-creative-thinking.md) [+M]
-- [ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes](../claims/ed-outperforms-rpq-especially-concrete-thinkers.md) [~W]
+- [Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item](../claims/ed-outperforms-rpq-especially-concrete-thinkers.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

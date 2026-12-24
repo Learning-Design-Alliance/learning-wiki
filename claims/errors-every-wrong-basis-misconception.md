@@ -47,7 +47,7 @@ Analysis of coded activity responses from the 2014 trials (N=73 introductory, N=
 
 ## Related Claims
 - [Revised simulation and activity significantly improved introductory students' answers on how the 25% error fraction comes about (78.0% vs 41.1% correct)](revised-sim-improved-error-fraction-answers.md) — related
-- [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](correct-choice-incorrect-explanation-common-in-fr-formats.md) — related
+- [On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation](correct-choice-incorrect-explanation-common-in-fr-formats.md) — related
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — related
 - [Some QM difficulties reflect correct framing but insufficient or wrong resource activation (content errors)](content-errors-qm-difficulties.md) — related
 - [Post-test question 2 (Eve's orientation for a mismatched bit) was answered significantly better in 2016 than 2014 at the introductory level](posttest-q2-significantly-better-2016.md) — related

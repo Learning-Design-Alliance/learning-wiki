@@ -45,4 +45,4 @@ Architectural description in the proposed-system section of the mobile expert-sy
 
 
 ## Related Claims
-- [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — related
+- [A proposed web-based tutor is designed to adapt content, presentation method and learner level during training from learner feedback; it was not tested](dynamic-adaptation-during-training-feedback.md) — related

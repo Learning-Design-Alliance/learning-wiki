@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms"
-description: "Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms"
+title: "Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined"
+description: "Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined"
 id: inquiry-programme-increases-informative-explorations-cvs
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms
+# Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Dejonckheere, P.J.N., De Wit, N.L., Van de Keere, K., & Vervaet, S. (2016). Expl
 
 `q2 · i?` · `causal · r1`
 
-A repeated-measures MANOVA on mean informative exploration trials found a main effect of group ("partial η² = 0.13") and a significant pretest/post-test × group interaction (F(1, 52) = 31.58, for which no effect size is reported), so informative explorations rose more from pretest to post-test in the programme classrooms than in the control classrooms. The main effect averages over both tests and does not measure that gain. Two classrooms were allocated to each condition, and the article does not say the allocation was random.
+A repeated-measures MANOVA on mean informative exploration trials found a main effect of group ("partial η² = 0.13") and a significant pretest/post-test × group interaction (F(1, 52) = 31.58, for which no effect size is reported), so the change from pretest to post-test in informative explorations differed between the groups: they rose in the programme classrooms and fell in the control classrooms, and part of the difference is that fall. The 57 children were 4 to 6 years old. The text read is the article's printing in the International Electronic Journal of Elementary Education, 8(4). The main effect averages over both tests and does not measure that gain. Two classrooms were allocated to each condition, and the article does not say the allocation was random.
 
 > "Results revealed a main effect of group, F(1, 52) = 7.8; p < 0.007, partial η² = 0.13. Gender proved not to be significant, F < 1. The interaction of pretest/post -test × group for exploration trials was significant, F(1, 52) = 31.58; p = 0.000"
 

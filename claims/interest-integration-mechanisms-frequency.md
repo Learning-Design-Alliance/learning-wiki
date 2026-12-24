@@ -84,7 +84,7 @@ Transcript coding counted contextualizing scenarios at "10 of 71 interest integr
 
 ## Related Claims
 - [A student uses macroscopic physics phenomena (magnets, springs) as productive analogies for microscopic biological energy storage in ATP](macroscopic-analogies-for-microscopic-biological-energy.md) — a narrower finding that bears on this claim
-- [Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy](analogy-didactic-resources-verbal-video-images.md) — related
+- [Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy](analogy-didactic-resources-verbal-video-images.md) — related
 - [Bridging either the physics/biology or the microscopic/macroscopic barrier appears easier for a student than bridging both at once](bridging-one-barrier-easier-than-both.md) — related
 - [Qualitative accounts indicate contextual anchoring — examples tied to a student's own interests and background — made abstract concepts feel concrete and reduced cognitive load](contextual-anchoring-aha-moments-cognitive-load.md) — related
 - [An a posteriori video analysis found the worksheet instructor used significantly more analogies, but a causal link between analogy use and students' Real-World Connections attitudes could not be confirmed](analogy-use-associated-real-world-connections.md) — related

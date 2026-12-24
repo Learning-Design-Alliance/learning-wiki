@@ -65,5 +65,5 @@ The same exploratory analysis in the tablet arm: "no relation was found (rs(35) 
 
 ## Related Claims
 - [Home Doll Play Improves False Belief Reasoning Over Tablet](home-doll-play-improves-false-belief-reasoning-over-tablet.md)
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — a broader claim this one bears on
 - [Parent-reported amount and social context of play are not significantly related to children's false belief gains](play-amount-and-company-unrelated-to-false-belief-gain.md) — related

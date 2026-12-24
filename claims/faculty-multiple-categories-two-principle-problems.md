@@ -65,7 +65,7 @@ Results-section finding for problems requiring two major physics principles, ill
 
 
 ## Related Claims
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [Most physics professors solving the wheel problem focused on only one of the two essential variables, resembling student Category 2 and 3 responses](experts-also-focus-on-one-variable-nonintuitive-problem.md) — related
 - [For individual problems, physics faculty produced the most expert-like principle-based categorizations, followed by graduate students and then introductory students](faculty-most-expert-like-per-problem-categorization.md) — related
 - [Physics faculty outperform both Ph.D. students and introductory students on a problem-categorization task, with a large overlap between Ph.D. students and introductory students](faculty-best-categorization-overlap-phd-introductory.md) — possibly the same claim (merge candidate)

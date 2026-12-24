@@ -47,5 +47,5 @@ Conditional-probability analysis of the 28 students' responses projected onto a 
 ## Related Claims
 - [Students performed best on the binary question and worst on the descriptive question in a resistor-network exam](binary-best-descriptive-worst-resistor-networks.md) — related
 - [Binary and computational questions on resistor networks were nearly uncorrelated, suggesting they do not test the same construct](binary-computational-uncorrelated-constructs.md) — related
-- [Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations](computation-without-conceptual-understanding.md) — possibly the same claim (merge candidate)
+- [In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words](computation-without-conceptual-understanding.md) — possibly the same claim (merge candidate)
 - [Students heavily compartmentalized the linked binary and computational parts, failing to use the binary answer to build an expectation for the computation](compartmentalization-expectation-building-failure.md) — related

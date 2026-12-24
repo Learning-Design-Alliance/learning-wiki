@@ -43,7 +43,7 @@ On the first day of the course, students anonymously write questions about authe
 
 ## Claims
 
-- [Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures](../claims/unexpected-dark-matter-discovery-icm-activity.md) [+W]
+- [In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters](../claims/unexpected-dark-matter-discovery-icm-activity.md) [+W]
 - [Dialogic inquiry course showed very low to null drop rates and student appreciation of group discussion](../claims/low-drop-rates-student-appreciation-inquiry-course.md) [+W]
 - [Dialogic inquiry teaching requires a high facilitator-to-student ratio, limiting scalability in large universities](../claims/facilitator-ratio-limits-dialogic-inquiry.md) [-W]
 - [Students misinterpret what spectra indicate, including temperature, composition, and distance information](../claims/spectra-interpretation-misconceptions.md) [+W]

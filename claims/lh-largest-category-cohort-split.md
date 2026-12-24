@@ -48,4 +48,4 @@ Quantitative module data (attendance by ID swipe, achievement as overall module 
 ## Related Claims
 - [LH students engaged with the programming module despite low attendance through remote use of Codio lessons](lh-group-engaged-despite-low-attendance-remote-codio.md) — related
 - [High-attendance, high-achieving students made good use of tutor feedback to explain automated feedback that was difficult to understand](hh-group-tutor-feedback-explains-automatic-feedback.md) — related
-- [Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group](feedback-use-expertise-varies-by-student-group.md) — related
+- [In interviews on a first-year programming module, the three low-achieving students seemed less able to elicit or use feedback than the seven students with high attendance and high achievement](feedback-use-expertise-varies-by-student-group.md) — related

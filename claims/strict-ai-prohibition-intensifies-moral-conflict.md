@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Strict AI prohibitions can intensify students' moral conflict without preventing AI use"
-description: "Strict AI prohibitions can intensify students' moral conflict without preventing AI use"
+title: "A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described"
+description: "A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described"
 id: strict-ai-prohibition-intensifies-moral-conflict
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2605.29090"
     title: "Kim, Jiyoon; Toyama, Kentaro; Kim, Sangmi; Carroll, John. (2026). \"It's OK Because...\": The Wild West of Student Rationalization of AI Use in Academic Writing. https://arxiv.org/abs/2605.29090 [doi:10.48550/arxiv.2605.29090](https://doi.org/10.48550/arxiv.2605.29090)"
     author: Kim, Jiyoon; Toyama, Kentaro; Kim, Sangmi; Carroll, John
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Strict AI prohibitions can intensify students' moral conflict without preventing AI use
+# A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A participant who wanted to follow a strict no-AI policy continued using AI and reported that the prohibition created internal moral conflict rather than helping her avoid AI. [→ Kim 2026](#kim-2026)
+`q1 i?` A participant who wanted to follow a strict no-AI policy continued using AI and reported that the prohibition created internal moral conflict rather than helping her avoid AI. [→ Kim 2026](#kim-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kim, Jiyoon; Toyama, Kentaro; Kim, Sangmi; Carroll, John. (2026). "It's OK Because...": The Wild West of Student Rationalization of AI Use in Academic Writing. https://arxiv.org/abs/2605.29090 [doi:10.48550/arxiv.2605.29090](https://doi.org/10.48550/arxiv.2605.29090)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interview case from the belief-versus-behavior analysis: participant P16 expressed a strong desire to obey a course policy prohibiting AI entirely, yet continued using AI. The article reports the prohibition "intensified their internal moral conflict", and P16 summarized that "all it's doing is creating moral conflict".
+Interview case from the belief-versus-behavior analysis: participant P16 expressed a strong desire to obey a course policy prohibiting AI entirely, yet continued using AI. The article reports the prohibition "intensified their internal moral conflict", and P16 summarized that "all it's doing is creating moral conflict". The study interviewed 20 students; this account is from one of them.
 
 > ""I don't think that is actually helping me stay away from it, and it's actually creating conflict for me, because I'm breaking the rules. "(P16)"
 

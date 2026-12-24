@@ -45,5 +45,5 @@ Combined-feature decision tree (Figure 2c, whole dataset): "Press for Reasoning 
 
 
 ## Related Claims
-- [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](revoicing-predictive-low-mastery-students.md) — related
+- [Among tutored 9th graders with low mastery on a math tutoring system, high tutor use of Revoicing is associated with higher math assessment scores](revoicing-predictive-low-mastery-students.md) — related
 - [The talk-move/ITS interaction pattern persists when predicting changes in assessment scores across rounds](talk-moves-its-robust-across-score-changes.md) — a broader claim this one bears on

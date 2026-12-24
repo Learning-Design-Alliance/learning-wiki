@@ -45,7 +45,7 @@ The same Oklahoma difference-in-differences panel analysis reports that 4-day sc
 
 
 ## Related Claims
-- [Four-day school weeks decrease per-pupil bullying incidents among high school students by approximately 39%](four-day-week-decreases-bullying-incidents.md) — related
+- [In Oklahoma districts that adopted a 4-day school week, high school bullying incidents fell by about 39% relative to comparison districts](four-day-week-decreases-bullying-incidents.md) — related
 - [Four-day school weeks have no detectable effect on disciplinary incident types other than bullying and fighting](four-day-week-no-effect-other-incident-types.md) — related
 - [Four-day school weeks have no detectable effect on high school attendance](four-day-week-no-effect-attendance.md) — related
 - [School closures severed longstanding social connections, producing grief and us-vs-them dynamics, with increased student fights and bullying especially in the first transition year](closures-severed-connections-grief-us-them-dynamics.md) — reports the opposite

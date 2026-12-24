@@ -47,7 +47,7 @@ Case-study account of a one-month research internship in early 2022 in which a t
 ## Related Claims
 - [About a quarter of surveyed NAC students lacked the technology needed for study or school-related work during 2020, prompting laptop shipping and coding boot camps](nac-students-lacked-remote-technology-access.md) — related
 - [Using Lab4CE is associated with higher engagement in remote Linux practice than installing a local virtual machine (more than 50% vs 25% of students)](lab4ce-virtual-machine-use-engagement.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — a broader claim this one bears on
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — a broader claim this one bears on
 - [Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — a broader claim this one bears on
 - [The Workbook served as a gateway to published peer-reviewed research on singlet oxygen performed with only limited local computational resources in Cameroon](workbook-gateway-cameroon-research.md) — related
 - [Undergraduates completing the viscous-film spreading project obtain a solution compatible with published fluid mechanics results with minimal instructor supervision.](pbl-viscous-film-minimal-supervision-solution.md) — related

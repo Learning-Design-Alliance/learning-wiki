@@ -46,7 +46,7 @@ The authors' ViMAP research program (Farris & Sengupta, 2014; Sengupta, Farris &
 
 ## Related Claims
 - [In the two-car rate problem, all students produced ViMAP models with appropriate and non-redundant variables, evidencing multiplicative reasoning via repeat and step-size commands](two-car-problem-multiplicative-vimap-models.md) — a narrower finding that bears on this claim
-- [Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size](vimap-acceleration-spirals-continuous-change.md) — a narrower finding that bears on this claim
+- [In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size](vimap-acceleration-spirals-continuous-change.md) — a narrower finding that bears on this claim
 - [Students shifted from canonical representations toward invented, visually communicative models of acceleration, using co-variation of turtle variables such as pen-width with step-size](invented-communicative-models-covariation.md) — a narrower finding that bears on this claim
 - [A student's shift from an extrinsic to an intrinsic, agent-based interpretation of a distance-time graph followed negotiation with his partner and facilitator prompting](extrinsic-to-intrinsic-graph-perspective-shift.md) — related
 - [In the same case study, two fifth graders built a coordinated multimodal model of acceleration in which color, dot-gaps, pitch and note duration represented speed and continuous change of motion](multimodal-color-gaps-pitch-duration-acceleration-model.md) — a narrower finding that bears on this claim

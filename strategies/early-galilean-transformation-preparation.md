@@ -39,7 +39,7 @@ Some researchers cited by the review recommend teaching Galilean transformation 
 
 ## Claims
 
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
 - [Students tend to treat frames of reference as concrete objects fixed to bodies, and to assign events to particular frames of reference](../claims/frames-of-reference-as-concrete-objects.md) [+W]
 - [Students at all educational levels experience learning difficulties with frames of reference, the postulates of SRT, and relativistic effects](../claims/srt-learning-difficulties-all-levels.md) [+W]
 

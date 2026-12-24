@@ -52,4 +52,3 @@ Three extra 5-point Likert questions extending the UEQ, administered to the N*=2
 - [A pilot of Jupyter with in-service physics teachers showed negative feedback, leading the authors to seek a simpler tool](jupyter-pilot-in-service-teachers-negative.md) — related
 - [Achievement and gender significantly affect pre-service teachers' UEQ ratings of Jupyter, with large effects on Attractiveness, Novelty and gender differences in Novelty](achievement-gender-factors-ueq-jupyter.md) — related
 - [Pre-service physics teachers rate Jupyter best on Novelty and Efficiency and weakest on Perspicuity and Attractiveness in UEQ benchmarks](ueq-benchmark-jupyter-novelty-best-perspicuity-weakest.md) — related
-- [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](survey-job-market-and-transferability-perceptions.md) — related

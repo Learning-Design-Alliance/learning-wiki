@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: akbarzadeh-2014
-    resource: "https://www.urmia.ac.ir/ijltr"
-    title: "Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://www.urmia.ac.ir/ijltr"
+    resource: "https://eric.ed.gov/?id=EJ1127283"
+    title: "Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://eric.ed.gov/?id=EJ1127283"
     author: "Akbarzadeh, R., Saeidi, M., & Chehreh, M."
     q: 2
     i: 3
@@ -34,7 +34,7 @@ sources:
 
 ### Akbarzadeh 2014
 
-Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://www.urmia.ac.ir/ijltr
+Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://eric.ed.gov/?id=EJ1127283
 
 `q2 · i3` · `causal · r2`
 

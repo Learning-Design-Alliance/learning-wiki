@@ -13,7 +13,7 @@ generated:
 # Annotating
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (10 for, 18 mixed, 4 against) · 44 studies (21 causal, 8 review, 7 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 44 report an effect size · 19 claims rest on one study
+> **Evidence** · 32 claims (10 for, 18 mixed, 4 against) · 44 studies (21 causal, 8 review, 7 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 44 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

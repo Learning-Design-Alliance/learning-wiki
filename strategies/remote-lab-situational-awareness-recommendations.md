@@ -41,7 +41,7 @@ From the evaluation, the authors recommend improving student engagement by devis
 
 - [Students accept a robotic telescope in place of on-site practical work when realistic activities, a stable internet connection, and at least one live video feed are present](../claims/re-acceptance-conditions.md) [+W]
 - [Real-time, online-controlled observing sessions foster team-building and synchronous collaborative working among distance learners](../claims/real-time-observing-team-building.md) [+W]
-- [Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training](../claims/ve-acceptance-messy-data.md) [+W]
+- [In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training](../claims/ve-acceptance-messy-data.md) [+W]
 - [Students agreeing that virtual experiments make practical work more enjoyable tend to obtain higher module grades, and students replying that remote experiments are not effective for teaching collaboration tend to obtain lower grades](../claims/enjoyment-grade-correlation.md) [~W]
 - [Older distance students agree more that virtual and remote experiments make practical science enjoyable, while younger students prefer co-location with equipment](../claims/age-trend-remote-lab-enjoyment.md) [~W]
 

@@ -46,6 +46,6 @@ Teaching-use report from §5.1: the authors used VisualPDE demonstrations in lec
 
 ## Related Claims
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [Students in small-group learning sections earned higher final exam class averages than students in individual work-based sections of a fourth-year university biology course](sgl-higher-final-exam-averages-biology.md) — a broader claim this one bears on
 - [VisualPDE results were validated against published results and the authors' own finite difference, spectral, and finite element implementations, including equations with analytical solutions](visualpde-validation-against-analytical-solutions.md) — related

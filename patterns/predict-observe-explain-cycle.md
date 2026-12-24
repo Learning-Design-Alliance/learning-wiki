@@ -14,7 +14,7 @@ grain_size: lesson
 # Predict–Observe–Explain (POE) Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (16 for, 5 mixed, 1 against) · 20 studies (11 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 20 report an effect size · 22 claims rest on one study
+> **Evidence** · 21 claims (16 for, 4 mixed, 1 against) · 19 studies (10 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 19 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -100,7 +100,6 @@ This pattern is scoped to a lesson built around observable outcomes that can be 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [~M]
 - [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](../claims/contrasting-cases-before-lecture-crossover-predictions.md) [~M]
 
 ## Related Patterns

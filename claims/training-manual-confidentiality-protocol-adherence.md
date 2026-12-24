@@ -48,5 +48,5 @@ Author-verified behavior during preliminary tests of the tutor. The manual's "st
 
 ## Related Claims
 - [A NotebookLM-based tutor configured with a Training Manual and teacher-curated sources can facilitate Socratic dialogue for conceptual physics problems](notebooklm-socratic-tutor-facilitates-dialogue.md) — related
-- [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](strict-ai-prohibition-intensifies-moral-conflict.md) — related
+- [A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described](strict-ai-prohibition-intensifies-moral-conflict.md) — related
 - [The VSP was consistently more cooperative with unempathetic-but-clear learners than with empathetic-and-clear learners, revealing a prompt-weighting bias](vsp-cooperation-bias-clarity-over-empathy.md) — related

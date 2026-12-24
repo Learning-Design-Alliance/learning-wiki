@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control"
-description: "Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control"
+title: "In open comments on a generative AI maths practice platform, engineering students valued immediate feedback and having their mistake pinpointed, accepted that it could be wrong, and wanted more control and progress tracking"
+description: "In open comments on a generative AI maths practice platform, engineering students valued immediate feedback and having their mistake pinpointed, accepted that it could be wrong, and wanted more control and progress tracking"
 id: four-qualitative-themes-genai-practice-feedback
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2610.01262"
     title: "Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. [doi:10.48550/arXiv.2610.01262](https://doi.org/10.48550/arXiv.2610.01262)"
     author: Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control
+# In open comments on a generative AI maths practice platform, engineering students valued immediate feedback and having their mistake pinpointed, accepted that it could be wrong, and wanted more control and progress tracking
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Open-response analysis identified four recurring themes, including feedback that identified the specific step where reasoning went wrong and students treating the platform as a complement to the booklet. [→ Lili Chen 2026](#lili-chen-2026)
+`q1 i?` Open responses gave four themes: immediacy, calibrated trust (the platform as a complement to the booklet, not a replacement), feedback that identified the step where the working went wrong, and wanting better progress tracking and control. [→ Lili Chen 2026](#lili-chen-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. [doi:10.48550/arXiv.2610.01262](https://doi.org/10.48550/arXiv.2610.01262)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Thematic analysis of four open-response survey items following Braun and Clarke (2006), with representative comments paraphrased. The authors report a student "entering a nearly correct answer and having the system pinpoint exactly where the mistake lay", illustrating the pinpointing-the-mistake theme; no quantitative results.
+Thematic analysis of four open-response survey items following Braun and Clarke (2006), with representative comments paraphrased. The authors report a student "entering a nearly correct answer and having the system pinpoint exactly where the mistake lay", illustrating the pinpointing-the-mistake theme; the paper gives no counts for the themes. The voluntary survey had 53 responses, 19 of them from students who had used the platform.
 
 > "One student recalled entering a nearly correct answer and having the system pinpoint exactly where the mistake lay."
 

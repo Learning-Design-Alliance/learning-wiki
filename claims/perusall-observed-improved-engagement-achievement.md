@@ -45,4 +45,4 @@ The authors' observational experience report across their courses, based on obse
 
 
 ## Related Claims
-- [Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups](peer-reflection-larger-midterm-to-final-gain.md) — related
+- [In one physics course, exam averages fell less from midterm to final in peer-reflection recitations than in traditional ones, and final exam averages were essentially equal](peer-reflection-larger-midterm-to-final-gain.md) — related

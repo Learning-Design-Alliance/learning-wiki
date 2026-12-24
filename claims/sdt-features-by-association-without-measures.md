@@ -14,7 +14,7 @@ sources:
     resource: "https://arxiv.org/abs/2402.00121"
     title: "Lize Alberts, Ulrik Lyngs, and Kai Lukoff. (2024). Designing for Sustained Motivation: A Review of Self-Determination Theory in Behaviour Change Technologies. arXiv:2402.00121. https://arxiv.org/abs/2402.00121"
     author: Lize Alberts, Ulrik Lyngs, and Kai Lukoff
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review identifies a risk that design features are matched to SDT constructs by association, e.g., equating relatedness with any social interaction, without measures of construct support. [→ Alberts et al. 2024](#alberts-et-al-2024)
+`q3 i?` The review identifies a risk that design features are matched to SDT constructs by association, e.g., equating relatedness with any social interaction, without measures of construct support. [→ Alberts et al. 2024](#alberts-et-al-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lize Alberts, Ulrik Lyngs, and Kai Lukoff. (2024). Designing for Sustained Motivation: A Review of Self-Determination Theory in Behaviour Change Technologies. arXiv:2402.00121. https://arxiv.org/abs/2402.00121
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 The review's risk analysis of the included work: HCI researchers "sometimes employ design features that relate to the theory by association (e.g., understanding relatedness as any form of social interaction), without using measures to ensure that the features actually support the desired construct effectively."
 

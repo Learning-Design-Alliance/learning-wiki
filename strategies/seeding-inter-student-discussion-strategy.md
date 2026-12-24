@@ -40,7 +40,7 @@ Drawn from Modeling Discourse Management (Desbien), this strategy focuses on the
 ## Claims
 
 - [In Physics 50 labs, TAs' attention was elsewhere for 55.2% of observed time, and during small-group time they talked at students (7.9 min on average) far more than with them (4.8 min) or observed (1.5 min)](../claims/physics50-lab-talking-at-dominates.md) [+W]
-- [Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive](../claims/sjsu-less-interactive-than-clasp.md) [+W]
+- [Teaching assistants in two conventional introductory physics courses spent much more small-group time not interacting with students than instructors in a course designed for interaction, and their students never shared ideas with the class or presented lab findings](../claims/sjsu-less-interactive-than-clasp.md) [+W]
 - [Across four TA-taught courses, TAs spent about a third of observed time talking at students, under a fifth talking with or observing them, and nearly 45% not interacting](../claims/ta-default-interaction-breakdown-riot.md) [+W]
 - [Instructor interaction types during small group time vary widely, from explaining to student-shared dialogue](../claims/small-group-interaction-type-variation.md) [~W]
 - [Instructor-student interactions vary greatly across instructors teaching the same interactive-engagement physics course](../claims/vast-instructor-interaction-variation-clasp.md) [~W]

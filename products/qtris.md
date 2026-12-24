@@ -24,7 +24,7 @@ QTris is a tic-tac-toe-based educational game developed by Amabile et al. in whi
 
 ### Claims
 
-- [A QTris-based stand-alone educational activity with about 150 high-school students provided encouraging preliminary indications that the game promotes immediate understanding of key Quantum Mechanics concepts](../claims/qtris-activity-150-students-preliminary-indications.md) [+W]
+- [High-school students given a one-hour Quantum Mechanics seminar and an hour of playing QTris averaged 9.15 out of 12 on an immediate questionnaire, scoring higher on concepts (90.5%) than on game problems (56.3%)](../claims/qtris-activity-150-students-preliminary-indications.md) [+W]
 - [QTris game mechanics put key quantum concepts in clear light: probabilistic measurement, deterministic unitary transformation, and incompatibility](../claims/qtris-mechanics-convey-key-quantum-concepts.md) [+W]
 
 ## Related Products and Programmes

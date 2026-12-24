@@ -18,7 +18,7 @@ sources:
 # Structured Discussion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (5 for, 5 mixed) · 10 studies (5 causal, 2 review, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4` · 3 of 10 report an effect size · 9 claims rest on one study
+> **Evidence** · 10 claims (5 for, 5 mixed) · 10 studies (5 causal, 2 review, 1 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 3 of 10 report an effect size · 9 claims rest on one study
 
 ## Description
 Structured discussion is the element in which talk is guided by prompts, roles, turns, protocols, or evidence requirements rather than left entirely open. It is useful when the goal is to make discussion more equitable, rigorous, and productive.

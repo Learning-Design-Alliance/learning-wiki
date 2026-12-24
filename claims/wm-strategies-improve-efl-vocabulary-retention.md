@@ -50,4 +50,4 @@ Quasi-experimental study of two intact undergraduate EFL groups (28 experimental
 - [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary learning strategies questionnaire total score](experimental-group-outperformed-control-vls-posttest.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
-- [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related
+- [Chinese college students taught metacognitive as well as cognitive vocabulary strategies scored higher on a vocabulary post-test than a class taught cognitive strategies only](metacognitive-training-vocabulary-posttest-gain.md) — related

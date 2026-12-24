@@ -46,7 +46,7 @@ The authors' interpretive analysis drawing on end-of-semester team-satisfaction 
 
 ## Related Claims
 - [She-identifying students show significant self-efficacy gains in all measured course attributes except attention, with test-taking largest](tbl-ipls-attributes-gains-except-attention.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — related
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related

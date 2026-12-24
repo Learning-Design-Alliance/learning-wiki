@@ -47,5 +47,5 @@ Third major cross-case finding of the multiple case study, based on affective-re
 ## Related Claims
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](complex-affect-complicates-emotive-scales.md) — related
 - [Affective experience during situated collaborative problem solving is organized around a stable epistemic core linking curiosity, optimism, and confusion with short-range persistence](stable-epistemic-core-curiosity-optimism-confusion-cps.md) — related
-- [Students in an upper-division physics lab course with self-chosen group final projects show high levels of project ownership on POS items 1-10](pos-items-1-10-high-ownership-lasers-course.md) — related
+- [Twenty students in an upper-division lasers lab course with group final projects reported high project ownership on survey items 1-10, while their ratings on the emotive items were neutral](pos-items-1-10-high-ownership-lasers-course.md) — related
 - [Positive emotive scales of the POS show neutral responses and lower agreement than research-based biology courses, conflicting with items 1-10](pos-emotive-scales-neutral-conflicting.md) — related

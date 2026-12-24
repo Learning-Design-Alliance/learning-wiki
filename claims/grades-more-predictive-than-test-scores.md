@@ -12,8 +12,8 @@ newest_evidence: 2024
 recheck_by: 2027
 sources:
   - id: uchicago-consortium-on-school-research-2024
-    resource: "https://consortium.uchicago.edu/events-and-resources"
-    title: "UChicago Consortium on School Research. (2024). Family playbook: How can we understand students' progress in school? Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/events-and-resources"
+    resource: "https://eric.ed.gov/?id=ED675591"
+    title: "UChicago Consortium on School Research. (2024). Family playbook: How can we understand students' progress in school? Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED675591"
     author: UChicago Consortium on School Research
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### UChicago Consortium on School Research 2024
 
-UChicago Consortium on School Research. (2024). Family playbook: How can we understand students' progress in school? Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/events-and-resources
+UChicago Consortium on School Research. (2024). Family playbook: How can we understand students' progress in school? Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED675591
 
 `q2 · i?` · `design · r1`
 

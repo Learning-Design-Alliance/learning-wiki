@@ -46,5 +46,5 @@ Pilot study in the Physics Lab Didactics course of the TFA pre-service programme
 
 ## Related Claims
 - [Teachers judged Algodoo ready for school use but limited by its inability to simulate variable force fields, while the alternative Step was judged not yet ready](algodoo-variable-field-limit-step-not-ready.md) — related
-- [A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials](direct-lesson-vs-flipped-engagement-contrast.md) — possibly the same claim (merge candidate)
+- [In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path](direct-lesson-vs-flipped-engagement-contrast.md) — possibly the same claim (merge candidate)
 - [Active teacher engagement in designing and implementing laboratory-based learning paths is an essential step toward changing current physics teaching practice](teacher-engagement-in-lab-design-essential-for-practice-change.md) — a broader claim this one bears on

@@ -11,9 +11,9 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: guerreiro-2022
-    resource: "https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/"
-    title: "Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/"
-    author: "Guerreiro, M., & Johnson, J."
+    resource: "https://eric.ed.gov/?id=EJ1348591"
+    title: "Guerreiro, M., Barker, E., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591"
+    author: "Guerreiro, M., Barker, E., & Johnson, J."
     q: 2
     i: "?"
     kind: causal
@@ -33,7 +33,7 @@ sources:
 
 ### Guerreiro 2022
 
-Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/
+Guerreiro, M., Barker, E., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591
 
 `q2 · i?` · `causal · r?`
 
@@ -46,6 +46,6 @@ The study compared embedded-item passages with traditional end-of-passage item p
 
 ## Related Claims
 - [Classroom reading comprehension practice differs from formal assessment in item placement relative to the passage](classroom-versus-formal-assessment-item-placement-difference.md) — related
-- [Embedded-item passages may yield improved student reading comprehension scores and a more valid measurement approach](embedded-items-improved-scores-validity.md) — related
+- [Third graders scored higher on a reading passage with questions embedded in the text than on a passage with all questions at the end, but whether the embedded format is more valid was not tested](embedded-items-improved-scores-validity.md) — related
 - [Embedding items has the potential to be a more equitable measure of reading comprehension for marginalized groups](embedded-items-potential-equity-marginalized-groups.md) — related
 - [Traditional end-of-passage assessment formats may inadvertently measure extraneous constructs such as working memory, attention, and language](end-of-passage-format-measures-extraneous-constructs.md) — related

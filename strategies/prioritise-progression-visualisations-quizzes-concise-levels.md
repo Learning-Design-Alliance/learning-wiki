@@ -38,7 +38,7 @@ The authors' design recommendation from their lessons learned: "Gamified QC lear
 
 ## Claims
 
-- [Participants who completed more levels and in-game quizzes achieved higher post-game scores](../claims/qubitquest-completion-linked-higher-scores.md) [+W]
+- [In an 11-person trial of QubitQuest, the four players who finished nearly all levels and all in-game quizzes averaged higher post-game scores than the group as a whole](../claims/qubitquest-completion-linked-higher-scores.md) [+W]
 - [The Bloch sphere mini-game ranked highest for preference, teaching effectiveness and motivation, while quantum circuits ranked lowest across all criteria](../claims/qubitquest-mini-game-rankings.md) [+W]
 - [The mini-game participants played most was typically the one they rated most motivating, suggesting a motivation–engagement relationship](../claims/qubitquest-motivation-engagement-relationship.md) [+W]
 - [Playing QubitQuest mini-games improved undergraduate students' post-game QC quiz scores over pre-game scores in a small no-control study](../claims/qubitquest-pre-post-score-improvement.md) [+W]

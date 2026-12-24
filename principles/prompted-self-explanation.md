@@ -76,12 +76,12 @@ Ask for three facts when the brief omits them: **what will learners be studying 
 A proposal a designer can act on and revise. The wiki's claims test whether a prompt helps, and which form; none of them tests the number of prompts or the progression across sessions, so those steps are labelled untested.
 
 1. **Prompt on the material that carries the principle.** Attach the prompt to a worked step, a diagram or a short passage, not to a whole lesson. Evidence: the claims in the first two rows of the table above.
-2. **Ask for the reason, and name the kind of reason.** "Which rule or principle makes this step correct?" rather than "explain this". For novices, give the start of the explanation or a short list of principles to choose from. Evidence: the assisting-prompt claims [+M]; the conceptual-rationale finding [~M].
-3. **Let the learner see the material while explaining.** Evidence: the open-book claims [+M].
-4. **Return feedback on the explanation** where a tutor, a peer or a system can read it, and supply the correct reason when the learner's is wrong. Evidence: the LLM-feedback claim [+M], one experiment; for children inventing methods, the incorrect-procedure finding [-M] is the reason not to leave a wrong explanation standing.
+2. **Ask for the reason, and name the kind of reason.** "Which rule or principle makes this step correct?" rather than "explain this". For novices, give the start of the explanation or a short list of principles to choose from. Evidence: the assisting-prompt claims and, for young children, the finding that they rarely gave conceptual reasons, both linked in the table above.
+3. **Let the learner see the material while explaining.** Evidence: the closed-book row of the table above.
+4. **Return feedback on the explanation** where a tutor, a peer or a system can read it, and supply the correct reason when the learner's is wrong. Evidence: the LLM-feedback claim in the table above, one experiment; for children inventing methods, the incorrect-procedure finding in the same table is the reason not to leave a wrong explanation standing.
 5. **Dose within a session: one prompt per worked example or per key step,** not per line. Untested; the claims do not compare prompt counts.
 6. **Progression across sessions: assisting prompts early, open prompts later, then fade the prompts** once the learner's explanations name the right principle unprompted on two or three consecutive examples. Untested; the fading criterion is a proposal, and it borrows the fading idea from the [worked examples principle](worked-examples.md).
-7. **Budget the time.** Expect self-paced explaining to take 30–100% longer than studying alone; if time is fixed, decide what it replaces. Evidence: the time-on-task claim [~M].
+7. **Budget the time.** Expect self-paced explaining to take 30–100% longer than studying alone; if time is fixed, decide what it replaces. Evidence: the time-on-task claim in the table above.
 
 ## Observation, state and explanation
 

@@ -17,7 +17,7 @@ sources:
 # Research agenda for generative AI in teaching and learning: identify needed skills, resources and capabilities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 Across the expert contributions the article identifies questions for further research in three thematic areas, including teaching, learning, and scholarly research. A concrete strand asks, from a skills view, "which skills, resources and capabilities (both technical and non-technical) are necessary within organisations to better understand the limitations of ChatGPT within different contexts of use, and promote ethical decision-making". It further asks what role government policies, training providers, higher education and technology developers should play in developing these skills among a workforce whose jobs may be made redundant by robotic process automation.
@@ -42,7 +42,6 @@ Across the expert contributions the article identifies questions for further res
 - [The skills required in a world powered by ChatGPT and related technologies will be different from those demanded previously](../claims/chatgpt-era-skills-reorganisation.md) [+W]
 - [Generative AI platforms cannot yet independently lead meaningful innovation; at best they augment human intelligence for innovation](../claims/generative-ai-augments-not-leads-innovation.md) [+W]
 - [The review identifies three pathways of AI-empowered STEM education: technological leap to generative AI, integration into instructional systems, and value shift toward competency cultivation](../claims/three-pathways-ai-empowered-stem-education.md) [+M]
-- [AI's key contribution in STEM education is intelligent scaffolding that lowers the threshold for understanding knowledge, driving a shift from knowledge transmission to capability development](../claims/ai-intelligent-scaffolding-lowers-knowledge-threshold.md) [+W]
 - [AI-supported design learning demands integrative capabilities, judgement, and learner agency rather than a single new skill](../claims/ai-design-integration-judgement-agency.md) [+W]
 
 ## Related Strategies

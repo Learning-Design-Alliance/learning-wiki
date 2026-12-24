@@ -311,7 +311,7 @@ actions:
       quote: Rescope at a check-in.
     evidence:
     - claim: student-feedback-am-course-scope-concerns
-      marker: -M
+      marker: -W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

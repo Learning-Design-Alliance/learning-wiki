@@ -47,5 +47,5 @@ Same within-subject mechanics experiment (54 students, three lab modalities). Th
 ## Related Claims
 - [In the circuits experiment, instructional modality significantly affected extraneous cognitive load, with inquiry-based labs highest and game-based labs lowest](circuits-modality-ecl-difference.md) — related
 - [Across both experiments, cognitive load and situational interest showed an inverse relationship, with game-based labs consistently lowest in load and highest in interest](inverse-load-interest-relationship.md) — a broader claim this one bears on
-- [In the mechanics experiment, instructional modality significantly affected perceived intrinsic cognitive load, with design-based labs highest and game-based labs lowest](mechanics-modality-icl-difference.md) — related
+- [In mechanics labs, students rated intrinsic cognitive load highest after the design-based lab and lowest after the game-based lab](mechanics-modality-icl-difference.md) — related
 - [In the mechanics experiment, self-rated situational interest differed across instructional modalities in one group with no comparison group, with game-based labs highest and inquiry-based labs lowest](mechanics-modality-si-difference.md) — related

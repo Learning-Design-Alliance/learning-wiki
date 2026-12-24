@@ -17,7 +17,7 @@ sources:
 # Rotating student-led online journal club with faculty-mentored presenters
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A weekly one-hour online reading group in which the discussion-leader role rotates among students and faculty, each assembling slide presentations on the assigned reading. Student presenters are paired with a faculty mentor "in an arrangement designed to give students a taste of what a one-on-one research experience with the faculty mentor might look like." The first meetings are faculty-led to set templates before students take over, and a lead facilitator handles long-term logistics and student-faculty pairing. Sessions balance presentation and discussion time roughly half and half.
@@ -41,7 +41,7 @@ A weekly one-hour online reading group in which the discussion-leader role rotat
 - exposure to physics research topics and careers
 
 ### Claims
-- [Phasrs Hour Talks Skill Development](../claims/phasrs-hour-talks-skill-development.md) [+M]
+- [Phasrs Hour Talks Skill Development](../claims/phasrs-hour-talks-skill-development.md) [+W]
 - [Phasrs Interviews Preparedness Closeness](../claims/phasrs-interviews-preparedness-closeness.md) [+M]
 
 ## Sequence

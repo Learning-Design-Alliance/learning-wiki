@@ -53,4 +53,4 @@ Authors' interpretation in the conclusion section, reporting students' stated re
 - [Most surveyed EFL students want more control over their listening learning, including pace, material, repetition times and physical/emotional state](efl-students-want-more-listening-control.md) — related
 - [Chatbot-based instruction enhanced secondary students' learning experience by enabling self-paced study with less stress, time savings, and maintained motivation](chatbot-enhances-learning-experience-self-paced.md) — related
 - [Students reacted favourably to HPOT: most wanted to continue using the techniques despite mixed perceived anxiety benefit](student-acceptance-of-hpot.md) — related
-- [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
+- [Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even "tech-savvy" students wanted clear and concise instructions for using the system](vr-positive-student-reactions.md) — related

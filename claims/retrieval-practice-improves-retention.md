@@ -40,7 +40,7 @@ sources:
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
     title: "Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning and Memory: A Comprehensive Reference, 2nd edition, Volume 2. https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
     author: Karpicke, J. D.
-    q: 3
+    q: 2
     i: 2
     kind: review
     rigour: 3
@@ -58,7 +58,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 2 quant-synthesis `r3`, 2 review `r2`–`r3`, 1 causal `r?` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2018 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 Actively recalling information from memory (rather than rereading or reviewing it) strengthens long-term retention of that information. This is one of the most consistently replicated effects in cognitive psychology of learning, often called the "testing effect."
 
@@ -76,7 +76,7 @@ Actively recalling information from memory (rather than rereading or reviewing i
 
 `q4 i2` An independent meta-analysis of practice testing against rereading and other comparison conditions found g = 0.51, with the effect holding across education levels and item formats. [→ Adesope et al. 2017](#adesope-et-al-2017)
 
-`q3 i2` The chapter reports that Rowland's (2014) meta-analysis found an overall retrieval practice versus repeated study effect of g = 0.50, with 81% of comparisons favoring retrieval practice. [→ Karpicke 2017](#karpicke-2017)
+`q2 i2` The chapter reports that Rowland's (2014) meta-analysis found an overall retrieval practice versus repeated study effect of g = 0.50, with 81% of comparisons favoring retrieval practice. [→ Karpicke 2017](#karpicke-2017)
 
 `q2 i?` Performance on a delayed test is better after retrieval practice than after restudy, a consistent finding across variations in practice type, materials, and feedback, supported by a meta-analysis of 217 retrieval practice studies. [→ Rebecca A. Markovits and Yana Weinstein 2018](#rebecca-a-markovits-and-yana-weinstein-2018)
 
@@ -130,9 +130,9 @@ Meta-analysis of practice testing across education levels, comparing it against 
 
 Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning and Memory: A Comprehensive Reference, 2nd edition, Volume 2. https://doi.org/10.1016/B978-0-12-809324-5.21055-9
 
-`q3 · i2` · `review · r3`
+`q2 · i2` · `review · r3`
 
-The chapter reports Rowland's (2014) meta-analysis as its quantitative synthesis: "Across 159 studies, the overall effect size of retrieval practice relative to repeated study was g ¼ 0.50", and 81% of comparisons favored retrieval practice. The chapter did not compute this estimate itself.
+The chapter reports Rowland's (2014) meta-analysis as its quantitative synthesis: "Across 159 studies, the overall effect size of retrieval practice relative to repeated study was g ¼ 0.50", and 81% of comparisons favored retrieval practice. The chapter did not compute this estimate itself, and elsewhere describes the 159 as effect sizes rather than studies.
 
 > "Across 159 studies, the overall effect size of retrieval practice relative to repeated study was g ¼ 0.50, and 81% of comparisons favored retrieval practice over repeated study."
 

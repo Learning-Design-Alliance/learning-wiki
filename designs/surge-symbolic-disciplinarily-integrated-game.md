@@ -39,7 +39,7 @@ SURGE Symbolic is an example of a disciplinarily integrated game that inverts ea
 
 ### Claims
 
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](../claims/student-checks-math-against-physical-intuition.md) [+W]
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](../claims/student-checks-math-against-physical-intuition.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

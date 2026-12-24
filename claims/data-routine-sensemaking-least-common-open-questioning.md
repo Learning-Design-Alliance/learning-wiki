@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and sensemaking activities were strongly associated with open-ended questioning
-description: Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and sensemaking activities were strongly associated with open-ended questioning
+title: "Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and activities with sensemaking more often used open-ended questioning"
+description: "Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and activities with sensemaking more often used open-ended questioning"
 id: data-routine-sensemaking-least-common-open-questioning
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and sensemaking activities were strongly associated with open-ended questioning
+# Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and activities with sensemaking more often used open-ended questioning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -47,7 +47,7 @@ McElhaney, K. W., Hodkowski, N. M., McMahon, L. H., Jacobs, J., Penuel, W. R., A
 
 `q2 · i?` · `causal · r2`
 
-Classroom-observation coding of Data Routine enactment across the 43 observed lessons found teachers enacted at least one element in 100% of lessons and all four in 24%, with "Orienting to the Data (58%) and Sensemaking about the Data (24%)" least common.
+Coding of classroom observations (43 were conducted; the report tabulates 33 lesson enactments) found teachers enacted at least one element in 100% of lessons and all four in 24%, with "Orienting to the Data (58%) and Sensemaking about the Data (24%)" least common.
 
 > "Framing Questions (88%) and Exploring the Data (97%) were commonly addressed, while Orienting to the Data (58%) and Sensemaking about the Data (24%) were less common."
 
@@ -62,7 +62,7 @@ Coding of each lesson activity for questioning approach found teachers who facil
 > "75% of activities that incorporated sensemaking used primarily open-ended questioning, compared to just 40% of other activities."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Report says 43 lesson observations were conducted, but Table 7 tabulates 33 enactments and the percentages fit a base of 33.
 
 ## Related Claims
 - [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related

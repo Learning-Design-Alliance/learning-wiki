@@ -39,7 +39,7 @@ The starting point of the course was to have students find all existing reviews 
 
 ## Claims
 
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
 
 ## Related Patterns
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search

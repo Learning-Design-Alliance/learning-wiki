@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
-description: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+title: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
+description: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
 id: student-validation-of-ai-simulations-promotes-understanding
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+# The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
@@ -60,5 +60,5 @@ This is the authors' interpretation section on validation benefits, not a tested
 - [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — related
 - [Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality](iterative-prompt-refinement-expert-testing-improves-output.md) — related
 - [Iterative validation of ViMAP models against a real-world ramp scenario teaches students initial conditions and model refinement](vimap-phase2-model-validation-initial-conditions.md) — a narrower finding that bears on this claim
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [In the particle repulsion exercise, students' energy-conservation calculation of closest approach agrees well with the iterative program](repulsion-closest-approach-agrees-iterative.md) — related

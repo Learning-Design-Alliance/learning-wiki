@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes"
-description: "RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes"
+title: "RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes in the full sample"
+description: "RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes in the full sample"
 id: raise-student-mediating-outcomes-metacognitive-integration
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes
+# RAISE had small significant impacts on student-reported metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), and no significant impact on the other student survey outcomes in the full sample
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
@@ -38,7 +38,7 @@ Fancsali, C., Abe, Y., & Pyatigorsky, M. (2016). Developing Content-Area Literac
 
 `q3 · i1` · `causal · r?`
 
-Year-2 student survey impacts in the cluster RCT (Exhibit 4, N = 11,456–11,463): metacognitive conversations ES = 0.21 (p = .004) and integration of content and literacy activity ES = 0.18 (p = .009); reader identity ES = 0.04 and other domains were not significant.
+Year-2 student survey impacts in the cluster RCT (Exhibit 4, N = 11,456–11,463): metacognitive conversations ES = 0.21 (p = .004) and integration of content and literacy activity ES = 0.18 (p = .009); reader identity ES = 0.04 and other domains were not significant in the full sample. Among subgroups, the article reports significant impacts on class-discussion participation and class time spent reading for science students, and on variety of reading material for history students.
 
 > "RAISE produced positive and statistically significant impacts on the full sample of students in two student mediating outcome domains that are hallmarks of the Reading Apprenticeship framework"
 

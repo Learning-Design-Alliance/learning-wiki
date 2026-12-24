@@ -48,4 +48,3 @@ Manual categorisation of free-text feedback from the INT group showed "sentiment
 - [Prior cardiological clerkship experience distinguished students' sentiment toward the eye-tracking videos with CRR](clerkship-predicts-positive-video-sentiment.md) — related
 - [The synchronised EYE-ECG2 video produced a moderate but nonsignificant tendency toward better ECG interpretation performance than training as usual](eye-ecg2-video-nonsignificant-tendency.md) — related
 - [Most students responded positively to video recording and feedback: 66% of open-ended survey comments were positive, and three quarters agreed the video provided an authentic picture of their skills (M = 4.0, SD = 1.47)](positive-student-perceptions-video-feedback.md) — related
-- [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](ejs-u-tube-simulation-positive-survey-feedback.md) — related

@@ -241,7 +241,7 @@ The added studies are all from college courses, so the middle school part of the
 - [Students working mostly from home and primarily taking quizzes (cluster C5) do not show improved performance](home-quiz-use-no-performance-gain.md) — reports the opposite
 - [The clicker question bank also works well as a source of quiz and test questions, revealed by the pandemic shift online](clicker-bank-repurposed-for-online-quizzes.md) — related
 - [Students preferred a participation-only clicker grade over grades crediting correctness](participation-only-clicker-grading-preferred.md) — related
-- [Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
+- [A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
 - [Critical reflection during peer evaluation of peer presentations does not significantly improve quiz performance in a physics senior seminar](critical-reflection-peer-evaluation-no-quiz-gain.md) — related
 - [In an online learning experiment, students using SensEmo scored 40.0% higher on comprehension quizzes than students without it](sensemoo-online-quiz-40-percent-higher.md) — related
 - [Weeks with LLM-generated multiple-choice retrieval practice produced significantly higher quiz scores than weeks without retrieval practice in college data science courses (r = 0.5860)](llm-generated-retrieval-practice-higher-quiz-accuracy.md) — a narrower finding that bears on this claim

@@ -46,7 +46,6 @@ Administration of the 25 multiple-choice Mechanics Readiness Test (Snyder and Me
 
 
 ## Related Claims
-- [Many children enter kindergarten without the foundational mathematics skills needed to succeed](children-enter-kindergarten-without-foundational-math-skills.md) — a broader claim this one bears on
 - [Many U.S. students enter elementary school with poor math skills](many-students-enter-school-poor-math-skills.md) — a broader claim this one bears on
 - [Students from poor families lag behind more affluent peers in early elementary math performance](poor-families-lag-affluent-peers-early-math.md) — related
 - [Children from low-income families enter kindergarten one full standard deviation (15 standard score points) behind higher-income peers in literacy and mathematics (ECLS-K, attributed to Zill & West, 2001)](ecls-kindergarten-literacy-math-gap-one-sd.md) — related

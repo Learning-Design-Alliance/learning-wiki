@@ -19,7 +19,7 @@ sources:
 # Early Childhood Longitudinal Study, Kindergarten Class of 1998-1999 (ECLS-K)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 ECLS-K is a nationally representative longitudinal dataset tracking children from kindergarten through elementary school, conducted by the National Center for Education Statistics within the U.S. Department of Education's Institute of Education Sciences.
@@ -32,7 +32,7 @@ ECLS-K is a nationally representative longitudinal dataset tracking children fro
 
 ### Claims
 - [At the end of first grade, children whose kindergarten entry was delayed were behind their classmates who began kindergarten on time in math](../claims/delayed-entrants-behind-in-math-first-grade.md) [+W]
-- [At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time](../claims/delayed-entrants-slightly-higher-reading-first-grade.md) [+W]
+- [At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time](../claims/delayed-entrants-slightly-higher-reading-first-grade.md) [+W]
 - [In fall 1998, five percent of children were repeating kindergarten and six percent were attending kindergarten for the first time despite being age-eligible a year earlier](../claims/five-percent-repeating-six-percent-delayed-kindergarten-1998.md) [+W]
 - [At the end of first grade, children who repeated kindergarten had lower reading and math knowledge and skills than children who started on time](../claims/repeaters-lower-reading-math-end-first-grade.md) [+W]
 - [The ECLS-K longitudinal science scale spans only third through eighth grade because the science assessment is not comparable to the K-1 general knowledge assessment](../claims/ecls-k-science-scale-spans-grades-3-8.md) [+M]
@@ -75,7 +75,7 @@ The Early Childhood Longitudinal Study, Kindergarten Class of 1998-1999 is the n
 ## Claims
 
 - [At the end of first grade, children whose kindergarten entry was delayed were behind their classmates who began kindergarten on time in math](../claims/delayed-entrants-behind-in-math-first-grade.md) [+W]
-- [At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time](../claims/delayed-entrants-slightly-higher-reading-first-grade.md) [+W]
+- [At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time](../claims/delayed-entrants-slightly-higher-reading-first-grade.md) [+W]
 - [In fall 1998, five percent of children were repeating kindergarten and six percent were attending kindergarten for the first time despite being age-eligible a year earlier](../claims/five-percent-repeating-six-percent-delayed-kindergarten-1998.md) [+W]
 - [At the end of first grade, children who repeated kindergarten had lower reading and math knowledge and skills than children who started on time](../claims/repeaters-lower-reading-math-end-first-grade.md) [+W]
 

@@ -121,8 +121,8 @@ At a polytechnic in Singapore, 223 second-year students rated how far their immu
 | [Peets et al. 2010](https://doi.org/10.1186/1472-6920-10-70) | q3 · causal · r2 | i? | this claim |
 | [De Rijdt et al. 2011](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | this claim |
 | [Chng et al. 2011](https://doi.org/10.1007/s10459-011-9282-7) | q2 · associational · r2 | i? | this claim |
-| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
-| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | Gordon 2018 | q2 · associational · r2 | i? | [CPS mentor teachers were more qualified than other teachers, but their qualifications were](cps-mentor-teachers-more-qualified-qualifications-unrelated-to-outcomes.md) (supports) |
 <!-- synthesis:end -->
 

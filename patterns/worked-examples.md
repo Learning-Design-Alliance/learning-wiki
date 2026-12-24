@@ -120,7 +120,7 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 
 ## Claims
 
-- [Pedagogical-criterion breakdown shows worked examples in only about 42% of responses, the weakest criterion despite 312 practice problems in the knowledge base](../claims/algorag-worked-example-retrieval-42-percent.md) [-W]
+- [Only about 42% of AlgoRAG's responses included a worked example, the lowest of the five rubric criteria reported, despite 312 practice problems in the knowledge base](../claims/algorag-worked-example-retrieval-42-percent.md) [-W]
 - [Prior knowledge and working memory capacity did not moderate the worked example effect](../claims/no-prior-knowledge-wmc-moderation-worked-examples.md) [~W]
 - [Worked examples improved the exchange of relevant information in collaborative diagnostic reasoning more than problem solving did, in the initial-situation and hypothesis-generation steps, but not the diagnostic outcome](../claims/worked-examples-improve-information-exchange-process.md) [+W]
 - [Across two studies that differed in the duration of the initial problem-solving phase, the PS-I versus WS-I transfer advantage reversed](../claims/ps-phase-duration-reverses-ps-i-ws-i-transfer.md) [~W]

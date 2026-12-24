@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: douglas-biber-2011
-    resource: "https://www.ets.org/toefl"
-    title: "Douglas Biber, Tatiana Nekrasova, and Brad Horn. (2011). The Effectiveness of Feedback for L1-English and L2-Writing Development: A Meta-Analysis. ETS Research Report RR-11-05. https://www.ets.org/toefl"
+    resource: "https://eric.ed.gov/?id=EJ1111175"
+    title: "Douglas Biber, Tatiana Nekrasova, and Brad Horn. (2011). The Effectiveness of Feedback for L1-English and L2-Writing Development: A Meta-Analysis. ETS Research Report RR-11-05. https://eric.ed.gov/?id=EJ1111175"
     author: Douglas Biber, Tatiana Nekrasova, and Brad Horn
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Douglas Biber 2011
 
-Douglas Biber, Tatiana Nekrasova, and Brad Horn. (2011). The Effectiveness of Feedback for L1-English and L2-Writing Development: A Meta-Analysis. ETS Research Report RR-11-05. https://www.ets.org/toefl
+Douglas Biber, Tatiana Nekrasova, and Brad Horn. (2011). The Effectiveness of Feedback for L1-English and L2-Writing Development: A Meta-Analysis. ETS Research Report RR-11-05. https://eric.ed.gov/?id=EJ1111175
 
 `q3 · i2` · `quant-synthesis · r2`
 

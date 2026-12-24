@@ -38,7 +38,7 @@ The article argues that dynamic assessment is slowly embraced because "teachers 
 
 ## Claims
 
-- [Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students](../claims/dynamic-assessment-improves-elementary-math-achievement.md) [+W]
+- [A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level](../claims/dynamic-assessment-improves-elementary-math-achievement.md) [+W]
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](../claims/static-assessment-misses-emerging-functions.md) [+W]
 - [Dynamic assessment reflects young children's learning potential more accurately than static tests, especially with minority and learning disabled children](../claims/da-more-accurate-than-static-tests-young-children.md) [+W]
 - [The number of prompts children needed during training predicted mathematics and technical reading achievement, while static pre- and post-test scores did not](../claims/prompt-count-predicts-math-reading.md) [+W]

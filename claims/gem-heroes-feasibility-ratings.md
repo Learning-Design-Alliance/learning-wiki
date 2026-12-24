@@ -66,6 +66,5 @@ Study 2 feasibility ratings (intervention n = 22, control n = 28) on the same fa
 ## Related Claims
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Both competitive and collaborative MAR game modes are highly enjoyable and easy to use for primary school children, with no significant differences between modes](mar-modes-enjoyment-ease-no-difference.md) — related
-- [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](board-game-high-engagement-enjoyment-attendance.md) — related
 - [In Study 1, intervention-group children playing Gem Heroes were significantly more likely to increase Marshmallow Test wait times from baseline to post-test than controls](gem-heroes-study1-marshmallow-increase.md) — related

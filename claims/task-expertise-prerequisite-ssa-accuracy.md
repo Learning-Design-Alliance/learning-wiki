@@ -52,6 +52,6 @@ Narrative review reflection: the authors propose, with hedging, that "students�
 - [Substantial research exists on SSA accuracy, with known influencing factors and teaching implications](ssa-accuracy-substantial-research-base.md) — a broader claim this one bears on
 - [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — a broader claim this one bears on
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [SSA works differently for different types of students, with particular challenges in helping lower performers](ssa-differential-effects-lower-performers.md) — related
 - [A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection](sa-alone-insufficient-for-performance.md) — related

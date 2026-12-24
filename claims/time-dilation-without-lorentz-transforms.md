@@ -46,6 +46,6 @@ Analytical argument in Section II.B: time dilation follows directly from the two
 
 ## Related Claims
 - [A metric-first approach to special relativity lets students accomplish much using a single map-frame rather than dual frames](metric-first-single-map-frame.md) — possibly the same claim (merge candidate)
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](textbooks-fail-postulate-attribution.md) — related
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](textbooks-fail-postulate-attribution.md) — related
 - [The one-postulate derivation yields Lorentz transformations without the distracting sense of paradox of conventional presentations](one-postulate-derivation-avoids-paradox.md) — related

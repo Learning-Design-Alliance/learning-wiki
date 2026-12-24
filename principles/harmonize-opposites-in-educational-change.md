@@ -35,7 +35,7 @@ sources:
 # Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (49 for, 13 mixed, 2 against) · 68 studies (36 causal, 11 review, 9 theoretical, 8 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 68 report an effect size · 53 claims rest on one study
+> **Evidence** · 64 claims (48 for, 14 mixed, 2 against) · 68 studies (36 causal, 11 review, 9 theoretical, 8 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 68 report an effect size · 53 claims rest on one study
 
 ## Conditional relationship
 
@@ -158,7 +158,7 @@ Claims the earlier page cited that the model above does not use; each is context
 - [Nursing students given integrated training (simulation plus critical thinking strategies) scored higher on an OSCE than students given simulation-only training](../claims/integrated-training-higher-osce-performance.md) [+W] — attached 2026-11-09 from Zarifsanaiey N et al. (2016), which proposed "Integrate simulation with critical thinking strategies rather than using simulation alone for clinical skills training"; tests this page's relationship.
 - [Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference](../claims/interactive-beats-reproductive-low-prior-knowledge-anatomy.md) [+W] — attached 2026-11-10 from Löffler Sabine et al. (2011), which proposed "Combine interactive and reproductive approaches when designing e-learning materials for non-physician healthcare professionals".
 - [Organisers of a simulated-outbreak exercise report that dynamical epidemiologists practised empirical skills and classical epidemiologists learned systems thinking](../claims/mmf-exercise-cross-tradition-skill-development.md) [+W] — attached 2026-11-10 from Bellan Steve E. et al. (2012), which proposed "Integrate classical and dynamical epidemiology in training rather than teaching the fields separately"; the organisers' observation, with nothing measured.
-- [FCP produced significantly higher post-test scores than CTM for rational expressions, while CTM produced significantly higher scores for factorization](../claims/fcp-beats-ctm-rational-expressions-loses-factorization.md) [+W] — attached 2026-11-19 from Karjanto et al. (2022), which proposed "Marry excellent lecturing with active learning approaches rather than abandoning the conventional teaching method entirely".
+- [In a two-class comparison in college algebra, the flipped class scored higher than the conventionally taught class on rational expressions but lower on factorization](../claims/fcp-beats-ctm-rational-expressions-loses-factorization.md) [+W] — attached 2026-11-19 from Karjanto et al. (2022), which proposed "Marry excellent lecturing with active learning approaches rather than abandoning the conventional teaching method entirely".
 - [Most dental students said they prefer an integrated approach combining theoretical and practical teaching for TMJ topics, though no integrated condition was tested](../claims/integrated-approach-preferred-tmj-topics.md) [+W] — attached 2026-12-23 from Beyza Betul Sencan (2026), which proposed "Combine theoretical and practical teaching when covering complex anatomical and clinical topics, since students perceive each as complementary".
 
 ## Objective and learner-valued goal
@@ -185,12 +185,12 @@ Combining two methods, the share of time each gets, the order of the two, and th
 - [Peer teaching effectiveness varies by ultrasound application and student prior knowledge, with faculty favored for complex applications and novices](../claims/peer-teaching-limits-complex-applications-novices.md) [~W]
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](../claims/pbl-lbl-increases-knowledge-scores-china.md) [+W]
 - [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](../claims/pbl-alone-higher-excellence-than-pbl-lbl-combination.md) [-W]
-- [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [-W]
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [-W]
 - [Sixth graders taught short stories with a cognitive-oriented or a reader-response approach gained knowledge only of the procedures their own approach taught](../claims/approach-matched-gains-only.md) [+W]
 - [Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition](../claims/combined-condition-only-outperformed-control-chemistry.md) [+W]
 - [Component-level retention shows the same pattern: LTM superior except knowledge, where the traditional method is superior](../claims/ltm-component-retention-pattern.md) [+W]
 - [LTM outperforms the traditional method on comprehension, application and skills achievement, but the traditional method is superior on the knowledge component](../claims/ltm-component-achievement-pattern.md) [+W]
-- [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](../claims/combined-instruction-best-for-attitudes.md) [+W]
+- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](../claims/combined-instruction-best-for-attitudes.md) [~W]
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](../claims/balanced-knowledge-policy-task-distribution.md) [+W]
 - [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
 

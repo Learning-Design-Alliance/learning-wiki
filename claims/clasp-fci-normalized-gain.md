@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.1205.6970"
     title: "Potter, W., Webb, D., West, E., Paul, C., Bowen, M., Weiss, B., Coleman, L., & De Leone, C. (2012). Sixteen years of Collaborative Learning through Active Sense-making in Physics (CLASP) at UC Davis. https://arxiv.org/abs/1205.6970 [doi:10.48550/arxiv.1205.6970](https://doi.org/10.48550/arxiv.1205.6970)"
     author: "Potter, W., Webb, D., West, E., Paul, C., Bowen, M., Weiss, B., Coleman, L., & De Leone, C."
-    q: 2
-    i: 2
+    q: 1
+    i: "?"
     kind: design
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` FCI pre/post testing of 898 students in four groups (1999-2001) yielded an average pretest of 31% correct and an average normalized gain of 0.39 ± 0.01, which the authors place above Hake's traditional-course range (0.24 ± 0.03) and in the middle of the interactive-engagement range. [→ Potter 2012](#potter-2012)
+`q1 i?` FCI pre/post testing of 898 students in four groups (1999-2001) yielded an average pretest of 31% correct and an average normalized gain of 0.39 ± 0.01, which the authors place above Hake's traditional-course range (0.24 ± 0.03) and in the middle of the interactive-engagement range. [→ Potter 2012](#potter-2012)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Potter, W., Webb, D., West, E., Paul, C., Bowen, M., Weiss, B., Coleman, L., & De Leone, C. (2012). Sixteen years of Collaborative Learning through Active Sense-making in Physics (CLASP) at UC Davis. https://arxiv.org/abs/1205.6970 [doi:10.48550/arxiv.1205.6970](https://doi.org/10.48550/arxiv.1205.6970)
 
-`q2 · i2` · `design · r2`
+`q1 · i?` · `design · r2`
 
 FCI administered as pre-test at the start of CLASP A and post-test at the end of CLASP B to 898 students across four groups in 1999-2001. The article notes the FCI was never administered to Physics 5, so the traditional-course comparison uses Hake's published gain of 0.24 ± 0.03.
 
@@ -80,7 +80,7 @@ FCI administered as pre-test at the start of CLASP A and post-test at the end of
 - [One case-study student who engaged in self-regulated learning improved from 18-24% below the class average on early tests to 6% below by the fourth test, with an FCI normalized gain of 0.70 versus 0.34 for students with similar scientific reasoning scores.](case-study-self-regulated-learner-exceeded-expectations.md) — related
 - [A majority of students do not develop a Newtonian view of force and motion after traditional instruction](majority-no-newtonian-view-traditional-instruction.md) — related
 - [P3 students earn FMCE normalized gains of 0.60, above the 0.10-0.35 range of traditional lecture-based instruction at MSU and comparable to other transformed interactive engagement classrooms.](p3-fmce-normalized-gain-060.md) — related
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](ipls-biological-focus-no-fci-decrease.md) — related
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](ipls-biological-focus-no-fci-decrease.md) — related
 - [Calculus Concept Inventory questions appear trivial to experts but students in lecture courses score poorly, mirroring the Force Concept Inventory](cci-modeled-after-fci-lecture-students-score-poorly.md) — related
 - [Introductory physics and astronomy students achieve comparable FCI conceptual gains on force concepts, despite differing attitudes](fci-conceptual-gains-comparable.md) — related
 - [The online introductory mechanics course achieved an FCI learning gain of 0.55 (d = 1.3) using matched data in Spring 2019.](iolab-online-mechanics-fci-gain-0-55.md) — related

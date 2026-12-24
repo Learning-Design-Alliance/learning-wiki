@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster
-description: Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster
+title: "Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects"
+description: "Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects"
 id: small-group-research-projects-successful-cosmos-cluster
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-22
 sources:
   - id: cooksey-2010
     resource: "https://doi.org/10.48550/arXiv.1011.0752"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster
+# Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors report that their emphasis on small-group research projects, supported by a high staff-to-student ratio, was one of the most unique and successful aspects of the cluster. [→ Cooksey 2010](#cooksey-2010)
+`q1 i?` The authors, who designed and taught the course, judge that their emphasis on small-group research projects, in which an advisor worked with two or three students for 20 to 30 hours, was one of the most unique and successful aspects of the cluster. [→ Cooksey 2010](#cooksey-2010)
 
 ## Evidence
 

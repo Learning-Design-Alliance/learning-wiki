@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (25 for, 22 mixed, 6 against) · 46 studies (17 causal, 11 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 46 report an effect size · 50 claims rest on one study
+> **Evidence** · 52 claims (25 for, 21 mixed, 6 against) · 45 studies (17 causal, 10 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 45 report an effect size · 49 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -52,7 +52,6 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Rationale-first evaluation improves depth alignment under the initial rubric but yields only limited gains for openness](../claims/rationale-first-limited-gains-openness.md) [~W]
 - [Rubric-enhanced prompting (Variant 2) raises LLM assigned scores relative to the no-rubric baseline, with model-specific gaps at particular taxonomy levels](../claims/rubric-prompting-raises-llm-assigned-scores.md) [+W]
 - [Removing detailed rubric explanations from prompts improved grading accuracy across all approaches in an ablation study](../claims/simplified-prompts-outperform-detailed-rubrics.md) [-W]
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](../claims/within-judge-stability-llm-rubric.md) [~W]
 - [Rubric performance level order shapes visual reading patterns—students attend most to the level presented first—but does not affect verbal references or performance](../claims/rubric-level-order-shapes-visual-reading-patterns.md) [~W]
 - [Law students overestimated their writing performance when self-assessing against the formal rubric](../claims/law-students-overestimate-rubric-self-assessment.md) [~W]
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](../claims/ml-and-research-informed-rubrics-assess-comparably.md) [~W]
@@ -63,7 +62,7 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](../claims/rubrics-enhance-grading-consistency-dental-education.md) [+W]
 - [Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias](../claims/reviewer-training-rubrics-reduce-bias.md) [+W]
 - [Rubric-guided grading pipelines can approach human-level agreement when explicit rubrics, exemplars, and calibration are used](../claims/rubric-guided-grading-human-agreement.md) [~W]
-- [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](../claims/observation-scores-reliable-overall-not-dimension.md) [~W]
+- [Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)](../claims/observation-scores-reliable-overall-not-dimension.md) [~W]
 - [Study 2 PT-section gains appeared on the evidence, conclusion, and completeness rubric dimensions but not on alternatives](../claims/study2-dimension-level-gains.md) [~W]
 - [Inter-rater reliability of the GOALS total score was good (ICC = 0.795) in blinded porcine cholecystectomy assessment](../claims/goals-good-inter-rater-reliability-porcine-model.md) [+W]
 - [Model choice, prompting configuration, and rubric component all significantly affect LLM-human agreement, with significant interactions](../claims/mixed-effects-model-significant-main-and-interaction-effects.md) [~W]

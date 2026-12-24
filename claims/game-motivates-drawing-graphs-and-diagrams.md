@@ -47,5 +47,5 @@ Authors' observation that game play spontaneously elicited graph and diagram dra
 ## Related Claims
 - [Drawing physical terms helps students develop deeper understanding of the concepts behind the terms](drawing-terms-deepens-physics-concept-understanding.md) — related
 - [Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback](circuit-diagram-visualization-step.md) — related
-- [Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic diagram](prompting-diagrams-expert-like-diagram-use.md) — related
+- [On one of two electric force and field problems, students told to draw a diagram drew expert-like diagrams more often than students given no instruction (66% versus 41%), and many students given a basic diagram left it unmodified](prompting-diagrams-expert-like-diagram-use.md) — related
 - [Students often draw wave function diagrams from memory or memorized procedures without a qualitative feel for the physics](wave-function-sketches-drawn-from-memory.md) — related

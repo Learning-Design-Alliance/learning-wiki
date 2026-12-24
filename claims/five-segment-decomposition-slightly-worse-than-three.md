@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition
-description: The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition
+title: "LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons"
+description: "LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons"
 id: five-segment-decomposition-slightly-worse-than-three
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition
+# LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The five-segment approach, the highest level of task decomposition, performed slightly worse than the three-segment approach in human ratings. [→ Jionghao Lin 2025](#jionghao-lin-2025)
+`q2 i?` The five-segment approach, the highest level of task decomposition, was rated slightly lower on average than the three-segment approach (13.33 against 14.67) across three lessons, with no significance test. [→ Jionghao Lin 2025](#jionghao-lin-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jionghao Lin, Jiarui Rao, Sandy Yiyang Zhao, Yuting Wang, Ashish Gurung, Amanda 
 
 `q2 · i?` · `design · r2`
 
-Human rating study of LLM-generated lessons across segmentation levels (Table 1 average ratings: three segments 14.67, five segments 13.33). The authors state the five-segment approach "performed slightly worse than the three-segment approach."
+Human rating study of LLM-generated lessons across segmentation levels (Table 1 average ratings: three segments 14.67, five segments 13.33). Each average covers three lessons, and no significance test is reported. The authors say the gap may come from too much decomposition or from inconsistent ratings.
 
 > "Interestingly, the five-segment approach (Five Seg.), which represents the highest level of task decomposition, performed slightly worse than the three-segment approach."
 

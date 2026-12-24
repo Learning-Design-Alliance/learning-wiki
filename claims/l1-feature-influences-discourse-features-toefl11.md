@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Removing native language (L1) sharply degrades discourse-feature scoring on TOEFL11 but not on FCE
-description: Removing native language (L1) sharply degrades discourse-feature scoring on TOEFL11 but not on FCE
+title: "Removing native language (L1) as a feature lowers scoring accuracy for separate discourse-feature groups on TOEFL11, but barely changes the full model and has no significant effect on FCE"
+description: "Removing native language (L1) as a feature lowers scoring accuracy for separate discourse-feature groups on TOEFL11, but barely changes the full model and has no significant effect on FCE"
 id: l1-feature-influences-discourse-features-toefl11
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Removing native language (L1) sharply degrades discourse-feature scoring on TOEFL11 but not on FCE
+# Removing native language (L1) as a feature lowers scoring accuracy for separate discourse-feature groups on TOEFL11, but barely changes the full model and has no significant effect on FCE
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` On FCE, removing prompt and native language did not have a significant effect on feature-group results. [→ Sowmya Vajjala 2016](#sowmya-vajjala-2016)
+`q2 i?` On TOEFL11, models built on one discourse-feature group lost about 4 to 13 percentage points of accuracy when native language was removed, against about 2 to 3 points for all discourse features combined and almost none for the full feature set; on FCE, removing prompt and native language had no significant effect. [→ Sowmya Vajjala 2016](#sowmya-vajjala-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Sowmya Vajjala. (2016). Automated assessment of non-native learner essays: Inves
 
 `q2 · i?` · `associational · r2`
 
-FCE feature-group experiments built three models per group (all features, excluding prompt, excluding native language); removing prompt and native language had no significant effect on FCE results.
+The study trained scoring models on two sets of essays by non-native English writers and removed prompt and native language as features. On a balanced TOEFL11 subset (1,069 essays at each of three levels), accuracy without native language fell from 48.7% to 36.0% for discourse connectives and from 56.8% to 52.4% for word overlap, but only from 61.8% to 59.2% for all discourse features combined and from 73.1% to 73.0% for the full feature set. On FCE (1,141 training and 97 test essays), removing prompt and native language had no significant effect; the author notes that FCE has too many native languages with too few essays each to be well suited to testing this.
 
 > "However, in all the cases, removing prompt and native language did not have a signiﬁcant effect on the results."
 

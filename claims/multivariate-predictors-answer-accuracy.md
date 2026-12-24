@@ -47,7 +47,7 @@ Multivariable linear regression at the individual student level (n = 1,048) with
 ## Related Claims
 - [Student engagement score shows the strongest association with in-class quiz answer accuracy among behavioral indicators](engagement-score-strongest-predictor-answer-accuracy.md) — related
 - [Examination-based assessment format is positively associated with answer accuracy compared with non-examination-based format](examination-format-associated-answer-accuracy.md) — related
-- [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — related
+- [LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — related
 - [A three-predictor regression model (Source, APTTD, positive emotion) explains 32% of variance in group project grades](regression-model-32-percent-variance-grades.md) — related
 - [SOC is the strongest independent predictor of GPA in simultaneous regression, with female gender and nursing major also significant](soc-strongest-regression-predictor-gpa.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
