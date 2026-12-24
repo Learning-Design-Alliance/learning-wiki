@@ -45,4 +45,3 @@ Authors' observational analysis of the summer school, where expert and young tea
 
 
 ## Related Claims
-- [Applications to the summer school increased up to double the available positions, which the authors attribute to its active and cooperative learning](pigelleto-applications-doubled-positions.md) — related

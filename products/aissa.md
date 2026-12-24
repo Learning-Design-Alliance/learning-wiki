@@ -23,7 +23,6 @@ AISSA is a web-based platform developed by Alvaro Becerra et al. that extracts p
 
 ### Claims
 
-- [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](../claims/aissa-sus-usability-83.md) [+W]
 
 ## Related Products and Programmes
 

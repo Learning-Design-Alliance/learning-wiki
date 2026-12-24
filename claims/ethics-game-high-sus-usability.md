@@ -49,7 +49,6 @@ Usability evaluation (RQ3) using the standardized System Usability Scale in part
 - [The Ethics Quarter e-learning intervention achieves good usability among nurse managers (mean SUS 85.40)](ethics-quarter-good-usability-sus-85.md) — related
 - [The mobile game prototype received a high subjective usability score on the System Usability Scale](mobile-game-high-sus-usability-score.md) — related
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
-- [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](aissa-sus-usability-83.md) — related
 - [University students' software engineering ethics knowledge scores rose from pre-test to post-test after playing the Ethics Game, in one uncontrolled pre-post study](ethics-game-improves-se-ethics-knowledge.md) — related
 - [Students rated the Ethics Game as a useful educational tool, with a mean educational-experience rating of 3.87 out of 5](ethics-game-perceived-useful-educational-tool.md) — related
 - [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](ar-lorentz-force-sus-80-excellent-usability.md) — related

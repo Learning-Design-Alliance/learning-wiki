@@ -63,6 +63,8 @@ Same deployment, unfiltered sessions: the turn reduction "remains visible" but i
 > "While this reduction in conversational turns remains visible across the unfiltered dataset, the difference does not reach statistical significance (p= 0.63 ) due to the high variance from short, noisy interactions."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article prints two p values for the turns>=5 comparison: 0.0073 in the text and 0.0057 in Appendix M.
+
 Problems in the article itself, found on checking this page against it: The p value for fewer turns in conversations of five or more turns is printed as 0.0073 in the text and 0.0057 in Appendix M.
 
 ## Related Claims

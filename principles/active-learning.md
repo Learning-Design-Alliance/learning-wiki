@@ -147,7 +147,6 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [In Mead's lectures, meanings grow out of social intercourse and the child constructs meanings only in social process](../claims/meanings-grow-out-of-social-intercourse.md) [+W] — a philosophical position reconstructed from Mead's 1910–11 lectures, not a test; it agrees with the page's stance that what the learner does with content matters, but predicts no outcome.
 - [Mead holds that a method of thought cannot be transferred but must be gained through the learner's own abstractions](../claims/method-of-thought-cannot-be-transferred.md) [+W] — the same source; an argument for learner-generated abstraction, with no comparison behind it.
 - [Mead holds that the process of acquiring changes the thing acquired, making change of subject matter the rule](../claims/acquiring-changes-the-thing-acquired.md) [+W] — the same source; about the nature of subject matter rather than an activity's effect.
-- [Applications to the summer school increased up to double the available positions, which the authors attribute to its active and cooperative learning](../claims/pigelleto-applications-doubled-positions.md) [+W] — demand for one programme, attributed to active learning in the authors' own opinion; no learning outcome or comparison.
 - [Students rated the manual annotation activity as more effective than traditional lectures for understanding bias and reported increased motivation](../claims/annotation-more-effective-than-lectures-for-bias.md) [+W] — self-ratings from 43 students in two courses; learners' ratings are not a learning probe, and this runs the opposite way to [Learners in active classes felt they learned less](../claims/active-learning-felt-learning-paradox.md) [~W], so ratings cannot be relied on in either direction.
 - [QR faculty on several CSU campuses are incorporating active-learning and problem-solving pedagogies into redesigned entry-level math courses](../claims/active-learning-pedagogies-qr-redesign.md) [+W] — an implementation report from interviews: adoption, not outcomes.
 - [In the Python-based CS1 course at UofT, GATs produced no significant overall or topic-specific immediate performance effects](../claims/gats-no-immediate-performance-effect-uoft.md) [-W] — (not about this page) AI-generated program traces compared with another study resource in a flipped CS1 course; neither condition is a contrast of active tasks with listening.
@@ -397,7 +396,6 @@ In morning lectures the school implements active learning by having students do 
 
 ### Claims
 
-- [Applications to the summer school increased up to double the available positions, which the authors attribute to its active and cooperative learning](../claims/pigelleto-applications-doubled-positions.md) [+W]
 
 ## Related Principles
 

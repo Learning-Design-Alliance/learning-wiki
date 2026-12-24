@@ -62,7 +62,7 @@ Same correlational intent-enactment analysis, reporting null associations for le
 > "Common learning-oriented intentions – concept explanations, verification, step- by-step support – did not significantly predict their enacted codes (all|r|< .18, p > .10)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The behaviour codes are provisional: they were assigned by an AI model and human validation was still under way.
 
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes

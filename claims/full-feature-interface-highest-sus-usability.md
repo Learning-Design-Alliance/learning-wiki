@@ -50,5 +50,4 @@ Between-subjects experiment with six interface conditions (40 participants each;
 - [The full-feature interface produces the largest pre-test to post-test learning gain among the six interface conditions](full-feature-interface-largest-learning-gain.md) — related
 - [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — related
 - [The full-feature interface speeds task completion and lowers navigation entropy compared with the minimal control interface](interface-features-speed-completion-lower-entropy.md) — related
-- [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](aissa-sus-usability-83.md) — related
 - [Undergraduates' ratings of efficiency and dependability did not differ significantly between a conversational and a minimalist chatbot design](no-design-difference-ueq-efficiency-dependability.md) — related

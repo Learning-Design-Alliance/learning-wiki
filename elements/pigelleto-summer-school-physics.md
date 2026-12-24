@@ -39,7 +39,6 @@ The Pigelleto's Summer School of Physics is a four-day full-immersion residentia
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Applications to the summer school increased up to double the available positions, which the authors attribute to its active and cooperative learning](../claims/pigelleto-applications-doubled-positions.md) [+W]
 
 ## Related Elements
 

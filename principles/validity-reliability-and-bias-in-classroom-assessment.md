@@ -525,7 +525,7 @@ Content validity, construct validity, criterion validity, consistency across occ
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](../claims/starch-wide-variation-school-grades.md) [-W]
 - [Scored by generative AI, PISA-like creativity items showed a high-SES advantage only when students read the prompts themselves, a pattern hand-coding of the same items did not show](../claims/genai-scoring-replicates-ses-gap-patterns.md) [~W]
 - [Fully automated WCPM scores from Whisper V2 transcriptions closely align with expert human raters (correlation 0.98, average difference 4.82 WCPM)](../claims/automated-wcpm-correlates-098-human-raters.md) [+W]
-- [Removing native language (L1) sharply degrades discourse-feature scoring on TOEFL11 but not on FCE](../claims/l1-feature-influences-discourse-features-toefl11.md) [-W]
+- [Removing native language (L1) as a feature lowers scoring accuracy for separate discourse-feature groups on TOEFL11, but barely changes the full model and has no significant effect on FCE](../claims/l1-feature-influences-discourse-features-toefl11.md) [-W]
 - [Building c-rater scoring models with an automatically generated lexicon gave kappa comparable to manually built models in 11 of 12 scenarios](../claims/c-rater-automated-concept-scoring-comparable-kappa.md) [~W]
 - [The most accurate scorer showed no gender disparity but a small significant language-background disparity favoring foreign-language speakers](../claims/language-bias-favors-foreign-speakers-roberta-svm.md) [-W]
 - [Cronbach's alpha if-item-deleted analysis identifies constraints that reduce problem consistency](../claims/cronbach-alpha-if-deleted-constraint-analysis.md) [~W]
