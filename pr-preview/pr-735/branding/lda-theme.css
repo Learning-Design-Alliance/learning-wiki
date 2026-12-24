@@ -30,7 +30,7 @@
 [data-md-color-scheme="default"][data-md-color-primary="custom"] {
   --lda-lapis: #122FB2;
   --lda-glow-1: #E1DBFF;                 /* lavender, top right */
-  --lda-glow-2: #F7CBCB;                 /* pink, bottom left */
+  --lda-glow-2: #E1DBFF;                 /* the wiki's glow is lavender; the reports' is pink */
   --lda-rule: color-mix(in srgb, #122FB2 30%, transparent);
 
   --md-default-bg-color: #FFFBF5;
@@ -78,7 +78,7 @@
   --md-hue: 236deg;
   --lda-lapis: #C9C2FF;
   --lda-glow-1: #2B2470;
-  --lda-glow-2: #4A2340;
+  --lda-glow-2: #2B2470;
   --lda-rule: color-mix(in srgb, #C9C2FF 32%, transparent);
 
   --md-default-bg-color: #0B0E33;
@@ -163,7 +163,6 @@ body[data-md-color-primary="custom"] {
 .md-nav--primary .md-nav__item--section > .md-nav__link,
 .md-path,
 .md-footer-meta,
-.lt-header,
 .lt-footer {
   font-family: "DM Mono", ui-monospace, Menlo, monospace;
   text-transform: uppercase;
@@ -193,81 +192,43 @@ body[data-md-color-primary="custom"] {
 }
 
 /* ---------- Header ---------- */
-/* The page's own ground, translucent over the glow, with a hairline under it as on
- * learningdesignalliance.org; no coloured bar and no shadow. */
-[data-md-color-primary="custom"] .md-header,
-[data-md-color-primary="custom"] .lt-header {
-  background-color: color-mix(in srgb, var(--md-default-bg-color) 86%, transparent);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--lda-rule);
+/* The header and the footer bar are branding/lda-bar.css, shared with the reports and simulator sites. What is here is
+ * the wiki's own: the header stays in view, and carries a search box and, below the sidebar's width, a menu button. */
+header.lda-bar {
+  position: sticky;
+  top: 0;
+  z-index: 4;
   box-shadow: none;
 }
-/* The long-tail header's labels are smaller in DM Mono than the search field beside them, so
- * the row is a flex row, which centres them on it (the float on its form then does nothing). */
-[data-md-color-primary="custom"] .lt-header {
-  font-size: 0.68rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  row-gap: 0.4rem;
+header.lda-bar .lt-header-search {
+  margin: 0;
 }
-
-/* The theme's own title is hidden: the mark links to learningdesignalliance.org and .lda-home,
- * the wiki's name beside it, to the wiki's home, on both tiers (docs_hooks/two_tier.py). */
-.md-header__title {
+header.lda-bar .lda-menu {
   display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin: 0 -8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
 }
-
-/* One clean header row: the logo on the left; search, the palette toggle and the
- * links to the reports, the simulator and GitHub (.lda-out) as one cluster on the right. The
- * search box is the Pagefind form docs_hooks/two_tier.py inserts (the theme's own .md-search
- * went with lunr). DOM order is toggle, search, links; flex `order` puts search first and `margin-left: auto` pushes the cluster right. */
-.lt-header-search {
-  order: 1;
-  margin: 0 0 0 auto;
-  align-self: center;
+header.lda-bar .lda-menu svg {
+  width: 22px;
+  height: 22px;
 }
-.md-header__option {
-  order: 2;
-  margin-left: 0.4rem;
-}
-.lda-home,
-.lda-out {
-  font-family: "DM Mono", ui-monospace, Menlo, monospace;
-  font-size: 0.62rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.lda-home { margin: 0 1rem 0 0.4rem; }
-.lt-header .lda-home { margin-left: 0; }
-.lt-header .lda-out a { margin: 0; }
-.lda-out {
-  order: 3;
-  display: flex;
-  gap: 1.1rem;
-  margin: 0 0.4rem 0 0.8rem;
-}
-.lda-home:hover,
-.lda-out a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-/* Below the sidebar's width the menu button leads home, so the name gives way to the search box. */
 @media screen and (max-width: 76.24em) {
-  .lda-home { display: none; }
+  header.lda-bar .lda-menu { display: flex; }
 }
-/* On a phone the links take a row of their own, as on the reports and simulator sites. */
-@media screen and (max-width: 44.9375em) {
-  .md-header__inner { flex-wrap: wrap; }
-  .lda-out {
-    flex: 1 0 100%;
-    justify-content: space-between;
-    margin: 0;
-    padding: 0 0.4rem 0.45rem;
-  }
-  .lt-header .lda-out { padding: 0; }
+@media screen and (max-width: 1000px) {
+  header.lda-bar .lt-header-search { margin-left: auto; }
+}
+/* The footer bar covers the last lines of a column that runs to the window's foot. */
+.md-sidebar__inner {
+  padding-bottom: 40px;
 }
 
 /* Search: a field with a visible lapis border and its own fill, so it reads as something
@@ -305,29 +266,9 @@ body[data-md-color-primary="custom"] {
   outline-color: color-mix(in srgb, #C9C2FF 60%, transparent);
 }
 
-/* The marks are single-colour lapis fills, so on the navy ground they would all but
- * disappear. lda-monogram-dawn.svg is the same paths in lavender #C9C2FF; `content: url()`
- * swaps the rendered image without touching the markup mkdocs generates (and without a
- * second <img> that a screen reader would read twice). Paths are relative to this file. */
-[data-md-color-scheme="slate"] .md-logo img,
-[data-md-color-scheme="slate"] .md-nav__button.md-logo img,
-[data-md-color-scheme="slate"] .lt-logo img {
+/* The drawer's own mark is a lapis fill; on navy it is swapped for the lavender one. */
+[data-md-color-scheme="slate"] .md-nav__button.md-logo img {
   content: url("lda-monogram-dawn.svg");
-}
-
-/* The LDA monogram is wider than tall (96 x 62), so at Material's fixed 1.2rem logo height
- * it read as small type. A taller box keeps it legible beside the header controls. The
- * long-tail pages (build_longtail.py) carry the same mark at the same size, so the header
- * does not change as a reader moves between the two tiers. */
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg,
-.lt-logo img {
-  height: 1.7rem;
-  width: auto;
-}
-.lt-logo img { display: block; }
-.lt-header a.lt-logo {
-  margin-right: 1rem;
 }
 
 /* ---------- Footer ---------- */
@@ -358,9 +299,6 @@ body[data-md-color-primary="custom"] {
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
-.lda-footer-links {
-  display: block;
-}
 
 /* scripts/build_longtail.py writes the same footer line under its pages. */
 .lt-footer {
@@ -385,17 +323,6 @@ body[data-md-color-primary="custom"] {
  * built in the browser from one shared, cached file, so a long-tail page carries a script tag
  * rather than the menu. Wide screens show it as a sticky column beside the page, as the curated
  * pages show Material's sidebar; narrow ones open it from the header's Menu button. */
-.lt-nav-toggle {
-  display: none;
-  font: inherit;
-  color: inherit;
-  background: none;
-  border: 1px solid var(--lda-rule);
-  border-radius: 0.2rem;
-  padding: 0.2rem 0.5rem;
-  margin-right: 0.6rem;
-  cursor: pointer;
-}
 .lt-nav {
   font-size: 0.7rem;
   line-height: 1.5;
@@ -449,9 +376,9 @@ body[data-md-color-primary="custom"] {
   .lt-nav {
     flex: 0 0 12rem;
     position: sticky;
-    top: 1rem;
+    top: 60px;
     align-self: flex-start;
-    max-height: calc(100vh - 2rem);
+    max-height: calc(100vh - 92px);
     overflow-y: auto;
     padding: 1rem 0 2rem 1rem;
   }
@@ -460,9 +387,6 @@ body[data-md-color-primary="custom"] {
   }
 }
 @media screen and (max-width: 76.24em) {
-  .lt-has-nav .lt-nav-toggle {
-    display: inline-block;
-  }
   .lt-nav {
     display: none;
     padding: 0.6rem 1.2rem 0.8rem;
