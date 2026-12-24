@@ -66,4 +66,4 @@ The authors' own observation, based on numerous informal discussions with studen
 
 ## Related Claims
 - [After the AST1000F course, students' free associations with 'astronomy' shifted toward more technical concepts taught in the course](free-association-shift-toward-technical-astronomy-concepts.md) — related
-- [Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures](unexpected-dark-matter-discovery-icm-activity.md) — related
+- [In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters](unexpected-dark-matter-discovery-icm-activity.md) — related

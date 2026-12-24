@@ -13,7 +13,7 @@ sources:
   - id: guerreiro-2022
     resource: "https://eric.ed.gov/?id=EJ1348591"
     title: "Guerreiro, M., Barker, E., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591"
-    author: "Guerreiro, M., & Johnson, J."
+    author: "Guerreiro, M., Barker, E., & Johnson, J."
     q: 2
     i: "?"
     kind: causal

@@ -46,5 +46,4 @@ Survey ratings on 5-point agreement-scale items assessing feature perceptions am
 
 ## Related Claims
 - [Participants rate SOPHIE's actionable feedback highest among system features, above avatar realism](sophie-actionable-feedback-highest-rated-feature.md) — related
-- [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
 - [Informal programming learners rated the storytelling-centric system's overall user experience slightly positively on the UEQ-S](storytelling-system-ueq-s-slightly-positive.md) — related

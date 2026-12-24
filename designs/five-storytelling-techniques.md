@@ -39,7 +39,6 @@ The article enumerates five classroom techniques: scaffold building a story tied
 ### Claims
 - [Answer Focus Blocks Story Building](../claims/answer-focus-blocks-story-building.md) [+W]
 - [Students Fail To Value Stories](../claims/students-fail-to-value-stories.md) [+W]
-- [Essay Question Story Value Satisfactory Answers](../claims/essay-question-story-value-satisfactory-answers.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

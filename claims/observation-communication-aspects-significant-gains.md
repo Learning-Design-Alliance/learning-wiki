@@ -45,5 +45,5 @@ Per-aspect paired sample t-tests in Table 4 for the same 15 students; observatio
 
 
 ## Related Claims
-- [Science process skills of physics education students rose significantly from after three to after six guided inquiry practicum activities in a one-group pre-post comparison](guided-inquiry-practicum-improves-science-process-skills.md) — related
+- [Physics education students' questionnaire scores for science process skills were higher after six guided inquiry practicums than after three, in one class of 15 with no comparison group](guided-inquiry-practicum-improves-science-process-skills.md) — related
 - [The asking, hypothesis, investigation, classification, prediction and interpretation aspects rose from pre-test to post-test after additional practicum activities, but not significantly, in one uncontrolled pre-post study](six-other-sps-aspects-improved-not-significant.md) — possibly the same claim (merge candidate)

@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Replacing literal particle images with arbitrary, whimsical icons acts as a refutational prompt against the conception of particles as tiny solid objects, without requiring formal quantum mechanics. [→ Mientus 2026](#mientus-2026)
+`q1 i?` The authors argue, without testing it, that replacing literal particle images with arbitrary, whimsical icons acts as a refutational prompt against the conception of particles as tiny solid objects, without requiring formal quantum mechanics. [→ Mientus 2026](#mientus-2026)
 
 ## Evidence
 

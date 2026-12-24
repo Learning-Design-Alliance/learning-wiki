@@ -46,4 +46,4 @@ Design demonstration in the particle repulsion exercise, where the student imple
 
 ## Related Claims
 - [Comparing analytic with Euler and Euler-Cromer numerical solutions led students to quantify iteration error, which affected position but not velocity](analytic-versus-numerical-solution-error-activity.md) — related
-- [Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related
+- [The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related

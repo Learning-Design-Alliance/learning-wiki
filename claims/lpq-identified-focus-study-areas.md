@@ -45,7 +45,6 @@ Descriptive result for question Q11 in the 28-response survey. The article repor
 
 
 ## Related Claims
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](lpq-aided-lecture-comprehension.md) — related
 - [LPQs may have encouraged lecture attendance, but most students were neutral and other factors likely contributed more](lpq-attendance-other-factors-dominant.md) — related
 - [Students were mixed on whether LPQs should be used more frequently in lectures](lpq-frequency-increase-mixed-overuse-risk.md) — related
 - [LPQs showed limited positive impact on studying outside class, and students attending LPQ lectures more often did not feel LPQs encouraged out-of-class study](lpq-limited-out-of-class-study-impact.md) — related

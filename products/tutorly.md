@@ -22,7 +22,7 @@ Tutorly is an LLM-powered JupyterLab extension made by Wengxi Li et al. that tur
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast](../claims/tutorly-within-subject-post-test-gain.md) [+M]
+- [After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)](../claims/tutorly-within-subject-post-test-gain.md) [+M]
 
 ## Related Products and Programmes
 -

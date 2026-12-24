@@ -441,7 +441,6 @@ Content validity, construct validity, criterion validity, consistency across occ
 - [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school](../claims/gpa-test-scores-best-college-degree-prediction-el.md) [+W]
 - [Under the initial rubric with direct evaluation, machine raters systematically underestimate openness while relevance and clarity align near-perfectly](../claims/initial-rubric-openness-systematic-underestimation.md) [~W]
 - [Reading score distributions within A–F letter grades overlap heavily, so letter grades misrepresent the achievement of many individual students](../claims/letter-grades-hide-within-grade-score-variation.md) [+W]
-- [Inter-rater agreement among the 20 expert teachers was low, at or below chance across QM criteria](../claims/low-inter-rater-agreement-qm-criteria.md) [-W]
 - [LLMs use fewer extreme grades than human examiners, and ChatGPT raised lower grades and lowered higher ones, compressing grades toward the middle](../claims/llm-central-tendency-grade-compression.md) [~W]
 - [LLM-based scoring of Spanish argumentative writing achieves 60–80% per-item accuracy, slightly below human inter-rater agreement](../claims/llm-scoring-spanish-writing-60-80-accuracy-below-human-agreement.md) [~W]
 - [Performance assessments can be reliably scored when designed appropriately and used with other measures](../claims/performance-assessments-reliably-scoreable.md) [~W]

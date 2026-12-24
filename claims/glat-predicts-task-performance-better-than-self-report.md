@@ -60,7 +60,7 @@ Yueqiao Jin, Roberto Martinez-Maldonado, Dragan Gašević and Lixiang Yan. (2024
 
 `q2 · i?` · `associational · r2`
 
-The article reports that GLAT scores predicted performance on a GenAI chatbot-supported visual-analytics comprehension task better than the self-reported ChatGPT Literacy Scale, in an OLS regression controlling for baseline score and visualisation literacy (mini-VLAT) with 83 students. Detailed regression coefficients appear beyond the provided text.
+The article reports that GLAT scores predicted performance on a GenAI chatbot-supported visual-analytics comprehension task better than the self-reported ChatGPT Literacy Scale, in an OLS regression controlling for baseline score and visualisation literacy (mini-VLAT) with 83 students. GLAT scores were a significant predictor (β = 0.220, p = .040), while self-reported ChatGPT literacy was not (β = −0.159, p = .118); the article does not test the difference between the two coefficients. Visualisation literacy was the strongest predictor (β = 0.322, p = .004), and the model explained 32.1% of the variance.
 
 > "GLAT scores were found to be significant predictors of learners’ performanceinGenAI-supportedtasks,outperformingself-reportedmeasuressuchasperceived ChatGPT proficiency and demonstrating external validity."
 

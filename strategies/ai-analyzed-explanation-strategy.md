@@ -39,7 +39,7 @@ This strategy adapts existing multiple-choice or concept-inventory questions by 
 
 ## Claims
 
-- [In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.](../claims/ai-analyzed-explanations-proof-of-concept.md) [+W]
+- [In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy](../claims/ai-analyzed-explanations-proof-of-concept.md) [+W]
 - [Dewey's analysis of the second BCI question revealed misconceptions about gene dosage, dominance in homozygous organisms, and the functional roles of genes.](../claims/dewey-gene-deletion-analysis.md) [+W]
 - [The Dewey bot's analysis of student explanations of a genetic drift/diffusion BCI question identified misconceptions about directed movement, barriers, and direction in diffusion, with bot-estimated percentages.](../claims/dewey-genetic-drift-diffusion-analysis.md) [+W]
 - [Multiple-choice tests are intrinsically limited: unreflective distractors can be ignored and choosing the correct answer does not guarantee understanding.](../claims/multiple-choice-intrinsic-limits.md) [+W]

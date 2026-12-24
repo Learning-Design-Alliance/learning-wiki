@@ -45,6 +45,6 @@ Keyword tabulation of "Color context" and "Other color-context" responses (Table
 
 
 ## Related Claims
-- [A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding](minority-describe-color-coding-helpful.md) — related
+- [About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding](minority-describe-color-coding-helpful.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
 - [Color-coding linking equations with diagrams (Scheme 2) was the most favorably received scheme, and Scheme 1 (equations and definitions) was also favored over Scheme 3 (2D components)](scheme2-equations-diagrams-most-favored.md) — related

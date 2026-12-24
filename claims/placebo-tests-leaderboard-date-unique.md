@@ -47,4 +47,4 @@ Placebo tests re-running the quartile regressions with false change dates assign
 
 ## Related Claims
 - [In one uncontrolled pre-post study of a leaderboard change, performance among previously top-performing students fell 40 percent from prechange to postchange, while the pattern across the prechange performance distribution was monotonic](top-quartile-40-percent-decline-monotonic.md) — a narrower finding that bears on this claim
-- [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
+- [Pupils' use of a gamified Hijaiyah letter app peaked in week 3, when weekly leaderboard competitions were introduced, with diminishing returns afterwards](weekly-leaderboard-competition-engagement-peak.md) — related

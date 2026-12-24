@@ -65,5 +65,4 @@ VLM detection evaluation computed as agreement between the LLM's sticker descrip
 
 
 ## Related Claims
-- [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
 - [Participants liked the co-created stories (mean likability 8.61) and perceived them as coherent (mean coherence 8.28) on a 1-10 scale](icub-stories-liked-and-coherent-ratings.md) — related

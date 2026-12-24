@@ -11,10 +11,10 @@ evidence_strength: weak
 newest_evidence: 2024
 source_checked: 2026-10-19
 sources:
-  - id: davison-2024
+  - id: hashim-2024
     resource: "https://eric.ed.gov/?id=ED645334"
     title: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://eric.ed.gov/?id=ED645334"
-    author: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K."
+    author: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J."
     q: 2
     i: "?"
     kind: review

@@ -41,7 +41,7 @@ The article's practice recommendation is structured training programs that exten
 ## Claims
 
 - [Teachers cite a lack of professional development, especially infrequent or untailed training, as a major barrier to digital integration](../claims/lack-tailored-pd-barrier-digital-integration.md) [+W]
-- [Schools with structured and ongoing professional development programs show a 30% higher adoption rate of digital tools than schools without such programs](../claims/structured-pd-30-percent-higher-adoption.md) [+W]
+- [A study of 200 teachers reports a 30% higher adoption rate of digital tools in schools with structured, ongoing professional development, without saying how adoption was measured](../claims/structured-pd-30-percent-higher-adoption.md) [+W]
 
 ## Related Strategies
 

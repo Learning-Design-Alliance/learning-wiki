@@ -15,7 +15,7 @@ sources:
     title: "Zhongzhou Chen, Emily Frederick, Colleen Cui, Munaimah Khan, Christopher Klatt, Mercedith Huang, Shiyang Su. (2023). Reforming Physics Exams Using Openly Accessible Large Isomorphic Problem Banks created with the assistance of Generative AI: an Explorative Study. [doi:10.48550/arXiv.2310.14498](https://doi.org/10.48550/arXiv.2310.14498)"
     author: Zhongzhou Chen, Emily Frederick, Colleen Cui, Munaimah Khan, Christopher Klatt, Mercedith Huang, Shiyang Su
     q: 2
-    i: 3
+    i: "?"
     kind: causal
     rigour: 1
   - id: zhongzhou-chen-2023-2
@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` On exam 1, Q4 and Q8 had the highest correlation among all problem pairs (r = .43). [→ Zhongzhou Chen 2023](#zhongzhou-chen-2023)
+`q2 i?` On exam 1, Q4 and Q8 had the highest correlation among all problem pairs (r = .43). [→ Zhongzhou Chen 2023](#zhongzhou-chen-2023)
 `q2 i?` On exam 2, the open-bank problem Q6 correlated most strongly with the far transfer problem Q8 (r = .46), higher than all other between-problem correlations. [→ Zhongzhou Chen 2023 (2)](#zhongzhou-chen-2023-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Zhongzhou Chen, Emily Frederick, Colleen Cui, Munaimah Khan, Christopher Klatt, Mercedith Huang, Shiyang Su. (2023). Reforming Physics Exams Using Openly Accessible Large Isomorphic Problem Banks created with the assistance of Generative AI: an Explorative Study. [doi:10.48550/arXiv.2310.14498](https://doi.org/10.48550/arXiv.2310.14498)
 
-`q2 · i3` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Study 1 Pearson correlation analysis between exam problems, visualized as heatmaps (Figure 10). "Q4 and Q8 very clearly have the highest correlation among all problem pairs on the exam (r = .43)", contradicting the prediction of weak correlation under rote learning.
 

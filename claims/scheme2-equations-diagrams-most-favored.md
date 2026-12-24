@@ -64,6 +64,6 @@ Coding of Color-coding responses from the general color questions showed "over h
 
 
 ## Related Claims
-- [A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding](minority-describe-color-coding-helpful.md) — related
+- [About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding](minority-describe-color-coding-helpful.md) — related
 - [Students found the use of color in mathematical representations helpful in and of itself, with mathematical representations the most mentioned partial scheme across all questions](color-in-math-representations-most-mentioned.md) — related
 - [The reasons students gave for color's benefits were aligned with the study's motivations: separating/distinguishing information was the most popular reason, and specific reasons were as common as generic ones](reasons-for-color-benefit-aligned.md) — related

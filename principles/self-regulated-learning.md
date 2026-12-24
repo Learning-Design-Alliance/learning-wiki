@@ -194,7 +194,7 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 
 ## Claims
 
-- [BEAGLE's HIGH and LOW performer profiles differentiate by SRL strategy: HIGH performers allocate 72% of steps to PLANNING and MONITORING while LOW performers spend 50.8% trapped in ENACTING](../claims/beagle-profile-strategy-differentiation.md) [~W]
+- [In BEAGLE, a student simulator, runs set to a HIGH performer profile spent 72% of steps planning and monitoring, while runs set to a LOW profile spent 50.8% enacting](../claims/beagle-profile-strategy-differentiation.md) [~W]
 - [Within the AI-assisted group, the frequency of checking the AI's claims against sources predicted decision-making gains, with no students flagged for over-reliance](../claims/checking-ai-claims-predicts-gains.md) [+W]
 - [People less confident in their memory used more reminders than their performance justified; in Experiment 1 this held only without feedback, but in Experiment 2 it held in every group](../claims/confidence-predicts-offloading-no-feedback-only.md) [~W]
 - [Learners using a GenAI system issued prompts that offloaded tasks that may have been important for them to perform themselves, such as differentiating concepts and deciding what to learn](../claims/genai-prompt-offloading-learning-tasks.md) [-W]

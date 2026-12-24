@@ -67,4 +67,4 @@ Authors' account of iterative course refinement across cohorts, including expand
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](curricular-knowledge-enables-responsive-instructional-moves.md) — related
 - [Faculty report stretch models are widely seen as effective for developmental writing and function best when the same instructor and student cohort persist across semesters](stretch-models-same-instructor-cohort-across-semesters.md) — related
 - [Beta testing of the course led to design changes: dropping pre-briefing, focusing each session on one PEARLS element, and adding breakout-room individual feedback](beta-tests-shaped-sl-simulation-course-design.md) — related
-- [Popular-vote selection of peer-customer projects produced low idea diversity and was replaced by instructor curation](popular-vote-selection-issues.md) — related
+- [An instructor observed that popular vote picked similar peer-customer projects, and in the next offering chose mainly by instructor discretion](popular-vote-selection-issues.md) — related

@@ -72,7 +72,7 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 | [Kobayashi 2019](https://doi.org/10.1111/jpr.12221) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.56 (teaching with preparing-to-teach); g=0.35 (preparing-to-teach alone) | this claim |
 | [Cohen et al. 1982](https://doi.org/10.3102/00028312019002237) | q3 · quant-synthesis · r? | i? | this claim |
 | [Angxuan Chen 2024](https://doi.org/10.48550/arxiv.2412.15226) | q2 · causal · r1 | i3 | [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
-| [Xinming Yang 2025](https://doi.org/10.48550/arxiv.2508.05979) | q2 · causal · r1 | i? | [Learning-by-teaching an LLM improved assignment and project performance versus historical ](learning-by-teaching-llm-improves-assignments-projects.md) (qualifies) |
+| [Xinming Yang 2025](https://doi.org/10.48550/arxiv.2508.05979) | q2 · causal · r1 | i? | [An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts](learning-by-teaching-llm-improves-assignments-projects.md) (qualifies) |
 | [Fathima Ameen 2026](https://doi.org/10.1007/s41237-026-00294-9) | q2 · associational · r1 | i? | [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questi](kbr-predicts-tutor-posttest-conceptual-procedural.md) (qualifies) |
 <!-- synthesis:end -->
 

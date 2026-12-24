@@ -38,7 +38,7 @@ Because transfer from Newton's Race was limited to situations closely resembling
 
 ## Claims
 
-- [Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations](../claims/newtons-race-transfer-limited-to-game-like-situations.md) [+M]
+- [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](../claims/newtons-race-transfer-limited-to-game-like-situations.md) [+M]
 - [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](../claims/embedded-newtons-race-lesson-large-learning-gain.md) [+W]
 - [After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions](../claims/embedded-game-lesson-transfer-matches-game-related-performance.md) [+W]
 - [Fifteen minutes of playing Newton's Race produces a small but statistically significant improvement in children's conceptual understanding of Newtonian mechanics](../claims/newtons-race-small-significant-learning-effect.md) [+W]

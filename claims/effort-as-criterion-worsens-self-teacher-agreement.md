@@ -45,4 +45,3 @@ Meta-analytic comparison of mean common metrics for studies including versus exc
 
 
 ## Related Claims
-- [Inter-rater agreement among the 20 expert teachers was low, at or below chance across QM criteria](low-inter-rater-agreement-qm-criteria.md) — related

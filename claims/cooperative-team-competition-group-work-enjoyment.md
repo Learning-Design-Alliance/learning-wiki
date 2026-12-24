@@ -73,7 +73,6 @@ Authors' interpretation (type e) offered in the results and discussion, contrast
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — related
 - [Students preferred competitive TP environments, with 53% selecting individual competition with one clicker per student as the environment in which they learned best.](students-prefer-individual-competition-tp.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
-- [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](participants-found-leaderboard-competitive-enjoyable.md) — related
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
 - [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — related
 - [Cooperative-only and mixed cooperative-and-competitive games did not differ significantly on classroom climate; the article's results for engagement are inconsistent](game-mechanics-no-differential-effect.md) — related

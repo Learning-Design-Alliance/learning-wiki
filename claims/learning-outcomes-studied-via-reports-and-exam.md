@@ -69,4 +69,4 @@ Design statement from the abstract of a virtual lab manual for introductory phys
 
 ## Related Claims
 
-- [Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs](virtual-labs-effective-as-in-person-physics-labs.md) — related
+- [The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data](virtual-labs-effective-as-in-person-physics-labs.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding"
-description: "A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding"
+title: "About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding"
+description: "About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding"
 id: minority-describe-color-coding-helpful
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2411.14605"
     title: "Brianna S. Dillon Thomas, Scott Carr, and Siming Guo. (2024). The effect of color-coding on students' perception of learning in introductory mechanics. Originally published 2021. [doi:10.48550/arXiv.2411.14605](https://doi.org/10.48550/arXiv.2411.14605)"
     author: Brianna S. Dillon Thomas, Scott Carr, and Siming Guo
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2411.14605"
     title: "Brianna S. Dillon Thomas, Scott Carr, and Siming Guo. (2024). The effect of color-coding on students' perception of learning in introductory mechanics. Originally published 2021. [doi:10.48550/arXiv.2411.14605](https://doi.org/10.48550/arXiv.2411.14605)"
     author: Brianna S. Dillon Thomas, Scott Carr, and Siming Guo
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding
+# About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Just under 16% of all responses described a relevant color-coding scheme as helpful even though the schemes were never pointed out explicitly, and this proportion was consistent across survey questions. [→ Brianna S. Dillon Thomas 2024](#brianna-s-dillon-thomas-2024)
-`q2 i?` A little over a quarter of all responses (27%) found color used in specific physics contexts helpful even though they did not describe color-coding. [→ Brianna S. Dillon Thomas 2024 (2)](#brianna-s-dillon-thomas-2024-2)
+`q1 i?` Just under 16% of all responses described a relevant color-coding scheme as helpful even though the schemes were never pointed out explicitly, and this proportion was consistent across survey questions. [→ Brianna S. Dillon Thomas 2024](#brianna-s-dillon-thomas-2024)
+`q1 i?` A little over a quarter of all responses (27%) found color used in specific physics contexts helpful even though they did not describe color-coding. [→ Brianna S. Dillon Thomas 2024 (2)](#brianna-s-dillon-thomas-2024-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Brianna S. Dillon Thomas, Scott Carr, and Siming Guo. (2024). The effect of color-coding on students' perception of learning in introductory mechanics. Originally published 2021. [doi:10.48550/arXiv.2411.14605](https://doi.org/10.48550/arXiv.2411.14605)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Coding of survey responses for the stringent "Color-coding" Type category. The authors state "just under 16%" of all responses described a relevant scheme as helpful, a steady proportion across questions despite more specific probing; no statistical test is reported.
+Coding of anonymous open-ended survey responses from about 50 students in two one-semester cohorts, for the stringent "Color-coding" Type category. The authors state "just under 16%" of all responses described a relevant scheme as helpful, a steady proportion across questions despite more specific probing; no statistical test is reported. The percentages count responses, not students, and most of the questions asked about color.
 
 > "Across all responses, just under 16% described a relevant color-coding scheme as helpful. In contrast to the total proportion of responses which described any aspect of color as helpful, the proportion of “Color-coding” responses did not increase substantially with more specific probing into the use of color."
 
@@ -54,7 +54,7 @@ Coding of survey responses for the stringent "Color-coding" Type category. The a
 
 Brianna S. Dillon Thomas, Scott Carr, and Siming Guo. (2024). The effect of color-coding on students' perception of learning in introductory mechanics. Originally published 2021. [doi:10.48550/arXiv.2411.14605](https://doi.org/10.48550/arXiv.2411.14605)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 The conclusion reports that "a little over a quarter of all responses (27%)" found color in specific physics contexts helpful without describing color-coding; a descriptive result with no printed effect size or test.
 

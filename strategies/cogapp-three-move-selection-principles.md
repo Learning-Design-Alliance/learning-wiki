@@ -41,7 +41,7 @@ Tutorly's prompt engineering selects an appropriate mentor move by following thr
 
 - [Expert evaluators assessed Tutorly's prompt-pipeline controllability by annotating 277 dialogue messages against a hierarchical intent label scheme across three video topics](../claims/tutorly-controllability-277-messages.md) [+W]
 - [Tutorly's video segmentation by learning goal achieved 73.7% overall accuracy within a five-second margin, with accuracy decreasing for longer videos](../claims/tutorly-segmentation-accuracy-73-7.md) [+W]
-- [In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast](../claims/tutorly-within-subject-post-test-gain.md) [+W]
+- [After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)](../claims/tutorly-within-subject-post-test-gain.md) [+W]
 - [The emergent LLM coding pipeline reaches substantial agreement with expert human coding (Cohen's κ = 0.78, raw agreement 84%) on a stratified 10% sample](../claims/llm-discourse-coding-kappa-078-expert-agreement.md) [+W]
 
 ## Related Strategies

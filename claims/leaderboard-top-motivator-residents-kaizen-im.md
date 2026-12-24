@@ -48,7 +48,7 @@ Four focus groups of 17 residents who participated in round 1 of Kaizen-IM, audi
 ## Related Claims
 - [Residents answered a gamified medical knowledge competition heavily outside scheduled hours, with 28.8% of questions completed on weekends and 53.1% between 17:00 and 08:00.](kaizen-im-off-hours-engagement.md) — related
 - [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
-- [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
+- [Pupils' use of a gamified Hijaiyah letter app peaked in week 3, when weekly leaderboard competitions were introduced, with diminishing returns afterwards](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — reports the opposite
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
 - [Most students valued anonymous participation in Kahoot!, reporting reduced embarrassment and greater safety](kahoot-anonymity-valued-by-students.md) — reports the opposite

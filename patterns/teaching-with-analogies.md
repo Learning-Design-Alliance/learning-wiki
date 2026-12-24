@@ -109,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Reading an analogous story analog substantially increases production of the analogous solution to a transfer problem](../claims/story-analog-facilitates-analogous-solution.md) [+M]
 - [An a posteriori video analysis found the worksheet instructor used significantly more analogies, but a causal link between analogy use and students' Real-World Connections attitudes could not be confirmed](../claims/analogy-use-associated-real-world-connections.md) [~M]
 - [Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students](../claims/concept-map-study-higher-posttest-conceptual-knowledge.md) [~M]
-- [The tool generates informative text-based analogies from STEM concepts in preliminary trials](../claims/tool-generates-informative-text-analogies.md) [+W]
+- [In its developers' own trials, a GPT-4 tool wrote informative text analogies for STEM concepts, but its image versions often left out parts of the analogy](../claims/tool-generates-informative-text-analogies.md) [+W]
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md): a broader pattern for building understanding of a topic; Teaching with Analogies is a narrower lesson routine that routes understanding through a mapped second domain.

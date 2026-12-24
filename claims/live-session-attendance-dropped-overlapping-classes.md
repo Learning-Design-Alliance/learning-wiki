@@ -45,4 +45,3 @@ Observational lesson reported in the authors' Lessons Learnt section about the A
 
 
 ## Related Claims
-- [The 'Astronomy from Archival Data' project registered almost 1000 students from 25 countries for its virtual training course](astronomy-from-archival-data-1000-students-25-countries.md) — related

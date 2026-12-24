@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Over the long term, both high- and low-level tasks are similarly effective, with belief of understanding aligning with knowledge at follow-up only in the task groups
-description: Over the long term, both high- and low-level tasks are similarly effective, with belief of understanding aligning with knowledge at follow-up only in the task groups
+title: "About a month after an explainer video, students given low- or high-level tasks did not differ in belief of understanding, and belief matched knowledge only in the task groups"
+description: "About a month after an explainer video, students given low- or high-level tasks did not differ in belief of understanding, and belief matched knowledge only in the task groups"
 id: long-term-both-task-types-similarly-effective
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2512.02824"
     title: "Madeleine Hörnlein and Christoph Kulgemeyer. (2025). Learning Science and the Illusion of Understanding: Exploring the Effects of Integrating Learning Tasks after Explainer Videos. Originally published 2024. [doi:10.48550/arXiv.2512.02824](https://doi.org/10.48550/arXiv.2512.02824)"
     author: Madeleine Hörnlein and Christoph Kulgemeyer
-    q: 2
-    i: 3
+    q: 3
+    i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Over the long term, both high- and low-level tasks are similarly effective, with belief of understanding aligning with knowledge at follow-up only in the task groups
+# About a month after an explainer video, students given low- or high-level tasks did not differ in belief of understanding, and belief matched knowledge only in the task groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` At follow-up there was no significant difference in belief of understanding between the low-level and high-level task groups, and the combined task group showed a significant belief–knowledge correlation (r = 0.50) absent in the control group (r = 0.03). [→ Madeleine Hörnlein and Christoph Kulgemeyer 2025](#madeleine-hornlein-and-christoph-kulgemeyer-2025)
+`q3 i?` At follow-up there was no significant difference in belief of understanding between the low-level and high-level task groups, and the combined task group showed a significant belief–knowledge correlation (r = 0.50) absent in the control group (r = 0.03). [→ Madeleine Hörnlein and Christoph Kulgemeyer 2025](#madeleine-hornlein-and-christoph-kulgemeyer-2025)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Madeleine Hörnlein and Christoph Kulgemeyer. (2025). Learning Science and the Illusion of Understanding: Exploring the Effects of Integrating Learning Tasks after Explainer Videos. Originally published 2024. [doi:10.48550/arXiv.2512.02824](https://doi.org/10.48550/arXiv.2512.02824)
 
-`q2 · i3` · `causal · r?`
+`q3 · i?` · `causal · r?`
 
-Study 2 follow-up test about one month after the intervention with small per-group samples (combined task group and control). The article reports a large correlation r = 0.50 (p = 0.005) in the combined task group versus r = 0.03 (p = 0.28) in the control group, suggesting a positive long-term effect.
+Study 2 randomly assigned students to a video plus a low-level task, a video plus a high-level task, or the video alone. About one month later only 31 task-group and 17 control students remained. The article reports a correlation between belief of understanding and conceptual knowledge of r = 0.50 (p = 0.005) in the combined task group versus r = 0.03 (p = 0.28) in the control group. The two correlations were not tested against each other, and the control group had started with lower prior knowledge.
 
 > "A correlation analysis for the combined task group revealed a highly significant correlation between the belief of understanding at follow-up and conceptual knowledge in the follow-up test (𝑟=0.50, 𝑝=0.005). However, no such correlation was found in the control group at follow-up (𝑟=0.03, 𝑝=0.28)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control-group correlation is printed as r = 0.03, p = 0.28 with N = 17 at follow-up; that p cannot belong to that r (it would be about 0.9).
 
 ## Related Claims
 - [Immediately after either task type in Study 2, belief of understanding was still not accurately aligned with conceptual knowledge](belief-still-inaccurate-after-task-study2.md) — related

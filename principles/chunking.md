@@ -116,7 +116,7 @@ Easier study, immediate performance on a unit, recombined whole-task performance
 
 ## Claims
 
-- [The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition](../claims/five-segment-decomposition-slightly-worse-than-three.md) [~W]
+- [LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons](../claims/five-segment-decomposition-slightly-worse-than-three.md) [~W]
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](../claims/long-recorded-lectures-impeded-focus.md) [+W]
 - [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](../claims/cpc-difference-delayed-posttest-only.md) [~W]
 - [The segmentation advantage is maintained across repeated readings and is widespread across participants](../claims/segmentation-effect-maintained-repeated-readings.md) [+W]

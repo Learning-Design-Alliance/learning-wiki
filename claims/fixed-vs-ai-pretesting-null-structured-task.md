@@ -37,7 +37,7 @@ Mahir Akgun, Sacip Toker. (2025). Struggle First, Prompt Later: How Task Complex
 
 `q3 · i?` · `causal · r2`
 
-Randomized posttest experiment with 78 undergraduates (42 Fixed Pretesting, 36 AI-Assisted Pretesting analyzed) using the same structured task as Study 1. "no significant difference in performance between the two groups"; equivalence was not tested.
+Randomized posttest experiment with 78 undergraduates (36 Fixed Pretesting, 42 AI-Assisted Pretesting analyzed) using the same structured task as Study 1. "no significant difference in performance between the two groups"; equivalence was not tested.
 
 > "The independent t-test results indicated no significant difference in performance between the two groups, t(76)=1.002,p=0.319. As illustrated in Figure 5b, the Fixed Pretesting group had a mean score of M=85.71 (SD=8.49), while the AI-Assisted Pretesting group scored M=83.56 (SD=10.44)."
 

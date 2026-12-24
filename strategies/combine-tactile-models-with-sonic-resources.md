@@ -40,7 +40,6 @@ The article recommends pairing tactile models with sound-based adaptations of as
 
 ## Claims
 
-- [The tactile sky models were well accepted by sighted students and teachers in outreach activities](../claims/tactile-models-accepted-sighted-students-teachers.md) [+W]
 - [Combining in-person tactile activities with virtual sound-only activities is the article's recommended post-pandemic modality](../claims/combined-in-person-tactile-and-virtual-sonic-activities.md) [+W]
 
 ## Related Strategies

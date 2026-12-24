@@ -40,7 +40,6 @@ The authors recommend that developers and educators use incentivized achievement
 
 - [Average user engagement time in a learning app rose by around 68% from leaderboard off to leaderboard on in a one-group pre-post study of 10 students with no comparison group](../claims/leaderboard-increased-engagement-time-upsc-pre.md) [+W]
 - [Participation rose from before to after leaderboard introduction, while answer quality did not decrease, in one single-group pre-post study with no comparison group, per the authors' report](../claims/leaderboard-participation-without-quality-reduction.md) [+W]
-- [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](../claims/participants-found-leaderboard-competitive-enjoyable.md) [+W]
 
 ## Related Strategies
 

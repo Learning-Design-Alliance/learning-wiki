@@ -64,7 +64,7 @@ Classroom reports and syntheses cited by the review note brief quiz cycles "can 
 
 
 ## Related Claims
-- [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
+- [Pupils' use of a gamified Hijaiyah letter app peaked in week 3, when weekly leaderboard competitions were introduced, with diminishing returns afterwards](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — reports the opposite
 - [Quiz grades stayed similar after gamification, suggesting students engaged meaningfully rather than gaming the leaderboard](meaningful-engagement-quiz-grades-similar.md) — related
 - [Average user engagement time in a learning app rose by around 68% from leaderboard off to leaderboard on in a one-group pre-post study of 10 students with no comparison group](leaderboard-increased-engagement-time-upsc-pre.md) — related

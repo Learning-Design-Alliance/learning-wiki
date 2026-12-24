@@ -66,4 +66,4 @@ Final-exam analysis across the three semesters (FA19 in-person, FA20 and SP21 vi
 
 ## Related Claims
 - [The chapter-quiz semester (SP21) showed about a 20% drop in students finishing below 70% and a bell-shaped final grade distribution](chapter-quiz-semester-20-percent-lower-failure-rate.md) — related
-- [Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
+- [A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related

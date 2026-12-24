@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: wanzek-2015
-    resource: "https://eric.ed.gov/?id=ED579894"
+    resource: "https://doi.org/10.1007/s10648-015-9321-7"
     title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://doi.org/10.1007/s10648-015-9321-7"
     author: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P."
     q: 4

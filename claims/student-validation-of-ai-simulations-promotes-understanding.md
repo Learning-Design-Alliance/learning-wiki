@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
-description: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+title: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
+description: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
 id: student-validation-of-ai-simulations-promotes-understanding
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+# The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`

@@ -46,7 +46,6 @@ ICC analysis of tutor ratings across the 14 PBL groups (Table 3 lists ICCs from 
 
 ## Related Claims
 - [The most lenient and most stringent PBL tutors differ significantly in their mean ratings](lenient-stringent-rater-difference-t2-t13.md) — related
-- [Inter-rater agreement among the 20 expert teachers was low, at or below chance across QM criteria](low-inter-rater-agreement-qm-criteria.md) — possibly the same claim (merge candidate)
 - [Inter-rater agreement among pre-service teachers is low regardless of grading approach or essay quality](low-inter-rater-agreement-preservice-grading.md) — possibly the same claim (merge candidate)
 - [Interrater reliability of QASSH ratings is moderate to good for most measures but low (ICC 0.21) for the high-quality procedural simulation scenario](qassh-interrater-icc-low-one-measure.md) — related
 - [Blinded independent OSCE rating of tutor scanning images reached very high inter-rater agreement (ICC 0.97)](osce-blinded-rating-icc-0-97.md) — reports the opposite

@@ -20,7 +20,7 @@ sources:
     kind: causal
     rigour: 1
   - id: j-pulgar-2019-2
-    resource: "https://arxiv.org/abs/1912.06923"
+    resource: "https://doi.org/10.48550/arXiv.1912.06923"
     title: "J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. [doi:10.48550/arXiv.1912.06923](https://doi.org/10.48550/arXiv.1912.06923)"
     author: J. Pulgar, Cristian Candia, P. Leonardi
     q: 2

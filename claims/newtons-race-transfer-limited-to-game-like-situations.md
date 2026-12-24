@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations"
-description: "Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations"
+title: "After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations"
+description: "After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations"
 id: newtons-race-transfer-limited-to-game-like-situations
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2206.11627"
     title: "Anne van der Linden, Ralph F. G. Meulenbroeks and Wouter R. van Joolingen. (2022). Learning Newtonian mechanics with an intrinsically integrated educational game. Originally published 2020. [doi:10.48550/arXiv.2206.11627](https://doi.org/10.48550/arXiv.2206.11627)"
     author: Anne van der Linden, Ralph F. G. Meulenbroeks and Wouter R. van Joolingen
-    q: 3
+    q: 1
     i: 2
     kind: design
     rigour: 2
 ---
 
-# Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations
+# After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Participants scored significantly lower on transfer questions about situations different from the game than on paired questions about game-like situations, d = .523. [→ Anne van der Linden 2022](#anne-van-der-linden-2022)
+`q1 i2` Participants scored significantly lower on transfer questions about situations different from the game than on paired questions about game-like situations, d = .523. [→ Anne van der Linden 2022](#anne-van-der-linden-2022)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Anne van der Linden, Ralph F. G. Meulenbroeks and Wouter R. van Joolingen. (2022). Learning Newtonian mechanics with an intrinsically integrated educational game. Originally published 2020. [doi:10.48550/arXiv.2206.11627](https://doi.org/10.48550/arXiv.2206.11627)
 
-`q3 · i2` · `design · r2`
+`q1 · i2` · `design · r2`
 
-Posttest paired comparison of two game-situation questions versus two different-situation transfer questions in the same 223-participant study. Participants scored significantly lower on the transfer questions with printed effect size d = 0.523 (printed as d = .523), indicating transfer stayed close to the game context.
+Posttest paired comparison of two game-situation questions versus two different-situation transfer questions among 223 museum visitors aged 10 to 15, all of whom played the game for fifteen minutes. Participants scored significantly lower on the transfer questions with printed effect size d = 0.523 (printed as d = .523). The authors conclude that players could apply their knowledge only to situations close to the game. The transfer questions were not asked before play, so the gap may also reflect harder questions.
 
 > "participants scored significantly lower on the transfer questions (M = .700, SD = .611) than on the similar questions on game situations (M = 1.099, SD = .569); t(222) = 7.865, p < .001; d = .523."
 

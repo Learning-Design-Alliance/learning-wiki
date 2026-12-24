@@ -48,6 +48,6 @@ Classroom study in a winter 2018/19 lecture course at the University of Vienna: 
 ## Related Claims
 - [Student understanding of cosmology increases over a semester with relevant and engaging exercises, but lecture alone was not seen to improve it significantly](lecture-alone-insufficient-cosmology-understanding.md) — a broader claim this one bears on
 - [Working with real data helps students understand the evidence behind scientific world views and discard mistaken preconceptions](real-data-helps-discarding-preconceptions.md) — related
-- [Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs](virtual-labs-effective-as-in-person-physics-labs.md) — related
+- [The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data](virtual-labs-effective-as-in-person-physics-labs.md) — related
 - [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](gw-explorer-visualization-driven-learning.md) — related
 - [Real-time spectral generation lowers the barrier to incorporating CMB power spectra into courses in more detail than solver-based approaches allow](realtime-spectra-lower-course-barrier.md) — related

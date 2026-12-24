@@ -42,7 +42,6 @@ The article organises its Astronomy from Archival Data project as a sequence of 
 - Formulating and developing research projects, report writing and presenting in scientific journals
 
 ### Claims
-- [Astronomy From Archival Data 1000 Students 25 Countries](../claims/astronomy-from-archival-data-1000-students-25-countries.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

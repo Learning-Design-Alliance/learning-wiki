@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs
-description: Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs
+title: "The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data"
+description: "The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data"
 id: virtual-labs-effective-as-in-person-physics-labs
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs
+# The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Assessment via detailed lab reports and an end-of-semester lab-based written exam confirmed the virtual lab class was as effective as the in person physical lab class, per the authors' report. [→ Neel Haldolaarachchige and Kalani Hettiarachchilage 2020](#neel-haldolaarachchige-and-kalani-hettiarachchilage-2020)
+`q1 i?` The manual's abstract says that lab reports and an end-of-semester lab-based written exam showed the virtual lab class to be as effective as the in-person one; it gives no scores, sample size or description of the comparison. [→ Neel Haldolaarachchige and Kalani Hettiarachchilage 2020](#neel-haldolaarachchige-and-kalani-hettiarachchilage-2020)
 
 ## Evidence
 

@@ -41,7 +41,6 @@ This lesson-level practice sends students pre-recorded videos and slides with qu
 - student engagement during lectures
 
 ### Claims
-- [Lpq Aided Lecture Comprehension](../claims/lpq-aided-lecture-comprehension.md) [+M]
 - [Lpq Kept Students Engaged Motivated](../claims/lpq-kept-students-engaged-motivated.md) [+M]
 
 ## Sequence
