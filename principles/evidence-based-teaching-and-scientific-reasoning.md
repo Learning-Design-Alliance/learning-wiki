@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 52 claims (31 for, 18 mixed, 3 against) · 49 studies (12 review, 11 causal, 10 theoretical, 7 associational, 4 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 3 of 49 report an effect size · 50 claims rest on one study
+> **Evidence** · 54 claims (31 for, 20 mixed, 3 against) · 51 studies (13 causal, 12 review, 10 theoretical, 7 associational, 4 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 4 of 51 report an effect size · 52 claims rest on one study
 
 ## Conditional relationship
 
@@ -200,6 +200,8 @@ Choosing on evidence, the quality of the evidence chosen on, the outcome for lea
 - [Evaluation of cultural safety training interventions was inconsistent: 46% of papers evaluated programs, methods varied widely, post-surveys were most common, and only half stated evaluation limitations](../claims/cst-evaluation-inconsistent-post-surveys-common.md) [+W]
 - [The authors report possible diffusion of treatment from ART participants to control children in high-interaction settings, threatening internal validity but indicating a potential positive side-effect](../claims/art-secondary-treatment-diffusion.md) [~W]
 - [No mathematics intervention for secondary students with EBD met criteria to be considered an evidence-based practice](../claims/no-math-ebp-secondary-ebd.md) [~W]
+- [No reliable difference in teachers' use of research was detected for any Literacy Octopus arm, but few teachers answered the survey](../claims/literacy-octopus-no-research-use-impact.md) [~W]
+- [In a small pilot, pupils in Powerful Learning Conversations schools scored higher in maths, but school drop-out and failed tests make the result insecure](../claims/plc-pilot-insecure-positive-maths-effect.md) [~W]
 
 ## Related Principles
 - [Educational Psychology as Both Art and Science](../theories/educational-psychology-as-art-and-science.md)

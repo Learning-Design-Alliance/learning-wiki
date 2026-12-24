@@ -290,8 +290,8 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 - **A claim needs a DOI, an evaluation report, or a design page that leans on it** (maintainer, 2026-10-15:
   "quality over quantity"). A claim whose evidence has no DOI after a Crossref and DataCite search is removed,
   unless it rests on a report from a named evaluation organisation (WWC/IES/REL, Mathematica, MDRC, AIR, RAND,
-  Abt, SRI, WestEd, Westat, Child Trends, the UChicago Consortium, NWEA, LPI, Urban Institute, CRESST, CREDO;
-  maintainer: "evaluation reports are useful") or a principle, pattern or 10+ design pages cite it. A kept
+  Abt, SRI, WestEd, Westat, Child Trends, the UChicago Consortium, NWEA, LPI, Urban Institute, CRESST, CREDO,
+  and the Education Endowment Foundation (added 2026-12-24); maintainer: "evaluation reports are useful") or a principle, pattern or 10+ design pages cite it. A kept
   claim of the last kind carries a `> **Evidence quality** ·` line saying what it rests on. Lint *warns*
   (`claim_url_only`, not counted, and left out of the health counts the batch guard reads) on a claim whose
   evidence cites a URL but no DOI and no evaluation report (maintainer, 2026-11-22: "just warn"); 7,408

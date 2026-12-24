@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured High-Dosage Tutoring Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (9 for, 15 mixed, 1 against) · 20 studies (9 causal, 4 review, 3 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 4 of 20 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (9 for, 16 mixed, 1 against) · 21 studies (9 causal, 4 review, 3 quant-synthesis, 2 associational, 2 design, 1 qualitative), `q1`–`q3` · 4 of 21 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -104,6 +104,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Senior tutors in a structured near-peer program enacted five major domains of tutoring practice spanning academic, behavioral, and emotional support](../claims/five-domains-peer-tutoring-practice.md) [~W]
 - [With LLM-simulated students, normalized learning gain from an LLM maths tutor rose from 4 to 20 dialogue rounds and levelled off thereafter](../claims/learning-gain-saturates-twenty-rounds.md) [~W]
 - [Tutoring activity mix shifts dynamically across a ten-session project, with rapport building highest early and artifact review rising over time](../claims/tutoring-activity-mix-shifts-across-project-sessions.md) [~M]
+
+## Claims
+
+- [In the Perry Beeches Coaching Programme, more coaching time was associated with higher reading and writing scores, but time was tangled up with which school pupils attended](../claims/perry-beeches-coaching-dosage-outcome-relationship.md) [~W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): explicit teaching of a skill in a planned sequence, usually to a class. This pattern adds a recurring one-to-one schedule and session-by-session targeting from performance data.

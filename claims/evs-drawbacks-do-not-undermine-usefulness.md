@@ -48,3 +48,4 @@ Correlational analysis of main questionnaire responses cross-tabulating reported
 - [Around 80% of engineering students found EVS handsets useful or very useful for their Mathematics learning](evs-students-rate-handsets-useful.md) — a broader claim this one bears on
 - [Students rank understanding-checks, problem identification and interactivity as the top benefits of EVS use, with fun ranked last](evs-benefit-ranking-feedback-top.md) — related
 - [Even students who do not view handsets as useful report being more likely to participate in classes where handsets are used](evs-participation-among-sceptical-students.md) — related
+- [Teachers and pupils said wrongly programmed answers, no way to show working and small handsets weakened the Learner Response System](lrs-implementation-weaknesses.md) — related

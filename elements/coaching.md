@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 42 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 7 of 42 report an effect size · 25 claims rest on one study
+> **Evidence** · 36 claims (21 for, 11 mixed, 4 against) · 43 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 43 report an effect size · 26 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.
@@ -79,6 +79,7 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [During RESS-proctored thrombectomies, trainees actively changed their approach following supervisor advice and occasionally desired active manual assistance](../claims/ress-advice-driven-procedural-changes.md) [+W] — attached 2026-11-07 from Paech Daniel et al. (2022), which proposed "RESS remote streaming supervision system for neurointerventional procedures".
 - [Four coaching sessions gave oncologists a significantly greater improvement than one session in overall rated communication performance in real consultations](../claims/four-coaching-sessions-beat-one-all-items-oncology.md) [+M] — attached 2026-12-02 from Niglio de Figueiredo M et al. (2018), which proposed "ComOn CST: a 1.5-day role-play workshop plus manualized individual video-based coaching sessions"; tests this page's relationship.
 - [Grant submission rates did not differ by coaching arm, and were higher for faculty (73%) than postdocs (58%)](../claims/submission-rates-no-arm-differences.md) [~W] — attached 2026-12-23 from Okuyemi KS et al. (2026), which proposed "Cross-institutional virtual grant writing coaching group intervention (8 biweekly sessions over 5 months with mock study section)".
+- [In the Perry Beeches Coaching Programme, more coaching time was associated with higher reading and writing scores, but time was tangled up with which school pupils attended](../claims/perry-beeches-coaching-dosage-outcome-relationship.md) [~W]
 
 ## The evidence by question
 - *Must support be contingent on the learner's last response, rather than fixed?* [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]

@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 220 claims (138 for, 70 mixed, 12 against) · 178 studies (89 causal, 25 review, 20 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 27 of 178 report an effect size · 219 claims rest on one study
+> **Evidence** · 221 claims (139 for, 70 mixed, 12 against) · 179 studies (90 causal, 25 review, 20 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 28 of 179 report an effect size · 220 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -255,6 +255,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](../claims/gender-moderates-chatgpt-speaking-gains.md) [+W] — attached 2026-12-23 from Mousazadeh (2025), which proposed "Structured ChatGPT-mediated speaking practice protocol with prompt templates and automated corrective feedback".
 - [Senior high students' parabolic-functions performance rose significantly from pre-test to post-test after GeoGebra-supported instruction, with a large reported effect size, in one uncontrolled pre-post study](../claims/geogebra-parabolic-functions-pretest-posttest-gain.md) [+W] — attached 2026-12-23 from Asie PS et al. (2026), which proposed "GeoGebra intervention configuration: orientation hour plus three group periods of three or four students per computer manipulating quadratic sliders".
 - [Classroom observations showed students working in small groups with GeoGebra were actively engaged, shared and critiqued ideas, and sought extra access to the software](../claims/geogebra-small-group-engagement-observation.md) [+W] — attached 2026-12-23 from Asie PS et al. (2026), which proposed "GeoGebra intervention configuration: orientation hour plus three group periods of three or four students per computer manipulating quadratic sliders".
+- [Year 7 pupils with weak primary-school English results scored 0.24 SD higher in reading after 22 weeks of Accelerated Reader than pupils waiting for it](../claims/ar-improves-reading-year7.md) [+W]
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

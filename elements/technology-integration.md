@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 202 claims (108 for, 80 mixed, 14 against) · 172 studies (49 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 33 of 172 report an effect size · 198 claims rest on one study
+> **Evidence** · 203 claims (108 for, 81 mixed, 14 against) · 173 studies (50 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 34 of 173 report an effect size · 199 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -227,6 +227,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](../claims/whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) [+W] — attached 2026-12-23 from Sumardi et al. (2026), which proposed "WhatsApp-integrated Meta AI chatbot as a learning companion in vocational automotive instruction".
 - [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](../claims/ai-efl-academic-gain-significant.md) [+W] — attached 2026-12-23 from Yassin B et al. (2026), which proposed "Blended AI-enhanced instructional condition for undergraduate EFL (ChatGPT, Grammarly Premium, pronunciation apps, AI discussion board)".
 - [A physics class using an AI chatbot in study groups had a larger gain in self-rated self-efficacy than a conventionally taught class (N-gain 0.57 vs 0.32), with no significance test](../claims/ai-chatbot-study-group-higher-n-gain-self-efficacy.md) [+W] — attached 2026-12-23 from Maulia et al. (2026), which proposed "AI chatbots embedded in study group learning for class X renewable energy physics".
+- [Year 1 pupils given ABRA, on computer or on paper, scored higher in reading than pupils given usual literacy teaching (0.14 and 0.23 SD)](../claims/abra-ict-two-months-literacy-progress.md) [~W]
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

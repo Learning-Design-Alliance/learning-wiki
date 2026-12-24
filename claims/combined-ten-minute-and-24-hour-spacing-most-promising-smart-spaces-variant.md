@@ -45,3 +45,5 @@ Small pilot trial (the optimisation study) in 12 schools, allocated at random by
 
 
 ## Related Claims
+- [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](smart-spaces-significant-benefit-over-no-spaces-control-g019.md) — possibly the same claim (merge candidate)
+- [Adding spaces to SMART Spaces science slides gave no reliable gain in total test scores over the same slides without spaces in a small pilot trial](smart-spaces-spacing-no-reliable-gain-over-same-slides.md) — possibly the same claim (merge candidate)

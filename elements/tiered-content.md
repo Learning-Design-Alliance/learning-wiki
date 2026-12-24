@@ -13,7 +13,7 @@ generated:
 # Tiered Content
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (5 for, 5 mixed, 2 against) · 13 studies (8 causal, 2 qualitative, 2 design, 1 associational), `q1`–`q3` · 6 of 13 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (5 for, 6 mixed, 2 against) · 14 studies (8 causal, 3 qualitative, 2 design, 1 associational), `q1`–`q3` · 6 of 14 report an effect size · 12 claims rest on one study
 
 ## Description
 
@@ -79,6 +79,7 @@ In practice the designer writes or generates two to four versions of one input, 
 - [Assigned articles above students' Lexile levels and growth](../claims/readworks-assignment-difficulty-growth-association.md) [~M] is an association, not evidence that higher tiers cause gains.
 
 No claim in this wiki tests human-authored tiers assigned from a diagnostic against a single-level version. The guidance on placement, the number of tiers and moving learners between tiers is a proposal.
+- [In the Talk of the Town trial, some teachers felt the targeted language activities were not matched to the level of the pupils chosen for them](../claims/tott-targeted-interventions-mismatch-challenge.md) [~W]
 
 ## Related Elements
 

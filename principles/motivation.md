@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 177 claims (113 for, 62 mixed, 2 against) · 157 studies (49 causal, 33 review, 33 associational, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 32 of 157 report an effect size · 159 claims rest on one study
+> **Evidence** · 180 claims (113 for, 64 mixed, 3 against) · 159 studies (51 causal, 33 review, 33 associational, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 34 of 159 report an effect size · 162 claims rest on one study
 
 ## Conditional relationship
 
@@ -310,6 +310,9 @@ Starting, effort, voluntary persistence, enjoyment, reported motivation and lear
 - [Students with higher academic motivation report slightly more cognitive engagement in mathematics, over and above perceived school support](../claims/am-directly-predicts-ces-post-crisis.md) [+W]
 - [The link between academic motivation and reported cognitive engagement in mathematics is slightly weaker for girls than for boys](../claims/gender-moderates-am-ces-path-only.md) [~W]
 - [In a cross-sectional survey of Polish medical students, study-related stress was highest in year 4, and satisfaction and intrinsic motivation were lower in year 6 than in year 1](../claims/stress-peaks-year4-motivation-declines.md) [~W]
+- [No reliable difference in GCSE Maths, English or Science was detected when schools rewarded Year 11 effort with a trip or event](../claims/event-incentives-small-nonsignificant-maths-effect.md) [~W]
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](../claims/financial-effort-incentives-no-gcse-attainment-impact.md) [-W]
+- [The Summer Active Reading Programme raised reading enjoyment and motivation among pupils not on free school meals; no reliable difference was detected for free-school-meal pupils or for all pupils together](../claims/sarp-enjoyment-fsm-differential.md) [~W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — one route to stronger ownership and autonomy

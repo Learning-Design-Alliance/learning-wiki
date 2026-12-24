@@ -57,3 +57,4 @@ Independent t-test on pretest-posttest difference scores in a quasi-experimental
 - [A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related
 - [Philosophy for Children produces reasoning gains in primary students that persist at two-year follow-up while control scores deteriorate](p4c-reasoning-gains-maintained-follow-up.md) — related
+- [Philosophy for Children showed no clear overall gain on the Cognitive Abilities Test (0.07), with a small gain only for pupils who started in Year 5](p4c-cat-scores-mixed-by-year-group.md) — related

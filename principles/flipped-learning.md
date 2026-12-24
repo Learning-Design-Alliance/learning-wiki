@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 260 claims (167 for, 87 mixed, 6 against) · 181 studies (120 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 55 of 181 report an effect size · 246 claims rest on one study
+> **Evidence** · 261 claims (167 for, 87 mixed, 7 against) · 181 studies (120 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 56 of 181 report an effect size · 247 claims rest on one study
 
 ## Conditional relationship
 
@@ -393,6 +393,7 @@ An end-of-course exam advantage, delayed retention, self-efficacy, preparation r
 - [Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared](../claims/facilitator-observed-higher-engagement-than-lectures.md) [+W]
 - [Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test](../claims/pre-class-tests-preparation-time-investment.md) [~W]
 - [The FC/TPS pilot demonstrated high feasibility and learner acceptability but not proven efficacy](../claims/fc-tps-pilot-feasibility-not-efficacy.md) [~W]
+- [MathsFlip, a flipped-learning programme, gave no reliable difference in Key Stage 2 maths](../claims/mathsflip-no-significant-ks2-maths-impact.md) [-W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — how support in the pre-class work and the live session is withdrawn across a term

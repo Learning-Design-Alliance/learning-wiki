@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 93 claims (60 for, 28 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 77 claims rest on one study
+> **Evidence** · 94 claims (60 for, 29 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 78 claims rest on one study
 
 ## Description and scope
 
@@ -229,6 +229,7 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Students in the treatment group decreased in self-awareness while control students increased, a finding the authors attribute to the self-consciousness measure used.](../claims/rd-program-self-awareness-decreased-in-treatment-group.md) [-W]
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](../claims/sel-fidelity-linked-outcomes.md) [+W]
 - [Higher school-component dosage is associated with better teacher-reported social skills and lower problem behavior](../claims/tertiary-first-step-dose-response-school-outcomes.md) [+W]
+- [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 English and maths scores, while fidelity to the script and number of lessons did not](../claims/paths-implementation-quality-outcomes.md) [~W]
 
 ## Related Patterns
 - [Cooperative Learning](cooperative-learning.md) — depends on the relationship skills SEL develops; the two patterns are mutually reinforcing when group work carries individual accountability

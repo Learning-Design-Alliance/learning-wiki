@@ -5,6 +5,20 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (morning) · Education Endowment Foundation trials restored
+
+- **The gap.** The no-DOI rule keeps a claim that rests on a named evaluation organisation's report, but the list left out the Education
+  Endowment Foundation, which publishes England's independent school trials, mostly without DOIs. The 2026-11-28 removal took 351
+  claims from 69 of its reports; the maths-review test found the hole. Restored at the maintainer's request; the foundation is now in `EVAL_ORG`.
+- **Not put back as they were.** Fifteen agents read each report in full: 1 claim faithful as it stood, 262 corrected and restored, 88 left out (costs, take-up,
+  logistics, satisfaction, background). Six trials whose main result no claim stated correctly now have one. Most corrections turned a difference that could be chance, or
+  "months' progress", into "no reliable difference detected" with the printed effect size and interval. Each now cites the ERIC copy of its report.
+- **Blind check** of 40 by five fresh readers: 32 faithful, 8 minor slips, none misleading; the five that mattered are fixed.
+- Two pairs of restored claims were the same finding and were merged. 50 links into concept pages and 627 between claims were added, two models agreeing on the first kind.
+- Many of the reports contradict themselves (summary against tables, misprinted intervals). The claims follow the tables and say so where it matters.
+- **Not restored:** 7 claims from the Achievement Network trial (Center for Education Policy Research, Harvard), removed the same day; that centre is not on the list.
+- PR 740 (Sarama et al. 2021) was brought up to date with main and landed through PR 744.
+
 ## 2026-12-24 (night) · The claim check behind principle and pattern pages is finished
 
 - **630 more articles read** (arXiv and ERIC finds), 718 claim readings: 279 faithful, 399 corrected, 40 removed. With part 1 that is

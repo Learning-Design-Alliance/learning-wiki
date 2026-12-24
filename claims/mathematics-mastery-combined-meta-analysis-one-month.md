@@ -71,3 +71,4 @@ Meta-analytic combination of this Year 7 effectiveness trial with a separate Yea
 
 - [Year 7 pupils in schools adopting Mathematics Mastery made a small, non-significant amount more progress than control pupils (effect size +0.06, about one month)](maths-mastery-secondary-itt-effect-non-significant.md) — related
 - [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — a narrower finding that bears on this claim
+- [The Mathematics and Reasoning programme had a significant positive impact on Year 2 pupils' numeracy ability, with an effect size of 0.20, equivalent to three additional months' progress](mathematics-reasoning-positive-numeracy-impact.md) — related
