@@ -1,0 +1,319 @@
+# ter Vrugte et al. (2017): a proportional-reasoning game with and without faded worked examples.
+#
+# The headline d = 0.60 is on the gain from pretest to posttest, not on posttest scores. The paper splits the
+# test into learning and transfer items; the advantage was on the first and was not detected on the second.
+# The paired t for the worked-example group is printed with 47 degrees of freedom although its n is 49.
+
+schema_version: 2
+
+study:
+  key: ter-vrugte-2017
+  citation: "ter Vrugte, J., de Jong, T., Vandercruysse, S., Wouters, P., van Oostendorp, H., & Elen, J. (2017).\
+    \ Computer game-based mathematics education: Embedded faded worked examples facilitate knowledge acquisition.\
+    \ Learning and Instruction, 50, 44–53."
+  doi: 10.1016/j.learninstruc.2016.11.007
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students randomly assigned to two versions of the game; parallel pretest and posttest."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: "faded-examples-in-maths-game-raise-proportional-reasoning-gains"
+  bearing: supports
+  anchor: ter-vrugte-et-al-2017
+
+evidence_base:
+  unit: participants
+  size:
+    value: 93
+    unit: participants
+  additional_sizes:
+  - value: 103
+    unit: participants
+    note: "took part; the ten who missed the first or fourth session were left out"
+  population:
+    description: "First- and second-year students of two Dutch prevocational secondary schools (the least advanced\
+      \ of three tracks); 47 boys and 56 girls among the 103."
+    age:
+      unit: years
+      min: 12.3
+      max: 15.3
+      mean: 13.8
+      sd: 0.75
+  context:
+    setting: "School, individual play of the game 'Zeldenrust' without help from the teacher, four sessions of 50\
+      \ minutes"
+  arms:
+  - id: game-with-faded-examples
+    description: "The game with a worked example beside each challenge in two of the three subgames, nearly complete\
+      \ at level 1 and with steps removed from the end as levels rose."
+    size:
+      value: 49
+      unit: participants
+  - id: game-without
+    description: "The same game with only the table of given numbers in place of the example."
+    size:
+      value: 44
+      unit: participants
+
+comparisons:
+- id: faded-vs-none
+  kind: between-groups
+  index_arm: game-with-faded-examples
+  reference_arm: game-without
+  description: "The game with faded worked examples against the same game without them."
+
+observations:
+- id: gain-total
+  sample:
+    value: 93
+    unit: participants
+  comparison_ref: faded-vs-none
+  outcome:
+    construct: Proportional reasoning
+    source_language: correct solutions, total test
+    measure: "16 constructed-response items (alpha .85 at posttest), parallel versions before and after"
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest in the fourth of four 50-minute sessions, after two sessions of play"
+  result:
+    measure_type: cohens_d
+    estimate: 0.6
+    statistic: t(91) = 2.73
+    p_value: = 0.008
+    model: "Independent-samples t-test on pretest-to-posttest improvement"
+    descriptives: "mean improvement 2.1 (SD 2.8) with examples, 0.4 (SD 2.9) without, of 16 items"
+    interpretation: Students with faded examples gained more.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Both versions of the game had a handbook with one complete worked example for each subgame,\
+    \ and all students saw a hand-out with a worked example before playing, so the comparison is faded examples\
+    \ in the challenges against none there, not examples against no examples at all."
+  source_quote: "difference in improvement between conditions is significant, t (91) = 2.73, p = 0.008, with effect\
+    \ size d = 0.60."
+  source_location: Results (p. 49)
+- id: learning-items-time-by-condition
+  sample:
+    value: 93
+    unit: participants
+  comparison_ref: faded-vs-none
+  outcome:
+    construct: Proportional reasoning in contexts met in the game
+    source_language: correct learning items
+    measure: 12 items in contexts from the game
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest in the fourth of four 50-minute sessions, after two sessions of play"
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.104
+    statistic: F(1, 90) = 10.45
+    p_value: = 0.002
+    model: "Univariate time x condition effect after a MANCOVA, computational fluency as covariate"
+    interpretation: Larger gain with faded examples.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Both versions of the game had a handbook with one complete worked example for each subgame,\
+    \ and all students saw a hand-out with a worked example before playing, so the comparison is faded examples\
+    \ in the challenges against none there, not examples against no examples at all. The sentence continues over\
+    \ the page: \"items on the posttest, but not on the transfer items.\""
+  source_quote: "The univariate effects indicate that students in the worked example condition specifically performed\
+    \ better on the learning"
+  source_location: Table 3 (p. 50), text on pp. 49-50
+- id: transfer-items-time-by-condition
+  sample:
+    value: 93
+    unit: participants
+  comparison_ref: faded-vs-none
+  outcome:
+    construct: Proportional reasoning in new contexts
+    source_language: correct transfer items
+    measure: four items in contexts not in the game
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest in the fourth of four 50-minute sessions, after two sessions of play"
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.002
+    statistic: F(1, 90) = 0.22
+    p_value: = 0.639
+    model: "Univariate time x condition effect after a MANCOVA, computational fluency as covariate"
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Both versions of the game had a handbook with one complete worked example for each subgame,\
+    \ and all students saw a hand-out with a worked example before playing, so the comparison is faded examples\
+    \ in the challenges against none there, not examples against no examples at all."
+  source_quote: items on the posttest, but not on the transfer items.
+  source_location: Table 3 (p. 50)
+- id: mean-total-pre-game-with-faded-examples
+  sample:
+    value: 49
+    unit: participants
+  arm_ref: game-with-faded-examples
+  outcome:
+    construct: Proportional reasoning
+    source_language: correct solutions, total test
+    measure: "16 constructed-response items (alpha .85 at posttest), parallel versions before and after"
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pretest, first session
+  result:
+    measure_type: mean
+    estimate: 5.5
+    sd: 2.8
+    unit: items correct out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is the table's caption.
+  source_quote: "Descriptive statistics for proportional reasoning test scores by condition."
+  source_location: Table 1 (p. 50)
+- id: mean-total-post-game-with-faded-examples
+  sample:
+    value: 49
+    unit: participants
+  arm_ref: game-with-faded-examples
+  outcome:
+    construct: Proportional reasoning
+    source_language: correct solutions, total test
+    measure: "16 constructed-response items (alpha .85 at posttest), parallel versions before and after"
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest in the fourth of four 50-minute sessions, after two sessions of play"
+  result:
+    measure_type: mean
+    estimate: 7.5
+    sd: 3.6
+    unit: items correct out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is the table's caption.
+  source_quote: "Descriptive statistics for proportional reasoning test scores by condition."
+  source_location: Table 1 (p. 50)
+- id: mean-total-pre-game-without
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: game-without
+  outcome:
+    construct: Proportional reasoning
+    source_language: correct solutions, total test
+    measure: "16 constructed-response items (alpha .85 at posttest), parallel versions before and after"
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pretest, first session
+  result:
+    measure_type: mean
+    estimate: 5.7
+    sd: 2.8
+    unit: items correct out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is the table's caption.
+  source_quote: "Descriptive statistics for proportional reasoning test scores by condition."
+  source_location: Table 1 (p. 50)
+- id: mean-total-post-game-without
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: game-without
+  outcome:
+    construct: Proportional reasoning
+    source_language: correct solutions, total test
+    measure: "16 constructed-response items (alpha .85 at posttest), parallel versions before and after"
+    scale: number correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest in the fourth of four 50-minute sessions, after two sessions of play"
+  result:
+    measure_type: mean
+    estimate: 6.1
+    sd: 4.1
+    unit: items correct out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is the table's caption.
+  source_quote: "Descriptive statistics for proportional reasoning test scores by condition."
+  source_location: Table 1 (p. 50)
+
+not_yet_extracted:
+- "Proportional calculations written on learning items (F = 4.12, p = 0.045, partial eta squared 0.044) and transfer\
+  \ items (Table 3)."
+- "Game performance: attempts, time and percentage correct (p. 50)."
