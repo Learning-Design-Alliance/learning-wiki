@@ -1,0 +1,164 @@
+# Clements, Sarama, Baroody & Joswick (2020): two kindergarten classes of gifted children, one
+# taught addition and subtraction level by level, one given a skip-levels plan.
+#
+# Recorded: counts of level change (Table 2), the four mean scores, and the incremental-growth
+# finding. The article reports no effect size and no significance test, and none is derived here.
+#
+# The skip plan ran from the hardest problem type to easier ones and included one-level-up
+# instruction in its last hour for 8 of 12 children (Appendix B), so it is not a pure skip.
+#
+# Read from the accepted manuscript on ERIC (ED619220); page and table numbers are its own.
+
+schema_version: 2
+study:
+  key: clements-2020
+  citation: >-
+    Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C. (2020). Efficacy of a learning
+    trajectory approach compared to a teach-to-target approach for addition and subtraction. ZDM,
+    52(4), 637–648.
+  doi: 10.1007/s11858-019-01122-z
+  design:
+    family: quasi-experimental
+    design_detail: >-
+      Multimethod study: individual teaching experiments inside a quasi-experimental design with two
+      intact kindergarten classes, one randomly assigned to each condition. The authors list the small
+      sample and the lack of random assignment as limits. Results are descriptive.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+  - claim: teaching-each-trajectory-level-beats-skipping-to-target
+    anchor: clements-2020
+    bearing: qualifies
+evidence_base:
+  unit: participants
+  size: {value: 25, unit: participants}
+  allocation: {value: 2, unit: classes}
+  additional_sizes:
+    - {value: 26, unit: participants, note: "enrolled; one child in the skip class left before completing the pretest"}
+  population:
+    description: >-
+      Kindergartners identified as gifted in one university-affiliated programme, selected because such
+      children were thought the most likely to be able to skip levels. Table 1 lists 20 of 26 as White.
+    age_or_stage: "Kindergarten; mean age 5.5 in Table 1 (its column is headed months)"
+    age: unreported
+    prior_knowledge: "Pretest levels ranged from none to 2-Find Result on the adding/subtracting trajectory"
+  context:
+    setting: "One-to-one instruction by one or two instructors per child"
+    geography: "United States"
+    delivery_mode: "In person, one to one"
+    duration: "Four weeks or less; about 180 minutes in sessions of about 20 minutes, up to four days a week"
+  arms:
+    - id: consecutive-levels
+      description: >-
+        Learning-trajectory instruction: started one level above the pretest level, stayed on a level
+        until it was attained, then moved to the next, aiming at level 6 (Numbers-in-Numbers).
+      size: {value: 13, unit: participants}
+      allocation: {value: 1, unit: classes}
+      dose: {amount: 180, unit: minutes, detail: "approximate"}
+      delivery: {grouping: individual, role: add-on, basis: inferred}
+      implementation_notes:
+        - "One child's instructor skipped a level by mistake"
+    - id: skip-plan
+      description: >-
+        A plan fixed in advance in three 60-minute sections: first start- or part-unknown problems with
+        numbers to 100, two to four levels above the pretest level; then problems at the same or a lower
+        level; then again the same or lower.
+      size: {value: 12, unit: participants}
+      allocation: {value: 1, unit: classes}
+      dose: {amount: 180, unit: minutes, detail: "three sections of 60 minutes"}
+      delivery: {grouping: individual, role: add-on, basis: inferred}
+      implementation_notes:
+        - "Order is confounded with skipping: the plan ran from harder to easier problem types"
+        - "Appendix B gives one-level-up (n + 1) instruction in the last section for 8 of the 12 children, and in the second section too for one of them"
+comparisons:
+  - id: consecutive-vs-skip
+    kind: between-groups
+    index_arm: consecutive-levels
+    reference_arm: skip-plan
+    description: "Each level in turn against a plan that mostly skipped at least one level and ran from harder to easier."
+observations:
+  - id: level-change
+    comparison_ref: consecutive-vs-skip
+    sample: {value: 25, unit: participants}
+    outcome: &outcome
+      construct: "Level of thinking in adding and subtracting"
+      source_language: "LT level change"
+      measure: "45 adding/subtracting items from the REMA and TEMA-3, scored to a trajectory level"
+      scale: "Levels of the adding/subtracting learning trajectory"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: &time
+      label: "posttest the week after the last session"
+    result:
+      measure_type: qualitative
+      perspective: researcher
+      finding: >-
+        Level-by-level class (13): 2 up two levels, 4 up one level, 7 unchanged. Skip class (12): 1 up
+        part of a level, 5 unchanged, 5 down part of a level, 1 down one level. No significance test.
+    moderators:
+      reported:
+        - variable: "Number of levels skipped (more than two in some session, or at most two)"
+          relationship: "Little difference between the two subgroups of six, with a slight trend favouring fewer levels skipped"
+          source_quote: "there was little difference between these subgroups, with only a slight trend that skipping fewer levels was more beneficial"
+      candidate: []
+    observability: &obs
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "Posttest assessors did not know the children's condition."
+    source_quote: "More children in the LT than in the skip treatment increased in their level of thinking from pretest to posttest although about half did not."
+    source_location: "Table 2, manuscript pp. 18-19"
+  - &mean
+    id: pretest-mean-consecutive
+    arm_ref: consecutive-levels
+    sample: {value: 13, unit: participants}
+    outcome:
+      <<: *outcome
+      construct: "Adding and subtracting"
+      source_language: "average correct across all items"
+      scale: "Mean score across all adding/subtracting items, printed as a proportion"
+    time: {label: "pretest, before instruction"}
+    result: {measure_type: mean, estimate: 0.18, sd: 0.29, unit: "proportion correct"}
+    observability: *obs
+    source_quote: "The total pretest and posttest means of the LT group (M = 0.18, SD = 0.29 to posttest M = 0.28, SD = 0.36) showed greater increase than those of the skip group (M = 0.19, SD = 0.31 to posttest M = 0.25, SD = 0.34)."
+    source_location: "Section 4.1, manuscript p. 19"
+  - <<: *mean
+    id: posttest-mean-consecutive
+    time: *time
+    result: {measure_type: mean, estimate: 0.28, sd: 0.36, unit: "proportion correct"}
+  - <<: *mean
+    id: pretest-mean-skip
+    arm_ref: skip-plan
+    sample: {value: 12, unit: participants}
+    result: {measure_type: mean, estimate: 0.19, sd: 0.31, unit: "proportion correct"}
+  - <<: *mean
+    id: posttest-mean-skip
+    arm_ref: skip-plan
+    sample: {value: 12, unit: participants}
+    time: *time
+    result: {measure_type: mean, estimate: 0.25, sd: 0.34, unit: "proportion correct"}
+  - id: incremental-growth
+    comparison_ref: consecutive-vs-skip
+    outcome:
+      <<: *outcome
+      source_language: "incremental growth"
+      measure: "Rise of at least 20 percentage points in correctness on items within a level"
+    time: *time
+    result:
+      measure_type: qualitative
+      perspective: researcher
+      finding: >-
+        Every child in both classes improved within at least one level, more so in the level-by-level
+        class. Most skip children did not perform well on their targeted level.
+    observability: *obs
+    source_quote: "every child in both treatments experienced incremental growth in at least one adding/subtracting level (Appendix C), more so for LT children"
+    source_location: "Section 4.1, manuscript p. 19"
