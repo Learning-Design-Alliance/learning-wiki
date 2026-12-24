@@ -92,3 +92,4 @@ Same matched comparison group study of grades 1-5 home visits in DC Public Schoo
 - [In the Tucson funds of knowledge project, teachers visiting language minority households found funds of knowledge to be abundant and diverse.](home-visits-reveal-abundant-diverse-household-funds-of-knowledge.md) — related
 - [A home visit before the school year reduced the likelihood of a disciplinary incident (effect size = +0.10)](pthv-home-visit-reduces-disciplinary-incidents.md) — related
 - [Home visits are rarely offered and rated lowest of any engagement resource, with Black, Latino, and multilingual parents rating them less favorably](home-visits-rare-and-lowest-rated.md) — related
+- [Children who had been in the HIPPY home-visiting programme as preschoolers attended school slightly more in 3rd, 5th, 7th and 9th grade than matched children who had not](hippy-higher-attendance-all-grades.md) — related

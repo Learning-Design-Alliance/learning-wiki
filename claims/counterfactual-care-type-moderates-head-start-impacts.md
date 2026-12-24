@@ -60,3 +60,5 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related
 - [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — related
 - [The National Head Start/Public School Early Childhood Transition Demonstration showed no overall program effect on children's outcomes](hst-transition-demonstration-no-overall-effect.md) — related
+- [Being offered Head Start raised children's receptive vocabulary more in communities with fewer other child care options than in communities with more, with no such difference detected for early math or letter-word reading](child-care-availability-moderates-head-start-ppvt-impact.md) — related
+- [Each additional hour per day in Head Start raised low-income preschoolers' receptive vocabulary by an estimated .062 SD](head-start-hour-ppvt-increase.md) — related

@@ -45,7 +45,5 @@ Descriptive analysis of the fraction of all 321 rated domestic applicants in eac
 
 
 ## Related Claims
-- [Composite accountability indicators such as A–F letter grades fail to capture the cognitive and noncognitive competencies of deeper learning and college and career readiness](composite-indicators-poor-conceptual-alignment-deeper-learning.md) — related
 - [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Faculty rubric ratings showed statistically significant differences between applicants who were later admitted and those who were not](rubric-ratings-differ-admitted-vs-not-admitted.md) — related

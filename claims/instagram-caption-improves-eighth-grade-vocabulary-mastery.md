@@ -51,4 +51,3 @@ Quasi-experimental study at SMPN 19 Palu with class B (26 students) as the exper
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
-- [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](instagram-captions-improve-descriptive-writing-scores.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use the derived C-SITS MDES formulae and plausible values, computable in widely accessible software, as a flexible basis for power analysis and as a template for building databases of plausible values
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that analysts use its formulae and plausible values for designing C-SITS studies: the formulae "can be easily programmed using widely accessible software such as Excel or R, or using statistical packages such as SAS, Stata or SPSS." The authors state the formulae and plausible values will provide a flexible basis for estimating MDES for various C-SITS designs and serve as a template for accumulating information into databases of plausible values that inform future study designs.
@@ -38,7 +38,6 @@ The article recommends that analysts use its formulae and plausible values for d
 
 ## Claims
 
-- [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](../claims/csits-formulae-correspondence-actual-data.md) [+W]
 
 ## Related Strategies
 

@@ -21,7 +21,7 @@ sources:
 # Authentic intellectual work framework: construction of knowledge, elaborated written communication, and connection to student lives
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (13 for) · 4 studies (3 associational, 1 theoretical), `q2`–`q3` · 1 of 4 report an effect size · 11 claims rest on one study
+> **Evidence** · 12 claims (12 for) · 4 studies (3 associational, 1 theoretical), `q2`–`q3` · 1 of 4 report an effect size · 10 claims rest on one study
 
 ## Description
 The manual's research strand rests on an intellectual foundation drawn from Fred Newmann and Gary Wehlage's work on authentic achievement. It defines a target of student learning that "includes and goes beyond the acquisition of basic knowledge and skills" toward analyzing and solving real-world problems and communicating ideas in elaborated ways. Rubrics operationalize this as three standards per subject: "construction of knowledge," "elaborated written communication," and "connection to student lives," each scored 1 to 3 or 1 to 4, with slightly different definitions for assignments versus student work and by grade and subject.
@@ -59,7 +59,6 @@ The manual's research strand rests on an intellectual foundation drawn from Fred
 - [Assignment quality improved between 1997 and 1999, yet math assignment challenge remained very low](../claims/assignment-quality-improved-but-math-challenge-low.md) [+W]
 - [Challenging Assignments Score Higher Than Typical](../claims/challenging-assignments-score-higher-than-typical.md) [+M]
 - [The intellectual quality of classroom assignments in Annenberg Challenge schools improved between 1997 and 1999, though some 1999 averages were lower than 1998](../claims/annenberg-assignment-quality-improved-1997-1999.md) [+W]
-- [A 1998 baseline study found typical Chicago assignments were mostly rudimentary basic-skills exercises, but most students completed the more demanding tasks they were given](../claims/baseline-assignments-rudimentary-but-students-completed-demanding-tasks.md) [+W]
 - [More than 80 percent of sixth and eighth grade mathematics assignments in 1999 provided only minimal or no intellectual challenge](../claims/math-assignments-remained-low-challenge-1999.md) [+W]
 - [Writing assignments in 1999 showed more intellectual challenge than mathematics, with 48 to 64 percent reaching moderate or extensive challenge depending on grade](../claims/writing-assignments-more-challenge-than-math-1999.md) [+W]
 
@@ -108,7 +107,6 @@ The authentic intellectual work framework, originally developed by the National 
 
 - [Challenging Assignments Score Higher Than Typical](../claims/challenging-assignments-score-higher-than-typical.md) [+M]
 - [The intellectual quality of classroom assignments in Annenberg Challenge schools improved between 1997 and 1999, though some 1999 averages were lower than 1998](../claims/annenberg-assignment-quality-improved-1997-1999.md) [+W]
-- [A 1998 baseline study found typical Chicago assignments were mostly rudimentary basic-skills exercises, but most students completed the more demanding tasks they were given](../claims/baseline-assignments-rudimentary-but-students-completed-demanding-tasks.md) [+W]
 - [More than 80 percent of sixth and eighth grade mathematics assignments in 1999 provided only minimal or no intellectual challenge](../claims/math-assignments-remained-low-challenge-1999.md) [+W]
 - [Writing assignments in 1999 showed more intellectual challenge than mathematics, with 48 to 64 percent reaching moderate or extensive challenge depending on grade](../claims/writing-assignments-more-challenge-than-math-1999.md) [+W]
 - [Students whose assignments are more authentic produce more authentic intellectual work in both writing and mathematics](../claims/authentic-assignments-yield-authentic-student-work.md) [+W]

@@ -47,3 +47,4 @@ Paired pre-test/post-test comparison of the 15-student experimental group taught
 ## Related Claims
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
 - [Students held strongly positive perceptions of picture story books in reading class](positive-student-perceptions-picture-story-books.md) — related
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — related

@@ -46,4 +46,3 @@ The editorial's framing statement, citing research in education generally, asser
 
 ## Related Claims
 - [Assessment instruments are never neutral but always mediational, embedding a culturally biased telos](assessment-always-mediational.md) — related
-- [Methods for estimating impacts when treatment effects vary apply to randomized controlled trials and are also applicable to quasi-experimental designs](varying-effects-methods-rct-and-quasi-experimental.md) — related

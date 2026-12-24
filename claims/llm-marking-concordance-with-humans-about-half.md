@@ -82,3 +82,4 @@ Score distribution comparison across the 2209 graded instances in the AI marking
 - [On average 64.1% of self-assessors' grades agree with faculty marks](self-teacher-agreement-averages-64-percent.md) — related
 - [LLM prediction and generation performance is reliable for essay scoring, short-answer grading, and content generation](llm-prediction-generation-performance-reliable.md) — reports the opposite
 - A ResNet-50 surrogate fitted to grader scores showed limited agreement, constraining interpretation of its attribution maps — related
+- [Chatbots' simulated survey answers correlated .5 to .73 with 19 adults' own answers, and more closely when the prompt included each person's interview](claude-highest-human-alignment-interview-prompts.md) — related

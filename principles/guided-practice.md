@@ -30,7 +30,7 @@ sources:
 # Guided Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (8 for, 7 mixed, 1 against) · 36 studies (17 causal, 9 review, 3 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational), `q1`–`q4` · 5 of 36 report an effect size · 8 claims rest on one study
+> **Evidence** · 18 claims (8 for, 8 mixed, 2 against) · 38 studies (18 causal, 10 review, 3 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 38 report an effect size · 10 claims rest on one study
 
 ## Conditional relationship
 
@@ -138,6 +138,8 @@ Assisted success during practice, unaided immediate performance, delayed retenti
 - [Unrestricted GPT-4 access improved practice performance but harmed later exam performance, and a guardrailed hint-based version mitigated the harm, as reported by the whitepaper citing Bastani et al.](../claims/gpt4-access-harms-learning-after-withdrawal.md) [~W]
 - [Adding hints to multiple-try feedback increases students' performance during the e-learning learning phase in an authentic university statistics course](../claims/hints-in-multiple-try-feedback-increase-learning-phase-performance.md) [+W]
 - [Preceptor shortages leave pharmacy students on wards without supervision or feedback](../claims/preceptor-shortages-unsupervised-wards.md) [-W]
+- [Undergraduates who used an LLM in a guided, reasoning-first way during statistics practice scored higher than those without an LLM on the last of three no-help quizzes, but not reliably on the first two](../claims/guided-llm-no-help-quiz-advantage-exploratory.md) [~W]
+- [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](../claims/delayed-final-exam-directional-nonconfirmatory.md) [-W]
 
 ## Related Principles
 - [Worked Examples](worked-examples.md) — guided practice often follows worked examples so learners can apply a model immediately.

@@ -13,7 +13,7 @@ generated:
 # Collaborative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (13 for, 11 mixed) · 30 studies (8 quant-synthesis, 6 causal, 6 review, 4 associational, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 9 of 30 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (12 for, 11 mixed) · 29 studies (8 quant-synthesis, 6 causal, 6 review, 4 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 9 of 29 report an effect size · 19 claims rest on one study
 
 ## Description
 Collaborative learning organizes learners into structured teams that jointly solve problems, complete tasks, and construct shared understanding. The structure matters as much as the grouping: effective designs assign roles, interdependence, and individual accountability rather than simply seating learners together.
@@ -55,7 +55,6 @@ Collaboration supports learning when it forces learners to articulate, defend, a
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [District improvement teams valued CALLI for peer learning, expert access, and structure that built capacity for continuous improvement](../claims/calli-districts-valued-peer-learning-experts-structure.md) [+W]
 - [The Delegated Reasoning group significantly outperformed the Concerted Interpretation group on collaborative problem-solving task performance](../claims/dr-outperforms-ci-task-performance.md) [~W]
 - [In Pilot District 4, student-led Small Writing Groups showed growing attendance and increased writing confidence among participating students, per Core Team reflections](../claims/small-writing-groups-attendance-confidence-growth.md) [~W]
 - [Synthesized factors reflect a bidirectional relationship between individual participation and group performance in collaborative learning](../claims/bidirectional-participation-group-performance.md) [~W]

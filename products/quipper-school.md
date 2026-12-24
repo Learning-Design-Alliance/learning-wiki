@@ -13,7 +13,7 @@ generated:
 # Quipper School
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Quipper School is a web-based learning-management platform operated by Quipper that provides OER-based multimedia materials, class management, teacher–student communication, and blended-learning support.
@@ -26,7 +26,6 @@ Quipper School is a web-based learning-management platform operated by Quipper t
 
 - [Grade XI physics students in an OER-based blended class with Quipper School reported higher attention than students in a face-to-face class](../claims/oer-blended-quipper-attention-motivation.md) [+W]
 - [Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class](../claims/oer-blended-quipper-relevance-confidence.md) [+W]
-- [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](../claims/oer-blended-quipper-satisfaction-null.md) [~W]
 
 ## Related Products and Programmes
 

@@ -14,7 +14,7 @@ grain_size: course
 # Research-Integrated Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (21 for, 6 mixed, 2 against) · 22 studies (8 causal, 7 design, 4 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 22 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 23 studies (8 causal, 7 design, 4 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Repeated practice and blended learning showed no advantage in RCR course effectiveness, failing to replicate prior review findings](../claims/rcr-repetition-blended-null-results.md) [~M]
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [~M]
 - [RTCi students published significantly more papers per student than OSBC students, across all three journal-quality categories](../claims/rtci-higher-publication-output-than-osbc.md) [+W] — attached 2026-12-23 from Lu Wang et al. (2025), which proposed "Medical education institutions could consider adopting the RTCi teaching method to enhance educational outcomes"; tests this page's relationship.
+
+## Claims
+
+- [Students across published studies say they learned qualitative research by doing it, such as coding and interviewing, rather than from reading alone](../claims/learning-by-doing-central-experiential-qualitative-research.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): organises a skill around expert modelling, coaching and fading within a domain, whereas this pattern fixes a course-level order that ends in an original artifact.

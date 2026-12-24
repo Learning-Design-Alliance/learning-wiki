@@ -37,7 +37,7 @@ Palinussa, A. L. (2013). Students' Critical Mathematical Thinking Skills and Cha
 
 `q2 · i?` · `causal · r2`
 
-Because low early-math-skill post-test data were not normally distributed, the article used a Kruskal-Wallis test (Table 3, sig. 0.000), finding differences by early math skill level in both learning groups. RME students with low and medium early math skills reached the medium category.
+Because low early-math-skill post-test data were not normally distributed, the article used a Kruskal-Wallis test (Table 3, sig. 0.000), finding differences by early math skill level in both learning groups. RME students with low and medium early math skills reached the medium category. The high-skill cells hold only 3 RME and 1 conventional students, so that comparison shows very little.
 
 > "The average value of post test critical thinking skills mathematical based on early math skills for RME was 57.2 (low early math skills ), 64.31 (medium early math skills) and 76.50 (high early math skills) and to Conventional Mathematics Education was 50.13 (l ow early math skill ), 58.57 (medium early math skill) and 68.00 ( high early math skill)"
 
@@ -48,8 +48,8 @@ Because low early-math-skill post-test data were not normally distributed, the a
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — a broader claim this one bears on
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — a broader claim this one bears on
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — related
 - [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
 - [In the high-level school (SMAN 1 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (70.0 vs 58.4).](culture-based-7e-higher-critical-thinking-high-level-school.md) — related

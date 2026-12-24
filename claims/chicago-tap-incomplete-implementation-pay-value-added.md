@@ -50,7 +50,7 @@ Implementation finding from the final evaluation report of Chicago TAP after fou
 - [Chicago TAP did not raise student math or reading scores overall during the four-year rollout in Chicago Public Schools](chicago-tap-no-student-achievement-impact.md) — related
 - [Teachers in Chicago TAP schools at the start of the program were about 20 percent more likely than teachers in comparison schools to remain in the same school three years later](chicago-tap-increased-teacher-retention.md) — related
 - [TAP produced no measurable impacts on student test scores through March of the start-up year](tap-no-test-score-impact-year-one.md) — related
-- [Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results](chicago-tap-year-two-impact-evaluation.md) — related
+- [After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools](chicago-tap-year-two-impact-evaluation.md) — related
 - [Teachers in TAP schools reported significantly more mentoring and support than peers in similar non-TAP schools](tap-increases-reported-mentoring-support.md) — related
 - [Educators were largely receptive to evaluation and compensation strategies, with 65 to 84 percent satisfied with feedback and pay-for-performance improving some job satisfaction](educators-receptive-to-feedback-and-compensation-strategies.md) — related
 - [TAP teachers were five percentage points more likely to return to their schools than non-TAP teachers](tap-raises-teacher-retention-five-points.md) — related

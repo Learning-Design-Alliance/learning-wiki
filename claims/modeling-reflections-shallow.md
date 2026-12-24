@@ -46,3 +46,4 @@ Thematic analysis of 55 reflective essays from one third-year engineering physic
 
 ## Related Claims
 - [Explicit week-2 scaffolding alone did not produce large behavioural change; the gains developed over repeated cycles across the course](support-alone-insufficient-behavioural-change.md) — related
+- [First-semester students randomised to write a prompted reflection after a general chemistry titration lab scored higher on a short-answer test about a week later than students who wrote none](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related

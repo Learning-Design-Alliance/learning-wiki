@@ -58,4 +58,3 @@ Linear mixed-effects modelling of 31,950 fixations with participants and videos 
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — reports the opposite
 - [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related
 - [Experienced drivers did not outperform inexperienced drivers in speed reduction or collisions during simulated hazard perception](no-expertise-difference-simulated-hazard-perception.md) — related
-- [Attributed finding: longer fixation on an area is associated with poorer reading performance, though technical constraints and a small sample limited the study's accuracy](longer-fixation-poorer-reading-performance.md) — related

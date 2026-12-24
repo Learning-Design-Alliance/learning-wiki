@@ -46,7 +46,7 @@ Self-report survey data from the 2014 Kansas MTSS School Survey of Effective Ins
 
 ## Related Claims
 - [Universal screening data from a small sample of full-implementation schools show fall-to-spring benchmark gains in reading and most math grades, largest in kindergarten, but behavior data show losses and the data are inconclusive](kansas-mtss-screening-gains-small-sample-inconclusive.md) — related
-- [Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%](kansas-mtss-schools-advance-implementation-stages.md) — related
+- [Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014](kansas-mtss-schools-advance-implementation-stages.md) — related
 - [KSDE established a statewide infrastructure — Core Team, facilitators, symposium, and website — that respondents rate as effectively supporting MTSS](kansas-mtss-state-infrastructure-support.md) — related
 - [Ever-below-benchmark rates differed sharply between top- and bottom-quartile grantee schools on high-need concentration, preschool attendance, discipline, attendance, and mobility](school-characteristic-quartile-benchmark-percentages.md) — related
 - [Kansas schools are progressing from exploration to more advanced MTSS implementation stages over time](kansas-mtss-implementation-stages-advancing.md) — related

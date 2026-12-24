@@ -17,7 +17,7 @@ sources:
 # Adopt GIS-based teaching as an innovative method Geography teachers can use to stimulate mastery goal adoption, noting it does not require high-level technical skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's conclusion recommends GIS-based teaching as an innovative method Geography teachers can utilise to stimulate students to adopt mastery goals and to enhance underachieving students' achievement. It stresses feasibility: "the GIS integrated method used in  this study did not require a high level of technical skills, for the teachers were able to learn and use t he GIS software within two weeks of training." The recommendation rests on the study's quasi-experimental gains in mastery goal and achievement.
@@ -40,7 +40,6 @@ The article's conclusion recommends GIS-based teaching as an innovative method G
 
 ## Claims
 
-- [GIS-based teaching produced significantly higher post-test mastery goal scores than traditional teaching among underachieving Geography students, with a medium-sized between-group effect at post-test](../claims/gis-teaching-higher-mastery-goal-underachievers.md) [+W]
 
 ## Related Strategies
 

@@ -46,4 +46,4 @@ Correlational analysis within the seven-school randomized trial linking attritio
 
 ## Related Claims
 - [Dropouts reported higher learning needs, lower knowledge scores, and more skeptical attitudes toward blended learning than completers](dropout-profile-higher-needs-lower-blended-expectations.md) — related
-- [KIPP middle schools' student attrition and replacement rates can be compared with those of nearby district-run schools using longitudinal student-level data.](kipp-middle-school-attrition-replacement-compared-district-schools.md) — related
+- [Cumulative attrition from KIPP middle schools (34%) was similar to that in nearby district schools (33% or 35%, depending on the comparison), while KIPP admitted fewer new students in grades 7 and 8](kipp-middle-school-attrition-replacement-compared-district-schools.md) — related

@@ -69,7 +69,7 @@ A moderator statement from the same synthesis finding: the review reports that s
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Maier 2017 | q2 · review · r3 | i? | this claim |
-| Oakes 2020 | q2 · review · r1 | i? | [K–3 Plus expanded learning time program showed positive impact on student learning](k3-plus-positive-impact-learning.md) (supports) |
+| Oakes 2020 | q2 · review · r1 | i? | K–3 Plus expanded learning time program showed positive impact on student learning (supports) |
 | [Fitz 2025](https://doi.org/10.54300/910.329) | q2 · qualitative · r2 | i? | [Well-implemented, well-attended summer programs show positive outcomes in academic, social](well-attended-summer-programs-positive-outcomes.md) (supports) |
 | [Jordan Gutterman 2026](https://doi.org/10.48550/arxiv.2606.25308) | q2 · associational · r2 | i? | [Total time on task in the DLP positively predicts both math and ELA outcomes](total-time-on-task-predicts-outcomes.md) (supports) |
 | [Edpuzzle evidence summary 2025](https://doi.org/10.2139/ssrn.5265891) | q2 · causal · r? | i? | [Dosage relationship: more assigned Edpuzzle videos associated with larger gains](edpuzzle-dosage-more-videos-larger-gains.md) (supports) |
@@ -87,5 +87,4 @@ A moderator statement from the same synthesis finding: the review reports that s
 - [The pathway from full-day pre-k to better second-grade outcomes was especially strong among Black students, lowest-income students, and students living in mostly-Black neighborhoods](prek-pathway-strongest-high-priority-groups.md) — related
 - [Dosage relationship: more assigned Edpuzzle videos associated with larger gains](edpuzzle-dosage-more-videos-larger-gains.md) — related
 - [Extending mandated daily study time from three to four hours produces no significant performance gains for novices](extra-time-on-task-no-gain-novices.md) — reports the opposite
-- [K–3 Plus expanded learning time program showed positive impact on student learning](k3-plus-positive-impact-learning.md) — a narrower finding that bears on this claim
 - [Total time on task in the DLP positively predicts both math and ELA outcomes](total-time-on-task-predicts-outcomes.md) — related

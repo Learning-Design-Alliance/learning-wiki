@@ -14,7 +14,7 @@ grain_size: lesson
 # Physically Active Lessons
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 9 mixed, 4 against) · 21 studies (11 causal, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 21 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (15 for, 10 mixed, 4 against) · 22 studies (12 causal, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 22 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Physically Active Lessons: a small pilot detected no reliable difference in numeracy (-0.04) or literacy (-0.01)](../claims/pal-pilot-no-attainment-differences.md) [-W]
+- [Middle school students who attended at least 13 daily classroom physical activity breaks in 4 weeks had better cardiovascular endurance afterwards than control students, but they were a self-selected 37% of the group](../claims/high-adherence-cardiovascular-endurance-effect.md) [~W]
 
 ## Related Patterns
 - [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): the seated baseline that this pattern interrupts. It has no scheduled movement and no cap on seated stretches.

@@ -17,7 +17,7 @@ sources:
 # Six-part state and local policy strategy for reducing exclusionary discipline and suspension gaps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 16 claims (10 for, 4 mixed, 2 against) · 10 studies (4 causal, 3 associational, 2 review, 1 qualitative), `q2`–`q3` · 0 of 10 report an effect size · 16 claims rest on one study
+> **Evidence** · 15 claims (9 for, 4 mixed, 2 against) · 9 studies (4 causal, 3 associational, 1 review, 1 qualitative), `q2`–`q3` · 0 of 9 report an effect size · 15 claims rest on one study
 
 ## Description
 The report recommends that states and districts eliminate zero-tolerance policies and restrict suspensions for minor offenses; support evidence-based alternatives such as "schoolwide restorative practices and teaching social and emotional skills"; collect and publicly report disaggregated discipline data and use it for equity reviews; develop educator preparation standards for positive climates and restorative practices; fund professional learning on implicit bias, empathy, and culturally responsive environments; and invest in support services and staff such as counselors and restorative justice coordinators.
@@ -39,7 +39,6 @@ The report recommends that states and districts eliminate zero-tolerance policie
 ## Claims
 
 - [School culture changes during turnaround coincided with suspension rates falling from roughly one in four students suspended per year to zero suspensions](../claims/perry-street-suspension-reduction-culture-turnaround.md) [+W]
-- [Denver Public Schools' restorative justice reforms coincided with falling suspension rates and a narrowed Black-White suspension gap](../claims/denver-restorative-justice-suspension-gap-narrowed.md) [+W]
 - [Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
 - [Black secondary students lost 103 days of instruction per 100 enrolled, 82 more days than their White peers](../claims/black-secondary-students-82-more-days-lost.md) [+W]
 - [Black and poor students are suspended from US schools at higher rates than White and nonpoor students](../claims/black-poor-students-suspended-higher-rates.md) [+W]

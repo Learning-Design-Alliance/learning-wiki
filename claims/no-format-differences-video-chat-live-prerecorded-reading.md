@@ -48,4 +48,3 @@ Randomized between-subjects experiment with 58 four-year-olds assigned to Live (
 - [Children respond more to dialogic prompts in contingent Live and Video chat reading than in pseudo-contingent prerecorded reading](responsiveness-higher-contingent-conditions.md) — related
 - [Children's overall responsiveness to prompts (regardless of accuracy) is not related to their comprehension or vocabulary outcomes](responsiveness-not-related-to-outcomes.md) — related
 - [Children read the storybook in any of the three formats outperformed a no-reading control group on most outcome measures](experimental-conditions-outperform-no-reading-control.md) — related
-- [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — related

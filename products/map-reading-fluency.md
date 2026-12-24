@@ -43,7 +43,7 @@ sources:
 # MAP Reading Fluency
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 11 claims (11 for) · 6 studies (3 design, 1 review, 1 associational, 1 theoretical), `q1`–`q2` · 0 of 6 report an effect size · 11 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (2 design, 1 associational, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 8 claims rest on one study
 
 ## Description
 MAP Reading Fluency is NWEA's online adaptive assessment for pre-K through grade 5 reading skills and oral reading fluency, with benchmark testing, progress monitoring, and an optional K–3 dyslexia screener in English and Spanish.
@@ -60,17 +60,14 @@ MAP Reading Fluency is NWEA's online adaptive assessment for pre-K through grade
 - **Spanish MAP Reading Fluency Foundational Skills assessment**: A Spanish-language early-grades reading assessment covering three domains: Phonological Awareness, Phonics & Word Recognition, and Language Comprehension. It is "administered as a multistage adaptive test in which students receive easier or more-difficult tasks based on previous tasks" and can be given in group settings. Items are scored dichotomously, each domain is scaled separately with the Rasch model, and scores are placed on a scale with mean 500 and SD 10, comparable across grades. (Wei He et al. (2026))
 
 ### Claims
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 - [In Spanish MAP Reading Fluency's Adaptive Oral Reading form, Sentence Reading Fluency performance routes students in grades K–3 between oral reading and foundational skills tracks](../claims/sentence-reading-fluency-routing-threshold.md) [+M]
 - [Adaptive routing and comprehension-based passage leveling structure the MAP Reading Fluency assessment](../claims/map-rf-adaptive-routing-and-passage-leveling.md) [+M]
 - [NWEA claims MAP Reading Fluency's mechanisms of change are hypothesized to lead to all students reading fluently with comprehension](../claims/map-rf-theory-action-overarching-goal.md) [+W]
 - [MAP Reading Fluency administered at scale, with 407,964 students receiving Foundational Skills scores and 277,920 receiving Oral Reading Fluency scores in 2020–2021](../claims/map-rf-2020-21-operational-scale.md) [+M]
 - [Four oral reading scores together best predict passage comprehension and enable individualized instruction](../claims/four-scores-predict-passage-comprehension.md) [+W]
-- [Syllable awareness is a strong and prominent predictor of Spanish reading development](../claims/syllable-awareness-strong-predictor-spanish-reading.md) [+W]
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](../claims/spanish-foundational-skills-between-term-correlations.md) [+W]
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](../claims/spanish-foundational-skills-fall-to-spring-gain-pattern.md) [+W]
 - [The multivariate normality assumption of the true score model was judged reasonable for all domains and grades](../claims/spanish-foundational-skills-normality-assumption-met.md) [+W]
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](../claims/spanish-foundational-skills-testing-volume-concentration.md) [+W]
 
 ## Related Products and Programmes
 
@@ -121,7 +118,6 @@ MAP Reading Fluency is an online, adaptive assessment for pre-K to grade 5 reade
 
 ## Claims
 
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 
 ## Related Elements
 
@@ -348,7 +344,6 @@ Beginning Fall 2024, NWEA field tested three new Stress Awareness measures: Syll
 
 ## Claims
 
-- [Syllable awareness is a strong and prominent predictor of Spanish reading development](../claims/syllable-awareness-strong-predictor-spanish-reading.md) [+W]
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](../claims/spanish-foundational-skills-between-term-correlations.md) [+W]
 
 ## Related Elements
@@ -435,7 +430,6 @@ A Spanish-language early-grades reading assessment covering three domains: Phono
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](../claims/spanish-foundational-skills-between-term-correlations.md) [+W]
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](../claims/spanish-foundational-skills-fall-to-spring-gain-pattern.md) [+W]
 - [The multivariate normality assumption of the true score model was judged reasonable for all domains and grades](../claims/spanish-foundational-skills-normality-assumption-met.md) [+W]
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](../claims/spanish-foundational-skills-testing-volume-concentration.md) [+W]
 
 ## Related Elements
 

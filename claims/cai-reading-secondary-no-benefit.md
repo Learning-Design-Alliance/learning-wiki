@@ -47,4 +47,3 @@ The review's synthesis of its four multiple-component studies: three were evalua
 ## Related Claims
 - [Small group instruction is associated with significantly larger effect sizes than CAI and incentive components in targeted secondary interventions](small-group-instruction-outperforms-cai-incentives.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — reports the opposite
-- [Small-group instructional intervention for students struggling in literacy and English language development is supported by six RCTs at moderate evidence level](small-group-intervention-literacy-eld-moderate-evidence.md) — related

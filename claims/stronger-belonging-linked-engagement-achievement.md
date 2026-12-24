@@ -57,7 +57,6 @@ Narrative review attribution: the article reports Pedler et al.'s (2022) finding
 - [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) — related
 - [Math tutoring programs may improve students' math confidence and sense of belonging](tutoring-may-improve-math-confidence-and-belonging.md) — related
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — related
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Students' sense of belonging predicts their contributions to classroom knowledge building at both student and teacher levels](belonging-predicts-knowledge-building-contributions.md) — related
 - [One Black male educator reported that Admiral Squad participation raised his confidence, sense of belonging, and sense of purpose](admiral-squad-confidence-beloning-impact.md) — related
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related

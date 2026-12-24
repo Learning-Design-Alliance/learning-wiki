@@ -70,13 +70,10 @@ The report's narrative review states this benefit of attending diverse schools, 
 ## Related Claims
 
 - [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — the general claim this finding bears on, with the studies behind it
-- [Racially diverse schools show stronger achievement for historically underserved groups and positive effects on critical thinking, intergroup relationships, and civic engagement](racially-diverse-schools-benefits-underserved-achievement.md) — possibly the same claim (merge candidate)
-- [Magnet schools show positive effects on achievement, graduation, motivation, intergroup relationships, and satisfaction, and well-integrated magnets attract high parental demand](magnet-school-positive-effects.md) — related
 - [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [Review reports a multicultural collaborative competence model offering a more vivid image of online intergroup discussion quality than a general model](editorial-mcc-vivid-image-collaboration-sensitive-topics.md) — related
 - [Racially integrated learning environments have positive impacts on academic achievement for students of all races, per the research the report synthesizes](integrated-schools-academic-benefits-all-races.md) — related
 - [Direct one-on-one interaction with community partners is reported to help students see community members as people rather than stereotypes](csl-one-on-one-partner-contact-disrupts-stereotypes.md) — related
-- [Magnet schools typically show positive effects on achievement, graduation, motivation, and integration, though integration varies widely by district](magnet-schools-positive-effects.md) — related
 - [Domestic study away experiences with experiential and cross-cultural elements can be as effective as international experiences for multicultural competence and critical thinking](domestic-study-away-as-effective-as-international.md) — a narrower finding that bears on this claim
 - [Magnet schools show significantly lower cultural and critical mathematics instruction and higher racial stereotyping than neighborhood schools](magnet-schools-lower-ccmi-higher-stereotyping.md) — related
 - [Evidence that increased racial diversity improves medical education outcomes is very weak, though diverse-group problem-solving research is suggestive](diversity-educational-outcomes-evidence-weak.md) — related

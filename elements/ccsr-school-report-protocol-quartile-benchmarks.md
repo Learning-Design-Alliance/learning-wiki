@@ -17,7 +17,7 @@ sources:
 # Individual school report protocol with citywide and quartile benchmarks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (3 associational), `q2` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 associational), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The report protocol presents Part I with ten profile graphs, each displaying three to six teacher or student scales, and Part II with two pages of detail per scale: item-level response charts and frequency distributions comparing the school to bottom-quartile and top-quartile schools. The report explains that "A bold arrowhead shows your school in relation to high schools citywide," alerting schools to possible strengths and weaknesses. Four negatively worded scales are clearly identified so that a low score signals a strength. Bar graphs order questions from fewest to most positive responses citywide, with spacing reflecting relative differences in endorsement rates.
@@ -39,8 +39,7 @@ The report protocol presents Part I with ten profile graphs, each displaying thr
 ## Claims
 
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](../claims/instructional-leadership-high-ratings-both-quartiles-1997.md) [+W]
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](../claims/program-coherence-quartile-contrast-1997.md) [+W]
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
 - [Two-thirds of teachers in bottom-quartile schools describe no or minimal teacher-parent trust](../claims/teacher-parent-trust-bottom-quartile-low.md) [+W]
 - [More than half of teachers in bottom-quartile schools describe little or no program coherence](../claims/program-coherence-bottom-quartile-little-or-none.md) [+W]
 - [Student-reported safety and classroom behavior are more positive in top-quartile schools, and students feel less safe outside school than inside](../claims/student-safety-behavior-quartile-differences.md) [+W]

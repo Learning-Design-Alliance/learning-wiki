@@ -49,3 +49,4 @@ Cross-sectional survey (N = 307); the regression prints B = −2.993 (β = −0.
 - [Nurses' attitudes toward pain management become more negative with greater work experience, age, education and prior retraining participation](pain-attitudes-negative-demographic-correlations.md) — related
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related
 - [Nurses who received patient safety education only once in the past year showed lower patient safety activities than those receiving it four or more times](single-annual-safety-education-lower-activities.md) — related
+- [School staff who had more hours of training in a new special education referral and placement model held more positive attitudes toward it (r=.293, p<.001)](more-sdm-training-more-positive-staff-attitudes.md) — related

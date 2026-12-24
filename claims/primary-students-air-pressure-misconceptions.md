@@ -49,9 +49,6 @@ Narrative literature review attributing these misconceptions to Lin (2006) for T
 - [Third graders taught an air unit with iPod inquiry teaching scored significantly higher on air concept comprehension than third graders taught in the regular way](ipod-inquiry-improves-air-concept-comprehension.md) — related
 - [Multimedia-learning misconceptions are highly prevalent among student teachers, with the learning-styles misconception endorsed most commonly (84%)](multimedia-misconceptions-prevalent-student-teachers.md) — related
 - [B.Sc. students hold widespread misconceptions about ATP generation by mitochondrial oxidative phosphorylation, rooted in preconceptions from everyday experience](widespread-misconceptions-atp-generation-preconceptions.md) — related
-- [Conceptual change instruction reduced specific air pressure misconceptions more than traditional instruction](conceptual-change-reduces-specific-air-pressure-misconceptions.md) — a narrower finding that bears on this claim
-- [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — related
-- [Misconceptions can lead to other misconceptions as students interpret new concepts](misconceptions-interact-and-lead-to-other-misconceptions.md) — related
 - [The review reports that primary-school children commonly lack a spherical-Earth gravity model and associate gravity with the presence of air](children-gravity-air-alternative-conceptions-reported.md) — related
 - [Students commonly hold a granular-matter mental model of gases, in which molecules rub and give off heat, and extended consideration of molecular dynamics leads most students to replace it with an energy-conserving model](granular-matter-model-replaced-by-md.md) — related
 - [Student knowledge increased for all concepts except air bubbles, which did not significantly increase](air-bubbles-knowledge-gain-not-significant.md) — related

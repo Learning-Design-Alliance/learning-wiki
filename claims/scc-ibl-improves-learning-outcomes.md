@@ -66,7 +66,6 @@ Descriptive posttest comparison in the same study: the experimental group averag
 
 ## Related Claims
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — related
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [Students taught with computer-assisted instruction significantly outperformed students taught with inquiry-based learning in Science and Technology](cai-outperforms-ibl-science-technology.md) — related
 - [SCC-IBL significantly strengthens students' religious character compared to conventional cooperative learning in Indonesian high-school biology](scc-ibl-strengthens-religious-character.md) — related

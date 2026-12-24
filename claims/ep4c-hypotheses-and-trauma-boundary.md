@@ -63,6 +63,4 @@ The article reports, citing Ryan (2006), this moderator as a boundary condition 
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [School designs supporting caring, continuous student-teacher relationships better address trauma and strengthen achievement than traditional factory-model schools](relationship-centered-designs-beat-factory-model.md) — related
 - [Hypothesized chain linking implementation supports to teacher fidelity to student responsiveness to child outcomes in the MindUP trial](implementation-outcomes-hypothesized-chain.md) — related
-- [Positive school-based relationships support secondary students' learning and well-being, especially for youth experiencing poverty, trauma, and discrimination](positive-relationships-support-secondary-learning-wellbeing.md) — a broader claim this one bears on

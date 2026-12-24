@@ -68,7 +68,6 @@ ANOVA of A-level exam results (Table 2) with one randomly selected twin per pair
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — possibly the same claim (merge candidate)
 - [Female high school physics students were much less likely to experience very high self-efficacy states (4.5% vs 38%) and twice as likely to experience very low states as male students.](female-physics-self-efficacy-state-distributions.md) — related
 - [Far fewer girls than boys choose physics at age 16 across all four UK nations](uk-age16-physics-gender-uptake-gap.md) — related
 - [Girls outperform boys on GCSE in every subject except Physics, and the gap is not explained by verbal ability](girls-outperform-boys-gcse-except-physics.md) — related

@@ -50,5 +50,5 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 240 te
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related
 - [The study's religious character questionnaire and cognitive essay test were validated and found reliable (Cronbach's alpha 0.92 and 0.843)](validated-religious-character-and-cognitive-instruments.md) — related
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](character-education-textbook-higher-thematic-learning-outcomes.md) — related

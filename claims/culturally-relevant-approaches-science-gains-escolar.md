@@ -46,5 +46,4 @@ The review reports the ESCOLAR Collaborative Online Learning Curriculum study (T
 
 ## Related Claims
 - [In Railside's detracked, Complex Instruction classrooms, students from diverse racial and ethnic backgrounds pursued higher-level math courses and greater interest over five years](railside-detracked-multidimensional-classroom-outcomes.md) — related
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — related
 - [A constructivist, process-oriented syllabus was suggested to be more effective than a knowledge-based approach for cross-cultural learning (Wright, 2000, as reported)](constructivist-syllabus-beats-knowledge-based-culture-teaching.md) — related

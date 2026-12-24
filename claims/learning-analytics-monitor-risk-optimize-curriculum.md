@@ -47,7 +47,6 @@ Narrative review synthesis describing learning analytics workflows from multiple
 ## Related Claims
 - [Reviewed studies indicate AI predictive analytics can project student progress, group learners by risk, and enable early intervention](ai-predictive-analytics-early-intervention.md) — possibly the same claim (merge candidate)
 - [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a narrower finding that bears on this claim
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
 - [CA data visualization positioned LO attainment data as the central axis of curriculum decision-making in both institutions](ca-visualization-central-axis-curriculum-decision-making.md) — related
 - [CA tool-based assessment and visualization of learning outcomes enables targeted feedback and evidence-based adjustment of pedagogical practices in higher education](ca-visualization-supports-targeted-feedback-and-pedagogical-adjustment.md) — related
 - [Early warning and proactive support agents are associated with reported retention and grade improvements in institutional deployments](early-warning-agents-retention-gains.md) — a narrower finding that bears on this claim

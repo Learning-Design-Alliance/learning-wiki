@@ -12,7 +12,7 @@ generated:
 # Pre-Reading: Generating Questions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 15 studies (5 review, 4 causal, 3 quant-synthesis, 3 theoretical), `q1`–`q4` · 4 of 15 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 16 studies (6 review, 4 causal, 3 quant-synthesis, 3 theoretical), `q1`–`q4` · 4 of 16 report an effect size
 
 ## Description
 Before reading a text, learners generate questions they expect or hope the text will answer. The instructor may scaffold this with a topic, title, headings, or images, and learners record their questions to revisit during and after reading. The strategy combines two mechanisms: activating relevant prior knowledge and creating an information gap that the text can close.

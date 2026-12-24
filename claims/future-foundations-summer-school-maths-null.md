@@ -47,8 +47,6 @@ Trial in which 435 Year 5 and 6 pupils from 43 schools, who had volunteered, wer
 ## Related Claims
 - [Pupils offered the Future Foundations summer school gained slightly more in English than control pupils (effect size 0.17), but heavy dropout means the result is not definitive](future-foundations-summer-school-english-gain.md) — related
 - [No reliable overall effect on the maths of pupils on free school meals was detected across 48 school trials](eef-interventions-fsm-maths-null-pooled.md) — related
-- [No reliable difference in spelling and grammar was detected for pupils offered the Discover Summer School](discover-summer-school-no-significant-spelling-grammar-effect.md) — related
 - [A two-week network science summer course for high-school pupils was overall successful and positively received](network-science-summer-course-high-school-successful.md) — related
-- [No reliable difference in writing or reading was detected for the Discover Summer School, in a small trial with test results for under a third of pupils](discover-summer-school-no-significant-writing-effect.md) — related
 - [At the Future Foundations summer school the English advantage was larger for boys (effect size 0.22) than for girls (0.09), with little difference in maths for either](future-foundations-english-benefit-boys-fsm.md) — related
 - [Disadvantaged pupils offered the Future Foundations summer school gained slightly more than control pupils in English (effect size 0.16) and slightly less in maths (-0.12)](future-foundations-fsm-english-gain-maths-loss.md) — related

@@ -50,6 +50,5 @@ The brief's own description states it examines "the effect of seasonality on est
 - [Ignoring summer loss can impact which schools are identified as low performers under federal accountability](ignoring-summer-loss-impacts-low-performer-identification.md) — a narrower finding that bears on this claim
 - [Interim achievement data exhibit distinctly seasonal patterns that few existing statistical models can approximate](interim-achievement-data-seasonal-patterns-few-models.md) — related
 - [Assuming linear within-year achievement growth is often not justified, particularly in reading](linear-within-year-growth-assumption-unjustified-reading.md) — related
-- [Reinstating high-stakes testing to measure learning loss narrows the curriculum and does not benefit long-term achievement](high-stakes-testing-narrows-curriculum.md) — related
 - [The proposed seasonal growth model combines polynomial terms for year-to-year growth with piecewise terms for within-year gains and losses](seasonal-model-combines-polynomial-and-piecewise-features.md) — related
 - [Changes of test form confounded summer learning estimates in fixed-form seasonal studies](test-form-changes-confounded-summer-learning.md) — related

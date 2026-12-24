@@ -18,7 +18,7 @@ sources:
 # Joint GLMM model for IRT estimation with collateral information
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article applies a multivariate joint model under the generalized linear mixed models framework that "simultaneously models binary item response and continuous RT response on test items that nested within person" (Klein Entink, Fox, & van der Linden, 2009). A Rasch logit submodel for responses and a lognormal submodel for response times are joined, with a covariance parameter ρ modeling ability-speed dependence. Person covariates (cross-test raw score, gender, ethnicity) enter as fixed-effect regressions on the random ability and speed effects, and the full model is fit with SAS PROC GLIMMIX via restricted maximum likelihood.
@@ -29,10 +29,8 @@ The article applies a multivariate joint model under the generalized linear mixe
 - **Hierarchical framework combining response-time and response models to supply collateral information on speed**: An hierarchical framework combining the response-time model with a regular response model, yielding an alternative detection procedure in which 'collateral information on the test takers’ speed is derived from their response vectors.' The framework lets response accuracy contribute information about speed, supplementing the response times themselves when identifying aberrant response-time patterns. (Wim J. van der Linden et al. (2008))
 
 ### Claims
-- [Joint IRT models including collateral information (raw score, gender, ethnicity) fit better than item-only base models for both tests](../claims/collateral-information-improves-joint-model-fit.md) [+M]
-- [Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's](../claims/negative-ability-speed-correlation-li52-stronger.md) [+M]
+- [The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test](../claims/negative-ability-speed-correlation-li52-stronger.md) [+M]
 - [Adding collateral information has little effect on ability and item parameter estimates but more effect on speed parameter estimates](../claims/ci-effects-small-on-ability-item-larger-on-speed.md) [+W]
-- [Scores from a different subject test can serve as collateral information: mathematics scores can improve reading item parameter estimation and vice versa](../claims/cross-test-scores-as-collateral-information.md) [+W]
 
 ## Related Research Methods
 
@@ -67,10 +65,8 @@ The article applies a multivariate joint model under the generalized linear mixe
 
 ### Claims
 
-- [Collateral Information Improves Joint Model Fit](../claims/collateral-information-improves-joint-model-fit.md) [+M]
 - [Negative Ability Speed Correlation Li52 Stronger](../claims/negative-ability-speed-correlation-li52-stronger.md) [+M]
 - [Adding collateral information has little effect on ability and item parameter estimates but more effect on speed parameter estimates](../claims/ci-effects-small-on-ability-item-larger-on-speed.md) [+W]
-- [Scores from a different subject test can serve as collateral information: mathematics scores can improve reading item parameter estimation and vice versa](../claims/cross-test-scores-as-collateral-information.md) [+W]
 
 ## Related Theories
 - 

@@ -90,3 +90,5 @@ In the posttest GLM, high school GPA (estimate 4.04, p = 0.0006) and SAT Math (0
 - [Ninth-grade GPA predicts beginning-of-tenth-grade PLAN scores even after controlling for eighth-grade test scores, suggesting grades reflect new learning](ninth-grade-gpa-predicts-plan-scores.md) — related
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related
+- [College algebra students in computer-based math emporium sections scored about 11 to 13 points higher on a common posttest than students in lecture sections, in a non-randomised comparison](emporium-higher-posttest-college-algebra.md) — related
+- [No reliable difference in college algebra pass rates was detected between math emporium and lecture sections (72% and 70%), although lecture instructors set their own tests and grading](emporium-pass-rate-no-difference.md) — related

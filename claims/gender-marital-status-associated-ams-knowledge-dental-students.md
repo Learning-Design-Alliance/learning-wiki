@@ -51,3 +51,4 @@ Chi-square tests in a multicentre cross-sectional survey of 160 clinical dental 
 - [Knowledge scores correlate positively with attitude and opinion scores among clinical dental students in southern Nigeria](knowledge-attitude-positive-correlation-ams-dental-students.md) — related
 - [No categorical demographic variable was significantly related to AMS opinion scores, and no participant scored Poor on any AMS measure](null-opinion-associations-no-poor-scorers-ams.md) — reports the opposite
 - [Gender, marital status, and specialty type remained independent predictors of MHLS total scores in multivariable regression, while age and psychiatry experience did not](regression-independent-predictors-mhls.md) — related
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](vct-benefits-across-gender-ethnicity.md) — related

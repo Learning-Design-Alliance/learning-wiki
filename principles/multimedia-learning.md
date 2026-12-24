@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 142 claims (65 for, 73 mixed, 4 against) · 152 studies (102 causal, 19 review, 16 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 55 of 152 report an effect size · 109 claims rest on one study
+> **Evidence** · 149 claims (69 for, 76 mixed, 4 against) · 158 studies (108 causal, 19 review, 16 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 57 of 158 report an effect size · 116 claims rest on one study
 
 ## Conditional relationship
 
@@ -226,6 +226,13 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter](../claims/no-format-difference-simmons-headhunter-experienced.md) [~W]
 - [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](../claims/images-benefit-non-native-speakers-performance-eol.md) [+W]
 - [Both groups reported difficulty translating their study resource to donor-image-based test questions, but textbook-image students reported this more often](../claims/translatability-difficulty-both-groups-textbook-more.md) [~W]
+- [Vocational high school classes taught about Chinese musical instruments with multimedia software scored slightly higher on the post-test than classes taught by traditional narrative teaching](../claims/cami-superior-traditional-narrative-chinese-instruments.md) [+W]
+- [Diagrams in a probability lesson raised posttest scores for undergraduates who had already solved the pretest problem, whether or not the text repeated the diagram's information](../claims/diagrams-help-pretest-correct-students-posterior-probability.md) [+W]
+- [First-year university students taught regular polyhedra with interactive animated lessons scored higher on a test than peers given traditional lectures on the same content](../claims/multimedia-lessons-higher-regular-polyhedra-scores.md) [+W]
+- [Students taught geometry with interactive animations beat traditionally taught peers mainly on spatial tasks, with few reliable differences on definition and counting tasks](../claims/multimedia-advantage-concentrated-visual-spatial-tasks.md) [~W]
+- [Prospective teachers at one Indian college who were taught a mathematics course with a slide package using animation, video and audio scored higher on the authors' post-test than those taught with the usual active learning method](../claims/multimedia-package-higher-posttest-mathematics-prospective-teachers.md) [~W]
+- [High-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website scored higher on a knowledge test than those taught the same content conventionally](../claims/eav-biology-website-improved-knowledge-high-achievers.md) [~W]
+- [Practical engineering students randomly assigned to learn the transistor from teacher-presented animation scored higher than peers taught with static diagrams, on both higher-order and lower-order problems](../claims/animation-bjt-larger-gains-higher-order-than-lower-order.md) [+W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

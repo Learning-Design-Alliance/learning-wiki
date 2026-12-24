@@ -37,7 +37,7 @@ Larissa Campuzano, Mark Dynarski, Roberto Agodini, Kristina Rall. (2009). Effect
 
 `q3 · i?` · `causal · r?`
 
-The report's summary finding on the second student cohort: teacher experience using the software "was not systematically related to changes in effects between the first and second year." No effect size or test statistic is printed on the page.
+The report's summary finding on the second student cohort: teacher experience using the software "was not systematically related to changes in effects between the first and second year." Between the two years effects did not change significantly in first-grade (p = .08) or fourth-grade reading (p = .29), fell in sixth-grade mathematics (p = .02) and rose in algebra I (p = .05).
 
 > "Teacher experience using the software was not systematically related to changes in effects between the first and second year."
 
@@ -45,5 +45,5 @@ The report's summary finding on the second student cohort: teacher experience us
 
 
 ## Related Claims
-- [Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness](software-effects-changed-between-cohorts.md) — related
+- [With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading](software-effects-changed-between-cohorts.md) — related
 - [Impacts of the curricula were not statistically significantly larger after schools had one year of experience using them (Cohort 2 fifth graders).](school-experience-did-not-enlarge-curriculum-impacts.md) — related

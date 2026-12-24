@@ -71,7 +71,6 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 
 - [The benefit of interactive methods appeared independently of students' incoming knowledge, including weak and strong pretest performers](interactive-gains-independent-of-pretest.md)
 - [The constructive method benefited higher-performing students more, while the explicit group had a lower failure percentage](constructive-method-failure-rate-lower-performers.md) — reports the opposite
-- [Experimental groups' post-test mean scores far exceeded control groups' across all three school categories](pbl-post-test-means-exceed-control.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — related
 - [Hand hygiene passing rate measured by bacterial colony count was significantly higher in the intervention group (95.0%) than the control group (57.5%) at posttest](mixed-media-intervention-improved-hand-hygiene-passing.md) — related
 - [The P&E method outperformed traditional teaching at all four researched knowledge levels: remembering, understanding, specific transfer and nonspecific transfer](pe-method-four-knowledge-levels.md) — possibly the same claim (merge candidate)

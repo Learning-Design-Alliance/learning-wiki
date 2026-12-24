@@ -45,13 +45,10 @@ The report's synthesis of 104 peer-reviewed studies published 2000–2021, coded
 
 
 ## Related Claims
-- [Cohort-based principal preparation is associated with program completion, perceived preparedness, and supportive collegial environments](principal-cohort-learning-benefits.md) — a narrower finding that bears on this claim
-- [Program content focused on instruction, collegial organizations, and data use is associated with positive school outcomes](principal-program-content-instruction-collegial-data.md) — a narrower finding that bears on this claim
 - [State policy differences shape principals' access to high-quality learning: California principals report more access than national peers, North Carolina principals less](state-policy-shapes-principal-learning-access.md) — related
 - [NLNS and UIC elementary schools rated more positively than non-program principal schools on several measures](nlns-uic-elementary-rated-positively.md) — a narrower finding that bears on this claim
 - [Within schools, principal leadership relates to individual teachers' instruction through multiple pathways, with the strongest via program quality (professional development and coherence)](leadership-instruction-within-schools-program-quality.md) — related
 - [Respondents identified five main areas of benefit from the redesigned principal preparation policy, including more rigorous selection and a more extensive competency-based internship](illinois-principal-preparation-five-benefit-areas.md) — related
-- [School leaders in higher-wealth schools are more likely to attend high-quality principal preparation programs, creating inequitable access](prep-quality-varies-by-school-wealth.md) — related
 - [In a large California study, principals' preparation quality and professional development access predicted teacher retention and student achievement gains](california-principal-preparation-pd-outcomes.md) — a narrower finding that bears on this claim
 - [Principals' access to professional development is significantly associated with teacher retention and student achievement, with gains greatest for historically underserved students](principal-pd-associated-retention-achievement.md) — a narrower finding that bears on this claim
 - [Schools where principals reported fewer technology barriers had higher student access and use and higher teacher access, use, assignments, and professional development](principal-barrier-reports-track-teacher-student-technology.md) — related

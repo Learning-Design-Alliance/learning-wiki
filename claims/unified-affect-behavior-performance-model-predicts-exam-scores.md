@@ -49,7 +49,6 @@ Predictive modelling analysis on ASSISTments data combining affect-detector, dis
 - [Student affect and behavioural engagement during the school year can be linked to end-of-year outcomes in a longitudinal and fine-grained manner](longitudinal-fine-grained-affect-outcome-correspondence.md) — a broader claim this one bears on
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [Self-confidence scores show a positive but non-significant correlation with exam performance in this cohort](confidence-exam-correlation-non-significant.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Non-cognitive traits (narcissism, aloofness, irrational thinking, conscientiousness, confidence, INVOLVEMENT) predict examination performance, but not Theme C](non-cognitive-traits-predict-exam-outcomes.md) — related
 - [UKCAT cognitive test scores predict examination results but seldom tutor-rated professional behaviours](cognitive-scores-predict-exams-not-behaviours.md) — related
 - [Tutor-assessed group-participation behaviours best predict overall examination performance and distinguish top from bottom examination achievers](group-participation-ta-items-best-predict-exams.md) — related

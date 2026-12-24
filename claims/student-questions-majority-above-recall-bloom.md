@@ -50,7 +50,6 @@ Categorization of sampled Physics 1A questions (N=150 in 2010, N=200 in 2011) on
 - [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — related
 - [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — reports the opposite
 - [Participants using IRead provided more varied answers to content questions than the control group, suggesting more inspired thinking](iread-more-varied-answers-bloom-questions.md) — related
-- [An earlier analysis found 94% of student game questions were Knowledge-level and none exceeded Application](barbour-kromrei-94-percent-knowledge-questions.md) — reports the opposite
 - [Students creating homemade PowerPoint games in an environmental chemistry class wrote primarily knowledge-level questions](ppt-games-primarily-knowledge-questions.md) — related
 - [The cartooning activity engaged students in cognitive processes beyond the first level of Bloom's taxonomy, including analysis, evaluation and creativity](cartooning-blooms-taxonomy-higher-order.md) — related
 - [Student-authored PeerWise questions spanned all six revised-Bloom cognitive levels, with Clinical Pharmacology questions skewed toward lower levels](peerwise-question-cognitive-level-distribution.md) — reports the opposite

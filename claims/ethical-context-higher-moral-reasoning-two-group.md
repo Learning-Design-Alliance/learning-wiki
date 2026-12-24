@@ -45,6 +45,4 @@ Additional one-way ANOVA limited to the two trained groups (n = 111 hotline call
 
 
 ## Related Claims
-- [Among hotline callers, the untrained comparison group exhibited higher moral reasoning than the accounting context group, with no difference involving the ethical context group](comparison-group-higher-moral-reasoning.md) — related
 - [Students in an ethics-framed educational process demonstrate greater ethical sensitivity than students in an accounting-framed process when evaluating an ambiguous scenario](ethical-context-higher-ethical-sensitivity.md) — related
-- [General work experience, not accounting-specific experience, was associated with higher levels of moral reasoning](work-experience-moral-reasoning.md) — related

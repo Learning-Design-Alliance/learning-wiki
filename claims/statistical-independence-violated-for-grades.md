@@ -67,8 +67,6 @@ Section II argument applied to course grades: "the statistical independence hypo
 ## Related Claims
 - [Applying a priori analysis to a laboratory course yields an a priori final-grade uncertainty of ±0.5 points (2.5%) at 90% confidence](apa-course-grade-uncertainty-half-point.md) — related
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](pooling-repeated-llm-grades-does-not-improve-agreement.md) — related
-- [Author-reported RD findings count toward effectiveness ratings only if standard errors account for clustering of students at unique forcing variable values](rd-clustering-and-discreteness-requirement.md) — related
-- [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](csits-formulae-correspondence-actual-data.md) — related
 - [Coordinate-specific uncertainties with model-specific error estimates give a more accurate representation of model-space span than pooled, equal-fractional assumptions, and show greater post-test than pretest uncertainty](coordinate-specific-uncertainties-more-accurate.md) — related
 - [Secondary-school students performed an authentic Bell test in a school laboratory, measuring a CHSH parameter of 2.32±0.05 that violated the classical limit of 2 by 6.4 standard deviations](school-bell-test-chsh-violation.md) — related
 - [The article reports that pooling balance data across multiple balancers inflates the standard error and artificially depresses the t' value](multiple-balancers-inflate-standard-error-depress-t-prime.md) — related

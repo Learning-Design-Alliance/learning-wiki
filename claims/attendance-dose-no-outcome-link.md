@@ -56,3 +56,4 @@ Secondary CACE-style analysis of the trial estimating the intervention effect ta
 - [Offering FAST produced no meaningful, enduring effects on family functioning, family-school relationships, academic learning, or social-behavioral outcomes in a 60-school cluster RCT](fast-rct-no-meaningful-enduring-effects.md) — related
 - [No reliable effect of Mind the Gap was detected on reading, general maths, mental arithmetic or pupils' feelings about their relationship with their parents](mind-the-gap-null-secondary-outcomes.md) — related
 - [No reliable effect of offering Parent Academy classes to parents was detected in maths or reading for pupils eligible for free school meals](fsm-subgroup-null-parent-academy.md) — related
+- [A four-session program for parents on starting school made no detectable difference to children's adjustment to school as rated by parents and teachers](parent-transition-program-no-child-adjustment-effect.md) — related

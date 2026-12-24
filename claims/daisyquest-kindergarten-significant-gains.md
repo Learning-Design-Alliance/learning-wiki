@@ -49,7 +49,7 @@ Randomized trial of 69 kindergarteners assigned to DaisyQuest or regular kinderg
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
-- [DaisyQuest outperformed math-oriented control software on phonological awareness and phonics measures](daisyquest-beats-math-software-alphabetics.md) — related
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](daisyquest-beats-math-software-alphabetics.md) — related
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](daisyquest-beats-reading-software-phonological-awareness.md) — related
 - [DaisyQuest improved phonological awareness over regular schooling in a child-care facility randomized trial](daisyquest-child-care-significant-gains.md) — related
 - [In Lonigan et al. (2003), DaisyQuest effects were statistically significant on four of eight phonological processing outcomes and not significant on the others](lonigan-2003-significant-four-of-eight-outcomes.md) — related

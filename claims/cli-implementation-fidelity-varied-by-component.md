@@ -47,3 +47,5 @@ Implementation analysis reported by the AIR evaluation team over the first two y
 ## Related Claims
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Most ERWC teachers completed required professional learning (82-99 percent), but only 0-3 percent taught the curriculum with fidelity across the three study years](erwc-high-pd-fidelity-low-curriculum-fidelity.md) — related
+- [Literacy coaching and professional development for teachers raised kindergartners' early reading total score slightly in the program's second year, after no reliable difference in the first](cli-improves-kindergarten-early-reading-total.md) — related
+- [No reliable difference in first graders' reading achievement was detected after two years of literacy coaching and professional development for their schools' teachers](cli-no-first-grade-achievement-impact.md) — related

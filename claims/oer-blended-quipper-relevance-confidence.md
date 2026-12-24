@@ -47,10 +47,8 @@ One-way ANOVA in the same quasi-experiment (27 control, 34 treatment grade XI ph
 
 ## Related Claims
 - [Grade XI physics students in an OER-based blended class with Quipper School reported higher attention than students in a face-to-face class](oer-blended-quipper-attention-motivation.md) — related
-- [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](oer-blended-quipper-satisfaction-null.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
-- [ARCS motivation factors significantly predict learning achievement](arcs-factors-predict-learning-achievement.md) — related
 - [Learning-motivation subdimensions each positively predict creativity](motivation-subdimensions-predict-creativity.md) — related
 - [The ARCS + BOPPPS blended learning model significantly enhances student learning motivation across all four ARCS dimensions in Endodontics education](arcs-boppps-blended-model-enhances-learning-motivation.md) — related
 - [Blended learning raises student engagement and satisfaction with electronic contents without reducing satisfaction with the face-to-face lecture](blended-engagement-satisfaction-gains.md) — related

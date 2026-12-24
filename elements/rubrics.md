@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 52 claims (25 for, 21 mixed, 6 against) · 45 studies (17 causal, 10 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 45 report an effect size · 49 claims rest on one study
+> **Evidence** · 56 claims (26 for, 24 mixed, 6 against) · 49 studies (18 causal, 10 design, 7 review, 7 associational, 4 qualitative, 3 quant-synthesis), `q1`–`q3` · 7 of 49 report an effect size · 53 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -82,6 +82,10 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Ranking qualified applicants by a race-neutral holistic review rubric showed no significant racial/ethnic difference between the interview-invited and waitlisted pools](../claims/hr-rubric-ranking-no-racial-ethnic-difference-iti-wli.md) [~M] — attached 2026-11-22 from Eikenberry Megan PT et al. (2025), which proposed "Race-neutral holistic review rubric with equally weighted academic and experiences categories".
 - [gpt-4.1-mini can detect stereotypical features in AI-generated scientist images with 79% average human-machine agreement on the same 100 images](../claims/gpt-mini-detects-dast-stereotypes-79-mha.md) [+W] — attached 2026-11-23 from Gyeonggeon Lee (2025), which proposed "DAST-C 15-feature checklist used as the scoring rubric for AI-generated scientist images"; tests this page's relationship.
 - [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](../claims/very-low-interrater-agreement-reflect-assessment.md) [-M] — attached 2026-12-17 from Lépine Camille et al. (2026), which proposed "REFLECT rubric (French version) for assessing reflection levels in medical reflective writing"; tests this page's relationship.
+- [Most Chicago principals applied a classroom observation rubric consistently, but in a sample of trained evaluators about one in ten rated more than half a point more severely or leniently than average](../claims/reach-evaluator-consistency-and-severity.md) [~W]
+- [In a grader that scores rubric dimensions first (REC-CBM), simulated corrections of those scores raised grade accuracy by 3 to 6 points, and wrong scores cut it by about 34 to 44 points](../claims/rec-cbm-intervention-faithfulness-asymmetry.md) [~W]
+- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](../claims/rjm-high-interrater-reliability-teacher-educators.md) [+W]
+- [Ten interviewed EFL students said a writing rubric helped them see what good writing requires, though some found writing to its criteria stressful](../claims/rubric-interviews-appreciation-good-writing.md) [~W]
 
 ## The evidence by question
 - *Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [+M]

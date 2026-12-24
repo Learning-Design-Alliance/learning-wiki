@@ -46,4 +46,3 @@ The review's discussion attributes this to Bigelow et al.'s two-cycle questionna
 
 ## Related Claims
 - [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
-- [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](small-pdsa-cycles-narrow-first-problem.md) — a broader claim this one bears on

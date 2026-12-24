@@ -88,4 +88,3 @@ Single full mixed effects model with all demographics, GPAO, ACT, and interactio
 - [Students perform about 8 percentage points worse on complex multiple-choice questions than on non-CMC questions in introductory physics](cmc-questions-8-points-harder-than-non-cmc.md) — related
 - [Higher prior preparation raises accuracy overall but does not disproportionately help students on CMC questions](prior-preparation-no-disproportionate-cmc-benefit.md) — related
 - [Most individual students answer a higher fraction of non-CMC than CMC questions correctly](individual-students-perform-better-on-non-cmc.md) — related
-- [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related

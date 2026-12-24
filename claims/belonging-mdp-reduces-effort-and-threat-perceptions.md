@@ -47,6 +47,5 @@ Development-phase analyses of student survey data from M-PLANS classrooms; the r
 ## Related Claims
 
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [Video analysis showed teachers enacted the same MDP in different ways and situations, while perceiving barriers to consistent implementation](m-plans-enactment-variation-and-implementation-barriers.md) — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Students' perceptions of motivationally supportive instruction were associated with higher positive motivational beliefs](m-plans-student-perceptions-linked-to-motivation.md) — related

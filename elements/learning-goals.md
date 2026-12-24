@@ -19,7 +19,7 @@ sources:
 # Learning Goals
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 15 studies (6 quant-synthesis, 3 causal, 3 theoretical, 2 review, 1 design), `q1`–`q4` · 6 of 15 report an effect size · 3 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 14 studies (6 quant-synthesis, 3 causal, 3 theoretical, 2 review), `q1`–`q4` · 6 of 14 report an effect size · 2 claims rest on one study
 
 ## Description
 Learning goals are explicit statements of the intended outcomes of instruction — what learners should know, understand, or be able to do. They function as the anchor for [Constructive Alignment](../patterns/constructive-alignment.md): activities, materials, and assessments are all designed backward from them, and learners use them to monitor their own progress.
@@ -61,7 +61,6 @@ Well-specified goals improve achievement by directing learner attention to what 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge](../claims/shared-understanding-expected-learning-helps-all-students.md) [+W]
 - [A goal gap misaligns the measurable-performance aims promoted by current technologies with education's broader developmental aims](../claims/goal-gap-performance-vs-development.md) [~W]
 - [Psychology contributes to educational aims by defining, limiting, and suggesting features of them, and helps measure whether an aim is attainable.](../claims/psychology-clarifies-educational-aims-thorndike.md) [~W]
 
@@ -69,7 +68,7 @@ Well-specified goals improve achievement by directing learner attention to what 
 
 - *Does a specific, challenging goal raise performance over no goal or a vague 'do your best'?* [Goal setting improves performance](../claims/goal-setting-improves-performance.md) [+S]
 - *For a learner new to the task, should the goal name the process or the result, and how near should it be?* [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+S]
-- *Does making the intended learning explicit to learners help them, and do learners register when it is missing?* [Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge](../claims/shared-understanding-expected-learning-helps-all-students.md) [+W]
+- *Does making the intended learning explicit to learners help them, and do learners register when it is missing?* Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge [+W]
 
 ## Related Elements
 

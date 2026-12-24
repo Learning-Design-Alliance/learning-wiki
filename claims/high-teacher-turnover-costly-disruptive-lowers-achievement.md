@@ -48,4 +48,3 @@ The publication's framing statement, presented without accompanying data, statis
 ## Related Claims
 - [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
 - [Effects of Balanced Leadership® on student achievement, teacher retention, and leadership practice are not established by standards-meeting evidence](balanced-leadership-other-outcomes-not-established.md) — related
-- [Principal turnover is common: 18% of principals leave schools each year and half of new principals leave within three years, with cascading consequences](principal-turnover-18-percent-annually.md) — related

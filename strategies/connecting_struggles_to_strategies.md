@@ -12,7 +12,7 @@ generated:
 # Connecting Struggles to Strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 13 studies (5 review, 4 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 13 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 review, 4 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
 
 ## Description
 Connecting struggles to strategies involves explicitly teaching students various problem-solving strategies and helping them understand when and why to use each strategy effectively. Educators create opportunities for students to get productively "stuck" on challenging problems, then guide them to name, reflect on, and record the strategies that helped them get unstuck. Over time this builds a co-authored strategy resource and the habit of treating difficulty as a signal to try a different approach rather than a signal to stop.

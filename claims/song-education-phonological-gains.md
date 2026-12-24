@@ -50,3 +50,4 @@ Questionnaire data from the 48 students (Likert scale, 15 statements) comparing 
 - [First-year Chinese EFL majors taught with song education scored 3.1 points higher on the Comprehensive English Course post-test than a parallel control class](song-education-post-test-advantage-efl-majors.md) — related
 - [Song education produced only slight lexico-grammatical gains, with no difference between groups on word choice and identifying good sentences](song-education-lexicogrammatical-gains-limited.md) — related
 - [Song intervention significantly improves connected speech in speaking mode](songs-improve-speaking-connected-speech.md) — related
+- [Pupils in grades 5 to 7 taught one song with computer-played multi-part accompaniment sang its melody and rhythm more accurately afterwards than pupils taught it with a block flute](notation-vocalization-program-improves-melody-singing.md) — related

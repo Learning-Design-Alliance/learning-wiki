@@ -43,7 +43,7 @@ The article's practical recommendation is that regularly using tests with feedba
 - [The testing effect across different final test types runs contrary to a transfer-appropriate-processing account](../claims/testing-effect-contrary-to-tap-view.md) [+W]
 - [The testing effect is larger for cued-recall final tests than for free-recall final tests](../claims/testing-effect-larger-cued-than-free-recall.md) [+W]
 - [The testing effect is not attributable to tested items receiving more study time than restudied items](../claims/testing-effect-not-explained-by-study-time.md) [+W]
-- [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](../claims/testing-effect-replicates-blocked-order.md) [+W]
+- [The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely](../claims/testing-effect-replicates-blocked-order.md) [+W]
 
 ## Related Patterns
 - [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz

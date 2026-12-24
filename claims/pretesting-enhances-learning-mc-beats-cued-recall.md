@@ -79,4 +79,3 @@ The commentary describes Little and Bjork (2016), who used multiple-choice and c
 - [Generating answers before searching online improves recall of searched information compared with immediate searching](thinking-before-googling-improves-recall.md) — related
 - [Pretesting and interim testing potentiate learning of subsequent, previously untested material (review-reported)](pretesting-potentiates-subsequent-learning.md) — a narrower finding that bears on this claim
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — possibly the same claim (merge candidate)
-- [Forced guessing when completely unsure does not impair learning as long as feedback is eventually provided](forced-guessing-harmless-with-feedback.md) — related

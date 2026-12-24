@@ -70,3 +70,4 @@ This report narrates the prior i3-funded RCT by Jones & Christian (2020), which 
 ## Related Claims
 
 - [The Kauffman School raised student attendance by approximately 1 percentage point relative to comparison students](kauffman-school-attendance-impact-one-percentage-point.md) — related
+- [Two years of the SPARK tutoring and family engagement program made no reliable difference to K-2 students' school attendance in a randomised trial in six Milwaukee schools](spark-no-attendance-impact.md) — reports the opposite

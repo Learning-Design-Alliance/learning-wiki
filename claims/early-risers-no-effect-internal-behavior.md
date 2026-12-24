@@ -56,7 +56,5 @@ Randomized effectiveness study in two neighborhood family centers and 10 element
 - [Early Risers has potentially positive effects on social outcomes, driven by a significant Social Skills Composite effect in one of two studies](early-risers-potentially-positive-social-outcomes.md) — related
 - [After two years of implementation, Early Risers showed a statistically significant positive effect on the Academic Competence Composite in the 2001 supplemental findings](early-risers-two-year-academic-competence-significant.md) — related
 - [First Step to Success shows potentially positive but not statistically significant effects on emotional/internal behavior (effect size 0.26)](first-step-success-internal-behavior-substantive-nonsig.md) — related
-- [Prospective longitudinal studies of high-risk children found that a greater percentage became healthy, competent young adults than developed problems](high-risk-children-majority-resilient-longitudinal.md) — related
 - [Internalizing behaviors are not related to academic achievement in students with E/BD](internalizing-behaviors-not-related-to-achievement.md) — related
-- [Schools fostering high self-esteem and social and scholastic success reduce the likelihood of emotional and behavioral disturbance](rutter-school-ethos-high-expectations-protective.md) — related
 - [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — related

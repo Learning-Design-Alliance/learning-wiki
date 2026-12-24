@@ -57,3 +57,4 @@ Experiment 2 pretest-posttest analysis: 132 students completed a 90-item pretest
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — related
 - [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — related
 - [Across the physics and biology studies, students who generated more self-explanations learned more.](more-self-explanations-correlate-with-better-learning.md) — related
+- [Undergraduates answered only about half of embedded questions correctly and gave mostly inadequate or wrong answers to how and why questions while reading a probability lesson](poor-question-answer-quality-elaborative-interrogation-correlation.md) — related

@@ -15,7 +15,7 @@ grain_size: unit
 # Epistemic Games
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 19 claims (6 for, 13 mixed) · 19 studies (6 quant-synthesis, 4 qualitative, 3 theoretical, 2 review, 2 design, 1 causal, 1 associational), `q1`–`q4` · 6 of 19 report an effect size · 16 claims rest on one study
+> **Evidence** · 21 claims (7 for, 14 mixed) · 21 studies (6 quant-synthesis, 4 qualitative, 3 theoretical, 2 causal, 2 review, 2 associational, 2 design), `q1`–`q4` · 6 of 21 report an effect size · 18 claims rest on one study
 
 ## Description and scope
 
@@ -143,6 +143,8 @@ This pattern is scoped to learning one profession's way of deciding through a gu
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](../claims/ar-game-features-scaffold-argumentation.md) [~W]
 - [Student argument quality in the game showed limits: one group discarded a hypothesis despite evidence still partially supporting it](../claims/mercury-case-hypothesis-discarding-limit.md) [~W]
 - [Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)](../claims/technician-role-scenario-disagreement.md) [~W]
+- [Student pairs who picked out more of the symptoms experts use, or drew more on the online library, also made more expert-like choices when diagnosing cases in a hospital simulation](../claims/bioworld-feature-use-expert-correlations.md) [+W]
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](../claims/vct-benefits-across-gender-ethnicity.md) [~W]
 
 ## Related Patterns
 - [Evidence-Centered Design](../methods/evidence-centered-design.md) — the assessment-design method Rupp, Gushta, Mislevy and Shaffer (2010) worked out against epistemic games specifically, which is how a game about professional judgment yields anything scoreable

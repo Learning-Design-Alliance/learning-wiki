@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (42 for, 6 mixed) · 41 studies (20 causal, 12 design, 3 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q4` · 5 of 41 report an effect size · 46 claims rest on one study
+> **Evidence** · 51 claims (43 for, 8 mixed) · 43 studies (21 causal, 12 design, 4 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q4` · 6 of 43 report an effect size · 49 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -87,6 +87,9 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](../claims/smartphone-exercises-lower-extrinsic-load.md) [~W] — attached 2026-12-11 from A Kaps et al. (2022), which proposed "Smart physics lab (SPL): smartphone-based experimental homework exercises in an introductory university mechanics course".
 - [Among Ethiopian grade 12 students, SLI-SRL laboratory instruction produced significantly higher post-test conceptual understanding of acid–base and solution chemistry than regular instruction.](../claims/sli-srl-higher-posttest-conceptual-understanding.md) [+W] — attached 2026-12-11 from Mirtachew T. Ali et al. (2023), which proposed "Two low-cost SLI-adapted chemistry experiments: water hardness test and unknown concentration determination with a homemade Lego colorimeter".
 - [Dental students rate practical (model-assisted hands-on) teaching significantly higher than theoretical (slide-assisted) teaching for TMJ-related topics, a small-to-medium effect](../claims/practical-teaching-rated-higher-than-theoretical-tmj.md) [+W] — attached 2026-12-23 from Beyza Betul Sencan (2026), which proposed "Two matched TMJ teaching sessions: slide-assisted theoretical instruction and model-assisted hands-on practical instruction"; tests this page's relationship.
+- [Hands-on science activities raised achievement by a very large average amount over control teaching in 15 Turkish studies, but effects varied widely and the average may be inflated](../claims/hands-on-effect-sizes-high-heterogeneity.md) [+W]
+- [No reliable difference in mathematics achievement was detected between virtual and physical manipulatives across seven studies](../claims/virtual-vs-physical-manipulatives-non-significant.md) [~W]
+- [First-year engineering students who took a camera apart and those who had a lecture on it showed no reliable difference in diagnosing camera faults overall, though the hands-on group scored slightly higher on explaining the faults](../claims/daa-camera-doctor-description-advantage.md) [~W]
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

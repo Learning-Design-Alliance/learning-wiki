@@ -47,12 +47,7 @@ This is the page's description of the white paper 'How Post‑COVID Norm Shifts 
 
 ## Related Claims
 - [Updated 2025 MAP Growth screening thresholds are set at the 35th percentile with adjustments for the Enhanced Item-Selection Algorithm](map-growth-2025-thresholds-35th-percentile-eisa.md) — related
-- [Norm shifts can raise achievement percentiles for schools serving struggling students even when RIT gains and projected proficiency do not improve](norm-shifts-raise-school-percentiles-struggling-students.md) — a narrower finding that bears on this claim
-- [Norm shifts can change teacher evaluation CGP outcomes independently of instructional quality](cgp-norm-shifts-change-teacher-evaluation-outcomes.md) — a narrower finding that bears on this claim
-- [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](2025-norms-raise-reading-achievement-percentiles.md) — a narrower finding that bears on this claim
-- [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](2025-norms-lower-math-cgp-higher-growth-students.md) — a narrower finding that bears on this claim
 - [Static percentile screening cut points carried across norm sets can under-identify students who remain below grade level](static-percentile-cutpoints-underidentify-post-renorming.md) — a narrower finding that bears on this claim
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](dashboard-metrics-percentiles-and-proficiency-projections.md) — related
 - [The Content Proximity spring 2022 pilot study examined validity, reliability, and test score comparability of MAP Growth assessments using the new item-selection algorithm](content-proximity-pilot-validity-reliability-comparability.md) — related
 - [The adaptive algorithm's item selection produces a significantly lower SEM than fixed-form tests](spanish-map-reading-adaptive-lower-sem.md) — related
 - [The 2025 MAP Growth Norms are based on national test samples from 2022–23 and 2023–24, and dashboard results are not comparable to reports using 2020 norms](2025-norms-based-on-2022-23-and-2023-24-samples.md) — related

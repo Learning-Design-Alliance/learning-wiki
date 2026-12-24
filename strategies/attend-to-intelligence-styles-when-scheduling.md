@@ -15,7 +15,7 @@ sources:
 # Teachers should schedule Technology activities with special attention to each Intelligence Style
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' forward-looking recommendation is that the results should encourage teachers to pay special attention to Gardner's Multiple Intelligences Theory when scheduling teaching activities, because a focus on each Intelligence Style enhanced both the emotional performance of the whole group and content acquisition. In practice this means planning a varied activity set — here nine activities, one per IS — alongside traditional instruction, rather than relying only on expository lessons that favour linguistic and logical styles.
@@ -44,7 +44,6 @@ The authors' forward-looking recommendation is that the results should encourage
 - [Content-acquisition gains segmented by intelligence style reached significance only for Interpersonal and Intrapersonal IS](../claims/knowledge-gains-by-is-mostly-nonsignificant.md) [+W]
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](../claims/mit-emotional-posttest-advantage.md) [+W]
 - [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](../claims/mi-lacks-empirical-theory-testing.md) [-W]
-- [Gardner holds intelligences are not interchangeable, so one intelligence cannot substitute for another in learning a domain](../claims/intelligences-not-interchangeable.md) [+W]
 
 ## Related Strategies
 

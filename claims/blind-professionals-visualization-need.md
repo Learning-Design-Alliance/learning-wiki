@@ -46,4 +46,3 @@ Observational conclusion (Section 3.3) drawn from recruiting nine blind professi
 
 
 ## Related Claims
-- [Math achievement of BVI students lags sighted peers and the gap widens with age](bvi-math-achievement-lags-and-gap-widens.md) — related

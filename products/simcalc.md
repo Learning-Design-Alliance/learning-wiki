@@ -19,7 +19,7 @@ sources:
 # SimCalc
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 SimCalc is a mathematics curriculum package developed by the SimCalc project that integrates dynamic representation software, student workbooks, and teacher professional development for teaching rate, proportionality, and linear functions.
@@ -32,7 +32,6 @@ SimCalc is a mathematics curriculum package developed by the SimCalc project tha
 - [Propensity score analysis estimated a Texas generalizability index of 0.91, and post-stratification yielded a population average treatment effect of 1.47 versus a conventional estimate of 1.44](../claims/propensity-score-population-treatment-effect.md) [+M]
 - [SimCalc treatment effects were not sensitive to school socioeconomic status or percentage of Hispanic students, and 91% of 7th-grade treatment classrooms exceeded the control-group mean gain](../claims/simcalc-effects-insensitive-demographics.md) [+M]
 - [An adapted SimCalc intervention in Florida produced strong learning gains (ES = 1.09), significantly higher posttests than predicted from the Texas control group](../claims/simcalc-florida-extension-gains.md) [+M]
-- [More than 50% of participating teachers continued using the SimCalc intervention a year after the research ended, with perceived coherence and unique value predicting continued use](../claims/simcalc-teacher-sustained-use.md) [+M]
 - [SimCalc replacement units produced statistically significant pretest-to-posttest gains in conceptual understanding with student-level effect sizes of .63, .50, and .56 in three Texas experiments](../claims/simcalc-texas-experiments-effect-sizes.md) [+M]
 - [An adapted SimCalc linear-function unit in England produced significant posttest gains versus Texas-control predictions (ES = 0.57), with no significant gain differences by poverty or prior achievement](../claims/simcalc-uk-extension-gains.md) [+M]
 
@@ -71,7 +70,6 @@ The SimCalc intervention is an integrated "curricular activity system" combining
 - [Propensity score analysis estimated a Texas generalizability index of 0.91, and post-stratification yielded a population average treatment effect of 1.47 versus a conventional estimate of 1.44](../claims/propensity-score-population-treatment-effect.md) [+M]
 - [SimCalc treatment effects were not sensitive to school socioeconomic status or percentage of Hispanic students, and 91% of 7th-grade treatment classrooms exceeded the control-group mean gain](../claims/simcalc-effects-insensitive-demographics.md) [+M]
 - [An adapted SimCalc intervention in Florida produced strong learning gains (ES = 1.09), significantly higher posttests than predicted from the Texas control group](../claims/simcalc-florida-extension-gains.md) [+M]
-- [More than 50% of participating teachers continued using the SimCalc intervention a year after the research ended, with perceived coherence and unique value predicting continued use](../claims/simcalc-teacher-sustained-use.md) [+M]
 - [SimCalc replacement units produced statistically significant pretest-to-posttest gains in conceptual understanding with student-level effect sizes of .63, .50, and .56 in three Texas experiments](../claims/simcalc-texas-experiments-effect-sizes.md) [+M]
 - [An adapted SimCalc linear-function unit in England produced significant posttest gains versus Texas-control predictions (ES = 0.57), with no significant gain differences by poverty or prior achievement](../claims/simcalc-uk-extension-gains.md) [+M]
 

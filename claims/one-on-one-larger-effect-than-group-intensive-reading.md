@@ -45,5 +45,5 @@ Exploratory intercept-only meta-regression by group size (Table 3: one-on-one co
 
 
 ## Related Claims
-- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-notstandardized-foundational-skills-es062.md) — related
+- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-nonstandardized-foundational-skills-effect.md) — related
 - [Study-wise effect sizes of intensive early reading interventions show no statistically significant or meaningful heterogeneity](no-heterogeneity-intensive-early-reading-effects.md) — related

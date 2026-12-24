@@ -160,7 +160,7 @@ sources:
 # MAP Growth
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 103 claims (99 for, 4 mixed) · 47 studies (35 associational, 6 design, 4 theoretical, 2 causal), `q1`–`q3` · 2 of 47 report an effect size · 99 claims rest on one study
+> **Evidence** · 97 claims (93 for, 4 mixed) · 46 studies (34 associational, 6 design, 4 theoretical, 2 causal), `q1`–`q3` · 2 of 46 report an effect size · 93 claims rest on one study
 
 ## Description
 MAP Growth is NWEA's computer-adaptive assessment system, with national achievement and growth norms and reporting tools such as the MAP Growth National Dashboard.
@@ -215,10 +215,6 @@ MAP Growth is NWEA's computer-adaptive assessment system, with national achievem
 
 - [The 2020 norms report states the MAP Growth scale remains stable while status patterns shifted relative to the 2015 norms](../claims/map-growth-scale-stable-2020-norms.md) [+W]
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](../claims/eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) [+W]
-- [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](../claims/2025-norms-lower-math-cgp-higher-growth-students.md) [+W]
-- [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](../claims/2025-norms-raise-reading-achievement-percentiles.md) [+W]
-- [Norm shifts can change teacher evaluation CGP outcomes independently of instructional quality](../claims/cgp-norm-shifts-change-teacher-evaluation-outcomes.md) [+W]
-- [Norm shifts can raise achievement percentiles for schools serving struggling students even when RIT gains and projected proficiency do not improve](../claims/norm-shifts-raise-school-percentiles-struggling-students.md) [+W]
 - [Static percentile screening cut points carried across norm sets can under-identify students who remain below grade level](../claims/static-percentile-cutpoints-underidentify-post-renorming.md) [+W]
 - [The 2025 MAP Growth norms were derived from one of the largest norming samples ever created, spanning 116,225,831 test events from 13,804,182 students in 29,720 schools across 7,000 districts over six testing terms](../claims/map-growth-2025-norms-massive-norming-sample.md) [+W]
 - [The assessment's engagement feature had a consistently positive impact under both in-person and remote proctoring](../claims/engagement-feature-positive-impact-both-proctoring-modes.md) [+W]
@@ -284,8 +280,6 @@ MAP Growth is NWEA's computer-adaptive assessment system, with national achievem
 - [MAP Growth reliability coefficients average about 0.95, with lower values in Science and early grades and stronger test-retest reliability over shorter intervals](../claims/map-growth-reliability-095-subject-and-interval-variation.md) [+W]
 - [MLGM model fit failed for the Indiana mathematics test, the sole exception to invariance support](../claims/indiana-mathematics-mlgm-fit-exception.md) [~W]
 - [Quadratic latent growth fits MAP longitudinal achievement data better than linear growth across ten states](../claims/quadratic-growth-fits-map-better-than-linear.md) [+W]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 - [Findings of reliability, engagement, and consistent score trends increase confidence in the quality of remotely administered MAP Growth data in grades 3 and up](../claims/remote-map-growth-data-quality-confidence-grades-3-up.md) [+W]
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](../claims/remote-in-person-map-growth-comparability-fall-2020.md) [+W]
 - [Test engagement was high across all grades on fall 2020 MAP Growth tests in both administration modes](../claims/map-growth-fall-2020-high-test-engagement.md) [+W]
@@ -460,10 +454,6 @@ The 2025 MAP Growth norms update recalibrates the national reference group for R
 ## Claims
 
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](../claims/eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) [+W]
-- [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](../claims/2025-norms-lower-math-cgp-higher-growth-students.md) [+W]
-- [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](../claims/2025-norms-raise-reading-achievement-percentiles.md) [+W]
-- [Norm shifts can change teacher evaluation CGP outcomes independently of instructional quality](../claims/cgp-norm-shifts-change-teacher-evaluation-outcomes.md) [+W]
-- [Norm shifts can raise achievement percentiles for schools serving struggling students even when RIT gains and projected proficiency do not improve](../claims/norm-shifts-raise-school-percentiles-struggling-students.md) [+W]
 - [Static percentile screening cut points carried across norm sets can under-identify students who remain below grade level](../claims/static-percentile-cutpoints-underidentify-post-renorming.md) [+W]
 - [The 2025 MAP Growth norms were derived from one of the largest norming samples ever created, spanning 116,225,831 test events from 13,804,182 students in 29,720 schools across 7,000 districts over six testing terms](../claims/map-growth-2025-norms-massive-norming-sample.md) [+W]
 
@@ -1797,8 +1787,6 @@ MAP Growth is NWEA's assessment product, administered remotely or in person, who
 
 ## Claims
 
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 - [Findings of reliability, engagement, and consistent score trends increase confidence in the quality of remotely administered MAP Growth data in grades 3 and up](../claims/remote-map-growth-data-quality-confidence-grades-3-up.md) [+W]
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](../claims/remote-in-person-map-growth-comparability-fall-2020.md) [+W]
 - [Test engagement was high across all grades on fall 2020 MAP Growth tests in both administration modes](../claims/map-growth-fall-2020-high-test-engagement.md) [+W]
@@ -1955,7 +1943,6 @@ NWEA MAP Growth is a computer-adaptive achievement assessment and associated lon
 - [DHH students in grades 2–8 continue to build reading and mathematics skills and do not necessarily plateau in the elementary grades](../claims/dhh-students-continue-building-skills-no-elementary-plateau.md) [+W]
 - [After the U.S. Department of Education offered assessment waivers to all 50 states in 2019-2020, many educators and policymakers advocated restarting assessment programs in 2020-2021 to evaluate teaching and learning and inform recovery policies](../claims/assessment-restart-advocacy-after-2020-waivers.md) [+W]
 - [Student test-taking disengagement on remotely administered adaptive interim assessments differs from disengagement on the same assessment administered in school](../claims/remote-interim-testing-disengagement-differs-from-in-school.md) [~W]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [~W]
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
 - [Adaptive testing explains why about one third of calibrated Spanish math items carry calibration status 10](../claims/adaptive-calibration-yields-status-10-third-of-items.md) [+W]
 - [Outlier rates in Spanish item calibration are extremely low, which the authors take as evidence of very high calibration quality](../claims/spanish-calibration-outlier-rates-extremely-low.md) [+W]
@@ -2309,7 +2296,6 @@ NWEA's MAP Growth assessments are interim assessments used by states and distric
 
 - [After the U.S. Department of Education offered assessment waivers to all 50 states in 2019-2020, many educators and policymakers advocated restarting assessment programs in 2020-2021 to evaluate teaching and learning and inform recovery policies](../claims/assessment-restart-advocacy-after-2020-waivers.md) [+W]
 - [Student test-taking disengagement on remotely administered adaptive interim assessments differs from disengagement on the same assessment administered in school](../claims/remote-interim-testing-disengagement-differs-from-in-school.md) [~W]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [~W]
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
 
 ## Related Elements

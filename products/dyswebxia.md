@@ -13,7 +13,7 @@ generated:
 # DysWebxia
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 DysWebxia is a public model developed by Luz Rello and collaborators that personalizes textual content and presentation to improve web and digital reading accessibility for people with dyslexia.
@@ -24,10 +24,6 @@ DysWebxia is a public model developed by Luz Rello and collaborators that person
 
 ### Claims
 
-- [People with dyslexia perceive texts as significantly more legible and comprehensible when complex-word synonyms are available on demand rather than automatically substituted](../claims/on-demand-synonyms-more-legible-dyslexia.md) [+M]
-- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](../claims/text-presentation-significant-effect-dyslexia.md) [+M]
-- [People with dyslexia read texts containing infrequent or very long words with more difficulty](../claims/infrequent-long-words-harder-dyslexia.md) [+W]
-- [Automatic lexical substitution of synonyms did not make texts more legible or comprehensible for people with dyslexia than original texts](../claims/automatic-substitution-not-more-legible-dyslexia.md) [+W]
 
 ## Related Products and Programmes
 -

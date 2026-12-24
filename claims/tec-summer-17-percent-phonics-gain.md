@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills"
-description: "Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills"
+title: "Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)"
+description: "Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)"
 id: tec-summer-17-percent-phonics-gain
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills
+# Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -39,7 +39,7 @@ McCarthy, B., Michel, L., Tiu, M., Atienza, S., Rice, J., Nakamoto, J., & Tafoya
 
 `q2 · i?` · `design · r2`
 
-Findings section reports the phonics outcome (Exhibit 14 phonics items from the student survey) measured pre and post: "a 17% gain in their phonics skills from pre- to post-assessment." No effect size is printed.
+Findings section reports the phonics outcome (Exhibit 14 phonics items from the student survey) measured pre and post: "a 17% gain in their phonics skills from pre- to post-assessment." The survey had only two phonics items: the mean rose from 1.04 to 1.22 correct (n = 112, t(111) = 2.07, p < .05, d = 0.23). This is a gain over time with no comparison group, so it is not coded as an effect.
 
 > "Students showed a 17% gain in their phonics skills from pre- to post-assessment."
 

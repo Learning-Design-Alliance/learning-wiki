@@ -49,3 +49,4 @@ Random-effects meta-analysis of five studies comparing synchronous online with f
 - [Synchronous online learning does not statistically significantly improve cognitive outcomes compared with face-to-face learning (g = -0.20, p = .48)](sol-f2f-cognitive-null.md) — related
 - [Learner level and discipline moderate synchronous learning effects, with graduate/professional learners and the education discipline showing larger affective effect sizes](learner-level-discipline-moderate-sol.md) — related
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
+- [A meta-analysis detected no reliable difference between live online and face-to-face learning, on either cognitive outcomes (four studies) or affective outcomes (five studies)](sol-face-to-face-no-difference.md) — possibly the same claim (merge candidate)

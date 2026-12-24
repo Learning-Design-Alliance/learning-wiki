@@ -13,7 +13,7 @@ generated:
 # Relationship Centered Schools (RCS) campaign
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A youth-led school-transformation initiative run by Californians for Justice that supports relationship-building, student voice, and staff investment in secondary schools.
@@ -24,8 +24,6 @@ A youth-led school-transformation initiative run by Californians for Justice tha
 - **Relationship-centered schooling framework from the science of learning and development**: This brief organizes school redesign around relationship-centered schooling, drawing on 'Design Principles for Schools: Putting the Science of Learning and Development Into Action.' It holds that 'Connections between students and school adults are at the core of relationship-centered schooling' and that positive relationships should be consistent and individualized, trustful, respectful, and reciprocal, and focused on all aspects of young people's development. The framework names four student-facing structure domains—small learning communities, safety and belonging, culturally sustaining and relevant education, and student voice and agency—plus staff collaboration and family engagement structures. (Hernández et al. (2024))
 
 ### Claims
-- [Students—particularly those facing significant social, economic, and academic impediments—demonstrate stronger academic, social, and emotional development in smaller learning settings](../claims/smaller-settings-stronger-development.md) [+W]
-- [Schools where staff maintain strong relationships and collaborate frequently are more effective in supporting student learning and well-being, and collaboration and teacher leadership approaches contribute to staff retention](../claims/staff-collaboration-effectiveness-retention.md) [+W]
 
 ## Related Products and Programmes
 -

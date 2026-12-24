@@ -68,8 +68,6 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 
-- [Practical-skills VR effects vary significantly by discipline: medical students g = 0.790 while engineering, science, and agronomy estimates are near zero](discipline-moderates-vr-practical-skills.md) — related
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
-- [360° video shows no statistically significant overall learning benefit, and practical-skills moderator contrasts for instructional approach and immersion level were not statistically significant](no-significant-benefit-360-video-and-moderators.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments (Hedges' g = 0.58)](ivr-procedural-training-medium-positive-effect.md) — related

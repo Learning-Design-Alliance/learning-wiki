@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 522 claims (283 for, 210 mixed, 29 against) · 387 studies (125 associational, 91 design, 56 causal, 54 review, 37 theoretical, 18 quant-synthesis, 6 qualitative), `q1`–`q4` · 36 of 387 report an effect size · 509 claims rest on one study
+> **Evidence** · 533 claims (286 for, 218 mixed, 29 against) · 393 studies (128 associational, 92 design, 57 causal, 54 review, 37 theoretical, 18 quant-synthesis, 7 qualitative), `q1`–`q4` · 36 of 393 report an effect size · 520 claims rest on one study
 
 ## Conditional relationship
 
@@ -594,6 +594,17 @@ Content validity, construct validity, criterion validity, consistency across occ
 - [A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there](../claims/accuracy-declines-near-median-threshold.md) [~W]
 - [LLM-generated scores on multimodal OSPE items correlate strongly with human scores in rank order yet diverge substantially on categorical pass/fail decisions](../claims/llm-ospe-rank-agreement-paradox.md) [~W]
 - [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](../claims/osce-correlates-fcb-chops-mini-cex.md) [~W]
+- [The same 60-item course test had a split-half reliability of .76 on paper and .90 on computer, and item results in the two versions were strongly correlated](../claims/high-reliability-both-test-modes.md) [+W]
+- [In the Mathematics-Related Beliefs Questionnaire, the scales on students' teacher and on their own competence were reliable (alpha .92 and .89), but the two scales on the nature of mathematics were weaker (.65 and .69)](../claims/mrbq-scale-reliability-mixed.md) [~W]
+- [How well human raters agreed on a short-answer item showed no reliable association with how well language models scored it, while reading items were scored less accurately than science items](../claims/human-difficulty-does-not-predict-llm-difficulty.md) [~W]
+- [Most Chicago principals applied a classroom observation rubric consistently, but in a sample of trained evaluators about one in ten rated more than half a point more severely or leniently than average](../claims/reach-evaluator-consistency-and-severity.md) [~W]
+- [Language models scored recorded maths lessons about as closely to human ratings from teachers' talk alone as from teacher and student talk together, though agreement was modest on most measures](../claims/teacher-utterances-alone-sufficient-for-classroom-measures.md) [~W]
+- [The text features that best predicted human essay scores differed between two exams for learners of English, so one exam's scoring features may not suit another](../claims/aes-predictive-features-not-generalizable-across-corpora.md) [~W]
+- [No reliable difference in scores was detected between student teachers randomly assigned to take the same course test on computer or on paper](../claims/no-score-difference-cbt-pbt-achievement.md) [+W]
+- [In 22 recorded sessions per task, fifth graders' fraction posttest scores correlated with transfer to fraction division (r = .69), while no reliable correlation was detected with transfer to generalizing with variables (r = .36)](../claims/posttest-correlates-transfer-division-not-generalization.md) [~W]
+- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](../claims/rjm-high-interrater-reliability-teacher-educators.md) [+W]
+- [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](../claims/ldf-identifies-seven-absolute-dif-items.md) [~W]
+- [On an untimed low-stakes physics test, girls took 10-15% longer per item than boys with no detected score difference, and faster work went with better-fitting answers only among boys](../claims/rt-likelihood-trend-boys-not-girls.md) [~W]
 
 ## Related Principles
 - [Criterion- and Norm-Referenced Testing](criterion-and-norm-referenced-testing.md) — validity and reliability apply to standardized as well as teacher-made assessments, with additional considerations

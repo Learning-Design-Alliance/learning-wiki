@@ -53,3 +53,4 @@ Survey question B4 on radioactive elements released after a nuclear power plant 
 - [Pre-service teachers describe radioactive materials in terms of elements, usually with atomic number greater than 84](radioactive-materials-described-as-heavy-elements.md) — related
 - [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
 - [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
+- [Most of 40 pre-service biology teachers at a Brazilian university described environmental education as conservation or preservation, and few linked it to socioeconomic issues](ee-discourses-restricted-conservation-preservation.md) — related

@@ -51,4 +51,3 @@ Mediation analysis using Hayes' process macro model 4 with 5000 bootstrapping re
 - [Deep learning partially mediates the relationship between online real-time teaching interaction and teaching effect (indirect effect 0.165, 36.344% of total effect)](deep-learning-partially-mediation-interaction-teaching-effect.md) — related
 - [Technology access shows a moderate positive correlation with nursing students' satisfaction with e-learning](tech-access-correlates-satisfaction-nursing.md) — related
 - [Task value mediates the relationship between student–student interaction and learning satisfaction](task-value-mediation-ss-satisfaction.md) — related
-- [In a quasi-experiment, change in self-reported integrative motivation statistically accounted for about 18% of the oral proficiency difference between ChatGPT practice and pair work](motivation-partially-mediates-chatgpt-gains.md) — related

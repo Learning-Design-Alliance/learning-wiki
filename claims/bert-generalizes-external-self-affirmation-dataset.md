@@ -54,3 +54,4 @@ Generalization test applying the fine-tuned model to an external dataset of 4,66
 - [Transformer-based NLP models achieve automated essay scoring with correlations to human grading exceeding 0.85](bert-essay-scoring-correlation-085.md) — related
 - [Fine-tuned LaBSE achieves about 86.5% accuracy classifying all answers as correct or incorrect on a large multilingual dataset](finetuned-labse-86-5-percent-autograding-accuracy.md) — related
 - [BERT-based models dominate educational LLM research and typically require manual fine-tuning](bert-dominates-education-llm-studies-fine-tuning.md) — related
+- [A fine-tuned BERT model coded 134 student essays for self-affirmation with accuracy of 0.93, against 0.90 for GPT-4 given instructions only and 0.86 for a Naive Bayes classifier; its lead over Naive Bayes was reliable against one human coder but not the other](bert-outperforms-naive-bayes-and-gpt4-essay-coding.md) — related

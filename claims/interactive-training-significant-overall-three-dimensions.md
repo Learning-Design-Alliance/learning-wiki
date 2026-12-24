@@ -48,6 +48,4 @@ ANOVA of scores from 174 students randomly distributed into three groups (57 exp
 ## Related Claims
 - [The experimental group had the largest share of students at high levels of non-cognitive skills (80.7%), ahead of the traditional (62.1%) and control (59.3%) groups](high-level-distribution-experimental-80-7-percent.md) — related
 - [Post hoc comparisons showed the experimental group outperformed the traditional group, and the control group outperformed the traditional group](tukey-experimental-beats-traditional-control-beats-traditional.md) — a narrower finding that bears on this claim
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — a broader claim this one bears on
-- [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](academic-behaviors-most-immediate-effect-grades.md) — related
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related

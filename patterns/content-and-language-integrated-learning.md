@@ -14,7 +14,7 @@ grain_size: unit
 # Content and Language Integrated Learning (CLIL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (9 for, 13 mixed) · 15 studies (7 causal, 4 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 15 report an effect size · 22 claims rest on one study
+> **Evidence** · 25 claims (11 for, 14 mixed) · 17 studies (8 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 17 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -105,6 +105,12 @@ This pattern is scoped to a unit in which a subject is taught through a target l
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](../claims/emi-gains-semi-immersion-only.md) [~M]
+
+## Claims
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](../claims/clil-better-than-l1-for-l2-vocabulary.md) [+W]
+- [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](../claims/content-knowledge-gains-both-groups.md) [+W]
+- [Evidence on teaching school subjects through a non-native language is mixed for both language and subject learning, and results vary with students' proficiency, the setting and teachers' skill](../claims/moi-effectiveness-mixed-interacts-with-proficiency.md) [~W]
 
 ## Related Patterns
 - [Experience with Languaging Activities](experience-with-languaging-activities.md): organizes language work around a sequence of experience-based questions, where CLIL starts from subject content outcomes and adds language objectives to them.

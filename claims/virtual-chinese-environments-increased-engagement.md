@@ -47,4 +47,4 @@ Month-long deployment at Bethel Tutoring Center with twenty children aged 6–8;
 ## Related Claims
 - [The number of new words learned during the evaluation month was roughly equivalent to a typical prior month](new-vocabulary-learning-equivalent-to-prior-month.md) — related
 - [Students recalled about 20% more previously learned vocabulary after the evaluation month, with the largest gains among previously weaker students](virtual-practice-improved-old-vocabulary-recall.md) — related
-- [Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.](hero-elementary-in-school-student-engagement-increased.md) — related
+- [Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period](hero-elementary-in-school-student-engagement-increased.md) — related

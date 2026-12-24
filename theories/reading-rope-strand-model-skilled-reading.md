@@ -17,7 +17,7 @@ sources:
 # Reading Rope (Strand Model of Skilled Reading): word recognition and language comprehension as multifaceted strands
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Scarborough's 2001 Strand Model, or Reading Rope, elaborates the Simple View by treating each component as multifaceted: the word recognition strand encompasses phonological awareness, decoding, and sight recognition, while the language comprehension strand includes background knowledge, vocabulary, language structures, verbal reasoning, and literacy knowledge. The paper organizes Coach's microintervention inventory by these critical elements, stating the microinterventions are "aligned to the reading rope."
@@ -43,7 +43,6 @@ Scarborough's 2001 Strand Model, or Reading Rope, elaborates the Simple View by 
 
 ### Claims
 
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](../claims/oral-proficiency-predicts-l2-reading-comprehension.md) [+W]
 
 ## Related Theories

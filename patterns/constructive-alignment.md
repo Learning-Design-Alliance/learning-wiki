@@ -33,7 +33,7 @@ grain_size: course, program
 # Constructive Alignment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 20 claims (12 for, 6 mixed, 2 against) · 27 studies (6 causal, 6 quant-synthesis, 6 theoretical, 5 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 11 of 27 report an effect size · 16 claims rest on one study
+> **Evidence** · 21 claims (12 for, 7 mixed, 2 against) · 28 studies (6 causal, 6 quant-synthesis, 6 theoretical, 5 associational, 2 review, 2 qualitative, 1 design), `q1`–`q4` · 11 of 28 report an effect size · 17 claims rest on one study
 
 ## Description and scope
 
@@ -260,6 +260,7 @@ The article's central design recommendation is that practice should be built int
 - [The finding that single-discipline course takers perform as well as peers despite instruction-assessment mismatch runs counter to prevailing alignment assumptions](../claims/alignment-assumption-complicated-by-growth-findings.md) [-W]
 - [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory aligned objectives and assessment better than non-theory agents (d = 0.32), while content-activity alignment slightly favored non-theory agents (d = -0.19)](../claims/objective-assessment-alignment-theory-advantage.md) [~W]
 - [The prespecified task–demand mapping produces the strongest within-teacher alignment of all six possible one-to-one assignments, supporting task-specific rather than arbitrary demand alignment](../claims/task-demand-mapping-specificity-ai-use.md) [+W]
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](../claims/macro-testing-policy-misalignment-hinders-adoption.md) [~W]
 
 ## Examples
 

@@ -54,3 +54,4 @@ The review reports two metalinguistic-task studies: Foursha-Stevenson and Nicola
 - [Socioeconomic status differences between bilingual and monolingual groups may determine study outcomes](ses-moderates-bilingual-executive-function-results.md) — related
 - [Young DLLs have two separate phonological and grammatical language systems early in life](dlls-two-separate-language-systems-early.md) — related
 - [Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages](bilingual-per-language-lag-total-knowledge-equal.md) — related
+- [Research comparing bilingual and monolingual people gives mixed evidence of a general cognitive advantage but more consistent evidence of greater metalinguistic awareness](bilingual-cognitive-advantage-mixed-evidence.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Reinforcement
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (11 for, 7 mixed, 6 against) · 21 studies (9 causal, 5 quant-synthesis, 5 review, 1 associational, 1 theoretical), `q1`–`q4` · 5 of 21 report an effect size · 23 claims rest on one study
+> **Evidence** · 23 claims (11 for, 7 mixed, 5 against) · 21 studies (9 causal, 5 quant-synthesis, 5 review, 1 associational, 1 theoretical), `q1`–`q4` · 5 of 21 report an effect size · 22 claims rest on one study
 
 ## Description
 Reinforcement is the contingent delivery of a consequence following a target behavior, making that behavior more likely to recur. Rooted in operant conditioning [Behaviorism](../theories/behaviorism.md), it encompasses positive reinforcement (adding a desirable outcome — points, praise, privileges), negative reinforcement (removing an undesirable condition), and the scheduling of these consequences (continuous vs. intermittent). In learning design, reinforcement overlaps with but is distinct from [Feedback](feedback.md): reinforcement strengthens behavior; feedback supplies information about performance quality.
@@ -56,7 +56,6 @@ Reinforcement reliably increases the frequency and persistence of the behaviors 
 - [An effort-based reward did not significantly reduce answer offloading or improve unaided performance](../claims/effort-based-reward-no-effect-offloading-or-unaided-performance.md) [-W]
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](../claims/extrinsic-incentives-mixed-results-effort-achievement.md) [~W]
 - [High reinforcement improves STM and WM performance in both ADHD subtypes but not in controls](../claims/high-reinforcement-improves-stm-wm-adhd.md) [~W]
-- [Most praise functions as a verbal reward, creating dependence on others' approval rather than self-generated criteria](../claims/praise-functions-as-verbal-reward.md) [-W]
 - [Process praise effects persist after controlling for overall parent talk and SES, suggesting they are not proxies for general engagement](../claims/praise-effects-robust-to-parent-talk-and-ses-controls.md) [+W]
 - [Reward improves the speed of inhibitory control (SSRT) in both cancellation and restraint tasks in children and adolescents](../claims/reward-improves-ssrt-cancellation-and-restraint.md) [+W]
 - [The prospect of reward for successful inhibition significantly improves inhibitory control (SMD = 0.429) compared with no-reward conditions](../claims/reward-prospect-improves-inhibitory-control-meta-analysis.md) [+W]

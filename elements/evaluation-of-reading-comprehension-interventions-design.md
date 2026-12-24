@@ -17,7 +17,7 @@ sources:
 # The Evaluation of Reading Comprehension Interventions: a national design for assessing supplemental reading comprehension programs for fifth-grade students
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a design report for a national evaluation of reading comprehension instruction. As printed, the report "lays out the design for the Evaluation of Reading Comprehension Interventions, which is assessing supplemental reading comprehension programs for fifth-grade students." The evaluation was prepared for the U.S. Department of Education, Institute of Education Sciences, and the National Center for Education Evaluation, and is associated with the National Study of the Effectiveness of Reading Comprehension Interventions with a stated time frame of 2004-2010.
@@ -38,7 +38,6 @@ The article describes a design report for a national evaluation of reading compr
 
 ## Claims
 
-- [A national evaluation design was produced to assess supplemental reading comprehension programs for fifth-grade students](../claims/national-evaluation-design-supplemental-reading-comprehension-fifth-grade.md) [+W]
 
 ## Related Elements
 

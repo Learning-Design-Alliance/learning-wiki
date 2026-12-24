@@ -52,3 +52,4 @@ Trial by Dekhtyar et al. (2021) in which 285 medical students were randomly assi
 - [eCREST improved final-year medical students' ability to gather essential information from patients compared with teaching as usual](ecrest-improved-essential-information-gathering.md) — related
 - [Expert-aligned diagnostic accuracy favored TSM-AL residents on core problem identification and differential diagnosis matching, but not on primary diagnosis or initial investigation selection](expert-alignment-advantage-core-problem-differential.md) — related
 - [Medical students perceive AI as enhancing diagnostic reasoning by broadening differential diagnoses and hypothesis generation](ai-enhances-diagnostic-reasoning-perceived.md) — related
+- [Student pairs who picked out more of the symptoms experts use, or drew more on the online library, also made more expert-like choices when diagnosing cases in a hospital simulation](bioworld-feature-use-expert-correlations.md) — related

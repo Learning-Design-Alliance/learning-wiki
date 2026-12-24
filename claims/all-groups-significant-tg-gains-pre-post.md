@@ -54,3 +54,4 @@ Paired-sample t-test analysis of pre- and post-test TGAT scores within each of t
 - [Experimental class showed a larger gain on the state standardized geometry assessment than the control class](state-assessment-gain-experimental-larger.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — possibly the same claim (merge candidate)
 - [Both the manipulatives group and the traditional-instruction group improved significantly in mathematics achievement from pretest to posttest](within-group-achievement-gains-both-groups-manipulatives-study.md) — related
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](dg-approach-raises-student-geometry-achievement.md) — related

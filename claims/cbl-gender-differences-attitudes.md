@@ -66,7 +66,6 @@ Questionnaire data from the CBL group: male preference was lowest before the cou
 ## Related Claims
 - [In single-group pre-post studies of Einsteinian physics interventions, female students had lower self-reported science attitude scores than male students before the programmes and comparable scores afterward](gender-equalising-attitude-effect.md) — related
 - [The Einstein-First programme improved students' interest in physics, with female students' interest rising from 50% to nearly match males' initial 80%](einstein-first-female-interest-increase.md) — related
-- [Post-instruction gains held across gender subgroups (male and female)](remedial-instruction-gains-by-gender.md) — related
 - [Female students show greater increases in interest and performance than male students, closing initial gender gaps](einstein-first-gender-equity-gains.md) — a broader claim this one bears on
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [After taking a case-based laboratory course, the shares of students who thought CBL beneficial and were willing to take it rose from 63.8% and 48.3% to above 85.0%](cbl-boosted-learning-motivation-above-85-percent.md) — related

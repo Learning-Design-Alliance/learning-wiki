@@ -45,4 +45,3 @@ Secondary analysis of Massachusetts Comprehensive Assessment System mathematics 
 
 
 ## Related Claims
-- [A schoolwide literacy initiative based on deeper learning rapidly and sustainably raised achievement at a large low-income high school](bhs-literacy-initiative-raised-achievement.md) — related

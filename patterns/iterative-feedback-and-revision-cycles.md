@@ -14,7 +14,7 @@ grain_size: course
 # Iterative Feedback and Revision Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (14 for, 14 mixed, 1 against) · 27 studies (10 design, 9 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (14 for, 15 mixed, 1 against) · 28 studies (10 causal, 10 design, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 28 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Nearly all interviewed instructors described student engagement in at least one of four types of iteration, with apparatus revisions the most commonly described](../claims/instructors-describe-four-iteration-types-engagement.md) [+M]
 - [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](../claims/refinement-cycles-local-effectiveness-quantum-course.md) [~M]
 - [First-year students' weekly reflections focused most on organization, collaboration, and persistence](../claims/reflections-focus-organization-collaboration-persistence.md) [~M]
+
+## Claims
+
+- [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](../claims/feedback-method-no-difference-rubric-revisions.md) [~W]
 
 ## Related Patterns
 - [Structured Peer Review](structured-peer-review.md): covers the peer-exchange phase on its own; this pattern adds self-assessment, expert feedback and repeated revision around it.

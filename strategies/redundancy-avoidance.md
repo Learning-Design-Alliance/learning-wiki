@@ -12,7 +12,7 @@ generated:
 # Redundancy Avoidance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 19 studies (9 causal, 5 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 19 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 20 studies (9 causal, 6 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 20 report an effect size
 
 ## Description
 Redundancy avoidance removes simultaneous duplicate presentations of the same information — most commonly, on-screen text that repeats narration word-for-word, or graphics that duplicate what text already states. Learners must reconcile the two streams, spending working memory on coordination rather than construction of understanding. The strategy is to present each piece of information once, in the modality best suited to it.

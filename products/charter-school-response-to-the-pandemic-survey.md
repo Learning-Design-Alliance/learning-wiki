@@ -29,7 +29,7 @@ A two-wave fixed-response and Likert-scale survey instrument developed and admin
 
 ### Claims
 - [Nearly 80 percent of surveyed charter schools operated fully remotely in April 2020, falling to about half by the 2020-21 school year](../claims/charter-instructional-modes-remote-to-hybrid-shift.md) [+W]
-- [Nearly all surveyed charter schools provided remote-learning professional development to teachers, compared with under half of district reopening plans](../claims/charter-remote-learning-pd-nearly-universal.md) [+W]
+- [Nearly all surveyed charter schools in California, New York and Washington (97 percent) reported giving teachers professional development on remote learning](../claims/charter-remote-learning-pd-nearly-universal.md) [+W]
 - [Surveyed charter schools transitioned to remote education delivery in less than a week after physical closure in March 2020, averaging 3.5 days](../claims/charter-schools-remote-transition-35-days.md) [+W]
 - [Schools reported that about 40 percent of their students experienced considerable or major academic losses since March 2020](../claims/charter-schools-reported-student-academic-losses.md) [+W]
 - [Schools reported covering 86 percent of the ELA and 85 percent of the math curriculum in 2019-20, with foreign language and fine arts least covered](../claims/curriculum-coverage-ela-math-fared-best.md) [+W]
@@ -71,7 +71,7 @@ A two-wave survey instrument developed by CREDO to capture how charter school le
 ## Claims
 
 - [Nearly 80 percent of surveyed charter schools operated fully remotely in April 2020, falling to about half by the 2020-21 school year](../claims/charter-instructional-modes-remote-to-hybrid-shift.md) [+W]
-- [Nearly all surveyed charter schools provided remote-learning professional development to teachers, compared with under half of district reopening plans](../claims/charter-remote-learning-pd-nearly-universal.md) [+W]
+- [Nearly all surveyed charter schools in California, New York and Washington (97 percent) reported giving teachers professional development on remote learning](../claims/charter-remote-learning-pd-nearly-universal.md) [+W]
 - [Surveyed charter schools transitioned to remote education delivery in less than a week after physical closure in March 2020, averaging 3.5 days](../claims/charter-schools-remote-transition-35-days.md) [+W]
 - [Schools reported that about 40 percent of their students experienced considerable or major academic losses since March 2020](../claims/charter-schools-reported-student-academic-losses.md) [+W]
 - [Schools reported covering 86 percent of the ELA and 85 percent of the math curriculum in 2019-20, with foreign language and fine arts least covered](../claims/curriculum-coverage-ela-math-fared-best.md) [+W]

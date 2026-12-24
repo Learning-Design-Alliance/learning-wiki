@@ -17,7 +17,7 @@ sources:
 # Implement REACT through hands-on and minds-on geography assignments linking content to real-world contexts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implementable recipe is to teach geography through REACT by assigning hands-on and minds-on activities tied to real contexts: drawing maps of natural resource distribution, analyzing data on the potential of natural resources in Indonesia, and writing papers, so that learners "have the opportunity to learn abstract concepts to be more concrete". Teachers are advised, citing Davtyan (2014), to relate content to the real world, have students experience and apply new knowledge, communicate in problem solving, and transfer knowledge to future experience.
@@ -43,9 +43,6 @@ The article's implementable recipe is to teach geography through REACT by assign
 
 ## Claims
 
-- [The article reports that the REACT strategy affects learners' learning motivation and attitudes and contributes to a more positive learning environment](../claims/react-affects-motivation-attitudes.md) [+W]
-- [Learner activity and participation increased under the REACT strategy compared with the previous learning model](../claims/react-increases-participation-geography.md) [+M]
-- [In a grade XI geography class, learning with the REACT strategy raised geography skills from a pretest average of 76.08 to a posttest average of 84.41, an N-gain of 0.901 in the high category](../claims/react-strategy-raises-geography-skills-high-ngain.md) [+M]
 
 ## Related Patterns
 - [Context-Based Learning](../patterns/context-based-learning.md): carries out the whole pattern

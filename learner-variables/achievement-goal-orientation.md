@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 234 claims (131 show a difference, 68 mixed, 35 no difference) · 107 studies (42 associational, 35 causal, 15 review, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 37 of 107 report an effect size · 230 claims rest on one study
+> **Evidence** · 233 claims (129 show a difference, 69 mixed, 35 no difference) · 106 studies (42 associational, 35 causal, 14 review, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 37 of 106 report an effect size · 229 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -148,7 +148,6 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Grid Model curriculum shows no significant post-test effect on external goal orientation, learning control belief, or test anxiety](../claims/grid-model-no-effect-external-control-anxiety.md) [-M] — instruction changes it
 - [Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum](../claims/grid-model-raises-internal-goal-orientation.md) [+M] — instruction changes it
 - [Within the public-school experimental group, internal goal orientation and self-efficacy increased from pre-test to post-test](../claims/grid-model-public-within-group-gains.md) [+M] — instruction changes it
-- [GIS-based teaching produced significantly higher post-test mastery goal scores than traditional teaching among underachieving Geography students, with a medium-sized between-group effect at post-test](../claims/gis-teaching-higher-mastery-goal-underachievers.md) [+M] — instruction changes it
 - [Mind-map task planning raises pre-service teachers' intrinsic goal orientation and self-efficacy more than direct task completion](../claims/mind-map-planning-raises-goal-orientation-self-efficacy.md) [+M] — instruction changes it
 - [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](../claims/cbl-gains-four-motivation-subscales-not-two.md) [~M] — instruction changes it
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](../claims/ssc-motivation-changes-test-anxiety-self-efficacy.md) [+M] — instruction changes it
@@ -259,7 +258,6 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [MPOWER did not significantly change mastery goal orientation](../claims/mpower-no-effect-mastery-orientation.md) [-W] — measured as an outcome of the instruction studied
 - [Mastery orientation negatively predicted support device use in the Obesity study, while self-regulation did not influence tool use](../claims/obesity-study-mastery-orientation-negative-tool-use.md) [+M] — learners who differ on it differ in outcomes
 - [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](../claims/direct-solution-predicted-by-mastery-and-performance-avoidance.md) [+M] — learners who differ on it differ in outcomes
-- [Perceived peer acceptance in Co-Curricular Activities predicts gains in academic and non-academic outcomes primarily through mastery-approach goals among Singapore primary students](../claims/cca-peer-acceptance-mastery-goals-outcomes-singapore.md) [+M] — learners who differ on it differ in outcomes
 - [Achievement Goal Theory-based interventions increased mastery/task-oriented climate in 6/45 studies and decreased ego orientation in 6/45, with one showing the reverse pattern](../claims/agt-task-climate-increase-ego-decrease.md) [~W] — measured as an outcome of the instruction studied
 - [Classroom goal structure shifts from mastery to performance goals across the transition, which is detrimental to school engagement](../claims/mastery-to-performance-goal-shift-transition.md) [+M] — measured as an outcome of the instruction studied
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](../claims/rpl-selection-depends-on-mastery-goal.md) [+M] — learners who differ on it differ in outcomes
@@ -269,6 +267,7 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Mastery-approach goals were the achievement-goal orientation most positively associated with gain in self-rated vocabulary knowledge (r = 0.48), while performance-avoidance goals were negatively associated (r = −0.24)](../claims/mastery-approach-goals-correlate-with-vocabulary-gain.md) [+M] — learners who differ on it differ in outcomes
 - [Test anxiety is higher among students who use avoidance coping and hold performance-avoidance goals](../claims/avoidance-coping-and-avoidance-goals-higher-test-anxiety-meta.md) [+M] — learners who differ on it differ in outcomes
 - [The advantage of learning goals over problem-solving goals before instruction appears for students with mid to high mastery-goal orientation](../claims/learning-goals-before-instruction-benefit-mastery-oriented-students.md) [+M] — an instructional effect differs with it
+- [A brief web message about underestimating how hard goals are went with less self-reported interest-based studying only among undergraduates low in both prior grades and mastery goals, not among the mastery-oriented students it was meant for](../claims/gd-three-way-interaction-low-mastery.md) [~W] — an instructional effect differs with it
 
 ## Related Learner Variables
 

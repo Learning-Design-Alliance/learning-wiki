@@ -51,7 +51,6 @@ Theoretical argument from the review's abstract, presented as the second of four
 - [Concreteness fading guides learners to strip away extraneous concrete properties and distill generic, generalizable properties](fading-distills-generalizable-properties.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — a narrower finding that bears on this claim
-- [Returning to direct somatic experience can re-vision thinking and change perception (attributed to Reason)](somatic-return-revisions-thinking.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim
 - [In an immersive astronomy simulation, pointing gestures were more strongly connected to talk and simulation actions in student groups with higher learning gains](deictic-gestures-stronger-connections-high-learning.md) — a narrower finding that bears on this claim
 - [Physical buttons on Roversa were perceived to help students build directional programming concepts through physical manipulation](physical-buttons-build-programming-concepts.md) — a narrower finding that bears on this claim

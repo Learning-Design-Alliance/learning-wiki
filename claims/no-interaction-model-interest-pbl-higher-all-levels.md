@@ -52,3 +52,4 @@ Two-way ANOVA interaction test (F ab = 0.330 < 3.085, H0AB accepted) and the Fig
 ## Related Claims
 - [Learning interest significantly influences social science learning outcomes of elementary students](learning-interest-influences-social-science-outcomes.md) — related
 - [Fourth-grade students taught with PBL scored higher on social science post-tests than students taught with Direct Instruction](pbl-beats-direct-instruction-social-science-elementary.md) — related
+- [Fourth graders with high interest in social science scored higher on a social science test than classmates with medium or low interest, under both problem-based learning and direct instruction](high-interest-beats-medium-low-medium-equals-low.md) — related

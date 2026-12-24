@@ -17,7 +17,7 @@ sources:
 # Three-strand organization of a district research and evaluation department: Instructional Support, Data Analysis, and Data Management
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report recommends that the Department of Research and Evaluation be "organized around three major strands with three corresponding sub-units: Instructional Support, Data Analysis, and Data Management." Instructional Support works through Area Instructional Officers to help school staff use data to improve instruction; Data Analysis supports the accountability program, internal program evaluation, and an annual research agenda; Data Management supports system-wide testing, data requests, and a data warehouse. Staff in all three areas should be "conversant with the work of the other two areas," each led by an Assistant Director with expertise in the area.
@@ -37,7 +37,6 @@ The report recommends that the Department of Research and Evaluation be "organiz
 - Improved instruction and student performance through informed, research- and information-based decision-making
 
 ### Claims
-- [Cps Lacks Capacity To Use Data For Improvement](../claims/cps-lacks-capacity-to-use-data-for-improvement.md) [+W]
 
 ## Related Theories
 

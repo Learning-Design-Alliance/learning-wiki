@@ -68,3 +68,4 @@ Table 2 simulation results for Bayes factor analysis (cutoff 3.0) across TS, UR,
 - [Even when two arms have equal reward, Thompson Sampling can misleadingly allocate many participants to one arm](ts-misallocates-participants-equal-reward.md) — related
 - [In a real classroom deployment, Thompson Sampling allocated over 88% of students to a single arm in Experiment 2 despite no statistically significant difference between arms](classroom-ts-deployment-uneven-allocation.md) — related
 - [Thompson Sampling and TS† exploit a single arm even when no significant difference exists among arm means](bandit-exploitation-without-significant-arm-difference.md) — related
+- [In simulations, starting a multi-armed bandit experiment with optimistic assumptions about both conditions recovered some of its lost statistical power with only a modest drop in average student outcomes](optimistic-prior-mitigates-mab-power-loss.md) — related

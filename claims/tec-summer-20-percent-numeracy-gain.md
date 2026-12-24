@@ -37,7 +37,7 @@ McCarthy, B., Michel, L., Tiu, M., Atienza, S., Rice, J., Nakamoto, J., & Tafoya
 
 `q2 · i?` · `design · r2`
 
-Findings section reports the numeracy outcome from the standards/skills aligned survey administered at program start and end: "a 20% gain in their numeracy skills from pre- to post-assessment." No effect size is printed.
+Findings section reports the numeracy outcome from the standards/skills aligned survey administered at program start and end: "a 20% gain in their numeracy skills from pre- to post-assessment." The mean rose from 7.83 to 9.41 of 17 items (n = 112, p < .001, d = 0.49). This is a gain over time with no comparison group, so it is not coded as an effect.
 
 > "Students showed a 20% gain in their numeracy skills from pre- to post-assessment."
 
@@ -50,5 +50,5 @@ Findings section reports the numeracy outcome from the standards/skills aligned 
 ## Related Claims
 - [Students in the TEC Summer Learning Program showed a 41% pre-to-post gain in mathematics vocabulary](tec-summer-41-percent-math-vocabulary-gain.md) — related
 - [Vista students using Mathspace showed statistically significant math gains over the summer, while benchmark scores were not significantly different in the other two districts](vista-mathspace-significant-summer-math-gains.md) — related
-- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills](tec-summer-17-percent-phonics-gain.md) — related
+- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)](tec-summer-17-percent-phonics-gain.md) — related
 - [Students' mathematical vocabulary use shifted from lower to higher rubric levels after the intervention](math-vocabulary-levels-improve-post-test.md) — related

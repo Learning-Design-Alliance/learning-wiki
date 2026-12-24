@@ -17,7 +17,7 @@ sources:
 # Micro-credential-based comprehensive educational program for acquiring and maintaining neonatal endotracheal intubation skills
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 design, 1 theoretical), `q1`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article develops a comprehensive educational program for neonatal ETI built on micro-credentialing, "the use of short, focused credentials that provide in-demand skills". It includes video-laryngoscopy assisted coaching, just-in-time training, frequent mannequin practice, rapid cycle deliberate practice, mental skills training and deep slow breathing, with YouTube educational videos, an ETI instruction card, a performance checklist, and a quality improvement assessment framework. The authors state "Our program includes a standardised and structured approach to learning, instruction, supervision, practice, assessment, and credentialing".
@@ -47,7 +47,6 @@ The article develops a comprehensive educational program for neonatal ETI built 
 - [Jitt Improves First Attempt Intubation Success](../claims/jitt-improves-first-attempt-intubation-success.md) [+M]
 - [Frequent Mannequin Practice Improves First Pass Intubation](../claims/frequent-mannequin-practice-improves-first-pass-intubation.md) [+M]
 - [Rcdp Improves Neonatal Resuscitation Performance](../claims/rcdp-improves-neonatal-resuscitation-performance.md) [+M]
-- [Changes in the credentialing market have produced demand for shorter credentials focused around job market competencies](../claims/credentialing-market-demand-shorter-competency-credentials.md) [+W]
 
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the neonatal ETI program as a standardised sequence from learning materials (videos, instruction card) through mannequin practice to checklist-based assessment, micro-credentialing, and ongoing skill maintenance

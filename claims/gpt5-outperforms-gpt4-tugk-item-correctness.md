@@ -38,7 +38,7 @@ Antoinette Stone, Ruoning Zhang, Brian Utter (2026). AI is ready, but are the st
 
 `q2 · i3` · `design · r2`
 
-Model-evaluation study presenting each of the 26 TUG-K questions to GPT-5 60 independent times with memory disabled. The paired-samples t-test "showed GPT-5 performance significantly higher than GPT-4" with d = 1.11; mean item correctness improved from 43% (SD=39) to 84%.
+Model-evaluation study presenting each of the 26 TUG-K questions to GPT-5 60 independent times with memory disabled. The paired-samples t-test "showed GPT-5 performance significantly higher than GPT-4" with d = 1.11; mean item correctness improved from 43% (SD=39) to 84%. The GPT-4 figures come from an earlier published study that the authors replicated.
 
 > "A paired-samples t-test comparing item correctness between models showed GPT-5 performance significantly higher than GPT-4, 𝑡(25) = 5.64, a corresponding p value < .001, and Cohen’s d = 1.11"
 

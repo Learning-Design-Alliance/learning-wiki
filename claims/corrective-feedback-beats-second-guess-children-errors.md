@@ -46,6 +46,5 @@ Experiment 2, a within-participants comparison: standard feedback (M = .40) "was
 
 ## Related Claims
 - [Multiple Choice Second Guess Then Feedback Children Errors](multiple-choice-second-guess-then-feedback-children-errors.md)
-- [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — a broader claim this one bears on
 - [Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs](multiple-choice-lures-can-be-learned-as-false-knowledge.md) — related
 - [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related

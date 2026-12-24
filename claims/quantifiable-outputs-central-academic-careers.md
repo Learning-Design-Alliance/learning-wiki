@@ -47,4 +47,3 @@ The review's findings section reports that "Quantifiable outputs such as publish
 
 ## Related Claims
 - [Fatalistic narratives such as \"there is no other way out of the neoliberal game\" appear prevalent in how academics narrate careers under marketization](fatalistic-neoliberal-career-narratives-prevalent.md) — related
-- [Changes in the credentialing market have produced demand for shorter credentials focused around job market competencies](credentialing-market-demand-shorter-competency-credentials.md) — related

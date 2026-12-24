@@ -45,4 +45,3 @@ Correlations recomputed on 290 of the 436 cases after excluding students at or a
 
 
 ## Related Claims
-- [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](2025-norms-raise-reading-achievement-percentiles.md) — related

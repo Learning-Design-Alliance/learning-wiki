@@ -54,3 +54,4 @@ Focus-group findings on Learning and Engagement. One 11th-grade student said "wo
 - [Community college students want to feel connected to their college — faculty, staff, peers, and services — from entry through completion](students-want-connection-to-college-throughout-experience.md) — related
 - [In individual dialogue patterns, the dominant speaker learns more than the listening partner, potentially explaining null collaboration findings](individual-dialogue-dominant-speaker-learns-more.md) — related
 - [Students report that distributed pair programming groups completed tasks without meaningful peer discussion](dpp-students-report-no-peer-discussion.md) — related
+- [In focus groups, many students of color said they want to be challenged by their coursework, whether or not they had taken advanced courses](students-want-challenging-coursework.md) — related

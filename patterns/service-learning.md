@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (24 for, 8 mixed, 2 against) · 32 studies (22 causal, 3 qualitative, 2 review, 2 associational, 2 design, 1 quant-synthesis), `q1`–`q3` · 7 of 32 report an effect size · 28 claims rest on one study
+> **Evidence** · 37 claims (25 for, 10 mixed, 2 against) · 34 studies (23 causal, 3 qualitative, 2 quant-synthesis, 2 review, 2 associational, 2 design), `q1`–`q3` · 8 of 34 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Physical therapy students who taught a school health workshop as service-learning describe learning to adapt explanations to children and gaining confidence](../claims/physical-therapy-students-service-learning-adapt-explanations-children.md) [+W] — attached 2026-12-23 from Sandra Calvo et al. (2025), which proposed "Student-Led School Health Workshop as Service-Learning".
 - [Student-teachers in a school-based service-learning project report lower self-efficacy for instruction and student engagement than peers in the standard programme](../claims/project-service-learning-lower-self-efficacy-instruction-engagement.md) [~W] — attached 2026-12-23 from Assylzhan Yessimbekova et al. (2025), which proposed "Pair authentic teaching projects with support for confidence".
 - [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](../claims/student-teachers-report-workload-role-strain-service-learning.md) [~W] — attached 2026-12-23 from Assylzhan Yessimbekova et al. (2025), which proposed "Pair authentic teaching projects with support for confidence".
+
+## Claims
+
+- [Undergraduates in service-learning courses did better than comparison students on both self-reported and concrete measures of learning in a meta-analysis of 11 quasi-experimental studies](../claims/service-learning-effect-regardless-of-measure-type.md) [+W]
+- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](../claims/discussion-common-race-political-topics-underused.md) [~W]
+- [Educational trips went with the highest environmental knowledge scores among urban primary pupils, while service learning went with the highest among peri-urban pupils](../claims/treatment-location-interaction-environmental-knowledge.md) [~W]
 
 ## Related Patterns
 - [Learning by Producing](../patterns/learning-by-producing-pattern.md): the learner makes an artefact as the route to learning, but it need not answer a community partner's need or involve diagnosis, partner planning and reflection on civic values.

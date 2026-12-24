@@ -48,4 +48,3 @@ Moderator analysis in the IPD meta-analysis, coding achievement operationalizati
 - [The parental involvement–achievement relationship is stronger for global achievement indicators (e.g., GPA) than for subject-specific indicators (e.g., math grade)](involvement-stronger-with-global-achievement-indicators.md) — related
 - [Social comparison effects are stronger in academic track schools than in nonacademic track schools](ipd-meta-social-effects-stronger-academic-track.md) — related
 - [Older students show weaker social comparison effects but stronger dimensional comparison effects than younger students](ipd-meta-age-weakens-social-strengthens-dimensional-effects.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related

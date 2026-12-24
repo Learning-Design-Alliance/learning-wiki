@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A leaky pipeline limits the residency program's district benefits: only about half of completers became CPS principals within four years, at roughly $535,000 cost per new principal"
-description: "A leaky pipeline limits the residency program's district benefits: only about half of completers became CPS principals within four years, at roughly $535,000 cost per new principal"
+title: "About half of residency completers became Chicago principals within four years; with only about one-fourth in post by 2017, the program had cost about $535,000 per new principal"
+description: "About half of residency completers became Chicago principals within four years; with only about one-fourth in post by 2017, the program had cost about $535,000 per new principal"
 id: residency-leaky-pipeline-limited-roi
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# A leaky pipeline limits the residency program's district benefits: only about half of completers became CPS principals within four years, at roughly $535,000 cost per new principal
+# About half of residency completers became Chicago principals within four years; with only about one-fourth in post by 2017, the program had cost about $535,000 per new principal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -30,7 +30,7 @@ sources:
 > **Design limits** · Rivkin 2023: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` About one-half of residency completers became CPS principals within four years; as of 2017 slightly more than one-fourth had, yielding a cost of roughly $535,000 per new principal. [→ Rivkin 2023](#rivkin-2023)
+`q2 i?` About one-half of residency completers became CPS principals within four years; as of 2017 slightly more than one-fourth had, yielding a cost of roughly $535,000 per new principal; the report estimates about $268,000 if the share reaches one-half. [→ Rivkin 2023](#rivkin-2023)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Rivkin, S.G., Sartain, L., & Schiman, J.C. (2023). Training and retaining effect
 
 `q2 · i?` · `causal · r2`
 
-Analysis of CPS personnel employment trajectories for residency cohorts. The study found "about one-half of residents became principals in CPS within four years"; cost calculations dividing $16.2 million and $80,000 stipends among the 70 residents who became principals sum to roughly $535,000 per new principal.
+Analysis of CPS personnel employment trajectories for residency cohorts. The study found "about one-half of residents became principals in CPS within four years"; cost calculations dividing $16.2 million and $80,000 stipends among the 70 residents who became principals sum to roughly $535,000 per new principal. That figure uses the 26.4 percent who had become principals by 2017, not the one-half.
 
 > "Most residency completers entered an assistant principal position upon program completion, and about one-half of residents became principals in CPS within four years of completing their residency"
 
@@ -52,4 +52,3 @@ Analysis of CPS personnel employment trajectories for residency cohorts. The stu
 - [Cross-sector collaboration is less widespread among school leaders than central office administrators but is particularly strong among participants in grant-funded intensive leadership training or principal residency programs](leadership-program-participants-show-strongest-cross-sector-collaboration.md) — related
 - [Many programs face partnership alignment, hiring-placement, and administrative capacity challenges that limit financial sustainability](partnership-and-capacity-challenges-residencies.md) — related
 - [All six studied high-certification districts partner with at least one teacher residency program and at least one Grow Your Own program](district-pipeline-partnerships-residency-gyo.md) — related
-- [Principal turnover is common: 18% of principals leave schools each year and half of new principals leave within three years, with cascading consequences](principal-turnover-18-percent-annually.md) — related

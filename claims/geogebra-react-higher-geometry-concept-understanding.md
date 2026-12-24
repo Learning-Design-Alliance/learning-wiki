@@ -50,7 +50,6 @@ Quasi-experiment with control class without pre-test; 60 Grade 8 students in Bor
 ## Related Claims
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](no-strategy-spatial-ability-interaction-geometry.md) — related
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](spatial-ability-main-effect-geometry-understanding.md) — related
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](react-lower-mean-error-percentage-than-traditional.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — a broader claim this one bears on
 - [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related

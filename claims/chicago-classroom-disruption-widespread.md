@@ -64,7 +64,6 @@ Parallel teacher survey corroboration of student reports of disruption. The auth
 
 
 ## Related Claims
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](charting-reform-surveys-266-elementary-40-high-schools.md) — related
 - [Students' reports of teacher personalism drop sharply between eighth and tenth grade in Chicago public schools](personalism-declines-high-school-chicago.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — related
 - [Parental involvement declines as students move from eighth to tenth grade in Chicago and nationally](parental-involvement-declines-high-school-transition.md) — related

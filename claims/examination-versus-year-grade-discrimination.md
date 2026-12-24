@@ -46,5 +46,4 @@ Univariate ANOVAs on achievement measures: Year grade for the full samples and a
 
 ## Related Claims
 - [Olympiad victory level predicts achievement, explaining 9% of variance in Year grade and 24% in Examination, with examination scores differentiating regional, federal and international winners](olympiad-level-predicts-achievement.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — reports the opposite
 - [A 2×2 MANOVA shows a significant multivariate main effect of STEM selection on personality and behavioural measures (ES = .15) and of sex (ES = .13), with no sample-by-sex interaction](manova-sample-sex-main-effects-gifted-adolescents.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Opportunity Culture
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Opportunity Culture is a school redesign and staffing framework developed by Public Impact that uses tiered teaching roles to expand the reach of excellent teachers and strengthen teacher leadership.
@@ -24,7 +24,6 @@ Opportunity Culture is a school redesign and staffing framework developed by Pub
 - **Opportunity Culture school design principles: reach, pay, budget-neutral funding, protected time, and matched authority-accountability**: The brief lists five design principles that "characterize the Opportunity Culture school structure": reach more students with excellent teachers and their teams; increase compensation for teachers who extend their impact; utilize regular budgets to increase pay for teachers in leadership roles; provide protected in-school time and clarity about using that time for planning, collaboration, and professional development; and match authority and accountability to each teacher's responsibilities. The pattern operates at whole-school staffing level, redistributing existing teacher positions into tiered roles. (Center on School Turnaround at WestEd (2018))
 
 ### Claims
-- [Teachers on Multi-Classroom Leader teams produced learning gains equal to top-quartile teachers in math and nearly that in reading](../claims/mcl-team-teachers-gains-top-quartile.md) [+M]
 
 ## Related Products and Programmes
 

@@ -46,7 +46,6 @@ Student survey comparison of assessment preferences via Mann-Whitney U tests, e.
 
 
 ## Related Claims
-- [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — related
 - [Engineering students are significantly more positive than medical students toward interdisciplinary learning and teams](engineering-students-more-positive-toward-interdisciplinary-learning-than-medical.md) — related
 - [Engineering students prefer systematic creative-design approaches and technology-supported problem solving more than medical students](engineering-students-prefer-systematic-creativity-approaches.md) — related
 - [Medical students show greater resistance to structured creativity tools and interdisciplinary teams than engineering students](medical-students-resistance-structured-creativity-tools.md) — related

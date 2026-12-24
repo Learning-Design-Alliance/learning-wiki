@@ -99,3 +99,5 @@ The review reports two findings from the same meta-analysis: explicit feedback b
 - [The S&I Corpus 2025 is the first public corpus to provide audio with grammatical error corrections for spoken GEC research](first-audio-gec-corpus-si-2025.md) — related
 - [Delayed feedback shows superior effects compared to immediate feedback](delayed-feedback-superior-effects.md) — related
 - [Corrective feedback shows a non-significant trend toward higher learning gains in dialogue-based CALL](corrective-feedback-nonsignificant-trend-dcall.md) — related
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on explicit grammatical knowledge tests than learners given no feedback](metalinguistic-feedback-improves-explicit-knowledge-esl.md) — a narrower finding that bears on this claim
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on implicit grammatical knowledge tests than learners given no feedback](metalinguistic-feedback-improves-implicit-knowledge-esl.md) — a narrower finding that bears on this claim

@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (25 for, 22 mixed, 3 against) · 53 studies (23 causal, 8 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 10 of 53 report an effect size · 38 claims rest on one study
+> **Evidence** · 51 claims (25 for, 23 mixed, 3 against) · 53 studies (23 causal, 8 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 10 of 53 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -131,6 +131,7 @@ Unit-check success, course-examination performance, delayed retention, transfer 
 - [Mathematics Mastery showed a similar small non-significant effect for FSM-eligible pupils (+0.07)](../claims/maths-mastery-secondary-fsm-subgroup-effect.md) [~W]
 - [No strong evidence that Mathematics Mastery had a greater impact on lower-attaining than higher-attaining pupils](../claims/maths-mastery-no-differential-effect-by-attainment.md) [~W]
 - [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
+- [After training in mastery learning, high school mathematics teachers made room for feedback and corrective work mainly by spending less class time on reviewing homework and independent practice](../claims/time-reallocated-across-instructional-functions.md) [~W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md)

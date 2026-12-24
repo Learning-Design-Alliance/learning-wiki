@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness
-description: Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness
+title: "With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading"
+description: "With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading"
 id: software-effects-changed-between-cohorts
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness
+# With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The study measured changes in product effects between the first and second year, indicating effects were not treated as fixed across cohorts. [→ Larissa Campuzano 2009](#larissa-campuzano-2009)
+`q3 i?` Among 115 teachers who stayed for a second year, product effects became more negative in sixth-grade mathematics (-2.80 units, p = .02) and more positive in algebra I (+2.90 points, p = .05); changes in first-grade (p = .08) and fourth-grade reading (p = .29) were not statistically significant. [→ Larissa Campuzano 2009](#larissa-campuzano-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Larissa Campuzano, Mark Dynarski, Roberto Agodini, Kristina Rall. (2009). Effect
 
 `q3 · i?` · `causal · r?`
 
-The report's title and summary indicate findings from two student cohorts, with effects presented for the 2005-2006 school year and changes in effects between the first and second year analyzed; no effect sizes are printed on the page.
+The report's title and summary indicate findings from two student cohorts, with effects presented for the 2005-2006 school year and changes in effects between the first and second year analyzed; the effect size moved from -0.02 to -0.15 in sixth-grade mathematics and from -0.02 to 0.15 in algebra I. The report calls the evidence for a benefit of experience mixed.
 
 > "Teacher experience using the software was not systematically related to changes in effects between the first and second year."
 
@@ -45,7 +45,7 @@ The report's title and summary indicate findings from two student cohorts, with 
 
 
 ## Related Claims
-- [In the 2005-2006 school year, only one of 10 computer-based reading and math software products had statistically significant positive effects on student outcomes](one-of-ten-software-products-significant-positive-effects.md) — related
+- [Across two years of data, one of 10 reading and mathematics software products (LeapTrack, fourth grade) had a statistically significant effect on test scores (effect size 0.09), and none did in the second year alone](one-of-ten-software-products-significant-positive-effects.md) — related
 - [In a large multi-site cluster randomized study, BARR improved PSAT/NMSQT math scores in one cohort but the second cohort performed similarly to comparison students](barr-cluster-randomized-psat-math-mixed-cohorts.md) — related
 - [READ 180® comprehension effects are inconsistent across cohorts within the same study](read-180-comprehension-inconsistent-across-cohorts.md) — related
 - [Green Dot Public Schools raise school attendance in the fourth year of high school, with no detectable effect on attendance in Year 1 for Cohort 3 (mixed evidence)](green-dot-attendance-year-four-only.md) — related

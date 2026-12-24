@@ -17,7 +17,7 @@ sources:
 # Invest in ECE programming as one avenue for reducing educational and economic burdens and inequities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (9 for) · 5 studies (2 associational, 1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (2 associational, 1 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends further public investment in early childhood education programming on the grounds that ECE reduces costly negative outcomes: special education placement, grade retention, and dropout. It states that "further investments in ECE programming may be one avenue for reducing educational and economic burdens and inequities," citing per-pupil costs of more than $8,000 for special education and $12,000 for retention.
@@ -47,7 +47,6 @@ The article recommends further public investment in early childhood education pr
 - [ECE participation reduces special education placement by 0.33 SD (8.09 percentage points) on average](../claims/ece-reduces-special-education-placement.md) [+W]
 - [ECE participation has a positive and statistically significant average effect across special education placement, grade retention, and high school graduation combined](../claims/ece-significant-average-effect-all-educational-outcomes.md) [+M]
 - [Formal early childhood experience reduces the likelihood of being identified as significantly below benchmark, most pronounced among English learner students and Black English learner students](../claims/formal-early-childhood-experience-reduces-risk.md) [+W]
-- [Early education investments generate $2 to $17 in returns for every dollar invested, with greater returns as children are followed further in life](../claims/early-education-investment-returns-two-to-seventeen-dollars.md) [+W]
 - [Positive effects of early childhood programs held for both high- and low-poverty families, suggesting spillover to nonparticipating peers](../claims/positive-effects-high-low-poverty-spillover.md) [+W]
 
 ## Related Strategies

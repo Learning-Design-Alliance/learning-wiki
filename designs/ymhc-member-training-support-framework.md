@@ -17,7 +17,7 @@ sources:
 # YMHC member training and support framework (preservice training, site integration, ongoing development, career coaching, credentialing)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The YMHC provides all members with a common support structure: intensive preservice training (which can include Youth Mental Health First Aid, trauma-informed care, mandated reporting, cultural competency, motivational interviewing, and suicide risk screening), site-based onboarding, weekly or regular supervision often from licensed professionals, individualized career coaching, and credentialing opportunities such as Community Health Worker or Certified Peer Support Specialist credentials. The report presents this framework as the core preparation enabling members to serve as near-peer navigators.
@@ -41,8 +41,6 @@ The YMHC provides all members with a common support structure: intensive preserv
 ### Claims
 
 - Ymhc Dual Bottom Line Model [+M]
-- [YMHC members completed more than 130 certifications by March 2025, and 46% found certifications instrumental in securing employment](../claims/ymhc-certifications-employment-outcomes.md) [+W]
-- [Relationship-centered near-peer support from young adults (ages 18-24) creates conditions for student engagement with mental health support across YMHC sites](../claims/near-peer-support-drives-youth-engagement-ymhc.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

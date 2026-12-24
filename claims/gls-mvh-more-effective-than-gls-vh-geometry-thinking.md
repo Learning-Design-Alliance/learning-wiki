@@ -77,3 +77,4 @@ Mean ranks from the same Mann-Whitney analysis of the two treatment groups (30 s
 - [Van Hiele model instruction improves third-grade students' geometric concepts acquisition more than conventional teaching](van-hiele-improves-geometric-concepts-acquisition.md) — related
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](van-hiele-improves-learning-transfer-geometry.md) — related
+- [Nine-year-olds taught angles with Geometer's Sketchpad and those taught by chalk and talk both improved in geometric thinking, with no reliable difference detected between the groups](no-posttest-difference-gsp-versus-traditional.md) — related

@@ -53,3 +53,4 @@ Two groups formed from placement testing, not randomly: the authors report "бо
 - [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
 - [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than a translation group on untaught verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related
+- [Pre-intermediate EFL learners taught phrasal verbs with pictures used more of them in a speaking test than learners taught the same verbs with example sentences only](pictures-improve-active-phrasal-verb-use-speaking.md) — related

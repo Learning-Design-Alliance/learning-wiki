@@ -19,7 +19,7 @@ sources:
 # Eight proposed CRESST assessment tools
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A suite of eight assessment tools proposed by the National Center for Research on Evaluation, Standards, and Student Testing (CRESST) to measure learning processes and performance through concept mapping, simulation, outlining, problem solving, and related tasks.
@@ -29,7 +29,6 @@ A suite of eight assessment tools proposed by the National Center for Research o
 - **Eight proposed CRESST assessment tools with specifications and scalability outlooks**: The report specifies eight proposed tools: Collaborative Concept Mapper, Flowcharter, Idea Generator and Evaluator, Model Simulator, Networked Team Simulator, Multimedia Concept Mapper, Outliner, and Problem Solver. Each specification lists its CRESST learning families, task, performance and process measures, scoring, development cycle, and scalability. Most are rated "Completely scalable", while the Model Simulator and Networked Team Simulator are "Scalable but use is limited by simulation content" and the Multimedia Concept Mapper is "Dependent upon user hardware". (Chung et al. (1997))
 
 ### Claims
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](../claims/cresst-tools-feasible-limited-validity.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -70,7 +69,6 @@ The report specifies eight proposed tools: Collaborative Concept Mapper, Flowcha
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](../claims/cresst-tools-feasible-limited-validity.md) [+W]
 
 ## Related Elements
 

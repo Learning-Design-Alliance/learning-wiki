@@ -46,7 +46,6 @@ Two-way ANOVA on final-test scores of 120 vocational students grouped by initial
 
 ## Related Claims
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [No significant interaction between learning method and initial ability category on mathematical analogical gain](no-method-ability-interaction-analogical-gain.md) — related
 - [The QASEE model equalizes critical thinking outcomes across upper, middle, and lower academic ability groups](qasee-equalizes-critical-thinking-across-ability-levels.md) — related
 - [Within SCT-Exploration learning, middle category school students gained significantly more than top and lower category students, with no significant difference between top and lower](sct-middle-category-best-gain.md) — related
 - [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related

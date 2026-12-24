@@ -17,7 +17,7 @@ sources:
 # Present synonyms of complex words on demand instead of substituting them automatically
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because automatic lexical substitution did not improve perceived legibility or comprehensibility, the article recommends an auxiliary technique: "presentar los sin´onimos de las palabras complejas cuando lo demanda el usuario". Synonyms of complex words are shown via pop-ups only when the user requests them, which participants perceived as significantly more legible and comprehensible.
@@ -43,9 +43,6 @@ Because automatic lexical substitution did not improve perceived legibility or c
 
 ## Claims
 
-- [Automatic lexical substitution of synonyms did not make texts more legible or comprehensible for people with dyslexia than original texts](../claims/automatic-substitution-not-more-legible-dyslexia.md) [-W]
-- [People with dyslexia perceive texts as significantly more legible and comprehensible when complex-word synonyms are available on demand rather than automatically substituted](../claims/on-demand-synonyms-more-legible-dyslexia.md) [+W]
-- [People with dyslexia read texts containing infrequent or very long words with more difficulty](../claims/infrequent-long-words-harder-dyslexia.md) [+W]
 
 ## Related Strategies
 

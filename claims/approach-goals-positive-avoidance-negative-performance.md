@@ -61,3 +61,4 @@ Meta-analysis of 98 papers, 112 samples, 33,983 participants, and 295 effect siz
 - [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](direct-solution-predicted-by-mastery-and-performance-avoidance.md) — related
 - [Work avoidance goals correlate negatively with mastery-approach, performance-approach, and performance-avoidance goals](work-avoidance-negatively-correlated-with-achievement-goals.md) — related
 - [Performance-approach and performance-avoidance goals show a moderate mean correlation, supporting goal coactivation](approach-avoidance-goal-coactivation-r04.md) — related
+- [Among 48 Turkish undergraduates in a project-based course, students with lower grade averages reported a stronger tendency to avoid work (r = -.403)](gpa-negative-correlation-work-avoidant.md) — a narrower finding that bears on this claim

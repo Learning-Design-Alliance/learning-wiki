@@ -48,3 +48,4 @@ Objective-wise analysis of gain scores in an experiment with 48 students, placed
 ## Related Claims
 - [B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students](video-podcast-higher-gain-scores-bed-psychology.md) — a broader claim this one bears on
 - [Peer tutoring significantly improved achievement at the application level of the cognitive domain](peer-tutoring-application-level-achievement.md) — related
+- [Teacher trainees taught learning theories with video podcasts gained more on a psychology test than a matched group taught conventionally, though no reliable difference in gains was detected on application questions](video-podcast-pretest-equivalent-posttest-difference.md) — possibly the same claim (merge candidate)

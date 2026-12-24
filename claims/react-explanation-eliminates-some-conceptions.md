@@ -46,3 +46,4 @@ Analysis of two-tier IMCCT second-tier responses across pre, post and delayed te
 
 ## Related Claims
 - [Interviews show fire-context instruction eliminated alternative concepts among experiment group students](fire-context-interviews-eliminate-alternative-concepts.md) — related
+- [After instruction on impulse and momentum, prospective science teachers still held some alternative conceptions and showed new ones, such as that momentum is always preserved](alternative-conceptions-persist-emerge-posttest.md) — possibly the same claim (merge candidate)

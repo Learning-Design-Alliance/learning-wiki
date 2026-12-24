@@ -51,6 +51,5 @@ The review reports, citing Greenman, Bodovski and Reed, a large-scale study usin
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — a broader claim this one bears on
 - [Parental involvement has a small to moderate, practically meaningful relationship with students' academic achievement](parental-involvement-small-to-moderate-achievement-relationship.md) — a broader claim this one bears on
 - [The parental involvement–achievement relationship is stronger for global achievement indicators (e.g., GPA) than for subject-specific indicators (e.g., math grade)](involvement-stronger-with-global-achievement-indicators.md) — related
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — related
 - [Autonomy-supportive involvement enhances children's school performance whereas controlling involvement inhibits it](autonomy-supportive-involvement-enhances-school-performance.md) — related
 - [Parents' positive perceptions of children's academic competence foreshadow children's achievement even after adjusting for earlier achievement](parent-positive-beliefs-foreshadow-achievement.md) — related

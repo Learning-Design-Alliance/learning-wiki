@@ -49,4 +49,4 @@ Pre/post observational study of 29 tenth-grade students comparing character deve
 - [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related
 - [Giving best service was the character aspect with the only bad ratings after the simulation, in one group with no comparison group](best-service-least-developed-aspect.md) — a narrower finding that bears on this claim
 - [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related

@@ -67,7 +67,6 @@ Authors' interpretive discussion of the third theme, strengthening interpersonal
 - [Safety](../learner-variables/safety.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Strong relational trust and cooperative adult effort distinguish improving schools from schools with flat or declining test scores](relational-trust-linked-school-improvement.md) — related
 - [GenAI can foster psychologically safe team interaction while risking reduced human interaction over time](genai-team-interaction-safety-and-reduction.md) — related
 - [Competence and relatedness show distinct content pathways: competence with capability indicators (self-efficacy, progress, resilience) and relatedness with interpersonal-climate indicators (collegial support, trust, social capital)](competence-relatedness-content-pathways-c3.md) — related
 - [Small, discussion-based course formats are described by students as fostering psychological safety, validation, and peer connection that function as a central learning mechanism](small-discussion-formats-psychological-safety.md) — related

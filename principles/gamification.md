@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (62 for, 44 mixed, 4 against) · 94 studies (53 causal, 17 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 29 of 94 report an effect size · 101 claims rest on one study
+> **Evidence** · 111 claims (63 for, 44 mixed, 4 against) · 95 studies (54 causal, 17 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 30 of 95 report an effect size · 102 claims rest on one study
 
 ## Conditional relationship
 
@@ -276,6 +276,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Weekly pre-to-post gains were higher in a course section whose teaching was adjusted to student data (low 40s rising to low 60s) than in one that was not (about 30 points, 43 in the final week)](../claims/equity-pedagogy-weekly-gain-scores-higher.md) [+W]
 - [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](../claims/cooperative-team-competition-group-work-enjoyment.md) [~W]
 - [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](../claims/wager-questions-engagement.md) [~W]
+- [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutored paraphrasing practice with scoring, progress graphs and praise, after three weeks of tutoring without these had brought no reliable gain](../claims/rap-peer-tutoring-motivational-system-significant-gains.md) [+W]
 
 ## Related Principles
 - [Autonomy](autonomy.md) — gamification works when it expands meaningful choice, not when it controls learners through rewards

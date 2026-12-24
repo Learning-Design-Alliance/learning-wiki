@@ -45,4 +45,3 @@ In the interview study, P8 suggested a week or two of surgical skills simulation
 
 
 ## Related Claims
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](service-scholarships-recruit-retain-when-generous.md) — related

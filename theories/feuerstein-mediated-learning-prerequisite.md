@@ -18,7 +18,7 @@ sources:
 # Feuerstein's mediated learning: human mediation as prerequisite for direct learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (3 causal, 1 qualitative), `q1`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 qualitative), `q1`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The paper presents Feuerstein's theory of mediated learning as filling a gap in Vygotsky's account of the human mediator. It states that "Learning mediated by another human being is indispensable for a child, because it helps to create in him or her those cognitive pre-requisites that then make direct learning effective". The three most important criteria of mediated learning are intentionality, transcendence and meaning; the mediator turns the learning situation from incidental into intentional. Feuerstein insisted that retarded performance stems not from a primary defect of the child but from a secondary lack of mediated learning experience.
@@ -40,7 +40,6 @@ The paper presents Feuerstein's theory of mediated learning as filling a gap in 
 ### Claims
 
 - [Feuerstein argues learning through direct, unmediated experience cannot yield meaningful learning or full modifiability](../claims/direct-experience-insufficient-for-meaningful-learning.md) [+W]
-- [Within the experimental group, RCPM scores improved significantly from pre-test to post-test following MLE intervention, while the control group showed no significant improvement](../claims/mle-intervention-significant-within-group-rcpm-gain.md) [+W] — attached 2026-11-02 from Seabi (2012), which proposed "Feuerstein's mediated learning experience and dynamic assessment framework"; tests this page's relationship.
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](../claims/think-bright-outperformed-control-all-outcomes.md) [+W] — attached 2026-12-11 from Keung et al. (2022), which proposed "Mediated learning experience (MLE): Feuerstein's theory of adult-mediated cognitive development"; tests this page's relationship.
 - [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](../claims/mediation-dose-response-language-gains.md) [+W] — attached 2026-12-11 from Keung et al. (2022), which proposed "Mediated learning experience (MLE): Feuerstein's theory of adult-mediated cognitive development"; tests this page's relationship.
 - [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](../claims/mediation-cda-improves-seriation-kindergarten-grade1.md) [+W] — attached 2026-12-23 from Tzuriel et al. (2026), which proposed "Dynamic assessment: measuring learning potential through teaching within testing"; tests this page's relationship.

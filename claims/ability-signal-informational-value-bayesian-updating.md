@@ -48,7 +48,6 @@ Survey-based analysis of students in the Oakland Unified School District. The da
 - [A personalized ability signal increased the probability of participating in AP classes by 49 percentage points among surveyed students](ability-signal-increases-ap-participation-49-points.md) — related
 - [Students who received the ability signal enrolled in and passed about one more AP course the following year](ability-signal-one-more-ap-course.md) — related
 - [The ability signal made students substantially more likely to take an AP exam and to pass more exams by year's end](personalized-ap-message-increases-exam-taking-and-passing.md) — related
-- [Small changes in the way information is presented can have a large impact on a person's decision to participate in a program](small-presentation-changes-large-participation-impact.md) — a broader claim this one bears on
 - [Students who were not surveyed for the study did not respond to the ability signal](non-surveyed-students-did-not-respond-to-signal.md) — related
 - [Bayesian plan recognition worked poorly in a goal-free interface because students often had no recognizable plan](plan-recognition-fails-goal-free-interface.md) — related
 - [Students who failed the oral exam were excluded because they received immediate notification of non-passing status and could not make an independent self-assessment](failed-students-excluded-independent-self-assessment.md) — related

@@ -50,3 +50,4 @@ Qualitative survey excerpt from the pilot under the theme of well-designed lesso
 - [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - [In the authors' Physics Practical I course, intensive retrieval with interleaved station-rotation practice significantly enhanced students' experimental skills](station-rotation-interleaved-practice-enhanced-experimental-skills.md) — related
 - [Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn](metaverse-simulations-excursions-engagement.md) — related
+- [About three-quarters of 50 interviewed statistics students said real-world examples helped them understand and remember course content](real-world-examples-aid-comprehension-and-relevance.md) — related

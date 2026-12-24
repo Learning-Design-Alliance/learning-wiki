@@ -46,5 +46,4 @@ Simultaneous multiple regression (analytic sample 179) predicting anticipated pa
 ## Related Claims
 - [Assigned norm type and message source, and their interaction, had no significant effect on students' subjective behavioral intention or anticipated participation frequency](norm-type-source-no-effect-participation-intention.md) — related
 - [Attitude, perceived behavioral control, and behavior-related student identity linkage predicted subjective behavioral intention toward group reading](predictors-subjective-behavioral-intention.md) — related
-- [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — a broader claim this one bears on
 - [Among African American high-school students, intentions to complete the school year are accurately predicted from attitudes, subjective norms, and perceived behavioral control (R=0.71)](tpb-predicts-intentions-complete-school-year.md) — related

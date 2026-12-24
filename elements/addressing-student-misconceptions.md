@@ -13,7 +13,7 @@ generated:
 # Addressing Student Misconceptions
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 41 claims (27 for, 12 mixed, 2 against) · 31 studies (16 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 1 design), `q1`–`q4` · 8 of 31 report an effect size · 37 claims rest on one study
+> **Evidence** · 45 claims (28 for, 15 mixed, 2 against) · 34 studies (18 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 8 of 34 report an effect size · 41 claims rest on one study
 
 ## Description
 Activating students' prior knowledge is usually beneficial, but it is a mixed blessing when that prior knowledge is itself misleading or wrong — a common situation at any grade level, not just among young children. A kindergartner may think the sun literally "rises" (echoing adult speech) or that the earth is flat because it looks flat from the ground; a high school student may believe a boulder falls faster than a pebble, or that an object dropped from a moving car falls straight down rather than continuing to travel alongside the car as it falls.
@@ -48,7 +48,6 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+M]
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M]
 - [MisconceptionTutor achieves higher pedagogical quality (DAMR) than BaselineTutor on nearly all dimensions, with small-to-moderate effect sizes](../claims/misconception-tutor-higher-damr-pedagogical-quality.md) [+M] — attached 2026-10-10 from Rose Niousha et al. (2026), which proposed "Two deployed AI tutor configurations: BaselineTutor and MisconceptionTutor"; tests this page's relationship.
-- [A prediction graphing activity revealed preschool children's classification thinking and misconceptions, which class discussion and pictures corrected](../claims/prediction-graphing-reveals-classification-thinking.md) [+W]
 - [Students recognize more belief-consistent science facts than belief-inconsistent facts, an effect appearing on recognition but not recall tests](../claims/belief-consistent-facts-better-recognized.md) [~W]
 - [LLM misconception analysis that ties student errors to instructional content reveals insights not apparent from performance data alone](../claims/llm-misconception-analysis-reveals-insights-beyond-performance-data.md) [+W]
 - [Knowledge gains correlate positively with belief change, more strongly for higher relational-understanding levels](../claims/knowledge-gains-correlate-belief-change.md) [~W]
@@ -86,6 +85,11 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Prospective science teachers in both groups held conceptual misunderstandings about sound, electricity, magnetism, light and optics](../claims/prospective-teachers-physics-misconceptions-five-topics.md) [+W]
 - [Participants commonly view a magnetic pole as located at the ends, a view associated with upper-lower or internal-external surfaces for a ring magnet.](../claims/poles-viewed-as-located-at-ends.md) [+W]
 - [Fourth and fifth graders gained conceptual knowledge about energy from pre-test to post-test and maintained it at delayed post-test regardless of whether they read a refutation or standard expository text](../claims/energy-knowledge-gains-maintained-regardless-of-text-type.md) [~W] — attached 2026-12-04 from Mason et al. (2019), which proposed "Refutation versus standard expository text conditions for energy learning"; tests this page's relationship.
+- [Many secondary students still held misconceptions about clouds a few weeks after a single lesson that addressed the underlying physics, whichever of three lesson formats they had](../claims/misconceptions-remain-robust-after-instruction.md) [~W]
+- [The belief that clouds always form above water stayed more common right after lessons showing a cloud experiment with a basin of hot water than after a traditional lesson](../claims/experiment-strengthens-water-surface-misconception.md) [+W]
+- [Before instruction, undergraduates in introductory astronomy held factual errors about moons, such as confusing them with stars or asteroids and believing that moons are only captured asteroids](../claims/student-moon-preconceptions-interviews.md) [+W]
+- [Among 8th graders who revised a chemistry drawing, those starting with partial understanding gained more when class had opened with a review of student work, while those starting with no correct ideas gained about the same with or without it](../claims/openers-benefit-partial-understanding-students.md) [~W]
+- [A reasoning-capable open-weight model flagged 84% of misconceptions hidden behind correct maths answers, but at their real frequency false alarms outnumbered genuine detections about 8 to 1](../claims/reasoning-model-detection-false-alarm-tradeoff.md) [~W]
 
 ## The evidence by question
 - *Does instruction that names and confronts a science misconception change learners' conceptions more than standard exposition?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+S]

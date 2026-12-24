@@ -19,7 +19,7 @@ sources:
 # Talent Development Framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The GTL Center's Talent Development Framework Excel-based data tool lets state and district users enter human-capital data and generate charts of educator shortages and gaps across the career continuum.
@@ -29,8 +29,6 @@ The GTL Center's Talent Development Framework Excel-based data tool lets state a
 - **Talent Development Framework Excel-based data tool**: The GTL Center offers an accompanying Excel-based TDF data tool for state and district human capital analysis. According to the document, "Users can insert their own human capital data and the tool generates user-friendly charts that visualize shortages and gaps across the entire educator career continuum." The tool is described as a way to ensure examination of data across each TDF policy area and to help create a concrete path for redrawing the educator shortages picture in a given context. (Talent Development Framework: Improving Access to Excellent Educators for All Students (2020))
 
 ### Claims
-- [Piecemeal educator policymaking overburdens educators and can drive talented educators out of the profession](../claims/piecemeal-educator-policymaking-drains-talent.md) [+W]
-- [Disconnected educator data systems are a common implementation challenge; a unified talent data system can generate prioritization insights](../claims/unified-talent-data-system-generates-prioritization-insights.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -106,8 +104,6 @@ The Talent Development Framework is a comprehensive model of the state policy an
 - Systemic improvement of educator quality and equitable student access to effective teachers and school leaders
 
 ### Claims
-- [Piecemeal Educator Policymaking Drains Talent](../claims/piecemeal-educator-policymaking-drains-talent.md) [+W]
-- [Unified Talent Data System Generates Prioritization Insights](../claims/unified-talent-data-system-generates-prioritization-insights.md) [+W]
 
 ## Related Theories
 - 

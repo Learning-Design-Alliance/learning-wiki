@@ -53,4 +53,3 @@ Results of the 26-condition internet spacing experiment: estimated optimal gap v
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
 - [The Bayesian Kalman-filter multiscale model misses the peaks of the spacing functions and predicts an optimal ISI that is independent of or decreasing with RI, unlike MCM](kalman-filter-model-misses-spacing-peaks.md) — reports the opposite
 - [Large Internet-based study (Cepeda et al., 2008) showed nonmonotonic lag functions with the optimal study interval increasing with retention interval](nonmonotonic-lag-functions-cepeda-2008.md) — possibly the same claim (merge candidate)
-- [Optimal interstudy interval increases with retention interval, with final-test memory optimized when ISI is about 10%-20% of the retention interval](optimal-isi-10-20-percent-of-ri.md) — reports the opposite

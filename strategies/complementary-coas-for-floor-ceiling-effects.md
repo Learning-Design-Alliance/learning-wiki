@@ -17,7 +17,7 @@ sources:
 # Use complementary alternative assessments when a standard SMA COA shows a suspected floor or ceiling effect
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends switching to or adding alternative assessments when standard SMA outcome measures no longer reflect functional ability. When a CHOP-INTEND ceiling effect is suspected, complementary COAs such as AIMS, PDMS-2, and BSID-III are appropriate; for RULM floor effects, ATEND 3.0 is recommended, and for RULM ceiling effects the Box and Block and Nine-Hole Peg tests; for HFMSE floor effects, ATEND 3.0, and for HFMSE ceiling effects, the 6MWT, 10MWT, TUG, TTR, PDMS-2 and BSID-III if age-appropriate. Transitioning from CHOP-INTEND to HFMSE was identified as appropriate once children sit independently.
@@ -40,7 +40,6 @@ The article recommends switching to or adding alternative assessments when stand
 
 - [Clinical evaluators reported that current SMA COAs show ceiling effects in treated infants and floor effects in strong sitters and ambulant individuals](../claims/sma-coa-ceiling-floor-effects.md) [+W]
 - [Lack of awareness and limited use of PROMs among SMA clinical evaluators constitutes a key gap, with fatigue particularly under-captured by traditional COAs](../claims/proms-underused-sma-fatigue-gap.md) [+W]
-- [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](../claims/multiple-choice-state-tests-limits-high-low-performers.md) [+W]
 
 ## Related Strategies
 

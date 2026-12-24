@@ -88,4 +88,3 @@ Independent t-test on recalling by line spacing: set solid M = 4.35 vs. double M
 - [Reading speed (legibility) is more sensitive to typographical factors than comprehension and recall](legibility-more-sensitive-than-comprehension-recall.md) — related
 - [Line spacing (set solid vs. double) has no significant effect on EFL learners' reading speed](line-spacing-no-effect-reading-speed-efl.md) — related
 - [Font type, font size, and line spacing have no significant effect on EFL learners' reading comprehension](typography-no-effect-comprehension-efl.md) — related
-- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

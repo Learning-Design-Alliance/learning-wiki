@@ -47,4 +47,3 @@ Kaplan-Meier analysis of PCC graduation data for the 49 students without prior c
 
 ## Related Claims
 - [Students with prior college experience graduated faster, averaging at least 0.9 years after re-enrolling versus at least 4.8 years for students without prior college experience](prior-college-experience-faster-pcc-graduation.md) — related
-- [Students who commit to a program of study within their first year are more likely to complete a credential or transfer within five years](early-program-entry-linked-to-completion.md) — related

@@ -17,7 +17,7 @@ sources:
 # Value-added model for measuring school and teacher performance in DC Public Schools (IMPACT and TEAM)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A value-added statistical model designed for the District of Columbia Public Schools to measure school and teacher performance for the IMPACT and TEAM evaluation systems. The report states it "describes the design of a value-added model to measure school and teacher performance in the District of Columbia Public Schools," presenting the method's main features in nontechnical terms, the data used, and technical details of the statistical methods.
@@ -38,7 +38,6 @@ A value-added statistical model designed for the District of Columbia Public Sch
 
 ## Claims
 
-- [The report documents a value-added method combining nontechnical description of main features with data sources and technical statistical detail](../claims/dc-value-added-report-design-features.md) [+W]
 
 ## Related Elements
 

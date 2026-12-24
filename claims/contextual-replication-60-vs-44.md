@@ -62,3 +62,4 @@ Retention test in the Horst et al. (2011a) study reviewed here, given at the end
 - [Three-year-olds recall more novel words immediately after shared storybook reading when the same stories are read repeatedly than when different stories are read with matched exposure](same-stories-repeated-recall-advantage.md) — a narrower finding that bears on this claim
 - [With total exposures held constant, preschoolers learn more words from three readings of one story than from one reading containing each word three times](mcleod-mcdade-repeated-story-exposures.md) — related
 - [Classroom study: six- and seven-year-olds learn more words from the same book read repeatedly than from three different books with equal word exposures](classroom-repeated-book-word-learning.md) — related
+- [Teenage learners of English who heard 14 words sung to a familiar melody recalled more of them than learners who heard the words spoken](musical-mnemonic-delayed-recall-trial.md) — related

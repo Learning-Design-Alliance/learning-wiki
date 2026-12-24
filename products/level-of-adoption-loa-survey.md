@@ -19,7 +19,7 @@ sources:
 # Level of Adoption (LoA) survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 An online collaborative self-report survey developed by Orr et al. to assess individuals' adoption of technologies across the eight Concerns-Based Adoption Model levels of use.
@@ -29,7 +29,6 @@ An online collaborative self-report survey developed by Orr et al. to assess ind
 
 ### Claims
 - [Self-reported average level of technology use rose across three administrations of the LoA survey, though not for every technology](../claims/loa-pilot-self-reported-increase-all-20-technologies.md) [+W]
-- [Loa Revised Ten Level Scale From Respondent Feedback](../claims/loa-revised-ten-level-scale-from-respondent-feedback.md) [+W]
 - [The authors declined requests to name specific technologies or focus the standards on AI, citing rapid technological change](../claims/no-named-technologies-standards-scope.md) [+W]
 
 ## Related Products and Programmes
@@ -105,7 +104,6 @@ The LoA instrument's technology list is treated as an evolving artifact: the aut
 
 ### Claims
 
-- [Loa Revised Ten Level Scale From Respondent Feedback](../claims/loa-revised-ten-level-scale-from-respondent-feedback.md) [+W]
 - [The authors declined requests to name specific technologies or focus the standards on AI, citing rapid technological change](../claims/no-named-technologies-standards-scope.md) [+W]
 
 ## Related Patterns

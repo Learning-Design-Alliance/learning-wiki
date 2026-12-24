@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists
-description: Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists
+title: "In an exploratory item analysis, Hero Elementary playlist students improved more than comparison students on five ScienceQuest items, but only one difference reached the .05 level (p = 0.006) and overall scores did not differ reliably"
+description: "In an exploratory item analysis, Hero Elementary playlist students improved more than comparison students on five ScienceQuest items, but only one difference reached the .05 level (p = 0.006) and overall scores did not differ reliably"
 id: sciencequest-item-level-gains-changing-motion-classifying-matter
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists
+# In an exploratory item analysis, Hero Elementary playlist students improved more than comparison students on five ScienceQuest items, but only one difference reached the .05 level (p = 0.006) and overall scores did not differ reliably
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Li 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Students receiving the intervention improved beyond comparison peers on five ScienceQuest items tied to the Changing Motion and Classifying Matter playlists, with one item significant at p = 0.006. [→ Li 2019](#li-2019)
+`q2 i?` Students receiving the intervention improved beyond comparison peers on five ScienceQuest items tied to the Changing Motion and Classifying Matter playlists, with one item significant at p = 0.006 and the other four reaching only the .1 level (p = 0.067 to 0.100). [→ Li 2019](#li-2019)
 
 ## Evidence
 

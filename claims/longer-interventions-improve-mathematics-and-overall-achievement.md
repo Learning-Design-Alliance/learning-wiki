@@ -85,3 +85,4 @@ Subgroup analysis by intervention duration for overall academic achievement. The
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — reports the opposite
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
 - [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related
+- [Longer observed mathematics lessons were associated with larger kindergarten gains on a curriculum-based numeracy measure, but not reliably on a standardized mathematics test](duration-observation-significant-elm-encbm.md) — related

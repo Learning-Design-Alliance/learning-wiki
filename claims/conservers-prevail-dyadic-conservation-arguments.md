@@ -52,3 +52,4 @@ Analysis of yielding across 50 preformed conserver-nonconserver pairs of second 
 - [Conservers generate a greater variety of distinct logical explanations than nonconservers during prolonged dyadic discussion.](conservers-greater-explanation-variety.md) — related
 - [Conservation of weight is significantly easier than conservation of length for second graders.](weight-conservation-easier-than-length.md) — related
 - [First- and second-grade nonconservers who discussed and agreed on conflicting conservation items with a peer scored significantly higher on conservation posttests than children in the model, nonpeer conflict and control conditions](peer-social-conflict-promotes-conservation.md) — related
+- [Three short sessions of conservation training raised nonconserving preschoolers' conservation of quantity above both a drawing control and pretense play training](conservation-training-improves-conservation-preschoolers.md) — related

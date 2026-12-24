@@ -13,7 +13,7 @@ generated:
 # Summarization and Synthesis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (5 for, 5 mixed, 3 against) · 16 studies (8 causal, 4 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q2`–`q4` · 7 of 16 report an effect size · 9 claims rest on one study
+> **Evidence** · 14 claims (5 for, 6 mixed, 3 against) · 17 studies (9 causal, 4 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q2`–`q4` · 7 of 17 report an effect size · 10 claims rest on one study
 
 ## Description
 Summarization asks learners to condense material into their own words, selecting and restating the most important ideas. Synthesis goes further: learners integrate ideas across multiple sources or experiences into a new, coherent account. Both are generative activities — the learner must construct meaning rather than recognize it.
@@ -63,6 +63,7 @@ Summarization is one of the most consistently supported study strategies, but on
 - [Nearly half of sixth graders' written products from multiple texts show poor integration quality](../claims/poor-integration-quality-sixth-graders-written-products.md) [+W]
 - [Snippet selection predicts integration quality over and above reading fluency and reading comprehension](../claims/snippet-selection-predicts-integration-above-reading-skills.md) [+W]
 - [The 3-2-1 strategy shows no statistically significant effect on EFL students' ability to summarize the text](../claims/3-2-1-strategy-no-effect-on-summarization.md) [-M] — attached 2026-11-01 from Hashem Ahmed Alsamadani (2011), which proposed "The 3-2-1 reading strategy"; tests this page's relationship.
+- [Teaching concept mapping and teaching paraphrasing led to no reliably different reading comprehension scores among intermediate teenage EFL learners](../claims/concept-mapping-paraphrasing-no-significant-difference.md) [~W]
 
 ## The evidence by question
 - *Does writing summaries improve learning more than rereading or other study activities, and does training learners to summarize matter?* [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](../claims/summarization-improves-learning.md) [~M]

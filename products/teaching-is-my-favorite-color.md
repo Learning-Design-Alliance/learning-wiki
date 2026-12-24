@@ -20,7 +20,7 @@ sources:
 # Teaching is My Favorite Color
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 associational, 1 qualitative, 1 design), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A teacher-designed and teacher-led support and professional-development community for teachers of color across three southwestern Pennsylvania school districts.
@@ -30,7 +30,6 @@ A teacher-designed and teacher-led support and professional-development communit
 
 ### Claims
 - [Over 90 percent of Bristol teachers who participated in student-led mental health PD reported being more conscious of the experiences of students of color in school](../claims/bristol-pd-consciousness-over-90-percent.md) [+W]
-- [Network learning spread beyond the network through a website, conference presentations, school and district sharing, and AIR-led professional learning communities](../claims/bmtn-external-spread-channels.md) [+W]
 - [A regional collective initiative (Teaching is My Favorite Color) provided teachers of color a safe space, belonging, and authentic identity expression](../claims/teaching-is-my-favorite-color-belonging-impact.md) [+M]
 
 ## Related Products and Programmes
@@ -72,7 +71,6 @@ Teaching is My Favorite Color (TiMFC) is "a teacher-designed and -led support an
 ## Claims
 
 - [Over 90 percent of Bristol teachers who participated in student-led mental health PD reported being more conscious of the experiences of students of color in school](../claims/bristol-pd-consciousness-over-90-percent.md) [+W]
-- [Network learning spread beyond the network through a website, conference presentations, school and district sharing, and AIR-led professional learning communities](../claims/bmtn-external-spread-channels.md) [+W]
 
 ## Related Elements
 

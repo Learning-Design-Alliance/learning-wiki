@@ -50,3 +50,4 @@ Follow-up univariate tests from the 2 x 2 MANOVA on achievement in the randomize
 - [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](cpc-difference-delayed-posttest-only.md)
 - [Low-density text is as effective as high-density text for achievement in expository CBI and print lessons](low-density-text-equal-achievement.md) — related
 - [Students generally prefer low-density text, selecting it on about 65 percent of learner-control choices](students-prefer-low-density-text.md) — related
+- [Among psychology students taught with a chunking study outline, cognitive processing capacity was not reliably correlated with test scores, though the high-capacity group did better on a three-month delayed test](cpc-correlation-nonsignificant-chunking.md) — related

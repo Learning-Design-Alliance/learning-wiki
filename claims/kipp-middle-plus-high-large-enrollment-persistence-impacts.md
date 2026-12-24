@@ -56,7 +56,6 @@ Lottery-based tracking study of 2,066 applicants compares students attending bot
 - [KIPP middle schools' positive effects extend to enrollment in 4-year college programs, not only middle school achievement](kipp-middle-schools-extend-effects-to-four-year-enrollment.md) — related
 - [Charter middle school admission did not affect college degree attainment or students' chances of remaining enrolled in college](charter-middle-admission-no-effect-degree-attainment-persistence.md) — related
 - [College Track completers enrolled in college at higher rates than similar students, and were much more likely to enroll in four-year colleges](college-track-completers-higher-college-enrollment.md) — related
-- [KIPP Atlanta Collegiate High School shows positive impacts on long-term college persistence](kipp-atlanta-collegiate-college-persistence.md) — related
 - [KIPP Atlanta Collegiate High School is associated with higher rates of initial college enrollment](kipp-atlanta-collegiate-higher-college-enrollment.md) — related
 - [KIPP middle schools had a positive and statistically significant impact on enrollment in four-year colleges](kipp-middle-schools-positive-impact-four-year-college-enrollment.md) — related
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — related
@@ -64,5 +63,5 @@ Lottery-based tracking study of 2,066 applicants compares students attending bot
 - [A long-term tracking study follows 1,177 students who applied to 13 oversubscribed KIPP middle schools through 5th or 6th grade admissions lotteries in 2008 or 2009 to examine college enrollment and early college persistence.](kipp-middle-school-long-term-tracking-1177-lottery-applicants.md) — related
 - [The study long-term tracked 1,177 students who applied to 13 oversubscribed KIPP middle schools through 2008 or 2009 admissions lotteries](kipp-tracking-1177-lottery-applicants-13-schools.md) — related
 - [KIPP's Five Pillars strongly influenced the charter school community and traditional public schools](kipp-five-pillars-influenced-charter-sector.md) — related
-- [No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period](kipp-atlanta-no-credential-completion-effect.md) — related
+- [No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)](kipp-atlanta-no-credential-completion-effect.md) — related
 - [Students offered admission to high-performing charter schools reported more school order, more teacher support for college and more structured disciplinary style than control students](charter-admission-higher-school-order-and-structure-perceptions.md) — related

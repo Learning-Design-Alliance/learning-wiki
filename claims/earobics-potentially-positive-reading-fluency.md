@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Two studies presented reading fluency findings; no individual fluency outcome was statistically significant, but the WWC rated the domain as potentially positive based on substantively important positive effects (domain average effect size 0.76). [→ What Works Clearinghouse 2009](#what-works-clearinghouse-2009)
+`q3 i2` Two studies presented reading fluency findings; no individual fluency outcome was statistically significant, but the WWC rated the domain as potentially positive based on substantively important positive effects (average improvement index +15; the report prints a domain average effect size of 0.76, which does not match its two study averages of 0.11 and 0.65). [→ What Works Clearinghouse 2009](#what-works-clearinghouse-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ What Works Clearinghouse. (2009). WWC Intervention Report: Earobics®. U.S. Depa
 
 `q3 · i2` · `quant-synthesis · r1`
 
-WWC synthesis of fluency findings from Cognitive Concepts (2003) and Gale (2006). Appendix A3.2 prints the domain average effect size for reading fluency as 0.76 with an improvement index of +15; individual outcomes were not statistically significant, but the WWC determined positive effects were substantively important.
+WWC synthesis of fluency findings from Cognitive Concepts (2003) and Gale (2006). Appendix A3.2 prints study averages of 0.11 (Cognitive Concepts) and 0.65 (Gale), and a domain average of 0.76 with an improvement index of +15. The mean of the two study averages is 0.38, which fits the +15 index, so the printed 0.76 appears to be an error; individual outcomes were not statistically significant, but the WWC determined positive effects were substantively important.
 
 > "Domain average for reading fluency 9 0.76 na +15"
 

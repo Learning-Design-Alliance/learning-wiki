@@ -17,7 +17,7 @@ sources:
 # Mathematica national evaluation of four early elementary math curricula
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 A large-scale, national study conducted by Mathematica Policy Research for the U.S. Department of Education's Institute of Education Sciences, comparing "the effects of four early elementary math curricula on improving student math achievement in disadvantaged schools". The study ran under the associated project "Evaluation of Mathematics Curricula" with a 2005-2013 time frame, and used experimental methods with school-level random assignment to estimate the curricula's relative effects on student math achievement.
@@ -40,7 +40,6 @@ A large-scale, national study conducted by Mathematica Policy Research for the U
 ## Claims
 
 - [A large-scale, rigorous study compared four elementary math curricula's effects on achievement across two years, first through second grade](../claims/four-curricula-two-year-elementary-math-study-design.md) [+M]
-- [The study is the largest experimental-design study of multiple math curricula, covering 110 schools with this report based on the first cohort of 39 schools](../claims/largest-experimental-study-of-math-curricula-110-schools.md) [+M]
 - [First-grade math achievement is significantly higher under Math Expressions and Saxon Math than under Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics](../claims/math-expressions-saxon-outperform-investigations-sfaw-first-grade.md) [+M]
 - [After two years of implementation, three of four elementary math curricula outperformed the fourth on student achievement in grades 1–2](../claims/three-math-curricula-outperform-fourth-after-two-years.md) [+M]
 - [The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula](../claims/ies-math-curricula-evaluation-second-report.md) [+M]

@@ -46,5 +46,5 @@ Thematic analysis of 12 student interviews using card sorts of anxiety-inducing 
 
 ## Related Claims
 - [Mindset and emotional barriers, including fear of being tested, deter learners from participating in in situ simulation](mental-barriers-in-situ-participation.md) — related
-- [Test anxiety is the highest FLCA component, followed by communication apprehension and fear of negative evaluation](flca-component-ranking-test-anxiety-highest.md) — related
+- [Among 424 students in a Thai English program, the test anxiety part of the foreign language anxiety scale had the highest mean score, followed by communication apprehension and fear of negative evaluation](flca-component-ranking-test-anxiety-highest.md) — related
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related

@@ -69,3 +69,4 @@ Classic Fail-Safe N analysis of the 47-study meta-analysis, reported as Table 2.
 - [Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](pbl-large-positive-effect-secondary-science-achievement.md) — related
 - [Innovative teaching approaches produce significant positive effects on overall attitude toward science and mathematics (d = 0.35 after outlier removal)](innovative-teaching-positive-overall-attitude-meta-analysis.md) — a broader claim this one bears on
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — related
+- [STEM practices improved students' attitudes toward the course more than traditional teaching in a meta-analysis (mean effect 0.62)](stem-practices-moderate-attitude-effect.md) — related

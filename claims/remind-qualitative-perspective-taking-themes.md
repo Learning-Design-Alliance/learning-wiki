@@ -73,3 +73,4 @@ Thematic analysis of Phase 2 reflection prompts on why the avatar did nothing: "
 - [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) — related
 - [REMind did not significantly increase measured empathy, but baseline human-directed empathy correlated positively with robot-directed empathy](remind-empathy-null-and-robot-empathy-correlation.md) — related
 - [At the end of the study all learner focus groups said they understood bullying as repeated aggression and reported being confident defenders](learners-learned-definition-and-defending.md) — related
+- [Junior high students given brief bystander training did not reliably differ from wait-list students in reported use of four strategies for stopping bullying a month later](stac-strategy-use-no-group-differences.md) — related

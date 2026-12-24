@@ -61,3 +61,4 @@ Reflexive thematic analysis of the written feedback from the 11 teachers in a un
 - [A needs assessment with 14 teachers yielded eight main design issues for the BE COOL! learning environment, from curriculum fit to teacher monitoring and a teacher manual](teacher-needs-assessment-eight-issues.md) — related
 - [The quality and accuracy of ChatGPT's output on a lab activity varies significantly with the detail and specificity of the prompts](prompt-detail-determines-chatgpt-lab-output-quality.md) — related
 - [Students expected ChatGPT could serve as a substitute for the teacher in answering conceptual questions during labs](students-see-chatgpt-as-teacher-substitute-conceptual-questions.md) — related
+- [Sixteen mathematics teachers who had ChatGPT write active-learning tasks liked the hands-on, open-ended ideas but reported poor fit to their students and a lack of worksheets](teachers-appreciate-chatgpt-generative-learning-affordances.md) — related

@@ -46,7 +46,6 @@ The review's Theme 2, synthesized from qualitative interviews and multi-institut
 
 ## Related Claims
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — related
-- [Working conditions shape educator retention and also influence recruitment decisions and the effectiveness of collaborative evaluation and induction](working-conditions-shape-retention-and-recruitment.md) — related
 - [Higher education teachers entered the pandemic with heterogeneous self-perceived digital pedagogical skills, which shaped their ability to respond to the disruption](heterogeneous-teacher-digital-skills-at-got-onset.md) — related
 - [Teacher characteristics from the will-skill-tool model — data literacy, availability of data technologies, and positive beliefs — predict teachers' pedagogical use of digital data, with data literacy the strongest predictor](wst-characteristics-predict-teacher-digital-data-use.md) — related
 - [Changes in clinical teachers' conceptions of teaching are prompted by personal experience, institutional culture, teacher maturity, and global evolution in medical education](factors-prompting-teaching-style-change.md) — related

@@ -50,4 +50,3 @@ The review reports this single empirical study (n = 60 Korean university student
 
 ## Related Claims
 - [Direct EMI evidence for music-mediated pedagogy is scarce, concentrated in arts disciplines, and lacks controlled measures](emi-music-evidence-scarce.md) — related
-- [Students showed a large, statistically significant increase in engagement from pre- to post-intervention in the 5-week Mindsets program (d ≈ 1.11)](mindsets-engagement-pre-post-increase.md) — related

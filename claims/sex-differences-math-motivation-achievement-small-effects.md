@@ -57,3 +57,4 @@ A 3 (time) × 2 (sex) repeated-measures ANOVA found a significant sex-by-time in
 - [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related
 - [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related
 - [No significant overall gender difference in intrinsic motivation levels across both measurement points](no-significant-gender-main-effect-intrinsic-motivation.md) — reports the opposite
+- [Girls' small early lead in average elementary math scores gave way to a small lead for boys in later grades in one large school district](gender-gap-reverses-male-favored-elementary-math.md) — reports the opposite

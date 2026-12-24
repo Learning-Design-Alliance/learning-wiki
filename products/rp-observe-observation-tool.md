@@ -13,7 +13,7 @@ generated:
 # RP-Observe observation tool
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 RP-Observe is a Rutgers University-developed school observation tool for assessing restorative-justice implementation and outcomes.
@@ -24,8 +24,6 @@ RP-Observe is a Rutgers University-developed school observation tool for assessi
 
 ### Claims
 
-- [Many district and school data systems do not track restorative justice efforts or outcomes for students exposed to RJ processes](../claims/school-data-systems-do-not-track-rj.md) [~W] (why a dedicated observation instrument is needed)
-- [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](../claims/no-clear-definition-or-accepted-model-of-school-rj.md) [~W]
 
 ## Related Products and Programmes
 

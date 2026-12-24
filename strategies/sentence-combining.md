@@ -13,7 +13,7 @@ generated:
 # Sentence Combining
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 17 studies (8 causal, 6 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 18 studies (8 causal, 7 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size
 
 ## Description
 Sentence combining gives learners two or more simple "kernel" sentences and asks them to merge them into a single, more sophisticated sentence using coordination, subordination, relative clauses, appositives, or participial phrases. It is typically taught through modeling (the instructor combines an example while explaining choices), guided practice, and independent application, often within the context of students' own writing rather than isolated exercises.

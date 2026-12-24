@@ -68,5 +68,4 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Teachers often believe their feedback is clear and constructive, but students frequently perceive it as insufficiently tailored, actionable, or too grade-focused](teacher-student-feedback-perception-mismatch.md) — related
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
 - [Focus group participants valued AI-assisted learning for efficiency, immediacy, and independence but reported it lacked the empathy and relational warmth of human instruction](focus-groups-ai-efficiency-versus-human-empathy.md) — related
-- [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — related
 - [Students value the AI-generated feedback as concrete, specific, and more plentiful than feedback from peers or ordinary education](ai-generated-feedback-valued.md) — related

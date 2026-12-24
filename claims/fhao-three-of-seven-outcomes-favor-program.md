@@ -45,10 +45,10 @@ WWC table of author findings from the quasi-experiment: relationship maturity be
 
 
 ## Related Claims
-- [Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
+- [Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
 - [The evidence base for Facing History and Ourselves is limited: only one of eight reviewed studies met WWC evidence standards, and it used a quasi-experimental rather than randomized design](fhao-limited-evidence-base-one-quasi-experiment.md) — related
 - [Facing History and Ourselves shows no discernible effects on student behavior, with self-reported fighting differences neither statistically significant nor substantively important](fhao-no-discernible-effects-behavior.md) — related
 - [In the RCT, the average effect across knowledge, attitudes, and values outcomes was substantively important (0.35) but not statistically significant, with several individual outcomes null](tgfdv-rct-average-effect-not-significant.md) — related
 - [Author-reported statistically significant program effects did not remain significant after WWC corrections for clustering and multiple comparisons](wwc-corrections-eliminate-author-reported-significance.md) — a broader claim this one bears on
-- [Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC](wwc-recalculation-nullifies-reported-cdp-effects.md) — related
+- [After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not](wwc-recalculation-nullifies-reported-cdp-effects.md) — related
 - [Effects on behavioral intentions for marijuana use and fighting were not statistically significant in either study](tgfdv-intentions-null-results.md) — related

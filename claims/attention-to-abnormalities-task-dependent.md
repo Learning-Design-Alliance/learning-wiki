@@ -52,4 +52,3 @@ Narrative synthesis of the review's 'differences in visual attention' theme acro
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related
 - [Visual search time generally decreases with increasing levels of expertise in radiological image viewing, though some studies found no significant difference](search-time-decreases-with-expertise-radiology.md) — related
-- [Attributed finding: longer fixation on an area is associated with poorer reading performance, though technical constraints and a small sample limited the study's accuracy](longer-fixation-poorer-reading-performance.md) — related

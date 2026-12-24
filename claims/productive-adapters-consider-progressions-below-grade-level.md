@@ -45,6 +45,6 @@ Key finding contrasting productive adapters: they "were more likely to consider 
 
 
 ## Related Claims
-- [Teachers who made nonproductive adaptations were more likely to adapt lessons to on-grade-level content while delivering the lesson](nonproductive-adapters-on-grade-level-during-delivery.md) — related
-- [Middle school math teachers are more likely to make productive than nonproductive adaptations to curricula](teachers-more-productive-than-nonproductive-adaptations.md) — related
+- [Teachers' nonproductive adaptations of math lessons, found in 9 lessons, were mostly to on-grade-level content (67 percent) and mostly made while delivering the lesson (78 percent)](nonproductive-adapters-on-grade-level-during-delivery.md) — related
+- [When middle school math teachers adapted curriculum lessons, 21 of 30 adapted lessons were productive (connected to the intended standard in a learning progression) and 9 were not](teachers-more-productive-than-nonproductive-adaptations.md) — related
 - [In Layers, Context-Centered-mindset participants drew on students' communities and home lives while Context-Neutral-mindset participants adapted content without students' out-of-school experiences](layers-topics-track-context-centered-mindsets.md) — related

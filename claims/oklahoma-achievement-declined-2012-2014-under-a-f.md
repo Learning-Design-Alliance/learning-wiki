@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Oklahoma achievement declined rather than grew across 2012–2014 under the A–F letter grade system, with the largest drops in F schools
-description: Oklahoma achievement declined rather than grew across 2012–2014 under the A–F letter grade system, with the largest drops in F schools
+title: "Oklahoma math and reading scores mostly declined across 2012–2014 under the A–F letter grade system, with the largest drops in F schools"
+description: "Oklahoma math and reading scores mostly declined across 2012–2014 under the A–F letter grade system, with the largest drops in F schools"
 id: oklahoma-achievement-declined-2012-2014-under-a-f
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Oklahoma achievement declined rather than grew across 2012–2014 under the A–F letter grade system, with the largest drops in F schools
+# Oklahoma math and reading scores mostly declined across 2012–2014 under the A–F letter grade system, with the largest drops in F schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Math and reading scores declined for students in each letter grade category from 2012–2014, with Non-FRL and FRL students in F schools showing the largest average drops. [→ Adams 2017](#adams-2017)
+`q2 i?` Math and reading scores declined for most student groups from 2012–2014, apart from reading in D schools (nominal gains) and for Non-FRL students in C schools (about steady), with Non-FRL and FRL students in F schools showing the largest average drops. [→ Adams 2017](#adams-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Adams, C. M., Ford, T. G., Forsyth, P. B., Ware, J. K., Olsen, J. J., Lepine, J.
 
 `q2 · i?` · `theoretical · r2`
 
-Three-year growth analysis of Oklahoma math and reading scale scores by 2011–12 school grade and FRL status (Figures 4–6) found declines across grade categories; the authors report F-school students had the largest average drops despite the greatest room for growth.
+Three-year growth analysis of Oklahoma math and reading scale scores by 2011–12 school grade and FRL status (Figures 4–6) found declines in most grade categories, with small nominal reading gains in D schools; the authors report F-school students had the largest average drops despite the greatest room for growth.
 
 > "We do not find any meaningful gains in student achievement for 2012–2014. Instead of average “growth,” achievement has declined for students in each letter grade category."
 
@@ -46,4 +46,3 @@ Three-year growth analysis of Oklahoma math and reading scale scores by 2011–1
 
 ## Related Claims
 - [Reading score distributions within A–F letter grades overlap heavily, so letter grades misrepresent the achievement of many individual students](letter-grades-hide-within-grade-score-variation.md) — related
-- [Composite accountability indicators such as A–F letter grades fail to capture the cognitive and noncognitive competencies of deeper learning and college and career readiness](composite-indicators-poor-conceptual-alignment-deeper-learning.md) — related

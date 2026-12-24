@@ -46,3 +46,4 @@ Moderator (homogeneity) analysis across 28 datasets comparing associate/undergra
 
 ## Related Claims
 - [Newer studies of flipped learning show larger effect sizes, and primary-secondary and high school studies show larger effect size averages](newer-flipped-learning-studies-larger-effects.md) — related
+- [Across 28 datasets from Turkey, no reliable difference in the effect of flipped learning on achievement was detected by education level, publication type or year](flipped-learning-moderators-nonsignificant.md) — possibly the same claim (merge candidate)

@@ -28,7 +28,7 @@ sources:
 # Process-based Writing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (28 for, 21 mixed, 2 against) · 77 studies (34 causal, 15 quant-synthesis, 9 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 20 of 77 report an effect size · 37 claims rest on one study
+> **Evidence** · 51 claims (28 for, 21 mixed, 2 against) · 78 studies (34 causal, 15 quant-synthesis, 10 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 20 of 78 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 

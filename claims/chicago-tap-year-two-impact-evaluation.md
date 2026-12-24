@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results
-description: Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results
+title: "After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools"
+description: "After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools"
 id: chicago-tap-year-two-impact-evaluation
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results
+# After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2013**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` The Chicago TAP evaluation produced a Year Two impact report detailing second-year results of the study of the Teacher Advancement Program in Chicago Public Schools. [→ Steven Glazerman 2010](#steven-glazerman-2010)
+`q2 i?` Growth in mathematics and reading scores and teacher retention did not differ significantly between Chicago schools using the Teacher Advancement Program and comparable schools after its second year. [→ Steven Glazerman 2010](#steven-glazerman-2010)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Steven Glazerman, Allison Seifullah. (2010). An Evaluation of the Teacher Advanc
 
 `q2 · i?` · `causal · r?`
 
-The report's own abstract states that it "details second-year results from Mathematica's study on Chicago Public Schools' Teacher Advancement Program (TAP)". The associated evaluation project ran from 2006 to 2012 and was prepared for the Joyce Foundation. No impact estimates are printed on this page.
+The report's own abstract states that it "details second-year results from Mathematica's study on Chicago Public Schools' Teacher Advancement Program (TAP)". The associated evaluation project ran from 2006 to 2012 and was prepared for the Joyce Foundation. The study combined random assignment of schools to year of start with matched comparison schools, and its results held across different samples and estimation methods.
 
 > "This report details second-year results from Mathematica's study on Chicago Public Schools' Teacher Advancement Program (TAP), a Teacher Incentive Fund grantee."
 
@@ -54,5 +54,4 @@ The report's own abstract states that it "details second-year results from Mathe
 - [Teachers in Chicago TAP schools at the start of the program were about 20 percent more likely than teachers in comparison schools to remain in the same school three years later](chicago-tap-increased-teacher-retention.md) — related
 - [Chicago TAP increased the amount of mentoring, promotion opportunities, and compensation in participating schools relative to non-TAP schools](chicago-tap-increased-mentoring-promotion-compensation.md) — related
 - [Educators were largely receptive to evaluation and compensation strategies, with 65 to 84 percent satisfied with feedback and pay-for-performance improving some job satisfaction](educators-receptive-to-feedback-and-compensation-strategies.md) — related
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
 - [Challenge the Gap showed no overall attainment benefit in the 49 schools that paid for a second year, compared with matched schools](ctg-no-additional-benefit-second-year.md) — related

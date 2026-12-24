@@ -12,7 +12,7 @@ generated:
 # Note-Taking/Note-Making
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 9 studies (4 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 9 report an effect size
+> **Evidence** · 1 claim (1 mixed) · 10 studies (5 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 10 report an effect size
 
 ## Description
 Note-taking is the process of recording key points during a lesson or from a text; note-making is the generative follow-up in which learners transform those records into their own words, questions, summaries, and connections. The distinction matters because the two activities engage different cognitive processes: taking captures information, while making requires learners to restructure and elaborate it. Structured formats such as the Cornell method build note-making in as a dedicated stage (cue column and summary), rather than leaving it to chance.

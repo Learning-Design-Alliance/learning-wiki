@@ -50,7 +50,6 @@ Student-level paths from the multilevel path analysis of 507 students in 28 clas
 ## Related Claims
 - [Parental expectations for their child's math success negatively predict students' fixed mindset and test anxiety and positively predict self-efficacy and achievement at the student level](parental-expectations-predict-math-mindset-motivation-achievement.md) — related
 - [Students' perceptions of teacher expectations negatively predict fixed mindset and test anxiety and positively predict self-efficacy and persistence in math](perceived-teacher-expectations-predict-student-outcomes.md) — related
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — a broader claim this one bears on
 - [Math mindsets and academic grit correlate substantially with primary math achievement](mindset-grit-math-achievement-correlations.md) — related
 - [Fixed math mindset negatively predicts primary math achievement while growth math mindset shows no direct effect](fixed-math-mindset-negative-direct-effect-primary.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related

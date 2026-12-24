@@ -78,7 +78,7 @@ sources:
 # 5Essentials Survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 33 claims (30 for, 2 mixed, 1 against) · 17 studies (14 associational, 2 causal, 1 design), `q1`–`q3` · 0 of 17 report an effect size · 32 claims rest on one study
+> **Evidence** · 31 claims (28 for, 2 mixed, 1 against) · 17 studies (14 associational, 2 causal, 1 design), `q1`–`q3` · 0 of 17 report an effect size · 30 claims rest on one study
 
 ## Description
 The 5Essentials Survey is a statewide school-climate and organizational-conditions assessment developed by the University of Chicago Consortium on School Research and administered to Illinois students and teachers by the Illinois State Board of Education.
@@ -127,9 +127,7 @@ The 5Essentials Survey is a statewide school-climate and organizational-conditio
 - [Ten years of repeated survey participation enables reporting of change over time in school climate measures](../claims/ten-years-survey-trend-reporting.md) [+W]
 - [The 2005 CCSR survey drew over 130,000 participants and produced reports for 454 schools](../claims/2005-ccsr-survey-participation-454-schools.md) [+W]
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](../claims/instructional-leadership-high-ratings-both-quartiles-1997.md) [+W]
-- [Intergenerational ties in the community contribute positively to student learning, per research cited in the report](../claims/intergenerational-ties-contribute-student-learning.md) [+W]
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](../claims/program-coherence-quartile-contrast-1997.md) [+W]
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
 - [Recalibrated 5Essentials measures based on 2014–19 data maintained acceptable Rasch reliability and school-level variance](../claims/recalibrated-5essentials-measures-reliability.md) [+W]
 - [The 1997 Chicago Annenberg surveys reached 308 elementary schools and 62 high schools with response rates high enough to receive individual school reports](../claims/1997-ccsr-surveys-308-elementary-62-high-schools.md) [+M]
 - [In schools where students experience peer support for academic work, student learning is more likely](../claims/peer-support-academic-work-learning-more-likely.md) [+W]
@@ -778,9 +776,7 @@ The report organizes all survey measures around five essential supports for stud
 ### Claims
 
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](../claims/instructional-leadership-high-ratings-both-quartiles-1997.md) [+W]
-- [Intergenerational ties in the community contribute positively to student learning, per research cited in the report](../claims/intergenerational-ties-contribute-student-learning.md) [+W]
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](../claims/program-coherence-quartile-contrast-1997.md) [+W]
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
 
 ## Related Theories
 
@@ -879,7 +875,6 @@ The report organizes its survey results around a framework of "the five essentia
 ### Claims
 
 - [1997 Ccsr Surveys 308 Elementary 62 High Schools](../claims/1997-ccsr-surveys-308-elementary-62-high-schools.md) [+M]
-- [Intergenerational ties among parents, children, and friends contribute positively to student learning](../claims/intergenerational-ties-contribute-student-learning.md) [+W]
 - [In schools where students experience peer support for academic work, student learning is more likely](../claims/peer-support-academic-work-learning-more-likely.md) [+W]
 - [Academic achievement is more likely in classrooms that combine personalism with a strong press toward academic work](../claims/personalism-plus-press-toward-academic-work-achievement.md) [+W]
 - [When a strong sense of self-efficacy is accompanied by sustained student effort, better academic achievement is likely](../claims/self-efficacy-with-sustained-effort-better-achievement.md) [+W]

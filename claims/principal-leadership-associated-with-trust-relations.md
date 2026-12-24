@@ -47,7 +47,6 @@ Three-level HLM analysis with trust relations as level-1 outcomes, teacher predi
 
 ## Related Claims
 - [Elementary LAUNCH principals' schools rated significantly lower on 5 of 12 measures compared to schools led by non-program principals](launch-elementary-schools-rated-lower.md) — related
-- [Teachers in top-quartile schools hold their principals in high regard as facilitative, inclusive, committed leaders](top-quartile-schools-facilitative-principal-leadership.md) — related
 - [Small elementary schools (under 350 students) report more positive trust relations among teachers and between teachers and parents](small-school-size-facilitates-trust.md) — related
 - [Principal support for Grow predicts teacher Grow use above and beyond teacher demographics and technology factors](principal-support-predicts-teacher-grow-use.md) — related
 - [Principal leadership regard is nearly unanimous in top quartile schools but low for about 40 percent of teachers in bottom quartile schools](principal-leadership-regard-quartile-contrast.md) — related

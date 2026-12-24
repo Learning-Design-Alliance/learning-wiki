@@ -17,7 +17,7 @@ sources:
 # Prioritize intervention and comparison studies on PCK/TPACK effects in mathematics classrooms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on its mapping, the review recommends that future studies investigate PCK and TPACK as classroom interventions rather than surveys. It notes that "no study has investigated the difference between teachers with PCK skills and non-PCK skills and what the reflection of this is on their students", and calls for empirical studies — surveys, case studies, interventions — on teachers' attainment of content or pedagogical knowledge. The strategy directs researchers toward comparative designs that measure student outcomes.
@@ -42,7 +42,6 @@ Based on its mapping, the review recommends that future studies investigate PCK 
 - [Secondary mathematics teachers with thorough mathematics training outperformed teachers from other schools in both PCK and CK](../claims/math-trained-teachers-outperformed-in-pck-and-ck.md) [+W]
 - [Student teachers showed weak mathematics PCK at entry but substantial development across all MPCK areas after a pedagogy course](../claims/pedagogy-course-improved-mpck-student-teachers.md) [+W]
 - [Grade-one teachers' knowledge of students' problem-solving correlated meaningfully with student performance](../claims/teacher-pck-correlated-with-student-performance-arithmetic.md) [+W]
-- [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](../claims/emma-improves-mpck-early-childhood-teachers.md) [+W]
 
 ## Related Strategies
 

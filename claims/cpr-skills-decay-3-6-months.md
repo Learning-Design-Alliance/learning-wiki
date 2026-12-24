@@ -83,3 +83,4 @@ Problems in the article itself, found on checking this page against it: The revi
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — related
 - [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — a narrower finding that bears on this claim
 - [During regular retraining, theoretical and operational scores rose from pre-test to post-test within both lecture-based and integrated groups](regular-retraining-improves-retention.md) — related
+- [Physicians randomly assigned to a self-paced internet CPR course or a six-hour lecture showed no reliable difference in CPR knowledge scores](ibl-tcl-no-knowledge-difference-cpr.md) — related

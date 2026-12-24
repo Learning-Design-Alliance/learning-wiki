@@ -17,7 +17,7 @@ sources:
 # National Study of the Effectiveness of Reading Comprehension Interventions (2004-2010), the associated project behind the design report
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The page lists an associated project, the "National Study of the Effectiveness of Reading Comprehension Interventions," with a stated time frame of 2004-2010. This multi-year project is the umbrella under which the Evaluation of Reading Comprehension Interventions design report was produced, and it was carried out by Mathematica Policy Research for the U.S. Department of Education's Institute of Education Sciences and National Center for Education Evaluation.
@@ -38,7 +38,6 @@ The page lists an associated project, the "National Study of the Effectiveness o
 
 ## Claims
 
-- [A national evaluation design was produced to assess supplemental reading comprehension programs for fifth-grade students](../claims/national-evaluation-design-supplemental-reading-comprehension-fifth-grade.md) [+W]
 
 ## Related Elements
 

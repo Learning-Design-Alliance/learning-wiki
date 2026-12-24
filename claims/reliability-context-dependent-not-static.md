@@ -74,7 +74,6 @@ Theoretical exposition in the module's opening section. The article argues that 
 - [In the generalizability study, students (16.47%) and residual error (55.38%) dominate score variance, with items at 9.98% and occasions at 2.10%](gtheory-variance-components-pio-vsaq.md) — a narrower finding that bears on this claim
 - [In the G-study, the student (person) facet accounts for 20.33% of total score variance in the ACLS rubric](g-study-student-variance-20-percent.md) — a narrower finding that bears on this claim
 - [The high/low-task divide in computational journalism is a relationship shaped by available technologies rather than a fixed property of tasks](high-low-task-divide-technology-dependent.md) — a broader claim this one bears on
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](construct-stability-assumption-longitudinal-linking.md) — related
 - [Generalizability decision study: one occasion of ISF-VSAQ requires about 25 items for acceptable reliability (Phi = 0.72), while two occasions with ten items suffice (Phi = 0.71)](gtheory-vsaq-items-occasions-dstudy.md) — a narrower finding that bears on this claim
 - [Early stop is markedly less reliable than other session-level measures, limiting its standalone utility](early-stop-low-reliability.md) — a narrower finding that bears on this claim
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](person-by-occasion-residual-dominant-error.md) — related

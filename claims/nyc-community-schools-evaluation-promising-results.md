@@ -51,9 +51,6 @@ The report cites an evaluation of the New York City initiative, the largest in t
 ## Related Claims
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](community-schools-positive-outcomes.md) — possibly the same claim (merge candidate)
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — a broader claim this one bears on
-- [Los Padillas Elementary improved reading and math achievement and cut chronic absence by 50% between 2021 and 2024 after adopting community schools](los-padillas-achievement-gain-chronic-absence-reduction.md) — related
-- [Asthma linked to poor indoor air quality is a causal chain from facilities to chronic absenteeism and lower achievement](asthma-iaq-absenteeism-causal-chain.md) — related
-- [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](nm-community-schools-improved-outcomes-three-sites.md) — related
 - [Students experiencing homelessness show substantially lower achievement and graduation than housed peers (reported from a New York City study)](homeless-students-lower-achievement-graduation-nyc.md) — related
 - [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](its-attributes-absence-reductions-to-ubc.md) — related
 - [New York community schools had higher high school graduation rates than comparable schools after weighting for demographics and baseline outcomes](community-schools-higher-graduation-rates-new-york.md) — related

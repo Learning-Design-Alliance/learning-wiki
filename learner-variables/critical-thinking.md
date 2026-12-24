@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (220 show a difference, 42 mixed, 33 no difference) · 212 studies (120 causal, 28 review, 23 associational, 12 design, 11 theoretical, 10 quant-synthesis, 8 qualitative), `q1`–`q3` · 50 of 212 report an effect size · 292 claims rest on one study
+> **Evidence** · 296 claims (221 show a difference, 42 mixed, 33 no difference) · 213 studies (121 causal, 28 review, 23 associational, 12 design, 11 theoretical, 10 quant-synthesis, 8 qualitative), `q1`–`q3` · 50 of 213 report an effect size · 293 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -335,6 +335,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated critical-thinking disposition than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
 - [Nursing students who checked AI-written simulation scripts, enacted them and debriefed with structured prompts self-reported higher critical thinking disposition than lecture classes](../claims/ai-script-appraisal-simulation-3c-debriefing-self-reported-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
 - [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](../claims/arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) [+W] — measured as an outcome of the instruction studied
+- [First-year psychology students' critical thinking scores rose over a four-month problem-based critical thinking course, but their problem-solving scores fell slightly](../claims/ardesos-significant-total-critical-thinking-gain.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

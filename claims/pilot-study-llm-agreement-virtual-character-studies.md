@@ -50,3 +50,4 @@ Small pilot study in Spring 2024 using web-based chat interfaces with eight sour
 - [LLMs show moderate agreement with human coders when extracting explicitly stated data from education studies](llms-moderate-agreement-explicit-data-extraction-education.md) — related
 - [LLMs are not ready to be used as primary data extraction tools without explicit human validation in education research synthesis](llms-not-ready-primary-data-extraction-without-human-validation.md) — related
 - [AI tools accelerate orthopaedic research through literature review, data extraction and evidence synthesis](ai-accelerates-ortho-research-workflows.md) — related
+- [A small open-source Llama3 model agreed moderately to substantially with a human coder on the sentiment of pre-extracted student reflection quotes (κ = 0.52 to 0.67)](llama3-substantial-kappa-sentiment-labeling-quotes.md) — related

@@ -21,7 +21,7 @@ sources:
 # Authentic intellectual work framework: construction of knowledge through disciplined inquiry producing products with value beyond school
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 3 studies (2 associational, 1 theoretical), `q2`–`q3` · 1 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 3 studies (2 associational, 1 theoretical), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The report defines authentic intellectual work as a standard for judging the intellectual quality of teaching and learning, contrasting it with routine school tasks. It states that "authentic intellectual work involves original application of knowledge and skills" rather than routine use of facts and procedures, entails disciplined inquiry, and yields products with meaning beyond school success. The three criteria are construction of knowledge, disciplined inquiry (prior knowledge base, in-depth understanding, elaborated communication), and value beyond school.
@@ -46,7 +46,6 @@ The report defines authentic intellectual work as a standard for judging the int
 
 ### Claims
 
-- [The report cites research evidence that students exposed to authentic intellectual challenges are more engaged than students given conventional schoolwork](../claims/authentic-challenges-increase-engagement.md) [+W]
 - [A majority of writing and mathematics assignments in 12 Chicago Annenberg schools fell into the lowest two challenge categories](../claims/chicago-assignments-majority-low-challenge.md) [-M]
 - [Writing assignments made more challenging demands than mathematics assignments across all three grades, with grade-level patterns differing by subject](../claims/writing-more-challenging-than-math-assignments.md) [~M]
 - [Authentic Assignments Greater Itbs Gains](../claims/authentic-assignments-greater-itbs-gains.md) [+M]

@@ -13,7 +13,7 @@ generated:
 # Worked Examples
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (24 for, 17 mixed, 5 against) · 55 studies (31 causal, 12 review, 5 quant-synthesis, 5 theoretical, 1 associational, 1 design), `q1`–`q4` · 14 of 55 report an effect size · 32 claims rest on one study
+> **Evidence** · 49 claims (25 for, 19 mixed, 5 against) · 58 studies (33 causal, 13 review, 5 quant-synthesis, 5 theoretical, 1 associational, 1 design), `q1`–`q4` · 14 of 58 report an effect size · 35 claims rest on one study
 
 ## Description
 Worked examples are the element in which learners study complete or partial solutions before attempting similar problems independently.
@@ -80,6 +80,9 @@ Worked examples are the element in which learners study complete or partial solu
 - [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](../claims/visualization-worked-examples-ancova-algebra-effect.md) [+W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
 - [The visualization-based worked-example group's scores held up better than the control group's on understanding the problem and planning strategies](../claims/understanding-problem-indicator-largest-gain.md) [+W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
 - [Self-reported metacognitive awareness declined in both the worked-example and control groups, with no significant difference in change between them](../claims/metacognitive-awareness-no-significant-gain.md) [-W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
+- [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](../claims/dosage-improves-conceptual-flexibility-knowledge.md) [+W]
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

@@ -52,3 +52,4 @@ Regression analysis (Table 5) predicting five observation items from lesson-leve
 - [Dialogic discourse moves (uptake, focusing questions, student reasoning) correlate positively with teachers' value-added scores](dialogic-moves-correlate-value-added.md) — related
 - [Dialogue act features raise regression R² but do not significantly improve outcome prediction over a prior-performance baseline](da-features-not-significant-over-baseline.md) — related
 - [Connecting, the least frequent talk move, correlates most positively with attendance, section ratings, and assignment completion](connecting-talk-move-most-positive-correlation.md) — related
+- [Language models scored recorded maths lessons about as closely to human ratings from teachers' talk alone as from teacher and student talk together, though agreement was modest on most measures](teacher-utterances-alone-sufficient-for-classroom-measures.md) — related

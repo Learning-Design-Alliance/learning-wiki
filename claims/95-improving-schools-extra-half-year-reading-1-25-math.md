@@ -51,3 +51,4 @@ Citywide analysis of Chicago elementary schools' ITBS-based academic productivit
 - [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — related
 - [Authentic Pedagogy Assignments Predict Higher Achievement Gains in Chicago Elementary Schools](authentic-assignments-greater-itbs-gains.md) — related
 - [Schools strong in the five essential supports are more likely to improve academically](essential-supports-strength-linked-academic-improvement.md) — related
+- [Among 12 Chicago elementary schools followed for up to five years, those that were strong or kept improving worked on several related areas at once, combined change strategies, secured aligned outside resources and shared leadership](multi-area-mutually-reinforcing-improvement-distinguishes-strong-schools.md) — related

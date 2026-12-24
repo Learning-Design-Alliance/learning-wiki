@@ -66,7 +66,6 @@ Demographic and credential-area data on 2022–23 residency completers (Figure 8
 
 ## Related Claims
 - [California residency program completers are more likely to identify as candidates of color than completers of other preparation pathways](residency-completers-more-likely-candidates-of-color.md) — related
-- [Teacher residency programs enroll a more diverse candidate pool than traditional preparation programs, per a national comparison for 2016–17.](residencies-enroll-more-candidates-of-color.md) — related
 - [Alder nearly doubled the proportion of enrolled residents from historically underrepresented groups, from 45% in 2010–11 to 83% in 2022–23](alder-underrepresented-enrollment-growth.md) — related
 - [TRGP-funded residents represent a small fraction of California's teacher supply: 428 residents enrolled in 2022-23 against 14,298 substandard credentials issued](trgp-small-fraction-of-statewide-teacher-supply.md) — related
 - [Only 6 of 24 TRGP-participating IHEs enrolled at least 20 TRGP-funded residents in 2022-23, below the cohort size experts suggest is needed for sustainable, affordable programs](ihe-resident-cohorts-below-sustainability-threshold.md) — related

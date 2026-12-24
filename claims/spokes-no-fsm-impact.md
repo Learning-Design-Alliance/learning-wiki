@@ -62,3 +62,4 @@ A subgroup analysis planned in the protocol of a trial that randomised 808 Year 
 - [Only 57% of parents came to five or more of the ten SPOKES sessions, and no reliable reading difference from controls was detected even for their children](spokes-low-parent-attendance-57-percent.md) — related
 - [No reliable difference in reading was detected between SPOKES and control children six and twelve months on](spokes-no-followup-literacy-effect.md) — related
 - [No reliable difference in children's behaviour or parenting was detected between SPOKES and control families at the end of the programme](spokes-no-posttest-social-behavioural-effect.md) — related
+- [No reliable difference in word identification or passage comprehension was detected between high school students who did twelve sessions of metronome tapping and students who had their regular class](smt-no-effect-letter-word-passage-comprehension.md) — related

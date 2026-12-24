@@ -49,3 +49,4 @@ The article reports, citing Koedinger and Stamper (2013), a study where fine-gra
 - [Students using the Redesigned Tutor mastered more total knowledge (more skills) but not more average mastery per skill than Original Tutor students](redesigned-tutor-total-knowledge-mastery.md) — related
 - [Strategies combining data visualization and modeling tools with human input discover flaws and improvements in existing student models, as demonstrated on a Geometry model](human-machine-student-model-discovery.md) — related
 - [Distinguishing problem steps requiring problem decomposition planning from steps requiring only plan execution improves student model fit across three data sets](separate-planning-from-execution-student-model.md) — related
+- [A geometry tutor redesigned around the square-root step raised post-test scores on problems needing a square root, while no reliable difference was detected on the other problems](gains-driven-by-square-root-items.md) — related

@@ -12,7 +12,7 @@ generated:
 # Modeling Skills and Interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 23 studies (11 causal, 9 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 23 report an effect size
+> **Evidence** · 6 claims (5 for, 1 mixed) · 24 studies (11 causal, 10 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 24 report an effect size
 
 ## Description
 Modeling means the instructor (or a peer, or a recorded expert) performs the target skill — an analysis, a discussion move, a problem-solving procedure, an academic interaction — while learners observe. Effective modeling goes beyond showing correct output: the modeler narrates decisions, monitors their own understanding, and revises course, making expert reasoning visible rather than leaving learners to infer it from finished products. Modeling applies both to *cognitive* skills (how to analyze a text, evaluate a claim) and to *interactional* skills (how to disagree productively, question a peer, build on others' ideas).

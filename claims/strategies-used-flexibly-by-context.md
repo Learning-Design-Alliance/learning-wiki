@@ -46,5 +46,4 @@ Observational study of clinical teaching situations found teachers frequently us
 
 ## Related Claims
 - [Clinical tutors in Swedish primary care experienced the OMP as a flexible, easy-to-use model applicable across student levels and clinical situations](omp-experienced-flexible-easy-to-use-phc.md) — related
-- [Video analysis showed teachers enacted the same MDP in different ways and situations, while perceiving barriers to consistent implementation](m-plans-enactment-variation-and-implementation-barriers.md) — related
 - [Questions and answers is the observed strategy aimed at making student understanding possible, but teachers applied it inconsistently](questions-answers-making-understanding-possible.md) — related

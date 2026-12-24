@@ -17,7 +17,7 @@ sources:
 # Restorative-justice-aligned discipline policies to reduce exclusionary discipline disparities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The brief recommends states reduce disparities and overuse of exclusionary discipline by setting clear equity-centered goals, ensuring transparent disaggregated data, and adopting positive approaches such as restorative justice. Massachusetts is highlighted for banning corporal punishment, requiring consideration of alternative discipline before long-term suspensions and expulsions, banning discriminatory conduct and hair and grooming codes, and providing guidance for 'co-developing clear, student-centered codes of conduct aligned with a restorative justice approach.'
@@ -38,7 +38,6 @@ The brief recommends states reduce disparities and overuse of exclusionary disci
 
 ## Claims
 
-- [Many district and school data systems do not track restorative justice efforts or outcomes for students exposed to RJ processes](../claims/school-data-systems-do-not-track-rj.md) [+W]
 - [Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
 
 ## Related Strategies

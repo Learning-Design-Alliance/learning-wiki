@@ -13,7 +13,7 @@ generated:
 # Graphic Organizers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (5 for, 2 mixed, 2 against) · 34 studies (16 causal, 8 quant-synthesis, 8 review, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 34 report an effect size
+> **Evidence** · 9 claims (5 for, 2 mixed, 2 against) · 35 studies (16 causal, 9 review, 8 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 35 report an effect size
 
 ## Description
 A graphic organizer is a visual-spatial representation of content — concept maps, matrices, flowcharts, hierarchies, Venn diagrams — that externalizes the relationships among ideas in a topic. The instructor may provide a completed organizer, a partially completed one for learners to fill in, or only the frame, with learners constructing the content themselves. Because the display makes relational structure visible, it complements linear text or lecture rather than merely decorating it.

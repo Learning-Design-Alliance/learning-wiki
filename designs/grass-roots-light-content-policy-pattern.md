@@ -17,7 +17,7 @@ sources:
 # Grass-roots science-account content pattern: light content policy, all career levels, personal-journey theme, and freedom to follow memes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The CMSatDESY account's content design follows a deliberately light policy: "everythingisallowed as long as you do not embarrass us or yourself". It purposefully highlights all career levels, does not follow a fixed format, encourages creativity, and includes following and contributing to memes and trending content that may be too frivolous for central lab communications. A recurring theme is "Our journey to particle physics", where contributors talk about their path to the field, unique experiences, or their PhD.
@@ -38,8 +38,6 @@ The CMSatDESY account's content design follows a deliberately light policy: "eve
 - Communicating one's own research and the experience of being a scientist to the public
 
 ### Claims
-- [Cmsatdesy Personal Stories Perform Well](../claims/cmsatdesy-personal-stories-perform-well.md) [+M]
-- [Cmsatdesy Technical Topics Reach Widely When Level Tailored](../claims/cmsatdesy-technical-topics-reach-widely-when-level-tailored.md) [+M]
 
 ## Related Designs
 - 

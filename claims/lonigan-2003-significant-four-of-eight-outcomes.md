@@ -57,3 +57,4 @@ Randomized controlled trial of 41 low-income three- to five-year-olds in a Talla
 - [Literacy Express has positive effects on phonological processing for preschool children, with significant effects in two of three studies](literacy-express-positive-phonological-processing.md) — related
 - [DaisyQuest matched teacher-delivered phonological awareness instruction but beat other instructional software in low-progress readers](daisyquest-versus-teacher-instruction-mixed.md) — related
 - [Connected speech includes phonological processes of reduction, elision, assimilation, and contraction](connected-speech-phonological-processes.md) — related
+- [Low-income pre-K children given 15 minutes of literacy software a day made smaller phonics gains than children who kept regular teaching and had started lower](prek-cai-smaller-phonics-gains-than-control.md) — related

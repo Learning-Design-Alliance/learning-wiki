@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 167 claims (109 show a difference, 42 mixed, 16 no difference) · 147 studies (40 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 quant-synthesis, 8 theoretical), `q1`–`q4` · 21 of 147 report an effect size · 160 claims rest on one study
+> **Evidence** · 166 claims (108 show a difference, 42 mixed, 16 no difference) · 146 studies (40 causal, 31 qualitative, 23 review, 23 design, 13 associational, 8 quant-synthesis, 8 theoretical), `q1`–`q4` · 21 of 146 report an effect size · 159 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.
@@ -44,7 +44,6 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](../claims/anthropomorphism-benefits-vary-by-context.md) [~W] — an instructional effect differs with it
 - [Organization-simulation knowledge practices support interdisciplinary learning](../claims/organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) [+M] — an instructional effect differs with it
 - [Peer monitoring among MBA learners goes beyond CoI social presence by involving professionally relevant evaluation of peers' contributions](../claims/peer-monitoring-exceeds-social-presence.md) [+W] — learners who differ on it differ in outcomes
-- [Situated perspective explains Latino students' mathematical meaning-making in bilingual classrooms better than a discontinuity model (review reports Moschkovich, 1996)](../claims/situated-perspective-bilingual-math-meaning.md) [+M] — learners who differ on it differ in outcomes
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [+W] — an instructional effect differs with it
 - [Students report low motivation for English writing due to lack of real-life application and formulaic compositions](../claims/low-motivation-formulaic-writing.md) [+W] — learners who differ on it differ in outcomes
 - [Students' informal SNS discourse resembled professional design talk, bridging learning and design practice](../claims/student-proto-professional-role-transition.md) [+M] — instruction changes it

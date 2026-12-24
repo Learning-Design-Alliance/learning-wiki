@@ -45,3 +45,4 @@ Repeated measures ANOVA, F(2,52) = 1.99, p = .15, in a quasi-experimental study 
 Problems in the article itself, found on checking this page against it: Table 5 gives n = 38 for peer-taught content although only 36 students were analysed.
 
 ## Related Claims
+- [No reliable difference in physiotherapy students' test scores was detected between content taught by peers and content taught by a clinical educator in small-group clinical sessions](peer-vs-educator-led-clinical-group-teaching-no-score-difference.md) — related

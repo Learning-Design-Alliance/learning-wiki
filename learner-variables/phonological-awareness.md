@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 172 claims (106 show a difference, 27 mixed, 39 no difference) · 111 studies (53 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 111 report an effect size · 167 claims rest on one study
+> **Evidence** · 171 claims (105 show a difference, 27 mixed, 39 no difference) · 110 studies (53 causal, 32 associational, 12 quant-synthesis, 10 review, 2 theoretical, 1 design), `q1`–`q4` · 34 of 110 report an effect size · 166 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -53,7 +53,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [DaisyQuest improved phonological awareness over regular kindergarten curriculum on three of four measures](../claims/daisyquest-kindergarten-significant-gains.md) [+M] — instruction changes it
 - [DaisyQuest matched teacher-delivered phonological awareness instruction but beat other instructional software in low-progress readers](../claims/daisyquest-versus-teacher-instruction-mixed.md) [+M] — instruction changes it
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](../claims/daisyquest-beats-reading-software-phonological-awareness.md) [+M] — instruction changes it
-- [DaisyQuest outperformed math-oriented control software on phonological awareness and phonics measures](../claims/daisyquest-beats-math-software-alphabetics.md) [+M] — instruction changes it
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](../claims/daisyquest-beats-math-software-alphabetics.md) [+M] — instruction changes it
 - [Dialogic Reading shows no discernible effects on phonological processing](../claims/dialogic-reading-no-phonological-processing-effects.md) [-M] — instruction changes it
 - [Doors to Discovery™ shows no discernible effects on preschool phonological processing (effect size 0.14, not significant)](../claims/doors-to-discovery-no-discernible-phonological-processing.md) [-M] — instruction changes it
 - [Four of six standards-meeting studies showed statistically significant positive effects and two showed substantively important positive effects on phonological processing](../claims/phonological-awareness-training-six-studies-significance-pattern.md) [~M] — instruction changes it
@@ -77,7 +77,6 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Ready, Set, Leap!® has no significant effect on preschool phonological processing (domain average effect size 0.06)](../claims/ready-set-leap-null-phonological-processing.md) [-M] — instruction changes it
 - [Rhyme sensitivity plays a limited role in Spanish reading development and does not reliably distinguish stronger from weaker readers beyond early stages](../claims/rhyme-sensitivity-limited-role-spanish.md) [~W] — learners who differ on it differ in outcomes
 - [Sound box training favored over sound sort training on phonological processing (Maslanka & Joseph 2002), with substantively important but non-significant differences averaging +11 percentile points](../claims/sound-box-favored-over-sound-sort-maslanka-joseph.md) [-M] — instruction changes it
-- [Syllable awareness is a strong and prominent predictor of Spanish reading development](../claims/syllable-awareness-strong-predictor-spanish-reading.md) [+W] — learners who differ on it differ in outcomes
 - [The WWC rated DaisyQuest as having positive effects on phonological processing, its highest applicable rating](../claims/wwc-positive-effects-rating-daisyquest.md) [+M] — instruction changes it
 - [Training effects were larger on outcome measures aligned with the trained skill (blending, segmenting) than on less aligned measures](../claims/alignment-trained-skill-larger-effects-phonological-awareness.md) [~M] — instruction changes it
 - [Tyler et al. (2003) found no statistically significant differences between phonological awareness training and a morphosyntactic intervention (indeterminate effect)](../claims/tyler-2003-phonological-vs-morphosyntactic-indeterminate.md) [-M] — instruction changes it

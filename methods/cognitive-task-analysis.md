@@ -12,7 +12,7 @@ generated:
 # Cognitive Task Analysis
 
 > **Design Method** · [All design methods](index.md)
-> **Evidence** · 1 claim (1 mixed) · 9 studies (4 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 9 report an effect size
+> **Evidence** · 1 claim (1 mixed) · 10 studies (5 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 10 report an effect size
 
 ## Description
 Ask an expert how they do something and they will describe the procedure. Watch them and you will see the procedure plus a great deal of judgement: which cue they attended to, which they dismissed, when they decided the situation had changed, what they were ready for that did not happen. Cognitive task analysis (CTA) is the set of methods for recovering that second layer.

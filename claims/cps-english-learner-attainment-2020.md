@@ -75,4 +75,4 @@ Descriptive comparison of immediate college enrollment by EL status for spring 2
 - [Former English Learners graduated from CPS high school at a higher rate (89.0%) than students never classified as English Learners (84.1%)](cps-former-els-graduate-higher-than-never-els.md) — related
 - [Former English Learners had higher Freshman OnTrack and graduation rates than the district average in Chicago Public Schools](former-els-outperform-district-average-high-school.md) — related
 - [All English Learners, including former English Learners, were more likely to enroll in two-year colleges than the district average](all-els-overrepresented-two-year-colleges.md) — related
-- [Students who began kindergarten as English Learners had similar achievement and growth, and higher attendance, compared to students never classified as ELs](began-as-els-similar-achievement-higher-attendance.md) — related
+- [Chicago students who began kindergarten as English Learners had math scores close to those of students never classified as ELs, lower reading scores with a gap that narrowed by eighth grade, and higher attendance](began-as-els-similar-achievement-higher-attendance.md) — related

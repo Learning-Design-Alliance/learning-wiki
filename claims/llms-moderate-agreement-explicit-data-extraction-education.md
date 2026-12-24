@@ -73,3 +73,4 @@ Accurate-match analysis of the same main-study data, allowing semantically equiv
 - [AI tools accelerate orthopaedic research through literature review, data extraction and evidence synthesis](ai-accelerates-ortho-research-workflows.md) — related
 - [Mistral 7B shows high ICCs but low Fleiss kappa when scoring summary statements](mistral-7b-high-icc-low-fleiss-kappa.md) — related
 - [An LLM (GPT3.5) analysis of 30 anonymized interview transcripts extracted ten typical job roles to refine the qualification profile categories](llm-gpt35-job-role-extraction-qt-interviews.md) — a narrower finding that bears on this claim
+- [A small open-source Llama3 model agreed moderately to substantially with a human coder on the sentiment of pre-extracted student reflection quotes (κ = 0.52 to 0.67)](llama3-substantial-kappa-sentiment-labeling-quotes.md) — related

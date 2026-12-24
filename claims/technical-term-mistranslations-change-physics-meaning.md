@@ -48,3 +48,4 @@ Qualitative analysis of back-translations identifying translation mistakes. For 
 ## Related Claims
 - [GPT-4o answered question 29 correctly 3 out of 3 times when given a physicist's Czech translation but answered the LLM's Czech translation incorrectly](expert-translation-outperforms-llm-translation-q29.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — related
+- [In an error analysis, cross-language mistakes in classifying students' self-regulated learning were mostly linked to chemistry terms whose everyday translation differs from their subject meaning](srl-transfer-errors-subject-specific-terminology.md) — related

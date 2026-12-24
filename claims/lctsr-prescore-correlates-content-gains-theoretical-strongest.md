@@ -79,3 +79,4 @@ Correlational analysis over two years of conceptual physics courses relating pre
 - [Hidden-variable correlations with normalized gain are small relative to the effect of interactive engagement](hidden-variables-small-versus-ie-effect.md) — related
 - [Post-test knowledge scores correlated with 5th-year obstetrics theoretical grades, more strongly at the 2nd post-test, while pre-test scores did not](posttest-scores-correlate-theoretical-grades-labour-delivery.md) — related
 - Baseline civic competence strongly predicted post-intervention civic competence — related
+- [Students' pre-test scores correlated strongly with their post-test scores in two tutoring systems but showed no reliable correlation with how much they gained](pretest-predicts-posttest-not-learning-gain.md) — reports the opposite

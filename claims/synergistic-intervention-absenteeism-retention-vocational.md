@@ -67,8 +67,6 @@ Retention (continued enrollment without withdrawal or transfer) in the same quas
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — a broader claim this one bears on
-- [Asthma linked to poor indoor air quality is a causal chain from facilities to chronic absenteeism and lower achievement](asthma-iaq-absenteeism-causal-chain.md) — related
 - [ALAS increases the likelihood that high-risk students stay on track to graduate on time at the end of the intervention](alas-progressing-in-school-positive-end-of-intervention.md) — related
 - [In one Haor-region survey, bullying was associated with higher odds of chronic absenteeism and household work and family income with lower odds; the direction of the teacher-behaviour association is ambiguous](bullying-punitive-behavior-increase-chronic-absenteeism.md) — related
 - [A synergistic social work–ethnic education intervention is associated with a larger reduction in dropout risk at follow-up than usual support among male Zhuang vocational students](synergistic-intervention-lower-dropout-risk-vocational.md) — related

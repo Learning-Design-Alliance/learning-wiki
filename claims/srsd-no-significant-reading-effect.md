@@ -51,7 +51,6 @@ Twenty-three primary schools in Calderdale, West Yorkshire, were randomised: 11 
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — related
 - [Pupils at Level 4a and above, who received the intervention only in Year 6, showed no significant writing benefit](srsd-no-effect-level-4a-above-year6-only.md) — related
 - [Small-group Grammar for Writing showed no clearly reliable advantage over usual teaching in extended writing (effect size 0.24, interval reaching zero)](grammar-for-writing-small-group-versus-control-effect.md) — related
-- [No reliable difference in writing or reading was detected for the Discover Summer School, in a small trial with test results for under a third of pupils](discover-summer-school-no-significant-writing-effect.md) — related
 - [Pupils eligible for free school meals wrote better after SRSD with memorable experiences, but no reliable difference between their gain and other pupils' was detected](srsd-fsm-subgroup-larger-effect-not-significant.md) — related
 - [No reliable difference in reading comprehension was detected between pupils given TextNow one-to-one reading coaching across the move to secondary school and controls](textnow-null-overall-reading-comprehension-effect.md) — related
 - [No reliable difference in Key Stage 2 reading was detected between schools in Research Learning Communities and control schools after two years](rlc-no-impact-ks2-reading.md) — related

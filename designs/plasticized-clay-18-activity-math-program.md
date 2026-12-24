@@ -17,7 +17,7 @@ sources:
 # 18-activity plasticized-clay art program covering six basic mathematics skills
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A structured art-activity program in which preschool children work with plasticized clay to practice six basic mathematics skills: observation, categorization, comparison, classification, order arrangement and measurement. The study covered "all the 6 basic skills in mathematics ... which consists of 3 activities per skill, totaled to 18 activities". Sessions ran 6 weeks, 3 days per week, 30 minutes per day, delivered Monday, Tuesday and Wednesday mornings.
@@ -37,8 +37,6 @@ A structured art-activity program in which preschool children work with plastici
 - six basic mathematics skills: observation, categorization, comparison, classification, order arrangement and measurement
 
 ### Claims
-- [Clay Activities Significant Pre Post Gain Overall](../claims/clay-activities-significant-pre-post-gain-overall.md) [+M]
-- [Plasticized Clay Art High Development Math Skills](../claims/plasticized-clay-art-high-development-math-skills.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: Small in
 - [A gain- and activity-based web-assisted virtual material produced significantly higher 6th-grade achievement on the 'Systems in our body' unit than usual teaching](web-assisted-virtual-material-achievement-gain.md) — related
 - [Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related
 - [Sixth graders' self-reported attitudes towards science were more positive after VR-supported cell lessons than before, with no comparison group](vr-cell-topic-significant-attitude-effect.md) — related
+- [Seventh-grade pupils taught chemistry topics with a virtual laboratory added to usual lessons scored higher on a knowledge test than pupils taught without it](virtual-laboratory-improves-chemical-knowledge-acquisition.md) — related

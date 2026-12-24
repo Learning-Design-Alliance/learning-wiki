@@ -17,7 +17,7 @@ sources:
 # Use image sonification and screen-reader-compatible interfaces to make robotic-telescope image analysis accessible to blind and visually impaired students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Partnering with accessibility specialists at GLAS, the project developed an image-sonification capability in Afterglow Access in which frequency conveys left-right information, time conveys up-down information, and volume conveys intensity. Both Skynet and Afterglow Access "are already compatible with standard screen readers used by BVI students", and a screen reader-compatible interface lets BVI students zoom into audio-distinct regions and re-sonify them for image exploration. BVI students already use these tools to identify astronomical objects and image characteristics.
@@ -40,7 +40,6 @@ Partnering with accessibility specialists at GLAS, the project developed an imag
 ## Claims
 
 - [Combining voiced auditory descriptions with tactile graphics increased braille readers' likelihood of answering assessment items correctly](../claims/auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) [+W]
-- [Screen reader choice affects time and effort for accessing math: JAWS users completed a quadratic-equation task faster than NVDA users](../claims/screen-reader-effort-quadratic-equation-bvi.md) [+W]
 
 ## Related Strategies
 

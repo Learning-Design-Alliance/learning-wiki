@@ -13,7 +13,7 @@ generated:
 # Information Literacy
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 26 claims (13 for, 10 mixed, 3 against) · 25 studies (9 causal, 5 review, 5 qualitative, 3 associational, 2 theoretical, 1 design), `q1`–`q3` · 1 of 25 report an effect size · 25 claims rest on one study
+> **Evidence** · 27 claims (14 for, 10 mixed, 3 against) · 26 studies (10 causal, 5 review, 5 qualitative, 3 associational, 2 theoretical, 1 design), `q1`–`q3` · 1 of 26 report an effect size · 26 claims rest on one study
 
 ## Description
 Information literacy is the element in which learners identify information needs, locate sources, evaluate credibility, and use information responsibly. It is useful when tasks require judgment about evidence rather than mere retrieval.
@@ -62,6 +62,7 @@ Information literacy is the element in which learners identify information needs
 - [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](../claims/information-skills-elective-task-gains.md) [+W]
 - [Seven of the 20 included studies reported an overall increase across all EBP domains indicating higher EBP competence, and two studies focused on the searching databases skill](../claims/seven-studies-overall-ebp-domain-increase.md) [+W]
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](../claims/post-session-survey-perceptions-positive.md) [+W]
+- [Undergraduates given either an interactive guided tutorial or a six-minute screencast on database searching outscored untaught students on an immediate test, with no reliable difference detected between the two tutorials](../claims/gots-vs-screencast-no-significant-difference.md) [+W]
 
 ## The evidence by question
 - *Does teaching learners how to check a source improve their judgments of unfamiliar sources, and how much can one session do?* [Civic Online Reasoning Instruction Improves Evaluation](../claims/civic-online-reasoning-instruction-improves-evaluation.md) [+S]

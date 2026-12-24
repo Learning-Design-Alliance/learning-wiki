@@ -48,3 +48,4 @@ The article cites a 1990 investigation by Zuo reporting that "87% of teachers in
 ## Related Claims
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) — related
 - [English teaching in China was described as not very communicative in the early 1990s, when the Communicative Approach was introduced there](clt-china-1990s-initial-weak-adoption.md) — related
+- [English teachers asked to teach communicatively often knew the theory but not how to put it into practice, and kept to grammar-focused teaching](micro-teacher-qualifications-hinder-clt-implementation.md) — related

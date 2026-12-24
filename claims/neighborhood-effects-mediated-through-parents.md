@@ -47,6 +47,5 @@ Authors' interpretation of the IPT-weighted PSID results: because IPT weighting 
 
 ## Related Claims
 - [Educational processes fully mediate the effects of structural family characteristics and parental beliefs and interests on children's social–emotional competence](educational-processes-fully-mediate-home-environment-effects-on-social-emotional-competence.md) — related
-- [Intergenerational ties in the community contribute positively to student learning, per research cited in the report](intergenerational-ties-contribute-student-learning.md) — related
 - [Sustained exposure to the most disadvantaged neighborhoods from age 2 to 17 substantially reduces the probability of high school graduation for both black and nonblack children](sustained-neighborhood-disadvantage-reduces-high-school-graduation.md) — related
 - [Neighborhood context is a transient ecological setting, with many families moving between neighborhood disadvantage quintiles during childhood](neighborhood-context-transient-frequent-mobility.md) — related

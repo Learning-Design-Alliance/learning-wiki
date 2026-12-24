@@ -65,4 +65,4 @@ Same attrition analysis of the two weed-out courses. "No student who passed both
 
 ## Related Claims
 - [Each additional semester of continuous college enrollment is associated with a higher completion rate, but no specific semesters carry distinctive predictive value](continuous-enrollment-semesters-completion-gradient.md) — related
-- [Delaying college enrollment was associated with low completion: only 8 percent of CPS students who delayed completed a degree or credential within six years](delayed-enrollment-lower-completion.md) — related
+- [Among Chicago graduates who started college late, 28 percent of those entering a four-year college within two years, 14 percent of those entering a two-year college and 19 percent of later entrants completed a credential within six years](delayed-enrollment-lower-completion.md) — related

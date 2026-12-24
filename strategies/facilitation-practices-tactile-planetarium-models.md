@@ -17,7 +17,7 @@ sources:
 # Facilitation practices for tactile planetarium models: context, one model per person, and guided one-on-one exploration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article prescribes concrete facilitation practices for using the tactile models with BLV audiences: introduce models with verbal context rather than handing them over unexplained, orient models with North up and say so, give specific spatial directions, use a 1:1 model-to-person ratio, and have at least one facilitator per 1-3 participants. Handing someone a model without context 'can in fact cause harm as a participant may feel neglected and confused'. It also recommends scheduling longer showtimes to normalise tactile exploration.
@@ -39,9 +39,6 @@ The article prescribes concrete facilitation practices for using the tactile mod
 
 ## Claims
 
-- [BLV participants extracted the intended planetary characteristics from the tactile models when guided by facilitators](../claims/blv-participants-extracted-intended-lessons-tactile-models.md) [+W]
-- [Braille labels received mixed reactions, prompting a redesign with a tactile pointer nodule for North](../claims/braille-labels-mixed-reactions-pointer-nodule-redesign.md) [~W]
-- [Directed by a facilitator to compare tactile models, five blind and low vision adults were observed to grasp the difference between giant and rocky planets](../claims/tactile-contrast-giant-vs-rocky-planets.md) [+W]
 - [After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional](../claims/dark-tour-of-universe-pilot-success.md) [+W]
 
 ## Related Strategies

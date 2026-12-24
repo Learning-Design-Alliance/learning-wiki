@@ -49,4 +49,3 @@ Problems in the article itself, found on checking this page against it: The cont
 - [Both VR-trained and traditionally trained beginners scored significantly higher on basic diving skills after 12 weeks of training than before](both-groups-improve-diving-skills-pretest-posttest.md) — related
 - [Beginners trained with VR achieve significantly higher basic diving skills posttest scores than beginners trained traditionally](vr-training-outperforms-traditional-diving-posttest.md) — possibly the same claim (merge candidate)
 - [VR-based instruction significantly improves at-risk students' STEM learning outcomes compared with traditional teaching](vr-improves-stem-learning-outcomes-at-risk.md) — a broader claim this one bears on
-- [Students in VR-supported sports training reported significantly higher post-test learning motivation than traditionally instructed students (d = 1.00).](vr-sports-training-higher-motivation.md) — related

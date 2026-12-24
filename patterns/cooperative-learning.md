@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 104 claims (69 for, 35 mixed) · 99 studies (54 causal, 24 quant-synthesis, 7 review, 6 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 38 of 99 report an effect size · 85 claims rest on one study
+> **Evidence** · 109 claims (71 for, 37 mixed, 1 against) · 102 studies (56 causal, 24 quant-synthesis, 7 review, 6 design, 4 associational, 4 theoretical, 1 qualitative), `q1`–`q4` · 38 of 102 report an effect size · 90 claims rest on one study
 
 ## Description and scope
 
@@ -218,6 +218,11 @@ This pattern is scoped to small-group work where each member's individual learni
 - [Students perceive cooperative learning as less effective for English competency and learning efficiency than for practice and interest](../claims/cooperative-learning-perceived-competency-efficiency-lower.md) [~W]
 - [Students perceive cooperative learning as increasing opportunities to practise English](../claims/cooperative-learning-increases-practice-opportunities.md) [+W]
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](../claims/cl-pretest-cross-level-interaction-posttest.md) [~W]
+- [Bhutanese grade 11 and 12 teachers and students most often named large classes in small rooms, then an overfull syllabus, as what limits Kagan cooperative learning structures](../claims/class-size-space-top-kcls-barrier.md) [~W]
+- [Nigerian senior secondary students taught quadratics for four weeks with team assisted individualisation or framing grids reported more positive mathematics attitudes than students taught by chalk and talk](../claims/tai-framing-more-effective-than-traditional-method-attitudes.md) [+W]
+- [About one in six Bhutanese grade 11 and 12 students said that stronger teammates dominate the task in Kagan cooperative learning teams](../claims/high-achiever-dominance-student-resistance-kcls.md) [-W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Patterns
 

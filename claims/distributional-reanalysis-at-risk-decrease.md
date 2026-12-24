@@ -53,3 +53,4 @@ Re-analysis of data from a large-scale cluster-randomized trial of the Incredibl
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
 - [Prior trials of the Incredible Years TCM course alone detected changes in teacher behaviour but little evidence of change in teacher-rated child well-being](tcm-prior-trials-teacher-behaviour-change-limited-child-evidence.md) — related
 - [Well-implemented Tier 1 classroom instruction reduces the number of students requiring intervention and special education placement](tier1-instruction-reduces-risk.md) — related
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iytcm-no-effect-disruptive-concentration.md) — reports the opposite

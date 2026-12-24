@@ -45,7 +45,6 @@ Survey of sixth, eighth, and tenth graders in 266 elementary and 50 high schools
 
 
 ## Related Claims
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](charting-reform-surveys-266-elementary-40-high-schools.md) — related
 - [Nearly half of Chicago eighth graders and more than a third of tenth graders rate their classes as disruptive or very disruptive, and teachers corroborate frequent disruption](chicago-classroom-disruption-widespread.md) — related
 - [Parental involvement declines as students move from eighth to tenth grade in Chicago and nationally](parental-involvement-declines-high-school-transition.md) — related
 - [Peer support for academic work declines as Chicago students move from sixth through tenth grade](peer-academic-support-declines-across-grades.md) — related

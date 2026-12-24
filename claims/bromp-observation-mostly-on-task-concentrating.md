@@ -46,9 +46,8 @@ Observational study using the BROMP protocol across four sessions; researchers c
 
 
 ## Related Claims
-- [Digital notebooks presented technical difficulties with projection and loading during in-school implementation.](hero-elementary-notebook-technical-difficulties-projection-loading.md) — related
 - [Prior research established correlations between observable student experiences such as frustration and clickstream data in ASSISTments, enabling experience-variable equity research without demographic data](bromp-frustration-clickstream-correlations.md) — related
-- [Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.](hero-elementary-in-school-student-engagement-increased.md) — a broader claim this one bears on
+- [Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period](hero-elementary-in-school-student-engagement-increased.md) — a broader claim this one bears on
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](hero-elementary-game-loading-time-navigation-issues.md) — related

@@ -17,7 +17,7 @@ sources:
 # Four learning mindsets framework: belonging, success expectancy, growth mindset, and task value
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The synthesis names four learning mindsets that are particularly important for students' academic behaviors, persistence, and performance, expressed from the student's point of view: "I belong in this learning community," "I can succeed at this," "My ability and competence grow with my effort (also known as a 'growth mindset')," and "This work has value for me." How true these statements feel within a classroom determines how likely students are to focus attention on learning and persevere with challenging tasks; feeling any of them untrue makes disengagement more likely.
@@ -38,9 +38,6 @@ The synthesis names four learning mindsets that are particularly important for s
 
 ### Claims
 
-- [Positive Mindsets Better Behaviors Grades](../claims/positive-mindsets-better-behaviors-grades.md) [+M]
-- [Mindsets Vary Across Classrooms With Teacher Practices](../claims/mindsets-vary-across-classrooms-with-teacher-practices.md) [+M]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
 
 ## Related Theories
 

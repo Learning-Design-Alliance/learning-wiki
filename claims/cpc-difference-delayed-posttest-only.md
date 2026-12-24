@@ -49,3 +49,5 @@ Extreme-groups comparison of high versus low CPC students in the retention study
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](chunking-reduces-working-memory-load.md) — the general claim this finding bears on, with the studies behind it
 - [CBI subjects outperform print subjects on the delayed posttest only](cbi-superior-print-delayed-posttest.md)
 - [High-presence dual-context learners showed 92% one-week retention versus 76% for single-context learners, with no group difference among low-presence participants](high-presence-dual-context-one-week-retention.md) — related
+- [Among psychology students taught with a chunking study outline, cognitive processing capacity was not reliably correlated with test scores, though the high-capacity group did better on a three-month delayed test](cpc-correlation-nonsignificant-chunking.md) — possibly the same claim (merge candidate)
+- [Three months after studying a psychology chapter with a chunking outline, students scored higher on questions about concepts and rules than on discrimination or problem-solving questions](retention-varies-by-knowledge-type.md) — related

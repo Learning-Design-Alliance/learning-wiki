@@ -47,5 +47,4 @@ A secondary analysis compared delayed on-line MCQ results of lecture attendees a
 ## Related Claims
 - [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related
 - [Repeated MCQ test-enhanced learning produced no significant difference in delayed basic-science assessment scores among first-year anesthesiology residents](tel-mcq-no-effect-basic-science-neuroanesthesia.md) — related
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — a broader claim this one bears on
 - [Repeated MCQ test-enhanced learning produced no significant difference in delayed clinical-science assessment scores among first-year anesthesiology residents](tel-mcq-no-effect-clinical-science-neuroanesthesia.md) — related

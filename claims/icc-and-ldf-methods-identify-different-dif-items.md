@@ -64,3 +64,4 @@ Applied comparison on a state-level performance-based assessment with approximat
 - [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
 - [Some 2003 MCAS fourth-grade math word problems exhibited differential item functioning for English-language learners versus non-ELLs](mcas-math-word-problems-dif-for-ells.md) — related
 - [DIF was found for four items but could not be anticipated from differential response times between boys and girls alone](dif-not-predictable-from-differential-response-times.md) — related
+- [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](ldf-identifies-seven-absolute-dif-items.md) — possibly the same claim (merge candidate)

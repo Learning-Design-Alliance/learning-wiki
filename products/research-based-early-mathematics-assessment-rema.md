@@ -32,7 +32,7 @@ The Research-Based Early Mathematics Assessment (REMA), developed by Clements an
 - [Building Blocks has a potentially positive effect on preschool mathematics achievement, with a pooled effect size of 0.58 across three studies meeting WWC standards](../claims/building-blocks-potentially-positive-preschool-math-effect.md) [+M]
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -72,7 +72,7 @@ The Research-Based Early Mathematics Assessment (REMA) (Clements & Sarama, 2008)
 - [Building Blocks has a potentially positive effect on preschool mathematics achievement, with a pooled effect size of 0.58 across three studies meeting WWC standards](../claims/building-blocks-potentially-positive-preschool-math-effect.md) [+M]
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
 
 ## Related Elements
 

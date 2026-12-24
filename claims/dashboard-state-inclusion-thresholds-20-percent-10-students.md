@@ -47,5 +47,3 @@ Documentation of the dashboard's data inclusion rules in the cautions section an
 
 ## Related Claims
 - [The MAP Growth National Dashboard draws on a sample of over seven million students in 20,000 schools, about one in four US public schools](dashboard-sample-seven-million-students-20000-schools.md) — related
-- [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](cohort-view-consistent-testers-positive-bias.md) — related
-- [The dashboard's cross-sectional view compares same-grade students across terms using the full sample of testers, but attrition is not random](cross-sectional-view-full-sample-attrition-caveat.md) — related

@@ -47,8 +47,8 @@ Cluster-randomized TRIAD evaluation; end-of-preschool knowledge was assessed wit
 ## Related Claims
 - [In a 28-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 1.07 (improvement index +36)](building-blocks-clements-2008-large-effect.md) — related
 - [In a large-scale 106-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 0.48 (improvement index +18)](building-blocks-clements-2011-scale-up-effect.md) — related
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](building-blocks-2007-geometry-significant-number-null.md) — related
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](triad-building-blocks-legacy-positive-effects.md) — related
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](building-blocks-2007-geometry-significant-number-null.md) — related
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](triad-building-blocks-legacy-positive-effects.md) — related
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](triad-no-persistent-full-sample-impact-fourth-grade.md) — related
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](building-blocks-prek-positive-effects-math.md) — related
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related

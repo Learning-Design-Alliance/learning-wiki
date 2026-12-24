@@ -17,7 +17,7 @@ sources:
 # Early Reader Skills Scaffold (ERSS): sequenced heavily scaffolded activities for early and pre-readers
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The Early Reader Skills Scaffold is a series of practice activities given to students categorized as early readers or pre-readers. Each activity is relatively short, featuring 4-7 targeted items, builds on previous activities, and repeats words and sounds to help students feel successful. The sequence, designed with Dr. Katie Pace Miles and tested with kindergarten and grade 1 classes, moves from letter/sound introduction through Letterflies, Up and down, Elkonin box, Change one part, word lists, and easy decoding sentences.
@@ -44,7 +44,6 @@ The Early Reader Skills Scaffold is a series of practice activities given to stu
 
 - [A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation](../claims/asr-tutoring-supports-word-identification-attention-motivation.md) [+W]
 - [An intelligent reading tutor used 20 minutes a day offered time efficiencies over conventional human tutoring of 30 or more minutes a day](../claims/intelligent-reading-tutor-time-efficiency-over-human-tutoring.md) [+W]
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 
 ## Related Elements
 

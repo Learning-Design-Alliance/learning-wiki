@@ -70,3 +70,5 @@ Finding from the J48 decision tree analysis of ASSISTments Skill Builder log dat
 - [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related
 - [Almost all students used help at least once, and more help was used before feedback than after wrong-answer feedback](help-use-descriptive-before-after-feedback.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
+- [Little variation in the time between practice problems was weakly associated with unproductive persistence in online maths practice](short-consistent-delays-associated-wheel-spinning.md) — related
+- [Persistent students who asked for more than one answer-giving hint while leaving some problems without hints were more often stuck in unproductive persistence than persistent students overall](two-types-wheel-spinning-students-assistments.md) — a broader claim this one bears on

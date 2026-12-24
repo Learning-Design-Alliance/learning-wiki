@@ -48,7 +48,6 @@ Omnibus 2 × 2 repeated measures ANOVA with Time as the intra-group factor and g
 - [Self-rated competence was higher after a flipped-learning course than before it, with or without teacher feedback](fl-significant-perceived-competence-gains-both-groups.md) — related
 - [Self-reported resilience was higher after a flipped-learning course than before it, with or without teacher feedback](fl-significant-resilience-gains-both-groups.md) — related
 - [No statistically significant differences between the Feedback FL and Non-feedback FL groups at pre-test or post-test in resilience or perceived competence](no-feedback-fl-difference-pre-post-test.md) — related
-- [The EmMa course showed no significant effect on early childhood teachers' mathematical content knowledge](emma-no-effect-mck.md) — related
 - [A four-week stressful-constraints soccer program maintained resilience characteristics at follow-up, whereas the control group showed a significant decline](stressful-constraints-maintain-resilience-characteristics.md) — reports the opposite
 - [Repeated-measures ANOVA shows significant group-by-time interactions for all key physiological, stress, cognitive, well-being, and academic outcomes](anova-group-time-interaction-all-outcomes.md) — reports the opposite
 - [Pre-to-post improvements over time were significant for all measures except the Stroop Test, and perceived stress decreased over time](active-breaks-time-effects-all-variables.md) — related

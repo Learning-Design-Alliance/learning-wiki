@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 25 studies (9 causal, 5 quant-synthesis, 5 theoretical, 3 associational, 2 review, 1 qualitative), `q1`–`q4` · 8 of 25 report an effect size · 31 claims rest on one study
+> **Evidence** · 35 claims (25 for, 9 mixed, 1 against) · 26 studies (10 causal, 5 quant-synthesis, 5 theoretical, 3 associational, 2 review, 1 qualitative), `q1`–`q4` · 9 of 26 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,7 @@ Behaviour, civic commitment, ethical reasoning, attitudes, achievement and what 
 
 - [Students' perceptions of ethicality and of rule compliance were strongly and positively correlated, with rule ratings consistently higher than ethicality ratings](../claims/ethicality-and-rule-compliance-perceptions-strongly-correlated.md) [~W]
 - [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
+- [School-level absenteeism was lower in schools randomly assigned to the Positive Action program than in control schools in both Hawai'i and Chicago](../claims/positive-action-reduces-absenteeism.md) [+W]
 
 ## Related Principles
 - [Social-Emotional Learning (pattern)](../patterns/social-emotional-learning.md) — explicit teaching of named social and emotional skills; overlaps with character education programmes, owns the skill sequence

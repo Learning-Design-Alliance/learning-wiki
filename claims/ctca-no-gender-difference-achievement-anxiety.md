@@ -51,3 +51,4 @@ Multivariate and univariate tests on the post-posttest scores of the two CTCA gr
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](no-gender-difference-practical-presentations-achievement.md) — related
 - [CTCA outperformed the traditional lecture method on delayed-posttest achievement in electrochemistry among Nigerian senior secondary students](ctca-outperforms-lecture-electrochemistry-achievement.md) — related
 - [CTCA in face-to-face and blended modes lowered chemistry learning anxiety more than the traditional lecture method](ctca-reduces-chemistry-learning-anxiety.md) — related
+- [Nigerian secondary students whose electrochemistry lectures were supplemented with songs scored slightly higher on a test four weeks later than students whose lectures were supplemented with computer animation](lmm-higher-retention-than-lmc-electrochemistry.md) — related

@@ -49,8 +49,7 @@ Descriptive statement from the report's summary page: the publication documents 
 ## Related Claims
 - [Oklahoma educators received value-added results in spring 2016 based on instruction provided in the 2014–2015 school year](oklahoma-tle-value-added-results-spring-2016.md) — related
 - [Mathematica designed a method to identify effective schools for a consortium of 99 charter schools in 18 states and the District of Columbia in the project's first year.](charter-consortium-effective-school-identification-method.md) — related
-- [The report documents a value-added method combining nontechnical description of main features with data sources and technical statistical detail](dc-value-added-report-design-features.md) — related
-- [Value-added models were developed to estimate teachers' and schools' contributions to student achievement in Pittsburgh Public Schools](pittsburgh-vam-teacher-school-effectiveness-estimates.md) — related
+- [In Pittsburgh, value-added estimates from three years of teaching distinguished more mathematics teachers from average than one-year estimates (48% against 35% in grades 4-5, 52% against 38% in grades 6-8)](pittsburgh-vam-teacher-school-effectiveness-estimates.md) — related
 - [The Pittsburgh VAMs incorporate course-specific assessments, attendance, and course completion alongside state assessments](pittsburgh-vams-use-multiple-outcome-measures.md) — related
 - [Professional practice ratings, student surveys, and value-added measures each have the potential to differentiate teacher performance in Pittsburgh Public Schools](pittsburgh-three-measures-differentiate-teacher-performance.md) — related
 - [Mathematica developed and estimated VAMs for use in Phase 1 of the Pennsylvania evaluation pilot](mathematica-vam-technical-assistance-phase1.md) — related

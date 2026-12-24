@@ -45,8 +45,6 @@ Interview analysis of 24 network teachers in the Key Learnings section. All 24 "
 
 
 ## Related Claims
-- [Network learning spread beyond the network through a website, conference presentations, school and district sharing, and AIR-led professional learning communities](bmtn-external-spread-channels.md) — related
 - [PD support type and salience depends on a teacher team's current phase in the adaptive learning cycle](pd-support-salience-depends-on-adaptive-cycle-phase.md) — related
 - [First-cycle underperformance was attributed partly to student-generated questions that lacked detail and missed the patterns of the journal articles](question-quality-limited-first-cycle-outcomes.md) — related
 - [Instructional coaching provides individualized support adapted to teachers' needs and classroom contexts, in contrast to traditional professional development workshops](coaching-individualized-support-versus-workshops.md) — related
-- [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](small-pdsa-cycles-narrow-first-problem.md) — related

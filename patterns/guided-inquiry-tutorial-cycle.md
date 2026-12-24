@@ -14,7 +14,7 @@ grain_size: course
 # Guided-Inquiry Tutorial Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (17 for, 10 mixed, 1 against) · 24 studies (15 causal, 8 design, 1 qualitative), `q1`–`q3` · 2 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 25 studies (15 causal, 8 design, 2 qualitative), `q1`–`q3` · 2 of 25 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](../claims/comparison-cycles-sustained-method-changes.md) [~M]
 - [In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one](../claims/engineering-tutorial-reduces-engineering-errors.md) [+W]
 - [Physics graduate students' average score on questions asking them to work out the input signal from the output rose from roughly 40% before a simulation-based tutorial to over 80% after it](../claims/lockin-tutorial-predicting-input-gains.md) [+W]
+
+## Claims
+
+- [In one group of four college physics students, a worksheet's wording and the look of the tickertape strips appeared to support the mistaken idea that shorter strips took less time](../claims/contextual-features-stabilize-distance-time-inference.md) [~W]
 
 ## Related Patterns
 - [Peer Instruction](peer-instruction.md): a single conceptual question with an individual vote, discussion and revote, taking minutes. The tutorial cycle replaces it with a multi-item worksheet and a course-level rhythm.

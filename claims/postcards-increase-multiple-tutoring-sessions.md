@@ -46,7 +46,7 @@ Same randomized experiment with the outcome redefined as attending more than one
 
 ## Related Claims
 - [No postcard message type (information, framing, $5 or $10 incentive) outperformed the others in increasing tutoring take-up](no-difference-across-postcard-messages.md) — related
-- [The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years](takeup-heterogeneity-gender-class-year.md) — related
+- [Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond](takeup-heterogeneity-gender-class-year.md) — related
 - [Chatbot outreach increased supplemental instruction tutoring attendance by about two percentage points, mediating a small share of the grade effect](chatbot-increases-tutoring-attendance.md) — related
 - [Attendance at offered SI sessions is low and highly variable: on average 2.3 of 7 sessions, with 29% never attending](si-attendance-low-variable.md) — related
 - [Similar take-up among early and late course registrants suggests the postcard effect was not due to reduced procrastination](no-procrastination-channel-takeup.md) — related

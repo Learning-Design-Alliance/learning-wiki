@@ -79,3 +79,4 @@ Descriptive comparison of context misinterpretation error rates across modalitie
 - [AI performance on AP Physics FRQs degrades substantially on tasks requiring visual extraction, spatial inference, or integration across sub-parts, despite strong algebraic performance](llm-physics-errors-cluster-visual-spatial-tasks.md) — related
 - [Enabling reasoning in GPT-5.2 resolves physics-error items but not visual-error items, with non-monotonic degradation on visually demanding items](reasoning-depth-interaction-error-type.md) — related
 - [Student responses to equivalent physics questions show strong context dependence](context-dependence-physics-responses.md) — a narrower finding that bears on this claim
+- [Six multimodal AI models solved 34% to 58% of middle-school maths problems that depend on a figure, with no reliable difference detected between reasoning and non-reasoning models as groups](reasoning-mllms-higher-accuracy-image-required-math.md) — related

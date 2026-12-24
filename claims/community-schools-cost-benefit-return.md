@@ -45,6 +45,4 @@ The report's synthesis of 4 cost-benefit studies of community school initiatives
 
 
 ## Related Claims
-- [Cost analyses find community schools return $3 to $15 for every dollar spent](community-schools-return-on-investment.md) — related
-- [Early education investments generate $2 to $17 in returns for every dollar invested, with greater returns as children are followed further in life](early-education-investment-returns-two-to-seventeen-dollars.md) — related
 - [Cost-benefit analyses indicate PK-3 programs and practices exceed costs, with preschool returns of $4-$10 per dollar invested and grade retention showing a negative return](pk3-programs-cost-benefit-exceed-costs.md) — related

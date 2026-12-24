@@ -48,7 +48,6 @@ Focus group theme on potential improvement strategies. Participants suggested st
 - [Trainees identify personal factors — learning habits, personality and interests — as influences on SDL](personal-factors-shape-sdl-trainees.md) — related
 - [Medical trainees report inadequate understanding of the SDL concept and no dedicated instruction in it](trainees-lack-sdl-conceptual-understanding.md) — related
 - [Clinical students' SRL behaviour falls into five distinct patterns, all showing little-planned SRL behaviour and limited goal setting](five-patterns-clinical-srl-behavior.md) — related
-- [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](leverage-points-context-mindsets-learning-strategies.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Supportive organizational cultures enhance self-directed learning practices among healthcare professionals, whereas restrictive policies hinder them](organizational-culture-enhances-sdl-hcp.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related

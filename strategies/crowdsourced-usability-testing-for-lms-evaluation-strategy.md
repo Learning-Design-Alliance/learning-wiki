@@ -17,7 +17,7 @@ sources:
 # Use crowdsourced usability testing as a resource-efficient, statistically validated alternative to traditional testing when evaluating LMS platforms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends crowdsourced usability testing as an alternative evaluation method for learning management systems, on the grounds that it matched traditional testing in key-issue detection while greatly reducing cost. As the concluding remarks state: "Crowdsourced usability testing provides a statistically validated alternative to traditional methods, achieving comparable issue detection effectiveness while significantly reducing resource expenditure." It is implementable by recruiting distributed testers who perform identical recorded tasks.
@@ -40,9 +40,6 @@ The article recommends crowdsourced usability testing as an alternative evaluati
 
 ## Claims
 
-- [Crowdsourced LMS usability testing was costed at $10 a tester against $64 for lab testing, 6.4 times less, with the lab rate taken from literature and industry estimates](../claims/crowdsourced-testing-6-4x-cost-reduction.md) [+W]
-- [Crowdsourced and lab usability testing of LMS platforms did not differ significantly in the key issues they identified, though the article gives conflicting counts](../claims/key-issue-detection-parity-traditional-crowdsourced.md) [+W]
-- [Fifteen crowdsourced testers found 140 LMS usability issues where fifteen lab testers found 170, a difference the authors report as not statistically significant](../claims/lms-usability-issues-170-traditional-140-crowdsourced.md) [+W]
 
 ## Related Strategies
 

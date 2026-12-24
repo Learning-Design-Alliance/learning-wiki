@@ -46,3 +46,4 @@ Qualitative field notes and observations gathered daily during the study, plus i
 
 ## Related Claims
 - [Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise](high-fidelity-to-treatment-student-engagement-varies.md) — related
+- [Sixth graders taught short stories with a cognitive-oriented approach defended answers with text evidence better, and those taught with a reader-response approach wrote more varied responses](sre-approach-specific-task-effects.md) — related

@@ -71,3 +71,4 @@ Problems in the article itself, found on checking this page against it: The find
 - [Some studies found no significant difference between flipped and traditional instruction on achievement and other outcomes](flipped-learning-null-findings.md) — reports the opposite
 - [All 28 datasets show a positive relationship between flipped learning and success, statistically significant in 20 of them](flipped-learning-positive-in-all-28-datasets.md) — related
 - [Publication bias was detected in the Turkish flipped learning studies and correcting for it reduced the effect size from 1.068 to 0.713](publication-bias-turkish-flipped-learning-studies.md) — related
+- [Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication bias cut the pooled effect from g = 1.07 to 0.71](flipped-learning-publication-bias-turkey.md) — possibly the same claim (merge candidate)

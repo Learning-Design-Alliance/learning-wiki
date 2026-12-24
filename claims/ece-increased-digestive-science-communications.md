@@ -48,4 +48,3 @@ At semester end both groups (experimental n = 73, control n = 83 submissions cou
 ## Related Claims
 - [On the day after a physician-led ECE class, online self-directed learning accesses were about twice the control class's (237 vs 112, not tested), with no difference between groups from the first to the final class](ece-doubled-self-directed-learning.md) — related
 - [Classroom-setting ECE with physician involvement produced no significant difference in gastrointestinal physiology posttest scores or excellence rates versus flipped-classroom teaching](ece-classroom-posttest-no-difference.md) — related
-- [Secondary students taught the human digestive system with an animated instructional DVD significantly outperformed orally taught controls at all three Bauchi locations](animated-instructional-resource-outperforms-oral-teaching-bauchi.md) — related

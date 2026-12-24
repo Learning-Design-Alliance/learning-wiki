@@ -46,5 +46,4 @@ Weighted analysis by type of program, summarised in the text. Positive graduatio
 
 
 ## Related Claims
-- [Cost analyses find community schools return $3 to $15 for every dollar spent](community-schools-return-on-investment.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related

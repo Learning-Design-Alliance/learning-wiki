@@ -66,6 +66,5 @@ The same results section reports that scores "differed significantly between fem
 ## Related Claims
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [A pretest gender gap in self-efficacy (males higher) was no longer significant after hybrid simulation-based training](hybrid-sbt-closes-pretest-gender-gap-in-self-efficacy.md) — related
-- [Post-instruction gains held across gender subgroups (male and female)](remedial-instruction-gains-by-gender.md) — a broader claim this one bears on
 - [After simulation-based training, students report high satisfaction and self-confidence with no difference between genders](high-satisfaction-self-confidence-after-sbt.md) — related
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — related

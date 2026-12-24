@@ -38,7 +38,7 @@ The evaluated intervention is a set of coaching and support services delivered t
 
 ## Claims
 
-- [A random assignment study examined how providing coaching and support to schools to help them use student data to inform teachers' instruction affects teachers' practices and student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+M]
+- [In a randomized trial in 102 schools, half-time data coaches and support for using student data produced no detectable change in teachers' data use, teaching practices or student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+M]
 
 ## Related Elements
 

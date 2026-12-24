@@ -13,7 +13,7 @@ generated:
 # Minority Teachers of Illinois scholarship program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A state-run scholarship program that supports students of color enrolled in Illinois teacher-licensure programs to recruit a more racially diverse teaching workforce.
@@ -23,7 +23,6 @@ A state-run scholarship program that supports students of color enrolled in Illi
 
 ### Claims
 
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](../claims/service-scholarships-recruit-retain-when-generous.md) [+M] (evidence on service scholarships generally, not on this programme)
 
 ## Related Products and Programmes
 

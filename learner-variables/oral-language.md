@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 270 claims (175 show a difference, 50 mixed, 45 no difference) · 193 studies (100 causal, 32 associational, 30 review, 26 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 67 of 193 report an effect size · 262 claims rest on one study
+> **Evidence** · 275 claims (178 show a difference, 51 mixed, 46 no difference) · 198 studies (103 causal, 32 associational, 31 review, 27 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 68 of 198 report an effect size · 267 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -90,7 +90,7 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](../claims/recasts-supported-but-effectiveness-varies.md) [~M] — an instructional effect differs with it
 - [The potentially negative oral language effect of phonological awareness plus letter knowledge training is likely an artifact of the comparison condition, not the intervention](../claims/pat-lk-oral-language-negative-artifact-of-comparison.md) [~M] — instruction changes it
 - [Unpressured within-task planning improves accuracy only when attention is guided to form](../claims/unpressured-within-task-planning-form-focused-accuracy.md) [~M] — instruction changes it
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+M] — instruction changes it
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+M] — instruction changes it
 - [Waterford Early Reading Level One™ shows no discernible effects on preschool children's oral language](../claims/waterford-level-one-no-discernible-oral-language-effects.md) [-M] — instruction changes it
 - [World of Words produced a statistically significant medium effect on expressive vocabulary (Expressive One-Word Picture Vocabulary Test, 4th Edition; effect size 0.43) in a scaled-up 12-site study](../claims/world-of-words-expressive-vocabulary-significant.md) [+M] — instruction changes it
 - [Adolescent CI users perform weakest on connected discourse comprehension and abstract verbal reasoning subtests](../claims/ci-weak-connected-discourse-abstract-reasoning.md) [+M] — instruction changes it
@@ -307,6 +307,11 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Qualitative analysis of students' oral and written products indicated a shift from reproductive speech to constructive modelling of original, logically organized speech](../claims/qualitative-shift-reproductive-to-constructive-speech.md) [+W] — measured as an outcome of the instruction studied
 - [Receptive vocabulary gains were not moderated by linguistic background or gender](../claims/receptive-gains-not-moderated-by-bilingualism-or-gender.md) [+M] — measured as an outcome of the instruction studied
+- [Evidence on teaching school subjects through a non-native language is mixed for both language and subject learning, and results vary with students' proficiency, the setting and teachers' skill](../claims/moi-effectiveness-mixed-interacts-with-proficiency.md) [~W] — measured as an outcome of the instruction studied
+- [In single-subject studies of children with autism, spoken language taught through structured, discrete-trial teaching showed a higher average generalization score than language taught through naturalistic teaching](../claims/contrived-approaches-greater-generalization-pnd.md) [+W] — measured as an outcome of the instruction studied
+- [No reliable evidence was found that a metacognitive strategy course helped Iranian student teachers' spoken fluency more under one planning condition than another](../claims/no-interaction-metacognitive-awareness-planning-fluency.md) [-W] — measured as an outcome of the instruction studied
+- [Teenage learners of English who heard 14 words sung to a familiar melody recalled more of them than learners who heard the words spoken](../claims/musical-mnemonic-delayed-recall-trial.md) [+W] — measured as an outcome of the instruction studied
+- [The offer of Head Start raised receptive vocabulary and early numeracy more for dual language learners than for English-only children](../claims/head-start-larger-impacts-dual-language-learners.md) [+W] — an instructional effect differs with it
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

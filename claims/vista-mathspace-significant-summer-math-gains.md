@@ -48,4 +48,4 @@ Mathspace pilot study brief for Vista Unified, a pre-post benchmark analysis of 
 - [A matched-comparison analysis found no effect of the TenMarks summer program on NWEA MAP math scores](tenmarks-summer-no-effect-map.md) — related
 - [Students in the TEC Summer Learning Program showed a 20% pre-to-post gain in numeracy skills](tec-summer-20-percent-numeracy-gain.md) — related
 - [Nearly all teachers implemented the TEC Summer Learning Program as planned despite wide variation in program conditions](tec-summer-high-fidelity-despite-variation.md) — related
-- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills](tec-summer-17-percent-phonics-gain.md) — related
+- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)](tec-summer-17-percent-phonics-gain.md) — related

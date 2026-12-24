@@ -17,7 +17,7 @@ sources:
 # Embedded two-adult classroom: college instruction delivered on the high school campus with a familiar school-based adult present
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 OUSD delivers college courses on high school campuses during the school day, taught by Peralta instructors with an OUSD point person present—a dynamic some educators describe as team teaching. This "college comes to you" approach removes transportation barriers and integrates dual enrollment into students' daily schedules. During instruction the point person's presence provides students continuity and familiarity and gives instructors local knowledge and classroom management support. Point people scaffold students' agency, encouraging them to move from asking the point person questions to approaching the college instructor directly.
@@ -37,7 +37,6 @@ OUSD delivers college courses on high school campuses during the school day, tau
 - Engagement with college-level instruction and development of student agency and confidence
 
 ### Claims
-- [Students Identify Point Person Main Support](../claims/students-identify-point-person-main-support.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

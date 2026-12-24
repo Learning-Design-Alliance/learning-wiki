@@ -53,3 +53,4 @@ Descriptive participation analysis from the Consortium report on YOUmedia Chicag
 - [YOUmedia staff struggled at times to balance teen choice of activities with structured learning activities](youmedia-staff-tension-choice-versus-structured-learning.md) — related
 - [YOUmedia cultivates a sense of community among participating teens that drives engagement with digital media](youmedia-sense-of-community-drives-digital-media-engagement.md) — related
 - [Staff engagement with the social media platforms was variable, with tutors reviewing content mainly in face-to-face sessions](variable-staff-engagement-platforms.md) — related
+- [In a drop-in digital media center for teens at a Chicago library, most teens at any given time were socializing or gaming, and staff reported that many of them also joined workshops or made digital media](youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) — related

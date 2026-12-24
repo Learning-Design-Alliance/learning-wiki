@@ -50,4 +50,3 @@ Logistic regression analysis of all 851 applicants predicting enrollment from th
 - [The two enrolment generations differed only in motivation, with higher intrinsic motivation in the 2011/2012 generation (OR=1.47)](generations-differed-only-in-intrinsic-motivation.md) — related
 - [Students' grades are a more important predictor of college enrollment than ACT scores, which mainly constrain the selectivity of colleges attended](grades-predict-enrollment-more-than-act-chicago.md) — related
 - [Binary logistic regression shows psychological capital and academic motivation (and specifically self-efficacy and intrinsic motivation to experience stimulation) are protective: higher scores decrease the probability of non-high UAP](psycap-motivation-protective-logistic-regression.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related

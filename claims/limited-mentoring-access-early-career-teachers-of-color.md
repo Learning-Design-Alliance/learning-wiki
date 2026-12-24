@@ -49,3 +49,4 @@ Descriptive analysis of national teacher survey data on access to coaching and m
 - [New teachers who receive little mentoring are twice as likely to leave the classroom as well-mentored beginners](mentoring-halves-new-teacher-attrition.md) — related
 - [Mentors of color were especially valuable to apprentices of color, who wanted more intentional mentor matching](rtap-mentors-of-color-especially-valuable.md) — related
 - [High-quality induction and mentoring programs are reported to reduce new-teacher attrition, and early-career teachers without coaching are reported twice as likely to leave](mentoring-coaching-reduce-teacher-attrition.md) — related
+- [Interviewed teacher apprentices of color said time teaching in classrooms under a mentor was the most valuable part of their preparation, and that uneven mentoring weakened it](rtap-in-classroom-experience-most-valued.md) — related

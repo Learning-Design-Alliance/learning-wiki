@@ -49,3 +49,6 @@ Problems in the article itself, found on checking this page against it: The text
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — reports the opposite
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — reports the opposite
 - [Hands-on activities are the school science activities meeting the highest degree of learner interest](hands-on-activities-highest-science-interest.md) — related
+- [In a meta-analysis of Sub-Saharan African evaluations, pedagogical programmes built on procedural learning had a very large pooled effect on learning, while no reliable effect was detected for inquiry-based learning](pedagogical-interventions-0-862-sd-higher.md) — possibly the same claim (merge candidate)
+- [In a meta-analysis of 60 Sub-Saharan African evaluations, interventions that changed teaching methods had the largest pooled effect on learning, ahead of longer school days and comprehensive equity programmes](ssa-highest-effect-intervention-types.md) — related
+- [In a meta-analysis of Sub-Saharan African evaluations, providing school supplies had only a very small effect on learning, and no reliable effect was detected for school-based management or abolishing fees](ssa-lowest-effect-intervention-types.md) — related

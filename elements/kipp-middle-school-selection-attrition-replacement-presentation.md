@@ -38,7 +38,7 @@ A presentation by Mathematica researchers, published April 9, 2011, addressing "
 
 ## Claims
 
-- [KIPP middle schools' student attrition and replacement rates can be compared with those of nearby district-run schools using longitudinal student-level data.](../claims/kipp-middle-school-attrition-replacement-compared-district-schools.md) [+W]
+- [Cumulative attrition from KIPP middle schools (34%) was similar to that in nearby district schools (33% or 35%, depending on the comparison), while KIPP admitted fewer new students in grades 7 and 8](../claims/kipp-middle-school-attrition-replacement-compared-district-schools.md) [+W]
 - [The findings come from Mathematica's multiyear study of KIPP middle schools conducted for Arnold Ventures](../claims/kipp-multiyear-study-mathematica-arnold.md) [+M]
 
 ## Related Elements

@@ -54,4 +54,4 @@ Thematic coding of the stratified sub-sample's reflections; students also deline
 - [Post-interaction reflections reveal four preference themes: AI as formative learning aid, preference for human authority, conditional acceptance, and skepticism about educational impact](four-themes-post-evaluation-ai-reflections.md) — related
 - [Persistent challenges include feedback inaccuracy, learner overreliance, and limited transparency](customized-ai-writing-persistent-challenges.md) — related
 - [Professors held a hierarchy of acceptability for GenAI text processing: granular language tasks seen as legitimate, initial drafting viewed with skepticism](genai-text-processing-acceptability-hierarchy.md) — related
-- [Students' LLM knowledge concentrated at the Pattern/Predictive level, with few students articulating architecture or critical limitations](llm-knowledge-concentrated-pattern-predictive.md) — related
+- [Computing students' knowledge of LLMs was most often at the Pattern/Predictive level (143 of 283), with fewer describing architecture (76) and only four stating critical limitations](llm-knowledge-concentrated-pattern-predictive.md) — related

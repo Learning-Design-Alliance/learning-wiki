@@ -46,4 +46,3 @@ Further simulations (Appendix, Figs. 3-6) vary pretest and learning-rate beta pa
 
 
 ## Related Claims
-- [Unreliability in an outcome measure reduces the statistical power of treatment-control comparisons](unreliability-reduces-rct-statistical-power.md) — related

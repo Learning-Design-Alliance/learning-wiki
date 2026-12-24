@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 186 claims (116 for, 68 mixed, 2 against) · 127 studies (67 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 127 report an effect size · 178 claims rest on one study
+> **Evidence** · 188 claims (118 for, 68 mixed, 2 against) · 128 studies (68 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 128 report an effect size · 180 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -249,6 +249,8 @@ Information processing models are often criticized as overly linear and serial, 
 - [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](../claims/vr-attentional-guidance-lower-cognitive-load.md) [+M] — attached 2026-12-22 from Pingping Wen et al. (2024), which proposed "Biased competition theory as an account of attentional guidance in VR learning environments".
 - [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](../claims/working-memory-components-predict-cvs-performance.md) [~W] — attached 2026-12-23 from Laufs A-K et al. (2026), which proposed "Baddeley's multi-component model of working memory".
 - [Primary school children with four months of abacus training gained slightly more on a combined working memory score than children at schools without the training](../claims/abacus-training-children-slightly-larger-working-memory-gains.md) [+W] — attached 2026-12-23 from Ansah EE et al. (2025), which proposed "Abacus-based mental calculation as a visuospatial strategy".
+- [University students recalled more words from a 20-word list when each word was shown for 9 seconds rather than 3, whether or not the words were emotionally arousing](../claims/longer-exposure-improves-free-recall-no-interaction.md) [+W]
+- [University students recalled more words from a list of emotionally arousing words than from a list of less arousing words right after one study trial](../claims/high-arousal-words-recalled-better-free-recall.md) [+W]
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

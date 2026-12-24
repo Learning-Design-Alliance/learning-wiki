@@ -65,4 +65,3 @@ Qualitative observation of student responses gathered through the dynamic geomet
 
 ## Related Claims
 - [In a DGE limit-definition activity sequence, most students completed introduction and main activities but only one group (5.3%) completed the closure activity](dge-limit-activity-participation-pattern.md) — related
-- [Proof construction was more difficult than mathematical understanding tasks, with students showing seven recurring proof difficulties](proof-construction-harder-than-understanding.md) — a broader claim this one bears on

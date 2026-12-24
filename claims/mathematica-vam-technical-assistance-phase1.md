@@ -47,7 +47,7 @@ A descriptive statement printed on the publication page for the report, not a te
 
 
 ## Related Claims
-- [Value-added models were developed to estimate teachers' and schools' contributions to student achievement in Pittsburgh Public Schools](pittsburgh-vam-teacher-school-effectiveness-estimates.md) — related
+- [In Pittsburgh, value-added estimates from three years of teaching distinguished more mathematics teachers from average than one-year estimates (48% against 35% in grades 4-5, 52% against 38% in grades 6-8)](pittsburgh-vam-teacher-school-effectiveness-estimates.md) — related
 - [The paper tests two previously unevaluated VAM model variations: teacher-year level average peer characteristics and demographic variation in the lagged-achievement relationship](vam-two-novel-model-variations-tested.md) — related
 - [The working paper examines the sensitivity and precision of teacher value-added estimates under specifications differing in student-level, peer-level, and double-lagged achievement controls](vam-sensitivity-student-peer-controls-examined.md) — related
 - [Teacher value-added estimates are highly correlated across model specifications that differ in student and peer control variables](vam-estimates-highly-correlated-across-specifications.md) — related

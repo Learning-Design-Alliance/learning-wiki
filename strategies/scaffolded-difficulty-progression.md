@@ -12,7 +12,7 @@ generated:
 # Scaffolded Difficulty Progression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 16 studies (6 review, 5 causal, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 16 report an effect size
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 17 studies (7 review, 5 causal, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
 
 ## Description
 Scaffolded difficulty progression sequences instruction so that learners begin with simplified or partial versions of a task and move toward full complexity as competence develops. Difficulty is raised deliberately — through task complexity, novelty, support removal, or time pressure — and support ([Scaffolding](../principles/scaffolding.md), [Fading](../elements/fading.md)) is withdrawn in step with demonstrated mastery rather than on a fixed schedule.

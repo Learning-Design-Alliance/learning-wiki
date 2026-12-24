@@ -1,7 +1,7 @@
 ---
 type: claim
-title: EO 1110 significantly increased first-year completion of the quantitative reasoning (B4) requirement, roughly doubling completion among students needing additional support
-description: EO 1110 significantly increased first-year completion of the quantitative reasoning (B4) requirement, roughly doubling completion among students needing additional support
+title: "First-year completion of the quantitative reasoning (B4) requirement rose after EO 1110, from about 60 to 73 percent overall and from 25 percent to 59 and 49 percent among students needing support"
+description: "First-year completion of the quantitative reasoning (B4) requirement rose after EO 1110, from about 60 to 73 percent overall and from 25 percent to 59 and 49 percent among students needing support"
 id: eo1110-increased-first-year-b4-completion
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# EO 1110 significantly increased first-year completion of the quantitative reasoning (B4) requirement, roughly doubling completion among students needing additional support
+# First-year completion of the quantitative reasoning (B4) requirement rose after EO 1110, from about 60 to 73 percent overall and from 25 percent to 59 and 49 percent among students needing support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -37,7 +37,7 @@ Bracco, K. R., Barrat, V. X., Skjoldhorne, S., & Finkelstein, N. (2021). Student
 
 `q2 · i?` · `associational · r2`
 
-Cohort comparison of B4 (quantitative reasoning) GE completion in the first year using CSU Chancellor's Office enrollment data for the 2017 and 2018 cohorts. The report states support-designated students' completion "more doubled in the first year of implementation" of the new policy.
+Cohort comparison of B4 (quantitative reasoning) GE completion in the first year using CSU Chancellor's Office enrollment data for the 2017 and 2018 cohorts. The report states support-designated students' completion "more doubled in the first year of implementation" of the new policy. It also says the contrast between the two cohorts "does not illustrate a causal link" between the policy and the outcomes.
 
 > "whereas only 25 percent of the students in the 2017 cohort who were designated as “not college ready ” completed the B4 requirement in their first year, 59 percent of the students in the 2018 cohort who were designated as Cat egory III, and 49 percent of those designated as Category IV, completed the requirement."
 

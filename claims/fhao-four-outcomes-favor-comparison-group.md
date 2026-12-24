@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant
-description: Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant
+title: "Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant"
+description: "Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant"
 id: fhao-four-outcomes-favor-comparison-group
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant
+# Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The study reported differences favoring the comparison group on ethnic identity, civic attitudes and participation, and two measures of moral reasoning, with all WWC-calculated effects neither statistically significant nor substantively important. [→ What Works Clearinghouse 2006](#what-works-clearinghouse-2006)
+`q2 i?` The report's table shows differences favoring the comparison group on ethnic identity and two measures of moral reasoning; its text adds civic attitudes and participation, which the table shows favoring the program (+0.16), with all WWC-calculated effects neither statistically significant nor substantively important. [→ What Works Clearinghouse 2006](#what-works-clearinghouse-2006)
 
 ## Evidence
 
@@ -53,5 +53,4 @@ WWC table shows ethnic identity ES -0.19 (improvement index -7), moral reasoning
 - [In the RCT, the average effect across knowledge, attitudes, and values outcomes was substantively important (0.35) but not statistically significant, with several individual outcomes null](tgfdv-rct-average-effect-not-significant.md) — related
 - [The evidence base for Facing History and Ourselves is limited: only one of eight reviewed studies met WWC evidence standards, and it used a quasi-experimental rather than randomized design](fhao-limited-evidence-base-one-quasi-experiment.md) — related
 - [One item-level attitude finding, on teachers helping students who need extra help, was statistically significant in the randomized trial](lessons-in-character-teacher-help-item-significant.md) — related
-- [General work experience, not accounting-specific experience, was associated with higher levels of moral reasoning](work-experience-moral-reasoning.md) — related
 - [Implementation-year students scored higher than control students at post-test on four measures of ethical reasoning about values and policy](cl-post-test-reasoning-gains-dialogue-curriculum.md) — related

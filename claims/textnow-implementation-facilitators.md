@@ -45,7 +45,6 @@ Process evaluation combining online surveys of coordinators (primary 64%, second
 
 
 ## Related Claims
-- [Close collaboration between principal preparation programs and districts is associated with more coordinated candidate preparation](program-district-collaboration-coherent-principal-preparation.md) — related
 - [The quality of the coach-athlete relationship as defined by the 4Cs is instrumental to performance success and wellbeing](4cs-quality-instrumental-performance-wellbeing.md) — related
 - [No specific coaching dosage is established as necessary; coaching outcomes appear more sensitive to coaching quality than dosage, with sustained duration favoring comprehensive coaching](coaching-dosage-quality-over-quantity.md) — related
 - [No reliable difference in reading comprehension was detected between pupils given TextNow one-to-one reading coaching across the move to secondary school and controls](textnow-null-overall-reading-comprehension-effect.md) — related

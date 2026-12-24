@@ -17,7 +17,7 @@ sources:
 # Recommendations for implementing MI-based environmental education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the findings, the article recommends that "the teachers should use this strategy in the environmental education in a separate course or in science and technology courses", that seminars and courses train teachers in the theory and practice, that teachers direct the process effectively to avoid student frustration, that teachers use all eight intelligence types where possible, and that environmental protection clubs and integrated environmental units be developed in elementary schools.
@@ -43,8 +43,6 @@ Based on the findings, the article recommends that "the teachers should use this
 
 ## Claims
 
-- [Seventh graders taught with a Multiple Intelligences strategy developed more positive environmental attitudes than peers taught by traditional methods](../claims/mi-strategy-higher-environmental-attitude.md) [+W]
-- [Seventh graders taught environmental topics with a Multiple Intelligences strategy gained higher environmental awareness knowledge scores than peers taught by traditional methods](../claims/mi-strategy-higher-environmental-awareness-knowledge.md) [+W]
 
 ## Related Strategies
 - 

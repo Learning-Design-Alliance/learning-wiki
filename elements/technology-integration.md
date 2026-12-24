@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 203 claims (108 for, 81 mixed, 14 against) · 173 studies (50 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 34 of 173 report an effect size · 199 claims rest on one study
+> **Evidence** · 214 claims (112 for, 85 mixed, 17 against) · 181 studies (57 causal, 28 review, 27 associational, 25 qualitative, 23 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 37 of 181 report an effect size · 210 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -228,6 +228,17 @@ Technology integration is the element in which digital tools are used in direct 
 - [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](../claims/ai-efl-academic-gain-significant.md) [+W] — attached 2026-12-23 from Yassin B et al. (2026), which proposed "Blended AI-enhanced instructional condition for undergraduate EFL (ChatGPT, Grammarly Premium, pronunciation apps, AI discussion board)".
 - [A physics class using an AI chatbot in study groups had a larger gain in self-rated self-efficacy than a conventionally taught class (N-gain 0.57 vs 0.32), with no significance test](../claims/ai-chatbot-study-group-higher-n-gain-self-efficacy.md) [+W] — attached 2026-12-23 from Maulia et al. (2026), which proposed "AI chatbots embedded in study group learning for class X renewable energy physics".
 - [Year 1 pupils given ABRA, on computer or on paper, scored higher in reading than pupils given usual literacy teaching (0.14 and 0.23 SD)](../claims/abra-ict-two-months-literacy-progress.md) [~W]
+- [High-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website reported more interest in biology than those taught conventionally](../claims/eav-biology-website-improved-interest-high-achievers.md) [+W]
+- [No reliable difference in critical thinking disposition gains was detected between ninth-graders taught logic with contextualized courseware, with or without a teacher, and those taught by a teacher only](../claims/ctd-progress-no-group-difference-teacher-only-largest-gain.md) [-W]
+- [Grade 7 students in schools randomly assigned to ASSISTments online maths homework scored about 10 points higher on the TerraNova maths test than students in schools keeping their usual homework](../claims/assistments-main-effects-treatment-and-gender.md) [~W]
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](../claims/dg-approach-raises-student-geometry-achievement.md) [+W]
+- [Eleven South African high schools showed no reliable change in school-leaving mathematics scores, pass rates or higher-level enrolment from before to after receiving computer labs with mathematics software](../claims/khanya-intervention-no-significant-change-mean-student-scores.md) [-W]
+- [Low-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website scored higher on a knowledge test than those taught conventionally, though they had also started somewhat ahead](../claims/eav-biology-website-improved-knowledge-low-achievers.md) [~W]
+- [Preschoolers whose teachers used a structured PBS KIDS media-based mathematics supplement scored slightly higher on a test of the supplement's content than those whose teachers got the same technology without the curriculum, and than those taught as usual](../claims/transmedia-math-supplement-sba-beats-technology-media.md) [+W]
+- [Across only 11 effect sizes, LLM use was associated with larger gains in communication and collaboration in interventions over eight weeks (g = 1.204), with no reliable gain detected under four weeks or with contextual learning](../claims/socialisation-moderators-duration-strategy.md) [~W]
+- [Geometry teachers' conjecturing and proving scores rose slightly over a one-week summer institute, and no reliable difference in gain was detected between training with dynamic geometry software and training without technology](../claims/dg-pd-improves-teacher-conjecturing-proving-knowledge.md) [-W]
+- [No reliable difference in overall essay scores was detected between ESL students taught writing online and those taught the same lessons in class, and both groups improved](../claims/online-lms-writing-instruction-equivalent-gains.md) [~W]
+- [Across 123 effect sizes, LLM use raised knowledge and skill outcomes more when the LLM acted as tutor (g = 0.902) or partner (g = 0.842) than as a tool (g = 0.436), and most in interventions over eight weeks (g = 1.024)](../claims/qualification-moderators-role-duration.md) [+W]
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

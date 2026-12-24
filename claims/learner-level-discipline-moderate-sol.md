@@ -70,3 +70,4 @@ Mixed-effects moderator analysis on discipline in the synchronous vs. asynchrono
 - [Synchronous online learning does not significantly improve affective outcomes compared with asynchronous online learning (g = 0.32, p = .051)](sol-asynchronous-affective-null.md) — related
 - [Synchronous online learning does not significantly improve affective outcomes compared with face-to-face learning (g = 0.20, p = .34)](sol-f2f-affective-null.md) — related
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
+- [A meta-analysis detected no reliable difference between live online and face-to-face learning, on either cognitive outcomes (four studies) or affective outcomes (five studies)](sol-face-to-face-no-difference.md) — related

@@ -47,3 +47,4 @@ The article's historical account states that in 1992 the SEDC introduced a funct
 
 ## Related Claims
 - [Most teachers in China's middle schools used traditional grammar-focused methods in the late 1980s](china-middle-school-teachers-used-traditional-methods-late-1980s.md) — related
+- [English teachers asked to teach communicatively often knew the theory but not how to put it into practice, and kept to grammar-focused teaching](micro-teacher-qualifications-hinder-clt-implementation.md) — related

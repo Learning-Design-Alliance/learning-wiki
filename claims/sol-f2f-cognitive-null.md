@@ -47,3 +47,4 @@ Random-effects meta-analysis of four studies comparing synchronous online with f
 ## Related Claims
 - [Synchronous online learning does not significantly improve affective outcomes compared with face-to-face learning (g = 0.20, p = .34)](sol-f2f-affective-null.md) — related
 - [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — related
+- [A meta-analysis detected no reliable difference between live online and face-to-face learning, on either cognitive outcomes (four studies) or affective outcomes (five studies)](sol-face-to-face-no-difference.md) — possibly the same claim (merge candidate)

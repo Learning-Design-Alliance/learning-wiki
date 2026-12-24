@@ -18,7 +18,7 @@ sources:
 # Observation/Shadowing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (16 for, 16 mixed) · 35 studies (10 causal, 7 review, 5 quant-synthesis, 4 theoretical, 3 associational, 3 qualitative, 3 design), `q1`–`q4` · 4 of 35 report an effect size · 28 claims rest on one study
+> **Evidence** · 33 claims (17 for, 16 mixed) · 37 studies (10 causal, 8 review, 5 quant-synthesis, 4 qualitative, 4 theoretical, 3 associational, 3 design), `q1`–`q4` · 4 of 37 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,7 @@ What the observer can describe, what they can explain, their confidence, their o
 - [In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation](../claims/squ-trainers-encouraged-peer-observation-and-same-day-feedback.md) [+W]
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](../claims/wave2-paired-lvo-advantages.md) [~W]
 - [The association between structured perioperative observation and the primary outcome remained significant after adjustment for covariates in a linear mixed-effects model](../claims/mixed-effects-adjusted-structured-observation-effect.md) [+W]
+- [Two primary teachers interviewed after watching mathematics lessons open with a challenging task said it showed them what students could do before any teaching](../claims/task-first-authentic-assessment.md) [+W]
 
 ## Related Principles
 - [Mentoring/Coaching](mentoring-and-coaching.md) — observation and shadowing are often most effective when paired with guided interpretation from a mentor or coach.

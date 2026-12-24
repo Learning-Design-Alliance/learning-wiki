@@ -46,7 +46,6 @@ The WWC's own synthesis across reviewed studies. The potentially positive rating
 
 ## Related Claims
 - [ALAS increases the likelihood that high-risk students stay on track to graduate on time at the end of the intervention](alas-progressing-in-school-positive-end-of-intervention.md) — a narrower finding that bears on this claim
-- [ALAS effects on progressing in school and completing school fade or are non-significant after the intervention](alas-progressing-completing-null-follow-up.md) — related
+- [After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)](alas-progressing-completing-null-follow-up.md) — related
 - [Adult advocacy interventions show promising but variable effects on staying in and progressing in school](adult-advocacy-mixed-effects-staying-in-school.md) — a broader claim this one bears on
 - [ALAS effects on staying in school are not statistically significant two years after the intervention ends](alas-staying-in-school-null-follow-up.md) — related
-- [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — a broader claim this one bears on

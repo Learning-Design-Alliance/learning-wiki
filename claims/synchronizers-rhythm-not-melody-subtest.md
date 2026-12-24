@@ -48,3 +48,4 @@ One-way ANOVA on Gordon's AUDIE music perception d' scores comparing Synchronize
 - [Preschoolers who synchronize well to a beat outscore poor synchronizers on phonological awareness, auditory short-term memory, and rapid automatized naming](synchronizers-outperform-nonsynchronizers-preliteracy.md) — related
 - [Synchronizers show higher phase-locking consistency than Non-synchronizers, especially from transition to steady-state and at higher frequencies](synchronizers-phase-locking-consistency.md) — related
 - [Ten weeks of daily 5-minute teacher-delivered rhythm training improves kindergartners' synchronization but not rhythm discrimination](rhythm-training-improves-synchronization-only.md) — related
+- [Pupils in grades 5 to 7 taught one song with computer-played multi-part accompaniment sang its melody and rhythm more accurately afterwards than pupils taught it with a block flute](notation-vocalization-program-improves-melody-singing.md) — related

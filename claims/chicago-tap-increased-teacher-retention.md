@@ -49,6 +49,6 @@ Retention comparison between Chicago TAP schools and comparison schools from the
 - [Chicago TAP did not fully implement its performance-based pay or value-added components as intended](chicago-tap-incomplete-implementation-pay-value-added.md) — related
 - [TAP teachers were five percentage points more likely to return to their schools than non-TAP teachers](tap-raises-teacher-retention-five-points.md) — related
 - [Chicago TAP did not raise student math or reading scores overall during the four-year rollout in Chicago Public Schools](chicago-tap-no-student-achievement-impact.md) — related
-- [Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results](chicago-tap-year-two-impact-evaluation.md) — related
+- [After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools](chicago-tap-year-two-impact-evaluation.md) — related
 - [Chicago TAP increased the amount of mentoring, promotion opportunities, and compensation in participating schools relative to non-TAP schools](chicago-tap-increased-mentoring-promotion-compensation.md) — related
 - [Teachers in TAP schools reported significantly more mentoring and support than peers in similar non-TAP schools](tap-increases-reported-mentoring-support.md) — related

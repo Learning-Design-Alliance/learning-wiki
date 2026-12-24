@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SBLE presence is unrelated to learning outcomes including achievement, proficiency, and attendance
-description: SBLE presence is unrelated to learning outcomes including achievement, proficiency, and attendance
+title: "No statistically significant relationship was found between school-based law enforcement and students' achievement, proficiency or attendance"
+description: "No statistically significant relationship was found between school-based law enforcement and students' achievement, proficiency or attendance"
 id: sble-unrelated-learning-outcomes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# SBLE presence is unrelated to learning outcomes including achievement, proficiency, and attendance
+# No statistically significant relationship was found between school-based law enforcement and students' achievement, proficiency or attendance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`

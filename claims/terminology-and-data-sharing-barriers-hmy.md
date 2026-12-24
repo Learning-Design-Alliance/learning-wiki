@@ -67,7 +67,6 @@ Washington interviews. A child welfare agency administrator reports that formal 
 ## Related Claims
 - [In both Colorado and Washington, youth in foster care and youth experiencing homelessness are consistently prioritized in policy and practice, while migrant and justice-involved youth remain less reliably supported](hmy-foster-homeless-prioritized-migrant-justice-overlooked.md) — related
 - [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](colorado-deinstitutionalization-incentives-declined-placements.md) — related
-- [Districts use no consistent way of referring to English Learner programs and their offices](no-consistent-el-program-terminology.md) — related
 - [Insufficient data systems, LCFF funding limits, transportation barriers, and child welfare capacity constraints impede coordinated support for students in foster care](foster-care-coordination-challenges.md) — related
 - [Instruments show conceptual inconsistency: the same terms label different competence aspects, and disciplinary origin does not significantly correlate with definition or terminology choice](inconsistent-terminology-competence-aspects-autism-instruments.md) — related
 - [BTA implementation data are often partial, inconsistent, or unreliable, hindering accountability at scale](bta-data-collection-inconsistent-texas.md) — related

@@ -47,5 +47,3 @@ Post-test analysis in the quasi-experimental pressure study. The article states 
 ## Related Claims
 - [All three instructional methods reduced or shifted students' misconceptions about pressure-related topics](all-three-methods-reduced-pressure-misconceptions.md) — related
 - [Conceptual change texts produced the largest reduction in misconceptions about pressure among 11th-grade physics students, ahead of context-based and traditional instruction](conceptual-change-texts-most-positive-change-pressure.md) — related
-- [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — reports the opposite
-- [Conceptual change instruction reduced specific air pressure misconceptions more than traditional instruction](conceptual-change-reduces-specific-air-pressure-misconceptions.md) — reports the opposite

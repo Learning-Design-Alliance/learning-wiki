@@ -31,7 +31,7 @@ A Chicago Public Schools survey and composite reform index developed to measure 
 ### Claims
 
 - [Chicago elementary teachers are moderately positive about school reform, with about 60 percent agreeing their school is getting better since reform began](../claims/cps-teachers-moderately-positive-reform-1991.md) [+W]
-- [School size is the characteristic most related to teachers' reform and school-quality ratings, with small schools (350 students or fewer) rated most positively](../claims/small-schools-more-positive-reform-quality.md) [+W]
+- [Teachers in small schools (350 students or fewer) rated school reform and school quality most positively; size was the strongest predictor of reform ratings, while earlier achievement mattered as much for quality ratings](../claims/small-schools-more-positive-reform-quality.md) [+W]
 - [Teachers report very high self-perceived competence and efficacy that are virtually unrelated to their schools' prior achievement levels](../claims/teacher-competency-efficacy-unrelated-achievement.md) [+W]
 - [Between 1991 and 1994, elementary teachers' test-preparation time increased and responses converged toward moderate agreement on reform items](../claims/test-prep-hours-increased-1991-1994.md) [+W]
 - [Chicago elementary teachers spent an estimated 155,464 hours preparing students for standardized tests in 1990-1991](../claims/test-preparation-hours-chicago-1990-91.md) [+W]

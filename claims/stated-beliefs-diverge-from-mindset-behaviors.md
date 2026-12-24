@@ -66,5 +66,4 @@ Comparison of additional question Set 2 (e.g., learning improved when classes co
 
 ## Related Claims
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
-- [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](positive-mindsets-better-behaviors-grades.md) — related
 - [A single student's interview dialogue can contain both fixed-mindset-aligned and growth-mindset-aligned descriptions of physics challenge, so student talk does not neatly fit one mindset category](mixed-mindset-dialogue-within-interviews.md) — related

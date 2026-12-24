@@ -13,7 +13,7 @@ generated:
 # Social Presence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (37 for, 18 mixed, 1 against) · 57 studies (16 causal, 12 associational, 9 review, 8 qualitative, 6 design, 3 quant-synthesis, 3 theoretical), `q1`–`q3` · 13 of 57 report an effect size · 47 claims rest on one study
+> **Evidence** · 58 claims (37 for, 19 mixed, 2 against) · 59 studies (16 causal, 12 associational, 10 review, 9 qualitative, 6 design, 3 quant-synthesis, 3 theoretical), `q1`–`q3` · 13 of 59 report an effect size · 49 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,8 @@ Perceived presence, participation, satisfaction, persistence and individual lear
 - [In interviews with 20 Israeli teachers, most emotional statements about online distance teaching were negative, expressing frustration, sadness, and detachment from students](../claims/online-teaching-emotional-negatives-dominate.md) [~W]
 - [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](../claims/facebook-course-engagement-perceptions.md) [+W]
 - [In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference](../claims/interacting-with-instructor-positive-effect-engagement-edutorcs.md) [+W]
+- [Most of 50 interviewed statistics students did not know their courseware had a peer community, and few clearly remembered its introduce-yourself activity](../claims/belonging-features-underused-lumen-community.md) [-W]
+- [In a review of 78 virtual reality studies, higher social presence tended to go with better learning outcomes and team performance, but could distract or add social pressure in large multi-user settings](../claims/social-presence-learning-outcomes-mixed.md) [~W]
 
 ## Related Principles
 - [Community of Inquiry](community-of-inquiry.md) — the parent framework situating social presence alongside teaching and cognitive presence

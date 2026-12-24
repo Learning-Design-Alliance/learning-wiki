@@ -37,7 +37,7 @@ Felix, H. R. T., Barbosa, G. F., da Costa e Silva, J., Rebouças, G. D. O. G., &
 
 `q2 · i?` · `causal · r1`
 
-Comparing the teachers' group map (Figure 5a) with the students' pre-test map (Figure 6a), the article finds that "students use criteria for concept association that differ from those used by the teachers"; semantic groups such as (OM, CO, OS) appear in the students' map.
+Comparing the teachers' group map (Figure 5a) with the students' pre-test map (Figure 6a), the article finds that "students use criteria for concept association that differ from those used by the teachers"; semantic groups such as (OM, CO, OS) appear in the students' map. The teachers' map comes from four physics teachers.
 
 > "Comparing Figures 5a and 6a, we see that students use criteria for concept association that differ from those used by the teachers."
 

@@ -65,3 +65,4 @@ ANOVA on time-based efficiency (items learned per minute) with factors of condit
 
 ## Related Claims
 - [ARTS yields higher post-test accuracy than the Atkinson algorithm apart from trials invested](arts-higher-posttest-accuracy-than-atkinson.md) — related
+- [Undergraduates learning African country locations gained more per practice trial when items were spaced by both accuracy and response time than under Atkinson's (1972) accuracy-based scheduling, immediately and a week later](arts-greater-trial-efficiency-than-atkinson.md) — a broader claim this one bears on

@@ -48,4 +48,3 @@ Mixed-effects regression comparing MCT C-scores by administration format (online
 - [Longer MCT completion time is associated with higher moral competence among medical students but not psychology students](completion-time-moral-competence-medical-students.md) — related
 - [Moral competence diverges by fifth year: psychology students score higher than medical students, with a significant field-by-year interaction](moral-competence-declines-medical-students-fifth-year.md) — related
 - [Trait anxiety is higher among medical than psychology students, with the gap larger in fifth year, though the field-by-year interaction is not statistically significant](medical-students-higher-trait-anxiety-than-psychology.md) — related
-- [ANOVA of post-test MCT scores across the four groups was statistically significant](anova-post-test-mct-significant.md) — related

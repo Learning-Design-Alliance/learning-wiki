@@ -17,7 +17,7 @@ sources:
 # Empirical example using data from a multi-armed education RCT
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article includes an empirical demonstration applying its design-based estimators to real data from a multi-armed education randomized controlled trial. As the abstract states, "An empirical example using data from a multi-armed education RCT demonstrates the issues." The example illustrates the variance adjustment and block-weighting issues the article identifies for multi-armed designs.
@@ -38,7 +38,6 @@ The article includes an empirical demonstration applying its design-based estima
 
 ## Claims
 
-- [Variance terms in multi-armed RCT estimators need slight adjustment under the finite-population framework, which can reduce precision](../claims/variance-adjustment-reduces-precision-multi-armed.md) [+W]
 
 ## Related Elements
 

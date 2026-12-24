@@ -54,4 +54,3 @@ In the four path models (N = 247), intrinsic value predicted emotional engagemen
 - [Intrinsic interpersonal motivation positively predicts emotional engagement, but not behavioral or cognitive engagement, in collaborative learning](intrinsic-motivation-predicts-emotional-engagement-only.md) — related
 - [Utility value is associated with cognitive engagement only among the five engagement dimensions](utility-value-cognitive-engagement-only.md) — related
 - [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](ai-integrated-instruction-self-determined-motivation-gains.md) — related
-- [In the structural model, VR-supported training significantly and positively predicted motivation (β = 0.38) and engagement (β = 0.45), which in turn predicted learning outcomes (β = 0.29 and β = 0.31).](structural-model-direct-effects-vr-motivation-engagement.md) — related

@@ -55,3 +55,6 @@ A qualitative meta-synthesis of 10 studies of curricular change in school Englis
 - [Teachers value physically active VFTs as flexible, cross-curricular teaching tools usable across subjects and lesson phases](vfts-flexible-cross-curricular-tool.md) — related
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](flexibility-in-uptake-gives-teachers-agency.md) — related
 - [Adoption of modeling instruction at the university level is impeded by lack of familiarity, resources, and suitable textbooks](modeling-adoption-impediments-university.md) — related
+- [School English teachers asked to adopt communicative curricula reported too little guidance on the change and too little suitable training to carry it out](macro-lack-guidance-inadequate-pd-hinders-implementation.md) — related
+- [Teachers adopting communicative English curricula reported difficulty when colleagues, students or administrators did not support the change and when materials were lacking or classes were large](meso-lack-support-infrastructure-hinders-implementation.md) — related
+- [English teachers asked to teach communicatively often knew the theory but not how to put it into practice, and kept to grammar-focused teaching](micro-teacher-qualifications-hinder-clt-implementation.md) — related

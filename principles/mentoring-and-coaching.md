@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 102 claims (59 for, 37 mixed, 6 against) · 84 studies (28 causal, 17 review, 12 associational, 12 qualitative, 8 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 12 of 84 report an effect size · 91 claims rest on one study
+> **Evidence** · 111 claims (62 for, 42 mixed, 7 against) · 88 studies (30 causal, 17 review, 13 associational, 13 qualitative, 8 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 13 of 88 report an effect size · 100 claims rest on one study
 
 ## Conditional relationship
 
@@ -209,6 +209,15 @@ Observed practice, the coached person's students' achievement, persistence, comp
 - [Past trials of MTP web-mediated coaching yielded moderate to large improvements in teacher implementation and teaching practices](../claims/mtp-past-trial-improvements.md) [+W]
 - [Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills](../claims/qualitative-factors-influencing-retention.md) [+W]
 - [In the TextNow trial, evaluators judged delivery better where coaches were trained, enthusiastic and committed and secondary schools worked closely with feeder primaries](../claims/textnow-implementation-facilitators.md) [~W]
+- [Most teachers in a technology coaching programme said their teaching improved, and those who saw the coaching as a voluntary, non-evaluative partnership reported more improvement](../claims/coaching-improves-classroom-challenge-categories.md) [~W]
+- [In three small randomised trials with accounting students, combined cognitive and behavioural group coaching raised grade point average relative to no coaching and the advantage held a semester later, while cognitive-only coaching lowered it at first](../claims/combined-cognitive-behavioural-coaching-superior.md) [+W]
+- [Six college students with ADHD or learning disabilities said coaching helped them plan, manage emotions and persist at tasks, but survey scores showed no significant difference from uncoached students](../claims/coaching-improves-executive-functioning-skills-six-ways.md) [~W]
+- [Interviewed teacher apprentices of color said time teaching in classrooms under a mentor was the most valuable part of their preparation, and that uneven mentoring weakened it](../claims/rtap-in-classroom-experience-most-valued.md) [~W]
+- [New teachers whose schools were randomly assigned to comprehensive induction received more mentoring than those with usual district support, yet their observed teaching was not better](../claims/cti-zero-effect-not-due-to-low-participation.md) [-W]
+- [Coding students who found an outside mentor after applying had higher odds of completing the course but lower odds of completing the apprenticeship, and those mentored before applying had lower odds of both](../claims/mentorship-timing-divergent-persistence-effects.md) [~W]
+- [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
+- [Rural science teachers valued coaches with classroom experience and flexible schedules, while their coaches also stressed knowing the subject](../claims/requisite-coach-characteristics-qualitative-findings.md) [+W]
+- [Rural science teachers and their coaches said teachers gain most from coaching when they are willing to engage, believe their students can adapt and know the basics of their subject](../claims/requisite-teacher-characteristics-qualitative-findings.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — coaching often operates through contingent support and gradual release.

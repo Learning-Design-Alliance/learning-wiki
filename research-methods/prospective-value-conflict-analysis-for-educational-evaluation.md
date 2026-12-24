@@ -18,7 +18,7 @@ sources:
 # Prospective value-conflict analysis for educational evaluation
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that evaluators apply the value-conflict taxonomy prospectively rather than only retrospectively. As the abstract puts it: "It is suggested to use the taxonomy before starting an evaluation." Working through the six value areas and the goal/means and qualitative/quantitative distinctions beforehand makes latent dilemmas, such as anonymity vs. administrative demands, visible before commitments are made.
@@ -29,7 +29,6 @@ The article recommends that evaluators apply the value-conflict taxonomy prospec
 - **Consider the implicit norms embedded in empirical evaluations of educational inequality**: Evaluations of inequality embed norms about which outcomes matter and for whom. The article proposes "consideration of the implicit norms that forms of evaluation set for the pursuit of equality in education," including "consideration of the potential reinforcement of inequality through the normativity of pursuing certain outcomes." Group-level indicators (e.g., explained variance by background) and individual-level learning-gain indicators embody different norms about what equality requires. (Louise Elffers et al. (2024))
 
 ### Claims
-- [The value-conflict taxonomy is applied to student rating of teaching at the University of Salzburg, surfacing conflicts such as bandwidth vs. fidelity](../claims/taxonomy-applied-salzburg-student-ratings.md) [+W]
 
 ## Related Research Methods
 -
@@ -62,7 +61,6 @@ The article recommends that evaluators apply the value-conflict taxonomy prospec
 - anticipating and managing value conflicts in evaluation design
 
 ### Claims
-- [Taxonomy Applied Salzburg Student Ratings](../claims/taxonomy-applied-salzburg-student-ratings.md) [+W]
 
 ## Related Principles
 - 

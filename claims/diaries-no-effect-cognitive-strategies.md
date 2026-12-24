@@ -49,3 +49,4 @@ Sixty pre-service science teachers in Turkey, in two randomly selected groups of
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](learning-diaries-strategy-identification-masters.md) — related
+- [Pre-service teachers who kept learning journals in an educational psychology course reported more reflective thinking and self-regulated learning afterwards than those taught traditionally](learning-journals-improve-reflective-thinking.md) — reports the opposite

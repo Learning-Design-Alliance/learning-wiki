@@ -73,7 +73,6 @@ The review reports this contrasting finding on slope's utility in early screenin
 - [Fluency interventions for older students show very small effects on rate and accuracy and virtually no effect on standardized comprehension](fluency-small-effects-older-readers.md) — related
 - [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — related
 - [The study collects concurrent validity evidence on the IRLA framework as a potential RTI screening tool](irla-concurrent-validity-screening-rti.md) — related
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](word-recognition-fluency-predicts-comprehension-grades-1-3.md) — related
 - [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — related
 - [Reading-related skills show significant individual differences in growth rates in kindergarten through grade 2 but not in grades 3 through 5](reading-growth-individual-differences-early-not-late-elementary.md) — related
 - [First-grade cognitive variables with December word identification fluency account for more than 50% of variance in reading comprehension five years later](cognitive-variables-predict-longterm-reading.md) — related

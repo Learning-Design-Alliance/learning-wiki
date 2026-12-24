@@ -45,7 +45,6 @@ Illustrative analysis described in the abstract. The author illustrates "an argu
 
 
 ## Related Claims
-- [Distributed blueprints with differing district pacing guides risk testing students on content they had no opportunity to learn](distributed-blueprint-otl-pacing-guide-challenge.md) — related
 - [Interpreting differences in school-aggregate test scores as real differences in school performance raises accuracy concerns even under routine schooling conditions, which the pandemic may exacerbate](aggregate-score-interpretation-accuracy-concerns.md) — related
 - [For classroom assessments of complex constructs such as learning progressions in math and science, test score use is more effectively conceptualized as part of a potential solution to a problem, or 'job-to-be-done'](score-use-as-job-to-be-done.md) — related
 - [Conventional higher-education assessment practices are argued to be flawed, compartmentalised, standardised and disadvantaging to many students](conventional-assessment-flawed-and-disadvantaging.md) — related

@@ -18,7 +18,7 @@ sources:
 # Knowledge Tracing as a Learner-Modeling Task
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 8 claims (5 for, 3 mixed) · 5 studies (4 design, 1 causal), `q1`–`q2` · 0 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 11 claims (6 for, 5 mixed) · 8 studies (7 design, 1 causal), `q1`–`q2` · 0 of 8 report an effect size · 11 claims rest on one study
 
 ## Description
 The survey defines knowledge tracing (KT) as a learner-modeling task over sequences of exercise interactions: "knowledge tracing aims to monitor students’ evolving knowledge states during the learning process and predict their performance on future exercises." Each interaction pairs an exercise, its knowledge concepts, a correctness label and side information, and the traced states can then be used to individualize students' learning schemes.
@@ -47,6 +47,9 @@ The survey defines knowledge tracing (KT) as a learner-modeling task over sequen
 - [SPARFA-Trace outperforms knowledge tracing in predicting responses for new learners in an OpenStax Tutor computer engineering course](../claims/sparfa-trace-beats-kt-new-learners.md) [~M] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
 - [In synthetic experiments, SPARFA-Trace concept knowledge state estimates become increasingly accurate over time and degrade as missing observations increase](../claims/sparfa-trace-synthetic-tracing-accuracy.md) [+W] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
 - [Truncating the contextual guess-and-slip training set yields significantly better prediction of future performance than the Dirichlet Priors approach in all three Cognitive Tutor data sets](../claims/contextual-trunc-beats-dirichlet-priors-three-tutors.md) [+W] — attached 2026-12-12 from Ryan S.J.d. Baker et al. (2008), which proposed "Contextual Guess and Slip: estimating guess and slip probabilities per action from contextual information".
+- [Spectral Bayesian Knowledge Tracing, which reads students' answers in runs of three and allows four states of knowledge, predicted answers in one math tutor dataset with 92% accuracy against 86 to 87% for standard Bayesian Knowledge Tracing](../claims/spectral-bkt-beats-standard-bkt-accuracy-kdd2010.md) [+W]
+- [Adding students' hint-taking to a knowledge-tracing model raised its accuracy in predicting correct answers by only about 0.2 AUC percentage points in two tutoring datasets](../claims/auxiliary-hint-task-improves-knowledge-tracing.md) [~W]
+- [Refining an expert's mapping of tutor questions to skills from student response data improved prediction of new students' answers in four of five maths tutoring datasets, by small margins](../claims/dafm-fine-tuned-improves-prediction-over-afm.md) [~W]
 
 ## Related Theories
 - Adaptive Learning

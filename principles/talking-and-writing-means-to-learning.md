@@ -36,7 +36,7 @@ sources:
 # Treat talking and writing as means to learning through dialogue-based, student-centered instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (42 for, 16 mixed) · 46 studies (20 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 1 design), `q1`–`q4` · 9 of 46 report an effect size · 53 claims rest on one study
+> **Evidence** · 59 claims (42 for, 17 mixed) · 47 studies (21 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 1 design), `q1`–`q4` · 9 of 47 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -188,6 +188,7 @@ Participation, willingness to speak, the reasoning in talk, written explanation,
 - [Teachers reported that LIT, a reciprocal teaching programme, encouraged debate, confidence and independent learning, but did not suit pupils with underlying cognitive issues](../claims/lit-teacher-views-benefits-and-limits.md) [~W]
 - [Group discussion as a pre-activity task has no significant effect on the writing ability of Iranian intermediate EFL learners](../claims/group-discussion-preactivity-no-significant-effect-writing.md) [~W]
 - [The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest](../claims/posttest-descriptive-means-not-significant.md) [~W]
+- [Intermediate EFL learners who made class magazines or wall newspapers scored higher in reading comprehension than learners taught with communicative language teaching, with no reliable difference between the two projects](../claims/tukey-both-project-groups-beat-control.md) [~W]
 
 ## Related Principles
 - [Adjust delivery to students' proficiency so language input is comprehensible during communicative reading activities](accessible-vocabulary-syntax.md)

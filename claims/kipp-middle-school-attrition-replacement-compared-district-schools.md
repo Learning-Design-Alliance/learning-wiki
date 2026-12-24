@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "KIPP middle schools' student attrition and replacement rates can be compared with those of nearby district-run schools using longitudinal student-level data."
-description: "KIPP middle schools' student attrition and replacement rates can be compared with those of nearby district-run schools using longitudinal student-level data."
+title: "Cumulative attrition from KIPP middle schools (34%) was similar to that in nearby district schools (33% or 35%, depending on the comparison), while KIPP admitted fewer new students in grades 7 and 8"
+description: "Cumulative attrition from KIPP middle schools (34%) was similar to that in nearby district schools (33% or 35%, depending on the comparison), while KIPP admitted fewer new students in grades 7 and 8"
 id: kipp-middle-school-attrition-replacement-compared-district-schools
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# KIPP middle schools' student attrition and replacement rates can be compared with those of nearby district-run schools using longitudinal student-level data.
+# Cumulative attrition from KIPP middle schools (34%) was similar to that in nearby district schools (33% or 35%, depending on the comparison), while KIPP admitted fewer new students in grades 7 and 8
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Longitudinal student-level data allow examination of entry and exit of students in KIPP middle schools and comparison of attrition and replacement rates with nearby district-run schools. [→ Ira Nichols-Barrer 2012](#ira-nichols-barrer-2012)
+`q2 i?` KIPP middle school students left before finishing eighth grade at about the same rate as students in nearby district schools; district schools generally admitted more new students in grades 7 and 8, though across all grades the share of new arrivals was similar. [→ Ira Nichols-Barrer 2012](#ira-nichols-barrer-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Ira Nichols-Barrer, Brian P. Gill, Philip Gleason, Christina Clark Tuttle. (2012
 
 `q2 · i?` · `associational · r?`
 
-The paper's own abstract describes an observational analysis of longitudinal, student-level data examining "the entry and exit of students in KIPP middle schools" and comparing attrition and replacement rates with nearby district-run schools. No effect sizes or statistics are printed in the available text.
+The paper's own abstract describes an observational analysis of longitudinal, student-level data examining "the entry and exit of students in KIPP middle schools" and comparing attrition and replacement rates with nearby district-run schools. Cumulative attrition was 34 percent at KIPP and 33 or 35 percent in district schools, depending on how the comparison group is defined, and varied widely among KIPP schools.
 
 > "Using longitudinal, student-level data, this working paper examines the entry and exit of students in KIPP middle schools, comparing KIPP's rates of attrition and replacement with rates in nearby district-run schools."
 

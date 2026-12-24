@@ -70,3 +70,5 @@ The protocol reports a subsequent RCT involving 12 classes (16 teachers) from 11
 - [The IY TCM program showed no significant effects on disruptive behavior or concentration problems in schools already implementing PBIS](iy-tcm-no-effect-disruptive-concentration.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — reports the opposite
 - [Teachers delivering Papilio-6to9 rate pupils' emotional and behavioural problems slightly lower after the programme, but not three months later](papilio-6to9-lower-teacher-rated-problems-not-sustained.md) — related
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student emotional regulation compared with a wait-list](iytcm-improves-emotional-regulation.md) — related
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iytcm-no-effect-disruptive-concentration.md) — related

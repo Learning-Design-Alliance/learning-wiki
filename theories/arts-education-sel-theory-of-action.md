@@ -17,7 +17,7 @@ sources:
 # Theory of action: art practices carry social-emotional components that, cultivated over time, build social-emotional competencies
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report's central framework holds that each large-scale art education process is composed of many small-scale art practices, and that each practice simultaneously contains a social-emotional component. As the authors state, "Each art practice has a social-emotional component; it is simultaneously an arts activity AND a social-emotional activity." Repeated social-emotional components accumulate into long-term social-emotional competencies, just as repeated art practices build art competencies. The framework is offered to help educators design arts experiences that intentionally leverage social-emotional development.
@@ -38,8 +38,6 @@ The report's central framework holds that each large-scale art education process
 
 ### Claims
 
-- [Artistic and social-emotional competencies are mutually reinforcing](../claims/artistic-sel-competencies-mutually-reinforcing.md) [+W]
-- [Existing arts-SEL research lacks the rigor to support strong empirical claims of direct causal contribution](../claims/arts-sel-evidence-base-rigor-gap.md) [-W]
 
 ## Related Theories
 

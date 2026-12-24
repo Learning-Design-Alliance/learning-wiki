@@ -49,3 +49,4 @@ Interaction-term analyses in the randomized trial examining whether impact varie
 - [Exploratory analyses suggest indirect effects of the improved home environment may be larger for children of older and non-depressed mothers](mediation-may-vary-by-maternal-characteristics.md) — related
 - [No significant sex differences in the pathways from maternal depressive symptoms to adolescent academic performance](no-sex-differences-maternal-depression-academic-pathways.md) — related
 - [The blended-delivery intervention did not significantly change children's language or cognition subscale scores or parenting attitudes](blended-reach-up-null-language-cognition-attitudes.md) — related
+- [No reliable differences in the benefits of a school social intervention for children with autism were detected by age, sex, IQ, language ability, autism symptoms, parent education or school poverty](schoolmax-no-moderation-demographics-iq-language-ses.md) — related

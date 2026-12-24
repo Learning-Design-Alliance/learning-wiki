@@ -45,3 +45,6 @@ Blocked randomized field trial with 435 recruited students in a summer credit re
 
 
 ## Related Claims
+- [Weekly messages telling parents what their child needed to improve raised course-credit earning in a summer credit recovery program, while no reliable effect was detected for positive messages; the trial could not show that one type beat the other](needs-improvement-messages-drive-credit-effect.md) — a narrower finding that bears on this claim
+- [Weekly teacher-written messages to parents produced no detectable change in teachers' ratings of student effort or in-class behavior in a summer credit recovery program](no-effect-teacher-effort-behavior-ratings.md) — related
+- [Assigning parents to receive weekly teacher-written messages about their child reduced class absences by 2.4 percentage points in a summer credit recovery program](teacher-parent-communication-reduces-absenteeism.md) — related

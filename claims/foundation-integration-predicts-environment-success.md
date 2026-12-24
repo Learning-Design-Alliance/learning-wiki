@@ -49,6 +49,5 @@ Theoretical argument in the Foundations section, illustrated with Figures 2a-2d 
 ## Related Claims
 - [The teacher's agency system reached dynamic stability at the edge of chaos in the final period](agency-reaches-edge-of-chaos-stability.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — related
 - [Leadership practices, teacher competence, and innovation culture collectively determine the success or failure of AI integration initiatives](three-drivers-determine-ai-integration-success.md) — related
 - [Effective learning environments depend on the interaction of four overlapping frames rather than their compartmentalization](four-learning-environment-frames-interact.md) — a narrower finding that bears on this claim

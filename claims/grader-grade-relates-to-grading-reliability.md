@@ -67,3 +67,4 @@ Observational analysis of grading residuals against gradee grade (Figure 2c) in 
 ## Related Claims
 - [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
 - [Ranking-based evaluation is more reliable and less manipulable than numeric rating, whose scores are noisy, inflated, and inconsistent](ranking-more-reliable-than-rating-peer-grading.md) — related
+- [Adjusting MOOC peer grades for each grader's bias and reliability cut grading error by 33% and 31% on two course offerings, compared with taking the median of four peer grades](probabilistic-peer-grading-reduces-rmse-over-30-percent.md) — related

@@ -53,3 +53,4 @@ GLM Univariate ANCOVA with classroom type as covariate among 290 lower-track non
 - [A majority of non-leisure readers report enjoying reading in general (59% lower track, 69% higher track)](non-leisure-readers-still-enjoy-reading.md) — related
 - [Mental imagery shows no direct relation to school achievement among non-leisure readers, though a ceiling effect limits this null finding](mental-imagery-no-achievement-relation-ceiling.md) — related
 - [Only a minority of Dutch seventh graders read for leisure, with lower prevalence in the pre-vocational track (19.5%) than the pre-academic track (32.5%)](leisure-reading-minority-dutch-seventh-graders.md) — related
+- [Girls outscored boys in reading among seventh graders in the comparison group but not among those assigned self-affirmation writing, a result that did not hold in every analysis](self-affirmation-erased-female-reading-advantage.md) — related

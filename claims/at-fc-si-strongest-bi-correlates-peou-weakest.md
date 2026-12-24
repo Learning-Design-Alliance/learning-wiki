@@ -73,3 +73,4 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
+- [College students who expect generative AI to help their performance more strongly intend to use it (pooled r = 0.389), while the pooled association for expected ease of use is smaller (r = 0.259)](performance-expectancy-second-genai-intention.md) — related

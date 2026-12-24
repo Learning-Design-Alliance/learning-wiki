@@ -17,7 +17,7 @@ sources:
 # Use chatbots as a supplementary medium for independent and classroom-integrated pronunciation practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends chatbots as an effective supplementary medium in English language learning, used for pronunciation practice both independently and integrated with classroom learning. In the study, the drill-and-practice chatbot supplemented conventional instruction for eighth-graders and produced measurable pronunciation gains, suggesting further development and integration of chatbot technology in language education.
@@ -39,7 +39,6 @@ The article recommends chatbots as an effective supplementary medium in English 
 ## Claims
 
 - [Eighth graders who practised pronunciation with a drill chatbot for three sessions gained about as little as a conventionally taught class (N-Gain 0.25 vs 0.21)](../claims/drill-practice-chatbot-improves-pronunciation-low-ngain.md) [+W]
-- [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](../claims/chatbot-raises-efl-oral-expression-posttest.md) [+M]
 - [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](../claims/vbc-student-perceptions-interviews-explored.md) [+W]
 
 ## Related Strategies

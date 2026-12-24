@@ -49,3 +49,4 @@ Same intent-to-treat OLS analysis of RISE posttests in the randomized trial. The
 
 ## Related Claims
 - [Behavioral engagement, measured by STARI workbook completion, mediated treatment effects on word recognition, comprehension efficiency, and morphological awareness](behavioral-engagement-mediation-stari-reading.md) — related
+- [A year of STARI, a supplementary reading programme for struggling middle school readers, made no reliable difference to scenario-based reading comprehension in a randomised trial (d = .11, p = .057)](stari-itt-improves-gisa-comprehension.md) — related

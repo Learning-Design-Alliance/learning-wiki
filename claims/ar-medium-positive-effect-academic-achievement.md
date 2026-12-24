@@ -51,3 +51,4 @@ Meta-analysis of 16 experimental studies (2007-2017, SSCI journals) comparing AR
 - [A meta-analysis of three differentiated-instruction studies reports a pooled effect of 0.729 on academic achievement whose 95% confidence interval (−3.66 to 5.12) spans zero](di-medium-positive-effect-academic-achievement.md) — related
 - [Creative thinking techniques (CTT) show a large positive effect on academic success (REM ES = 1.501)](ctt-large-effect-academic-success.md) — related
 - [Reconfigured teaching strategy subtopics yield a pooled effect size of ES = 0.497, a medium effect on student achievement](reconfigured-teaching-strategies-pooled-medium-effect.md) — related
+- [Across 15 comparison studies, augmented reality applications in education had a medium positive average effect (g = 0.677) on achievement, motivation and attitude outcomes pooled together](ar-applications-education-medium-positive-effect.md) — related

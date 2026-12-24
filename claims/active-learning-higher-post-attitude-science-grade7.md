@@ -46,4 +46,3 @@ Pretest-posttest control group experiment; 20 students per group taught by the s
 
 ## Related Claims
 - [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — related
-- [Seventh graders taught with a Multiple Intelligences strategy developed more positive environmental attitudes than peers taught by traditional methods](mi-strategy-higher-environmental-attitude.md) — related

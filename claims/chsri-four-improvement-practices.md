@@ -55,9 +55,7 @@ Cross-case qualitative analysis of three high-performing CHSRI schools based on 
 - [The OBC model benefits from clearly defined roles and shared responsibilities across district, school, and provider teams.](obc-clear-roles-shared-responsibility.md) — a narrower finding that bears on this claim
 - [Few schools used 5Essentials data for improvement, citing opaque data, principal-focused measures, and lack of district-wide strategy](few-schools-use-5essentials-data-improvement.md) — related
 - [Differences favoring CHSRI teachers on facilitators of instructional improvement were small and mostly not statistically significant](chsri-facilitators-instructional-improvement-null.md) — related
-- [Improvement teams with representation from teachers, principals, and district leadership gained broader buy-in than teams missing any level](cross-level-team-composition-buy-in.md) — related
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
-- [Schools with distinct educational models show positive achievement effects when they feature small size, personalization, positive relationships, and educator collaboration](model-schools-common-features.md) — related
 - [Teacher performance goals are often focused on attaining measurable student achievement or learning targets](teacher-goals-focused-on-measurable-student-targets.md) — related
 - [Schools implementing MTSS demonstrate the framework's hallmarks, including stronger collaboration, data use, and aligned improvement initiatives](kansas-mtss-strong-implementation-hallmarks.md) — related
 - [Collaborative leadership and practice can create conditions for improving student learning, with social capital and teacher-peer learning explaining the link to achievement](collaborative-leadership-social-capital-achievement.md) — a broader claim this one bears on

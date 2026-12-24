@@ -49,3 +49,4 @@ Qualitative analysis of responses to item 3, a position-time graph interpretatio
 - [Students had difficulty interpreting motion diagrams, assuming speed is proportional to acceleration](difficulty-interpreting-motion-diagrams.md) — related
 - [After instruction, students still had difficulty distinguishing between speed and acceleration when interpreting velocity-time graphs](difficulty-distinguishing-speed-and-acceleration-vt-graph.md) — related
 - [Students tend to treat potential energy vs. position graphs as position vs. time graphs, reading velocity from the slope](students-treat-ped-as-position-time-graph.md) — related
+- [When studies of K-12 graphing report conceptual difficulties, the most common are connecting the graph to the STEM concept it shows and interpreting the data](theoretical-difficulties-concept-connection-interpretation.md) — related

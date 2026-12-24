@@ -49,3 +49,4 @@ ICCs were examined for items flagged as DIF in all method-by-purification condit
 - [The ICC and LDF methods identify substantially different sets of items as exhibiting DIF on a state science performance assessment](icc-and-ldf-methods-identify-different-dif-items.md) — related
 - [Lord's chi-square identified more DIF items than Raju's unsigned area in the without-purification condition](lords-chi-square-flags-more-dif-items-than-raju-ua.md) — related
 - [Three AIMS items showed differential item functioning across time and two items misfit the Rasch model, pointing to problematic wording](aims-dif-and-misfit-items-s5-h2.md) — related
+- [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](ldf-identifies-seven-absolute-dif-items.md) — related

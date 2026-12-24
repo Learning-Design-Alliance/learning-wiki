@@ -12,7 +12,7 @@ generated:
 # Guided Inquiry
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 23 studies (8 causal, 6 quant-synthesis, 5 review, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 23 report an effect size
+> **Evidence** · 6 claims (5 for, 1 mixed) · 24 studies (8 causal, 6 quant-synthesis, 6 review, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 24 report an effect size
 
 ## Description
 Guided inquiry positions learners as investigators who generate questions, gather evidence, and build explanations, while the instructor supplies structure — task framing, scaffolds, prompts, and just-in-time direct instruction — that keeps the investigation productive. It sits between pure discovery, which offers minimal support, and [Direct Instruction](../patterns/direct-instruction.md), which specifies most of the path. The guidance is calibrated: enough to prevent unproductive search, not so much that learners stop reasoning for themselves.

@@ -46,7 +46,7 @@ Cross-tabulation of correct self-assessment, over- and underestimation by gender
 
 ## Related Claims
 - [The Dunning-Kruger effect manifests consistently across semester cohorts and genders, with negative correlations in every cohort for both female and male students](dke-consistent-across-cohorts-and-genders.md) — related
-- [First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
+- [First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](self-assessment-accuracy-distribution-first-semester.md) — related
 - [For postdiction bias on factual questions, underestimation was prevalent for females, higher reading skill, and lower self-perceived topic knowledge and metacomprehension ability](factual-postdiction-underestimation-pattern.md) — reports the opposite
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related

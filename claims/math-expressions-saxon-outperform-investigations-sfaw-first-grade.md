@@ -46,8 +46,6 @@ Findings from the first cohort of a large-scale federal experimental study of fo
 
 
 ## Related Claims
-- [The study is the largest experimental-design study of multiple math curricula, covering 110 schools with this report based on the first cohort of 39 schools](largest-experimental-study-of-math-curricula-110-schools.md) — a broader claim this one bears on
-- [The better-performing early math curricula raised achievement for several student subgroups, including students in low-scoring and high-poverty schools](math-curricula-benefits-extend-to-low-performing-high-poverty-schools.md) — related
 - [Peters (1992) found no statistically significant difference between UCSMP Algebra and Saxon Algebra I on the algebra domain](peters-1992-ucsmp-algebra-indeterminate-algebra-effect.md) — related
 - [UCSMP Algebra shows mixed effects on the algebra domain: one study finds a statistically significant positive effect and one finds an indeterminate effect](ucsmp-algebra-mixed-algebra-domain-effects.md) — related
 - [A large-scale rigorous study examined how four math curricula affect achievement across two years, first through second grades](four-curricula-two-year-elementary-math-study-design.md) — a broader claim this one bears on

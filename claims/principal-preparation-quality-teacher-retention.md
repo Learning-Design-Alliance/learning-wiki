@@ -48,5 +48,4 @@ Logistic regression on individual teacher records from the California preparatio
 ## Related Claims
 - [Principals' access to professional development is significantly associated with teacher retention and student achievement, with gains greatest for historically underserved students](principal-pd-associated-retention-achievement.md) — related
 - [Principals' professional development access is positively but not significantly related to teacher retention](principal-pd-teacher-retention-null.md) — related
-- [Principals with access to high-quality professional learning opportunities are more likely to stay in the profession](principal-pd-linked-retention.md) — related
 - [In a large California study, principals' preparation quality and professional development access predicted teacher retention and student achievement gains](california-principal-preparation-pd-outcomes.md) — possibly the same claim (merge candidate)

@@ -95,3 +95,4 @@ Interview and listening-session data showed "some level of AI tool use" among ne
 - [Reviewed studies report positive pre-service teacher perceptions of GenAI as a learning tool in Ghana and Greece](pst-positive-genai-perceptions-reviewed-studies.md) — related
 - [Participants value AI tools like ChatGPT for doubt resolution but cross-check against verified platforms, and most still balance AI with human guidance](ai-tools-doubt-resolution-cross-checking.md) — related
 - [ChatGPT produced a significantly larger amount of feedback than teachers, distributed relatively equally across content, organisation, and language](chatgpt-larger-more-balanced-feedback-than-teachers.md) — related
+- [On one education AI platform, K-12 educators' messages were most often about instructional practices, and planning was the most common single category](instructional-practices-largest-domain-36-5-percent.md) — related

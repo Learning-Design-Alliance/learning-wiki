@@ -48,7 +48,6 @@ The author recalls his conceptual analyses of what English and other languages, 
 ## Related Claims
 - [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](monitoring-lowers-preposition-accuracy.md) — related
 - [In CLIL, teachers perceive conceptual hollowing, a bilingual bluff, translation dependency, and a synthesis illusion](clil-four-ethical-tensions.md) — related
-- [Language development functions as a consequence of, not a prerequisite for, deep conceptual exploration in secondary mathematics for English Learners](language-consequence-not-prerequisite-math-el.md) — related
 - [DLLs have smaller vocabularies and slower growth in each language than monolinguals, but comparable conceptual vocabularies](dll-smaller-vocabulary-each-language.md) — related
 - [Control-group students reported that knowing translations of taught words was insufficient for understanding texts](tbi-students-report-translation-insufficient.md) — related
 - [Integrating machine translation such as the Google Translate API allows an ITS to support multiple languages, removing the requirement that learners know the system's language](multilingual-its-machine-translation-integration.md) — reports the opposite

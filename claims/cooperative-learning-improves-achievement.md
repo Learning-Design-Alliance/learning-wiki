@@ -89,7 +89,7 @@ Both studies converge on direction (cooperative > competitive/individualistic fo
 | [Kalaian et al. 2018](https://doi.org/10.21061/jte.v29i2.a.2) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.45 | [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) (supports) |
 | [Xu et al. 2025](https://doi.org/10.1101/2025.06.01.657285) | q4 · quant-synthesis · r3 | i2 · medium effect, g = 0.5216 | [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) (supports) |
 | Philadelphia Mayor's Commission on Literacy 1994 | q2 · design · r1 | i? | [A 1994 adult-literacy practice guide asserts, citing no specific study, that primary and s](collaborative-group-work-beats-competitive-classrooms-k12.md) (supports) |
-| Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r? | i? | [Positive learning communities and collaborative social interaction drive learning](social-connection-and-collaboration-drive-learning.md) (supports) |
+| Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r? | i? | Positive learning communities and collaborative social interaction drive learning (supports) |
 | [Graham and Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 | [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 <!-- synthesis:end -->

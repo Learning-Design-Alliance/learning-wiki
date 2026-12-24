@@ -46,7 +46,6 @@ Quasi-experiment in Madrid public 1st-grade classes (three experimental, two con
 
 
 ## Related Claims
-- [Experimental groups' post-test mean scores far exceeded control groups' across all three school categories](pbl-post-test-means-exceed-control.md) — related
 - [ITS feedback availability interacted with task number so that experimental-group students increasingly outperformed controls in solving tasks over time](its-feedback-task-solving-interaction-over-time.md) — related
 - [Prompted AI-supported learning raises overall post-test scores above both slide-based and unprompted AI conditions](prompted-ai-raises-overall-post-test-score.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related

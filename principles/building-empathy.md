@@ -22,7 +22,7 @@ sources:
 # Building Empathy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (20 for, 5 mixed, 1 against) · 37 studies (13 causal, 9 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 8 of 37 report an effect size · 19 claims rest on one study
+> **Evidence** · 28 claims (21 for, 6 mixed, 1 against) · 38 studies (13 causal, 10 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 9 of 38 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,6 +117,8 @@ An immediate change in a rating, a delayed change in attitude, more accurate inf
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](../claims/nm-significant-gains-empathy-perspective-taking.md) [+W]
 - [The authors of a disability awareness camp study suggest that simulated disability sports (wheelchair basketball, wheelchair rugby, boccia) were perhaps the activity that did most for attitudes, but did not test activities separately](../claims/simulated-disability-sports-most-important-activity.md) [+W]
 - [A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage](../claims/a8-empathy-revision-lowest-knowledge-coverage.md) [-W]
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](../claims/disability-simulation-elementary-korea-overall-effect-d-080.md) [+W]
+- [Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled gain in perception was not statistically reliable](../claims/disability-simulation-outcome-type-moderator-behavior-largest.md) [~W]
 
 ## Related Principles
 - [Perspective Seeking/Multiple Perspectives](cognitive-flexibility.md) — empathy often grows when learners examine the same issue from more than one position.

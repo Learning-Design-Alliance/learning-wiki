@@ -68,3 +68,4 @@ Tutors preferred learner feedback because they felt "the automated system could 
 
 - [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](ai-feedback-higher-perceived-quality-value.md) — the general claim this finding bears on, with the studies behind it
 - [Trust in customized agents was associated with clear, accurate, and contextually aligned feedback](trust-customized-agents-accuracy-contextual-alignment.md) — related
+- [Learners' ratings of online tutoring lessons were often missing and mostly very positive, while automated lesson scores were spread more widely](learner-feedback-skewed-automated-fine-grained.md) — related

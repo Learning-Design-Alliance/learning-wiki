@@ -45,5 +45,4 @@ The article reports, citing Fortin, Long, and Lord (2002), a study analyzing how
 
 
 ## Related Claims
-- [Returning to direct somatic experience can re-vision thinking and change perception (attributed to Reason)](somatic-return-revisions-thinking.md) — related
 - [Traditional dance class structure offers insufficient opportunity for students to develop a sensitized relationship with their body](traditional-dance-class-structure-limits-body-listening.md) — related

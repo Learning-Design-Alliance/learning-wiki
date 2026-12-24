@@ -52,4 +52,3 @@ Experiment 2 (100 undergraduates, Hi vs Lo Massers, 1- or 4-week RI) showed "the
 - [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — related
 - [Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most](simulator-practice-better-four-week-retention.md) — related
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
-- [Spacing effects generalize to math skill learning: spacing had no effect at a 1-week retention interval but a substantial effect at 4 weeks](spacing-effect-math-problem-solving.md) — related

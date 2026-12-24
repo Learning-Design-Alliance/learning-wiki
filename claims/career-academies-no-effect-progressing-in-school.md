@@ -48,4 +48,3 @@ The WWC review reports the progressing in school domain finding from the Kemple 
 - [The evidence base for Career Academies in dropout prevention rests on a single randomized controlled trial in which students were randomly assigned to academy enrollment, a waitlist, or a comparison group across nine sites.](career-academies-single-rct-evidence-base.md) — related
 - [Lied magnet students in grades 6-8 attempted and completed significantly more STEM credits than matched comparison students](lied-magnet-stem-credit-impacts.md) — related
 - [Check & Connect increases credits accrued (progressing in school) in one RCT](check-and-connect-increases-credits-progressing.md) — related
-- [MDRC's experimental career academies evaluation found males earned as much as 17% more than peers for 8 years after high school, alongside attendance, course-taking, and on-time-credit gains](career-academies-mdrc-male-earnings-gains.md) — reports the opposite

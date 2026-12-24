@@ -13,7 +13,7 @@ generated:
 # Completion by Design
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A community-college redesign framework and initiative that coordinates institutional policies, practices, and programmes into completion pathways to improve student progress and credential attainment.
@@ -24,7 +24,6 @@ A community-college redesign framework and initiative that coordinates instituti
 - **Eight design principles for effective completion pathways**: The guide enumerates eight design principles drawn from research and practice: seamlessly connecting academics, career and technical education, professional development, and student supports with K-12 schools, transfer partners, and employers; providing coherent, clearly communicated course sequences and enrolling students quickly in a program; defining student competencies and learning outcomes within and across programs; improving engagement through education and career planning and interactive alerts and messaging; customizing, contextualizing, and differentiating instruction; making academic catch-up a responsibility of all programs using acceleration, modularization, and integrated developmental education; integrating student services with instructional supports and gatekeeper courses; and leveraging technology to broaden, improve, and reduce costs of curricular options and services. (Nodine et al. (2011))
 
 ### Claims
-- [Students who commit to a program of study within their first year are more likely to complete a credential or transfer within five years](../claims/early-program-entry-linked-to-completion.md) [+M]
 
 ## Related Products and Programmes
 -

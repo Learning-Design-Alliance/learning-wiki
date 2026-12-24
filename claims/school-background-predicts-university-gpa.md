@@ -46,4 +46,3 @@ In Table 4, the technical/vocational school dummy is -0.347 (SE 0.064, p < .001)
 
 ## Related Claims
 - [HSGPA strongly predicts six-year college graduation among four-year college enrollees, with odds of graduating doubling per standard deviation of HSGPA](hsgpa-strongly-predicts-college-graduation.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related

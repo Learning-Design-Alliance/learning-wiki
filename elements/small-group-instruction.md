@@ -13,7 +13,7 @@ generated:
 # Small-Group Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 2 mixed, 2 against) · 11 studies (5 quant-synthesis, 3 review, 2 qualitative, 1 causal), `q2`–`q3` · 5 of 11 report an effect size · 11 claims rest on one study
+> **Evidence** · 10 claims (6 for, 2 mixed, 2 against) · 10 studies (5 quant-synthesis, 2 review, 2 qualitative, 1 causal), `q2`–`q3` · 5 of 10 report an effect size · 10 claims rest on one study
 
 ## Description
 Small-group instruction is the element in which learners work with an instructor or facilitator in a reduced-size group for targeted teaching, discussion, or support. It is useful when instruction benefits from more responsiveness than whole-class delivery allows.
@@ -41,7 +41,6 @@ Small-group instruction is the element in which learners work with an instructor
 - [Reducing the number of children in a presentation and letting them describe similarities and differences made children's knowledge visible to the teacher](../claims/small-presentation-groups-make-learning-visible.md) [+W]
 - [Among language-only interventions, instructional practices and one-on-one or small-group delivery produced significantly larger language gains than curricula and large-group or whole-class delivery](../claims/small-group-language-instruction-larger-effects.md) [+W]
 - [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](../claims/tutorial-group-size-moderates-sdl.md) [+W]
-- [Small-group instructional intervention for students struggling in literacy and English language development is supported by six RCTs at moderate evidence level](../claims/small-group-intervention-literacy-eld-moderate-evidence.md) [+W]
 - [Group size moderates intervention effects: 1:1 interventions had effect sizes about 0.5 points higher than small-group interventions at 20 h of dosage](../claims/one-on-one-outperforms-small-group.md) [-W]
 - [Small-group learning effects vary by classroom gender and ethnic diversity, with effects smaller in female-dominated and predominately White classrooms](../claims/diversity-composition-moderates-small-group-effects.md) [~W]
 - [Small group sizes produced the largest CMC effect compared with no grouping or groups of more than 3 students](../claims/cmc-small-group-sizes-largest-effect.md) [+W]

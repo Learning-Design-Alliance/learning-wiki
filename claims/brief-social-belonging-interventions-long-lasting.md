@@ -65,5 +65,4 @@ The review attributes this finding to Walton and Cohen (2011), describing the in
 
 ## Related Claims
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
-- [Short belonging interventions in college settings can produce significant and lasting effects](brief-belonging-interventions-lasting-effects.md) — a broader claim this one bears on
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related

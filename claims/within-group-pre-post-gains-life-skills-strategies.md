@@ -50,3 +50,4 @@ Paired-samples t-tests (N = 31 per group, df = 30) showed significant pre-to-pos
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
 - [Teacher pre-training enhanced program effects on most measures but not on the cognitive situation test](teacher-pretraining-enhances-program-effects-except-cognitive.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
+- [Pupils in grades 5 to 7 taught one song with computer-played multi-part accompaniment sang its melody and rhythm more accurately afterwards than pupils taught it with a block flute](notation-vocalization-program-improves-melody-singing.md) — related

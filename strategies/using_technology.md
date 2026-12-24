@@ -12,7 +12,7 @@ generated:
 # Using Technology
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 24 studies (9 causal, 6 quant-synthesis, 6 review, 3 theoretical), `q1`–`q4` · 8 of 24 report an effect size
+> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 25 studies (9 causal, 7 review, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 25 report an effect size
 
 ## Description
 Using technology as a strategy means deliberately selecting and integrating digital tools — multimedia, simulations, learning platforms, collaboration tools, adaptive systems — to serve specific instructional purposes. The strategy treats technology as a delivery and interaction medium whose effectiveness depends entirely on the pedagogy it carries, not on the presence of the technology itself.

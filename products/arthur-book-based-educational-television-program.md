@@ -30,7 +30,7 @@ Arthur is a PBS Kids educational television programme based on Marc Brown’s st
 ### Claims
 - [The average improvement index for Arthur in English language development is +11 percentile points, ranging from –5 to +17 across findings](../claims/arthur-improvement-index-plus-11.md) [+W]
 - [Mean clause length showed a small negative difference favoring the comparison group, not statistically significant](../claims/arthur-mean-clause-length-negative-nonsignificant.md) [-W]
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
 - [The WWC rated Arthur as having potentially positive effects rather than positive effects because only one study met evidence standards and it lacked a strong design](../claims/arthur-potentially-positive-rating-rationale.md) [+W]
 - [The supporting evidence is a randomized controlled trial in which 108 kindergarten English learners watched 54 episodes of Arthur or Between the Lions over one school year](../claims/arthur-uchikoshi-rct-design.md) [+W]
 
@@ -72,7 +72,7 @@ Arthur is a book-based educational television program based on Marc Brown's stor
 
 - [The average improvement index for Arthur in English language development is +11 percentile points, ranging from –5 to +17 across findings](../claims/arthur-improvement-index-plus-11.md) [+W]
 - [Mean clause length showed a small negative difference favoring the comparison group, not statistically significant](../claims/arthur-mean-clause-length-negative-nonsignificant.md) [-W]
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
 - [The WWC rated Arthur as having potentially positive effects rather than positive effects because only one study met evidence standards and it lacked a strong design](../claims/arthur-potentially-positive-rating-rationale.md) [+W]
 - [The supporting evidence is a randomized controlled trial in which 108 kindergarten English learners watched 54 episodes of Arthur or Between the Lions over one school year](../claims/arthur-uchikoshi-rct-design.md) [+W]
 

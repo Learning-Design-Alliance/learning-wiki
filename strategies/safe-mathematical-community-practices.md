@@ -17,7 +17,7 @@ sources:
 # Create a safe mathematical community through leader posture, absence of negative feedback, and fun without negative competition
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 To create a positive environment for students whose prior mathematics experiences may have been negative, the circle leaders used practices the article found useful: considering students' prior experiences such as stereotype threat and poor prior achievement, an open and engaging leader posture, absence of negative feedback, leaders expressing love and enjoyment of the subject, and an environment of fun without negative competition. Leaders also had a teacher accompany students so they were removed from the role of disciplinarian and responded to all students with encouragement.
@@ -47,7 +47,6 @@ To create a positive environment for students whose prior mathematics experience
 - [Most surveyed participants reported they had not enjoyed mathematics classes in the past](../claims/past-math-class-enjoyment-negative.md) [+W]
 - [Structured observations showed students were frequently engaged in on-task behaviors during circle meetings](../claims/structured-observations-engagement-on-task.md) [+W]
 - [Honours community members perceive a safe and supportive environment that facilitates exploring new ideas](../claims/honours-community-safe-supportive-learning-environment.md) [+W]
-- [Trauma-informed practices such as safe environments and positive relationships can mitigate the effects of trauma and promote resilience](../claims/trauma-informed-practices-mitigate-trauma-promote-resilience.md) [+W]
 
 ## Related Strategies
 

@@ -18,7 +18,7 @@ sources:
 # Minimize student frustration by making feedback clear, legible, focused, and transparent
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (15 for, 12 mixed) · 28 studies (8 review, 6 qualitative, 5 causal, 3 quant-synthesis, 3 design, 2 associational, 1 theoretical), `q1`–`q4` · 5 of 28 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 29 studies (8 review, 6 qualitative, 5 causal, 4 design, 3 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 5 of 29 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,7 @@ Learners' ratings of feedback, their uptake in the next draft, later writing qua
 - [Beneficial design features include diverse, authentic case variation and immediate, individualized, actionable, transparent feedback, yet only 52.6% of studies incorporated feedback](../claims/ai-virtual-patients-feedback-feature-underincorporated.md) [+W]
 - [Feedback perceived as strongly negative can evoke emotional responses including anger and discouragement, and may have detrimental consequences such as decreased motivation and reduced performance](../claims/negative-feedback-emotional-responses-detrimental-consequences.md) [+W]
 - [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [+W]
+- [Feedback on 50 student project reports from an AI model trained on instructor reviews had four faults: about 15% non-factual or unclear statements, repeated stock phrases, few project-specific comments and nothing on images](../claims/insta-reviewer-four-feedback-deficiencies.md) [-W]
 
 ## Related Principles
 

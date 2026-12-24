@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nearly all surveyed charter schools provided remote-learning professional development to teachers, compared with under half of district reopening plans
-description: Nearly all surveyed charter schools provided remote-learning professional development to teachers, compared with under half of district reopening plans
+title: "Nearly all surveyed charter schools in California, New York and Washington (97 percent) reported giving teachers professional development on remote learning"
+description: "Nearly all surveyed charter schools in California, New York and Washington (97 percent) reported giving teachers professional development on remote learning"
 id: charter-remote-learning-pd-nearly-universal
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Nearly all surveyed charter schools provided remote-learning professional development to teachers, compared with under half of district reopening plans
+# Nearly all surveyed charter schools in California, New York and Washington (97 percent) reported giving teachers professional development on remote learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -37,7 +37,7 @@ The Center for Research on Education Outcomes (CREDO), Stanford University. (202
 
 `q2 · i?` · `associational · r2`
 
-Survey finding on remote-learning professional development (Figure 20), compared by the report with CRPE's finding that less than half of district reopening plans publicly committed to increasing time for professional development.
+Survey finding on remote-learning professional development (Figure 20), compared by the report with CRPE's finding that less than half of district reopening plans publicly committed to increasing time for professional development. That district figure measures a different thing (published commitments to more time), so the two are not directly comparable.
 
 > "97% of schools, overall, provided teachers with professional development related to remote learning compared to less than half of district schools."
 

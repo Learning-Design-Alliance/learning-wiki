@@ -54,4 +54,3 @@ Scheffe further tests following the two-ways Anova in the quasi-experimental stu
 - [Intermediate-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-intermediate-ability-gain-advantage.md) — related
 - [Low-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-low-ability-gain-advantage.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [Improvement in mathematical analogical ability differs significantly by students' initial ability category, with higher initial ability associated with higher gain](initial-ability-category-analogical-gain-differences.md) — related

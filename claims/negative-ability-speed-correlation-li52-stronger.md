@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's"
-description: "Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's"
+title: "The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test"
+description: "The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test"
 id: negative-ability-speed-correlation-li52-stronger
 status: review
 generated:
@@ -30,14 +30,14 @@ sources:
     rigour: 2
 ---
 
-# Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's
+# The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The correlation between person ability and speed was negative under all models, meaning higher-ability students tended to respond faster. [→ Wang 2011](#wang-2011)
+`q2 i?` The correlation between person ability and speed was negative under all models, which the authors read as higher-ability students responding faster; their own model section gives the opposite reading of a negative value (faster responders having below-average ability), so the direction is unclear. [→ Wang 2011](#wang-2011)
 `q2 i?` The absolute magnitude of the ability-speed correlation was larger for LI52 (range -0.34984 to -0.29045) than for NS34 (range -0.18389 to -0.16582). [→ Wang 2011 (2)](#wang-2011-2)
 
 ## Evidence

@@ -13,7 +13,7 @@ generated:
 # Support Decoding of Text, Mathematical Notation, and Symbols
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 25 studies (12 causal, 8 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 6 of 25 report an effect size
+> **Evidence** · 6 claims (5 for, 1 mixed) · 26 studies (12 causal, 9 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 6 of 26 report an effect size
 
 ## Description
 This strategy ensures that the surface code of instruction — printed words, mathematical symbols, diagrams, musical or chemical notation — does not consume the working memory learners need for the actual learning goal. It is carried out by explicitly teaching symbol–meaning mappings, providing decoding supports (glossaries, pronunciation guides, notation keys), and reducing unnecessary decoding demands in materials.

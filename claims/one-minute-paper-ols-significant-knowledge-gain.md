@@ -46,5 +46,4 @@ OLS estimation of a post-test score equation on Spring 2006 sections (30 and 27 
 
 ## Related Claims
 - [The one-minute paper's effect does not differ by student ability level as measured by GPA](one-minute-paper-effect-independent-of-gpa.md) — related
-- [Unreliability in an outcome measure reduces the statistical power of treatment-control comparisons](unreliability-reduces-rct-statistical-power.md) — related
 - [The one-minute paper finding is robust to using post-test minus pre-test as the dependent variable](one-minute-paper-robust-to-pretest-bias-check.md) — related

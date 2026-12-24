@@ -19,7 +19,7 @@ sources:
 # WWW Entrez
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 WWW Entrez is an NCBI-developed World Wide Web interface for searching and linking MEDLINE and public nucleotide and protein sequence databases.
@@ -28,9 +28,6 @@ WWW Entrez is an NCBI-developed World Wide Web interface for searching and linki
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Some users prefer a single-form Boolean query interface to the original Entrez interface](../claims/single-form-boolean-query-preferred-by-some-users.md) [+W]
-- [Browsing term lists (selection mode) helps searchers who do not know the exact query term](../claims/selection-mode-browsing-helps-uncertain-searchers.md) [+W]
-- [Internet-based Entrez use grew dramatically in 1994 while CD-ROM subscriptions plateaued](../claims/internet-entrez-use-grew-cd-rom-plateaued.md) [+W]
 - [Post-deployment diagnostics attributed many remaining retrieval misses to query formulation, with bounded expansion recovering eleven of 24 original queries without lowering the relevance floor](../claims/retrieval-misses-attributed-to-query-formulation.md) [~W]
 
 ## Related Products and Programmes
@@ -67,8 +64,6 @@ WWW Entrez is a WWW server interface to NCBI's Entrez retrieval system, which pr
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [Some users prefer a single-form Boolean query interface to the original Entrez interface](../claims/single-form-boolean-query-preferred-by-some-users.md) [+W]
-- [Browsing term lists (selection mode) helps searchers who do not know the exact query term](../claims/selection-mode-browsing-helps-uncertain-searchers.md) [+W]
 
 ## Related Elements
 - 
@@ -106,14 +101,11 @@ The article motivates Entrez by the explosive growth of information molecular bi
 
 ### Claims
 
-- [Internet-based Entrez use grew dramatically in 1994 while CD-ROM subscriptions plateaued](../claims/internet-entrez-use-grew-cd-rom-plateaued.md) [+W]
-- [Browsing term lists (selection mode) helps searchers who do not know the exact query term](../claims/selection-mode-browsing-helps-uncertain-searchers.md) [+W]
-- [Some users prefer a single-form Boolean query interface to the original Entrez interface](../claims/single-form-boolean-query-preferred-by-some-users.md) [+W]
 - [Post-deployment diagnostics attributed many remaining retrieval misses to query formulation, with bounded expansion recovering eleven of 24 original queries without lowering the relevance floor](../claims/retrieval-misses-attributed-to-query-formulation.md) [~W]
 
 ## The evidence by question
 
-- *Do retrieval tools that help users who cannot state the exact query (term browsing, query expansion, result summaries) improve what they find?* [Browsing term lists (selection mode) helps searchers who do not know the exact query term](../claims/selection-mode-browsing-helps-uncertain-searchers.md) [+W]
+- *Do retrieval tools that help users who cannot state the exact query (term browsing, query expansion, result summaries) improve what they find?* Browsing term lists (selection mode) helps searchers who do not know the exact query term [+W]
 
 ## Related Principles
 
@@ -153,9 +145,6 @@ The article concludes that the CD-ROM, client/server, and WWW implementations of
 
 ### Claims
 
-- [Internet Entrez Use Grew Cd Rom Plateaued](../claims/internet-entrez-use-grew-cd-rom-plateaued.md) [+M]
-- [Some users prefer a single-form Boolean query interface to the original Entrez interface](../claims/single-form-boolean-query-preferred-by-some-users.md) [+W]
-- [Browsing term lists (selection mode) helps searchers who do not know the exact query term](../claims/selection-mode-browsing-helps-uncertain-searchers.md) [+W]
 
 ## Related Principles
 

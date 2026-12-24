@@ -56,3 +56,4 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [A Triple Helix-guided big data analytics platform improved teaching implementation, student engagement, and technology integration among normal university students over 16 weeks](big-data-platform-teaching-ability-gains.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related
+- [Teenage English learners in Iran remembered more new words five weeks later when they had used them in group projects than when taught by translation and textbook exercises](pbl-improves-efl-vocabulary-retention.md) — related

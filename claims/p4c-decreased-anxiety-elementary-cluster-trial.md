@@ -60,3 +60,4 @@ In the same randomized cluster trial with a wait-list control, ANCOVAs controlli
 - [P4C pupils chose the empathy/generosity vignette response more often than comparator pupils after 18 months (odds ratio 1.56)](p4c-improves-empathy-vignette-or-1-56.md) — related
 - [Philosophy for Children produces reasoning gains in primary students that persist at two-year follow-up while control scores deteriorate](p4c-reasoning-gains-maintained-follow-up.md) — related
 - [Campus sports peer model improves migrant children's self-rated self-esteem and lowers anxiety and depression ratings compared with routine physical education](peer-sports-model-improves-psychological-adaptation.md) — related
+- [No reliable difference in self-reported anxiety or depression was detected a month after junior high students received brief bystander bullying training, compared with a wait-list group](stac-anxiety-decrease-trend.md) — related

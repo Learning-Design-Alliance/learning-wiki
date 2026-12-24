@@ -54,3 +54,4 @@ Same pretest–posttest vocabulary assessment administered in Spanish. Mean rose
 - [Simultaneous and sequential DLL learners show opposite vocabulary patterns in English versus the home language](simultaneous-sequential-vocabulary-differences.md) — related
 - [Bilingual children's English and Spanish receptive vocabulary and oral comprehension both increased across two years of Head Start, with group advantages in the language of prior exposure](receptive-language-growth-head-start-both-languages.md) — related
 - [Interventions identified as effective yielded moderate to large effects (.40 to .94) for Spanish-speaking ELLs](ell-interventions-moderate-large-effects.md) — related
+- [Spanish-speaking preschoolers in classrooms using interactive read-alouds and vocabulary games gained more Spanish expressive vocabulary than children in comparison classrooms, with no reliable difference in English](link-prepost-vocabulary-gains-spanish-english.md) — related

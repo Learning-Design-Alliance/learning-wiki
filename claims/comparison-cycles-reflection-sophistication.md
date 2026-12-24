@@ -72,3 +72,4 @@ Poisson-regression follow-up χ2 tests of proportions on maximum comment level. 
 - [The sophomore-lab gains appear not to be selection effects: continuing students were not exceptional in first-year behaviours, and continuing experimental and control students did not differ significantly on MBT or BEMA](sophomore-gains-not-selection-effects.md) — related
 - [Explicit week-2 scaffolding alone did not produce large behavioural change; the gains developed over repeated cycles across the course](support-alone-insufficient-behavioural-change.md) — related
 - [Scaffolded written reflections in physics courses help students reflect at higher levels](scaffolded-reflections-raise-reflection-levels.md) — related
+- [First-semester students randomised to write a prompted reflection after a general chemistry titration lab scored higher on a short-answer test about a week later than students who wrote none](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related

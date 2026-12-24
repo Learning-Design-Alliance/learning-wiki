@@ -52,3 +52,4 @@ Trial in 36 English secondary schools (15,697 pupils in Years 7, 9 and 11) that 
 - [The Texting Parents programme, which texted parents about tests, missing homework and lesson content, produced a very small gain in maths](pep-texting-small-maths-attainment-gain.md) — related
 - [The Texting Parents programme reduced absence for Year 11 pupils but made very little difference for Years 7 and 9](pep-absenteeism-effect-larger-ks4.md) — related
 - [No reliable difference in English was detected for the Texting Parents programme: a very small gain in the first analysis disappeared in further checks](pep-english-effect-bias-risk.md) — related
+- [Telling guardians how many days their student had missed reduced absences by 0.5 days more than mail that only encouraged attendance](self-information-adds-absence-reduction.md) — related

@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 214 claims (99 for, 105 mixed, 10 against) · 169 studies (80 causal, 28 review, 24 associational, 19 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 51 of 169 report an effect size · 192 claims rest on one study
+> **Evidence** · 216 claims (101 for, 105 mixed, 10 against) · 170 studies (81 causal, 28 review, 24 associational, 19 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 51 of 170 report an effect size · 194 claims rest on one study
 
 ## Conditional relationship
 
@@ -306,6 +306,8 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 - [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](../claims/interaction-approach-mpk-srl-not-mlta.md) [~W]
 - [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](../claims/self-regulation-group-test-interaction-significant.md) [~W]
 - [Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
+- [Junior secondary students taught Basic Science with a self-regulated learning approach scored higher than conventionally taught students in another school, with no reliable difference in the advantage between boys and girls](../claims/no-method-gender-interaction-basic-science.md) [+W]
+- [EFL student-teachers taught metacognitive listening strategies for a semester scored higher on a listening test than classmates taught traditionally](../claims/metacognitive-strategy-instruction-improves-listening-comprehension.md) [+W]
 
 ## Related Principles
 - [Goal Setting & Monitoring](goal-setting-monitoring.md)

@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (12 for, 10 mixed, 3 against) · 16 studies (8 causal, 3 qualitative, 3 design, 2 quant-synthesis), `q1`–`q4` · 3 of 16 report an effect size · 24 claims rest on one study
+> **Evidence** · 26 claims (13 for, 10 mixed, 3 against) · 17 studies (8 causal, 3 quant-synthesis, 3 qualitative, 3 design), `q1`–`q4` · 4 of 17 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -114,6 +114,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Two contextual differences — case format (serial cue vs. whole cases) and dual-channel information processing — are proposed explanations for why reflection phases are effective with text-based cases but not in simulation-based learning](../claims/case-format-and-channel-explanations-reflection-effectiveness.md) [~W]
 - [Content analysis of student work shows students engaged in complex, non-linear maneuvers between production and critique practices](../claims/students-engage-nonlinear-computational-modeling-practices.md) [~W]
 - [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](../claims/narrative-advantage-over-expository-meta-analysis.md) [+M] — attached 2026-12-17 from Mar et al. (2021), which proposed "Consider the narrative advantage when designing learning materials in which acquiring and retaining information matters, without forcing all information into narrative form"; tests this page's relationship.
+
+## Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](../claims/digital-story-high-positive-effect-academic-achievement.md) [+W]
 
 ## Related Patterns
 - [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): learners produce an artefact to learn. This pattern requires a story form, analysis of an exemplar first, and an explicit debrief back to the canonical concepts.

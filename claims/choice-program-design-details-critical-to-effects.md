@@ -48,6 +48,3 @@ The authors' interpretive conclusion from their synthesis of voucher and charter
 ## Related Claims
 - [CMOs with the greatest positive impact on student achievement were most likely to establish consistent schoolwide behavior expectations for students](cmo-impact-linked-schoolwide-behavior-expectations.md) — related
 - [Comprehensive behavioral policies with rewards and sanctions are associated with positive charter-school impacts](behavioral-policies-rewards-sanctions-charter-impacts.md) — related
-- [Interdistrict desegregation choice plans decrease segregation, help close racial achievement gaps, and improve racial attitudes and long-term outcomes](interdistrict-desegregation-choice-benefits.md) — a narrower finding that bears on this claim
-- [Recent studies of large statewide voucher programs found substantial negative effects on achievement for voucher students compared to similar public school students](voucher-negative-achievement-effects.md) — a narrower finding that bears on this claim
-- [Interdistrict desegregation choice programs show achievement and graduation benefits for disadvantaged students, with stronger outcomes the longer students remain](interdistrict-desegregation-benefits.md) — related

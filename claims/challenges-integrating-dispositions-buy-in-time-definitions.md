@@ -65,7 +65,6 @@ Discussion of RQ3 challenges: participants such as Mia and Noah described dispos
 
 
 ## Related Claims
-- [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — a broader claim this one bears on
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Education problems resemble problems in many social settings: they lack clear definitions, have many potential causes, lack simple solutions, and defy straightforward measurement](education-problems-lack-clear-definitions-and-simple-solutions.md) — related

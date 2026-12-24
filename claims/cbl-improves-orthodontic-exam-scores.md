@@ -54,3 +54,4 @@ Problems in the article itself, found on checking this page against it: The exam
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [Physical education student teachers randomly assigned to learn teaching skills through a WebQuest with group work and peer teaching were rated higher on a taught lesson than those taught by lecture and modelling](webquest-outperforms-lecture-pe-teaching-performance.md) — related

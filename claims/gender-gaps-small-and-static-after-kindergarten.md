@@ -49,4 +49,4 @@ Descriptive analysis of boy-girl score gaps in the ECLS-K theta scores, reported
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
--
+- [Gender differences in elementary math scores varied by subdomain: boys led in number and operations from kindergarten, while girls led in geometry until Grade 2](subdomain-specific-gender-patterns-elementary-math.md) — related

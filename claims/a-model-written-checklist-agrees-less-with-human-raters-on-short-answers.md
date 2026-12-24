@@ -58,3 +58,4 @@ Two LLM graders (Gemini 3.5 Flash Lite and GPT-5.4 mini) graded 620 undergraduat
 - [Precise yes/no checklists were not shown to make LLM grading more reliable.](precise-yes-no-checklists-do-not-make-llm-grading-more-reliable.md)
 - [Reference-answer checklists miss false claims and reward key terms.](reference-answer-checklists-miss-false-claims-and-reward-key-terms.md) — the mechanism
 - [GPT-4 agrees less with human graders on high-scoring exam answers than on the full set of answers](gpt-4-grading-agreement-weaker-for-high-scoring-answers.md) — related
+- [GPT-style (decoder-only) models agreed less with human scorers than encoder-based models on short-answer items in a meta-regression of eight studies, though the gap was not reliable in every analysis](decoder-only-underperforms-encoders-scoring.md) — related

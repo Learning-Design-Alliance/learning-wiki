@@ -78,5 +78,4 @@ Replication RCT with 144 ninth-graders with emotional or behavioral disabilities
 - [Academy graduates report feeling more empowered and staying on the job longer](academy-graduates-empowered-retention.md) — related
 - [Former students who dropped out want colleges to proactively invite them to return and explain how to return](noncompleters-want-proactive-return-outreach.md) — related
 - [Check & Connect mentoring had no detectable impact on engagement, academic progress, dropout, or graduation for at-risk general education high school students](check-connect-no-impact-general-education-at-risk.md) — related
-- [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — a broader claim this one bears on
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — related

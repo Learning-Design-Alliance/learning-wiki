@@ -69,7 +69,7 @@ The same statistical modeling of classroom instruction showed challenge alone is
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Stevens 2014 | q2 · associational · r2 | i? | this claim |
-| Allensworth 2018 | q2 · review · r? | i? | [Students show the highest learning gains in classes that are both challenging and where st](challenge-plus-support-highest-gains.md) (supports); [Introducing more challenging work without sufficient supports or attention to students' em](unsupported-challenge-backfires.md) (supports) |
+| Allensworth 2018 | q2 · review · r? | i? | Students show the highest learning gains in classes that are both challenging and where st (supports); Introducing more challenging work without sufficient supports or attention to students' em (supports) |
 | Carder 1996 | q1 · theoretical · r2 | i? | [Imbalanced challenge and support causes novice library learners to give up or remain depen](challenge-support-imbalance-effects-novice-learners.md) (supports) |
 | Barbara Jones 2024 | q1 · theoretical · r2 | i? | [Learning pitched at the edge of students' current abilities — the ZPD — is more effective ](zpd-edge-learning-english-learners.md) (supports) |
 <!-- synthesis:end -->
@@ -78,10 +78,8 @@ The same statistical modeling of classroom instruction showed challenge alone is
 
 
 ## Related Claims
-- [Students show the highest learning gains in classes that are both challenging and where students actually do work aligned with teachers' expectations; grades are higher in challenging classrooms with high support than in easier classrooms with little support](challenge-plus-support-highest-gains.md) — possibly the same claim (merge candidate)
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Imbalanced challenge and support causes novice library learners to give up or remain dependent (authors' asserted relationship)](challenge-support-imbalance-effects-novice-learners.md) — a narrower finding that bears on this claim
 - [Learning pitched at the edge of students' current abilities — the ZPD — is more effective than learning that is too easy or too frustrating](zpd-edge-learning-english-learners.md) — related
-- [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — possibly the same claim (merge candidate)
 - [Teachers treat resilience under challenge as a teachable skill that current routines and dashboards do little to support](resilience-teachable-skill-unsupported.md) — related

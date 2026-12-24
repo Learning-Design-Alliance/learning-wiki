@@ -100,3 +100,4 @@ The review reports contradictory individual findings: Zhao et al (2021), Ochoa e
 - [Simulation-based training after a theoretical lecture outperforms video-based training on 1-week retention of TEE view interpretation in novice medical students](tee-simulation-better-retention-1-week.md) — a narrower finding that bears on this claim
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
 - [Increased practice trials did not increase skill retention: physically trained participants showed greater skill decay after two weeks despite superior training performance](practice-trials-no-retention-gain-pe-decay.md) — related
+- [All 19 studies in a systematic review reported better assessed performance among medical students after simulation training, with no pooled effect estimated](sbme-improves-knowledge-performance-undergraduates.md) — related

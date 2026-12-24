@@ -19,7 +19,7 @@ sources:
 # Improving Chicago Schools: The Students Speak, 1997 and Improving Chicago Schools: The Teachers' Turn, 1997
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A pair of student and teacher surveys administered by the Consortium on Chicago School Research to measure views of school environment, classroom learning, parent involvement, school governance, and teachers' professional work life.
@@ -29,10 +29,8 @@ A pair of student and teacher surveys administered by the Consortium on Chicago 
 - **Improving Chicago Schools 1997 student and teacher surveys**: Two surveys, Improving Chicago Schools: The Students Speak, 1997 and Improving Chicago Schools: The Teachers' Turn, 1997, were administered by the Consortium on Chicago School Research to sixth-, eighth- and tenth-grade students and to elementary and high school teachers in spring 1997. The report states the purpose was "to collect reliable information on students' and teachers' views of the school environment, classroom learning, parent involvement, school governance, and the professional work life of teachers." Items were developed through stakeholder consultation with teachers, principals, central office staff, students, and Annenberg evaluation committees, drawing on the 1994 Charting Re (Anthony Bryk et al. (1997))
 
 ### Claims
-- [The 1997 Chicago surveys achieved the greatest return rate of any Consortium study, with 408 elementary and 62 high schools participating](../claims/1997-ccsr-surveys-greatest-return-rate-408-62-schools.md) [+W]
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](../claims/instructional-leadership-high-ratings-both-quartiles-1997.md) [+W]
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](../claims/program-coherence-quartile-contrast-1997.md) [+W]
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
 - [The 1997 Chicago Annenberg surveys reached 308 elementary schools and 62 high schools with response rates high enough to receive individual school reports](../claims/1997-ccsr-surveys-308-elementary-62-high-schools.md) [+W]
 
 ## Related Products and Programmes
@@ -68,10 +66,8 @@ Two surveys, Improving Chicago Schools: The Students Speak, 1997 and Improving C
 
 ## Claims
 
-- [The 1997 Chicago surveys achieved the greatest return rate of any Consortium study, with 408 elementary and 62 high schools participating](../claims/1997-ccsr-surveys-greatest-return-rate-408-62-schools.md) [+W]
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](../claims/instructional-leadership-high-ratings-both-quartiles-1997.md) [+W]
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](../claims/program-coherence-quartile-contrast-1997.md) [+W]
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](../claims/joint-problem-solving-quartile-contrast-1997.md) [+W]
 - [The 1997 Chicago Annenberg surveys reached 308 elementary schools and 62 high schools with response rates high enough to receive individual school reports](../claims/1997-ccsr-surveys-308-elementary-62-high-schools.md) [+W]
 
 ## Related Elements

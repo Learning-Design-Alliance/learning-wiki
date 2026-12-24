@@ -12,7 +12,7 @@ generated:
 # Structured/Segmented Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 29 studies (15 causal, 6 quant-synthesis, 6 review, 2 theoretical), `q1`–`q4` · 6 of 29 report an effect size
+> **Evidence** · 8 claims (6 for, 2 mixed) · 30 studies (15 causal, 7 review, 6 quant-synthesis, 2 theoretical), `q1`–`q4` · 6 of 30 report an effect size
 
 ## Description
 Structured instruction involves systematically teaching information that has been chunked into manageable pieces. Complex skills or large bodies of information are analyzed into component parts, which are taught in a planned sequence; after the parts are mastered, they are recombined so learners perceive the process or concept as a whole. The strategy pairs segmentation (ordering) with chunking (sizing) — the instructor controls both what is presented at once and in what order.

@@ -46,7 +46,6 @@ Researcher reflection quoted in the Conditions Shaping Engagement section. The r
 
 ## Related Claims
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
-- [Social trust predicts which urban schools improve, and trust is built by reducing staff vulnerability](social-trust-vulnerability-school-change.md) — related
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related
 - [A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well](relational-elements-precede-technical-restorative-results.md) — a narrower finding that bears on this claim
 - [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related

@@ -53,3 +53,4 @@ Unconditional five-class LCA on item-position RGB indicators fitted better than 
 - [Lower working-memory capacity predicts earlier rapid-guessing onset, and remains predictive when all covariates are modeled jointly](working-memory-predicts-rgb-onset.md) — related
 - [Gender is not significantly related to rapid-guessing behavior or its onset](gender-not-significantly-related-rgb.md) — related
 - [Rapid-guessing behavior on an adaptive achievement test is inconsistent with most proposed models of unmotivated test taking except the effort-moderated model](rapid-guessing-inconsistent-with-unmotivated-models-except-effort-moderated.md) — related
+- [On a low-stakes adaptive maths test, most answers after a student's first rapid guess were still effortful, so students who began guessing had not given up for the rest of the test](rapid-guessing-inconsistent-absorbing-state-model.md) — related

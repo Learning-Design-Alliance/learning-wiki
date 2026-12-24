@@ -48,4 +48,3 @@ Dose-analysis subsample of the cluster randomized study, restricted to students 
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — related
 - [OnYourMark tutoring did not produce significantly better performance on the NWEA MAP](onyourmark-no-significant-nwea-map-effect.md) — related
 - [Air Reading tutoring significantly improved NWEA MAP reading scores in a randomized study of grade 1-6 students (effect size +0.12)](air-reading-rct-texas-map-effect.md) — related
-- [During COVID, a third-grade volume-of-reading strategy showed greater reading growth than a control group without the strategy](covid-volume-reading-growth-over-control.md) — related

@@ -47,5 +47,4 @@ Survey of the college students recruited for focus groups in five states (47 too
 
 
 ## Related Claims
-- [Composite accountability indicators such as A–F letter grades fail to capture the cognitive and noncognitive competencies of deeper learning and college and career readiness](composite-indicators-poor-conceptual-alignment-deeper-learning.md) — related
 - [Results may not generalize beyond college students, per the authors' stated limitation](differentiated-calculus-results-college-only-limitation.md) — related

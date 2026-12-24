@@ -46,5 +46,4 @@ The editorial reports, from Greenberg, Wise, Frijters, and Morris's profiling of
 
 ## Related Claims
 - [Classroom student characteristics affect teacher observation results for some instruments, more often in English language arts than in math classes](student-characteristics-affect-observation-results-more-in-ela-than-math.md) — related
-- [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispanic/Latino children's English literacy achievement almost 6 years later](kea-english-readiness-ratings-predict-literacy-six-years.md) — related
 - [Persistence behaviors in the face of challenge differed significantly by age and gender](persistence-differs-by-age-and-gender.md) — related

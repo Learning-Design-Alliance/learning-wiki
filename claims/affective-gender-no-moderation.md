@@ -45,6 +45,5 @@ Review synthesis of student-characteristic findings across eight studies; the re
 
 
 ## Related Claims
-- [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — related
 - [Cognitive skills are the most probable student characteristic to modify picture effects: low math performers do better without representational pictures, low reading-comprehension students better with them](cognitive-skills-moderate-picture-effects.md) — related
 - [Decorative pictures show consistently null effects on elementary schoolers' word problem-solving performance regardless of task characteristics](decorative-pictures-null-effects.md) — related

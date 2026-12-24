@@ -49,4 +49,3 @@ Review synthesis of RL comparisons using the regression method across the review
 - [With the classical method and chronological-age controls, mixed profiles are the most common dyslexia subtype across English, French, and Spanish](classical-method-mixed-profiles-majority-ca-controls.md) — related
 - [Phonemic awareness deficits occur in surface as well as phonological dyslexics in several studies, making the surface profile less reliable](phonemic-awareness-deficit-both-profiles-surface-less-reliable.md) — related
 - [Reading speed must be considered to correctly classify dyslexics into subtypes, at least in transparent orthographies](reading-speed-needed-subtype-classification-transparent-orthographies.md) — related
-- [Surface dyslexia shows a strong environmental contribution, consistent with an account combining mild phonological deficits and lack of reading opportunity](surface-dyslexia-environmental-contribution.md) — related

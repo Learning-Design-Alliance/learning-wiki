@@ -95,7 +95,6 @@ Regressions predicting perceived task difficulty by relative item difficulty sep
 - [Recall versus recognition response format changes difficulty estimates for vocabulary items](recall-recognition-difficulty-differ.md) — related
 - [Perceived difficulty was higher for research designs than for samples and measurement](perceived-difficulty-varies-by-topic.md) — related
 - [Multiple-choice questions combined with description and open-description items can measure higher-level thinking, including concept understanding at levels C1–C6](multilevel-mcq-measures-higher-order-chemistry-understanding.md) — related
-- [Teachers' mathematical questioning ability falls short on the non-routine and open-ended question indicators in both learning conditions](questioning-ability-weak-on-non-routine-open-ended.md) — related
 - [The number of cast ARS votes did not correlate with MCQ difficulty level](no-correlation-vote-count-mcq-difficulty.md) — related
 - [Perceived difficulty of online question types differed, with puzzle questions rated significantly more difficult than other formats](pharmacotrophy-question-difficulty-puzzles.md) — related
 - [Scores on open-ended and multiple-choice assessments are highly correlated, with correlations of 0.92 for stem-equivalent items and 0.85 for non-stem-equivalent items across published studies](mcq-open-ended-high-score-correlations.md) — related
@@ -109,3 +108,4 @@ Regressions predicting perceived task difficulty by relative item difficulty sep
 - [Turkish TIMSS 2015 students found open-ended mathematics items more difficult than multiple-choice items at both grade levels](open-ended-items-more-difficult-than-multiple-choice-timss-2015-turkey.md) — reports the opposite
 - [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — related
 - [ChatGPT-3.5's performance was largely unaffected by question format, but it did poorly on critical-thinking questions](chatgpt-performance-unaffected-question-format.md) — related
+- [Students underprepared in math who finished chemistry with required weekly support sessions scored higher than college-ready students on open-ended final exam questions, with no reliable difference on multiple-choice questions](final-exam-open-ended-underprepared-significantly-higher.md) — related

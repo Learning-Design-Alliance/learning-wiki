@@ -46,3 +46,4 @@ Year-2 student survey impacts in the cluster RCT (Exhibit 4, N = 11,456–11,463
 Problems in the article itself, found on checking this page against it: Its text lists "participation in metacognitive conversations" as non-significant while Exhibit 4 shows metacognitive conversations significant (p = .004) and class-discussion participation not (p = .102); it also gives the full-sample literacy effect as 0.11 in the text and 0.14 in Exhibit 5. Its title page reads "Developing Content-Area Academic Literacy: A Randomized Control Trial of the Reading Apprenticeship Improving Secondary Education (RAISE) project".
 
 ## Related Claims
+- [High school teachers trained in Reading Apprenticeship reported more student practice of comprehension strategies, metacognitive inquiry and collaboration, and more confidence teaching literacy, than control teachers](raise-significant-teacher-practice-confidence-impacts.md) — related

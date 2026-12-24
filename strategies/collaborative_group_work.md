@@ -12,7 +12,7 @@ generated:
 # Collaborative Group Work
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 21 studies (6 causal, 6 review, 5 quant-synthesis, 3 theoretical, 1 qualitative), `q1`–`q4` · 6 of 21 report an effect size
+> **Evidence** · 4 claims (2 for, 2 mixed) · 22 studies (7 review, 6 causal, 5 quant-synthesis, 3 theoretical, 1 qualitative), `q1`–`q4` · 6 of 22 report an effect size
 
 ## Description
 Collaborative group work organizes learners into small groups that pursue a shared task requiring interdependent contribution — discussing, explaining, negotiating meaning, and producing a joint product. It is carried out through deliberately composed groups, structured roles or protocols, and tasks that cannot be completed by one person working alone. For multilingual learners in particular, it creates authentic opportunities to use academic vocabulary and language structures in low-stakes peer talk.

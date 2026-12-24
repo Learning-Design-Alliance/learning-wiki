@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)
-description: Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)
+title: "Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)"
+description: "Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)"
 id: arthur-potentially-positive-narrative-skill-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)
+# Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Kindergarten English language learners who watched Arthur showed greater improvement in narrative skill development than comparison-group students watching Between the Lions, with a WWC-calculated effect size of 0.44 on the combined narrative measure that was not statistically significant but substantively important. [→ Arthur (WWC Intervention Report) 2006](#arthur-wwc-intervention-report-2006)
+`q3 i2` Kindergarten English language learners who watched Arthur averaged higher on narrative skill than comparison-group students watching Between the Lions, with a WWC-calculated effect size of 0.44 on the combined narrative measure that was not statistically significant but substantively important. [→ Arthur (WWC Intervention Report) 2006](#arthur-wwc-intervention-report-2006)
 
 ## Evidence
 

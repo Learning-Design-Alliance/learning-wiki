@@ -48,8 +48,8 @@ T-test analysis of enhancement (gain) scores in the quasi-experiment; both gains
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [Post-test critical thinking differences by early math skill level favor the RME group at every early math skill level](rme-critical-thinking-by-early-math-skills.md) — related
 - [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — a broader claim this one bears on

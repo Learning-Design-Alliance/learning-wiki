@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: The "eff
 - [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](word-count-increased-significantly-revisions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
 - [Writing performance improved with a large effect across all feedback conditions in a digital writing tool](digital-writing-practice-improves-efl-writing-performance.md) — possibly the same claim (merge candidate)
+- [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](feedback-method-no-difference-rubric-revisions.md) — related

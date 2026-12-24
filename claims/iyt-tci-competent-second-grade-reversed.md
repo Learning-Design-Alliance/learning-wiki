@@ -45,3 +45,4 @@ Observational teacher outcome analysis in the randomized trial found a counter-t
 
 
 ## Related Claims
+- [Incredible Years teacher training improved first graders' growth on the STAR Reading test, with no reliable difference detected in second grade](iyt-improved-first-grade-reading-growth.md) — related

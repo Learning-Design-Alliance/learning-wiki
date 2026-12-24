@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking
-description: In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking
+title: "In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills"
+description: "In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills"
 id: tgfdv-quasi-experimental-significant-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking
+# In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
@@ -38,7 +38,7 @@ What Works Clearinghouse, U.S. Department of Education. (2006). WWC Intervention
 
 `q2 · i2` · `causal · r?`
 
-Quasi-experimental study (Bacon, 2001b) with 394 students in 11 classrooms in one large Florida high school; the WWC analysis sample was 201 students. Appendix A3 prints an effect size of 0.56 for social and resistance skills ("0.56 Statistically significant") and 0.55 for emotional competence; the study average was 0.48, statistically significant.
+Quasi-experimental study (Bacon, 2001b) with 394 students in 11 classrooms in one large Florida high school; the WWC analysis sample was 201 students. Appendix A3 prints an effect size of 0.56 for social and resistance skills ("0.56 Statistically significant") and 0.55 for emotional competence; the study average was 0.48, statistically significant. The report disagrees with itself on a fourth significant outcome: its text names goals and decisionmaking skills, while Appendix A3 lists assertiveness/efficacy skills (0.26).
 
 > "Perceptions of social and resistance skills Grades 9–12 201/11 4.07 (0.56) 3.73 (0.67) 0.34 0.56 Statistically significant +21"
 

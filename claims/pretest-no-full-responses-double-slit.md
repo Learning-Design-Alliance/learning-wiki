@@ -57,7 +57,7 @@ Mustafa Sabri Kocakulah, Mehmet Kural. (2010). Investigation of conceptual chang
 
 `q2 · i?` · `causal · r1`
 
-Pretest response distribution reported in the Findings section. The article prints that "About 70% of the experiment group and 15% of the control group students left the question unanswered", a descriptive percentage with no effect size.
+Pretest response distribution reported in the Findings section. The article prints that "About 70% of the experiment group and 15% of the control group students left the question unanswered", a descriptive percentage with no effect size. Table 2 gives 16 of 21 experimental students (76%) and 3 of 20 control students (15%).
 
 > "About 70% of the experiment group and 15% of the control group students left the question unanswered."
 

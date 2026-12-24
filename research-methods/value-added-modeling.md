@@ -47,7 +47,7 @@ sources:
 # Value-added modeling
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 47 claims (38 for, 7 mixed, 2 against) · 27 studies (21 associational, 3 review, 2 design, 1 causal), `q1`–`q3` · 0 of 27 report an effect size · 46 claims rest on one study
+> **Evidence** · 45 claims (36 for, 7 mixed, 2 against) · 25 studies (21 associational, 2 review, 1 causal, 1 design), `q1`–`q3` · 0 of 25 report an effect size · 44 claims rest on one study
 
 ## Description
 Value-added measures quantify a teacher's contribution to students' learning gains. The brief defines the approach: "'Value added' is a teacher's contribution to students' learning gains." It reports that newly emerging research uses these measures to shed light on disadvantaged students' access to effective teaching, and that variation in how researchers present such evidence complicates practitioner use.
@@ -81,7 +81,6 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - [Student demographics and achievement levels affect early-career teacher mobility](../claims/student-demographics-and-achievement-affect-teacher-mobility.md) [+W]
 - [Oklahoma's Pilot Teacher and Leader Evaluation System used a value-added model to estimate teacher and school effectiveness for 2012-2013 instruction](../claims/oklahoma-pilot-evaluation-value-added-model-2012-13.md) [+W]
 - [The report explicitly discusses limitations of the Oklahoma value-added model](../claims/oklahoma-value-added-model-limitations-discussed.md) [~W]
-- [The report documents a value-added method combining nontechnical description of main features with data sources and technical statistical detail](../claims/dc-value-added-report-design-features.md) [+W]
 - [Mathematica designed a method to identify effective schools for a consortium of 99 charter schools in 18 states and the District of Columbia in the project's first year.](../claims/charter-consortium-effective-school-identification-method.md) [+W]
 - [Pittsburgh Public Schools used value-added models to assess educational quality as of the 2014-15 school year](../claims/pittsburgh-vam-report-2016-documents-district-use.md) [+W]
 - [The Teacher Team Method and Full Roster Method produce similar estimates of teacher value added](../claims/teacher-team-and-full-roster-methods-produce-similar-estimates.md) [+W]
@@ -92,7 +91,6 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - [Oklahoma educators received value-added results in spring 2016 based on instruction provided in the 2014–2015 school year](../claims/oklahoma-tle-value-added-results-spring-2016.md) [+W]
 - [Spring 2016 was the third year Oklahoma's TLE provided value-added results to educators](../claims/tle-third-year-value-added-results.md) [+W]
 - [The value-added models used for Oklahoma's spring 2016 results were updated relative to prior years](../claims/value-added-model-updates-spring-2016.md) [+W]
-- [The report synthesizes 21 empirical studies on value-added model key issues and findings](../claims/vam-report-synthesized-21-empirical-studies.md) [+W]
 - [Phase 1 of the Pennsylvania pilot examined whether teachers with higher classroom observation scores on specific professional practices tended to have greater value-added impacts on student achievement](../claims/observation-scores-value-added-relationship-pennsylvania-pilot.md) [+W]
 - [There is little prior evidence on the validity of principal evaluation measures, and this is the first study linking practice ratings to credible value-added measures](../claims/first-study-principal-practice-ratings-value-added-validity.md) [+W]
 - [Teachers in districts with large fractions of disadvantaged students receive lower value-added ratings when student background characteristics are omitted](../claims/vam-omitting-background-lowers-disadvantaged-district-ratings.md) [+W]
@@ -261,7 +259,6 @@ The report treats value-added methods as an organizing framework for measuring e
 
 - [Oklahoma Pilot Evaluation Value Added Model 2012 13](../claims/oklahoma-pilot-evaluation-value-added-model-2012-13.md) [+W]
 - [The report explicitly discusses limitations of the Oklahoma value-added model](../claims/oklahoma-value-added-model-limitations-discussed.md) [~W]
-- [The report documents a value-added method combining nontechnical description of main features with data sources and technical statistical detail](../claims/dc-value-added-report-design-features.md) [+W]
 - [A value-added-style method was used to identify effective schools for a consortium of 99 charter schools in 18 states and the District of Columbia in the project's first year.](../claims/charter-consortium-effective-school-identification-method.md) [+W]
 - [Pittsburgh Public Schools used value-added models to assess educational quality as of the 2014-15 school year](../claims/pittsburgh-vam-report-2016-documents-district-use.md) [+W]
 - [The Teacher Team Method and Full Roster Method produce similar estimates of teacher value added](../claims/teacher-team-and-full-roster-methods-produce-similar-estimates.md) [+W]
@@ -405,7 +402,6 @@ The report treats teacher and principal value-added models (VAM) as an organizin
 
 ### Claims
 
-- [The report synthesizes 21 empirical studies on value-added model key issues and findings](../claims/vam-report-synthesized-21-empirical-studies.md) [+W]
 - [Phase 1 of the Pennsylvania pilot examined whether teachers with higher classroom observation scores on specific professional practices tended to have greater value-added impacts on student achievement](../claims/observation-scores-value-added-relationship-pennsylvania-pilot.md) [+W]
 - [FFL evaluation scores are significantly and positively correlated with principals' contributions to student achievement (value-added)](../claims/ffl-scores-correlated-principal-value-added.md) [+W]
 - [There is little prior evidence on the validity of principal evaluation measures, and this is the first study linking practice ratings to credible value-added measures](../claims/first-study-principal-practice-ratings-value-added-validity.md) [+W]

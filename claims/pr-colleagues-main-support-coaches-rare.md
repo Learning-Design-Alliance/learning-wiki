@@ -48,3 +48,4 @@ Aggregated survey data from the larger educator group found "more than a third o
 ## Related Claims
 - [Collaborative planning time with colleagues was the top support cited by teachers earning micro-credentials, cited by 74 percent of respondents](collaborative-planning-time-top-micro-credential-support.md) — related
 - [Edtech coaches significantly supported administrators by providing teacher PD and implementing LMS tools during closures](coach-support-to-administrators-closures.md) — related
+- [In focus groups, Puerto Rico teachers said technology workshops gave too much at once and too little time to practise, and wanted ones tailored to their subject and level](pr-teachers-dissatisfied-pd-want-tailored-workshops.md) — related

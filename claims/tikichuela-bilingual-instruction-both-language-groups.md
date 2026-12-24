@@ -45,3 +45,6 @@ Household-characteristic analysis of the RCT (Table 9): printed effect sizes of 
 
 
 ## Related Claims
+- [Interactive audio maths lessons in Spanish and Guaraní raised Paraguayan preschoolers' maths scores by 0.16 standard deviations in about five months](tikichuela-overall-016-sd-gain.md) — related
+- [Interactive audio maths lessons raised preschool maths scores by 0.21 standard deviations in lower-resource outlying schools, with no reliable effect detected in central schools](tikichuela-peripheral-school-gains.md) — related
+- [Interactive audio maths lessons raised preschool maths scores in both multigrade (0.19 SD) and single-grade classrooms (0.16 SD), with no reliable difference detected between them](tikichuela-works-in-multigrade-classrooms.md) — related

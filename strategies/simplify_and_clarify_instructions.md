@@ -12,7 +12,7 @@ generated:
 # Simplify and Clarify Instructions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 16 studies (7 causal, 6 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 16 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (7 causal, 7 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
 
 ## Description
 Simplify and clarify instructions means writing or speaking task directions in short, syntactically simple, and unambiguous language so that working memory is spent on the task, not on decoding the directions. It involves one action per sentence, concrete verbs, explicit sequencing, and removal of idioms, hedging, and embedded clauses that do not carry instructional meaning.

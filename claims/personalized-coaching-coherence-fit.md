@@ -51,3 +51,4 @@ DLP year 2 survey: coached core-subject teachers reported better PD fit than non
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](pr-ideal-coach-characteristics-teacher-voice.md) — related
 - [Intervention students reported significantly higher exam confidence than controls (M=4.3 vs 3.4 on a 5-point scale, d=0.76)](automated-marking-higher-exam-confidence.md) — related
+- [Most teachers in a technology coaching programme said their teaching improved, and those who saw the coaching as a voluntary, non-evaluative partnership reported more improvement](coaching-improves-classroom-challenge-categories.md) — related

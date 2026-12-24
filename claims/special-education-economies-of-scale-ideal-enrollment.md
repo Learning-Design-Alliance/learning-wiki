@@ -47,8 +47,6 @@ The cost function analysis found that as entity size increased "up to an ideal p
 
 
 ## Related Claims
-- [Strict class size caps raise per-student staffing costs as enrollment shrinks—a worked example shows a 44 percent cost increase when 1st grade enrollment falls from 75 to 52 students](class-size-caps-raise-costs-enrollment-decline.md) — related
 - [Census funding is viewed as a cost-containment approach for special education finance](census-funding-viewed-as-cost-containment.md) — related
-- [As total enrollment shrinks, the shares of English Learners, students with disabilities, and low-income students are growing, concentrating higher-need populations in districts with less funding](rising-need-share-amid-shrinking-enrollment.md) — related
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related
 - [Minimum enrolment thresholds for master's programmes threaten the operation of small specialised programmes in Romania](minimum-enrolment-thresholds-specialised-programmes.md) — related

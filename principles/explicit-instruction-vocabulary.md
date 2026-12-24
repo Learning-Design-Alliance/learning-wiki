@@ -35,7 +35,7 @@ sources:
 # Explicit Instruction: Vocabulary
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (51 for, 16 mixed, 3 against) · 78 studies (47 causal, 16 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 21 of 78 report an effect size · 53 claims rest on one study
+> **Evidence** · 77 claims (54 for, 20 mixed, 3 against) · 82 studies (51 causal, 16 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 22 of 82 report an effect size · 60 claims rest on one study
 
 ## Conditional relationship
 
@@ -204,6 +204,13 @@ Recognising a word, recalling its meaning, comprehending a text that uses it, us
 - [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](../claims/structural-method-outperforms-contextual-posttest-vocabulary.md) [~W]
 - [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](../claims/large-treatment-effect-root-recognition-grade-6.md) [+W]
 - [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](../claims/rave-no-text-recall-effect-year1.md) [~W]
+- [In a 13-student randomised pilot, students with high-functioning autism taught word meanings and main ideas in small groups progressed more than controls in vocabulary, main ideas and comprehension, but no significance test was run](../claims/comprehension-moderate-effect-hfasd-pilot.md) [+W]
+- [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised vocabulary scores in grades 3-5 than the same basal readers alone, with a larger advantage in higher grades](../claims/inductive-vocabulary-model-itbs-vocabulary-effect.md) [+W]
+- [Six weeks of multi-component vocabulary instruction in fourth-grade social studies raised vocabulary scores by the end, while a small comprehension advantage appeared only when testing six weeks later was included](../claims/delayed-comprehension-emergence.md) [+W]
+- [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](../claims/alias-vocabulary-improves-written-expression.md) [~W]
+- [A 20-week academic vocabulary program raised sixth graders' knowledge of the taught words more for language minority students than for English-only students, with no reliable difference between the groups on seven other measures](../claims/alias-effects-larger-for-language-minority-students.md) [~W]
+- [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](../claims/inductive-vocabulary-transfer-reading-comprehension.md) [~W]
+- [Intermediate Iranian EFL learners who used the Memrise app outside class on top of face-to-face teaching scored about 3 points higher on a 40-item vocabulary test after 4 weeks than learners with face-to-face teaching alone](../claims/memrise-blended-learning-vocabulary-posttest-gain.md) [~W]
 
 ## Related Principles
 - [Accessible Vocabulary & Syntax](accessible-vocabulary-syntax.md) — explicit vocabulary instruction is a direct mechanism for making language more usable

@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 71 claims (40 for, 29 mixed, 2 against) · 81 studies (32 causal, 15 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 23 of 81 report an effect size · 56 claims rest on one study
+> **Evidence** · 75 claims (40 for, 32 mixed, 3 against) · 84 studies (34 causal, 16 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 24 of 84 report an effect size · 60 claims rest on one study
 
 ## Conditional relationship
 
@@ -214,6 +214,10 @@ Pair performance, each learner's immediate unaided performance, delayed retentio
 - [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](../claims/peer-mediation-beats-tutor-intervention-writing.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
 - [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](../claims/paired-reading-no-impact-overall-reading-ability.md) [-W]
+- [Low-achieving university students each paired with an advanced student for 15 weeks scored higher on an English test than similar students without a peer assistant](../claims/peer-support-raises-low-achievers-english-posttest.md) [~W]
+- [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](../claims/session-duration-nonsignificant-moderator.md) [~W]
+- [Advanced university English learners who tutored weaker peers for 15 weeks scored no reliably differently on an English test from advanced learners who did not tutor](../claims/assistant-role-no-achievement-effect.md) [-W]
+- [University students who only reviewed peers' business plans improved more from the second to the third draft than students who only received peer reviews, though no reliable difference was detected from the first to the second](../claims/reviewer-role-gains-exceed-author-role-late-rounds.md) [~W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — one of the clearest vehicles for peer learning

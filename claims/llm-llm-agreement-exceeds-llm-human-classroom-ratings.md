@@ -59,3 +59,4 @@ Analysis of 16 LLMs' ordinal ratings of 479 lesson transcripts from 311 classroo
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — a broader claim this one bears on
 - [About 22.8% of task-related teacher utterances in the elementary math transcripts contained unsupportive language](high-rate-unsupportive-language-transcripts.md) — related
 - [GPT-4 outperforms GPT-3.5 in generating relevant and diverse Socratic debugging utterances, but remains below human expert levels](gpt4-outperforms-gpt35-socratic-debugging.md) — related
+- [Language models scored recorded maths lessons about as closely to human ratings from teachers' talk alone as from teacher and student talk together, though agreement was modest on most measures](teacher-utterances-alone-sufficient-for-classroom-measures.md) — related

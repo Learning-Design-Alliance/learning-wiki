@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (27 for, 13 mixed, 1 against) · 49 studies (19 causal, 10 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 49 report an effect size · 29 claims rest on one study
+> **Evidence** · 42 claims (28 for, 13 mixed, 1 against) · 50 studies (19 causal, 10 quant-synthesis, 8 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 50 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 
@@ -135,6 +135,7 @@ A gain on an immediate test, a change in what is recalled, delayed retention, tr
 - [Trainees in the unstructured navigation condition showed better operational performance on the transfer task than trainees in the structured condition, approaching significance.](../claims/unstructured-navigation-better-transfer-performance.md) [-W]
 - [School level, explicit instruction, and signal words did not significantly moderate text structure instruction effects](../claims/tsi-null-moderators-school-explicit-signal-words.md) [~W]
 - [Consistent with a dual process model of engagement, structure shows stronger associations with engagement than with disengagement](../claims/structure-stronger-engagement-than-disengagement.md) [+W]
+- [Students learning qualitative research report early anxiety and confusion, especially about coding and unclear procedures, alongside excitement, surprise and humility](../claims/affective-dimension-anxiety-frustration-excitement-qualitative-research.md) [+W]
 
 ## Related Principles
 

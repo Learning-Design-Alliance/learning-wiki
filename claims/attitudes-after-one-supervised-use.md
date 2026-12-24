@@ -48,6 +48,5 @@ Problems in the article itself, found on checking this page against it: Research
 - [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related
 - [Korean simulation-based IPE studies report high satisfaction but concentrate on Kirkpatrick levels 1 and 2, with no study measuring level 4 training efficacy](korean-sim-ipe-kirkpatrick-levels-1-2-only.md) — related
 - [80% of students did not agree to integrate multimedia-based vocabulary instruction into their curriculum despite its reported effectiveness](multimedia-curriculum-integration-rejected.md) — related
-- [The article reports that the REACT strategy affects learners' learning motivation and attitudes and contributes to a more positive learning environment](react-affects-motivation-attitudes.md) — related
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](simbie-focus-group-kirkpatrick-positive-perceptions.md) — related
 - [Distributing mandatory PD engagements over time is more effective than concentrated delivery](distributed-duration-mandatory-pd-effectiveness.md) — related

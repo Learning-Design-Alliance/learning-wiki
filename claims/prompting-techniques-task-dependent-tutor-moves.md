@@ -57,3 +57,4 @@ Authors' iterative trial-and-error prompt-engineering observations from the Insi
 - [In-context learning did not consistently improve LLM annotation reliability over zero-shot prompting for engagement coding](icl-no-better-than-zero-shot-engagement-coding.md) — related
 - [Chain-of-thought prompting modestly improves case consistency and completeness but reduces controlled disclosure](cot-prompting-reduces-controlled-disclosure.md) — related
 - [General-domain coding instruction alone boosts PoT math performance, but mixing it with Math-Code reduces effectiveness relative to Math-Code alone](general-code-limited-benefit-math-reasoning.md) — related
+- [Adding a persona, author names, a definition or instructions to a zero-shot prompt made no reliable overall difference to how well language models' essay coding correlated with human coding](prompt-type-minimal-impact-llm-coding.md) — a narrower finding that bears on this claim

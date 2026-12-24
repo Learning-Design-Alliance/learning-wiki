@@ -83,9 +83,10 @@ Analysis of second-grade reading outcomes by cumulative years of chronic absente
 
 ## Related Claims
 
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — the general claim this finding bears on, with the studies behind it
 - [Chronic absenteeism is extremely common among preschool students and declines substantially when children enter kindergarten](preschool-chronic-absenteeism-extremely-high-declines-in-kindergarten.md) — related
 - [Kindergarten test scores from more than 400,000 U.S. students contain patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories-400000-students.md) — related
 - [Students chronically absent (10%+) in the prior year start the following school year 0.22 to 0.47 SDs lower in mathematics than peers with no prior-year absences](prior-year-chronic-absence-lower-fall-math-achievement.md) — related
 - [Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade](kindergarten-scores-predict-third-grade-trajectories.md) — related
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — related
+- [Children chronically absent in more years between preschool and second grade had lower second-grade reading fluency scores, before any adjustment for prior skill](multiyear-chronic-absenteeism-lower-second-grade-reading.md) — related
+- [Children chronically absent in preschool were five times as likely to be chronically absent in second grade as other preschoolers, 15.5 against 3.1 percent](preschool-absenteeism-predicts-later-absenteeism.md) — related

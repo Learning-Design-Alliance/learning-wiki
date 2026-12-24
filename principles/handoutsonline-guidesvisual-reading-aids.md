@@ -18,7 +18,7 @@ sources:
 # Handouts/Online Guides/Visual Reading Aids
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (11 for, 9 mixed, 2 against) · 47 studies (21 causal, 14 quant-synthesis, 8 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 47 report an effect size · 8 claims rest on one study
+> **Evidence** · 23 claims (11 for, 9 mixed, 3 against) · 49 studies (22 causal, 14 quant-synthesis, 9 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 49 report an effect size · 9 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ Comprehension with the aid, comprehension of a new text without it, delayed rete
 - [Visual support reduces global sentence reading times and regressions in adult readers](../claims/visual-support-reduces-global-sentence-reading-times.md) [~W]
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](../claims/guided-notes-vs-note-type-moderator.md) [~W]
 - [Guided-notes effects do not differ significantly by research design, assessment type, or study source](../claims/guided-notes-null-moderators-design-assessment.md) [~W]
+- [Undergraduates scored lower on statistics exams with an open textbook than with no aid or an instructor-prepared aid sheet, while instructor-prepared sheets were not reliably different from no aid](../claims/open-textbook-condition-worse-than-no-aids-and-instructor-aids.md) [-W]
 
 ## Related Principles
 - [Clear Structure & Presentation](clear-structure.md) — reading aids are one way to make instructional structure visible.

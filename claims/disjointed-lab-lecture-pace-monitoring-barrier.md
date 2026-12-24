@@ -45,7 +45,6 @@ Single-participant finding from the IPA analysis: the participant said "the- the
 
 
 ## Related Claims
-- [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — a broader claim this one bears on
 - [Students feel 'lost at sea' when facing a large, poorly signposted elearning resource, hindering study-time allocation](elearning-lost-at-sea-theme.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
 - [Students with disabilities report that STEM course practices create barriers to effectively engaging with class content](stem-course-barriers-engaging-content-disabilities.md) — a broader claim this one bears on

@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 163 claims (98 for, 61 mixed, 4 against) · 131 studies (72 causal, 21 quant-synthesis, 19 review, 9 design, 5 theoretical, 4 associational, 1 qualitative), `q1`–`q4` · 44 of 131 report an effect size · 153 claims rest on one study
+> **Evidence** · 165 claims (100 for, 61 mixed, 4 against) · 134 studies (74 causal, 21 quant-synthesis, 20 review, 9 design, 5 theoretical, 4 associational, 1 qualitative), `q1`–`q4` · 44 of 134 report an effect size · 155 claims rest on one study
 
 ## Conditional relationship
 
@@ -284,6 +284,8 @@ A gain in the game, a gain on an aligned outside test, delayed retention, transf
 - [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](../claims/serious-game-all-seven-mini-cex-domains.md) [+W]
 - [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](../claims/game-based-precision-teaching-improved-fluency.md) [+W]
 - [Pupils who played more of the Mathematics and Reasoning computer games scored higher in numeracy, but no reliable link was found for the Literacy and Morphemes games or for teaching hours in either programme](../claims/computer-games-associated-numeracy-impact.md) [~W]
+- [Nigerian secondary students who played a game judging whether generalisations about religious and ethnic groups are always, sometimes, rarely or never true reported less ethnic and religious prejudice two days later than students in a parallel class taught the same unit without it](../claims/gag-reduced-ethnic-prejudice.md) [+W]
+- [Nigerian junior secondary students taught algebraic expressions with card games and algebra tic-tac-toe scored higher on an algebra test than students taught by lecture, in a non-randomised comparison](../claims/games-enhance-algebraic-expressions-achievement-js2.md) [+W]
 
 ## Related Principles
 - [Simulations & Immersive Virtual Environments](simulations-immersive-virtual-environments.md) — simulations overlap with game-based learning when the experience models a system learners must navigate.

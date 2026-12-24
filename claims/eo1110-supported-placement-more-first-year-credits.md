@@ -48,7 +48,7 @@ Systemwide observational comparison of the 2017 and 2018 entering CSU cohorts (5
 ## Related Claims
 - [Average first-year baccalaureate units earned decreased with each lower QR placement category, from about 27 units in Category I to about 20 in Category IV](eo1110-credit-accumulation-declines-by-placement.md) — related
 - [Black/African American and Hispanic/Latino students earned fewer first-year baccalaureate units than White and Asian students in every QR placement category in both cohorts](eo1110-credit-gaps-by-ethnicity-persist.md) — related
-- [EO 1110 significantly increased first-year completion of the quantitative reasoning (B4) requirement, roughly doubling completion among students needing additional support](eo1110-increased-first-year-b4-completion.md) — related
+- [First-year completion of the quantitative reasoning (B4) requirement rose after EO 1110, from about 60 to 73 percent overall and from 25 percent to 59 and 49 percent among students needing support](eo1110-increased-first-year-b4-completion.md) — related
 - [Black/African American and Hispanic/Latino students were overrepresented in lower QR placement categories relative to their share of the 2018 CSU entering cohort](eo1110-racial-disproportionality-qr-placement.md) — related
 - [Despite gains in credits and B4 completion, retention declines under EO 1110 were similar to baseline: 2018 Category III/IV students retained at the same rates as 2017 'not college ready' students](eo1110-retention-unchanged-for-support-students.md) — related
 - [Students who entered CSU without declaring a major were retained at slightly lower rates than students who entered with a declared major](undeclared-majors-lower-retention-csu.md) — related

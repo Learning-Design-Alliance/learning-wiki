@@ -49,4 +49,3 @@ Experiment 1 test results show "the Spacers and Massers were not reliably differ
 - [Doubling the number of same-kind problems worked in one practice session did not raise one-week test scores on a newly learned mathematics procedure](extra-massed-math-practice-no-test-benefit.md) — reports the opposite
 - [Increasing single-session practice from 3 to 9 problems (overlearning) has virtually no effect on one- or four-week retention of a mathematics procedure](overlearning-null-effect-math-retention.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
-- [Spacing effects generalize to math skill learning: spacing had no effect at a 1-week retention interval but a substantial effect at 4 weeks](spacing-effect-math-problem-solving.md) — related

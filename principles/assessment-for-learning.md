@@ -31,7 +31,7 @@ sources:
 # Assessment for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (17 for, 15 mixed, 1 against) · 52 studies (25 causal, 9 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 52 report an effect size · 22 claims rest on one study
+> **Evidence** · 34 claims (18 for, 15 mixed, 1 against) · 53 studies (26 causal, 9 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 15 of 53 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,7 @@ Revise it if comparable learners using criteria-based self-assessment with a rev
 - [Actionable and descriptive feedback moves student learning forward, and effective feedback differs from less-effective feedback on identifiable qualities](../claims/actionable-descriptive-feedback-moves-learning-forward.md) [~W]
 - [Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [+W]
+- [University design students earned slightly higher project and course grades in a semester with repeated formative peer evaluation of teamwork than in an earlier semester where peer evaluation was mainly summative](../claims/formative-peer-evaluation-improves-performance.md) [+W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Test anxiety is the highest FLCA component, followed by communication apprehension and fear of negative evaluation
-description: Test anxiety is the highest FLCA component, followed by communication apprehension and fear of negative evaluation
+title: "Among 424 students in a Thai English program, the test anxiety part of the foreign language anxiety scale had the highest mean score, followed by communication apprehension and fear of negative evaluation"
+description: "Among 424 students in a Thai English program, the test anxiety part of the foreign language anxiety scale had the highest mean score, followed by communication apprehension and fear of negative evaluation"
 id: flca-component-ranking-test-anxiety-highest
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Test anxiety is the highest FLCA component, followed by communication apprehension and fear of negative evaluation
+# Among 424 students in a Thai English program, the test anxiety part of the foreign language anxiety scale had the highest mean score, followed by communication apprehension and fear of negative evaluation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Among the three FLCA components measured by FLCAS, test anxiety ranked highest (mean 45.84), followed by communication apprehension (36.40) and fear of negative evaluation (23.47). [→ Tanielian 2014](#tanielian-2014)
+`q3 i?` Among the three FLCA components measured by FLCAS, test anxiety ranked highest (mean 45.84), followed by communication apprehension (36.40) and fear of negative evaluation (23.47); these appear to be summed scores, so the order may partly reflect how many items each part has. [→ Tanielian 2014](#tanielian-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Tanielian, A. R. (2014). Foreign language anxiety in a new English program in Th
 
 `q3 · i?` · `associational · r2`
 
-Descriptive statistics across all 424 participants reporting mean scores for the three FLCAS components: test anxiety, communication apprehension, and fear of negative evaluation.
+Descriptive statistics across all 424 participants reporting mean scores for the three FLCAS components: test anxiety, communication apprehension, and fear of negative evaluation. The three means add up to the total scale mean of 105.71, so they appear to be sums over items, and the report does not say how many of the 33 items belong to each part.
 
 > "Test anxiety ranked the highest among the three components of FLCA, with average for the whole group of 45.84. Communication apprehension followed at an average of 36.40. Fears of negative evaluation were lowest, with a mean score of 23.47 (n = 424)."
 

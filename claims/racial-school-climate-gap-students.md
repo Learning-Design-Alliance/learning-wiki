@@ -70,7 +70,6 @@ Two reports using Cal-SCHLS data from different years confirmed significant conn
 
 ## Related Claims
 - [Racial achievement gaps persist among California middle and high school students, with Asian and White students reporting higher academic achievement than African American, American Indian, and Hispanic students](california-racial-achievement-gap-persists.md) — related
-- [Black and Latinx students generally feel less safe at school than their White peers](black-latinx-students-feel-less-safe.md) — a narrower finding that bears on this claim
 - [Large majorities of Gateway students report feeling cared for, part of the school, safe, and connected](gateway-climate-survey-belonging.md) — related
 - [In one study summarised in a policy brief, students and teachers who learned their commonalities through getting-to-know-you surveys reported more positive relationships, students earned higher grades, and achievement gaps for Black and Latinx students closed by more than 60%](getting-to-know-you-surveys-commonalities-gap-closure.md) — related
 - [African American secondary school staff perceived their schools' instructional equity less positively than staff of other races/ethnicities](african-american-staff-least-positive-instructional-equity-perceptions.md) — related

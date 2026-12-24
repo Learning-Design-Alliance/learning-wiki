@@ -67,3 +67,4 @@ Review synthesis of the four experimental engagement studies. Three (Yang & Chan
 - [Web 2.0 technologies (wikis and blogs) show a positive, moderate pooled effect on academic performance (E++ = 0.740) across 19 quasi-experimental studies](web20-pooled-effect-academic-performance-0740.md) — related
 - [Blog activities did not improve students’ interest in environmental problems](blog-activities-not-improve-environmental-interest.md) — related
 - [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related
+- [In a review of student blogging, most studies without a control group reported gains in reflection and learning, but three of the five controlled studies found no significant learning gain](blogging-fosters-reflective-practice-learning.md) — related

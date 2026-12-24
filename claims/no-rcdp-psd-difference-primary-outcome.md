@@ -49,3 +49,4 @@ Repeated measures ANOVA comparing RCDP and PSD arms across scenarios 1, 3, and 4
 - [Time to initiation of chest compressions decreased significantly from baseline to post-training in both RCDP and PSD groups](rcdp-psd-both-improve-time-to-chest-compressions.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
 - [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-shortens-cpr-pause-duration-vs-is.md) — related
+- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related

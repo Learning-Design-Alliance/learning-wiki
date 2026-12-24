@@ -85,3 +85,4 @@ Summary of the GED illustration: "that 88% of examinees would receive the same o
 ## Related Claims
 - [The LL-DC, PS-DC, and W-DC methods produce similar decision consistency estimates (within 0.044) for normally or close to normally distributed datasets](dc-methods-similar-normal-distributions.md) — related
 - [For skewed datasets, W-DC and LL-DC produce similar and preferred estimates, while PS-DC diverges at high-frequency scores](dc-methods-skewed-data-w-dc-ll-dc-preferred.md) — related
+- [Mastery classifications from a weather science game were accurate in simulated data but inconsistent across simulated repeat administrations for wind direction, cloud type and air movement](classification-accuracy-high-consistency-low.md) — a narrower finding that bears on this claim

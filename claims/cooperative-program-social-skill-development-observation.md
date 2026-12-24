@@ -57,3 +57,4 @@ Authors' observational report (type e) of the 35-session program: students were 
 - [Both performance groups felt peer assessment motivated their learning and mutual professional development](peer-assessment-motivates-mutual-learning.md) — related
 - [Giving every student a different dataset enabled peer helping and feedback between classmates](different-datasets-enable-peer-feedback.md) — related
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
+- [Among 48 Turkish undergraduates in a project-based course, those more positive about group work rated their teammates' collaboration higher, while no reliable link between that attitude and achievement goal orientation was detected](attitudes-group-work-not-goal-orientation-but-collaboration-perception.md) — related

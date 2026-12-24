@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through
-description: The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through
+title: "The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade"
+description: "The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade"
 id: triad-building-blocks-legacy-positive-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through
+# The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -38,7 +38,7 @@ Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wo
 
 `q3 · i3` · `causal · r2`
 
-Legacy results from the authors' earlier evaluations of the same intervention (cited as Authors, 2008, 2009, 2011), reported in the Background section. The printed effect sizes are ES=.72 for pre-K mathematics and ES=.13, .16, .29, .36 for kindergarten language competencies; the first-grade follow-through contrast (ES=.28 vs ES=.51) is printed in the same Background passage.
+Legacy results from the authors' earlier evaluations of the same intervention (cited as Authors, 2008, 2009, 2011), reported in the Background section. The printed effect sizes are ES=.72 for pre-K mathematics and ES=.13, .16, .29, .36 for kindergarten language competencies; the first-grade follow-through contrast (ES=.28 vs ES=.51) is printed in the same Background passage. The report's own new result is that "No full-sample effects were found in the children's fourth-grade year". Its conclusions also give first-grade effects of .17 (not significant) without follow-through and .47 with it.
 
 > "Our implementation of this model with the Building Blocks pre-K math curriculum has shown positive effects on pre-K mathematics (ES=.72) and on kindergarten language competencies (ES=.13, .16, .29, .36)"
 

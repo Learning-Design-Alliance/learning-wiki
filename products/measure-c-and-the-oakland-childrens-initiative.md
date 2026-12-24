@@ -13,7 +13,7 @@ generated:
 # Measure C and the Oakland Children's Initiative
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 County and city early-childhood and education funding initiatives administered or implemented by First 5 Alameda and Oakland Promise to expand early learning access, improve provider conditions, support school readiness, and promote college persistence.
@@ -24,7 +24,6 @@ County and city early-childhood and education funding initiatives administered o
 
 ### Claims
 
-- [Community listening sessions identified shared themes of access and affordability, market shifts, workforce development, wages, outreach, inclusion, family supports, and facilities](../claims/listening-session-shared-findings-themes.md) [+W]
 
 ## Related Products and Programmes
 -

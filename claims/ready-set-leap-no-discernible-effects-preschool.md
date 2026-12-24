@@ -53,6 +53,6 @@ WWC synthesis of two randomized controlled trials (RMC Research Corporation, 200
 - [Curiosity Corner shows no discernible effects on preschool math outcomes in the PCER randomized trial](curiosity-corner-no-discernible-math-effects.md) — related
 - [Curiosity Corner shows no discernible effects on preschool print knowledge in the PCER randomized trial](curiosity-corner-no-discernible-print-knowledge-effects.md) — related
 - [Bright Beginnings shows no discernible effects on preschool phonological processing (effect size -0.08, not statistically significant)](bright-beginnings-null-phonological-processing.md) — related
-- [Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures](ready-set-leap-null-kindergarten-followup.md) — related
+- [No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up](ready-set-leap-null-kindergarten-followup.md) — related
 - [Ready, Set, Leap!® shows no significant effect on preschool math; the study authors' negative finding was not significant in WWC calculations](ready-set-leap-null-math.md) — a narrower finding that bears on this claim
 - [Ready, Set, Leap!® has no significant effect on preschool print knowledge (domain average effect size 0.06)](ready-set-leap-null-print-knowledge.md) — a narrower finding that bears on this claim

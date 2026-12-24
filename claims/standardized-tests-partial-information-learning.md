@@ -47,5 +47,4 @@ The interview's overview of test limitations states tests give "one type of info
 
 ## Related Claims
 - [Successive cohort indicators are subject to false performance gains, and the paper assesses which school evaluation methods provide useful accountability information](successive-cohort-indicators-false-performance-gains.md) — related
-- [Standardized test proficiency provides biased information about school quality, indicating a need for alternative metrics](standardized-tests-biased-school-quality.md) — related
 - [States integrate performance-based assessments as a complement or alternative to traditional multiple-choice tests within a broader assessment strategy](performance-assessments-complement-multiple-choice-tests.md) — related

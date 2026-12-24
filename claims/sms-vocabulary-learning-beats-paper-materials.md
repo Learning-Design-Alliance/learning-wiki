@@ -59,5 +59,4 @@ The one entry is a review's two-sentence report of a single 30-student, two-grou
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
 - [WhatsApp-based mobile instant messaging projects enhanced communicative skills and vocabulary knowledge](whatsapp-projects-communicative-skills-vocabulary.md) — related
 - [Integrating ten mobile phone TEFL-oriented features into the EFL classroom did not produce a statistically significant difference in foundation-year students' general English achievement, though post-test means favored the experimental group](mobile-phone-features-no-significant-achievement-gain.md) — related
-- [SMS methodology is reported to enhance retrieval of memorized English language rules](sms-enhances-retrieval-memorized-rules.md) — related
 - [Banning mobile phones in school significantly improved PISA scores, equivalent to nearly a year of learning in science](school-mobile-phone-bans-improve-pisa-science.md) — related

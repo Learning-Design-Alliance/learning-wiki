@@ -48,3 +48,4 @@ Null results from an earlier cluster RCT of schoolMAX versus SAU (103 children w
 - [Teachers in Playworks schools reported significantly better student behavior at recess and readiness for class](playworks-better-recess-behavior-and-class-readiness.md) — related
 - [Girls in Playworks schools were less likely to be sedentary and more likely to engage in jumping, tag, and playground games during recess](playworks-girls-recess-activity-types.md) — related
 - [Playworks made transitions from recess to classroom learning less difficult, per teacher reports](playworks-easier-recess-to-classroom-transitions.md) — related
+- [Children with autism in schools randomly assigned to a year-long, staff-delivered social programme improved more in emotion recognition, autism symptoms and social skills than those receiving usual services](schoolmax-superior-to-sau-primary-outcomes.md) — related

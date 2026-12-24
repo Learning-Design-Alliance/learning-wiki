@@ -17,7 +17,7 @@ sources:
 # Make the STEM pathway more attractive to girls to increase recruitment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 quant-synthesis, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 quant-synthesis, 1 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because girls graduating school are as likely as boys to have earned grades high enough to pursue STEM, the article recommends that the STEM path itself be changed rather than ability: "To increase recruitment of girls into STEM, this path should be made more attractive for them." The strategy targets the perceived competitiveness and gendered threats of STEM pathways, since the article identifies stereotype threat and backlash effects, not achievement gaps, as deterrents.
@@ -41,7 +41,6 @@ Because girls graduating school are as likely as boys to have earned grades high
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](../claims/girls-confidence-interest-gap-self-concept-predicts-choices.md) [+M]
 - [Simulations of the meta-analytic estimates indicate the top 10% of a STEM class contains roughly equal numbers of girls and boys, with more girls in non-STEM](../claims/simulation-top-10-percent-even-gender-ratio-stem.md) [+M]
 - [Girls earn significantly higher and significantly less variable teacher-assigned grades than boys overall](../claims/girls-higher-less-variable-grades-overall.md) [+M]
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](../claims/gender-parity-high-school-math-science-course-taking.md) [+M]
 
 ## Related Strategies
 

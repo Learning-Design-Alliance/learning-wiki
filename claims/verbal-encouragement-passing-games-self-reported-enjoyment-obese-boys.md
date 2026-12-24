@@ -48,4 +48,3 @@ Randomised, counterbalanced crossover, each boy playing with and without encoura
 - [Verbal Encouragement Passing Games Intensity Obese Boys](verbal-encouragement-passing-games-intensity-obese-boys.md)
 - [Verbal Encouragement Passing Games Vigor Mood Obese Boys](verbal-encouragement-passing-games-vigor-mood-obese-boys.md)
 - [Boys with obesity complete more successful passes in passing games when their teacher gives verbal encouragement](verbal-encouragement-passing-games-successful-passes-obese-boys.md) — related
-- [Teacher's encouragement is more effective than modeling by a competent adult at raising children's adult encouragement barrier self-efficacy for recess physical activity](teacher-encouragement-beats-modeling-adult-encouragement-barrier-self-efficacy.md) — related

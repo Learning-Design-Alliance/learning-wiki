@@ -13,7 +13,7 @@ generated:
 # Team Formation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (9 for, 7 mixed) · 12 studies (5 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 12 report an effect size · 16 claims rest on one study
+> **Evidence** · 17 claims (9 for, 8 mixed) · 13 studies (5 causal, 3 design, 2 associational, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 17 claims rest on one study
 
 ## Description
 
@@ -71,6 +71,7 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - All teams rated a team management plan above average, with middle-grade teams lowest [~M]. The plan is a usable add-on, but its value varies by team.
 - [The article treats group composition, friendship and similarity as central antecedents of team formation](../claims/friendship-similarity-antecedents-team-formation.md) [~W]. It names the topic only and reports no findings here.
 - [Cross-disciplinary teams show greater XR technical knowledge gains than same-branch teams in a progressive AR/VR engineering course](../claims/cross-disciplinary-teams-greater-xr-learning-gains.md) [+M] — attached 2026-12-23 from Nanade S et al. (2026), which proposed "Python-based systematic team-formation algorithm and open GitHub repository".
+- [Self-selected student teams on a co-instructed multidisciplinary capstone project received higher project grades from their own instructors than single-discipline teams in four of five courses](../claims/co-instructed-capstone-outperformed-traditional-4-of-5.md) [~W]
 
 ## Related Elements
 - [Group Work](../elements/group-work.md): the activity teams carry out once formed.

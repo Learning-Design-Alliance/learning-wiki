@@ -67,4 +67,3 @@ The same comparison: "effect sizes calculated using Cohen’s d were large in al
 ## Related Claims
 - [Usability comments on an EMG wheelchair training game did not differ detectably between eye-tracking, mouse, and researcher-operated menus in a small able-bodied sample](gaze-menu-control-vs-mouse-no-detected-difference-usability-comments-emg-training-game.md) — related
 - [Increasing attentional demands via eye-movement control during action video game training does not enhance efficacy over regular mouse-based training](eye-tracking-avg-training-no-greater-efficacy.md) — related
-- [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](webcam-et-correlates-with-tracker-features.md) — related

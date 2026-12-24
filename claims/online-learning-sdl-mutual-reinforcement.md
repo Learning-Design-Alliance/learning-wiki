@@ -49,4 +49,3 @@ Interview data from healthcare professionals and clinical educators. Online lear
 - [Organizational support, clear protocols, and ongoing reinforcement are associated with the most impactful CPD interventions](cpd-organizational-support-protocols-reinforcement.md) — related
 - [Sustained interventions with regular reinforcement show more substantial improvements than short-term CPD programs](sustained-cpd-reinforcement-superior-outcomes.md) — related
 - [Online delivery of the theoretical lecture and demonstration combined with in-person hands-on practice yielded skill outcomes comparable to fully in-person teaching on four of five criteria](blended-online-lecture-comparable-skill-outcomes.md) — related
-- [Artistic and social-emotional competencies are mutually reinforcing](artistic-sel-competencies-mutually-reinforcing.md) — related

@@ -19,7 +19,7 @@ sources:
 # Fall 2020 MAP Growth remote-versus-in-person comparability dataset
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A dataset of fall 2020 NWEA MAP Growth assessment scores from more than 535,000 K–8 students in 147 districts, assembled and analyzed by Megan Kuhfeld and colleagues to compare remotely and in-person administered tests.
@@ -34,7 +34,6 @@ A dataset of fall 2020 NWEA MAP Growth assessment scores from more than 535,000 
 - [Remote and in-person MAP Growth test scores showed consistent trends for students in grades 3-8 in fall 2020](../claims/map-growth-remote-in-person-consistent-score-trends-grades-3-8.md) [+M]
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](../claims/remote-in-person-map-growth-comparability-fall-2020.md) [+M]
 - [Findings of reliability, engagement, and consistent score trends increase confidence in the quality of remotely administered MAP Growth data in grades 3 and up](../claims/remote-map-growth-data-quality-confidence-grades-3-up.md) [+M]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+M]
 
 ## Related Products and Programmes
 
@@ -74,7 +73,6 @@ The analysis draws on test scores from "over 535,000 K-8 students in 147 school 
 - [Remote and in-person MAP Growth test scores showed consistent trends for students in grades 3-8 in fall 2020](../claims/map-growth-remote-in-person-consistent-score-trends-grades-3-8.md) [+M]
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](../claims/remote-in-person-map-growth-comparability-fall-2020.md) [+M]
 - [Findings of reliability, engagement, and consistent score trends increase confidence in the quality of remotely administered MAP Growth data in grades 3 and up](../claims/remote-map-growth-data-quality-confidence-grades-3-up.md) [+M]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+M]
 
 ## Related Elements
 - 

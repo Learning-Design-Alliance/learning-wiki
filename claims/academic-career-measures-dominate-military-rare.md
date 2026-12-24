@@ -47,4 +47,3 @@ Frequency analysis of measure types across the 41 plans with a postsecondary rea
 
 ## Related Claims
 - [Postsecondary readiness indicators carry an average weight of 16 percent of high school summative accountability scores, ranging from 5 to 33 percent](postsecondary-indicator-weight-averages-16-percent.md) — related
-- [Composite accountability indicators such as A–F letter grades fail to capture the cognitive and noncognitive competencies of deeper learning and college and career readiness](composite-indicators-poor-conceptual-alignment-deeper-learning.md) — related

@@ -36,7 +36,7 @@ sources:
 # Elaborative Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 42 studies (26 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 19 of 42 report an effect size · 35 claims rest on one study
+> **Evidence** · 45 claims (22 for, 17 mixed, 6 against) · 43 studies (27 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 20 of 43 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -181,6 +181,8 @@ Immediate recall, delayed recall, explanation and transfer are separate claims; 
 - [Self-explanation-based and inquiry learning elicit more elaborative processes than hypermedia and observational learning, fully for hypothesis testing and integrating and partly for giving explanations](../claims/generation-approaches-elicit-more-elaborative-processes.md) [+W]
 - [Correctness of generated and classified examples during learning correlates selectively with posttest task performance](../claims/example-correctness-correlations-posttest.md) [~W]
 - [Midwifery students perceived that generating learning materials deepened and made more lasting their knowledge of course topics](../claims/sglm-perceived-knowledge-increase-retention.md) [+W]
+- [For undergraduates who missed the pretest problem, reading a probability lesson twice led to higher posttest scores than answering embedded or how and why questions while reading it once](../claims/read-twice-beats-questioning-pretest-incorrect.md) [-W]
+- [Undergraduates answered only about half of embedded questions correctly and gave mostly inadequate or wrong answers to how and why questions while reading a probability lesson](../claims/poor-question-answer-quality-elaborative-interrogation-correlation.md) [-W]
 
 ## Related Principles
 

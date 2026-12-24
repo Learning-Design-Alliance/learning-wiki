@@ -13,7 +13,7 @@ generated:
 # Independent Reading Time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 26 studies (12 review, 6 causal, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 5 of 26 report an effect size
+> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 27 studies (13 review, 6 causal, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 5 of 27 report an effect size
 
 ## Description
 Independent Reading Time is a scheduled block — often daily — in which learners choose texts at an appropriate difficulty level and read them on their own while the teacher confers with individuals or monitors engagement. It is carried out through structures such as Sustained Silent Reading (SSR), DEAR ("Drop Everything and Read"), or reading workshop, typically paired with brief teacher–student conferences, reading logs, or sharing routines.

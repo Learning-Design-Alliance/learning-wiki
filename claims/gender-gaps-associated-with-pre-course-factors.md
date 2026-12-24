@@ -46,7 +46,6 @@ Second-hand finding attributed to Kost et al.'s study of introductory physics ge
 
 ## Related Claims
 - [Background and preparation variables account for a substantial portion of the FMCE and BEMA posttest gender gap (70% and 62%) but do not fully explain it](background-preparation-accounts-substantial-portion-gap.md) — a narrower finding that bears on this claim
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [Opportunity gaps in incoming chemistry content knowledge are present: prequiz scores varied widely and were predicted by coursework, PEER/first-generation status, and gender](prequiz-opportunity-gaps-chemistry-knowledge.md) — related
 - [PER studies identify self-efficacy opportunities differing by gender and factors affecting women's physical-science career choices (Sawtelle et al.; Hazari et al.)](per-self-efficacy-and-career-choice-factors.md) — related
 - [Matched-samples studies find no post-test performance difference between men and women in introductory physics when matched on prior measures](matched-samples-no-gender-posttest-difference.md) — reports the opposite

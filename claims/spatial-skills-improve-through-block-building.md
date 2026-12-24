@@ -61,7 +61,6 @@ Boundary conditions and open questions remain. It is not established whether gai
 - [Analogical reasoning improves transfer](comparing-contrasting-cases-improves-learning.md) — spatial assembly tasks rely on structural comparison and mapping
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — building strategies that group pieces reduce the spatial working-memory demands of construction
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — framework for why spatial manipulation tasks can overload novice learners without scaffolding
-- [Preschool block play complexity predicts later mathematics achievement, with relationships emerging by seventh grade](block-play-complexity-predicts-later-math-achievement.md) — related
 - [Disadvantaged kindergartners given eight make-believe modeling sessions played more imaginatively afterwards, while a control group did not change, and still did so two months later](modeling-training-improves-imaginative-play.md) — related
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — related
 - [The program showed no significant overall math difference, though items on visual-spatial vocabulary and nonstandard measurement improved for the treatment condition](nico-nor-math-null-with-item-gains.md) — related

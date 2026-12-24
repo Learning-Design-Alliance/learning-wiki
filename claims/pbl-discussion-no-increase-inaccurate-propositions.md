@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled
-description: Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled
+title: "No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)"
+description: "No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)"
 id: pbl-discussion-no-increase-inaccurate-propositions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled
+# No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

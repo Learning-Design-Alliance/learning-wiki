@@ -17,7 +17,7 @@ sources:
 # Apply moderation-of-later-school-quality methods to other early intervention and early schooling trials, such as home visiting programs and kindergarten reading curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article states that its methods are broadly applicable beyond Head Start. The authors write that "Methods of examining the moderation of preschool impacts by later school experiences are relevant to a wide variety of experimental trials focused on early intervention (e.g., home visiting programs) and early schooling (e.g., reading curriculum in kindergarten)." The three-step process is intended to be made relevant to other applications.
@@ -39,7 +39,6 @@ The article states that its methods are broadly applicable beyond Head Start. Th
 
 ## Claims
 
-- [Methods for estimating impacts when treatment effects vary apply to randomized controlled trials and are also applicable to quasi-experimental designs](../claims/varying-effects-methods-rct-and-quasi-experimental.md) [+W]
 - [Head Start's impacts on children's cognitive outcomes vary substantially across centers, but not for early numeracy](../claims/cross-site-variation-in-cognitive-outcome-impacts.md) [+W]
 
 ## Related Strategies

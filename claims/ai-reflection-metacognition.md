@@ -46,6 +46,5 @@ Opinion-piece argument in the critical AI literacy section, presented as an ofte
 
 
 ## Related Claims
-- [The paper reports that metacognition—students thinking about how they understand their own learning—supports more efficient and effective learning and improved outcomes](metacognition-efficiency-effectiveness-outcomes-claim.md) — a broader claim this one bears on
 - [Repeated reflective prompts may habituate, so scaffolding can replace rather than strengthen the user's own metacognitive habits](reflective-scaffolding-habituation-deskilling.md) — related
 - [EFL learners said that reflective prompts in AI-assisted dynamic assessment helped them see difficulties as temporary and mistakes as part of learning](ai-da-reflective-learning-motivation.md) — related

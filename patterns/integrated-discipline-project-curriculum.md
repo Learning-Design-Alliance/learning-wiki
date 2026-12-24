@@ -14,7 +14,7 @@ grain_size: unit
 # Integrated-Discipline Project Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (18 for, 9 mixed, 1 against) · 25 studies (8 causal, 5 design, 4 review, 4 qualitative, 2 associational, 2 theoretical), `q1`–`q3` · 3 of 25 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 26 studies (8 causal, 6 design, 4 review, 4 qualitative, 2 associational, 2 theoretical), `q1`–`q3` · 3 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -107,6 +107,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics learning gains than students in the ERCA-based UDL control condition](../claims/pbl-steam-udl-greater-physics-learning-gains.md) [+M] — attached 2026-12-23 from Jiménez-Gamboa D et al. (2026), which proposed "Integrated PBL–STEAM–UDL sequence for technical physics instruction".
 - [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](../claims/integrated-curriculum-greater-aps-development-pooled.md) [+W] — attached 2026-12-23 from Köpeczi-Bócz T (2026), which proposed "Low-demand integrated configuration: coordinate prerequisite timing across subjects and design joint application tasks within existing courses"; tests this page's relationship.
 - [Recent synthesis work, as reported in an opinion article on engineering education, finds no universal winner between subject-based and integrated curricula](../claims/no-universal-winner-integrated-versus-subject-based-curricula-engineering-review.md) [~W] — attached 2026-12-23 from Guerra et al. (2025), which proposed "Teach a shared basic science core and add discipline-specific projects in engineering programs".
+
+## Claims
+
+- [Students on a co-instructed multidisciplinary capstone did not report reliably larger gains in communication, teamwork or understanding of other disciplines than classmates on single-discipline projects](../claims/no-self-assessed-gain-differences.md) [-W]
 
 ## Related Patterns
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md) sequences whole tasks with supportive information and part-task practice across a course. This pattern is a single unit organised by discipline phases and a closing shared artifact.

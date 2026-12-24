@@ -66,4 +66,3 @@ The same Table 7 analysis shows the MiC middle school advantage disappearing in 
 ## Related Claims
 - [Elementary schools in Math in Common districts exceeded predicted CAASPP mathematics performance at significantly higher rates than other California schools between 2016 and 2018](mic-elementary-schools-exceed-predicted-caaspp.md) — related
 - [English learners in nearly all MiC districts showed stronger annual CAASPP mathematics gains than their statewide peers from 2015 to 2017 despite remaining mostly at the lowest achievement level](mic-english-learners-stronger-gains.md) — related
-- [PPE schools showed larger percentage increases in proficient students than non-PPE schools on statewide ELA and mathematics assessments, 2015–2017](ppe-schools-achievement-gains-2015-2017.md) — related

@@ -58,4 +58,3 @@ Hierarchical generalized linear modeling of DFW outcomes for 2312 students in 41
 - [Instructor experience teaching with LAs is associated with higher student learning gains, and LA support remediates declining gains among faculty without LAs](instructor-la-experience-higher-student-gains.md) — related
 - [LA support is associated with lower DFW rates in introductory STEM gateway courses, with some of the largest changes among students of color](la-support-lower-dfw-gateway-stem-courses.md) — related
 - [Reported impacts of specifications grading on DFW rates are mixed across implementations](specs-grading-dfw-impacts-mixed.md) — related
-- [Learning Assistant programs increase student gains in introductory physics and support physics-identity development for the assistants, per research cited in the Guidelines](learning-assistants-increase-introductory-physics-gains.md) — related

@@ -48,7 +48,6 @@ Pilot study of a blended graduate course: 26 students were surveyed three times 
 
 ## Related Claims
 - [Graduate students in a blended education course reported higher adoption of presentation software afterwards, although instructors only modeled it and did not teach it directly](loa-presentation-software-modeled-not-taught-gain.md) — a narrower finding that bears on this claim
-- [Respondent feedback prompted a revised ten-level LoA scale splitting non-use and adding a replacement level, plus a more cyclic adoption model](loa-revised-ten-level-scale-from-respondent-feedback.md) — related
 - [Early-stage IDC growth shows simplification, linearity, and dogmatism, with focal points shifting from format to content to technology across rounds](novice-idc-growth-simplification-linearity-dogmatism.md) — related
 - [Colleges adopted new technology platforms to increase efficiencies, but face challenges sustaining their use after the grant ends](technology-platforms-efficiency-adoption-sustainability-challenge.md) — related
 - [Learning Studio participation increased students' comfort with, and skills around, the Studio technologies](learning-studios-student-technology-comfort-increase.md) — related

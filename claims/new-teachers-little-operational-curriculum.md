@@ -68,3 +68,4 @@ Same interview study of 50 Massachusetts new teachers. The authors report that "
 - [New teachers who receive little mentoring are twice as likely to leave the classroom as well-mentored beginners](mentoring-halves-new-teacher-attrition.md) — related
 - [Nearly all new teachers appreciated whatever curricular guidance they had and wished for more specification](new-teachers-want-more-curricular-guidance.md) — related
 - [Comprehensive induction supports keep new teachers in teaching at more than twice the rate of unsupported novices](comprehensive-induction-doubles-novice-retention.md) — related
+- [School English teachers asked to adopt communicative curricula reported too little guidance on the change and too little suitable training to carry it out](macro-lack-guidance-inadequate-pd-hinders-implementation.md) — related

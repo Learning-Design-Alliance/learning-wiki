@@ -135,7 +135,7 @@ Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual te
 | [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i1 | [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
 | [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 / q4 · review · r2 | i? | [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing ](pd-coaching-expert-support-gains.md) (supports) |
 | Gall 1994 | q2 · review · r2 | i? | [Experimental staff development programs mostly raised student achievement relative to cont](experimental-staff-development-raises-student-achievement.md) (supports) |
-| Perry 2019 | q2 · design · r1 | i? | [Long Beach schools with assigned math coaches showed markedly and disproportionately risin](long-beach-coach-assigned-schools-caaspp-rose.md) (qualifies) |
+| Perry 2019 | q2 · design · r1 | i? | Long Beach schools with assigned math coaches showed markedly and disproportionately risin (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -151,7 +151,6 @@ Later independent trials fit a small average effect that varies between programm
 - [A practitioner review reports a meta-analysis of causal coaching studies as finding positive effects of coaching on teachers' instructional practice and student achievement, though one contrasting study found coached teachers no more effective](coaching-meta-analysis-positive-effects-instruction-achievement.md) — possibly the same claim (merge candidate)
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — a narrower finding that bears on this claim
 - [Experimental staff development programs mostly raised student achievement relative to control teachers (review attribution)](experimental-staff-development-raises-student-achievement.md) — related
-- [Long Beach schools with assigned math coaches showed markedly and disproportionately rising CAASPP scores, though causation could not be tied to coaching](long-beach-coach-assigned-schools-caaspp-rose.md) — a narrower finding that bears on this claim
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](pd-coaching-expert-support-gains.md) — related
 - [Prior meta-analysis reports a pooled mean effect size of 0.21 SD on student achievement for mathematics and science teacher PD and curriculum improvement interventions](pd-student-achievement-pooled-021-lynch-2019.md) — related
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — related
@@ -160,3 +159,4 @@ Later independent trials fit a small average effect that varies between programm
 - [The EGRS RCT found that the structured pedagogy model combining on-site coaching, quality materials, and scripted lesson plans was the most effective of the tested models for improving early grade reading outcomes](egrs-coaching-model-most-effective-rct.md) — the South African trial, compared across its programmes
 - [Coaching program effects shrink substantially at scale: effectiveness trials of larger programs show only a fraction of efficacy-trial effects](coaching-scale-up-diminishing-effects.md) — smaller effects in larger programmes
 - [Coaching dosage shows precisely estimated null effects: more coaching hours are not associated with larger program effects](coaching-dosage-null-effect.md) — whether more coaching gives more achievement
+- [Students of teachers randomly assigned to Instructional Conversation scored 0.12 standard deviations higher in English Language Arts than control students, with no reliable difference in four other subjects](ic-treatment-ela-gain-full-sample.md) — a narrower finding that bears on this claim

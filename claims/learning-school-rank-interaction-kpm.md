@@ -69,7 +69,6 @@ Authors' interpretation of Figure 2: "students at the high school rankin gs give
 - [There is no interaction between learning (SMM vs PK) and early mathematical ability (KAM) in increasing mathematical reasoning ability](no-learning-kam-interaction-kpm.md) — related
 - [Grade 8 classes taught with a mind mapping strategy showed larger gains in mathematical reasoning than conventionally taught classes, mainly in the medium-ranked school](mind-mapping-greater-kpm-n-gain.md) — related
 - [Grade 8 classes taught with a mind mapping strategy scored higher on a mathematical reasoning post-test than conventionally taught classes, but they also started higher](mind-mapping-higher-kpm-achievement.md) — related
-- [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Interaction between learning model and problem type on problem-solving ability](interaction-learning-model-problem-type.md) — related

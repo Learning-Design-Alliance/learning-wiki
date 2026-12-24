@@ -46,7 +46,6 @@ Narrative review attributing this to Khisty (1997), a project for in-service mat
 
 
 ## Related Claims
-- [Situated perspective explains Latino students' mathematical meaning-making in bilingual classrooms better than a discontinuity model (review reports Moschkovich, 1996)](situated-perspective-bilingual-math-meaning.md) — related
 - [Community-based mathematical investigations gave students confidence to use mathematics for social change](community-based-math-social-change.md) — related
 - [Teachers Feel Confident to Teach AI but Many Not in the Short-Term Without Specific Training](teachers-confident-but-need-training.md) — related
 - [Learning difficulties concentrate in Mathematics and English, compounded by fast, unclear teaching](haor-learning-difficulties-math-english.md) — related

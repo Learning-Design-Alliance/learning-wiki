@@ -46,6 +46,5 @@ The review reports, citing the background empirical literature, that "family–s
 
 ## Related Claims
 - [Digital technology in family–school partnerships provides new opportunities but raises concerns for families with limited access or digital skills](digital-technology-opportunities-and-access-concerns.md) — related
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — related
 - [The multilevel digital divide presents multiple challenges for parents in technology-integrated family–school partnerships](multilevel-digital-divide-challenges-parents-partnerships.md) — related
 - [The second-level digital divide (skills and usage gaps) limits the benefits of technology-integrated family–school partnerships for many parents](second-level-digital-divide-limits-partnership-benefits.md) — related

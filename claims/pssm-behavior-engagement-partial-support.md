@@ -86,4 +86,3 @@ Study 1 Results report that independent t-tests comparing Low and High PSSM cont
 - [School membership as measured by the PSSM is positively associated with adolescent self-concept](pssm-self-concept-association.md) — related
 - [Attendance and online platform participation remained predictive of students' course grades during remote learning, with relationships as large or larger than pre-pandemic](attendance-predictive-of-grades-remote-learning.md) — related
 - [School membership is positively associated with students' ratings of school climate](pssm-school-climate-association.md) — related
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — a broader claim this one bears on

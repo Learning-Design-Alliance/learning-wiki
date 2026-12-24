@@ -45,5 +45,4 @@ Slide-level navigation analysis of the seven recordings, summarized in Table IV.
 
 
 ## Related Claims
-- [Slide 28, an interactive diagram, functioned as a recurrent navigation hub with branching to popups and many revisits, and the assessment–navigation-bar AOI pair showed reciprocal switching in all recordings](slide-28-hub-reciprocal-assessment-navigation.md) — related
 - [High school students show individual differences in within-slide gaze allocation breadth and switching frequency when working through the same online lesson](within-slide-gaze-individual-differences-online-lesson.md) — related

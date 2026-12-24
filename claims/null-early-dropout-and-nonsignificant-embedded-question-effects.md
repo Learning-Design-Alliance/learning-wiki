@@ -67,7 +67,6 @@ In the percentage-of-video-viewing regression, embedded questions showed a non-s
 - [Seminar-linked videos and earlier release timing are associated with higher video viewing, viewing index and question response, and lower non-access](seminar-status-and-early-release-drive-engagement.md) — related
 - [Videos under 5 minutes achieve a higher viewing index after multiple regression adjustment](videos-under-5-minutes-higher-viewing-index.md) — related
 - [Earlier-released videos retain more audience in a flipped medical course](earlier-videos-higher-audience-retention.md) — related
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
 - [Videos under 5 minutes have higher audience retention and higher response rates to embedded questions in a flipped undergraduate medical classroom](videos-under-5-minutes-higher-retention-and-question-response.md) — related
 - [No variable emerged as an independent predictor of composite high-quality (preferred) MCQ status, though absence of low-functioning distractors showed a trend](no-independent-predictors-preferred-questions.md) — possibly the same claim (merge candidate)
 - [Low-performing students tended to procrastinate more on graded problem-solving exercises and on video watching with formative MCQs](low-performers-procrastinated-exercises-and-videos.md) — related

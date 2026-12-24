@@ -18,7 +18,7 @@ sources:
 # Body-listening framework: five components of somatic exploration for the dance technique class
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 design, 1 theoretical), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes a pedagogical framework for infusing a somatic, body-listening approach into the dance technique class. Body listening means attending closely to the processes, functions, needs, and intuitions of the body within dance. The author identifies "five categories or components of somatic exploration, or body listening": "(1) spatial-perceptual, (2) kinesthetic, (3) breath, (4) eco-somatic, and (5) creative." Together these categories help a teacher envision a somatic-based curriculum and plan lessons, and the approach "focuses more on discovery and less on imitation, pairing first-person experience with informed knowledge of the body."
@@ -45,7 +45,6 @@ The article proposes a pedagogical framework for infusing a somatic, body-listen
 
 - [Traditional dance class structure offers insufficient opportunity for students to develop a sensitized relationship with their body](../claims/traditional-dance-class-structure-limits-body-listening.md) [+W]
 - [Somatically Informed Teachers Six Movement Awareness Strategies](../claims/somatically-informed-teachers-six-movement-awareness-strategies.md) [+M]
-- [Returning to direct somatic experience can re-vision thinking and change perception (attributed to Reason)](../claims/somatic-return-revisions-thinking.md) [+W]
 
 ## Related Theories
 - 
@@ -88,7 +87,6 @@ Drawing on Fortin's (1994) case study of teacher Glenna Batson, the article iden
 
 - [Somatically Informed Teachers Six Movement Awareness Strategies](../claims/somatically-informed-teachers-six-movement-awareness-strategies.md) [+M]
 - [Traditional dance class structure offers insufficient opportunity for students to develop a sensitized relationship with their body](../claims/traditional-dance-class-structure-limits-body-listening.md) [+W]
-- [Returning to direct somatic experience can re-vision thinking and change perception (attributed to Reason)](../claims/somatic-return-revisions-thinking.md) [+W]
 
 ## Related Principles
 - 

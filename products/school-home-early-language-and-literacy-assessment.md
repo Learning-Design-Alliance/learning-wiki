@@ -29,7 +29,7 @@ A language and literacy assessment that measures young children's English narrat
 - **Combined narrative measure (Bear Story) assessing coherent English narrative production**: The study's primary outcome was a combined narrative measure taken from the School-Home Early Language and Literacy assessment, in which children were asked to tell a "Bear Story" in English using three pictures of a family of teddy bears as story prompts. "Five dimensions are assessed: story structure coding, events coding, evaluation coding, temporality and reference, and storybook language." Children's narratives were transcribed by trained assessors and read back to them to ensure accurate recording. Two supplementary measures were total number of words (story length) and mean clause length (a proxy for clause complexity). (Arthur (WWC Intervention Report) (2006))
 
 ### Claims
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
 - [The average improvement index for Arthur in English language development is +11 percentile points, ranging from –5 to +17 across findings](../claims/arthur-improvement-index-plus-11.md) [+W]
 - [Mean clause length showed a small negative difference favoring the comparison group, not statistically significant](../claims/arthur-mean-clause-length-negative-nonsignificant.md) [~W]
 - [The supporting evidence is a randomized controlled trial in which 108 kindergarten English learners watched 54 episodes of Arthur or Between the Lions over one school year](../claims/arthur-uchikoshi-rct-design.md) [+W]
@@ -66,7 +66,7 @@ The study's primary outcome was a combined narrative measure taken from the Scho
 
 ## Claims
 
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](../claims/arthur-potentially-positive-narrative-skill-effects.md) [+W]
 - [The average improvement index for Arthur in English language development is +11 percentile points, ranging from –5 to +17 across findings](../claims/arthur-improvement-index-plus-11.md) [+W]
 - [Mean clause length showed a small negative difference favoring the comparison group, not statistically significant](../claims/arthur-mean-clause-length-negative-nonsignificant.md) [~W]
 - [The supporting evidence is a randomized controlled trial in which 108 kindergarten English learners watched 54 episodes of Arthur or Between the Lions over one school year](../claims/arthur-uchikoshi-rct-design.md) [+W]

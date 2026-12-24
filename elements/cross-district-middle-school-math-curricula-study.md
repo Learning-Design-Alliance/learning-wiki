@@ -38,7 +38,7 @@ A research project on "Middle School Math: Culturally Responsive Materials, Teac
 
 ## Claims
 
-- [Middle school math teachers are more likely to make productive than nonproductive adaptations to curricula](../claims/teachers-more-productive-than-nonproductive-adaptations.md) [+W]
+- [When middle school math teachers adapted curriculum lessons, 21 of 30 adapted lessons were productive (connected to the intended standard in a learning progression) and 9 were not](../claims/teachers-more-productive-than-nonproductive-adaptations.md) [+W]
 
 ## Related Elements
 

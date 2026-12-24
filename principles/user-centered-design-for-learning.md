@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 68 claims (56 for, 11 mixed, 1 against) · 56 studies (27 design, 13 causal, 7 qualitative, 5 associational, 3 review, 1 quant-synthesis), `q1`–`q4` · 5 of 56 report an effect size · 65 claims rest on one study
+> **Evidence** · 70 claims (57 for, 12 mixed, 1 against) · 58 studies (28 design, 13 causal, 8 qualitative, 5 associational, 3 review, 1 quant-synthesis), `q1`–`q4` · 5 of 58 report an effect size · 67 claims rest on one study
 
 ## Conditional relationship
 
@@ -188,6 +188,8 @@ Rated usability, task success, understanding of what a screen shows, and learnin
 - [Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise](../claims/xr-effort-expectancy-user-friendly-systems.md) [+W]
 - [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](../claims/elearning-usability-evaluations-all-positive.md) [+W]
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](../claims/hololens-value-depends-on-implementation.md) [+W]
+- [Second-grade teachers reported that students engaged less with a digital science notebook and eBooks once lessons moved from classroom to home, mainly because the platforms were hard to access and navigate without in-person help](../claims/notebook-ebook-engagement-dropped-distance-learning.md) [+W]
+- [Nine college writing instructors who tried an automated writing-feedback tool asked for clearer and shorter feedback, control over its measures and targets, less added workload and a simpler interface](../claims/wat-c-four-design-priorities-instructor-focus-groups.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — both concern how much support structure a learner needs and when it should be reduced, though scaffolding targets content mastery while UCD targets interface usability

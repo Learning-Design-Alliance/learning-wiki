@@ -46,7 +46,7 @@ Descriptive analysis of the self-assessment accuracy distribution in the same N 
 
 
 ## Related Claims
-- [First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
+- [First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
 - [Exam scores and self-assessed scores were comparable on average, but individual deviations ranged from -9 to +9 points](exam-and-self-assessed-scores-comparable-wide-deviation.md) — related
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — related
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related

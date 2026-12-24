@@ -47,5 +47,4 @@ Pearson χ2 test on the rarest direct authenticity code: SALT 0.6% [0.3, 1.4] (N
 
 ## Related Claims
 - [No statistically significant difference between SALT and PEPPER in the share of memos coded Felt like a scientist](felt-like-scientist-no-condition-difference.md) — related
-- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — related
 - [More end-of-semester reflections from muon-detector lab sections (PEPPER) than from standard-equipment sections (SALT) described understanding real research (37.9% vs. 28.4%), which accounted for most of their higher rate of authenticity statements](pepper-understanding-real-research-increase.md) — related

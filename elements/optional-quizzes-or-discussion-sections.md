@@ -13,7 +13,7 @@ generated:
 # Optional Quizzes or Discussion Sections
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (6 for, 3 mixed, 1 against) · 23 studies (6 quant-synthesis, 4 causal, 4 review, 4 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 4 of 23 report an effect size · 5 claims rest on one study
+> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 24 studies (6 quant-synthesis, 4 causal, 4 review, 4 associational, 3 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 4 of 24 report an effect size · 6 claims rest on one study
 
 ## Description
 Optional quizzes and discussion sections are supplementary, typically ungraded or low-stakes activities that let learners rehearse and consolidate course content outside required assessments. Quizzes enact [retrieval practice](../principles/retrieval-practice.md); discussion sections add social elaboration and instructor feedback. Because they are optional, their effectiveness depends heavily on whether learners actually choose to use them.
@@ -58,6 +58,7 @@ Low-stakes retrieval opportunities strengthen retention more than rereading or p
 - [In a small pilot of one AI pipeline's educational interactive fiction, the dominant free-text criticism was the artificial in-fiction motivation for quiz prompts](../claims/artificial-in-fiction-quiz-motivation-dominant-criticism.md) [-W]
 - [Ungraded practice tests function as a legitimate mediating practice that empowers learners and redefines the instructor's authority](../claims/ungraded-tests-mediating-practice.md) [+W]
 - [Instructors reported time savings of up to 80% for quiz preparation compared to traditional methods](../claims/instructor-reported-time-savings-up-to-80-percent.md) [~W]
+- [Interviewed statistics students used and valued the courseware's ungraded practice checks more than its other features](../claims/students-value-ungraded-formative-practice-lumen-one.md) [+W]
 
 ## The evidence by question
 - *In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?* [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](../claims/classroom-quizzing-medium-effect-achievement.md) [+M]

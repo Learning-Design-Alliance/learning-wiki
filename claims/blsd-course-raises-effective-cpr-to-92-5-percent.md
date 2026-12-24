@@ -49,3 +49,4 @@ Pre-post comparison in the same observational study of 120 newly licensed physic
 - [CPR knowledge and performance of newly licensed physicians showed no dependence on sex across all four outcomes](cpr-performance-no-sex-difference-new-physicians.md) — related
 - [About half of newly licensed Italian physicians had adequate theoretical knowledge of CPR, well below their expected competence](half-of-new-physicians-adequate-cpr-theory.md) — related
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](defibrillator-confidence-increase.md) — related
+- [Physicians randomly assigned to a self-paced internet CPR course or a six-hour lecture showed no reliable difference in CPR knowledge scores](ibl-tcl-no-knowledge-difference-cpr.md) — related

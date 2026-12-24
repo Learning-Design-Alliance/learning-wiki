@@ -66,3 +66,4 @@ Heterogeneity test results (Table 2) preceding model selection. The article repo
 ## Related Claims
 - [Across 28 datasets, the pooled effect of flipped learning on success is positive and statistically significant, with 20 of 28 individual datasets significant](flipped-learning-pooled-effect-28-datasets.md) — possibly the same claim (merge candidate)
 - [The flipped learning model has a medium positive effect on students' academic achievement in Turkish experimental studies (Hedges' g = 0.713 after publication-bias correction)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
+- [Across 28 datasets from Turkey, no reliable difference in the effect of flipped learning on achievement was detected by education level, publication type or year](flipped-learning-moderators-nonsignificant.md) — related

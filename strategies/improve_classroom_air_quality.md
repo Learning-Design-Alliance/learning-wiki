@@ -26,7 +26,7 @@ sources:
 # Improve Classroom Air Quality
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 associational), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Improving classroom air quality means ensuring adequate ventilation, controlling indoor pollutants (CO₂, particulates, volatile organic compounds), and maintaining thermal comfort so that students' physical environment supports rather than undermines cognition and attendance. It is carried out through upgraded ventilation systems, air filtration, low-emission building materials, and continuous monitoring of CO₂ and particulate levels.
@@ -104,7 +104,6 @@ Elevated CO₂ and poor ventilation measurably reduce attention, decision-making
 
 ## Claims
 
-- [Poor indoor air quality harms student health and can hinder academic success directly or indirectly](../claims/poor-iaq-harms-student-health-and-learning.md) [+W]
 - [As of 2020 about half of U.S. schools required HVAC upgrades, and many now face heat-related closures or shortened days](../claims/schools-hvac-upgrades-heat-closures.md) [+W]
 
 ## Related Strategies
@@ -203,7 +202,6 @@ Air quality is a baseline condition for learning rather than an instructional te
 
 ## Claims
 
-- [Poor indoor air quality harms student health and can hinder academic success directly or indirectly](../claims/poor-iaq-harms-student-health-and-learning.md) [+W]
 - [As of 2020 about half of U.S. schools required HVAC upgrades, and many now face heat-related closures or shortened days](../claims/schools-hvac-upgrades-heat-closures.md) [+W]
 
 ## Related Strategies

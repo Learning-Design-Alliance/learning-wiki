@@ -110,3 +110,4 @@ Same prompting-strategy comparison: providing competency definitions from human 
 - [CLIP-RN50x64 is the best zero-shot model on STEM, outperforming GPT-3.5-Turbo by 5.9 percentage points, but math improves only marginally](clip-best-zero-shot-math-hardest.md) — related
 - [KC annotations grounded in generated solution steps are preferred over annotations without solution steps, and larger LLMs annotate better](solution-step-grounded-kc-annotations-preferred.md) — related
 - [CoT prompting more frequently results in negative predictions in concept graph recovery, which the authors identify as a drawback that suppresses performance.](cot-prompting-hurts-concept-graph-recovery.md) — related
+- [Adding a persona, author names, a definition or instructions to a zero-shot prompt made no reliable overall difference to how well language models' essay coding correlated with human coding](prompt-type-minimal-impact-llm-coding.md) — related

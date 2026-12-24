@@ -64,6 +64,5 @@ In the same attendance regression, school distance "OR = 0.44, 95% CI [0.23, 0.8
 
 
 ## Related Claims
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](middle-grades-grades-attendance-best-prediction.md) — related
 - [Peer support for study positively predicts academic performance among Haor students](peer-support-predicts-haor-academic-performance.md) — related
 - [Number of teachers is strongly associated with academic performance and absenteeism in Haor schools](teacher-shortage-associated-performance-absenteeism.md) — related

@@ -50,4 +50,3 @@ Qualitative comparison of 9 studies that tested both original-language and Engli
 - [GPT-4 performs significantly better on English-translated than original Korean anesthesiology questions](gpt4-english-translation-advantage-korean-questions.md) — related
 - [Language input affects accuracy: English input yields higher NCLEX-RN accuracy, while NNLE results show no significant language difference for ChatGPT 4.0](language-input-effect-llm-nursing-mcq-accuracy.md) — related
 - [The majority of the 53 translated language versions score 70% or more correct answers, comparable to the original English version](majority-languages-70-percent-comparable.md) — related
-- [Mixed-language reels, automatically translated into the languages of the largest follower groups, are found successful](cmsatdesy-mixed-language-reels-successful.md) — related

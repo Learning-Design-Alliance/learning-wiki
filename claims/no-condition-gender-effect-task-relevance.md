@@ -46,4 +46,3 @@ Repeated measures ANOVA on task relevance in the 61-student experiment; the arti
 
 ## Related Claims
 - [Engagement with AI-generated educational interactive fiction is marginal, near the neutral midpoint of the scale](ai-generated-if-engagement-marginal.md) — related
-- [Engagement peaked at the middle of the Mindsets program and declined slightly by post-test, showing a significant negative quadratic trend](mindsets-engagement-peaks-midpoint.md) — related

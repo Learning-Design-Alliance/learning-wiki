@@ -64,14 +64,12 @@ CPRE's account of the Leader Teacher diffusion strategy: success depended on sel
 
 
 ## Related Claims
-- [Network learning spread beyond the network through a website, conference presentations, school and district sharing, and AIR-led professional learning communities](bmtn-external-spread-channels.md) — related
 - [Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background](nonparticipant-barriers-professional-development.md) — related
 - [Semesters of college science, not years of teaching experience, predicted teachers’ self-reported reform-based science teaching practice](content-familiarity-predicts-reform-practice-experience-does-not.md) — related
 - [Without clear expectations and support from district leaders, coaches might not devote sufficient time to the full range of coaching activities needed to improve teachers' instruction](coaches-need-district-expectations-full-activities.md) — related
 - [An intensive principal professional development program did not change principals' practices in the ways intended by the program](principal-pd-instructional-leadership-no-practice-change.md) — related
 - [Teacher leaders can play a valuable role in supporting the professional learning of their colleagues](teacher-leaders-support-colleague-professional-learning.md) — related
 - [Intensive training and residency programs for school leaders helped facilitate sharing of best practices, but some schools had not progressed to implementing the shared practices](leader-training-residency-facilitated-practice-sharing-but-implementation-lagged.md) — related
-- [A two-year professional learning community helped eight REL Midwest researchers identify collaborative-research challenges and apply solutions in their alliance work](rel-midwest-plc-collaborative-research-lessons.md) — related
 - [Inquiry environments are hard to scale because they are ambitious learning activity systems requiring changes in roles, participation, and system coherence](inquiry-environments-ambitious-systems-hard-to-scale.md) — related
 - [Professional learning, broadly defined to include teacher collaboration, coaching, and workshops, was the most important support strategy for instructional change](professional-learning-most-important-support.md) — related
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — a narrower finding that bears on this claim
@@ -85,3 +83,4 @@ CPRE's account of the Leader Teacher diffusion strategy: success depended on sel
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](best-evidence-synthesis-effective-school-science-programs.md) — related
 - [Individual or small quantum education programs likely cannot deploy educator professional development at scale or over multiple years without sustained center scaffolding](small-programs-cannot-scale-quantum-pd-without-center.md) — a narrower finding that bears on this claim
 - [Teachers may positively value a subject-matter reform and believe they are implementing it while failing to actually implement it in their classrooms.](teachers-value-reform-but-fail-to-implement.md) — related
+- [Teachers' observed classroom practice became more inquiry-based over a year of modeling-based professional development, with no comparison group result reported](modeling-pd-improves-reformed-practice-rtop.md) — related

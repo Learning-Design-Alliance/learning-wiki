@@ -45,7 +45,6 @@ Descriptive statement of the study design: an observational examination of "seve
 
 
 ## Related Claims
-- [COVID-19 school closures in Pennsylvania are likely to have caused substantial learning losses, with harms concentrated in populations also disproportionately harmed by the disease](covid-closures-pennsylvania-learning-loss-equity.md) — related
 - [In Pennsylvania districts using hybrid instruction with precautions in fall 2020, increases in student and staff infections were no greater than community increases outside school](hybrid-instruction-infection-increases-no-greater-than-community.md) — possibly the same claim (merge candidate)
 - [Hybrid approaches with smaller masked groups attending part-time dramatically reduce total likely infections, and most outside infections produce zero additional in-school infections](hybrid-attendance-dramatically-reduces-infections-model.md) — related
 - [Requiring masks measurably reduces infection spread in schools, according to simulation models of school operating strategies](masks-reduce-infection-spread-in-schools-model.md) — related

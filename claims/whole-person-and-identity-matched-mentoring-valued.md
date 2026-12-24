@@ -53,3 +53,4 @@ Semi-structured interviews with 30 scholars across 2018-2020 (14 in 2018, 9 in 2
 - [Lack of culturally responsive mentoring can produce identity interference with psychological and academic costs for underrepresented mentees](identity-interference-without-culturally-responsive-mentoring.md) — related
 - [Penn State UCEM scholars achieved a 95% completion rate over 22 years with multi-level mentoring support](ucem-95-percent-completion-rate.md) — related
 - [Near-peer mentors play a pivotal role in building personalized, nurturing mentoring relationships](near-peer-mentors-pivotal-personalized-relationships.md) — a narrower finding that bears on this claim
+- [Interviewed teacher apprentices of color said time teaching in classrooms under a mentor was the most valuable part of their preparation, and that uneven mentoring weakened it](rtap-in-classroom-experience-most-valued.md) — related

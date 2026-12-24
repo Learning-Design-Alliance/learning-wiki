@@ -48,7 +48,6 @@ Retrospective analysis of all last-Baccalaureate students of the Spanish Elite S
 - [The lower academic performance of elite athletes is confirmed separately for both girls and boys](elite-athlete-academic-gap-both-sexes.md) — a narrower finding that bears on this claim
 - [Elite athletes attain lower grades than controls in all general subjects and in most specific subjects](elite-athletes-lower-grades-most-subjects.md) — a narrower finding that bears on this claim
 - [Academic performance of elite athletes does not differ by type of sport across multiple sport classifications](no-sport-type-difference-elite-academic-performance.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Psychological skill training is suggested by preliminary evidence as a possible way to improve academic performance in young athletes, but more evidence is needed](psychological-skill-training-young-athletes-preliminary.md) — related
 - [Elite sports students score higher than general students on novelty seeking, reward dependence, persistence, self-directedness, and self-transcendence](elite-sports-students-higher-tci-scores.md) — related
 - [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related

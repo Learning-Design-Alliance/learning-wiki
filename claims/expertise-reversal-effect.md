@@ -83,8 +83,16 @@ sources:
     n: 74 university students
     kind: causal
     rigour: 2
+  - id: sweller-2010
+    resource: "https://doi.org/10.1007/s10648-010-9128-5"
+    title: "Sweller, J. (2010). Element interactivity and intrinsic, extraneous, and germane cognitive load. Educational Psychology Review, 22, 123–138. https://doi.org/10.1007/s10648-010-9128-5"
+    author: Sweller, J.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
 id: expertise-reversal-effect
-aliases: [expertise-reversal-guidance-hurts-experts, expertise-reversal-effect-redundant-support-harms-experts, multimedia-principles-benefit-novices, expertise-reversal-effect-dynamic-aptitudes, expertise-reversal-effect-definition, expertise-reversal-effect-compound]
+aliases: [expertise-reversal-guidance-hurts-experts, expertise-reversal-effect-redundant-support-harms-experts, multimedia-principles-benefit-novices, expertise-reversal-effect-dynamic-aptitudes, expertise-reversal-effect-definition, expertise-reversal-effect-compound, expertise-reversal-element-status-change]
 evidence_strength: moderate
 newest_evidence: 2025
 ---
@@ -92,8 +100,8 @@ newest_evidence: 2025
 # Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 9 studies · 4 review `r2`, 3 causal `r2`, 1 quant-synthesis `r3`, 1 theoretical `r2` · `q1`–`q4` · `i3` large
-> **Currency** · newest study 2025 · 2 of 9 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 10 studies · 5 review `r2`, 3 causal `r2`, 1 quant-synthesis `r3`, 1 theoretical `r2` · `q1`–`q4` · `i3` large
+> **Currency** · newest study 2025 · 2 of 10 entries checked against their sources (automated) · not reviewed by a person
 
 The expertise reversal effect describes a recurring pattern in instructional research: scaffolds, explanations, and worked examples that reduce cognitive load for novices lose value once learners have already internalized the underlying schema.
 
@@ -121,6 +129,8 @@ The expertise reversal effect describes a recurring pattern in instructional res
 `q4 i3` Across 60 experiments, more assistance helped learners with low prior knowledge and hurt learners with high prior knowledge, with a larger benefit for novices than cost for experts. [→ Tetzlaff et al. 2025](#tetzlaff-et-al-2025)
 
 `q3 i?` In one small experiment with ill-defined statistics problems, the effect of worked examples did not depend on university students' prior knowledge. [→ Bichler et al. 2022](#bichler-et-al-2022)
+
+`q2 i?` An instructional procedure effective for novices relative to an alternative becomes less effective as expertise increases, and with further increases the alternative may become more effective. [→ Sweller 2010](#sweller-2010)
 
 ## Evidence
 
@@ -233,6 +243,16 @@ Bichler, S., Stadler, M., Bühner, M., Greiff, S., & Fischer, F. (2022). Learnin
 Seventy-four university students were randomly assigned to study worked examples (36) or solve the same problems (38) on choosing statistical methods, a task with no fixed solution procedure, and took a test straight after a 60-minute learning phase. The advantage of worked examples on the test did not depend on prior knowledge (b = −0.02, one-tailed p = .473, 95% CI −0.62 to 0.43). The study was small for detecting an interaction and used university students rather than comparing novices with experts, so it does not show that prior knowledge makes no difference.
 
 > "direct effect of worked examples on post-test knowledge was not moderated by prior"
+
+### Sweller 2010
+
+Sweller, J. (2010). Element interactivity and intrinsic, extraneous, and germane cognitive load. Educational Psychology Review, 22, 123–138. https://doi.org/10.1007/s10648-010-9128-5
+
+`q2 · i?` · `review · r2`
+
+Narrative review attributing the effect to Kalyuga et al. (2003): a procedure "becomes less effective as expertise increases". The review cites Kalyuga et al. (2001), where the worked example effect reversed, and Kalyuga et al. (1998), where the split-attention effect reversed.
+
+> "This effect occurs when an instructional procedure “X” that is effective for novices in comparison to an alternative procedure “Y” becomes less effective as expertise increases (Kalyuga et al. 2003)."
 
 ## Studies bearing on this claim
 
@@ -364,7 +384,6 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [The effectiveness of instructional techniques and procedures interacts with levels of learner prior knowledge, a pattern known as the expertise reversal effect](expertise-reversal-prior-knowledge-interaction.md) — a broader claim this one bears on
 - [Revised visuals reduce cognitive load while reading lesson text for low prior knowledge students but increase it for middle prior knowledge students](revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) — a narrower finding that bears on this claim
 - [Empirical patterns of the expertise reversal effect fit those found in Aptitude Treatment Interaction studies initiated in the mid-60s](expertise-reversal-fits-ati-patterns.md) — related
-- [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — related
 - [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — a narrower finding that bears on this claim
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — a narrower finding that bears on this claim
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
@@ -413,7 +432,6 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [Transfer scores in Experiment 1 showed a significant disordinal Year by Instruction interaction, with format effects reversing between Year 5 novices and Year 6 students with prior knowledge](exp1-year-instruction-transfer-interaction.md) — a narrower finding that bears on this claim
 - [For novices learning to read a bus timetable, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, reversing the effect as expertise increased.](imagination-study-reversal-exp1-bus-timetable.md) — a narrower finding that bears on this claim
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — a narrower finding that bears on this claim
-- [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — a broader claim this one bears on
 - [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — a narrower finding that bears on this claim
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — a narrower finding that bears on this claim
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — possibly the same claim (merge candidate)

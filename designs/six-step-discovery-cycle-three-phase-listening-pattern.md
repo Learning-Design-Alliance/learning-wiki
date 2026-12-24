@@ -17,7 +17,7 @@ sources:
 # Six-step discovery learning cycle mapped onto the scientific approach and three-phase listening
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson-level pattern in which the discovery learning cycle of "stimulation, problem statement, data collection, data processing, verification, and generalization" is sequenced onto the scientific approach processes of observing, asking, collecting information, associating, and communicating, and onto pre-, while-, and post-listening phases. The article reports the "sixth section of the core activities ... proven to improve students' English listening scores" in its discussion of the intervention.
@@ -38,7 +38,6 @@ A lesson-level pattern in which the discovery learning cycle of "stimulation, pr
 - social attitudes such as politeness, honesty, discipline, confidence, and responsibility
 
 ### Claims
-- [Discovery Learning Three Phase Listening Listening Gains](../claims/discovery-learning-three-phase-listening-listening-gains.md) [+M]
 
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the lesson as a discovery inquiry cycle — stimulation, problem statement, data collection, data processing, verification, generalization — adapted to pre/while/post listening phases

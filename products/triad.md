@@ -24,7 +24,7 @@ TRIAD is a mathematics-intervention framework that links professional developmen
 - **TRIAD scale-up model built on research-based learning trajectories**: TRIAD (Technology-enhanced, Research-based, Instruction, Assessment, and professional Development) is a model for scaling up educational interventions, elaborating network-of-influences theory through phases of introduction, adoption, implementation, and institutionalization. Its core is learning trajectories, which "have three components: a goal (that is, an aspect of a mathematical domain students should learn), a developmental progression of levels of thinking, and instruction that helps them move along that trajectory." The model also includes equity guidelines, communication among key groups, repeated assessment, and follow-through efforts to sustain effects. (Clements et al. (2013))
 
 ### Claims
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](../claims/triad-building-blocks-legacy-positive-effects.md) [+W]
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](../claims/triad-building-blocks-legacy-positive-effects.md) [+W]
 - [TRIAD follow-through students significantly outperform control students in mathematics at the end of first grade (ITT, g = .38)](../claims/triad-ft-first-grade-itt-outperformed-control.md) [+M]
 
 ## Related Products and Programmes

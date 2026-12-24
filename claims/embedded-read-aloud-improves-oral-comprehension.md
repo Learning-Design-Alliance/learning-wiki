@@ -50,3 +50,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related
 - [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — related
+- [Spanish-speaking preschoolers in classrooms using interactive read-alouds and vocabulary games gained more Spanish expressive vocabulary than children in comparison classrooms, with no reliable difference in English](link-prepost-vocabulary-gains-spanish-english.md) — related

@@ -62,3 +62,4 @@ Cohen's kappa was calculated for every category and pair of coders. Agreement be
 - [The LLM-as-a-judge production scorer achieves substantial agreement with human rater majority vote (Cohen's kappa = 0.746, accuracy 92.3%)](l2-bench-judge-validation-kappa-0746.md) — reports the opposite
 - [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](very-low-interrater-agreement-reflect-assessment.md) — related
 - [AI-human agreement on visual elements matches the human inter-rater ceiling and is lower for readability, while agreement on organization depends on the model (weak for Claude, at the human ceiling for Gemini)](ai-human-agreement-dimension-dependent.md) — related
+- [Agreement with human coding of student essays depended on the language model: Claude Sonnet 4 had the lowest error and bias, and GPT 4.1 Mini did worst on every measure](llm-choice-affects-human-ai-coding-correspondence.md) — related

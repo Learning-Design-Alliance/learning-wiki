@@ -70,7 +70,5 @@ Post-PL questionnaires, interviews, and written reflections indicated teachers v
 - [Professional learning and other teacher supports are perceived as foundational, addressing root causes of many OpenSciEd practitioner challenges across adoption, enactment, and assessment.](openscied-teacher-supports-foundational.md) — related
 - [Treatment-group students increased significantly more than Delayed Treatment students on math-in-science-context tasks from pretest to midtest and pretest to posttest](treatment-greater-gains-math-in-science-context-tasks.md) — related
 - [Revised post-teaching prompts (RPTAA) advanced candidates' capacity for more sophisticated analysis compared with the original prompts (PTAA)](revised-prompts-advance-sophisticated-analysis.md) — related
-- [Video analysis showed teachers enacted the same MDP in different ways and situations, while perceiving barriers to consistent implementation](m-plans-enactment-variation-and-implementation-barriers.md) — related
-- [Teachers reported increased motivation knowledge and feasible, impactful MDP implementation after M-PLANS professional learning](m-plans-teacher-knowledge-uptake-gains.md) — related
 - [RAISE's impacts on reported teacher practices grew between year 1 and year 2, which the authors attribute to additional summer professional development and on-site support](raise-teacher-impacts-increased-year1-to-year2.md) — related
 - [Grapher students who reason in a variable-focused way about graphs show the highest gains of all](variable-focused-graph-framing-highest-gains.md) — related

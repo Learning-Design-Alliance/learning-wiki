@@ -52,4 +52,3 @@ Descriptive comparison of intervention and control groups in a study of 250 unde
 - [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related
 - [FIT-based adaptive feedback improves VR hands-on learning outcomes more than static feedback after controlling for pretest knowledge](fit-adaptive-feedback-improves-vr-learning-outcomes.md) — a narrower finding that bears on this claim
 - [Students taught history with VR scored higher on a historical knowledge test than a non-randomised group taught with text and lectures](vr-enhances-historical-retention.md) — related
-- [Undergraduate sports-science students receiving VR-supported sports training achieved significantly higher post-test learning outcomes than control students receiving traditional instruction (d = 1.28).](vr-sports-training-higher-learning-outcomes.md) — related

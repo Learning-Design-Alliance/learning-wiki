@@ -19,7 +19,7 @@ sources:
 # Modified 5E lesson design planning template
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 This is a lesson-planning framework adapted by WestEd's K–12 Alliance for the Montebello project, modifying the 5E Instructional Model with concept, teacher, and student columns and embedded evaluation.
@@ -29,7 +29,6 @@ This is a lesson-planning framework adapted by WestEd's K–12 Alliance for the 
 - **Modified 5E lesson design planning template with concept, teacher, and student columns and Evaluate embedded in every phase**: The Montebello project built on the 5E Instructional Model (Engage, Explore, Explain, Elaborate, Evaluate) and modified its lesson design planning template. WestEd's K–12 Alliance added a "concept" column so teachers kept the lessons' conceptual flow in mind, and teachers included the Evaluate phase in every stage to monitor and assess student understanding. The template organizes planning around "Concept Teacher Student" rows for each E stage, with the Engage row targeting the prior-knowledge concept and the Explore row connecting it to the lesson concept. (DiRanna et al. (2013))
 
 ### Claims
-- [Inquiry-based science provides a highly contextualized setting for authentic language use and higher-level dialogue that is not text-dependent, supporting English learners' language development](../claims/inquiry-science-contextualized-authentic-language.md) [+W]
 
 ## Related Products and Programmes
 
@@ -64,7 +63,6 @@ The Montebello project built on the 5E Instructional Model (Engage, Explore, Exp
 - academic language development
 
 ### Claims
-- [Inquiry Science Contextualized Authentic Language](../claims/inquiry-science-contextualized-authentic-language.md) [+W]
 
 ## Related Designs
 - 

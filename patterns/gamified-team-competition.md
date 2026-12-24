@@ -14,7 +14,7 @@ grain_size: unit
 # Gamified Team Competition
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (15 for, 8 mixed, 1 against) · 19 studies (10 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 19 report an effect size · 24 claims rest on one study
+> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 20 studies (11 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -98,6 +98,12 @@ This pattern is scoped to a briefing-plus-tournament event or short unit. It is 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - None offered beyond those cited above.
+
+## Claims
+
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
+- [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Patterns
 - [Team Based Learning](../patterns/team-based-learning.md): also uses persistent teams, but the team work is organised around readiness checks and application tasks. This pattern organises rounds as a competition between teams, with a shared public score.

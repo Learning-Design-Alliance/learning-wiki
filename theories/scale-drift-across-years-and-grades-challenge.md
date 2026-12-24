@@ -17,7 +17,7 @@ sources:
 # Scale drift across years and grades as a measurement challenge arising from changing instruction, materials, and standards
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (2 associational, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article frames scale drift as the measurement-stability problem that arises when educational measurement scales must remain interpretable across years and grades. It states that "The development of measurement scales for use across years and grades in educational settings provides unique challenges", because "instructional approaches, instructional materials, and content standards all change periodically". The study addresses this by examining long-standing Rasch scales from both a micro view and a macro view.
@@ -40,7 +40,6 @@ The article frames scale drift as the measurement-stability problem that arises 
 
 - [Long Term Study Rasch Scale Stability Almost 40 Years](../claims/long-term-study-rasch-scale-stability-almost-40-years.md) [+W]
 - [Both item-level and test-level analyses indicate the MAP Growth measurement scales are remaining stable](../claims/map-growth-scales-remaining-stable.md) [+W]
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](../claims/construct-stability-assumption-longitudinal-linking.md) [~W]
 - [Average drift in MAP Growth item difficulty estimates is negligible across subjects, with original-new correlations above 0.99](../claims/map-growth-average-difficulty-drift-negligible.md) [+W]
 
 ## Related Theories

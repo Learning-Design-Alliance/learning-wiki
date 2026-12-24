@@ -54,7 +54,6 @@ The study of the Spring 2019 state summative assessment found subgroup differenc
 - [A meaningful percentage of Grade 8 state summative test events showed rapid guessing, varying by subject: 5.5% in mathematics, 6.7% in ELA, and 3.5% in science](rapid-guessing-state-summative-grade8-subject-rates.md) — related
 - [Disengaged test-taking rates varied greatly by subgroup, grade, and term in this sample](disengagement-rates-vary-subgroup-grade-term.md) — a narrower finding that bears on this claim
 - [Disengagement had only minimal impact on school mean performance, proficiency rates, and relative ranking on the state accountability test](disengagement-minimal-impact-school-aggregations.md) — related
-- [Subgroup categories such as FRL eligibility and multilingual learner status mask wide within-category variation](subgroup-categories-mask-within-category-variation.md) — related
 - [Eighth graders, students with LEP, and students of lower SES perceived MI Write as more useable; lower SES students also perceived it as more useful and desirable](demographic-predictors-lep-frl-grade-usability.md) — related
 - [No moderation of the MVPA–standardized test score relationship by any student- or school-level characteristic](no-moderation-standardized-test-scores.md) — related
 - [Estimated gains from intensified ELA coursework are systematically smaller for FRL-eligible, English-learner, and disabled students, and larger for gifted-identified students](cate-smaller-underrepresented-subgroups.md) — related

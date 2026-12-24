@@ -47,7 +47,6 @@ Descriptive analysis of composite middle school math and reading achievement tes
 
 ## Related Claims
 - [Most students needing Algebra I credit recovery failed multiple ninth-grade courses and few were on track to graduate](algebra-failers-failed-multiple-courses-off-track.md) — related
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](ontrack-predicts-graduation-beyond-prior-achievement.md) — related
 - [Students who fail Algebra I show far more signs of ninth-grade disengagement, including higher absenteeism and suspension rates](algebra-failure-linked-to-ninth-grade-disengagement.md) — related
 - [Ninth graders who fail Algebra I are demographically similar to those who pass, but are more likely to be male and African American](algebra-i-failers-more-likely-male-african-american.md) — related
 - [Before expanded options, only 13% of CPS freshmen who failed spring Algebra I recovered the credit over the summer](low-summer-algebra-credit-recovery-rate-before-study.md) — related

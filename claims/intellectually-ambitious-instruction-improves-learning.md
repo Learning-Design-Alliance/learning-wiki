@@ -45,12 +45,9 @@ The report synthesizes an expanding body of evidence on human learning and cogni
 
 
 ## Related Claims
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — possibly the same claim (merge candidate)
 - [Students Assigned More Intellectually Demanding Work Outperform Comparable Peers Regardless of Prior Achievement](high-and-low-achievers-benefit-from-quality-assignments.md) — a narrower finding that bears on this claim
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
-- [The report cites research evidence that students exposed to authentic intellectual challenges are more engaged than students given conventional schoolwork](authentic-challenges-increase-engagement.md) — related
 - [Students exposed to AI-generated responses achieved higher performance in solving quadratic equations than those taught through conventional teaching methods](ai-generated-responses-higher-quadratic-achievement.md) — a narrower finding that bears on this claim
 - [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](authentic-assignments-greater-itbs-gains.md) — a narrower finding that bears on this claim
-- [A 1998 baseline study found typical Chicago assignments were mostly rudimentary basic-skills exercises, but most students completed the more demanding tasks they were given](baseline-assignments-rudimentary-but-students-completed-demanding-tasks.md) — related
 - [Cognitively demanding jobs may represent challenge stressors, relating positively to competence and relatedness](cognitive-demands-challenge-stressor.md) — related

@@ -46,3 +46,5 @@ Integer identification task in the first-grade pretest/posttest interviews: game
 
 ## Related Claims
 - [After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice](post-lesson-flexible-perspective-switching.md) — related
+- [First graders who played a number board game running from -10 to 10 improved more at placing negative integers on number lines than first graders who did other number activities](board-game-negatives-first-grade-gains.md) — related
+- [Kindergarteners who played a number board game running from -10 to 10 showed no reliable advantage over a control group in placing positive or negative integers on number lines](kindergarten-positives-zero-placement-hypothesis.md) — related

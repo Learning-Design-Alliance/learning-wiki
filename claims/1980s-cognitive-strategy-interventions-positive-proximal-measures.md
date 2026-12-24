@@ -53,3 +53,4 @@ Narrative synthesis of 1980s comprehension and vocabulary strategy interventions
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a narrower finding that bears on this claim
 - [The text-processing intervention significantly improved struggling middle school readers' performance on a proximal vocabulary measure](text-processing-intervention-proximal-vocabulary-gain.md) — related
 - [Reading interventions for struggling readers in Grades 4–12 yield a smaller mean effect of 0.21 on standardized, norm-referenced measures](standardized-measures-mean-effect-0-21.md) — a broader claim this one bears on
+- [About 17 hours of small-group text discussion improved struggling middle-school readers' main-idea statements (g = .45) and taught vocabulary (g = .39), with no reliable difference detected on standardized comprehension tests](study2-proximal-gains-no-standardized-transfer.md) — a narrower finding that bears on this claim

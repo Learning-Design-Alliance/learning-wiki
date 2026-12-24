@@ -17,7 +17,7 @@ sources:
 # Compose discovery groups mixing high, medium, and low ability so peers support lower-ability students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that before running discovery learning, teachers form groups containing high, medium, and low ability students, because higher-ability peers help lower-ability ones and guidance becomes more effective. The author links this to Vygotskian scaffolding and social learning, observing that grouped low-ability students could exchange ideas with moderate and high ability peers so obstacles were overcome. Teachers should first identify students' ability to create these conditions.
@@ -40,7 +40,6 @@ The article recommends that before running discovery learning, teachers form gro
 
 ## Claims
 
-- [No significant interaction between learning method and initial ability category on mathematical analogical gain](../claims/no-method-ability-interaction-analogical-gain.md) [~W]
 
 ## Related Strategies
 

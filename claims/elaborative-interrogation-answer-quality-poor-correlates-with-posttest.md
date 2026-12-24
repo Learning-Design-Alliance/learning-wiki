@@ -92,3 +92,5 @@ Spearman rank-order correlation in the embedded-questioning condition (mean 3.08
 - [Elaborative interrogation benefits increase as learners' prior knowledge increases](elaborative-interrogation-prior-knowledge-moderator.md) — related
 - [Higher performance on embedded comprehension questions predicted higher posttest scores on the Hurricane! Concept Knowledge Task](embedded-questions-predict-hurricane-posttest.md) — related
 - [Students who elaborated on the prompts better had higher argumentation competence after the intervention (Study 1, experimental condition, η² = 0.24)](prompt-elaboration-quality-large-effect-posttest.md) — related
+- [Undergraduates answered only about half of embedded questions correctly and gave mostly inadequate or wrong answers to how and why questions while reading a probability lesson](poor-question-answer-quality-elaborative-interrogation-correlation.md) — related
+- [For undergraduates who missed the pretest problem, reading a probability lesson twice led to higher posttest scores than answering embedded or how and why questions while reading it once](read-twice-beats-questioning-pretest-incorrect.md) — related

@@ -53,7 +53,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [This issue's MOOC study is reported to demonstrate that an intervention delivered outside chat activities promotes student participation in chat-based collaborative activities](mooc-outside-intervention-promotes-chat-participation.md) — related
 - [Pre-course SRL level statistically significantly predicted participation in collaborative chat activities](pre-course-srl-predicts-collaborative-participation.md) — related
 - [Participation in Bazaar synchronous chat sessions is associated with roughly a 50 percent lower risk of dropout in an edX MOOC](chat-participation-halves-dropout-risk.md) — related
-- [Only conditional cash transfer interventions showed consistently positive impacts in the SDPP literature review](sdpp-review-conditional-cash-transfers-only-consistent.md) — reports the opposite
 - [Retention-test dropout was high and statistically similar in both groups of the peer-assessment simulation trial](high-similar-retention-test-dropout-both-groups.md) — related
 - [Adding the online community was associated with improved retention in the walking program, with a 21% versus 34% dropout rate, while both arms increased walking with no difference between arms](community-arm-improved-retention-suh.md) — related
 - [Just-in-time interventions had no significant effects on course dropout rates or scores](jit-interventions-no-effect-scores-dropout.md) — reports the opposite

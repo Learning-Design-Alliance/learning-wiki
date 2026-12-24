@@ -17,7 +17,7 @@ sources:
 # Implement a bundle of health improvement activities to improve attendance and attainment at age 14 in low-income schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 design, 1 associational), `q1`–`q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's implications section recommends that, consistent with the HPS and WSCC frameworks, “the present study suggests effective health improvement activities to improve attendance and attainment at age 14 among low‐income schools are: Physical health in the curriculum,” followed by written school health policies, student involvement in policy development, parental involvement across a variety of areas and mechanisms, partnerships beyond statutory requirements, and senior-management prioritisation with written action plans. It also recommends delivering physical health education “in a variety of formats and subject areas, as opposed to delivery solely in separate health education classes.”
@@ -46,7 +46,6 @@ The article's implications section recommends that, consistent with the HPS and 
 - [School health improvement activity is positively associated with Key Stage 3 attainment among high FSM schools only, with significant FSM interactions](../claims/health-improvement-ks3-attainment-high-fsm-only.md) [+W]
 - [No associations between school health improvement variables and Key Stage 4 attainment in high or low FSM schools](../claims/no-health-ks4-attainment-association.md) [~W]
 - [Health factors and academic outcomes are linked: meeting nutritional and fitness needs, school-based health centers, and positive school climate are associated with achievement, attendance, and behavior](../claims/health-factors-linked-academic-outcomes.md) [+W]
-- [Schools adopting a whole child approach are reported to see improved attendance, engagement, health, and academic performance](../claims/whole-child-approach-improved-outcomes.md) [+W]
 
 ## Related Strategies
 

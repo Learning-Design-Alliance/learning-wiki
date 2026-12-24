@@ -47,7 +47,6 @@ The brief's concluding interpretation states that the combined reliability, enga
 
 
 ## Related Claims
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](grades-3-8-focus-remote-testing-comparability.md) — related
 - [Fall 2020 MAP Growth tests showed high levels of marginal reliability across all grades in both remote and in-person administration](map-growth-fall-2020-high-marginal-reliability.md) — related
 - [Test engagement was high across all grades on fall 2020 MAP Growth tests in both administration modes](map-growth-fall-2020-high-test-engagement.md) — a narrower finding that bears on this claim
 - [Remote and in-person MAP Growth test scores showed consistent trends for students in grades 3-8 in fall 2020](map-growth-remote-in-person-consistent-score-trends-grades-3-8.md) — a narrower finding that bears on this claim

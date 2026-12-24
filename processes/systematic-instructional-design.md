@@ -14,7 +14,7 @@ grain_size: course
 # Systematic Instructional Design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 6 claims (3 for, 1 mixed, 2 against) · 10 studies (6 quant-synthesis, 1 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 10 report an effect size · 2 claims rest on one study
+> **Evidence** · 8 claims (4 for, 1 mixed, 3 against) · 12 studies (6 quant-synthesis, 2 review, 1 causal, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 12 report an effect size · 4 claims rest on one study
 
 ## Description
 Systematic instructional design treats a course as a system whose parts must be derived from a stated goal and checked against it. The lineage runs from Gagné's analysis of learning conditions through the military and industrial training models of the 1970s to ADDIE — Analysis, Design, Development, Implementation, Evaluation — and to Dick & Carey's *systematic design of instruction*, which is the fullest published expression of it.
@@ -66,6 +66,8 @@ Its defining commitment is **derivation**: nothing enters the course that cannot
 
 - [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~W]
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](../claims/linear-id-models-suppress-creativity.md) [-W]
+- [Secondary students taught proportion and rates of work with stated behavioural objectives, with peer instruction, or with both scored higher than conventionally taught students, and no reliable difference was detected between the two single methods](../claims/bob-pict-similar-achievement.md) [+W]
+- [In a review of 11 elementary social and emotional learning programmes, many taught basic emotion skills but few of their trials measured those skills](../claims/sel-target-measure-misalignment-thesis.md) [-W]
 
 #### Supporting
 - [Goal setting improves performance.](../claims/goal-setting-improves-performance.md) [+M] — the case for stating the target before designing toward it

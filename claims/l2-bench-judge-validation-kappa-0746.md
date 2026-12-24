@@ -54,3 +54,4 @@ Judge validation against a rater baseline of 145 practitioners contributing 1,02
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — related
 - [Inter-rater reliability between human experts and AI coding is very low](low-irr-experts-vs-ai-coding.md) — reports the opposite
 - [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related
+- [A small open-source Llama3 model agreed moderately to substantially with a human coder on the sentiment of pre-extracted student reflection quotes (κ = 0.52 to 0.67)](llama3-substantial-kappa-sentiment-labeling-quotes.md) — related

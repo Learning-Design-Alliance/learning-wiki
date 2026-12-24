@@ -52,3 +52,4 @@ Quasi-experiment with a Mann–Whitney test of midterm trochoid tasks, control v
 - [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly more positive attitudes toward science than traditional direct instruction](lego-wedo-robotics-science-attitude.md) — related
 - [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly higher computational thinking skills than traditional direct instruction](lego-wedo-robotics-computational-thinking.md) — related
 - [Neither experimental nor control groups' programming knowledge developed significantly during the robot-based semester](robot-programming-no-knowledge-gain.md) — related
+- [Students in a problem-based programming course with LEGO robots found the robot work motivating but doubted they were learning enough theory and lost project time to collecting and building robots and finding space](robots-engaging-but-stressful.md) — related

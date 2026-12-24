@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DaisyQuest outperformed math-oriented control software on phonological awareness and phonics measures
-description: DaisyQuest outperformed math-oriented control software on phonological awareness and phonics measures
+title: "DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures"
+description: "DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures"
 id: daisyquest-beats-math-software-alphabetics
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# DaisyQuest outperformed math-oriented control software on phonological awareness and phonics measures
+# DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3`

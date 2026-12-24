@@ -32,7 +32,7 @@ grain_size: lesson
 # Structured Peer Review
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 66 claims (39 for, 27 mixed) · 80 studies (30 causal, 14 quant-synthesis, 12 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 80 report an effect size · 47 claims rest on one study
+> **Evidence** · 69 claims (40 for, 29 mixed) · 81 studies (31 causal, 14 quant-synthesis, 12 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 81 report an effect size · 50 claims rest on one study
 
 ## Description and scope
 
@@ -195,6 +195,9 @@ This pattern is scoped to peers commenting on an individual's draft that the aut
 - [Peer review scores correlated increasingly with instructor scores across the three review rounds](../claims/peer-teacher-score-correlation-increases.md) [+W]
 - [Overall post-hoc analyses found no significant difference between giver and receiver groups on either test](../claims/no-significant-giver-receiver-difference-overall.md) [~W]
 - [Criterion-referenced peer review identifies the same struggling students as the iRAT, with students in the lowest iRAT decile receiving significantly lower peer ratings during themes 1–4.](../claims/tbl-peer-review-identifies-struggling-students.md) [~W]
+- [Doing both reviewing and receiving peer feedback gave the best business plans among students whose families had run a business, while no reliable difference between assessment roles was detected for other students](../claims/family-experience-by-mode-interaction.md) [~W]
+- [8th graders revised their work more often after a 20-minute opener in which they judged and discussed peers' drawings than after a 10-minute teacher-led review, with no reliable difference in learning gains](../claims/researcher-designed-opener-higher-revision-rate.md) [+W]
+- [University students who only reviewed peers' business plans improved more from the second to the third draft than students who only received peer reviews, though no reliable difference was detected from the first to the second](../claims/reviewer-role-gains-exceed-author-role-late-rounds.md) [~W]
 
 ## Related Patterns
 - [Collaborative Evaluation](collaborative-evaluation.md)

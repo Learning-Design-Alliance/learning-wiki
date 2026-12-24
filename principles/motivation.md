@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 180 claims (113 for, 64 mixed, 3 against) · 159 studies (51 causal, 33 review, 33 associational, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 34 of 159 report an effect size · 162 claims rest on one study
+> **Evidence** · 183 claims (114 for, 66 mixed, 3 against) · 162 studies (53 causal, 34 associational, 33 review, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 34 of 162 report an effect size · 165 claims rest on one study
 
 ## Conditional relationship
 
@@ -313,6 +313,9 @@ Starting, effort, voluntary persistence, enjoyment, reported motivation and lear
 - [No reliable difference in GCSE Maths, English or Science was detected when schools rewarded Year 11 effort with a trip or event](../claims/event-incentives-small-nonsignificant-maths-effect.md) [~W]
 - [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](../claims/financial-effort-incentives-no-gcse-attainment-impact.md) [-W]
 - [The Summer Active Reading Programme raised reading enjoyment and motivation among pupils not on free school meals; no reliable difference was detected for free-school-meal pupils or for all pupils together](../claims/sarp-enjoyment-fsm-differential.md) [~W]
+- [Among 48 Turkish undergraduates in a project-based course, students with lower grade averages reported a stronger tendency to avoid work (r = -.403)](../claims/gpa-negative-correlation-work-avoidant.md) [~W]
+- [Engineering students reported higher engagement and intrinsic motivation and less negative feeling when coursework used a driving game, both against the previous non-game cohort and against their own non-game coursework](../claims/students-significantly-more-engaged-game-based-homework-labwork.md) [+W]
+- [Fourth graders with high interest in social science scored higher on a social science test than classmates with medium or low interest, under both problem-based learning and direct instruction](../claims/high-interest-beats-medium-low-medium-equals-low.md) [~W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — one route to stronger ownership and autonomy

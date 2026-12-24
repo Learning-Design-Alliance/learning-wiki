@@ -77,7 +77,6 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [After-school setting offered richer activity diversity, dialogue, and peer interaction than regular classrooms](after-school-richer-interaction-than-classroom.md) — related
 - [The number of research-recommended online instructional practices used predicted student satisfaction, rising from 43 percent net satisfaction with 0–2 practices to 74 percent with 6–8](recommended-practices-count-predict-satisfaction.md) — related
-- [In OUSD dual enrollment courses, students most often identify the point person as their main source of support, at higher rates than the instructor, peers, or family](students-identify-point-person-main-support.md) — related
 - [Maintaining student engagement is the greatest challenge reported by online charter school principals, identified nearly three times as often as any other challenge](online-charters-engagement-greatest-challenge.md) — related
 - [Online apprenticeship learning offers greater flexibility than in-person learning despite implementation challenges for hybrid or remote options](online-apprenticeship-learning-flexibility-tradeoffs.md) — related
 - [The intervention increased student engagement with remote activities and motivation to return to in-person classes](nudges-increase-engagement-motivation.md) — related
@@ -122,3 +121,4 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Students rated traditional offline courses more effective than online live-streaming courses for interaction, review efficiency, information access and class management](students-rated-offline-superior-online-oral-medicine.md) — related
 - [Learner preferences shifted from favouring on-site facilitation before COVID-19 to satisfaction with remote facilitation afterwards](remote-facilitation-preferences-shifted-after-covid.md) — related
 - [Peer discussion was the element respondents most often named as valuable and the single most valuable element, but the study does not identify it as a causal mechanism](peer-discussion-most-valuable-element.md) — related
+- [In spring 2020, 45% of surveyed US undergraduates whose STEM course moved online called staying motivated a major problem, about double any other non-technology challenge](covid-stem-motivation-top-challenge.md) — related

@@ -47,5 +47,3 @@ Survey comparison of ELA teachers in high- versus low-performing learner-centere
 ## Related Claims
 - [Teachers in high-performing learner-centered schools implemented personalized learning more thoroughly and used technology for more functions than teachers in low-performing learner-centered schools](high-performing-schools-implement-pl-more-thoroughly.md) — related
 - [Academy graduates report feeling more empowered and staying on the job longer](academy-graduates-empowered-retention.md) — related
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — related
-- [Grow Your Own program graduates remain in teaching longer than typical beginning teachers and teach in high-need schools at high rates](grow-your-own-graduates-retain-in-high-need-schools.md) — related

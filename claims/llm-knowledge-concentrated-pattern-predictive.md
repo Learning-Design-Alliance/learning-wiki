@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' LLM knowledge concentrated at the Pattern/Predictive level, with few students articulating architecture or critical limitations"
-description: "Students' LLM knowledge concentrated at the Pattern/Predictive level, with few students articulating architecture or critical limitations"
+title: "Computing students' knowledge of LLMs was most often at the Pattern/Predictive level (143 of 283), with fewer describing architecture (76) and only four stating critical limitations"
+description: "Computing students' knowledge of LLMs was most often at the Pattern/Predictive level (143 of 283), with fewer describing architecture (76) and only four stating critical limitations"
 id: llm-knowledge-concentrated-pattern-predictive
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Students' LLM knowledge concentrated at the Pattern/Predictive level, with few students articulating architecture or critical limitations
+# Computing students' knowledge of LLMs was most often at the Pattern/Predictive level (143 of 283), with fewer describing architecture (76) and only four stating critical limitations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`

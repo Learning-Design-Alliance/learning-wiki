@@ -37,7 +37,7 @@ What Works Clearinghouse, U.S. Department of Education. (2009). WWC Intervention
 
 `q2 · i2` · `quant-synthesis · r2`
 
-Subgroup findings reported in WWC Appendix A4.1 for the Title I subsample of Macaruso, Hook, and McCabe (2006): the quoted row shows an effect size of 0.88, statistically significant, improvement index +31. Appendix A4.3 reports a kindergarten low-performer composite effect size of 1.51, statistically significant, +43.
+Subgroup findings reported in WWC Appendix A4.1 for the Title I subsample of Macaruso, Hook, and McCabe (2006): the quoted row shows an effect size of 0.88, statistically significant, improvement index +31 (30 students). Appendix A4.3 reports a kindergarten low-performer composite effect size of 1.51, statistically significant, +43 (24 students).
 
 > "Gates-MacGintie Reading Test: Letter-Sound Correspondences Grade 1: Title I Students 10/30 39.80 (5.50) 34.80 (5.50) 5.00 0.88 Statistically significant +31"
 
@@ -47,5 +47,5 @@ Subgroup findings reported in WWC Appendix A4.1 for the Title I subsample of Mac
 ## Related Claims
 - [Lexia Reading shows no discernible effects on general reading achievement](lexia-reading-no-discernible-general-achievement.md) — a broader claim this one bears on
 - [Lexia Early Reading shows no significant advantage over Earobics on alphabetics, with several negative effects substantively important](lexia-versus-earobics-alphabetics-comparison.md) — related
-- [Lexia Early Reading outperforms no supplemental instruction on kindergarten alphabetics outcomes in Gale (2006), significant by author but not WWC calculations](lexia-versus-control-kindergarten-alphabetics.md) — related
+- [At-risk kindergartners given Lexia Early Reading outscored those given no supplemental instruction on initial sounds (1.14) and phoneme segmentation (2.85), both confirmed as significant by the WWC](lexia-versus-control-kindergarten-alphabetics.md) — related
 - [A computer-assisted early reading intervention showed no effect in the full sample of prereaders with low preliteracy skills, but its effect unexpectedly differed between subsamples that did and did not return a family-risk questionnaire](rct-no-overall-intervention-effect-full-sample.md) — related

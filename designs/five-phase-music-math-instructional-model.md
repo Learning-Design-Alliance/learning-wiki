@@ -17,7 +17,7 @@ sources:
 # Five-phase instructional model for music-mathematics integrated lessons
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An (2012) proposed an instructional model in which "The model has five phases, with each phase containing varying levels of focus on music and mathematics." Phase one focuses solely on music; phase two shifts focus toward mathematics while music retains more focus; phase three gives music and mathematics equivalent focus during student activity; phase four uses students' music products to design mathematics tasks with greater emphasis on mathematics; phase five focuses on pure mathematics with no music. The model underpinned the study's intervention design.
@@ -37,7 +37,6 @@ An (2012) proposed an instructional model in which "The model has five phases, w
 - mathematical modeling, strategy, and application abilities
 
 ### Claims
-- [Music Math Integration Improves Msa Abilities](../claims/music-math-integration-improves-msa-abilities.md) [+M]
 
 ## Related Designs
 - 

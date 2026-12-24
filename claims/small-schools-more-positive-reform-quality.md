@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "School size is the characteristic most related to teachers' reform and school-quality ratings, with small schools (350 students or fewer) rated most positively"
-description: "School size is the characteristic most related to teachers' reform and school-quality ratings, with small schools (350 students or fewer) rated most positively"
+title: "Teachers in small schools (350 students or fewer) rated school reform and school quality most positively; size was the strongest predictor of reform ratings, while earlier achievement mattered as much for quality ratings"
+description: "Teachers in small schools (350 students or fewer) rated school reform and school quality most positively; size was the strongest predictor of reform ratings, while earlier achievement mattered as much for quality ratings"
 id: small-schools-more-positive-reform-quality
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# School size is the characteristic most related to teachers' reform and school-quality ratings, with small schools (350 students or fewer) rated most positively
+# Teachers in small schools (350 students or fewer) rated school reform and school quality most positively; size was the strongest predictor of reform ratings, while earlier achievement mattered as much for quality ratings
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -47,7 +47,7 @@ Easton, J. Q., Bryk, A. S., Driscoll, M., Kotsakis, J. G., Sebring, P. A., & van
 
 `q2 · i?` · `associational · r2`
 
-Survey analysis comparing reform indices across schools classified by enrollment (small 350 and under, medium 351-700, large over 700); small-school reports were consistently higher than medium and large schools.
+Survey analysis comparing reform indices across schools classified by enrollment (small 350 and under, medium 351-700, large over 700); small-school reports were consistently higher than medium and large schools. For the ten school-quality indices the report says "pre-reform achievement is as important as school size".
 
 > "In small schoois (350 students and fewer), teachers are more posirive about school reform, the LSC, the PPAC, and the SIP. Reports from such schools are consistently higher than in medrum and large schools, which are fairly similar to each other."
 

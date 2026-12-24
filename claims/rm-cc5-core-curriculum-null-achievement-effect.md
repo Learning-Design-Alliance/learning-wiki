@@ -63,3 +63,4 @@ Confirmatory RQ1 analysis of the MCIS randomized controlled trial: two-level hie
 - [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related
 - [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](jump-pilot-math-fluency-gains.md) — related
 - [Increasing meaningful writing across Grades 1 and 2 did not produce detectable writing-quality advantages over business-as-usual](fus-meaningful-writing-no-quality-advantage.md) — related
+- [Giving grade 5 teachers interim assessment reports three times a year produced no detected change in the first year in their self-reported maths content coverage, grouping, or remedial and enriched instruction](acuity-no-significant-content-coverage-contrast.md) — related

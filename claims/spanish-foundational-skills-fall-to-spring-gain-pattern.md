@@ -53,7 +53,6 @@ Descriptive statistics of test scores in the norming sample by school year, grad
 - [MAP Reading Fluency administered at scale, with 407,964 students receiving Foundational Skills scores and 277,920 receiving Oral Reading Fluency scores in 2020–2021](map-rf-2020-21-operational-scale.md) — related
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) — related
 - [CPS elementary ITBS scores improved across the 1990s in both reading and math for all age groups, but trend gains flattened after 1998](cps-itbs-decade-gains-flattened-after-1998.md) — related
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](spanish-foundational-skills-testing-volume-concentration.md) — related
 - [Foundational Skills test scores generally increased across terms and grades, with less growth observed at higher grades](foundational-skills-scores-increase-across-terms-and-grades.md) — possibly the same claim (merge candidate)
 - [Fall-to-spring growth rates in high school grades, particularly in reading, are often close to zero and can be negative](high-school-fall-spring-growth-near-zero.md) — related
 - [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](kansas-mtss-screening-gains-full-implementation.md) — related
@@ -62,3 +61,4 @@ Descriptive statistics of test scores in the norming sample by school year, grad
 - [Kindergarten schooling has a unique causal impact on children's fall-to-spring reading growth](kindergarten-schooling-causal-reading-growth.md) — a narrower finding that bears on this claim
 - [Schooling is unrelated to fall-to-spring math growth in both kindergarten and first grade](schooling-unrelated-math-growth-school-cutoff.md) — related
 - [Students' annual academic growth in Germany decreased in all achievement domains from Kindergarten to Grade 12](annual-growth-decreased-kindergarten-to-grade-12-germany.md) — related
+- [Elementary students with higher attendance rates gained more in math and reading from fall to spring, in every grade from kindergarten to Grade 5](attendance-strong-predictor-growth-all-grades.md) — related

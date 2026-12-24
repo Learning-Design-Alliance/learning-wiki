@@ -56,3 +56,4 @@ Moderator analysis of the 38 effect sizes by education level, reported in Table 
 - [Classroom retrieval practice effect sizes vary by education level, largest in middle school and smallest at undergraduate level](education-level-moderator-middle-school-largest.md) — a narrower finding that bears on this claim
 - [The dynamic-over-static advantage declines with educational level: largest for elementary school, smallest for university students](educational-level-moderates-dynamic-static-effect.md) — related
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related
+- [STEM practices raised achievement more in primary and middle school than in high school in a meta-analysis, with no reliable difference by lesson type](stem-achievement-moderators-publication-type-education-level.md) — reports the opposite

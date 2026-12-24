@@ -45,3 +45,6 @@ HLM analysis of teacher survey reports from 307 teachers in 42 schools found a p
 
 
 ## Related Claims
+- [A year of National Writing Project professional development led grade 3-5 teachers to report teaching argument-writing strategies more often than teachers in control schools](seed-pd-increased-argument-writing-instruction.md) — a broader claim this one bears on
+- [A year of National Writing Project professional development produced no detectable change in teachers' reported time teaching writing or how often students wrote longer pieces or revised](seed-pd-no-change-writing-time-or-length.md) — related
+- [A year of National Writing Project professional development for grade 3-5 teachers produced no detectable improvement in students' writing quality](seed-pd-no-impact-student-writing-quality.md) — related

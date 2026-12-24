@@ -47,7 +47,7 @@ sources:
 # 5Essentials
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 21 claims (21 for) · 11 studies (8 associational, 1 review, 1 qualitative, 1 design), `q2` · 0 of 11 report an effect size · 20 claims rest on one study
+> **Evidence** · 18 claims (18 for) · 10 studies (8 associational, 1 qualitative, 1 design), `q2` · 0 of 10 report an effect size · 17 claims rest on one study
 
 ## Description
 A school-improvement measurement framework developed by the University of Chicago Consortium on School Research that organizes school survey profiles around five domains and their related measures.
@@ -68,7 +68,6 @@ A school-improvement measurement framework developed by the University of Chicag
 - [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](../claims/tech-pd-own-use-influence-grow.md) [+M]
 - [Principal support for Grow predicts teacher Grow use above and beyond teacher demographics and technology factors](../claims/principal-support-predicts-teacher-grow-use.md) [+M]
 - [Schools high on both personalism and academic press show substantially higher student academic engagement than schools high on either alone](../claims/personalism-plus-academic-press-elevates-engagement.md) [+M]
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
 - [Teacher views of Local School Council contribution differ sharply between top and bottom quartile schools](../claims/lsc-contribution-views-differ-top-bottom-quartile-schools.md) [+W]
 - [Students' reports of parental support for learning are far higher in top quartile schools, where two-thirds report moderate or very supportive parents](../claims/parental-support-for-learning-quartile-contrast.md) [+W]
 - [Principal leadership regard is nearly unanimous in top quartile schools but low for about 40 percent of teachers in bottom quartile schools](../claims/principal-leadership-regard-quartile-contrast.md) [+W]
@@ -79,8 +78,6 @@ A school-improvement measurement framework developed by the University of Chicag
 - [Family voices contributed to differentiating strong and weak organizational conditions across all essentials, not only Involved Families](../claims/family-voices-inform-all-essentials.md) [+W]
 - Press And Personalism Together Related Achievement Gains [+M]
 - Instructional Program Coherence Facilitates Improvement [+M]
-- [Chicago Public Schools improved dramatically between 1987 and 2017, with the biggest gains among students of color and low-income students](../claims/cps-decades-improvement-equitable-gains.md) [+M]
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](../claims/teacher-reports-coherence-trust-increased.md) [+M]
 - [Teachers whose leaders prioritized at least one organizational capacity lever reported greater confidence and satisfaction with Skyline materials](../claims/leader-investment-lever-teacher-confidence-satisfaction-skyline.md) [+M]
 - [School leaders allocated resources to expand organizational capacity around adoption and implementation of the Skyline ELA curriculum in grades K-2](../claims/leaders-allocated-resources-expand-organizational-capacity-skyline.md) [+M]
 - [Student-reported safety and classroom behavior are more positive in top-quartile schools, and students feel less safe outside school than inside](../claims/student-safety-behavior-quartile-differences.md) [+W]
@@ -233,7 +230,6 @@ The report organizes survey results according to five essential supports for stu
 
 ### Claims
 
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
 - [Teacher views of Local School Council contribution differ sharply between top and bottom quartile schools](../claims/lsc-contribution-views-differ-top-bottom-quartile-schools.md) [+W]
 - [Students' reports of parental support for learning are far higher in top quartile schools, where two-thirds report moderate or very supportive parents](../claims/parental-support-for-learning-quartile-contrast.md) [+W]
 - [Principal leadership regard is nearly unanimous in top quartile schools but low for about 40 percent of teachers in bottom quartile schools](../claims/principal-leadership-regard-quartile-contrast.md) [+W]
@@ -384,8 +380,6 @@ The 5Es is a framework developed by the Consortium on Chicago School Research de
 
 ### Claims
 
-- [Chicago Public Schools improved dramatically between 1987 and 2017, with the biggest gains among students of color and low-income students](../claims/cps-decades-improvement-equitable-gains.md) [+M]
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](../claims/teacher-reports-coherence-trust-increased.md) [+M]
 - [Teachers whose leaders prioritized at least one organizational capacity lever reported greater confidence and satisfaction with Skyline materials](../claims/leader-investment-lever-teacher-confidence-satisfaction-skyline.md) [+M]
 - [School leaders allocated resources to expand organizational capacity around adoption and implementation of the Skyline ELA curriculum in grades K-2](../claims/leaders-allocated-resources-expand-organizational-capacity-skyline.md) [+M]
 

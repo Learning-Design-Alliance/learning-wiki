@@ -13,7 +13,7 @@ generated:
 # Clarification of Vocabulary, Symbols, and Language Structures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 22 studies (9 review, 6 causal, 4 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 4 of 22 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 22 studies (10 review, 6 causal, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 22 report an effect size
 
 ## Description
 This strategy makes the language of a domain — its vocabulary, symbols, notation, and syntactic structures — explicit and learnable, rather than leaving learners to infer meaning from context alone. It is carried out through pre-teaching critical terms, providing definitions with multiple representations (verbal, visual, symbolic), modeling how language structures signal relationships between ideas, and giving learners supported practice using the terms and symbols themselves.
@@ -83,7 +83,6 @@ Vocabulary knowledge is one of the strongest correlates of reading comprehension
 
 ## Claims
 
-- [The CPM definition of slope is verbose, mentioning the unit-rate essence of slope only at the end of a long paragraph, which is unlikely to enhance English Learners' access](../claims/verbose-slope-definition-buries-unit-rate.md) [+W]
 
 ## Related Patterns
 - [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): carries out Language focus

@@ -68,3 +68,4 @@ In the control group only two RTOP items got an average score above 2: "item-6 (
 - [Classrooms taught by PBL-trained teachers showed better teaching and learning practices than classrooms taught with traditional methods](pbl-trained-teachers-better-rtop-practices-uganda.md) — a broader claim this one bears on
 - [Participation in the FIRST IV professional development program predicts higher learner-centered teaching practices years later](first-iv-participation-predicts-rtop.md) — related
 - [Former LAs who become K-12 teachers show more reform-aligned teaching practice than non-LA teachers](former-las-reform-aligned-teaching-practice.md) — related
+- [Teachers' observed classroom practice became more inquiry-based over a year of modeling-based professional development, with no comparison group result reported](modeling-pd-improves-reformed-practice-rtop.md) — related

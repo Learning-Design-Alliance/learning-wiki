@@ -50,6 +50,5 @@ The report cites an evidence review of summer learning programs as its basis, at
 ## Related Claims
 - [Thoughtfully designed expanded learning time and opportunities are associated with positive academic and nonacademic outcomes, with the best-designed studies showing the strongest effects](expanded-learning-time-positive-outcomes.md) — a broader claim this one bears on
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- [Schools adopting a whole child approach are reported to see improved attendance, engagement, health, and academic performance](whole-child-approach-improved-outcomes.md) — a broader claim this one bears on
 - [Research on summer programs addresses their implementation, design, and efficacy for literacy, math, and social-emotional learning outcomes](summer-programs-research-implementation-design-efficacy.md) — related
 - [Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development](gamified-vr-positive-changes-attitude-behavior-development.md) — related

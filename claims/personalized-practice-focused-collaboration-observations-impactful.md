@@ -47,5 +47,4 @@ Across 7 CPS schools, teachers reported that "Structures that facilitated person
 ## Related Claims
 - [Colleagues were the most cited influential resource supporting instructional improvement efforts across seven Chicago schools](colleagues-most-cited-resource-instructional-improvement.md) — related
 - [Educator grantees in the District-Charter Collaboration Grants cited collaborative work on classroom observation, operations alignment, and curriculum development as particularly helpful to their professional development](district-charter-collaboration-grants-educator-pd-benefits.md) — related
-- [Chicago's professional development spending was not integrated into a comprehensive strategy for improving instruction](cps-pd-spending-not-integrated.md) — related
 - [Collaboration with colleagues around instruction has consistently positive relationships with math and science instructional practices](colleague-collaboration-consistently-positive-practices.md) — a broader claim this one bears on

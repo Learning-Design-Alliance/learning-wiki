@@ -54,3 +54,4 @@ Microgenetic analysis of language-related episodes from 60-minute SCMC-based int
 - [The mediational strategy is reported as more effective than other intervention approaches such as the graduated prompt](mediational-strategy-more-effective-than-graduated-prompt.md) — related
 - [Frequency of explicit mediational strategies decreased dramatically by the last G-DA session](explicit-mediation-decreased-last-session.md) — related
 - [Microgenetic methods can reveal how instructional approaches exercise their effects](microgenetic-methods-reveal-instructional-effects.md) — a broader claim this one bears on
+- [IELTS candidates given interactive, learner-responsive hints (interactionist dynamic assessment) wrote more accurately afterwards than candidates given pre-scripted hints](interactionist-da-higher-ielts-writing-accuracy.md) — related

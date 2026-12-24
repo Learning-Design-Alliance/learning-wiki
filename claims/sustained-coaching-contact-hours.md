@@ -79,3 +79,4 @@ Descriptive survey data from DLP coached teachers on coaching dosage: "more than
 - [Developing professional learning communities appears to hold considerable promise for capacity building for sustainable improvement](plcs-hold-promise-for-capacity-building.md) — related
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — related
 - [Professional development contact hours and timespan show no significant association with student outcomes](pd-contact-hours-no-significant-association.md) — related
+- [Most teachers in a technology coaching programme said their teaching improved, and those who saw the coaching as a voluntary, non-evaluative partnership reported more improvement](coaching-improves-classroom-challenge-categories.md) — related

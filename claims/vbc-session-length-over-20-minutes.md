@@ -56,7 +56,7 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [Six minutes of familiarization suffice for newborns to form a lasting representation of a presented word](six-minute-familiarization-lasting-word-representation.md) — related
 - [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — reports the opposite
 - [I-VR interventions were typically short and isolated: 72% single exposure, durations of 6–30 minutes averaging 13 minutes](ivr-short-single-exposure-interventions.md) — related
-- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — related
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — reports the opposite
 - [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — related

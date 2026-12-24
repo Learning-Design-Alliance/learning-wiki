@@ -55,7 +55,6 @@ Narrative review attributing this empirical finding to Lee et al. (2025); the re
 - [Fixed mindset peer cultures are theorized to suppress help-seeking and peer support, especially for struggling students](fixed-mindset-cultures-suppress-help-seeking.md) — related
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](fixed-mindset-peer-culture-identity-threat.md) — related
 - [Mindset-culture mismatch is proposed to lower belonging most for students who strongly endorse a growth mindset](mindset-culture-mismatch-growth-mindset-students.md) — related
-- [Black and Latinx students generally feel less safe at school than their White peers](black-latinx-students-feel-less-safe.md) — related
 - [A racial school-climate gap exists: White and Asian students generally report higher safety, support, and connectedness than African American, American Indian, and Hispanic students](racial-school-climate-gap-students.md) — related
 - [Peer mindsets are socially transmissible: a recent meta-analysis links peers' mindsets to students' own mindsets](peer-mindset-social-contagion-meta-analysis.md) — related
 - [Students who perceive their teacher as supporting a growth mindset report greater belonging and reduced evaluative concerns, impostor feelings, and negative affect](perceived-growth-teacher-belonging-reduced-vulnerability.md) — related

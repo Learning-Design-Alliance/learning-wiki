@@ -16,7 +16,7 @@ grain_size: lesson
 # Game-Based Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (18 for, 13 mixed, 1 against) · 44 studies (19 causal, 11 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 10 of 44 report an effect size · 22 claims rest on one study
+> **Evidence** · 33 claims (18 for, 14 mixed, 1 against) · 45 studies (19 causal, 11 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 2 design), `q1`–`q4` · 10 of 45 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -168,6 +168,7 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 - [Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context](../claims/gamification-effectiveness-context-dependent-limitation.md) [~W]
 - [Thirty low-scoring Malaysian secondary students all passed their level and scored higher on an English placement test after a four-week intensive programme, in one group with no comparison](../claims/ciep-level-progression-outcomes-thirty-students.md) [+W]
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](../claims/maple-cr-followup-repeated-use-patterns.md) [+W]
+- [Mastery classifications from a weather science game were accurate in simulated data but inconsistent across simulated repeat administrations for wind direction, cloud type and air movement](../claims/classification-accuracy-high-consistency-low.md) [~W]
 
 ## Related Patterns
 - [Programmed Instruction](programmed-instruction.md) — the historic ancestor of this pattern's small-step, immediate-feedback, self-paced core

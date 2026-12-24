@@ -40,7 +40,7 @@ A set of value-added models created for the Pittsburgh Public Schools and the Pi
 
 - [The Pittsburgh VAMs incorporate course-specific assessments, attendance, and course completion alongside state assessments](../claims/pittsburgh-vams-use-multiple-outcome-measures.md) [+W]
 - [Professional practice ratings, student surveys, and value-added measures each have the potential to differentiate teacher performance in Pittsburgh Public Schools](../claims/pittsburgh-three-measures-differentiate-teacher-performance.md) [+W]
-- [Value-added models were developed to estimate teachers' and schools' contributions to student achievement in Pittsburgh Public Schools](../claims/pittsburgh-vam-teacher-school-effectiveness-estimates.md) [+W]
+- [In Pittsburgh, value-added estimates from three years of teaching distinguished more mathematics teachers from average than one-year estimates (48% against 35% in grades 4-5, 52% against 38% in grades 6-8)](../claims/pittsburgh-vam-teacher-school-effectiveness-estimates.md) [+W]
 - [Pittsburgh Public Schools used value-added models to assess educational quality as of the 2014-15 school year](../claims/pittsburgh-vam-report-2016-documents-district-use.md) [+W]
 - [The three Pittsburgh teacher effectiveness measures are positively, moderately correlated, suggesting they are valid and complementary](../claims/pittsburgh-teacher-measures-moderately-correlated.md) [+W]
 - [The choice of which assessment to use as the outcome measure matters more for value-added estimates than any student or peer control-variable specification choice](../claims/vam-outcome-assessment-choice-dominates-specification-choices.md) [+W]

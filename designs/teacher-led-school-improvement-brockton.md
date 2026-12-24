@@ -17,7 +17,7 @@ sources:
 # Make school improvement teacher-led rather than administration-driven
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report argues that school-improvement initiatives should be led by teachers rather than imposed top-down by administrations. In Brockton, a Restructuring Committee of veteran teachers framed the work, designed the literacy goals, and won over colleagues; the report states "the literacy initiative was teacher led, and this was undoubtedly a key factor responsible for the success that was achieved." It contrasts this with districts that expect compliance with central-office orders rather than building genuine buy-in.
@@ -38,7 +38,6 @@ The report argues that school-improvement initiatives should be led by teachers 
 - higher order thinking
 
 ### Claims
-- [Bhs Literacy Initiative Raised Achievement](../claims/bhs-literacy-initiative-raised-achievement.md) [+M]
 
 ## Related Designs
 - 

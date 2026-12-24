@@ -54,5 +54,4 @@ Quasi-experimental pre- and post-test study with 43 junior-year teacher trainees
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related
 - [App-test gains favored the experimental group across all subsections, with effect sizes ranging from 0.52 to 0.86.](abcmouse-english-app-test-subsection-gains.md) — related
-- [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](chatbot-raises-efl-oral-expression-posttest.md) — related
 - [EFL learners perceived Siri's clear pronunciation as supporting their pronunciation of difficult words](siri-pronunciation-practice-perception.md) — related

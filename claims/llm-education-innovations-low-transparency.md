@@ -46,6 +46,5 @@ Scoping review assessment of transparency using Chaudhry et al.'s three-tier tra
 
 ## Related Claims
 - [LLM-based educational innovations remain at low technology readiness, with none verified through successful operations](llm-education-innovations-low-technology-readiness.md) — related
-- [A systematic review found 92% of GenAI tools used for supporting learning are transparent only to AI experts, not to educators, students, or other stakeholders](92-percent-genai-learning-tools-transparent-only-to-experts.md) — related
 - [The most frequent limitation of AI in instructional design is content reliability and transparency (16 of 28 studies, 57.14%)](ai-id-limitation-content-reliability-transparency.md) — related
 - [Privacy protections lag behind reputational concerns: institutions rarely consider implications of capturing audio-visual and behavioral data from private spaces, and AI algorithms are seldom transparent about error rates](privacy-transparency-lags-proctoring-adoption.md) — related

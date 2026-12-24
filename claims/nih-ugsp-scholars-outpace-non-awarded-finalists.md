@@ -74,5 +74,4 @@ Mathematica's evaluation of the NIH Undergraduate Scholarship Program compared c
 - [The NIH Undergraduate Scholarship Program appears to be operating as intended, with scholars achieving career milestones at high rates](nih-ugsp-operating-as-intended-career-milestones.md) — related
 - [NIH spends millions of dollars annually on scholarships for disadvantaged undergraduate science students](nih-spends-millions-annually-ugsp-scholarships.md) — related
 - [Eligibility for NIH loan repayment is associated with higher recruitment success of biomedical researchers](loan-repayment-eligibility-higher-recruitment-success.md) — related
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](service-scholarships-recruit-retain-when-generous.md) — a broader claim this one bears on
 - [Cohort 1 scholars who elected mock NIH-like review were awarded funding at higher percentages than those who did not (20% vs. 16.7%; 60% vs. 16.7% among applicants)](mock-review-participation-associated-funding-awards.md) — related

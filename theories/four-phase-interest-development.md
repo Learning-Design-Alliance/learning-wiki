@@ -13,7 +13,7 @@ generated:
 # Four-Phase Model of Interest Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 33 claims (20 for, 12 mixed, 1 against) · 35 studies (22 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 35 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (19 for, 14 mixed, 1 against) · 35 studies (22 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 35 report an effect size · 31 claims rest on one study
 
 ## Description
 Interest, distinct from effort, is a source of intrinsic motivation: when students learn from interest rather than pure effort, they devote more attention to the topic and tend to use more thoughtful learning strategies ([Hidi & Renninger, 2006](https://doi.org/10.1207/s15326985ep4102_4); Hidi, 2001). The distinction between interest and effort is often artificial in practice — the two commonly blend, as when a student works hard at a skill they also genuinely enjoy — but the useful instructional target is to draw on interest as much as possible so that required effort stays within a reasonable, sustainable range.
@@ -77,7 +77,6 @@ The model is widely cited but only partially validated: it has received limited 
 - [Insufficient volume and diversity of curated content limited the curation module's ability to spark exploration of new learning strategies](../claims/curation-module-insufficient-content-limited-exploration.md) [~W]
 - [Learning interest significantly influences social science learning outcomes of elementary students](../claims/learning-interest-influences-social-science-outcomes.md) [+W]
 - [Students responded favorably to the modified labs, with 76.5% preferring technology-based labs and 60.3% reporting increased interest](../claims/favorable-student-perceptions-spirometry-lab.md) [+W]
-- [Second Life-based mathematics instruction significantly increased students' agreement that mathematics is interesting (z=2.95, p<.05)](../claims/sl-math-robot-interest-item-increase.md) [+W]
 - [The WeChat mobile learning mode helped students learn literature in interest stimulation, ability improvement, and content learning](../claims/wechat-mobile-learning-literature-benefits.md) [+W]
 - [Nine class groups showed positive growth in intrinsic motivational dimensions of Curiosity, Involvement, and Importance; teachers of these groups expressed the importance of reading in everyday life.](../claims/intrinsic-dimensions-growth-importance-reading.md) [~W]
 - [Triggered interest predicts test achievement only when learners have prior experience with the task domain (CPT), not in the MPT or computer-based environment](../claims/triggered-interest-predicts-achievement-only-with-prior-experience.md) [+W] — attached 2026-11-05 from Kehle et al. (2025), which proposed "Three-phase process model of situational interest and subjective effort across the learning process".
@@ -87,6 +86,8 @@ The model is widely cited but only partially validated: it has received limited 
 - [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](../claims/context-personalization-increases-interest-learning-content.md) [+W] — attached 2026-12-23 from Laufs A-K et al. (2026), which proposed "Four-phase model of interest development (Hidi and Renninger)".
 - [Readers' personal interest in a topic is modestly related to how much they learn from a text about it](../claims/personal-topic-interest-text-learning-correlation-27.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
 - [Texts or passages that readers rate as more interesting are learned better](../claims/text-interestingness-text-learning-correlation-33.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
+- [Fourth graders with high interest in social science scored higher on a social science test than classmates with medium or low interest, under both problem-based learning and direct instruction](../claims/high-interest-beats-medium-low-medium-equals-low.md) [~W]
+- [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](../claims/mixed-condition-higher-situational-interest-than-individual-only.md) [~W]
 
 ## Related Theories
 - [ARCS Model of Motivational Design](arcs-model.md) — Keller's Attention category operationalizes the triggering and maintaining of situational interest as design tactics

@@ -14,7 +14,7 @@ generated:
 # Problem Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (10 for, 8 mixed, 2 against) · 36 studies (15 causal, 7 review, 5 theoretical, 4 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 9 of 36 report an effect size · 13 claims rest on one study
+> **Evidence** · 22 claims (12 for, 8 mixed, 2 against) · 39 studies (16 causal, 8 review, 5 theoretical, 4 quant-synthesis, 3 design, 2 qualitative, 1 associational), `q1`–`q4` · 11 of 39 report an effect size · 15 claims rest on one study
 
 ## Description
 Problem solving is the element in which learners identify, analyze, and respond to a challenge by generating and evaluating possible solutions. It is useful when the instructional goal is not only recall, but reasoned action in the face of constraints.
@@ -68,6 +68,8 @@ Problem solving is the element in which learners identify, analyze, and respond 
 - [Providing subgoals did not help on the Missionaries and Cannibals problem but facilitated performance on an extended 5-Missionaries and 5-Cannibals variant](../claims/subgoals-facilitate-performance-larger-problem-space.md) [~W]
 - [Plugged-in Scratch learning yields higher algorithmic problem-solving scores than unplugged learning, especially on complex exercises](../claims/plugged-in-better-algorithmic-problem-solving.md) [~W]
 - [The envelope technique assists seventh-grade students in reaching rapid, correct solutions in ratio-proportion problems and is concluded to increase their mathematical achievements](../claims/envelope-technique-improves-ratio-proportion-achievement.md) [+W] — attached 2026-12-02 from Çalışıcı H (2018), which proposed "Envelope technique for ratio-proportion problems".
+- [Women STEM doctoral students given about five hours with an online interpersonal problem-solving resource described better how they would handle a realistic scenario than wait-list controls](../claims/careerwise-rct-scenario-application.md) [+W]
+- [Physics students described half an expert-like problem-solving strategy more, on average, after a semester that included context-rich group problems (effect size 0.6, one class, no comparison group)](../claims/expansive-strategies-increase-half-per-student.md) [+W]
 
 ## The evidence by question
 - *How much guidance do novices need inside a problem-centred design?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]

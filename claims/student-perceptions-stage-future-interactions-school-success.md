@@ -48,4 +48,3 @@ This is the article's framing rationale, stated without supporting data or argum
 
 - [Prior work has elucidated factors contributing to middle and high school students' perceptions, but less is known about elementary students' perceptions](less-known-about-elementary-students-perceptions-of-teacher-interactions.md)
 - [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
-- [Noncognitive factors have a direct positive relationship to students' school performance and future outcomes](noncognitive-factors-positive-relationship-school-performance.md) — related

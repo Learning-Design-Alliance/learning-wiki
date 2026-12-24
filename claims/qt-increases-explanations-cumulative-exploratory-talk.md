@@ -73,4 +73,3 @@ Bayesian hurdle-gamma models of group-level talk. Exploratory talk showed the pa
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [Elaborated coding was associated with higher reading scores among the observed children](elaborated-coding-higher-reading-scores.md) — related
 - [Added cooperation prompts helped disagreeing pairs of children choose together](cooperation-prompts-helped-pairs-agree.md) — related
-- [Evaluators found School 21's oracy curriculum stronger on presentational talk than on exploratory talk, and advised more support for exploratory talk](oracy-curriculum-refinement-exploratory-talk-needed.md) — related

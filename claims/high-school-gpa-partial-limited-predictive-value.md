@@ -46,7 +46,6 @@ Descriptive scatterplot analysis (Fig. 5) of Biology midterm scores versus high 
 
 
 ## Related Claims
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](middle-grades-grades-attendance-best-prediction.md) — related
 - [In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value](either-cutoff-pgs-reduces-false-negatives.md) — related
 - [Predictor variables beyond prior achievement and school track add predictive value for next-year math achievement, with the smallest added effects for the final-year outcome](predictors-beyond-prior-achievement-add-predictive-value.md) — related
 - [The lowest-performing score tail was eliminated in active-learning offerings, with students below ~25 points appearing exclusively in traditional offerings](active-learning-mena-low-tail-eliminated.md) — related

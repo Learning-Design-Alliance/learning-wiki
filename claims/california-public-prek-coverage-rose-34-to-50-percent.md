@@ -45,5 +45,4 @@ Analysis combining TK, CSPP, and Head Start enrollment data (with Head Start red
 
 
 ## Related Claims
-- [Many U.S. children lack access to early learning programs: only 54% of 3- and 4-year-olds attend any preschool and 35% of eligible children participate in Head Start](ece-access-gaps-preschool-head-start-participation.md) — related
 - [Preschool enrollment of four-year-olds in Georgia rose more steeply after Universal Pre-K's introduction than in other states, though crowd-out of private preschool may limit overall gains](georgia-preschool-enrollment-rose.md) — related

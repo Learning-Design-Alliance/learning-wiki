@@ -51,3 +51,5 @@ Analysis of the PD09 test data using 2PL IRT ability estimates (expected a poste
 - [Higher prior proficiency is associated with faster step-level response-time propensities](higher-proficiency-faster-step-responses.md) — reports the opposite
 - [Response-time propensities show moderate to strong within-student stability across practice session slices](rt-propensities-moderate-strong-stability.md) — related
 - [A warm-up effect exists in unspeeded testing: response times are longest at the first item positions and rise again at the end (cool-down)](warm-up-effect-unspeeded-testing.md) — related
+- [On an untimed low-stakes physics test, faster answers to an item tended to fit students' estimated ability better, especially on harder items](log-rt-likelihood-correlation-negative-depends-on-difficulty.md) — reports the opposite
+- [On an untimed low-stakes physics test, girls took 10-15% longer per item than boys with no detected score difference, and faster work went with better-fitting answers only among boys](rt-likelihood-trend-boys-not-girls.md) — related

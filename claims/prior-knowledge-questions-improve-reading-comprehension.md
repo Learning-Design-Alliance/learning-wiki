@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Post-test means favoured the prior knowledge questions group over the control group](prior-knowledge-questions-posttest-means.md) — possibly the same claim (merge candidate)
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
 - [Experimental and control pupils showed equivalent reading ability at pre-test](prior-knowledge-questions-pretest-equivalence.md) — related
+- [Class seven pupils in two Kenyan primary schools taught poetry with advance organizers scored higher on a poetry test than pupils in two schools taught conventionally](advance-organizers-improve-poetry-achievement.md) — related

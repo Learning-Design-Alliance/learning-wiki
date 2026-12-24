@@ -48,3 +48,4 @@ Stuck points and cognitive roadblocks theme from the workshop. Teachers reported
 ## Related Claims
 - [Conditioning results from multiple disengagement detection methods on response times shows how the conditional approach aids threshold setting and misclassification avoidance](conditioning-detection-methods-on-response-times.md) — related
 - [Timely responses to learner confusion are crucial for constructive-struggle strategies, and failing to respond in time causes frustration or stops participation](timely-confusion-response-crucial.md) — related
+- [In one university writing class for international students, most of ten students studied were confused by a reflective learning portfolio despite two days of explanation, and reports of confusion largely stopped only after they had assembled their own midterm portfolio](participation-appropriates-olr-conceptual-underpinnings.md) — related

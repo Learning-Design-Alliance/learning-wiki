@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 251 claims (186 show a difference, 47 mixed, 18 no difference) · 143 studies (75 causal, 25 associational, 19 review, 10 quant-synthesis, 6 design, 5 theoretical, 3 qualitative), `q1`–`q4` · 39 of 143 report an effect size · 246 claims rest on one study
+> **Evidence** · 252 claims (187 show a difference, 47 mixed, 18 no difference) · 144 studies (76 causal, 25 associational, 19 review, 10 quant-synthesis, 6 design, 5 theoretical, 3 qualitative), `q1`–`q4` · 39 of 144 report an effect size · 247 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -286,6 +286,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [A proposed, untested theory holds that repeated, reflected creative activity in authentic professional tasks consolidates into durable creative competence (P3)](../claims/p3-professional-consolidation-retention-transfer.md) [+W] — measured as an outcome of the instruction studied
 - [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](../claims/text-ai-divergence-higher-divergent-performance.md) [+M] — measured as an outcome of the instruction studied
 - [Nursing students who report stronger creative thinking dispositions also report stronger self-regulated learning, before and after a cooperative learning course](../claims/creative-thinking-disposition-correlates-self-regulated-learning-nursing-students.md) [+M] — learners who differ on it differ in outcomes
+- [Fifth-graders taught course texts through intertextual reading wrote essays rated higher for originality of ideas than a group taught the same texts conventionally](../claims/intertextual-reading-originality-of-ideas.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

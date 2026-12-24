@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant](repetition-versus-previewing-listening.md) — related
+- [High school English learners understood listening texts better after first-language topic preparation or a second hearing than after one unsupported hearing, while previewing the questions alone made no reliable difference](listening-support-omnibus-anova-significant.md) — possibly the same claim (merge candidate)

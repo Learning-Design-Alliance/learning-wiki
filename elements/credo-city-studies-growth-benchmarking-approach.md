@@ -17,7 +17,7 @@ sources:
 # CREDO City Studies Project growth-benchmarking analysis approach
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (9 for) · 4 studies (2 causal, 2 associational), `q2` · 0 of 4 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 3 studies (2 causal, 1 associational), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
 
 ## Description
 The City Studies Project is a recurring reporting and analysis program that compares academic performance of student groups in selected U.S. cities to average statewide performance, "while accounting for diﬀerences in student demographic characteristics based on statistical analysis." It focuses on academic growth to isolate a school's impact on learning, compares charter, magnet, and innovation students to similar district students within each city, and translates effect sizes to days-of-learning using a benchmark (large >|0.2|, medium |0.05|-|0.2|, small <|0.05|) proposed by Kraft (2020). Cohort 1 covers 10 cities over the 2014-15 to 2018-19 growth periods.
@@ -47,7 +47,6 @@ The City Studies Project is a recurring reporting and analysis program that comp
 - [Innovation school students mostly do not deviate from citywide growth trends, with Denver innovation schools an outperforming exception](../claims/credo-cohort1-innovation-schools-citywide-trends-denver-exception.md) [+W]
 - [Magnet schools across the studied cities show strong positive impact on students' performance growth compared to state averages](../claims/credo-cohort1-magnet-strong-positive-growth.md) [+W]
 - [CREDO's new race/ethnicity approach estimates full annual growth per group without benchmarking against any race/ethnicity](../claims/credo-race-ethnicity-growth-without-benchmark.md) [+W]
-- [Fort Worth charter school Black students outgrew Fort Worth district school Black students in reading, though the within-Fort Worth contrast was not statistically significant](../claims/fort-worth-black-students-charter-district-growth.md) [+W]
 - [Charter school impacts differ sharply by locale: urban charters show stronger reading growth while suburban and town charters show weaker growth in both subjects](../claims/pa-charter-impact-by-locale.md) [+W]
 
 ## Related Elements

@@ -69,6 +69,5 @@ Meta-analysis of 33 studies in Grades 1-3 meeting WWC standards for moderate-to-
 ## Related Claims
 - [Meaning Focused Outcomes Smaller Effects](meaning-focused-outcomes-smaller-effects.md)
 - [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — related
-- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-notstandardized-foundational-skills-es062.md) — related
-- [Tier 2 type interventions show a moderate positive effect on not-standardized foundational reading skill measures (mean ES = 0.62)](tier2-nonstandardized-foundational-skills-effect.md) — related
+- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-nonstandardized-foundational-skills-effect.md) — related
 - [K-3 intervention effects are largely similar regardless of intervention type, grade level, implementer, group size, or hours, though code-focused interventions including spelling or writing showed stronger effects](k-3-moderator-analyses-null.md) — related

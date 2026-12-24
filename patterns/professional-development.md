@@ -38,7 +38,7 @@ sources:
 # Professional Development
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 65 claims (42 for, 18 mixed, 5 against) · 72 studies (27 causal, 12 quant-synthesis, 12 review, 10 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 16 of 72 report an effect size · 55 claims rest on one study
+> **Evidence** · 74 claims (49 for, 19 mixed, 6 against) · 80 studies (33 causal, 13 review, 12 quant-synthesis, 11 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 20 of 80 report an effect size · 64 claims rest on one study
 
 ## Description and scope
 
@@ -191,6 +191,15 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [SEED professional development increased the minutes per week that teachers reported their students spent writing](../claims/seed-pd-increased-student-writing-time.md) [+W]
 - [Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers](../claims/cti-more-mentor-observations-feedback.md) [+W]
 - [Past trials of MTP web-mediated coaching yielded moderate to large improvements in teacher implementation and teaching practices](../claims/mtp-past-trial-improvements.md) [+W]
+- [Preschool and kindergarten children whose teachers had a year of early math workshops, classroom coaching and guided practice gained about 3 months more in math than children in matched classrooms](../claims/emc-pd-children-three-months-additional-growth.md) [+W]
+- [Teachers' observed classroom practice became more inquiry-based over a year of modeling-based professional development, with no comparison group result reported](../claims/modeling-pd-improves-reformed-practice-rtop.md) [+W]
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](../claims/iytcm-improves-social-competence.md) [+W]
+- [Children enrolled for two years in centers whose leaders and teachers received job-embedded professional development grew faster in teacher-rated social-emotional development than comparison children, with no reliable difference in language, cognitive, literacy or mathematics growth](../claims/ece-pdi-two-year-sel-growth-effect.md) [+W]
+- [In focus groups, Puerto Rico teachers said technology workshops gave too much at once and too little time to practise, and wanted ones tailored to their subject and level](../claims/pr-teachers-dissatisfied-pd-want-tailored-workshops.md) [+W]
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](../claims/iytcm-no-effect-disruptive-concentration.md) [-W]
+- [Rural science teachers valued coaches with classroom experience and flexible schedules, while their coaches also stressed knowing the subject](../claims/requisite-coach-characteristics-qualitative-findings.md) [~W]
+- [Workshops plus in-class coaching for Chilean preschool teachers raised observed emotional support and classroom organization, but a gain in instructional support was not reliably detected](../claims/ubc-improved-prek-classroom-quality-year-one.md) [+W]
+- [Literacy coaching and professional development for teachers raised kindergartners' letter-word reading slightly in two successive cohorts, with no reliable difference in fluency, vocabulary or phonemic awareness](../claims/cli-improves-kindergarten-letter-word-reading.md) [+W]
 
 ## Related Patterns
 

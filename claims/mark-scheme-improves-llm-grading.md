@@ -94,3 +94,5 @@ Grading-consistency analysis using Pearson r across blind and mark-scheme condit
 - [Blind AI essay marking is harsher and more variable than human marking, and adding a marking scheme does not improve rank-order agreement](llm-essay-marking-harsh-low-rank-agreement.md) — reports the opposite
 - [When six earlier LLMs graded university physics solutions with a mark scheme, most over-marked weak answers, and only ChatGPT-o3 scaled its marks closely with human marks](pb1-ai-grading-over-marking-o3-alignment.md) — reports the opposite
 - [Pointwise rubric prompting is stricter than whole-rubric prompting: PRE slashes average scores while CRE stays near human leniency on OOP](pre-stricter-than-cre.md) — related
+- [Chatbots' simulated survey answers correlated .5 to .73 with 19 adults' own answers, and more closely when the prompt included each person's interview](claude-highest-human-alignment-interview-prompts.md) — related
+- [Giving a language model the mark scheme cut false alarms against students with correct reasoning from 25.4% to 18.0% but did not help it find hidden misconceptions](mark-scheme-reduces-false-positives.md) — related

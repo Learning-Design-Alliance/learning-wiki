@@ -45,6 +45,6 @@ Survival analysis (cumulative incidence functions accounting for competing risks
 
 
 ## Related Claims
-- [Multi-professional simulation training on prolonged labor was followed by a significantly lower cesarean section rate during the active labor phase (7.4% to 2.7%)](simulation-training-reduced-active-labor-cs-rate.md) — related
+- [After multi-professional simulation training on prolonged labor, the cesarean rate in active labor was lower (7.4% to 2.7%), but the overall cesarean rate did not change significantly (54.5% to 51.6%, p = .11)](simulation-training-reduced-active-labor-cs-rate.md) — related
 - [Hospitals with nurse simulation-training participation above the median showed significant increases in vaginal deliveries, while hospitals at or below the median showed a significant increase only between Periods 2 and 3](nurse-participation-above-median-vaginal-birth-gains.md) — related
 - [Physician training participation above the median was not associated with a significant change during the training period, with significance emerging only in the post-intervention period](physician-participation-delayed-vaginal-birth-gains.md) — related

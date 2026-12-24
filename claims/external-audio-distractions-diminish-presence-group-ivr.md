@@ -47,3 +47,4 @@ Qualitative findings from stimulated recall interviews identified external audio
 ## Related Claims
 - [VR novices report more ECL-related difficulties and diminished spatial presence in qualitative interviews than experienced VR users](vr-novices-qualitative-ecl-presence-difficulties.md) — related
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
+- [In a review of 78 virtual reality studies, higher social presence tended to go with better learning outcomes and team performance, but could distract or add social pressure in large multi-user settings](social-presence-learning-outcomes-mixed.md) — related

@@ -47,7 +47,5 @@ Main analysis of a randomised trial. In each of 55 schools one Year 6 class was 
 ## Related Claims
 - [Small-group Grammar for Writing showed no clearly reliable advantage over usual teaching in extended writing (effect size 0.24, interval reaching zero)](grammar-for-writing-small-group-versus-control-effect.md) — related
 - [Year 6 pupils given extra small-group Grammar for Writing teaching wrote better than classmates taught only in the whole class (effect size 0.21)](small-group-outperforms-whole-class-grammar-writing.md) — related
-- [No reliable difference in spelling and grammar was detected for pupils offered the Discover Summer School](discover-summer-school-no-significant-spelling-grammar-effect.md) — related
-- [No reliable difference in writing or reading was detected for the Discover Summer School, in a small trial with test results for under a third of pupils](discover-summer-school-no-significant-writing-effect.md) — related
 - [No reliable difference in English was detected between pupils taught the Foreign Language Learning programme and pupils in usual lessons](foreign-language-learning-no-reliable-difference-english.md) — related
 - [Whole-class Grammar for Writing showed no reliable difference in writing for pupils eligible or not eligible for free school meals](grammar-for-writing-fsm-subgroup-no-differential-benefit.md) — related

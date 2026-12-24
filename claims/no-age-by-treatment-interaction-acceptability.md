@@ -51,5 +51,5 @@ The omnibus two (age) × two (treatment) mixed factorial ANOVA tested the intera
 
 ## Related Claims
 - [Behavioral Relaxation Training is rated more acceptable than medication for GAD comorbid with Parkinson's disease by both younger and older adults](brt-more-acceptable-than-medication-gad-pd.md) — related
-- [Demographic and psychiatric-history variables are largely unrelated to treatment acceptability, with counseling history the exception](demographics-unrelated-to-acceptability-ratings.md) — related
+- [Of ten demographic and history variables, only current counseling for anxiety was related to ratings of behavioral relaxation training, and only family history of Parkinson's disease or anxiety to ratings of medication](demographics-unrelated-to-acceptability-ratings.md) — related
 - [Younger and older adults do not differ in treatment acceptability ratings for GAD with Parkinson's disease](no-age-cohort-difference-treatment-acceptability.md) — related

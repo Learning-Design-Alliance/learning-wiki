@@ -47,3 +47,5 @@ Implementation finding from the Consortium report on YOUmedia Chicago. Staff rep
 ## Related Claims
 - [In Year 1, teens left on their own did not automatically connect with structured workshops; adult mentors reaching out socially changed this](youmedia-teens-needed-mentor-outreach-to-connect.md) — related
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](youmedia-participation-patterns-vary-substantially.md) — related
+- [In a drop-in digital media center for teens at a Chicago library, most teens at any given time were socializing or gaming, and staff reported that many of them also joined workshops or made digital media](youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) — related
+- [A social networking site meant to motivate teens at a Chicago library media center to produce and critique digital work saw low use in its first year, and few interviewed teens reported commenting on peers' work](youmedia-online-space-underutilized.md) — related

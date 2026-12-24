@@ -17,7 +17,7 @@ sources:
 # Focus mindset interventions on supporting specific growth-oriented habits and behaviors rather than on influencing overarching beliefs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 associational), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that because introductory astronomy students already strongly endorse growth-mindset beliefs but do not consistently act on them, the "most useful interventions will be those that focus explicitly on encouraging and supporting specific growth-oriented habits and behaviors that have been demonstrated to improve learning rather than on influencing overarching beliefs." It advises training students to interpret academic challenges constructively and to respond mindfully to classroom experiences, and supporting adoption of learning behaviors.
@@ -41,7 +41,6 @@ The article recommends that because introductory astronomy students already stro
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](../claims/astronomy-students-strong-growth-mindset-endorsement.md) [+W]
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](../claims/mindset-beliefs-weakly-correlated-final-grades-astronomy.md) [+W]
 - [Nuanced mindset questions about classroom behaviors, interpretations, and self-assessment show significantly lower growth-mindset alignment than standard mindset belief statements](../claims/stated-beliefs-diverge-from-mindset-behaviors.md) [+W]
-- [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](../claims/positive-mindsets-better-behaviors-grades.md) [+W]
 
 ## Related Strategies
 

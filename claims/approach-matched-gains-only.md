@@ -46,3 +46,5 @@ Quasi-experiment in which two teachers used one approach with their morning clas
 
 ## Related Claims
 - [Fundamental-attribution-error training effects did not transfer to independent out-context posttests](fae-training-no-transfer.md) — related
+- [Sixth graders taught short stories with a cognitive-oriented approach defended answers with text evidence better, and those taught with a reader-response approach wrote more varied responses](sre-approach-specific-task-effects.md) — related
+- [Sixth graders taught short stories with a cognitive-oriented approach scored slightly higher on basic comprehension quizzes than those taught with a reader-response approach](sre-basic-comprehension-effects.md) — related

@@ -47,4 +47,3 @@ Weighting analysis of the 33 states whose ESSA plans provided explicit weights f
 
 ## Related Claims
 - [Postsecondary readiness indicators emphasize academic measures (98% of plans) and career measures (83%) far more than military measures (27%)](academic-career-measures-dominate-military-rare.md) — related
-- [Composite accountability indicators such as A–F letter grades fail to capture the cognitive and noncognitive competencies of deeper learning and college and career readiness](composite-indicators-poor-conceptual-alignment-deeper-learning.md) — related

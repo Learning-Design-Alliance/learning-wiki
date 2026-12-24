@@ -47,14 +47,12 @@ Problems in the article itself, found on checking this page against it: Control 
 
 ## Related Claims
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [Hake's average gain index classified both the ImAP treatment and traditional lecturing as medium effective for kinematics graph understanding](hake-gain-index-medium-both-treatments-kinematics.md) — related
 - [In one high-ranking school, a Numbered Heads Together class had a slightly higher normalized gain in mathematical creative thinking than a conventional class (0.50 against 0.44)](nht-higher-normalized-gain-than-conventional.md) — related
 - [A median class normalized gain of 0.25 is adopted as the holistic threshold of an effective course, following Hake (1998)](median-normalized-gain-025-effective-course-threshold.md) — related
 - [Pre-service teachers taught with the CEL-BaDiS model achieved a higher creative-thinking N-gain than the existing class on the simple food biotechnology topic](cel-badis-higher-creative-thinking-n-gain.md) — related
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
-- [In a grade XI geography class, learning with the REACT strategy raised geography skills from a pretest average of 76.08 to a posttest average of 84.41, an N-gain of 0.901 in the high category](react-strategy-raises-geography-skills-high-ngain.md) — related
 - [On questionnaire items requiring visualization, the VR group achieved a medium normalized gain (0.27) while the control group achieved a low gain (0.14)](vr-vectors-visualization-items-gain.md) — related
 - [High school students using a physics chatbot had a higher normalized gain on global warming (0.87) than a control group (0.60), but they started far ahead and gained fewer raw points](aiil-chatbot-higher-normalized-gain-global-warming.md) — related
 - [Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners](vr-weaving-cultural-cognition-gain.md) — related

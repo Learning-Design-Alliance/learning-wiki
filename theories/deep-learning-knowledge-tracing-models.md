@@ -18,7 +18,7 @@ sources:
 # Deep Learning Knowledge Tracing Models
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 23 claims (14 for, 8 mixed, 1 against) · 17 studies (13 design, 2 causal, 1 review, 1 associational), `q1`–`q2` · 0 of 17 report an effect size · 22 claims rest on one study
+> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 22 studies (17 design, 2 causal, 2 associational, 1 review), `q1`–`q2` · 0 of 22 report an effect size · 32 claims rest on one study
 
 ## Description
 The survey reviews deep learning KT in four sub-categories: deep knowledge tracing with recurrent networks, memory-aware tracing such as DKVMN with key and value matrices, attentive tracing such as SAKT, SAINT and AKT built on self-attention, and graph-based tracing over knowledge-concept graphs. It argues deep learning is suited to "modeling complex learning processes, particularly when a significant amount of learning interaction data" is available.
@@ -62,6 +62,16 @@ The survey reviews deep learning KT in four sub-categories: deep knowledge traci
 - [KCGen-KT with LLM-generated KCs outperforms existing KT methods and human-written KCs on predicting future student performance on open-ended programming problems](../claims/kcgen-kt-generated-kcs-outperform-baselines.md) [+W] — attached 2026-12-10 from Zhangqi Duan et al. (2026), which proposed "KCGen-KT: an LLM-based knowledge tracing framework with interpretable per-KC mastery levels injected as soft tokens".
 - [TransKT consistently outperforms state-of-the-art KT baselines across three cross-course datasets](../claims/transkt-outperforms-kt-baselines-cross-course.md) [+W] — attached 2026-12-10 from Wenkang Han et al. (2025), which proposed "TransKT: contrastive cross-course knowledge tracing via concept graph guided knowledge transfer".
 - [Ablations show every TransKT component contributes, with the cross-course concept graph the most critical](../claims/transkt-ablation-component-contributions.md) [+W] — attached 2026-12-10 from Wenkang Han et al. (2025), which proposed "TransKT: contrastive cross-course knowledge tracing via concept graph guided knowledge transfer".
+- [Bayesian knowledge tracing predicted students' post-test scores more accurately than a deep learning model (LSTM) in two tutoring systems](../claims/bkt-best-post-test-prediction-intervention-tutors.md) [-W]
+- [Logistic regression predicted students' answers better than Deep Knowledge Tracing with fewer than one million training interactions from a mathematics tutor, and worse with more](../claims/dataset-size-moderates-lr-versus-dkt.md) [~W]
+- [In a simulated-student test, a tutor using Deep Knowledge Tracing to decide mastery kept treating skills in multi-step problems as unmastered and assigned nearly every problem of one type](../claims/dkt-limitation-multi-step-mastery-learning.md) [-W]
+- [A transformer that generates Bayesian Knowledge Tracing parameters predicted students' answers about as well as deep knowledge-tracing models and better than standard BKT on four tutoring datasets](../claims/bktransformer-rivals-deep-kt-auc.md) [~W]
+- [A deep learning model (LSTM) identified which students gained little from a tutoring system more accurately than Bayesian knowledge tracing did](../claims/lstm-best-learning-gain-prediction.md) [+W]
+- [A deep learning model using a student's whole response history predicted hint-taking 12 to 15 AUC percentage points better than one using only the last four actions](../claims/memory-augmented-model-improves-hint-prediction.md) [+W]
+- [A set-based transformer for knowledge tracing predicted students' next answers slightly better than 22 earlier models on seven of eight public datasets](../claims/ktst-state-of-the-art-auc-pykt-benchmark.md) [+W]
+- [Deep Knowledge Tracing limited to one skill at a time still predicted answers better than logistic regression on two datasets where students work mostly in sequence, but not on two others](../claims/dkt-better-exploits-temporal-order.md) [~W]
+- [Fitting Bayesian Knowledge Tracing with a parameter-generating neural network predicted students' answers slightly better on average than fitting it by expectation maximization or gradient descent](../claims/optimnn-lower-rmse-than-em-cgd-sgd.md) [+W]
+- [Self-attentive knowledge tracing predicted students' answers no better than Deep Knowledge Tracing on any of nine tutoring datasets, contrary to an earlier report of large gains](../claims/sakt-underperforms-dkt-all-datasets.md) [~W]
 
 ## The evidence by question
 

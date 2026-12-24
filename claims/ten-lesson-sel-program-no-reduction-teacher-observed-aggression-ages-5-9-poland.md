@@ -49,3 +49,4 @@ Class-assigned trial, repeated teacher ratings: for physical, verbal and relatio
 - [Sel Program Increases Teacher Observed Emotion Recognition Ages 5 9 Poland](sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md)
 - [Sel Program Increases Teacher Observed Constructive Anger Expression Ages 5 9 Poland](sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md)
 - [Teacher-observed aggression fell and emotion recognition rose over a few months in both program and control classes of children aged 5–9](teacher-observed-aggression-falls-emotion-recognition-rises-over-time-both-groups-ages-5-9.md) — related
+- [No reliable difference was detected between Aggression Replacement Training and control groups in change in children's self-rated social competence (p = .062), although scores rose within the training group only](art-ancova-no-significant-intervention-effect.md) — related

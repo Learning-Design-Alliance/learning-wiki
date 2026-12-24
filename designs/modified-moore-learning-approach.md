@@ -16,7 +16,7 @@ sources:
 # Modified Moore learning approach for advanced mathematics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A learning approach that motivates students to learn mathematical proving actively: students 'were motivated to think independently , start with a simple problem for improving a solution accompanied with its supporting reason and to communicate their ideas writtenly or orally'. Written communication occurs on a board or in article form; oral communication involves presenting and defending work in front of class with little lecturer guidance. The article implemented it in an advanced abstract algebra course to train self-regulated problem solving, composing relevant reasons, and convincing peers.
@@ -41,8 +41,6 @@ A learning approach that motivates students to learn mathematical proving active
 - active learning habits and positive learning disposition
 
 ### Claims
-- [Modified Moore No Difference Understanding Proving](../claims/modified-moore-no-difference-understanding-proving.md) [~M]
-- [Positive Disposition Modified Moore Low Pma Struggle](../claims/positive-disposition-modified-moore-low-pma-struggle.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

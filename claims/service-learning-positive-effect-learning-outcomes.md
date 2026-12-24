@@ -46,3 +46,4 @@ Fixed-effects meta-analysis of 11 studies (cumulative N = 2129) comparing servic
 
 ## Related Claims
 - [Building Decision Skills combined with service learning has potentially positive effects on high school students' knowledge, attitudes, and values](bds-service-learning-potentially-positive-kav.md) — related
+- [Undergraduates in service-learning courses did better than comparison students on both self-reported and concrete measures of learning in a meta-analysis of 11 quasi-experimental studies](service-learning-effect-regardless-of-measure-type.md) — possibly the same claim (merge candidate)

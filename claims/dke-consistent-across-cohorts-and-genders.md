@@ -46,7 +46,7 @@ Spearman correlations by gender and semester (Table 2) in the N = 426 sample. Ta
 
 ## Related Claims
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related
-- [First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — a narrower finding that bears on this claim
+- [First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — a narrower finding that bears on this claim
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — related
 - [Exam scores and self-assessed scores were comparable on average, but individual deviations ranged from -9 to +9 points](exam-and-self-assessed-scores-comparable-wide-deviation.md) — related
 - [Students who failed the oral exam were excluded because they received immediate notification of non-passing status and could not make an independent self-assessment](failed-students-excluded-independent-self-assessment.md) — related

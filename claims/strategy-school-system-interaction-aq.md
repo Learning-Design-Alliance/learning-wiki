@@ -51,4 +51,3 @@ Two-way ANOVA (factor 2 x 3) on AQ post data with SPSS version 17 (Table 5: Stra
 - [There is no interaction between learning approach (SSML vs CL) and school level (high vs middle) on enhancement of MPSA](no-interaction-approach-school-level-mpsa.md) — related
 - [MTPS yields the highest student AQ, followed by CC then MTPQ, with CC and MTPQ not significantly different](mtps-highest-aq-tukey-ordering.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related

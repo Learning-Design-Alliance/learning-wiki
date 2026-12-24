@@ -17,7 +17,7 @@ sources:
 # Embed a race-equity lens in all local discipline actions and invest in supportive personnel over school police
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 For local implementation, the brief says all adults in schools and districts should develop a race equity lens, because "using an approach that is racially and culturally conscious is the key to addressing disparities in discipline." District leaders should use the Alliance for Resource Equity diagnostic tool and positive school climate guidebook, asking whether each student experiences a safe school with transparent, culturally sensitive, consistently enforced rules, and should replace school resource officers with counselors, social workers, psychologists, and trauma-informed and restorative practices.
@@ -38,8 +38,6 @@ For local implementation, the brief says all adults in schools and districts sho
 
 ## Claims
 
-- [Schools with school resource officers may have higher rates of exclusionary discipline, including a reported 21 percent increase in incidents](../claims/sros-associated-with-higher-exclusionary-discipline.md) [+W]
-- [Black students and students with disabilities are suspended at disproportionately high rates, and high-poverty schools are more likely to have a School Resource Officer](../claims/disproportionate-discipline-and-sro-placement.md) [+W]
 
 ## Related Strategies
 

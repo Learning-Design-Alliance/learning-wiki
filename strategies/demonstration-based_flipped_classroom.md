@@ -12,7 +12,7 @@ generated:
 # Demonstration-Based Flipped Classroom
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 18 studies (8 causal, 4 quant-synthesis, 4 review, 2 theoretical), `q1`–`q4` · 4 of 18 report an effect size
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 19 studies (8 causal, 5 review, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 19 report an effect size
 
 ## Description
 In a demonstration-based flipped classroom, the instructor records narrated demonstrations — worked problems, software walkthroughs, lab techniques, geometric constructions — and assigns them as pre-class viewing. Learners can pause, rewind, and rewatch at their own pace, then attend class for [practice](../elements/practice.md), feedback, and resolution of difficulties. The approach suits procedural, precision-dependent subjects (mathematics, chemistry, physics, engineering, software) where observing exact expert steps matters.

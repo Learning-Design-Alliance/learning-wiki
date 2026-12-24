@@ -62,4 +62,3 @@ Narrative synthesis of single-modality comparisons in the review corpus. The rev
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — reports the opposite
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related
 - [Virtual experiments show no significant advantage over physical experiments for the inquiry skill dimension of designing controlled experiments (g = 0.056)](designing-controlled-experiments-no-ve-advantage.md) — related
-- [Well-designed online physics laboratories can provide learning experiences comparable to face-to-face laboratories, according to research cited in the Guidelines](well-designed-online-labs-comparable-learning-experiences.md) — related

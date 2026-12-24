@@ -66,4 +66,3 @@ Thematic analysis of LEAs' open-ended responses on biggest UPK challenges. Respo
 
 ## Related Claims
 - [88% of LEAs projected sufficient classroom space by full TK expansion in 2025–26, yet facilities remained a top implementation challenge](tk-facilities-sufficiency-and-challenges.md) — related
-- [California school facilities are chronically underfunded, with stark facility-condition and spending disparities](california-facilities-underfunded-disparities.md) — related

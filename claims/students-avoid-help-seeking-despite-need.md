@@ -56,3 +56,4 @@ Problems in the article itself, found on checking this page against it: 62.5%, 7
 - [Early identification and treatment of math anxiety is important because early anxieties can snowball into avoidance of mathematics](early-identification-math-anxiety-importance.md) — related
 - [Twenty online undergraduates named course support and communication with tutors and other students as their main learning needs when starting a new course](online-students-learning-needs-support-communication.md) — related
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related
+- [In one graduate computer science course, students' self-efficacy, reflective understanding and help-seeking were each associated with how well they said they understood the topics](behavioral-signals-associated-topic-understanding.md) — related

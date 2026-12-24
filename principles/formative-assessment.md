@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 88 claims (59 for, 29 mixed) · 97 studies (43 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 26 of 97 report an effect size · 69 claims rest on one study
+> **Evidence** · 91 claims (61 for, 30 mixed) · 99 studies (45 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 28 of 99 report an effect size · 72 claims rest on one study
 
 ## Description
 
@@ -319,6 +319,9 @@ The article recommends that pronunciation-focused audio discussions be embedded 
 - [Instructor feedback using a structured HAPA form outperformed unstructured feedback on write-up scores](../claims/structured-hapa-feedback-form-outperforms-unstructured.md) [+W]
 - [Two earlier, smaller trials of a learner response strategy (QfL) reported positive effects on maths and grammar, but a later 97-school trial of a learner response system found none on maths or reading](../claims/qfl-prior-studies-positive-effects.md) [~W]
 - [Prior reviews of formative assessment effectiveness report widely different estimates, ranging from 0.40-0.70 standard deviations to 0.20](../claims/formative-assessment-effect-estimates-vary-across-reviews.md) [~W]
+- [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](../claims/mfas-kindergarten-student-effect-020.md) [+W]
+- [University design students earned slightly higher project and course grades in a semester with repeated formative peer evaluation of teamwork than in an earlier semester where peer evaluation was mainly summative](../claims/formative-peer-evaluation-improves-performance.md) [+W]
+- [First graders in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.24 standard deviations higher in mathematics than first graders in control schools](../claims/mfas-grade1-student-effect-024.md) [~W]
 
 ## Examples
 

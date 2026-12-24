@@ -46,6 +46,5 @@ Expert survey results reported with Figure 2 and Table 1, which print the contri
 
 ## Related Claims
 - [Experts rate the contributions of common professional and specific professional competencies to modeling competence as equal (35.3% each), exceeding general scientific (29.4%)](expert-contributions-three-competency-groups-electromechanics.md) — related
-- [POG frameworks most frequently emphasize communication, critical thinking, collaboration, and perseverance/adaptability among their competencies](pog-competencies-communication-critical-thinking-most-frequent.md) — related
 - [Computer modeling accounts for 60% of the mathematical and natural-scientific training cycle and 72% of the professional and practical training cycle in electromechanics bachelor programs](computer-modeling-share-training-cycles-electromechanics.md) — related
 - [Experts judge competencies in modeling of electromechanical systems the most weighty specific professional competency (24.7%) versus an average 18.8% for related competencies](modeling-electromechanical-systems-top-specific-competency.md) — related

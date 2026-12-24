@@ -51,3 +51,4 @@ Post-hoc ANOVA using condition (control, redesigned) and item type (forward, bac
 - [The Redesigned Tutor made practice more difficult and reallocated practice opportunities toward newly split KCs](redesigned-tutor-practice-reallocation-hard-kcs.md) — a broader claim this one bears on
 - [Changing classroom-deployed educational technology according to an automated cognitive-model discovery produced significant learning gains relative to a control condition](closing-loop-model-driven-changes-learning-gains.md) — related
 - [LFA analysis of 1997 Cognitive Tutor log data identified over-practiced easy KCs and under-practiced difficult KCs](lfa-identified-over-and-under-practiced-kcs.md) — related
+- [Tenth graders were less often right when working back from an area to a circle's radius or a square's side, which needs a square root, than when finding the area](square-root-difficulty-generalizes-novel-dataset.md) — related

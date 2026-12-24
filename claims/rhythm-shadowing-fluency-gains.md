@@ -49,3 +49,4 @@ The review reports two quasi-experimental studies of rhythm-shadowing (speaking 
 - [Learners rated phrase instruction and shadowing as the most useful fluency-workshop activities, and marking pauses as problematic for short-turn dialogue](learner-ratings-phrase-instruction-shadowing-most-useful.md) — related
 - [Speech rate, mean length of utterance, phonation time ratio and stressed words per minute were the best predictors of fluency scores](temporal-measures-predict-fluency.md) — related
 - [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](srp-increased-mlr-a1-efl-adults.md) — related
+- [High school students who practiced clapping and tapping to a metronome for twelve sessions scored higher on a timed reading fluency test than students who had their regular class](smt-intervention-higher-reading-fluency-posttest.md) — related

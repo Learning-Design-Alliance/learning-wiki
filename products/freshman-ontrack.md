@@ -46,7 +46,7 @@ sources:
 # Freshman OnTrack
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 23 claims (21 for, 2 mixed) · 11 studies (4 associational, 3 design, 2 causal, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 11 report an effect size · 21 claims rest on one study
+> **Evidence** · 21 claims (20 for, 1 mixed) · 10 studies (4 associational, 3 design, 2 causal, 1 qualitative), `q2`–`q3` · 0 of 10 report an effect size · 19 claims rest on one study
 
 ## Description
 A school early-warning indicator and dashboard system that combines student attendance, grades, discipline, and momentum data to monitor freshman on-track status and guide support.
@@ -71,7 +71,6 @@ A school early-warning indicator and dashboard system that combines student atte
 - [The on-track–graduation relationship remains strong after accounting for student background characteristics](../claims/on-track-relationship-holds-after-background-controls.md) [+W]
 - [The freshman on-track indicator predicts five-year graduation equally or more strongly for students with learning disabilities, mild cognitive disabilities or emotional disturbances than for students without disabilities, with on-track students two to six times more likely to graduate](../claims/on-track-predicts-graduation-students-with-disabilities.md) [+W]
 - [Citywide freshman on-track rates improved from 48 to 58 percent over a decade, with declines tied to increased course-taking](../claims/on-track-rate-citywide-trends.md) [+W]
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+M]
 - [Three freshman warning indicators—off-track status, any course failure, and attendance below 85 percent—identify 70 percent of eventual non-graduates](../claims/freshman-warning-indicators-identify-70-percent-nongraduates.md) [+M]
 - [Freshman OnTrack rates improved most among the highest-risk students, including Black and Latinx young men and the lowest-achieving entrants](../claims/ontrack-gains-largest-among-highest-risk-students.md) [+M]
 - [CPS Freshman OnTrack rates rose from 58 to 89 percent between 2007 and 2017 while graduation rates rose 19 percentage points](../claims/cps-ontrack-rose-58-to-89-graduation-up-19-points.md) [+M]
@@ -85,7 +84,6 @@ A school early-warning indicator and dashboard system that combines student atte
 - [Student performance declines from freshman to sophomore year, with course failures rising in every subject and attendance declining sharply](../claims/performance-declines-freshman-to-sophomore.md) [+M]
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](../claims/sophomore-gains-unequal-by-race-gender.md) [+M]
 - [Sophomore OnTrack rose from 61 to 85 percent and predicts graduation, but 30 percent of non-graduates were on-track as sophomores](../claims/sophomore-ontrack-predictive-but-limited.md) [~M]
-- [Post-pandemic course grades rose while test scores and attendance fell, raising questions about what grades signal](../claims/grades-rose-tests-attendance-fell.md) [~W]
 
 ## Related Products and Programmes
 
@@ -187,7 +185,6 @@ The on-track indicator is a binary baseline measure of acceptable freshman perfo
 - [The on-track–graduation relationship remains strong after accounting for student background characteristics](../claims/on-track-relationship-holds-after-background-controls.md) [+W]
 - [The freshman on-track indicator predicts five-year graduation equally or more strongly for students with learning disabilities, mild cognitive disabilities or emotional disturbances than for students without disabilities, with on-track students two to six times more likely to graduate](../claims/on-track-predicts-graduation-students-with-disabilities.md) [+W]
 - [Citywide freshman on-track rates improved from 48 to 58 percent over a decade, with declines tied to increased course-taking](../claims/on-track-rate-citywide-trends.md) [+W]
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+W]
 - [Three freshman warning indicators—off-track status, any course failure, and attendance below 85 percent—identify 70 percent of eventual non-graduates](../claims/freshman-warning-indicators-identify-70-percent-nongraduates.md) [+W]
 
 ## Related Elements
@@ -230,7 +227,6 @@ The freshman on-track indicator is a ninth-grade early warning indicator of drop
 
 ## Claims
 
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+W]
 - [Three freshman warning indicators—off-track status, any course failure, and attendance below 85 percent—identify 70 percent of eventual non-graduates](../claims/freshman-warning-indicators-identify-70-percent-nongraduates.md) [+W]
 
 ## Related Elements
@@ -273,7 +269,6 @@ The chapter overview lists "Freshman OnTrack" among its publication tags alongsi
 
 ## Claims
 
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+M]
 - [Freshman OnTrack rates improved most among the highest-risk students, including Black and Latinx young men and the lowest-achieving entrants](../claims/ontrack-gains-largest-among-highest-risk-students.md) [+M]
 - [CPS Freshman OnTrack rates rose from 58 to 89 percent between 2007 and 2017 while graduation rates rose 19 percentage points](../claims/cps-ontrack-rose-58-to-89-graduation-up-19-points.md) [+M]
 - [Freshman OnTrack remains a strong predictor of high school graduation even as on-track rates have risen](../claims/freshman-ontrack-predictiveness-held-over-time.md) [+M]
@@ -319,7 +314,6 @@ The Office of Graduation Pathways, working with Consortium researchers, develope
 ## Claims
 
 - [Ninth-graders who are on-track are 3.5 times more likely to graduate than those who are off-track](../claims/on-track-freshmen-graduate-at-higher-rates.md) [+W]
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+W]
 - [Three freshman warning indicators—off-track status, any course failure, and attendance below 85 percent—identify 70 percent of eventual non-graduates](../claims/freshman-warning-indicators-identify-70-percent-nongraduates.md) [+W]
 - [Freshman OnTrack remains a strong predictor of high school graduation even as on-track rates have risen](../claims/freshman-ontrack-predictiveness-held-over-time.md) [+W]
 - [Freshman attendance below 85 percent predicts non-graduation even among students with similar grades](../claims/freshman-attendance-predicts-graduation-independent-of-gpa.md) [+W]
@@ -404,7 +398,6 @@ The on-track indicator is a binary first-year achievement measure used by the Co
 - [The on-track indicator is strongly related to students' likelihood of graduating](../claims/on-track-indicator-related-to-graduation-likelihood.md) [+W]
 - [Vivaldi students' first-year on-track rates differed across destination high schools for the 1997 cohort](../claims/vivaldi-1997-on-track-varies-by-high-school.md) [+W]
 - [Vivaldi students' first-year on-track rates differed across destination high schools for the 2001 cohort](../claims/vivaldi-2001-on-track-varies-by-high-school.md) [+W]
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+W]
 - [Ninth-graders who are on-track are 3.5 times more likely to graduate than those who are off-track](../claims/on-track-freshmen-graduate-at-higher-rates.md) [+W]
 
 ## Related Elements

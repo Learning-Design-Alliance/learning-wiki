@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%"
-description: "Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%"
+title: "Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014"
+description: "Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014"
 id: kansas-mtss-schools-advance-implementation-stages
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%
+# Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among survey respondents, the share of schools at the initial implementation stage rose from 32.8% in 2012 to 72.4% in 2014, while the full implementation share remained stable at 8.3% in 2014. [→ Kristin Reedy 2015](#kristin-reedy-2015)
+`q2 i?` Among survey respondents, the share of schools at the initial implementation stage rose from 32.8% in 2012 to 72.4% in 2014, while the full implementation share was 6.1% in 2012 and 8.3% in both 2013 and 2014. [→ Kristin Reedy 2015](#kristin-reedy-2015)
 `q2 i?` Movement between stages is not uniformly forward: of schools at full implementation in 2013 that responded in both years, 62.2% scored at initial implementation in 2014. [→ Kristin Reedy 2015 (2)](#kristin-reedy-2015-2)
 
 ## Evidence

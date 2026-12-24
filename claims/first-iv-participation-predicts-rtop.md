@@ -51,3 +51,4 @@ Averaged linear model of mean RTOP scores for 64 faculty (35 FIRST IV, 29 compar
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
 - [Former LAs who become K-12 teachers show more reform-aligned teaching practice than non-LA teachers](former-las-reform-aligned-teaching-practice.md) — related
 - [PBL-trained teachers reformed their teaching across RTOP items in the 3.78–3.97 range while control-group teachers scored below 2 except items 6 and 8](rtop-item-scores-pbl-versus-control.md) — related
+- [Teachers' observed classroom practice became more inquiry-based over a year of modeling-based professional development, with no comparison group result reported](modeling-pd-improves-reformed-practice-rtop.md) — related

@@ -19,7 +19,7 @@ sources:
 # Elementary On-Track framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Chicago Public Schools' Elementary On-Track framework uses GPA and attendance thresholds to organize support tiers for younger students.
@@ -30,8 +30,6 @@ Chicago Public Schools' Elementary On-Track framework uses GPA and attendance th
 
 ### Claims
 
-- [Elementary students with 90%+ attendance and GPA 3.0+ in grades 3-8 were more likely to graduate high school with a 3.0+ GPA than peers in other EOT categories](../claims/elementary-on-track-categories-predict-graduation.md) [+M]
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](../claims/middle-grades-grades-attendance-best-prediction.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -64,7 +62,6 @@ The playbook presents CPS's Elementary On-Track framework, introduced in 2018 to
 - Monitoring academic progress and attendance to keep students on track for graduation
 
 ### Claims
-- [Elementary On Track Categories Predict Graduation](../claims/elementary-on-track-categories-predict-graduation.md) [+M]
 
 ## Related Designs
 - 

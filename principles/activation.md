@@ -28,7 +28,7 @@ sources:
 # Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (13 for, 15 mixed, 1 against) · 40 studies (21 causal, 8 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 40 report an effect size · 16 claims rest on one study
+> **Evidence** · 30 claims (13 for, 16 mixed, 1 against) · 41 studies (22 causal, 8 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 41 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 
@@ -123,6 +123,7 @@ The present evidence does not establish an optimal activation format or duration
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](../claims/pbl-recall-benefit-general-not-explanation-specific.md) [+W]
 - [Activated prior knowledge must be relevant to the task; irrelevant knowledge can hamper learning](../claims/relevance-irrelevant-knowledge-hampers.md) [~W]
 - [One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture](../claims/prereading-annotations-inform-instructor.md) [+W]
+- [Among 8th graders who revised a chemistry drawing, those starting with partial understanding gained more when class had opened with a review of student work, while those starting with no correct ideas gained about the same with or without it](../claims/openers-benefit-partial-understanding-students.md) [~W]
 
 ## Related Principles
 

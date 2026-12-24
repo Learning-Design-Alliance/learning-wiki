@@ -54,3 +54,4 @@ Dependent-groups t-test on CCT-X scores of the 28-student experimental group in 
 - [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
 - [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
 - [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related
+- [A 16-hour modeling based electricity unit produced no reliable difference in seventh graders' critical thinking scores compared with routine teaching, although the modeling classes' own scores rose](mbsep-ancova-no-between-group-effect.md) — related

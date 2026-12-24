@@ -17,7 +17,7 @@ sources:
 # Remediate children's differential learning needs at the start of primary school to weaken inequality transmission
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 review, 1 associational), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors' forward-looking recommendation is that "redistributing education resources to address and remediate the differential learning needs that children present with, at the start of primary school, is key to weakening the transmission of social and economic inequality across generations." This directs schools toward tailoring provisions — for example personalised learning — to individual characteristics and needs rather than teaching all children the same curricula at the same pace by the same methods.
@@ -45,7 +45,6 @@ The authors' forward-looking recommendation is that "redistributing education re
 - [Family SES correlates 0.28 with children's primary school performance across 16 British cohorts born 1921–2011](../claims/ses-primary-school-performance-028-british-cohorts.md) [+W]
 - [In UK-representative cohorts, the unadjusted SES–school performance estimate was 0.33, with the confounder-adjusted model nonidentified](../claims/uk-representative-cohorts-ses-estimate-033.md) [+W]
 - [The association between family SES and children's primary school performance remained stable over 95 years, with no systematic increasing or decreasing trend](../claims/ses-performance-association-stable-95-years.md) [+W]
-- [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](../claims/remediation-alone-insufficient-summer-learning.md) [~W]
 
 ## Related Strategies
 

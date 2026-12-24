@@ -27,7 +27,7 @@ sources:
 # Cultivate Survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (8 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 8 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The Cultivate Survey is a twice-yearly anonymous student survey developed by the University of Chicago Consortium on School Research to measure classroom learning conditions in grades 5–12.
@@ -38,9 +38,6 @@ The Cultivate Survey is a twice-yearly anonymous student survey developed by the
 - **Cultivate framework of nine classroom learning conditions plus learning strategies and beliefs**: The Cultivate survey is organized around a research-based framework of nine classroom learning conditions—such as Student Voice, Supportive Teaching, and Classroom Community—each accompanied by a guide outlining the principles underlying the condition, research background, practice ideas, scripted activities, reflection questions, and additional resources. Alongside the learning conditions, the survey measures student self-reflections on their own learning strategies and learning beliefs (such as Belonging and Agency) in the context of the same core class. The framework positions survey systems as practical, actionable, and catalytic tools within a comprehensive approach to understanding and (Faye Kroshinsky et al. (2026))
 
 ### Claims
-- [The Cultivate Survey's impact question indicates whether students experience authentic voice and influence in school improvement](../claims/cultivate-impact-question-authentic-voice.md) [+W]
-- [Schurz High School's Cultivate-driven feedback-for-growth improvement work coincided with improved student experiences and out-of-school suspensions dropping to one-half of the prior year's number](../claims/schurz-cultivate-improvement-outcomes.md) [+W]
-- [Students' survey reports of their school experiences predict later academic and well-being outcomes including attendance, grades, test scores, graduation, college enrollment, and well-being](../claims/student-experience-survey-reports-predict-school-outcomes.md) [+M]
 - [All nine Cultivate learning condition measures show strong Rasch person reliability (0.82-0.87) in CPS administrations](../claims/cultivate-learning-condition-measures-strong-reliability.md) [+M]
 - [Each individual learning condition predicts I am Valued gains, with Classroom Community the largest (15.0 middle grades, 16.9 high school percentile points)](../claims/individual-learning-conditions-predict-valued-beliefs.md) [+M]
 - [Cultivate survey items function without systematic bias across student groups by race/ethnicity, gender, economic disadvantage, learning differences, or EL status](../claims/cultivate-items-no-bias-across-student-groups.md) [+W]
@@ -86,9 +83,6 @@ The Cultivate Survey is a research-based student survey measuring nine classroom
 
 ## Claims
 
-- [The Cultivate Survey's impact question indicates whether students experience authentic voice and influence in school improvement](../claims/cultivate-impact-question-authentic-voice.md) [+W]
-- [Schurz High School's Cultivate-driven feedback-for-growth improvement work coincided with improved student experiences and out-of-school suspensions dropping to one-half of the prior year's number](../claims/schurz-cultivate-improvement-outcomes.md) [+W]
-- [Students' survey reports of their school experiences predict later academic and well-being outcomes including attendance, grades, test scores, graduation, college enrollment, and well-being](../claims/student-experience-survey-reports-predict-school-outcomes.md) [+M]
 - [All nine Cultivate learning condition measures show strong Rasch person reliability (0.82-0.87) in CPS administrations](../claims/cultivate-learning-condition-measures-strong-reliability.md) [+M]
 - [Each individual learning condition predicts I am Valued gains, with Classroom Community the largest (15.0 middle grades, 16.9 high school percentile points)](../claims/individual-learning-conditions-predict-valued-beliefs.md) [+M]
 

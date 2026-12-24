@@ -54,6 +54,5 @@ A series of simulation and empirical studies compared growth parameter recovery 
 - [Self-management and self-efficacy show highly collinear growth during middle school, with slopes correlated .95 and intercepts .74](sel-growth-construct-collinearity.md) — related
 - [Both cognitive domains showed significant growth, negative self-feedback, and substantial individual differences in change over the interval](univariate-lcs-growth-negative-feedback.md) — related
 - [Measurement error in the mediator reduces statistical power for mediator-achievement association estimates](mediator-measurement-error-reduces-power.md) — related
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](construct-stability-assumption-longitudinal-linking.md) — related
-- [Summing all test scores into one general-intelligence rating manufactures the appearance of a general factor](score-summing-manufactures-general-factor.md) — related
 - [A small set of latent factors (3–4) predicts individual error patterns far better than graph-type or question-type decompositions](latent-factors-outperform-design-categories.md) — related
+- [In simulated yearly Likert surveys where students grew, sum scores understated the growth, in some cases by almost half, while scores from a multidimensional model covering all timepoints came close to it](mirt-recovers-growth-slope-better-than-sum-scores.md) — possibly the same claim (merge candidate)

@@ -17,7 +17,7 @@ sources:
 # Integrate structured GenAI speaking practice as a supplementary tool alongside human interaction, with prompt templates and critical digital literacy training for teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A deployment strategy for resource-constrained EFL settings: "educators integrate structured GenAI practice as a supplementary tool alongside traditional human interaction rather than a replacement". Implementation pairs teacher-provided structured prompt templates with "critical digital literacy training to ensure ethical and effective use", addressing data privacy and appropriate interpretation of AI feedback.
@@ -40,10 +40,6 @@ A deployment strategy for resource-constrained EFL settings: "educators integrat
 
 ## Claims
 
-- [Iranian EFL learners who practised speaking with ChatGPT for 8 weeks gained more oral proficiency than a non-randomised human pair-work group](../claims/chatgpt-practice-greater-opi-gains-than-pair-work.md) [+M]
-- [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](../claims/gender-moderates-chatgpt-speaking-gains.md) [+W]
-- [In a quasi-experiment, change in self-reported integrative motivation statistically accounted for about 18% of the oral proficiency difference between ChatGPT practice and pair work](../claims/motivation-partially-mediates-chatgpt-gains.md) [+W]
-- [Reduced speaking anxiety did not significantly mediate ChatGPT practice effects on oral proficiency](../claims/anxiety-did-not-mediate-chatgpt-gains.md) [~W]
 - [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](../claims/teacher-constraints-responsible-ai-integration.md) [~W]
 
 ## Related Strategies

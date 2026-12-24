@@ -47,3 +47,5 @@ Rachel's interview comment from the Addition Unit; she also reported that under 
 ## Related Claims
 - [Teachers perceived that beginning a lesson with a challenging task fosters more creative and empowered mathematical thinking in students](task-first-fosters-creativity-empowerment.md) — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
+- [Two primary teachers interviewed after watching mathematics lessons open with a challenging task said it showed them what students could do before any teaching](task-first-authentic-assessment.md) — related
+- [Primary teachers interviewed after watching both lesson orders felt that opening mathematics lessons with a challenging task engaged students and built persistence](task-first-builds-persistence.md) — related

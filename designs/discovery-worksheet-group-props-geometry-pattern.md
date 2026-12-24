@@ -17,7 +17,7 @@ sources:
 # Discovery learning cycle with worksheet-guided group investigation and physical props for geometry
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article implements discovery learning as group work on student worksheets, following the discovery process described as "orientation, generating hypotheses, testing hypotheses, making inferences and evaluation (control)". Students manipulate physical props such as origami and HVS paper to fold shapes, measure sides and angles, and induce relationships (e.g. triangle area as half a rectangle), while the teacher circulates to monitor and scaffold. Questions on the worksheets are designed to provoke analysis, analogy-finding, and generalization.
@@ -41,7 +41,6 @@ The article implements discovery learning as group work on student worksheets, f
 - generalization and pattern-finding
 
 ### Claims
-- [Discovery Learning Beats Expository Analogical Gain](../claims/discovery-learning-beats-expository-analogical-gain.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

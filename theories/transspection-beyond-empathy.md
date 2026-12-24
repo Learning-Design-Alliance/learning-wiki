@@ -18,7 +18,7 @@ sources:
 # Transspection: imagining oneself in a role within a foreign culture, a step beyond empathy
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Drawing on Lerner's account of empathy and Maruyama's concept of transspection, the essay distinguishes empathy, the capacity to imagine oneself in another role within one's own culture, from transspection, the capacity to imagine oneself in a role within the context of a foreign culture. Transspection is described as a trans-epistemological process in which a person temporarily believes what the other person believes, an understanding by practice. The essay charts a development from traditional through modern to postmodern psychic capacity and urges educators to provide students with maximum experience in transspection within a facilitating, reinforcing climate.
@@ -38,7 +38,8 @@ Drawing on Lerner's account of empathy and Maruyama's concept of transspection, 
 - Imagining viewpoints and roles within foreign cultures and seeing one's own culture from outside
 
 ### Claims
-- 
+
+- [Tourism students who role-played in Second Life with English speakers from other countries were graded about one point in ten higher on cultural awareness than students who role-played in class](../claims/sl-higher-cultural-awareness.md) [~W]
 
 ## Related Theories
 

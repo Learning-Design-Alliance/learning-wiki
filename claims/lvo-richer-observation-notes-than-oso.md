@@ -47,3 +47,4 @@ Content analysis in a quasi-experiment comparing two sections of a child develop
 
 ## Related Claims
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](wave2-paired-lvo-advantages.md) — related
+- [Students who observed a preschool both onsite and by live video rated video worse for seeing and hearing the classroom but better for instructor comments and asking questions](lvo-weaknesses-limited-view-poor-sound.md) — related

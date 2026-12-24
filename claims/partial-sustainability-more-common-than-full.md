@@ -45,6 +45,5 @@ Summary of sustainability outcomes reported across medical, public health/health
 
 
 ## Related Claims
-- [Structural and fiscal conditions—including grade-3 class-size incentive cliffs and declining enrollment—jeopardize the bilingual teacher pipeline and program sustainability](structural-fiscal-risks-bilingual-pipeline-sustainability.md) — related
 - [Cumulative, sustained exposure to book distributions drives the strongest literacy impacts, with full-treatment students realizing roughly twice the gains of partially exposed students](cumulative-exposure-drives-impacts.md) — related
 - [United States case: a grassroots network sustained and scaled active-learning innovations through leadership and networks rather than research, but remained at second-order change](remake-learning-network-scaled-without-research.md) — related

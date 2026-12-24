@@ -38,7 +38,7 @@ Brian P. Gill, Ravi Goyal, John Hotchkiss. (2020). Operating Schools in a Pandem
 
 `q2 · i?` · `theoretical · r2`
 
-Model-based comparison across school levels from the Key Findings; the comparison names elementary versus secondary schools under the same operating strategies. No effect size is printed.
+Model-based comparison across school levels from the Key Findings; the comparison names elementary versus secondary schools under the same operating strategies. The model assumes elementary students are half as susceptible as adults and secondary students as susceptible as adults, so the difference follows largely from that assumption. No effect size is printed.
 
 > "Infection rates in elementary schools are likely to be lower than in secondary schools employing the same operating strategies."
 

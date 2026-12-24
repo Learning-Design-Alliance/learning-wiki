@@ -19,7 +19,7 @@ sources:
 # Spanish MAP Reading Fluency Foundational Skills
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 NWEA's Spanish-language early-grades reading assessment measures foundational skills across kindergarten through grade 3 and provides achievement and growth norms for interpreting scores over time.
@@ -30,7 +30,6 @@ NWEA's Spanish-language early-grades reading assessment measures foundational sk
 
 ### Claims
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](../claims/spanish-foundational-skills-fall-to-spring-gain-pattern.md) [+W]
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](../claims/spanish-foundational-skills-testing-volume-concentration.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -65,7 +64,6 @@ Twelve snapshot tables (Tables 3.3-3.14) present achievement and growth norms fo
 ## Claims
 
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](../claims/spanish-foundational-skills-fall-to-spring-gain-pattern.md) [+W]
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](../claims/spanish-foundational-skills-testing-volume-concentration.md) [+W]
 
 ## Related Elements
 

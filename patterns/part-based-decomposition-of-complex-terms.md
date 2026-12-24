@@ -14,7 +14,7 @@ grain_size: unit
 # Part-Based Decomposition of Complex Terms
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 11 mixed, 2 against) · 18 studies (16 causal, 2 quant-synthesis), `q2`–`q3` · 10 of 18 report an effect size · 25 claims rest on one study
+> **Evidence** · 35 claims (22 for, 11 mixed, 2 against) · 19 studies (17 causal, 2 quant-synthesis), `q2`–`q3` · 11 of 19 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -102,6 +102,14 @@ This pattern applies to terms whose meaning can be built from parts. It does not
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Both treatments significantly outperform control on delayed Form and Meaning Recall of Repeating and Non-repeating chunks](../claims/delayed-recall-treatments-beat-control.md) [~M]
 - [Anatomical definitions are recalled more accurately than Indonesian translations across experiments](../claims/anatomy-recalled-better-than-indonesian.md) [~M]
+
+## Claims
+
+- [High, average and low achievers taught English vocabulary through word parts each scored higher on the post-test than matched classmates taught definitions](../claims/smtv-achiever-levels-posttest.md) [+W]
+- [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-posttest.md) [+W]
+- [Ninth graders taught English vocabulary through prefixes, roots and suffixes still scored higher on a delayed test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-retention.md) [+W]
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W]
+- [Average and low achievers taught English vocabulary through word parts scored higher on a delayed test than classmates taught definitions, with no reliable difference for high achievers](../claims/smtv-achiever-levels-retention.md) [+W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): a general explicit-teaching routine. This pattern uses direct instruction only for the part inventory and then turns to modeled, guided, faded and spaced inference practice.

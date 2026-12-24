@@ -51,6 +51,5 @@ In the same SEM analysis of 355 college students, the path from basic psychologi
 - [Academic self-efficacy does not significantly mediate or directly predict successful academic identity in this model](self-efficacy-no-mediation-academic-identity.md) — related
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related
 - [Mindfulness mediates the effect of basic psychological needs on successful academic identity](mindfulness-mediation-bpn-identity.md) — related
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Critical thinking positively predicts academic competence among Chinese college students](critical-thinking-predicts-academic-competence-chinese-college.md) — related
 - [Academic self-efficacy was the strongest single psychosocial predictor of college students' academic achievement among nine constructs](self-efficacy-strongest-predictor-college-achievement.md) — related

@@ -88,3 +88,4 @@ Scenario-level analysis within the same trial: "the difference in the 30-day ret
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
+- [Three of 19 studies in a systematic review reported that medical students retained knowledge better, or kept their skill, after simulation training](sbme-improves-knowledge-retention.md) — a broader claim this one bears on

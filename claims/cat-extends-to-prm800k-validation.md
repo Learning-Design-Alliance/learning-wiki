@@ -54,3 +54,4 @@ Validation on PRM800K, a process supervision dataset with human-labelled reasoni
 - [A task-specific prompt with explicit guidance about correct-answer cases significantly outperforms literature-based PedCoT prompting on TM test cases (84% vs 59% accuracy)](task-specific-prompt-beats-pedcot-prompting.md) — related
 - [Models answer many trap items correctly even when the modal human answer is incorrect, with machine facility of 79.5% on trap items versus 24.4% human facility](models-answer-trap-items-correctly.md) — related
 - [Misconceptions can be uncovered in students’ written questions, with 11% of rated questions classified as containing a misconception](written-questions-uncover-misconceptions-11-percent.md) — related
+- [A fine-tuned BERT classifier found only 57% of the misconceptions hidden behind correct maths answers while catching every wrong-answer case](fine-tuned-classifiers-miss-correct-answer-misconceptions.md) — related

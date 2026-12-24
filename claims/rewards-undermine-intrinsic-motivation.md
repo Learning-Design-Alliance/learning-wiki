@@ -250,3 +250,4 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — a broader claim this one bears on
 - [Detrimental effects of extrinsic rewards on strategy use persist after rewards are removed](reward-induced-strategy-effects-persist-without-rewards.md) — related
 - [Pursuit of extrinsic goals relates to diminished need satisfaction and increased need frustration, explaining their detrimental well-being effects](extrinsic-goal-pursuit-increases-need-frustration.md) — related
+- [Saying \"good\" after chosen responses changed the responses only of undergraduates who worked out the rule and saw outcomes as outside their control](aware-externals-account-for-conditioning-effect.md) — related

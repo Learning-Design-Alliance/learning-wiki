@@ -50,3 +50,4 @@ From hierarchical regression and mediation test results (N=272). The rehearsal a
 - [Frequent use of reflective prompts related to better strategic problem-solving and conceptual understanding](reflective-prompts-frequency-problem-solving.md) — related
 - [Students in the control conditions overwhelmingly chose rehearsal or re-reading as their learning strategy](students-choose-rehearsal-strategies.md) — related
 - [Students with a more complex understanding of research described more independent, research-based learning activities, while those with the simplest understanding described memorising and repeating facts](tla-progression-across-categories.md) — related
+- [Eleven Spanish professionals interviewed about their business English described using social, cognitive and metacognitive learning strategies, and seldom the memorisation strategies some had been taught at school](adult-lls-differ-from-secondary-school-lls.md) — related

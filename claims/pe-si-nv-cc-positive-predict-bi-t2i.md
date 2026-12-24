@@ -56,3 +56,4 @@ Structural model (latent-variable SEM) of survey responses from 400 students wit
 - [Performance expectancy, effort expectancy, facilitating condition, hedonic motivation, and computer literacy each positively predict intention to use eLearning-based CPD](utaut2-positive-predictors-elcpd.md) — related
 - [Social influence and price value do not significantly predict intention to use eLearning-based CPD](si-pv-null-predictors-elcpd.md) — related
 - [Price value significantly predicted behavioral intention while social influence did not in the extended UTAUT2 model](price-value-significant-social-influence-null-genai.md) — related
+- [College students who expect generative AI to help their performance more strongly intend to use it (pooled r = 0.389), while the pooled association for expected ease of use is smaller (r = 0.259)](performance-expectancy-second-genai-intention.md) — related

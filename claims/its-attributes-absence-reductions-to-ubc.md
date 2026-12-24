@@ -49,5 +49,4 @@ ITS analysis using OLS regression with Newey–West standard errors, comparing 1
 - [UBC schools that did not prioritize attendance showed an upward shift in monthly absences beginning March 2014](ubc-non-priority-schools-absence-increase.md) — related
 - [UBC schools that prioritized attendance showed an initial upward shift then a sustained downward shift in monthly absences on SPC charts](ubc-attendance-priority-spc-absence-shift.md) — related
 - [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](ubc-attendance-priority-chronic-absenteeism-decrease.md) — related
-- [When educators partnered with families on attendance, chronic absenteeism rates dropped 15%](family-partnership-reduced-chronic-absenteeism-15-percent.md) — related
 - [An evaluation of the New York City community schools initiative found increased graduation rates, increased elementary and middle school mathematics achievement, and reductions in chronic absenteeism.](nyc-community-schools-evaluation-promising-results.md) — related

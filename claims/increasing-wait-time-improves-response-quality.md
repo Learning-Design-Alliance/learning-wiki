@@ -98,7 +98,6 @@ Rowe's review distinguishes wait time 1 (the pause after asking a question) and 
 - [Question prompts improve learning](question-prompts-improve-learning.md) — related
 - [Collaborative speech features differ under high versus low cognitive load: longer speech pauses and less use of singular pronouns in high-load conditions](speech-features-index-collaborative-cognitive-load.md) — related
 - [Wizard prompts that waited for delivery and a growing lexicon improved the robot's responsiveness over iterations](wizard-prompt-waiting-improved-responsiveness.md) — related
-- [Teachers face stated constraints in arranging non-routine questions and expecting open-ended answers, including classroom culture and monotonous methods](constraints-posing-non-routine-open-questions.md) — related
 - [Performance feedback increased wait time after questions (Item 33) and provision of symbol clues/choices (Item 34) under communicational skills](pf-increased-communication-items-33-34.md) — related
 - [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](wait-time-increases-participation.md) — a narrower finding that bears on this claim
 - [In EOL simulations providers talked about twice as often as the actors, and silences longer than 5 seconds were rare](eol-simulation-talk-over-listening.md) — related

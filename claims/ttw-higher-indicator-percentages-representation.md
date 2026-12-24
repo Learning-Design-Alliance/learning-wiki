@@ -48,4 +48,3 @@ Descriptive percentages from the mathematical representation ability test in the
 - [Learning strategy and self-efficacy interact in their effect on mathematical representation ability](strategy-self-efficacy-interaction-mathematical-representation.md) — related
 - [Eighth-grade geometry students taught with the think-talk-write strategy show higher mathematical representation ability than students taught with the expository strategy](ttw-beats-expository-mathematical-representation.md) — a broader claim this one bears on
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](react-lower-mean-error-percentage-than-traditional.md) — related

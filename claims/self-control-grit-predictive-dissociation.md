@@ -50,4 +50,3 @@ The article reports, citing Duckworth et al. 2007 and Duckworth 2014, an asymmet
 ## Related Claims
 - [Deliberate practice mediates the effect of grit on final ranking in the National Spelling Bee](grit-deliberate-practice-mediation-spelling-bee.md) — related
 - [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](middle-grades-grades-attendance-best-prediction.md) — related

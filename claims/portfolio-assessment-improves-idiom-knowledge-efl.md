@@ -52,3 +52,4 @@ Quasi-experimental study of 30 upper-intermediate EFL learners (15 per group) ta
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
 - [Portfolio-based instruction raises EFL learners' motivation in reading comprehension courses](portfolio-assessment-raises-efl-motivation.md) — related
 - [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](ca-pbi-higher-portfolio-scores.md) — related
+- [English learners taught idioms through role-play scored higher on an idiom test than those taught through sentence writing or definitions, and movie clips beat definitions, with no reliable difference detected between role-play and movie clips](role-play-most-effective-idiom-teaching-mode.md) — related

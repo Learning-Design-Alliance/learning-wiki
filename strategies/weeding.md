@@ -12,7 +12,7 @@ generated:
 # Weeding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 24 studies (13 causal, 5 review, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 6 of 24 report an effect size
+> **Evidence** · 5 claims (3 for, 2 mixed) · 25 studies (13 causal, 6 review, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 6 of 25 report an effect size
 
 ## Description
 Weeding is the deliberate removal of non-essential material — decorative graphics, tangential anecdotes, redundant on-screen text, background music, and unused interface features — from learning materials before delivery. It is carried out by auditing each element of a lesson or screen against the learning objective and deleting anything that does not support it, rather than adding cues or simplifying wording.

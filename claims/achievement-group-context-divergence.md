@@ -49,5 +49,4 @@ Comparison of final grades (Kf) for 173 students across both contexts (Fig. 1 an
 - [Virtual context produced a decrease in motivation to learn across all achievement groups](virtual-context-decreased-motivation.md) — related
 - [Students with lower baseline performance (below the 50th percentile) showed significantly greater math achievement gains with ASSISTments than matched virtual peers](assistments-low-performers-significant-gains.md) — related
 - [Fitted factor weights differ across achievement groups, with motivation weighted highest for high-achieving and aptitude for average-achieving students](achievement-group-specific-factor-weights.md) — related
-- [Virtual charter schools show far lower achievement, with students losing the equivalent of half a year of learning in reading and a full year in mathematics](virtual-charter-negative-achievement.md) — related
 - [Resource inequalities disadvantaged low-achieving students during virtual learning](resource-inequalities-la-students.md) — related

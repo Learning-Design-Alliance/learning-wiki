@@ -23,7 +23,7 @@ sources:
 # Drill & Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 7 studies (5 causal, 2 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (6 for, 4 mixed, 2 against) · 9 studies (7 causal, 2 theoretical), `q1`–`q3` · 1 of 9 report an effect size · 12 claims rest on one study
 
 ## Description
 Drill and practice is the element in which learners repeatedly perform a focused skill or response pattern until it becomes more fluent or automatic. It is useful when subskills need rapid, accurate execution to support later complex performance.
@@ -59,6 +59,8 @@ Drill and practice is the element in which learners repeatedly perform a focused
 - [Provisional practice requirements vary with bond difficulty and pupil ability, from twelve practices for easy bonds to hundreds for difficult ones](../claims/provisional-practice-amounts-by-difficulty.md) [~W]
 - [A class-wide peer-tutorial reading racetracks intervention with motivational components produced a significant Time × Group interaction in words read correctly (partial η2 = 0.76).](../claims/peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) [+W] — attached 2026-12-10 from Anne Barwasser et al. (2022), which proposed "Reading racetracks: an educational board game for intense sight word practice".
 - [Eighth graders who practised pronunciation with a drill chatbot for three sessions gained about as little as a conventionally taught class (N-Gain 0.25 vs 0.21)](../claims/drill-practice-chatbot-improves-pronunciation-low-ngain.md) [~W] — attached 2026-12-23 from Iskandar et al. (2025), which proposed "Drill-and-practice pronunciation chatbot with interactive dialogue exercises"; tests this page's relationship.
+- [Homework drill on exponents set in science contexts raised middle and high school students' computation scores more than the same drill without a context](../claims/scp-higher-computational-fluency-gains-than-traditional-drill.md) [~W]
+- [Seventh-graders who played an online 50-states map game nine times over three days became more accurate and faster within the game](../claims/repeated-map-game-play-improves-accuracy-error-and-speed.md) [+W]
 
 ## Related Elements
 - [Part-Task Practice](part-task-practice.md)

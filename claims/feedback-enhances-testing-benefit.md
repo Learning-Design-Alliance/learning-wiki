@@ -69,4 +69,3 @@ The review reports, citing Butler et al. (2008), a laboratory study with confide
 - [Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses](feedback-neutralizes-prior-study-effects.md) — related
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related
 - [The pretesting effect persists after a one-week delay between study and final test](pretesting-effect-persists-one-week-delay.md) — related
-- [Delayed feedback outperforms immediate feedback on delayed final tests of facts](delayed-feedback-better-than-immediate.md) — possibly the same claim (merge candidate)

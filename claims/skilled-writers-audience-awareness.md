@@ -52,3 +52,6 @@ Interview analysis of the nine skilled EFL writers on audience awareness. Subjec
 - [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [In one teacher's action research, first graders came to describe good writing by strategies rather than mechanics during a Writer's Workshop programme](writers-workshop-writing-attitudes-ell.md) — related
+- [Nine skilled EFL writers in Taiwan described composing as recursive: they planned before writing, and planned again or paused when ideas ran out](skilled-efl-writers-recursive-writing-process.md) — related
+- [Nine skilled EFL writers in Taiwan reported checking grammar and spelling first, then spending most of their revision on logic and coherence](skilled-writers-coherence-continuity-awareness.md) — related
+- [Nine skilled EFL writers in Taiwan all reported having learned English conventions such as the thesis statement and topic sentence, and using them when they write](skilled-writers-rhetoric-conventions-knowledge.md) — related

@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 186 claims (128 for, 46 mixed, 12 against) · 164 studies (85 causal, 31 review, 21 theoretical, 15 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 39 of 164 report an effect size · 163 claims rest on one study
+> **Evidence** · 185 claims (128 for, 45 mixed, 12 against) · 163 studies (84 causal, 31 review, 21 theoretical, 15 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 39 of 163 report an effect size · 162 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -192,7 +192,6 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](../claims/animation-information-density-single-viewing.md) [+W]
 - [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [+W]
 - [Students taught with experiments perceived less cognitive load than students taught by traditional method](../claims/experiment-method-lower-perceived-cognitive-load.md) [+W]
-- [Cognitive load did not differ significantly between lecture plus 3D courseware and lecture plus image instruction](../claims/no-cognitive-load-difference-3d-versus-image-instruction.md) [~W]
 - [Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page](../claims/split-attention-integrated-format-fewer-challenges.md) [+W] — attached 2026-11-03 from Dhlamini (2016), which proposed "Cognitive load theory as a framework for modelling problem solving performance".
 - [Extraneous load showed low internal consistency (α = 0.283), limiting its interpretability in this VR anatomy context](../claims/incarne-extraneous-load-poor-reliability.md) [~W]
 - [Intrinsic cognitive load was reported as low (M = 1.54, SD = 1.42) while germane load was higher (M = 4.26, SD = 2.95), indicating engagement in task-related cognitive processing](../claims/incarne-low-intrinsic-high-germane-load.md) [+W]

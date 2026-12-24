@@ -46,7 +46,7 @@ What Works Clearinghouse, U.S. Department of Education. (2007). WWC Intervention
 
 `q3 · i2` · `causal · r2`
 
-WWC review of the Torgesen et al. (2006) randomized controlled trial of 71 third-grade students in eight Pennsylvania school units. Findings table shows TOWRE phonetic decoding efficiency effect size 0.38 (statistically significant), WRMT-R word attack 0.58 (statistically significant), and a "domain average" effect size of 0.33, with improvement index +13 (range +6 to +22).
+WWC review of the Torgesen et al. (2006) randomized controlled trial of 71 third-grade students in eight Pennsylvania school units. Only the word-level parts of the program were used. Findings table shows TOWRE phonetic decoding efficiency effect size 0.38 (statistically significant), WRMT-R word attack 0.58 (statistically significant), and a "domain average" effect size of 0.33, with improvement index +13 (range +6 to +22).
 
 > "The authors reported statistically significant effects of the Wilson Reading System® on two of these outcomes (WRMT–R word identification and word attack sub- tests). The statistical significance of these findings was confirmed by the WWC."
 
@@ -65,6 +65,6 @@ The alphabetics findings table reports the WRMT-R word attack subtest with Wilso
 
 ## Related Claims
 - [SFA® shows positive effects on alphabetics for beginning readers in grades K–4](sfa-positive-effects-alphabetics-k-4.md) — related
-- [The Wilson Reading System shows no discernible effects on reading comprehension](wilson-reading-system-no-discernible-comprehension-effects.md) — related
+- [A version of the Wilson Reading System limited to its word-level parts showed no reliable effect on third graders' reading comprehension (average effect size 0.17, not significant)](wilson-reading-system-no-discernible-comprehension-effects.md) — related
 - [Word attack gains from the Wilson Reading System were concentrated among students with high initial word attack or vocabulary scores and students not eligible for free/reduced lunch](wilson-reading-system-subgroup-effects-initial-skill-ses.md) — a narrower finding that bears on this claim
 - [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related

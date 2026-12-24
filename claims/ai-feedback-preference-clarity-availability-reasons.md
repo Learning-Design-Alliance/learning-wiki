@@ -56,5 +56,4 @@ Study 2 qualitative data: students wrote that "the AI program provides me with c
 - [Most AI assistance focused on pedagogical strengths, with 79% of instances addressing feedback effectiveness](ai-assistance-focused-on-pedagogical-strengths.md) — related
 - [Prior studies summarised in one article report that students rate instructor feedback above AI-generated feedback, and rate AI feedback lower once they know its origin](students-prefer-human-feedback-over-ai.md) — related
 - [AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
-- [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — related
 - [Most of 12 Bangladeshi students prefer ChatGPT to Gemini for academic writing, citing ease of use, with Gemini less familiar and less available to them](students-prefer-chatgpt-over-gemini-familiar-conversational-interface-bangladesh.md) — related

@@ -46,7 +46,6 @@ HLM analysis of teacher survey measures found the Teacher-Principal Trust slope 
 
 ## Related Claims
 - [Student reports of academic personalism increased dramatically in Culture of Calm schools relative to non-CoC schools (d = 1.1), though the substantive meaning is uncertain](coc-academic-personalism-increased.md) — related
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
 - [Pilot CoC schools did not improve faster than non-pilot CoC schools or non-CoC schools on any measure](coc-pilot-schools-no-differential-improvement.md) — related
 - [Student reports of safety did not improve faster in Culture of Calm schools than in other similar high schools](coc-student-safety-no-faster-improvement.md) — related
 - [Teachers' reports of disorder and crime decreased at a faster rate in Culture of Calm schools than in non-CoC schools between 2009 and 2011 (d = 0.4)](coc-teacher-disorder-crime-decreased-faster.md) — related

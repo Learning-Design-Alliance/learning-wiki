@@ -12,7 +12,7 @@ generated:
 # Providing Multiple Means of Representation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 23 studies (11 causal, 5 quant-synthesis, 5 review, 2 theoretical), `q1`–`q4` · 7 of 23 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 24 studies (11 causal, 6 review, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 24 report an effect size
 
 ## Description
 Providing multiple means of representation is the first principle of Universal Design for Learning (UDL): content is offered in more than one format — text, audio, video, diagrams, worked models — so that perceptual, linguistic, and prior-knowledge differences do not become barriers to access. It goes beyond redundancy: each representation should be pedagogically functional, not merely a duplicate, and should include options that adjust vocabulary, syntax, and background demands.

@@ -13,7 +13,7 @@ generated:
 # Community schools approach
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 11 claims (11 for) · 5 studies (3 qualitative, 2 review), `q2` · 0 of 5 report an effect size · 11 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 3 studies (2 review, 1 qualitative), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 A whole-child, whole-school, whole-community framework organized around integrated student supports, expanded learning opportunities, family and community engagement, and collaborative leadership, used by schools and community partners.
@@ -35,10 +35,6 @@ A whole-child, whole-school, whole-community framework organized around integrat
 - [Meaningful family and community engagement is associated with reduced absenteeism, improved academic outcomes, and more positive school climates](../claims/family-community-engagement-positive-outcomes.md) [+M]
 - [Collaborative leadership and practice can create conditions for improving student learning, with social capital and teacher-peer learning explaining the link to achievement](../claims/collaborative-leadership-social-capital-achievement.md) [+M]
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](../claims/community-schools-positive-outcomes.md) [+M]
-- [Los Padillas reduced chronic absenteeism by more than half, from 65.5% in 2021–22 to 31.3% in 2023–24, a rate below other APS community schools](../claims/los-padillas-chronic-absenteeism-halved.md) [+M]
-- [66% of Los Padillas students reported a sense of belonging in 2023–24, well above the 44% for students in the rest of the district](../claims/los-padillas-student-belonging-above-district.md) [+M]
-- [University High School's suspensions dropped 78% and fights fell from more than 10 per semester to one in the 2023–24 school year after adopting the community school strategy](../claims/university-high-suspensions-fights-declined-community-school.md) [+M]
-- [Sierra Middle School students reporting a caring adult who regularly checks on them rose from 4% to 31% over three years](../claims/sierra-caring-adult-reports-rose-4-to-31-percent.md) [+M]
 - [In Lynwood Unified, chronic absence fell from 37.1% to 24.5% and average daily attendance rose from 87.4% to 91.5% during the first two years of districtwide community schools implementation.](../claims/lynwood-chronic-absence-decline-community-schools.md) [+M]
 - [After becoming community schools, 11 of 12 Lynwood elementary schools increased the percentage of students meeting or exceeding the ELA proficiency standard, and 10 did so in math.](../claims/lynwood-elementary-ela-math-proficiency-gains.md) [+M]
 

@@ -50,5 +50,4 @@ Second-iteration multilevel logistic models including 14 teaching variables from
 ## Related Claims
 - [Teacher participation in complementary training in reading theory, evaluation, and corrective reading is positively linked to student academic resilience](complementary-teacher-training-linked-to-resilience.md) — related
 - [Teaching using comprehension and reflective reading techniques predicts greater likelihood of resilience than routine, systematic, repetitive reading practices](comprehension-reflective-teaching-beats-routine-practices-for-resilience.md) — related
-- [Trauma-informed practices such as safe environments and positive relationships can mitigate the effects of trauma and promote resilience](trauma-informed-practices-mitigate-trauma-promote-resilience.md) — related
 - [Teaching-context variables had less impact on the probability of resilience than student-context variables](teaching-variables-less-impact-on-resilience-than-student-variables.md) — related

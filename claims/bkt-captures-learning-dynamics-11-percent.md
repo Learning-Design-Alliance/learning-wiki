@@ -48,3 +48,4 @@ Model comparison on the five tutoring datasets (§4.3), run to verify the BKT le
 ## Related Claims
 - [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — related
 - [Data-inferred skills (WCRP(β)) support better cross-validated performance prediction than expert-provided skills on three of five tutoring datasets and beat single-skill and exercise-specific baselines on all five](wcrp-outperforms-expert-skills-three-of-five.md) — related
+- [Spectral Bayesian Knowledge Tracing, which reads students' answers in runs of three and allows four states of knowledge, predicted answers in one math tutor dataset with 92% accuracy against 86 to 87% for standard Bayesian Knowledge Tracing](spectral-bkt-beats-standard-bkt-accuracy-kdd2010.md) — related

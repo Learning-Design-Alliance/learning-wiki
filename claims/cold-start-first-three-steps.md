@@ -49,3 +49,4 @@ Evaluation of the fitted detectors across datasets, models, and operationalizati
 - [Trained detectors predict the PS++ wheel-spinning label more accurately than the three correct in a row label, most dramatically in the CL2 dataset](detectors-predict-pspp-more-accurately.md) — related
 - [The three correct in a row criterion and the PS++ policy diverge substantially as operationalizations of wheel spinning across three tutor datasets](wheel-spinning-criteria-diverge-substantially.md) — related
 - [A Logistic Regression model trained on the single feature Correct Response Percentage detects wheel spinning with 93.5% precision and 77.1% recall after just 4 steps under the PS++ label](single-feature-logistic-regression-early-detection.md) — related
+- [Little variation in the time between practice problems was weakly associated with unproductive persistence in online maths practice](short-consistent-delays-associated-wheel-spinning.md) — related

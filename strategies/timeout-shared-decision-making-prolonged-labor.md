@@ -41,7 +41,7 @@ Timeout is a structured way of making shared decisions implemented in this train
 ## Claims
 
 - [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](../claims/longer-active-labor-duration-post-training.md) [~W]
-- [Multi-professional simulation training on prolonged labor was followed by a significantly lower cesarean section rate during the active labor phase (7.4% to 2.7%)](../claims/simulation-training-reduced-active-labor-cs-rate.md) [+W]
+- [After multi-professional simulation training on prolonged labor, the cesarean rate in active labor was lower (7.4% to 2.7%), but the overall cesarean rate did not change significantly (54.5% to 51.6%, p = .11)](../claims/simulation-training-reduced-active-labor-cs-rate.md) [+W]
 
 ## Related Strategies
 - 

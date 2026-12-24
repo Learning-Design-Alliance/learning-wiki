@@ -13,7 +13,7 @@ generated:
 # Legends of Alkhimia
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An educational multiplayer chemistry game and eight-session inquiry curriculum developed by Yam San Chee and colleagues for lower-secondary students.
@@ -24,7 +24,6 @@ An educational multiplayer chemistry game and eight-session inquiry curriculum d
 
 ### Claims
 
-- [The Alkhimia program shifted classroom culture toward student voice and valuing of multiple viewpoints](../claims/alkhimia-classroom-culture-student-voice-shift.md) [+W]
 
 ## Related Products and Programmes
 

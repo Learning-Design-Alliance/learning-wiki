@@ -65,3 +65,5 @@ Problems in the article itself, found on checking this page against it: Table 3 
 
 ## Related Claims
 - [The role-playing game increased students' perceived enjoyment of learning from pretest to posttest](rpg-increased-perceived-enjoyment-learning.md) — related
+- [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](tgt-gains-not-sustained-after-withdrawal.md) — related
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related

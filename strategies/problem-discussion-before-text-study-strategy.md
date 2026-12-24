@@ -49,7 +49,7 @@ Before students study an expository text, have small tutorial groups briefly def
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](../claims/problem-analysis-activates-prior-knowledge.md) [+W]
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](../claims/problem-analysis-favors-explanatory-propositions.md) [+W]
 - [Problem-based discussion prior to immediate text study does not increase the number of inferences produced in free recall](../claims/pbl-discussion-no-increase-in-immediate-inferences.md) [-W]
-- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](../claims/pbl-discussion-no-increase-inaccurate-propositions.md) [-W]
+- [No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)](../claims/pbl-discussion-no-increase-inaccurate-propositions.md) [-W]
 
 ## Related Strategies
 

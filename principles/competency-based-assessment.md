@@ -28,7 +28,7 @@ sources:
 # Competency-Based Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 75 claims (39 for, 35 mixed, 1 against) · 77 studies (18 design, 17 causal, 14 associational, 11 review, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 77 report an effect size · 68 claims rest on one study
+> **Evidence** · 76 claims (39 for, 36 mixed, 1 against) · 78 studies (18 causal, 18 design, 14 associational, 11 review, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 78 report an effect size · 69 claims rest on one study
 
 ## Conditional relationship
 
@@ -180,6 +180,7 @@ A score on a rubric, agreement between assessors, a threshold's defensibility, l
 - [Colonoscopy trainees with and without mikoto simulator training both progressed along their learning curves; the simulator arm appeared to progress earlier, but its post-training completion rate was not significantly higher](../claims/mikoto-lc-cusum-learning-curves.md) [+W]
 - [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](../claims/pork-model-stratifies-competency-pgy-levels.md) [~W]
 - [Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally](../claims/rubric-assessment-higher-crown-preparation-total-scores.md) [+W]
+- [In a grader that scores rubric dimensions first (REC-CBM), simulated corrections of those scores raised grade accuracy by 3 to 6 points, and wrong scores cut it by about 34 to 44 points](../claims/rec-cbm-intervention-faithfulness-asymmetry.md) [~W]
 
 ## Related Principles
 - [Mastery Learning](mastery-learning.md) — the progression rule that learners advance on demonstrated mastery rather than schedule

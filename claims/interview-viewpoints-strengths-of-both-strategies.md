@@ -51,3 +51,4 @@ Qualitative interviews with the three highest- and three lowest-performing parti
 - [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Intervention students poorly utilized brainstorming and need more training in it, while underlining the main idea was a planning technique they found helpful](poor-brainstorming-use-underlining-planning-efl-writers.md) — related
 - Students expressed intentions to reuse ChatGPT-mediated mind mapping for organizing thoughts, summarizing, study guides, and group projects — related
+- [Nine skilled EFL writers in Taiwan described composing as recursive: they planned before writing, and planned again or paused when ideas ran out](skilled-efl-writers-recursive-writing-process.md) — related

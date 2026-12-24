@@ -17,7 +17,7 @@ sources:
 # Trauma-informed school support strategies for maltreated children
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 associational, 1 theoretical), `q1`–`q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that schools support maltreated children through trauma-informed practices and targeted interventions. It states that "Incorporating maltreatment awareness into teacher education programs and implementing trauma-informed practices in schools could help create more supportive learning environments", and names teacher–child relationship building, structured classroom support, and parental involvement as effective strategies, alongside cross-sectoral collaboration between schools, health services, and welfare agencies.
@@ -45,7 +45,6 @@ The article recommends that schools support maltreated children through trauma-i
 - [Multivictimization is associated with over threefold increased odds of very poor school performance in maltreated primary-school children](../claims/multivictimization-poor-school-performance.md) [+W]
 - [Multivictimization is associated with higher school absenteeism among maltreated primary-school children](../claims/multivictimization-school-absenteeism.md) [+W]
 - [Multivictimization shows no statistically significant association with special education enrollment, though the result approaches significance](../claims/multivictimization-special-education-null.md) [~W]
-- [Trauma-informed practices such as safe environments and positive relationships can mitigate the effects of trauma and promote resilience](../claims/trauma-informed-practices-mitigate-trauma-promote-resilience.md) [+W]
 
 ## Related Strategies
 

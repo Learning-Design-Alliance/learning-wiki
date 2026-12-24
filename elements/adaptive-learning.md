@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (29 for, 13 mixed, 3 against) · 44 studies (17 causal, 10 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 44 report an effect size · 44 claims rest on one study
+> **Evidence** · 44 claims (28 for, 13 mixed, 3 against) · 43 studies (17 causal, 10 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 7 of 43 report an effect size · 43 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -55,7 +55,6 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
 - [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](../claims/adaptivity-emotional-tailoring-increases-engagement.md) [+W]
-- [Analyzing practical-measure data across student groups helps teachers tailor CRSE instruction](../claims/practical-measure-data-tailors-crse-instruction.md) [+W]
 - [One pilot instructor reported the adaptive proctor differentiated students at multiple proficiency boundaries and decoupled conceptual mastery from computational speed](../claims/socratic-test-faculty-differentiation.md) [+W]
 - [Milestone logic lets designers adapt TTX pacing to each team instead of delivering injects at predefined times.](../claims/milestones-adapt-exercise-pace-per-team.md) [+W]
 - [AI-driven personalized and adaptive learning pathways support learner engagement and satisfaction in online courses](../claims/ai-adaptive-pathways-support-engagement.md) [+W]

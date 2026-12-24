@@ -46,5 +46,5 @@ Web-based within-subjects experiment (Experiment 1, 176 subjects) comparing test
 
 ## Related Claims
 - [Retrieval practice with feedback improves 24-hour cued recall more than restudy, and high semantic relatedness raises overall accuracy, but the Training Task × Relatedness ANOVA interaction is non-significant](testing-effect-robust-relatedness-anova-interaction-null.md) — a narrower finding that bears on this claim
-- [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](testing-effect-replicates-blocked-order.md) — a narrower finding that bears on this claim
+- [The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely](testing-effect-replicates-blocked-order.md) — a narrower finding that bears on this claim
 - [Retrieval practice produced a reliable overall testing effect and a main effect of working memory capacity on final-test accuracy](main-effect-testing-effect-wm-capacity.md) — related

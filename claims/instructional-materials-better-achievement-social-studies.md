@@ -45,5 +45,4 @@ The article's stated conclusion from its experimental comparison of a group taug
 
 
 ## Related Claims
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — a broader claim this one bears on
 - [Students who reported frequent use of both social and material resources earned significantly lower grades than students in other resource-use profiles.](high-frequency-resource-use-lower-grades.md) — reports the opposite

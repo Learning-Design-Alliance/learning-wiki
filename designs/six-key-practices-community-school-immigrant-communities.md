@@ -17,7 +17,7 @@ sources:
 # Six key practices of a community school serving immigrant, multilingual communities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report distills UCLA Community School's approach into six key practices: knowing and building on a community's history, assets, and culture; developing and articulating desired core competencies; nurturing shared leadership and collective agency; creating space for collaborative inquiry, professional autonomy, and teacher development; using data and stories to elevate the school's vision and track progress; and affirming everyone's role. The report says these practices "contribute to its success" and offers them as takeaways for practitioners.
@@ -39,7 +39,6 @@ The report distills UCLA Community School's approach into six key practices: kno
 - civic agency
 
 ### Claims
-- [Ucla Cs Rising A G And Graduation Outcomes](../claims/ucla-cs-rising-a-g-and-graduation-outcomes.md) [+W]
 
 ## Related Designs
 

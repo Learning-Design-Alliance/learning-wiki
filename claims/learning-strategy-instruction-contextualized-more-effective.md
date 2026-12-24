@@ -71,8 +71,7 @@ A meta-analysis of 52 studies (125 effects) of whole-classroom reading-strategy 
 - [Cognitive apprenticeship](../theories/cognitive-apprenticeship.md) — modeling and coaching strategies within domain work.
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — optimal scaffolding, including contextualization, shifts with expertise.
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — related
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — reports the opposite
-- [Multiple-strategy comprehension training appears to produce better comprehension than single-strategy training](multiple-strategy-training-better-comprehension-than-single-strategy.md) — related
+- [A practice-guide panel concluded that teaching several comprehension strategies appears to work better than teaching one, though most of its studies compared strategies with usual teaching](multiple-strategy-training-better-comprehension-than-single-strategy.md) — related
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
 - [The study could not determine whether knowledge gains transferred to participants' classroom teaching](no-follow-through-classroom-transfer-unknown.md)
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related

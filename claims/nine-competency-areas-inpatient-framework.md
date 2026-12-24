@@ -46,7 +46,6 @@ Framework development study reporting its final structure in the Results section
 
 ## Related Claims
 - [The framework has been recommended as a best-practice resource in NHS England acute inpatient care guidance](nhs-england-best-practice-recommendation.md) — related
-- [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) — a broader claim this one bears on
 - [The German curriculum catalogue (CES) already contains the key competencies needed for oral health care of care‐dependent older adults](ces-contains-key-competencies-dop.md) — related
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
 - [Organisational competences are included as essential to safe inpatient care delivery](organisational-competences-inpatient-framework.md) — a narrower finding that bears on this claim

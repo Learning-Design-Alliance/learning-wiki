@@ -65,4 +65,3 @@ The review reports Yoon & Resnick's (1998) HLM analysis using indices of teacher
 
 ## Related Claims
 - [Yes-no OTL responses show limited utility for evaluating sensitivity](yes-no-otl-limited-utility.md) — related
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](charting-reform-surveys-266-elementary-40-high-schools.md) — related

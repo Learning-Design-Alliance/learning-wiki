@@ -88,3 +88,4 @@ Survey correlations from the DLP: voluntary participation with a printed "corr w
 - [Administrators' dual role as evaluator and coach can undermine the observation process's professional learning benefits](dual-evaluator-coach-role-undermines-learning.md) — related
 - [Dynamic Learning Project research found teachers who worked with edtech coaches used technology more frequently and felt more confident than peers who did not](dlp-coaching-technology-use-confidence.md) — related
 - [DLP teachers reported more confidence than non-DLP teachers in using technology to develop students' six 21st-century skill categories](dlp-teachers-confident-21st-century-skill-technology-use.md) — related
+- [Most teachers in a technology coaching programme said their teaching improved, and those who saw the coaching as a voluntary, non-evaluative partnership reported more improvement](coaching-improves-classroom-challenge-categories.md) — possibly the same claim (merge candidate)

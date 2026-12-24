@@ -92,4 +92,3 @@ Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved 
 - [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](no-advantage-standard-over-remote-interleaving.md) — related
 - [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related
-- [Spacing benefits do not extend to perceptual categorization tasks](no-spacing-effect-perceptual-categorization.md) — related

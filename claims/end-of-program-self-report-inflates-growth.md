@@ -60,5 +60,4 @@ The authors' interpretation of the field's reliance on pre/post self-report surv
 
 ## Related Claims
 - [Students in the TPSR leadership program reported gains in self-confidence, taking responsibility, cooperation, and leading behaviors in post-program interviews](student-interviews-report-leadership-gains.md) — related
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
 - [Midwives' knowledge and confidence scores rose from pre-test to post-test after compact training, in one single-group pre-post study; application in practice was not assessed](self-report-bias-compact-training-evaluation.md) — a narrower finding that bears on this claim

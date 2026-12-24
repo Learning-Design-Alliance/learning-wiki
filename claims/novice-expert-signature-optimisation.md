@@ -47,5 +47,4 @@ Theoretical argument, not a tested result: the article proposes that novice-expe
 ## Related Claims
 - [Comparing activation signatures across tasks can suggest generalisation of an intervention to a new domain](signature-overlap-generalisation.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — related
-- [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — related
 - [Experts verbalized fewer SRL phases overall than novices during clinical reasoning, with feelings of uncertainty almost absent among experts](experts-fewer-srl-verbalizations-less-uncertainty.md) — related

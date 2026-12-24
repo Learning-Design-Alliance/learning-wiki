@@ -18,7 +18,7 @@ sources:
 # Vocabulary assistance embedded directly in the text
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (9 for, 8 mixed, 4 against) · 12 studies (8 causal, 3 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 12 report an effect size · 21 claims rest on one study
+> **Evidence** · 22 claims (9 for, 9 mixed, 4 against) · 13 studies (9 causal, 3 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 13 report an effect size · 22 claims rest on one study
 
 ## Description
 Vocabulary help, such as pronunciation and glossing of difficult terms, embedded directly in the text as one of the enumerated aid types. The article reports that students "gave very high marks to the precis summaries, vocabulary helpers, mini-notes, and Reader Helper notes," so vocabulary helpers were among the most favorably rated aids by students in the study.
@@ -60,6 +60,7 @@ Vocabulary help, such as pronunciation and glossing of difficult terms, embedded
 - [EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day](../claims/multimedia-glosses-improve-efl-reading-comprehension.md) [+W] — attached 2026-12-01 from Babaie Shalmani et al. (2010), which proposed "Three MCALL courseware programs with pictorial, textual, and picto-textual glosses and a built-in countdown timer"; tests this page's relationship.
 - [University students read more words of a technical text in a non-native language when gaze-triggered word translations appear than when they read without help](../claims/gaze-triggered-word-translation-increases-words-read-in-a-non-native-technical-text.md) [+M] — attached 2026-12-23 from Dimosthenis Minas et al. (2025), which proposed "Eye-tracking Translation Software: word translations triggered by gaze"; tests this page's relationship.
 - [Most readers find gaze-triggered translation pop-ups too frequent when they appear after a very short look at a word](../claims/readers-find-very-sensitive-gaze-triggered-translation-pop-ups-too-frequent.md) [-W] — attached 2026-12-23 from Dimosthenis Minas et al. (2025), which proposed "Eye-tracking Translation Software: word translations triggered by gaze".
+- [Seventh graders who read a text with annotated difficult English words recognised far more of the words' meanings than they could produce the words, and scored slightly lower two weeks later](../claims/recognition-exceeds-production-and-immediate-exceeds-delayed.md) [~W]
 
 ## Related Elements
 

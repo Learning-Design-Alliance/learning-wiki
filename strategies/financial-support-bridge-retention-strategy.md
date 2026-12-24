@@ -17,7 +17,7 @@ sources:
 # Provide sufficient financial support — stipend, tuition, scholarships and health benefits — to remove financial barriers to PhD entry and retention
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article argues financial barriers disproportionately exclude URM talent: most scholars would work 20–30 hours per week in the absence of aid, impeding their academics, and even application costs can deter talented students. It concludes that a programme providing a sufficient stipend, tuition and health benefits is critical to student retention, particularly for vulnerable groups. The average Cal-Bridge scholarship of $8,000 fills the unmet needs of CSU students already receiving state and/or federal aid.
@@ -39,7 +39,6 @@ The article argues financial barriers disproportionately exclude URM talent: mos
 ## Claims
 
 - [Bridge students earn competitive national fellowships at over twice the rate of traditional PhD-track students](../claims/bridge-students-fellowship-rate-double.md) [+W]
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](../claims/service-scholarships-recruit-retain-when-generous.md) [+M]
 
 ## Related Strategies
 

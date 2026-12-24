@@ -53,3 +53,4 @@ Observation of student teams during the uniform circular motion modelling activi
 - [Students reacted positively to the Modellus workshops and preferred team work with guidance, and Modellus enabled students to act as authors of models](modellus-workshops-positive-student-reactions.md) — related
 - [Students generally have difficulty distinguishing the concepts of velocity and acceleration](students-difficulty-velocity-acceleration-discrimination.md) — related
 - [Hands-on accelerator construction activities engaged learners with energy transfer, forces, and acceleration concepts](hands-on-accelerator-activities-asp2024.md) — related
+- [A smartphone browser app written entirely by an AI assistant measured angular velocity and angular acceleration within 1% of independent video analysis in a rotating-platform physics lab](uacm-angular-acceleration-three-methods-below-1-percent.md) — related

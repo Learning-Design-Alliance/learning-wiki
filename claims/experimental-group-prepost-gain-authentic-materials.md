@@ -50,3 +50,4 @@ Paired samples t-test on the experimental group (n = 38) in this experimental st
 ## Related Claims
 - [EFL junior-high students taught listening comprehension with authentic materials scored significantly higher on a post-test than students taught with non-authentic materials](authentic-materials-improve-listening-comprehension-posttest.md) — related
 - [The control group taught with non-authentic materials also improved significantly from pre-test to post-test in listening comprehension](control-group-prepost-gain-listening.md) — related
+- [EFL learners who heard humorous songs after listening lessons improved on a listening test while a control group showed no reliable gain, but the two groups' gains were never compared statistically](humorous-song-improves-efl-listening-comprehension.md) — a broader claim this one bears on

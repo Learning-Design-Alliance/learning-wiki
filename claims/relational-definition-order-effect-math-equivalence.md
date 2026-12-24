@@ -87,8 +87,6 @@ Brief mid-test between the solve and instruct phases in the same experiment (N =
 - [Instruction type did not reliably affect conceptual or procedural knowledge at immediate post-test](instruction-type-no-posttest-effect-math-equivalence.md) — related
 - [Children given instruction first were far more likely to define the equal sign relationally at midtest, but exploration yielded better structural encoding](midtest-relational-definition-instruct-first.md) — related
 - [Students' knowledge of equals sign definitions relates to their equation-solving performance at the student level](definition-relates-equation-solving.md) — related
-- [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
 - [After an early algebra intervention, the number of kindergarteners giving a relational definition of the equal sign went from one to nine, and acceptance of non-standard equation forms rose, as reported from the authors' earlier study](kindergarten-early-algebra-intervention-shifts-equal-sign-understanding.md) — related
-- [Relational understandings of the equals sign are associated with middle grades mathematics success](relational-equals-sign-understanding-middle-grades-success.md) — related
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](exploration-strategy-variability-encoding.md) — related
 - [Instruction order shaped in-lesson process measures: instruct–practice yielded higher problem-solving accuracy, while solve–instruct yielded more answer changes](instruction-order-effects-intervention-process-measures.md) — related

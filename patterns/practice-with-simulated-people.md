@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 319 claims (176 for, 122 mixed, 21 against) · 206 studies (91 causal, 36 review, 25 design, 22 qualitative, 21 quant-synthesis, 7 associational, 4 theoretical), `q1`–`q4` · 49 of 206 report an effect size · 296 claims rest on one study
+> **Evidence** · 321 claims (176 for, 123 mixed, 22 against) · 207 studies (92 causal, 36 review, 25 design, 22 qualitative, 21 quant-synthesis, 7 associational, 4 theoretical), `q1`–`q4` · 49 of 207 report an effect size · 298 claims rest on one study
 
 ## Description and scope
 
@@ -365,6 +365,8 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Post hoc analysis suggests OSCE equivalence and non-inferiority of AI-VSP for other learning outcomes and satisfaction](../claims/ai-vsp-equivalence-non-inferiority-post-hoc.md) [+W]
 - [Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)](../claims/technician-role-scenario-disagreement.md) [~W]
 - [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [~W]
+- [Tourism students' English performance in role-plays did not reliably differ between Second Life and the classroom](../claims/sl-vs-ftf-no-language-difference.md) [~W]
+- [Replies to the same message were much more alike within one LLM than between different LLMs, with or without chat history, so changing the model changes what a conversation-based assessment says](../claims/gpt54-family-lineage-response-consistency.md) [-W]
 
 ## Examples
 

@@ -68,3 +68,4 @@ Retention-test subgroup analyses of the same experiment: average achievers 61.38
 - [Ninth-grade students taught vocabulary with the structural method significantly outscored students taught with the definitional method on the posttest](smtv-beats-dmtv-posttest-secondary.md) — related
 - [High achievers taught with the structural method significantly outscored high achievers taught with the definitional method on the posttest](smtv-high-achievers-posttest.md) — related
 - [Low achievers taught with the structural method significantly outscored low achievers taught with the definitional method on the posttest](smtv-low-achievers-posttest.md) — related
+- [Average and low achievers taught English vocabulary through word parts scored higher on a delayed test than classmates taught definitions, with no reliable difference for high achievers](smtv-achiever-levels-retention.md) — a narrower finding that bears on this claim

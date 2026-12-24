@@ -45,6 +45,5 @@ The article reports, citing Guido & Dela Cruz (2015), that a "physics diagnostic
 
 
 ## Related Claims
-- [Years of science study in high school are directly related to college entrance exam achievement, and Hispanic and Black students complete advanced science courses at smaller rates](years-science-study-sat-achievement.md) — related
 - [Each additional hour of nightly sleep was associated with 49% higher odds of entrance exam success](sleep-duration-associated-entrance-success.md) — related
 - [Candidates from the studied private high school outperformed candidates from public high schools in Kankor, but the advantage is qualified by selective admission and not all private schools perform well](private-public-high-school-kankor-performance.md) — related

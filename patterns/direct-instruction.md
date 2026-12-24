@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 58 claims (30 for, 24 mixed, 4 against) · 73 studies (34 causal, 17 quant-synthesis, 14 review, 5 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 22 of 73 report an effect size · 46 claims rest on one study
+> **Evidence** · 59 claims (30 for, 25 mixed, 4 against) · 75 studies (34 causal, 17 quant-synthesis, 15 review, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 47 claims rest on one study
 
 ## Description and scope
 
@@ -215,6 +215,7 @@ This pattern is scoped to structured targets with a definable correct performanc
 - [The study could not determine which instruction type was better; per Figure 2 the implicit group slightly outperformed the explicit group by a small margin](../claims/instruction-type-comparison-inconclusive-implicit-slight-edge.md) [~W]
 - [A second year of ELM experience showed moderate but non-significant advantages for teacher demonstrations, group responses, and academic feedback, with no advantage for individual responses](../claims/second-year-elm-moderate-nonsignificant-effects.md) [~W]
 - [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
+- [Across nine small groups in a scripted first-grade maths intervention, observed fidelity and instructional quality showed no reliable association with students' gains](../claims/fidelity-quality-null-associations-gains.md) [~W]
 
 ## Examples
 

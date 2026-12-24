@@ -45,4 +45,3 @@ The reviewer's evaluative statement in a book review of an intelligence-testing 
 
 
 ## Related Claims
-- [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — related

@@ -49,3 +49,4 @@ Multivariate logistic regression from the faculty survey, with job satisfaction 
 - [Faculty who currently have a mentor have 3.50-fold increased odds of serving as a mentor to others](current-mentor-triples-odds-of-mentoring-others.md) — related
 - [High-quality mentorship is associated with lower odds of being stalled in academic rank (OR 0.28), while never having had a mentor raises the odds (OR 3.38)](high-quality-mentorship-less-stalled-in-rank.md) — related
 - [Female faculty are less likely to serve as mentors, but gender and race show no significant association with currently having a mentor](gender-mentor-role-but-not-mentor-access.md) — related
+- [Coding students who found an outside mentor after applying had higher odds of completing the course but lower odds of completing the apprenticeship, and those mentored before applying had lower odds of both](mentorship-timing-divergent-persistence-effects.md) — related

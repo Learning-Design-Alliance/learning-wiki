@@ -49,4 +49,4 @@ Descriptive outcome analysis of grades in the 10 Success schools across Years 1 
 - [The impact of the 9th-grade on-track NSI appeared to increase over time](9th-grade-on-track-nsi-impact-increased-over-time.md) — related
 - [After schools' second year of participation, the 8th-grade on-track NSI did not impact the targeted student outcomes](8th-grade-on-track-nsi-no-impacts-year-two.md) — related
 - [After schools' second year, the 9th-grade on-track NSI positively impacted GPA, core course pass rate, and credit completion](ninth-grade-on-track-nsi-positive-gpa-pass-credits.md) — related
-- [Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2](success-project-attendance-ontrack-improved.md) — related
+- [Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools](success-project-attendance-ontrack-improved.md) — related

@@ -64,5 +64,4 @@ The authors' interpretation of the cited trend: if formal systems do not change,
 
 
 ## Related Claims
-- [Internet-based Entrez use grew dramatically in 1994 while CD-ROM subscriptions plateaued](internet-entrez-use-grew-cd-rom-plateaued.md) — related
 - [Most Digital Café participants had home Internet but no one to help with everyday computer learning needs](cafe-participants-home-internet-no-help.md) — related

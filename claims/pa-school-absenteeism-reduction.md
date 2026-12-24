@@ -54,3 +54,4 @@ Random-intercept growth models of annually collected school-level absenteeism da
 - [Positive Action schools showed marginally fewer suspensions at posttest and significantly fewer at one-year post trial in matched paired t-tests](pa-suspensions-ttest.md) — related
 - [Positive Action schools scored significantly higher on reading TerraNova and math and reading HCPS II at one-year post trial](pa-hawaii-school-achievement-one-year-post-trial.md) — related
 - [Academic year was significantly correlated with all learning outcomes as a random effect](academic-year-random-effect-learning-outcomes.md) — related
+- [School-level absenteeism was lower in schools randomly assigned to the Positive Action program than in control schools in both Hawai'i and Chicago](positive-action-reduces-absenteeism.md) — possibly the same claim (merge candidate)

@@ -84,3 +84,4 @@ Xinming Zhu and Herbert A. Simon. (1987). Learning Mathematics From Examples and
 
 ## Related Claims
 - [Skills learned from examples and problems were retained well over one year, with some advantage for the experimental groups](one-year-retention-example-learned-factoring-geometry.md) — related
+- [Homework drill on exponents set in science contexts raised middle and high school students' computation scores more than the same drill without a context](scp-higher-computational-fluency-gains-than-traditional-drill.md) — related

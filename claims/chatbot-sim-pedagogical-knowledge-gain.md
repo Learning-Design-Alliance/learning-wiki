@@ -50,4 +50,3 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [Pre-service teachers who chose chatbot simulation reported higher teaching self-efficacy afterwards than self-selected controls, overall and for instructional strategies and student engagement](chatbot-sim-self-efficacy-gain.md) — related
 - [Pre-service teachers who chose chatbot simulation scored slightly better on the questioning part of lesson planning than self-selected controls, at marginal significance](chatbot-sim-question-subcategory-gain.md) — related
 - [Model-based support in an AI-enhanced VR teaching simulation improved teaching knowledge and skills more than a no-treatment control](model-based-support-vr-teaching-knowledge-gains.md) — related
-- [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](emma-improves-mpck-early-childhood-teachers.md) — related

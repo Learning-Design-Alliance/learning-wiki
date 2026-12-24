@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 102 claims (64 for, 30 mixed, 8 against) · 68 studies (48 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 19 of 68 report an effect size · 99 claims rest on one study
+> **Evidence** · 103 claims (65 for, 30 mixed, 8 against) · 69 studies (48 causal, 13 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 20 of 69 report an effect size · 100 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -126,6 +126,7 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Blended task-oriented flipped classroom students achieved significantly higher final-exam academic performance than traditional-lecture students in the Fundamentals of Nursing course](../claims/tfc-higher-academic-performance-nursing.md) [+M] — attached 2026-12-13 from Li Ke et al. (2023), which proposed "Blended task-oriented flipped classroom (TFC) model for the Fundamentals of Nursing course"; tests this page's relationship.
 - [TFC students showed significantly greater improvement in self-directed learning ability than lecture-based students on the SDLI](../claims/tfc-improves-self-directed-learning-ability.md) [+M] — attached 2026-12-13 from Li Ke et al. (2023), which proposed "Blended task-oriented flipped classroom (TFC) model for the Fundamentals of Nursing course"; tests this page's relationship.
 - [MathsFlip, a flipped-learning programme, gave no reliable difference in Key Stage 2 maths](../claims/mathsflip-no-significant-ks2-maths-impact.md) [-W]
+- [Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication bias cut the pooled effect from g = 1.07 to 0.71](../claims/flipped-learning-publication-bias-turkey.md) [+W]
 
 ## Examples
 

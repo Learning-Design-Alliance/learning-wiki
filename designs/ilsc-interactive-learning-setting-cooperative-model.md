@@ -17,7 +17,7 @@ sources:
 # Interactive Learning Setting Cooperative Model (ILSC/SSIPs) as an instructional framework for mathematical critical thinking
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The ILSC model (also called SSIPs) is an interactive learning model with cooperative settings that emphasizes students constructing knowledge through problem solving in groups. It rests on four principles: "cooperation; freedom of expression; responsibility to yourself and groups; and equality". The model follows five syntax phases: introduction, activity or problem solving, presentation and discussion, closing, and assessment (before and after learning). It is designed to maximize interaction between teachers, students, and material.
@@ -38,7 +38,6 @@ The ILSC model (also called SSIPs) is an interactive learning model with coopera
 - Mathematical critical thinking ability across five aspects: trigger event, exploration, drawing conclusions, clarification, and resolution
 
 ### Claims
-- [Ilsc Model Enhances Mathematical Critical Thinking](../claims/ilsc-model-enhances-mathematical-critical-thinking.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

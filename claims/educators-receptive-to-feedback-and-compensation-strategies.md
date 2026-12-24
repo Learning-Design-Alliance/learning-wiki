@@ -49,7 +49,7 @@ The brief's key findings report educator receptivity across the two studies: sat
 - [Implementation of the pay-for-performance policy differed from the envisioned approach, with about 40 percent of teachers unaware they were eligible for a performance bonus](pay-for-performance-implementation-gap-bonus-unawareness.md) — related
 - [Many teachers misunderstood whether they were eligible for performance bonuses or the amount they could earn](teachers-misunderstood-bonus-eligibility-and-amounts.md) — related
 - [Chicago TAP did not fully implement its performance-based pay or value-added components as intended](chicago-tap-incomplete-implementation-pay-value-added.md) — related
-- [Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results](chicago-tap-year-two-impact-evaluation.md) — related
+- [After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools](chicago-tap-year-two-impact-evaluation.md) — related
 - [Chicago TAP did not raise student math or reading scores overall during the four-year rollout in Chicago Public Schools](chicago-tap-no-student-achievement-impact.md) — related
 - [Chicago TAP increased the amount of mentoring, promotion opportunities, and compensation in participating schools relative to non-TAP schools](chicago-tap-increased-mentoring-promotion-compensation.md) — related
 - [Most teachers and principals reported satisfaction with professional opportunities, school environment, and the TIF program](tif-most-educators-satisfied.md) — related

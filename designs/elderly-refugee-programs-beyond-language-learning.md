@@ -18,7 +18,7 @@ sources:
 # Successful elderly-refugee language programs incorporate more than just language learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 review), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 review), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The digest reports that language learning programs specifically for elderly refugees "have been sparse" and that "Those that incorporate more than just language learning seem to be the most successful." Its examples pair English learning with intergenerational friendship, job training, household skills, music and science, or community-service videos.
@@ -42,7 +42,6 @@ The digest reports that language learning programs specifically for elderly refu
 
 ### Claims
 
-- [Mental health, especially depression, is probably the single most decisive factor in refugee language learning](../claims/depression-decisive-factor-refugee-language-learning.md) [+W]
 - [No Evidence Older Adults Cannot Learn Language](../claims/no-evidence-older-adults-cannot-learn-language.md) [+W]
 - [The possibility that anxiety interferes with language learning has long interested scholars, teachers, and learners](../claims/anxiety-interferes-language-learning-long-interest.md) [+W]
 
@@ -86,7 +85,6 @@ The digest enumerates four teacher strategies for encouraging older language lea
 ### Claims
 
 - [No Evidence Older Adults Cannot Learn Language](../claims/no-evidence-older-adults-cannot-learn-language.md) [+W]
-- [Mental health, especially depression, is probably the single most decisive factor in refugee language learning](../claims/depression-decisive-factor-refugee-language-learning.md) [+W]
 - [The possibility that anxiety interferes with language learning has long interested scholars, teachers, and learners](../claims/anxiety-interferes-language-learning-long-interest.md) [+W]
 
 ## Related Principles

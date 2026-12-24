@@ -90,3 +90,4 @@ Difficulty-stratified ablation: with examples alone, 'for harder and open-ended 
 - [More complex prompts tend to elicit superior results with advanced LLM versions (authors' observation)](complex-prompts-elicit-better-llm-results.md) — related
 - [Students without teaching experience graded the English papers more leniently than teachers, by 5.2 and 5.7 points.](inexperienced-students-grade-more-leniently.md) — related
 - [Pointwise rubric prompting is stricter than whole-rubric prompting: PRE slashes average scores while CRE stays near human leniency on OOP](pre-stricter-than-cre.md) — related
+- [Rewording a language model's marking prompt changed its balanced accuracy by 1 percentage point, while redesigning the rubric lowered it by 27 points](rubric-structure-part-of-assessment-construct.md) — related

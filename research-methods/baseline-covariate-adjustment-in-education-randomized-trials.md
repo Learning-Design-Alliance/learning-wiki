@@ -12,7 +12,7 @@ generated:
 # Baseline covariate adjustment in education randomized trials
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 8 claims (4 for, 4 mixed) · 5 studies (2 associational, 2 theoretical, 1 causal), `q1`–`q2` · 0 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 4 studies (2 associational, 1 causal, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The paper recommends that studies using student achievement outcomes generally aim to collect and use baseline data, because analyses using more than one wave of data typically have much greater statistical power than posttest-only analyses. Using prior state test results as baseline covariates can substantially reduce overall study costs, since the power improvement allows the sample size to be greatly reduced while maintaining the target power level. Baseline data also help establish treatment-control equivalence and assess potential nonresponse bias.
@@ -28,7 +28,6 @@ The paper recommends that studies using student achievement outcomes generally a
 - **Use ANCOVA as the method of choice for analyzing randomized trials with baseline and post-treatment measures**: For trials measuring an endpoint both at baseline and after treatment, the article concludes that "ANCOVA should be the method of choice for analyzing randomized trials with baseline measures". ANCOVA adjusts for chance baseline imbalances, can incorporate randomization strata and time effects, and directly provides an effect-size estimate that appears unbiased, whereas Mann-Whitney yields only a p-value and requires separate techniques for estimation. (Vickers AJ (2005))
 
 ### Claims
-- [Unreliability in an outcome measure reduces the statistical power of treatment-control comparisons](../claims/unreliability-reduces-rct-statistical-power.md) [+M]
 - [In RCTs of interventions to improve student test scores, estimators including late pretests will typically be preferred to estimators excluding them or using other baseline data](../claims/late-pretest-estimators-typically-preferred.md) [+M]
 - [The late-pretest estimator preference holds as long as test score impacts do not grow very quickly early in the school year](../claims/late-pretest-preference-conditional-on-slow-early-impact-growth.md) [~M]
 - [Pretest-posttest correlation coefficients for state assessment data vary by student achievement level (low-performing, average-performing, proficient).](../claims/pretest-posttest-correlations-vary-by-achievement-level.md) [~W]

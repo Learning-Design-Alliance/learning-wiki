@@ -13,7 +13,7 @@ generated:
 # Cone of Experience (Concrete-to-Abstract Media Selection)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 7 studies (3 causal, 2 design, 2 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (4 for, 3 mixed, 1 against) · 8 studies (4 causal, 2 design, 2 theoretical), `q1`–`q3` · 1 of 8 report an effect size · 8 claims rest on one study
 
 ## Description
 Edgar Dale's Cone of Experience (1946, revised 1969) organizes instructional media and methods along a continuum of concreteness: direct, purposeful experience ("seen, handled, tasted, touched, felt, and smelled") at the broad base, moving up through observed and mediated experience (demonstrations, dramatized experience, exhibits, field trips, motion pictures), to highly abstract verbal and visual symbols at the narrow top ([Lee & Reeves, 2018](https://edtechbooks.org/lidtfoundations/edgar_dale)). Dale later mapped Bruner's three modes of representation onto the Cone: enactive (learning by doing), iconic (learning through observation), and symbolic (learning through abstraction). Dale explicitly called the Cone a "visual analogy" for the progression of experience, **not** a prescription that concrete media are always superior or that instruction should be sequenced strictly bottom-to-top.
@@ -53,6 +53,7 @@ Dale's own guidance was for **balance**, not maximization of concreteness: "Too 
 - [Neither the wiring board nor the diagram improved learning of basic principles of electricity, supporting the conclusion that manifestations of electrical phenomena are not necessary to learn Ohm's law](../claims/phenomena-not-necessary-ohms-law.md) [+W]
 - [A 30-minute concreteness fading game with AR and tangible robots produces significant learning gains in vector addition for high-school students](../claims/ar-robot-concreteness-fading-vector-learning-gain.md) [+W] — attached 2026-11-21 from Sergei Volodin et al. (2025), which proposed "Concreteness fading implemented as a smooth three-stage progression (enactive, iconic, symbolic) using augmented reality and tangible robots".
 - [A two-stage concreteness fading progression produced better transfer than a single representation in one study the review reports, while generic-only instruction did better in another](../claims/fading-progression-beats-single-representation.md) [~W] — attached 2026-12-05 from Fyfe et al. (2018), which proposed "Concreteness fading as a theory of instruction: a three-step progression from concrete to idealized representation".
+- [No reliable difference in simple electricity test scores was detected between seventh graders taught with real circuit kits only and those taught with a water-analogy simulation only](../claims/no-difference-laboratory-versus-analogy-simulation.md) [-W]
 
 ## Related Theories
 

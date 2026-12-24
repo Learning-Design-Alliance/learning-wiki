@@ -49,8 +49,6 @@ Theme supported by two studies (Deni & Malakolunthu, 2013; W. Green et al., 2013
 
 ## Related Claims
 
-- [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](small-pdsa-cycles-narrow-first-problem.md) — related
 - [More time with coaches was significantly associated with better teaching outcomes and higher teacher self-reported technological proficiency](vils-coach-time-associated-better-teaching-outcomes.md) — related
-- [Teachers reported increased motivation knowledge and feasible, impactful MDP implementation after M-PLANS professional learning](m-plans-teacher-knowledge-uptake-gains.md) — related
 - [One reviewed intervention affected students’ insight into themselves](one-intervention-affected-insight-into-self.md)
 - [Reviewed studies report mandatory PD participation improved teacher knowledge, practices, and affective skills](mandatory-pd-participation-reported-knowledge-affective-gains.md) — a broader claim this one bears on

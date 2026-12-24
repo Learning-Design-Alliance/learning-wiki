@@ -17,7 +17,7 @@ sources:
 # Two framings of SEL for measurement: discrete skills versus broad competency
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The brief organizes the measurement problem around two alternative conceptualizations of social-emotional learning. One framing treats SEL as "a set of discrete skills", which favors narrower, more targeted measurement; the other treats SEL as "a broader competency", which favors broader measurement instruments. The brief positions new research as providing insights into which framing better serves measurement purposes, making this a foundational axis for deciding what an SEL assessment should target.
@@ -39,7 +39,6 @@ The brief organizes the measurement problem around two alternative conceptualiza
 ### Claims
 
 - [Sel Measurement Narrow Skills Versus Broad Competency Tradeoff](../claims/sel-measurement-narrow-skills-versus-broad-competency-tradeoff.md) [+W]
-- [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](../claims/balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) [+W]
 
 ## Related Theories
 - 

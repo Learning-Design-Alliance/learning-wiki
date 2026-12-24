@@ -66,4 +66,3 @@ Survey percentages of class time devoted to skills by institution type (Figure 5
 
 ## Related Claims
 - [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related
-- [Faculty agree the photoelectric effect is important but spend about an hour on it and commonly believe it is simple for students](faculty-underestimate-photoelectric-difficulty.md) — related

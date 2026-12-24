@@ -17,7 +17,7 @@ sources:
 # Implement modified Moore lessons with patient guidance, adequate time, and enriched materials
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations for implementing the modified Moore learning approach: lecturers 'should be more patient in giving guidan ce and presenting excersices task so that  students were motivated to compose mathematical proof by the mselves', conduct the lesson in one semester, and continuously cultivate positive learning dispositions. Learning materials should be completed with more examples, illustrations, and exercises of varied difficulty with guiding questions, and difficult proof problems can be assigned as homework or group tasks.
@@ -44,9 +44,6 @@ The article's recommendations for implementing the modified Moore learning appro
 
 ## Claims
 
-- [More MLA students reached medium/high understanding scores while conventional students did so more often on proving scores](../claims/mla-more-medium-high-mua-cnv-more-mpa.md) [+W]
-- [Modified Moore learning approach and conventional teaching produced no significant difference in undergraduate mathematical understanding or proving ability in advanced abstract algebra](../claims/modified-moore-no-difference-understanding-proving.md) [-W]
-- [Students held positive dispositions toward the modified Moore approach, but low prior-ability students disliked it and struggled](../claims/positive-disposition-modified-moore-low-pma-struggle.md) [~W]
 
 ## Related Strategies
 - 

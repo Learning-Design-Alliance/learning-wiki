@@ -47,7 +47,6 @@ Descriptive assessment of about 6,000 high school grade records (2011-2013), of 
 ## Related Claims
 - [Candidates from the studied private high school outperformed candidates from public high schools in Kankor, but the advantage is qualified by selective admission and not all private schools perform well](private-public-high-school-kankor-performance.md) — related
 - [Admission test scores (TMS and HAM-Nat) predict preclinical academic performance in German medical students, with correlations between 0.23 and 0.48 after range-restriction correction](tms-hamnat-predict-preclinical-performance.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — reports the opposite
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — reports the opposite
 - [Success in Kankor is not dependent on any particular category of questions; candidates need high scores across all categories to reach a preferred institution](kankor-success-not-dependent-on-question-category.md) — related
 - [Most Kankor candidates score below 200 points, and admission outcomes depend on the slots available at educational institutions rather than on score alone](kankor-score-distribution-and-slot-dependent-admission.md) — related

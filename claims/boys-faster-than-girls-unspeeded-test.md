@@ -70,3 +70,4 @@ The article's own interpretation of the PD09 results: the response-time differen
 - [On an unspeeded low-stakes test, correct answers have shorter response times than incorrect answers](correct-answers-shorter-response-time-low-stakes.md) — related
 - [Girls show a much greater warm-up effect than boys: the gender response-time difference is concentrated at the beginning of the test and decreases with item position](girls-greater-warm-up-effect.md) — related
 - [A warm-up effect exists in unspeeded testing: response times are longest at the first item positions and rise again at the end (cool-down)](warm-up-effect-unspeeded-testing.md) — related
+- [On an untimed low-stakes physics test, girls took 10-15% longer per item than boys with no detected score difference, and faster work went with better-fitting answers only among boys](rt-likelihood-trend-boys-not-girls.md) — related

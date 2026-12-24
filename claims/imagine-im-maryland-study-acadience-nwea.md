@@ -45,6 +45,5 @@ Prospective quasi-experimental study in a Maryland rural fringe district with ov
 
 
 ## Related Claims
-- [Prior HQIM mathematics impact studies show mixed results, with positive effects for Desmos and some Illustrative Mathematics contexts but no significant grade-6 difference](hqim-math-impact-studies-mixed-results.md) — related
 - [Imagine Math effects were statistically significant for Indiana grades 3–5 (ES +0.13) but not for other grade bands or for Texas students](imagine-math-indiana-grades-3-5-significant-texas-null.md) — related
 - [K–8 students using Imagine Math in a charter network scored significantly higher than matched non-users on NWEA MAP Growth Math (ES +0.08)](imagine-math-charter-network-study-positive-effect.md) — related

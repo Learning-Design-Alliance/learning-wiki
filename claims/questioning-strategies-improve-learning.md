@@ -137,7 +137,6 @@ Reviewed studies of "wait time" — the duration of pauses separating utterances
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related
 - [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — related
 - [Teachers reported that trusting students to generate and pursue their own questions worked better than expected and revealed new student capabilities and gaps](teachers-surprised-by-student-questioning-capability.md) — related
-- [Performance assessments are associated with positive instructional changes, student skill development, engagement, and complex conceptual understanding](performance-assessments-positive-outcomes.md) — related
 - [Physics students who rated an AI tutor as more helpful for knowledge-based skills often asked more specific questions and expected higher grades, though no statistics were reported](survey-dialogue-directional-consistency-chatbot.md) — related
 - [Trained students use more diverse higher-order prompting strategies, including generating new questions absent among controls](trained-students-higher-order-prompting-strategies.md) — a narrower finding that bears on this claim
 - [Effects of implicit strategies (higher-order questioning, concept mapping, discussion) on CT are inconclusive, with domain-specific gains that fail to transfer](implicit-strategies-inconclusive-domain-specific-only.md) — related

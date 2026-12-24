@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 407 claims (267 show a difference, 72 mixed, 68 no difference) · 268 studies (100 causal, 89 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 70 of 268 report an effect size · 392 claims rest on one study
+> **Evidence** · 411 claims (270 show a difference, 72 mixed, 69 no difference) · 270 studies (101 causal, 90 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 70 of 270 report an effect size · 396 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -443,6 +443,10 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](../claims/test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) [+M] — learners who differ on it differ in outcomes
 - [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](../claims/test-anxiety-gpa-standardized-exams-negative-meta.md) [+M] — learners who differ on it differ in outcomes
 - [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](../claims/worry-component-test-anxiety-stronger-than-physiological-meta.md) [+M] — learners who differ on it differ in outcomes
+- [At one Thai secondary school, students with higher foreign language classroom anxiety scored slightly lower on English midterms, with a stronger association in a single immersion class of 37](../claims/flca-negative-correlation-english-performance-thai-secondary.md) [+W] — learners who differ on it differ in outcomes
+- [In one Thai English-immersion class of 37, students who failed an oral question-and-answer test reported higher foreign language anxiety than those who passed](../claims/flca-higher-failed-oral-qa.md) [+W] — learners who differ on it differ in outcomes
+- [No reliable association was detected between foreign language classroom anxiety and maths scores in one Thai English-immersion class of 37](../claims/flca-no-correlation-maths-performance.md) [-W] — learners who differ on it differ in outcomes
+- [Seventh graders learning Turkish as a second language who were randomly assigned to eight weeks of drama lessons reported lower speech anxiety afterwards than classmates given regular curriculum activities](../claims/drama-instruction-reduces-speech-anxiety-more-than-conventional.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

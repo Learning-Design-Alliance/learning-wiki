@@ -20,7 +20,7 @@ sources:
 # Early-warning indicator construction
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 25 claims (22 for, 2 mixed, 1 against) · 14 studies (9 associational, 4 design, 1 review), `q2`–`q3` · 1 of 14 report an effect size · 25 claims rest on one study
+> **Evidence** · 22 claims (20 for, 1 mixed, 1 against) · 12 studies (9 associational, 3 design), `q2`–`q3` · 1 of 12 report an effect size · 22 claims rest on one study
 
 ## Description
 A Consortium report cited in the paper outlines five characteristics of effective indicators: predictiveness, usability and clarity, real time/right time availability, direct causal linkage to outcomes, and malleability. Predictiveness alone is insufficient — researchers must also show which indicators are less predictive and therefore poor targets — and even rigorously predictive indicators fail if they are not understandable, simple, and applicable in schools, since complexity that becomes a barrier to action undermines use. Indicators should be available in real time or at the right time, should have a direct causal linkage so that improving them changes the ultimate outcome, and must be malleable, meaning educators can move them with known strategies. The paper grounds the framework in the assumption that indicators' predictive power is practical rather than deterministic: indicators estimate likely outcomes to trigger support, with the goal that the predicted outcome does not correspond with the student's actual outcome.
@@ -46,7 +46,6 @@ A Consortium report cited in the paper outlines five characteristics of effectiv
 - **F-Logic rule base of 120 pedagogically-grounded rules for academic risk assessment**: The article reports: "We developed a comprehensive F-Logic rule base consisting of 120 pedagogically-grounded rules to identify students at risk of poor academic performance." Rules fall into three categories—Static Pattern Rules, Temporal Sequence Rules, and Time Window Rules—mined from the training set with support and confidence thresholds and grounded in Engagement Theory and the Student Integration Model. Each rule carries a confidence score and a theory alignment score computed via keyword proportion and SBERT semantic similarity, mapped to risk increments between 0.1 and 0.3 per triggered rule. (Yu Fu et al. (2026))
 
 ### Claims
-- [The Freshman OnTrack indicator is more predictive of graduation than eighth-grade test scores, SES, race/ethnicity, gender, and school mobility combined, and raising it raises graduation rates](../claims/freshman-ontrack-predictive-and-causal-indicator.md) [+M]
 - [The report examines how in-school and out-of-school predictors relate individually to each type of near-term academic problem](../claims/in-school-out-of-school-predictors-examined.md) [+W]
 - [Near-term academic problems targeted include absenteeism, suspensions, poor grades, and low state-test performance](../claims/near-term-academic-problem-types-defined.md) [+W]
 - [A predictive model built on school and child welfare data was assessed for identifying at-risk students in two Allegheny County education agencies](../claims/risk-model-assessed-two-allegheny-agencies.md) [+W]
@@ -56,9 +55,7 @@ A Consortium report cited in the paper outlines five characteristics of effectiv
 - [Standardized repair and source-verification gating produced structurally complete, source-traceable feedback for most generated messages](../claims/repair-and-source-gating-feedback-completeness.md) [+M]
 - [Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more](../claims/sequential-risk-policy-concentrates-failures.md) [+M]
 - [Adding ACT scores to models with HSGPA does not improve prediction of college graduation or reduce high-school variance](../claims/act-adds-little-beyond-hsgpa.md) [~W]
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](../claims/middle-grades-grades-attendance-best-prediction.md) [+W]
 - [The approach offers a large real-time intervention window, with a median of 176.2-196.1 hours between the prediction point and the final problem deadline](../claims/large-prediction-window-real-time-intervention.md) [+W]
-- [Behavior indicators show inconsistent predictive strength for high school graduation: several studies find them strongly predictive, but behavior was not predictive in Chicago above and beyond grades and attendance](../claims/behavior-indicators-inconsistent-graduation-prediction.md) [~M]
 - [Groups that provide more information to others (Source role) achieve higher project grades](../claims/source-role-provision-predicts-project-grades.md) [+M]
 - [Earlier participation relative to project deadlines (higher APTTD) predicts higher project grades](../claims/early-posting-apttd-predicts-grades.md) [+M]
 - [Positive emotion expressions in discussion messages positively correlate with project grades](../claims/positive-emotion-correlates-grades.md) [+M]

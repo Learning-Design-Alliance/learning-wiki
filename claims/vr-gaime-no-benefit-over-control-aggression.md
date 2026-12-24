@@ -54,3 +54,4 @@ Double-blind RCT in which 30 forensic psychiatric outpatients receiving Aggressi
 - [Eight months of after-school small-sided volleyball is accompanied by a significant decrease in aggression compared to physical education classes only](ssv-reduces-adolescent-aggression.md) — related
 - [First Step Next reduces relational aggression and child-teacher conflict in at-risk preschoolers](fsn-relational-aggression-teacher-conflict-reduction.md) — related
 - [VRAPT-ID is associated with decreased aggressive behavior in four of five completing forensic inpatients with MBID](vrapid-id-decreases-aggression-forensic-mbid.md) — related
+- [No reliable difference was detected between Aggression Replacement Training and control groups in change in children's self-rated social competence (p = .062), although scores rose within the training group only](art-ancova-no-significant-intervention-effect.md) — related

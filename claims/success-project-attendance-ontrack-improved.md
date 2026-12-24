@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2"
-description: "Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2"
+title: "Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools"
+description: "Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools"
 id: success-project-attendance-ontrack-improved
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2
+# Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2017 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Success schools showed positive changes in attendance and middle grades on-track rates during implementation, most visibly in Year 2. [→ Cowhy 2017](#cowhy-2017)
+`q2 i?` Success schools showed positive changes in attendance and middle grades on-track rates during implementation, most visibly in Year 2; other invited schools and schools in the same networks rose too, and the difference was not statistically significant. [→ Cowhy 2017](#cowhy-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Cowhy, J.R. & de la Torre, M. (2017). The Success Project: The Implementation an
 
 `q2 · i?` · `design · r3`
 
-Formative evaluation of 10 CPS Success schools using administrative data to monitor attendance and on-track during the program's first two years. The report states "positive changes in the Success schools, especially in Year 2." Analyses are descriptive, not causal.
+Formative evaluation of 10 CPS Success schools using administrative data to monitor attendance and on-track during the program's first two years. The report states "positive changes in the Success schools, especially in Year 2." Attendance rose 1.2 percent in Year 1 and 2.1 percent in Year 2 above the earlier trend, statistically no different from other schools. On-track gains were the largest of any group but not statistically different from invited or same-network schools. Analyses are descriptive, not causal.
 
 > "Students’ attendance and middle grades on- track rates point to positive changes in the Success schools, especially in Year 2."
 

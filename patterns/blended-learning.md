@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 160 claims (107 for, 50 mixed, 3 against) · 119 studies (72 causal, 18 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 35 of 119 report an effect size · 150 claims rest on one study
+> **Evidence** · 166 claims (109 for, 54 mixed, 3 against) · 121 studies (74 causal, 18 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 35 of 121 report an effect size · 156 claims rest on one study
 
 ## Description and scope
 
@@ -265,6 +265,12 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Logistical constraints, including limited time for individualized feedback and challenges related to the physical learning environment, were identified as barriers to the integrated module.](../claims/logistical-constraints-limit-individualized-feedback.md) [~W]
 - [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](../claims/icm-openness-digital-teaching-methods.md) [+W]
 - [ICM students rated time flexibility and overall flexibility significantly higher than frontal-teaching students](../claims/icm-higher-flexibility-ratings-dental.md) [+W]
+- [Vocational students in a five-week blended e-learning unit rated their own knowledge and skill higher than students taught traditionally, although no reliable difference in test scores was found](../claims/blended-elearning-self-assessment-cognition-skill.md) [~W]
+- [Third graders taught a number unit with a blend of computer-based and traditional teaching scored higher on a mathematics test than classes taught traditionally by the same teachers](../claims/bonferroni-corrected-means-blended-vs-traditional.md) [+W]
+- [No reliable difference was detected between third-grade boys and girls in how much blended teaching raised mathematics scores over traditional teaching](../claims/no-strategy-gender-interaction-maths-achievement.md) [~W]
+- [Undergraduates taught introductory SQL face to face for two weeks scored higher on the final test than those who used an online course with 20 minutes of lecture per lesson](../claims/f2f-outperformed-blended-sql-final-test-pilot.md) [~W]
+- [Sri Lankan Grade 10-11 students taught Oriental Music half online and half face to face gained about 6.5 marks more on an achievement test than students taught by traditional methods](../claims/blended-learning-improves-oriental-music-achievement-secondary.md) [+W]
+- [Most controlled studies comparing blended with purely online courses, or online courses with and without added media, found no significant difference in learning](../claims/narrative-synthesis-variants-of-online-learning.md) [~W]
 
 ## Examples
 

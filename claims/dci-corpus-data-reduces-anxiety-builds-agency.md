@@ -50,3 +50,4 @@ Affective theme from FGD and interview data in the qualitative case-study strand
 - [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related
 - [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — related
 - [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](dci-shifts-passive-to-active-inquiry.md) — related
+- [First-year ESL students taught writing online said a discussion board made them more confident about expressing opinions than speaking up in class](discussion-board-lowers-l2-writing-anxiety.md) — related

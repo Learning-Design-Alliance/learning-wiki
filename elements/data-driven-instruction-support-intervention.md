@@ -47,7 +47,7 @@ An intervention evaluated in a random assignment study that involved "providing 
 - [Support for data-driven instruction did not increase teachers' data use or change their instructional practices](../claims/data-driven-instruction-support-did-not-change-teacher-practice.md) [-W]
 - [Support for data-driven instruction did not increase key data-related activities despite additional resources and emphasis](../claims/data-driven-instruction-support-did-not-increase-data-activities.md) [-W]
 - [In the data-driven instruction evaluation, most aspects of the intervention were implemented as planned](../claims/data-driven-instruction-support-implemented-as-planned.md) [+W]
-- [A random assignment study examined how providing coaching and support to schools to help them use student data to inform teachers' instruction affects teachers' practices and student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+W]
+- [In a randomized trial in 102 schools, half-time data coaches and support for using student data produced no detectable change in teachers' data use, teaching practices or student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+W]
 
 ## Related Elements
 
@@ -88,7 +88,7 @@ This element is the intervention evaluated in the study: providing coaching and 
 
 ## Claims
 
-- [A random assignment study examined how providing coaching and support to schools to help them use student data to inform teachers' instruction affects teachers' practices and student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+M]
+- [In a randomized trial in 102 schools, half-time data coaches and support for using student data produced no detectable change in teachers' data use, teaching practices or student achievement](../claims/random-assignment-study-data-use-coaching-effects.md) [+M]
 
 ## Related Elements
 

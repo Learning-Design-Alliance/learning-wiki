@@ -15,7 +15,7 @@ grain_size: course
 # Self-Directed Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 40 studies (14 causal, 9 quant-synthesis, 8 review, 7 theoretical, 2 associational), `q1`–`q4` · 10 of 40 report an effect size · 14 claims rest on one study
+> **Evidence** · 26 claims (11 for, 13 mixed, 2 against) · 41 studies (15 causal, 9 quant-synthesis, 8 review, 7 theoretical, 2 associational), `q1`–`q4` · 10 of 41 report an effect size · 15 claims rest on one study
 
 ## Description and scope
 
@@ -156,6 +156,7 @@ This pattern is scoped to a course or unit in which control is handed to learner
 - [Time constraints are the most frequently cited physician barrier to SDL engagement, within the environmental context and resources domain](../claims/time-constraints-top-physician-sdl-barrier.md) [~W]
 - [Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus](../claims/learning-plans-effects-limited-goal-setting.md) [~W]
 - [Most surveyed EFL students want more control over their listening learning, including pace, material, repetition times and physical/emotional state](../claims/efl-students-want-more-listening-control.md) [+W]
+- [Middle school students with disabilities and problem behavior who were taught to set and adjust their own goals, with family support, were rated higher on attaining their Korean language goals than students not given the program](../claims/family-involved-sdlmi-improves-goal-attainment.md) [+W]
 
 ## Related Patterns
 - [Self-Regulated Learning](self-regulated-learning.md) — the within-task plan–monitor–act prompting this pattern uses in its teaching step

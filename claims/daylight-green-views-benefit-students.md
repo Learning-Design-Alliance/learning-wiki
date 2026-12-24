@@ -49,7 +49,6 @@ The brief reports this from Li & Sullivan (2016), citing it alongside research o
 - [Sleep](../learner-variables/sleep.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The school-built environment, including access to nature and green spaces, positively impacts children, teachers, and the school community](school-built-environment-positive-impact.md) — a broader claim this one bears on
 - [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — related
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — possibly the same claim (merge candidate)
 - [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — possibly the same claim (merge candidate)

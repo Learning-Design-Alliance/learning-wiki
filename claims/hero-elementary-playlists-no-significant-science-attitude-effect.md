@@ -47,7 +47,7 @@ Quasi-experimental pilot measuring attitudes with the 14-item Learning Activatio
 
 ## Related Claims
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related
-- [Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists](sciencequest-item-level-gains-changing-motion-classifying-matter.md) — related
+- [In an exploratory item analysis, Hero Elementary playlist students improved more than comparison students on five ScienceQuest items, but only one difference reached the .05 level (p = 0.006) and overall scores did not differ reliably](sciencequest-item-level-gains-changing-motion-classifying-matter.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
 - [No statistically significant difference in children's post-assessment ocean science scores between intervention and comparison groups](app-no-child-science-knowledge-difference.md) — related
 - [Several attitudes toward science improved in a general education astronomy course, with normalized gains of about 50% on the top items](astronomy-course-attitude-gains-50-percent.md) — related

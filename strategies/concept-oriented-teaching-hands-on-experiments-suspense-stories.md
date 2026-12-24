@@ -17,7 +17,7 @@ sources:
 # Emphasize concepts, hands-on experiments and emotion-raising stories in science teaching to ease conceptual change
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 4 studies (3 causal, 1 associational), `q1`–`q2` · 0 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 3 studies (2 causal, 1 associational), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends that, since misconceptions are seemingly founded on false preconceptions, "more emphasis in Science teaching should be on hands-on experiments, blackboard drawings without formulas and concept oriented teaching in sciences." It further recommends that "suspense stories like „How Galileo overcame superstitious believes“ raise emotions improving memory and attendance thus easing concept change," citing psychological and neurological research on emotional events and memory ([Cahill 1994](https://doi.org/10.1038/371702a0); Erk 2003).
@@ -48,7 +48,6 @@ The article recommends that, since misconceptions are seemingly founded on false
 - [Despite school ray-optics training, most students misconceive lens image formation, imagining the lens as a valve letting light through](../claims/lens-image-formation-valve-misconception.md) [+W]
 - [B.Sc. students hold widespread misconceptions about ATP generation by mitochondrial oxidative phosphorylation, rooted in preconceptions from everyday experience](../claims/widespread-misconceptions-atp-generation-preconceptions.md) [+W]
 - [Primary students hold characteristic misconceptions about air and air pressure](../claims/primary-students-air-pressure-misconceptions.md) [+W]
-- [Misconceptions can lead to other misconceptions as students interpret new concepts](../claims/misconceptions-interact-and-lead-to-other-misconceptions.md) [+W]
 - [Misconception prevalence is correlated with visualization errors: students shift from difficult exponential, vector or infinitesimal thinking to straightforward linear thinking](../claims/misconception-visualization-error-shift-to-linear-thinking.md) [~W]
 - [Visual imagery strength modulates the circular-motion misconception: a three half-turn tube image induces the impetus belief more strongly than a one half-turn tube](../claims/visual-imagery-strength-circular-motion-misconception.md) [~W]
 

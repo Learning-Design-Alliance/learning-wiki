@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 315 claims (202 show a difference, 66 mixed, 47 no difference) · 239 studies (107 causal, 47 associational, 39 review, 18 quant-synthesis, 11 qualitative, 11 design, 6 theoretical), `q1`–`q4` · 58 of 239 report an effect size · 301 claims rest on one study
+> **Evidence** · 317 claims (203 show a difference, 66 mixed, 48 no difference) · 241 studies (108 causal, 48 associational, 39 review, 18 quant-synthesis, 11 qualitative, 11 design, 6 theoretical), `q1`–`q4` · 59 of 241 report an effect size · 303 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -349,6 +349,8 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
 - [Preferred background music is associated with slightly faster reactions on a sustained-attention task, a mini-review reports](../claims/preferred-background-music-vigilance-small-gain-review.md) [+W] — measured as an outcome of the instruction studied
 - [Second graders given structured motor skills sessions self-report better sustained attention, working memory, and planning and initiation than controls](../claims/motor-skills-sessions-self-reported-attention-memory-planning.md) [+M] — measured as an outcome of the instruction studied
+- [In a small non-randomised study, pupils whose teachers took a 12-week ADHD training programme declined more in teacher-rated ADHD symptoms than pupils of untrained teachers, with no reliable difference in oppositional symptoms](../claims/teacher-training-reduces-adhd-symptoms-classroom.md) [+W] — measured as an outcome of the instruction studied
+- [No reliable association was detected between a preschool class's average attention and impulse control in fall and children's spring school readiness](../claims/peer-attention-impulse-control-null-preschool.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

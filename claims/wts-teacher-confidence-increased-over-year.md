@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-10-09 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average confidence in teaching literacy rose from 3.04 to 3.33 and confidence in teaching English learner students from 3.22 to 3.33 over the year (N = 20). [→ Patrick Rich 2025](#patrick-rich-2025)
+`q2 i?` Average confidence in teaching literacy rose from 3.22 to 3.33 and confidence in teaching English learner students from 3.04 to 3.33 over the year (N = 20). [→ Patrick Rich 2025](#patrick-rich-2025)
 `q2 i?` Teachers with a local coach gained more confidence than those without (0.45 vs. -0.08 for English learner student confidence), a difference the report calls statistically significant for English learner student confidence. [→ Patrick Rich 2025 (2)](#patrick-rich-2025-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Patrick Rich, Audrey Altieri, Rachel Garrett. (2025). A pilot study of Write to 
 
 `q2 · i?` · `design · r2`
 
-Teacher surveys at beginning, middle, and end of year (N = 20) show literacy confidence rising from 3.04 to 3.33 and English learner confidence from 3.22 to 3.33 on a 1-4 agreement scale; analysis was of calculated averages.
+Teacher surveys at beginning, middle, and end of year (N = 20) show literacy confidence rising from 3.22 to 3.33 and English learner confidence from 3.04 to 3.33 on a 1-4 agreement scale (series matched to the subgroup gains the report prints); analysis was of calculated averages.
 
 > "Teacher confidence for teaching English learner students increased over the year and was at a similar level as confidence in teaching literacy by the year's end."
 

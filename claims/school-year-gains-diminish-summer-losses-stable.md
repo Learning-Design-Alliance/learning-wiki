@@ -51,4 +51,3 @@ Results section, RQ1: HLM fixed-effect estimates (Tables 3 and 4, graphed in Fig
 ## Related Claims
 - [On average, students lose between 17% and 28% of their school-year ELA gains and between 25% and 34% of their school-year math gains during the following summer](mean-summer-losses-17-28-percent-ela-25-34-percent-math.md) — related
 - [Non-linear within-year growth has implications for extending the school year, summer learning loss, and racial/ethnic achievement gaps](nonlinear-growth-implications-school-year-summer-gaps.md) — related
-- [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related

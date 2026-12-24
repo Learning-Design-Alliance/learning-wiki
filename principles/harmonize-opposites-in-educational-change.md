@@ -35,7 +35,7 @@ sources:
 # Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (48 for, 14 mixed, 2 against) · 68 studies (36 causal, 11 review, 9 theoretical, 8 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 68 report an effect size · 53 claims rest on one study
+> **Evidence** · 65 claims (49 for, 14 mixed, 2 against) · 69 studies (37 causal, 11 review, 9 theoretical, 8 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 69 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -193,6 +193,7 @@ Combining two methods, the share of time each gets, the order of the two, and th
 - [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](../claims/combined-instruction-best-for-attitudes.md) [~W]
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](../claims/balanced-knowledge-policy-task-distribution.md) [+W]
 - [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
+- [Teachers trained in combined behavioral and socio-emotional approaches to autism applied teaching methods to written case studies better than teachers trained in behavioral approaches alone](../claims/blended-model-outperforms-behavioral-on-application.md) [+W]
 
 ## Related Principles
 

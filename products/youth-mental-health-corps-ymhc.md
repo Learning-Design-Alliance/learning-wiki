@@ -13,7 +13,7 @@ generated:
 # Youth Mental Health Corps (YMHC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Youth Mental Health Corps is a programme in which young adults provide supervised, relationship-centered mental-health navigation to school students while receiving training, credentials, and career preparation for behavioral-health work.
@@ -24,8 +24,6 @@ Youth Mental Health Corps is a programme in which young adults provide supervise
 - **Adapt national youth-support programs through a flexible framework tailored to local contexts while maintaining core principles**: The YMHC deliberately avoids a one-size-fits-all design: states design their own pathways aligned with local requirements and needs, while the national program maintains core principles. As the report states, "the program provides a flexible framework that can be tailored to local contexts while maintaining core principles of providing relationship-centered support and supporting workforce development." Partnering with local organizations builds buy-in and sustainability. (WestEd (2025))
 
 ### Claims
-- [Relationship-centered near-peer support from young adults (ages 18-24) creates conditions for student engagement with mental health support across YMHC sites](../claims/near-peer-support-drives-youth-engagement-ymhc.md) [+M]
-- [YMHC members completed more than 130 certifications by March 2025, and 46% found certifications instrumental in securing employment](../claims/ymhc-certifications-employment-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

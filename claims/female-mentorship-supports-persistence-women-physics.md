@@ -64,3 +64,4 @@ Case-study interview evidence: Paulette's counterfactual about peer partnership 
 - [Recognition from faculty and research mentors fostered students' self-efficacy, choice, and persistence in astronomy](faculty-recognition-astronomy-persistence.md) — related
 - [Peer socialization, including mentoring groups and astronomy clubs, supported persistence in the astronomy major](peer-socialization-persistence-astronomy.md) — related
 - [Five of six interviewed women no longer plan to pursue physics or astronomy research careers or doubt attending graduate school after their undergraduate physics experiences](five-of-six-women-doubt-physics-research-careers.md) — related
+- [Six university students with physical disabilities in an adapted aquatic exercise class said their social ties formed mainly with their undergraduate assistants, whom they found easier to relate to than older helpers](ae-class-social-benefits-via-assistants.md) — related

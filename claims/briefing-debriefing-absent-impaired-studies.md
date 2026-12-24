@@ -47,3 +47,4 @@ Review's audit of briefing and debriefing practices across the impaired-performa
 ## Related Claims
 - [Stereotype threat in collaborative contexts can interfere with working memory and reduce meaningful contribution](stereotype-threat-undermines-collaborative-contribution.md) — related
 - [Neither imposed structure nor lack of structure made interprofessional collaboration a salient debriefing topic despite it being an explicit learning objective](debriefing-patterns-block-interprofessional-reflection.md) — related
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — related

@@ -50,3 +50,4 @@ DBN analysis in GeNIe of students' first game completion, with 11 time slices fo
 - [BKT estimates show most students mastered wind direction and air movement but few mastered wind speed, precipitation type, or amount](bkt-mastery-profile-weather-skills.md) — related
 - [Trial-by-trial performance rose consistently in the MT-ITS condition while Standard-condition training curves stayed mostly flat](mt-its-training-trials-steady-increase.md) — related
 - [Students who do not master a skill quickly in ASSISTments or the Cognitive Tutor are likely to struggle and will probably never master the skill](slow-mastery-predicts-never-mastering.md) — related
+- [In a weather science game, Bayesian knowledge tracing classified skill mastery more accurately and consistently than a dynamic Bayesian network for most skills in simulated data](bkt-outperforms-dbn.md) — related

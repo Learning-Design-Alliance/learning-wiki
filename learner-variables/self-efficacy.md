@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 446 claims (338 show a difference, 64 mixed, 44 no difference) · 349 studies (127 causal, 105 associational, 40 review, 30 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 75 of 349 report an effect size · 440 claims rest on one study
+> **Evidence** · 445 claims (337 show a difference, 64 mixed, 44 no difference) · 348 studies (126 causal, 105 associational, 40 review, 30 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 75 of 348 report an effect size · 439 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -227,8 +227,6 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [A 6-week NCLEX Coaching Model showed no significant first-time pass-rate improvement but significantly improved confidence/readiness scores (Schlairet & Rubenstein, 2019)](../claims/nclex-coaching-model-confidence-readiness-gains.md) [+M] — instruction changes it
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](../claims/sbar-simulation-divergent-other-outcomes.md) [~M] — instruction changes it
 - [Blackboard-based blended teaching showed no statistically significant effect on self-confidence](../claims/blended-teaching-no-effect-self-confidence.md) [-M] — instruction changes it
-- [Grade VIII students taught with a contextual learning model show higher increases in self-confidence than students taught with expository learning](../claims/contextual-learning-higher-self-confidence-gain.md) [+M] — instruction changes it
-- [Learning model and students' early mathematical ability (KAM) interact in increasing self-confidence](../claims/interaction-learning-kam-self-confidence.md) [+M] — instruction changes it
 - [The social nature of self-efficacy may produce a false sense of mathematics efficacy among preservice teachers, with negative implications for future teaching](../claims/false-sense-of-mathematics-self-efficacy-social-comparison.md) [+W] — learners who differ on it differ in outcomes
 - [BEST in CLASS raised teacher self-efficacy on all four TEBS subscales, with the Maintaining Positive Classroom Climate effect larger for teachers with lower pretest self-efficacy](../claims/best-in-class-raised-tebs-self-efficacy.md) [+M] — instruction changes it
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](../claims/ttw-classroom-observation-enthusiasm-confidence.md) [+W] — instruction changes it
@@ -477,6 +475,7 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [SRL-inconsistent beliefs negatively predict strategy use in the problem-solving task, with a self-efficacy × utility interaction](../claims/inconsistent-beliefs-negatively-predict-task-strategy-use.md) [~M] — an instructional effect differs with it
 - [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](../claims/modeling-video-no-effects-strategy-use-performance.md) [-W] — measured as an outcome of the instruction studied
 - [Undergraduate nursing students who received structured peer tutoring reported significantly higher academic self-confidence than students receiving lectures only (Cohen's d = 1.05)](../claims/peer-tutoring-higher-academic-self-confidence-nursing.md) [+M] — measured as an outcome of the instruction studied
+- [Teachers who chose technology coaching rated their own ability to use technology for higher-order skills above that of uncoached colleagues in the same schools](../claims/coaching-raises-teacher-itu-confidence.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

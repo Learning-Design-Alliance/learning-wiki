@@ -55,3 +55,4 @@ Thematic analysis of the four trainee focus groups. Some trainees saw the assess
 - [Students found peer feedback more honest, constructive and easier to receive than lecturer feedback, though some questioned same-level peers' credibility](peer-feedback-honest-constructive-credibility-caution.md) — related
 - [Students expressed negative attitudes toward the fairness and credibility of peer grading and found the number-of-errors grading strategy inflexible](peer-grading-credibility-fairness-skepticism.md) — related
 - [Trust is a necessary dimension of the learning milieu for sustainable feedback, and power relations constrain what can be designed in](trust-learning-milieu-sustainable-feedback.md) — related
+- [Rural science teachers valued coaches with classroom experience and flexible schedules, while their coaches also stressed knowing the subject](requisite-coach-characteristics-qualitative-findings.md) — related

@@ -50,3 +50,4 @@ Within the social interaction group (n = 38 at Posttest 1; 32 at Posttest 2), an
 - [First- and second-grade nonconservers who discussed and agreed on conflicting conservation items with a peer scored significantly higher on conservation posttests than children in the model, nonpeer conflict and control conditions](peer-social-conflict-promotes-conservation.md) — related
 - [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related
 - [Peer discussion induced conservation in upward of 80% of nonconservers versus about 50% in training studies](tudge-murray-conservation-conflict-80-percent.md) — related
+- [Three short sessions of conservation training raised nonconserving preschoolers' conservation of quantity above both a drawing control and pretense play training](conservation-training-improves-conservation-preschoolers.md) — related

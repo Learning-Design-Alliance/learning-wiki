@@ -65,3 +65,4 @@ Narrative review of related literature. The article reports that opponents found
 
 ## Related Claims
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — related
+- [Evidence on teaching school subjects through a non-native language is mixed for both language and subject learning, and results vary with students' proficiency, the setting and teachers' skill](moi-effectiveness-mixed-interacts-with-proficiency.md) — related

@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (11 for, 13 mixed) · 42 studies (17 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 13 claims rest on one study
+> **Evidence** · 25 claims (11 for, 14 mixed) · 43 studies (17 causal, 11 review, 6 quant-synthesis, 3 qualitative, 2 associational, 2 design, 2 theoretical), `q1`–`q4` · 8 of 43 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 
@@ -127,6 +127,7 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](../claims/wip-more-clarification-positioning-epistemic.md) [+W]
 - [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](../claims/wait-time-increases-participation.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
+- [When students shared a computer in pairs, one partner sometimes dominated or the first idea was accepted without discussion, even though the pairs were told to agree on every step](../claims/dyadic-domination-unequal-engagement.md) [~W]
 
 ## Related Patterns
 - [Peer Instruction](peer-instruction.md)

@@ -51,3 +51,4 @@ Narrative review attributing this to Pu and Becker: attentive knowledge tracing 
 - [The survey reports, citing Mongkhonvanit et al., that DKT achieved better performance when binarized MOOC video-engagement covariates were incorporated.](engagement-covariates-improve-deep-knowledge-tracing.md) — related
 - [AKT's learned attention weights are interpretable, operating at multiple time scales and focusing on past practices of the same concept](akt-attention-weights-interpretable-same-concept-focus.md) — related
 - [AKT's monotonic attention mechanism outperforms positional-encoding attention variants by about 1% to 6% AUC](akt-monotonic-attention-beats-positional-encoding.md) — related
+- [A knowledge-tracing model that treats a question's knowledge components as one set beat AKT, which repeats the question for each component, by most where questions carry several components](ktst-gains-largest-high-kc-ratio-datasets.md) — related

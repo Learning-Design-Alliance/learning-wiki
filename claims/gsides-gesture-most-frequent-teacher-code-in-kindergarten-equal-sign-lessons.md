@@ -46,5 +46,4 @@ Qualitative coding of classroom video from one kindergarten classroom's seven eq
 
 ## Related Claims
 - [After an early algebra intervention, the number of kindergarteners giving a relational definition of the equal sign went from one to nine, and acceptance of non-standard equation forms rose, as reported from the authors' earlier study](kindergarten-early-algebra-intervention-shifts-equal-sign-understanding.md) — related
-- [Relational understandings of the equals sign are associated with middle grades mathematics success](relational-equals-sign-understanding-middle-grades-success.md) — related
-- [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
+- [In one kindergarten class's early algebra lessons, the teacher mostly read \"=\" as \"is the same as\" and pointed to each side while students wrote equations, then spoke of equations as \"balanced\" when students judged and solved them](teacher-shifts-equal-sign-language-with-kindergarten-lesson-focus.md) — a narrower finding that bears on this claim

@@ -57,4 +57,3 @@ Theme from individual discussions with faculty participants, not a tested result
 - [Quantum informatics concepts can be categorized within the Great Principles framework with almost no need for re-categorization](quantum-informatics-fits-great-principles-windows.md) — related
 - [Categorizing TUG-K items by knowledge objectives or procedures reveals few generalizable patterns of chatbot difficulty](item-categorizations-reveal-few-chatbot-patterns.md) — related
 - [Expert problem schemata contain solution procedures and conditions of applicability, whereas novice schemata lack explicit solution procedures](expert-schemata-contain-solution-procedures.md) — related
-- [The framework-versus-instance separation let a second course run in a reduced configuration from a new course file with no change to the engines](depthstem-second-course-no-engine-change.md) — related

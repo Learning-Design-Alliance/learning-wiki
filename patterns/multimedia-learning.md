@@ -25,7 +25,7 @@ sources:
 # Multimedia Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 123 claims (51 for, 68 mixed, 4 against) · 119 studies (82 causal, 14 review, 11 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 40 of 119 report an effect size · 94 claims rest on one study
+> **Evidence** · 125 claims (52 for, 69 mixed, 4 against) · 121 studies (84 causal, 14 review, 11 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 40 of 121 report an effect size · 96 claims rest on one study
 
 ## Description and scope
 
@@ -197,6 +197,8 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [Animation-with-text CAI did not significantly outperform lecture method on solid geometry achievement](../claims/at-cai-not-significant-vs-lecture.md) [~W]
 - [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]
 - [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](../claims/images-benefit-non-native-speakers-performance-eol.md) [+W]
+- [Students taught geometry with interactive animations beat traditionally taught peers mainly on spatial tasks, with few reliable differences on definition and counting tasks](../claims/multimedia-advantage-concentrated-visual-spatial-tasks.md) [~W]
+- [Pre-intermediate EFL learners taught phrasal verbs with pictures used more of them in a speaking test than learners taught the same verbs with example sentences only](../claims/pictures-improve-active-phrasal-verb-use-speaking.md) [+W]
 
 ## Examples
 

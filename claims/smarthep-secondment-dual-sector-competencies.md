@@ -67,5 +67,4 @@ Case description of one industry-based ESR's reverse secondment into academia, r
 - [Cross-sector training in real-time analysis and machine learning generated tangible technical benefits for LHC experiments and industry](cross-sector-training-tangible-technical-benefits.md) — related
 - [Participation in a technical training network developed ESRs into leaders of critical real-time infrastructure at LHC experiments](esr-leadership-real-time-infrastructure.md) — related
 - [A cross-sector doctoral training network linking four LHC experiments with industry provided added value beyond a traditional PhD](smarthep-added-value-beyond-traditional-phd.md) — a broader claim this one bears on
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](cross-sector-partnership-success-characteristics.md) — a broader claim this one bears on
 - [Around half of HEPA community survey participants are considering leaving academia, and their unpreparedness for non-HEPA jobs is described as overwhelming](half-hepa-community-considering-leaving-academia.md) — related

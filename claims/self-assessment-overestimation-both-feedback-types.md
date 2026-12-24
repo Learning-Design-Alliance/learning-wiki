@@ -52,4 +52,4 @@ Author's interpretation in the Discussion of the quasi-experimental study, in wh
 - [Overestimation of performance correlates positively with external regulation (r = 0.36)](overestimation-external-regulation-correlation.md) — related
 - [Only about a third of students correctly estimated their OSCE performance, and self-assessment correlated only weakly with actual score (r=0.26)](self-assessment-overestimation-osce-r-026.md) — related
 - [Students tend to overestimate their clinical judgment ability relative to evaluator-assessed scores](students-overestimate-clinical-judgment.md) — related
-- [First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
+- [First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related

@@ -55,3 +55,4 @@ Pilot randomized controlled trial of 21 final-year medical trainee interns (inte
 - [A mobile-based catheterization video clip raises nursing students' learning motivation, confidence in practice, and class satisfaction versus no additional video access](mobile-video-boosts-motivation-confidence-satisfaction-nursing.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
 - [Relatedness satisfaction declined over time in the control group but showed no significant treatment or interaction effect](relatedness-declines-control-no-treatment-effect.md) — related
+- [Adults given a take-home copy of a weight loss modelling video kept gaining weight loss self-efficacy over two months, while those given a take-home relaxation video declined](take-home-video-review-boosts-self-efficacy.md) — related

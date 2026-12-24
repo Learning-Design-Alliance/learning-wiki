@@ -45,5 +45,4 @@ Multivariate logistic regression in the retrospective Rouen cohort (523 responde
 
 
 ## Related Claims
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — related

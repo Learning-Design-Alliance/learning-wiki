@@ -47,5 +47,5 @@ Randomized controlled trial of Job Corps applicants randomly assigned to program
 ## Related Claims
 - [Job Corps substantially increased time spent in education and training relative to the control group during the 48-month follow-up](job-corps-more-education-training-hours.md) — related
 - [Job Corps has potentially positive effects on completing school: more youth without credentials earned a diploma or GED](job-corps-potentially-positive-completing-school.md) — related
-- [Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)](job-corps-completion-larger-older-youth.md) — related
+- [Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)](job-corps-completion-larger-older-youth.md) — related
 - [Twelve Together shows no discernible effects on progressing in school as measured by highest grade completed](twelve-together-no-effect-progressing-in-school.md) — related

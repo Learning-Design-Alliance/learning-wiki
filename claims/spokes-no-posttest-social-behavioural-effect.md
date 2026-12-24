@@ -54,3 +54,4 @@ Tracey, L., Chambers, B., Bywater, T., & Elliott, L. (2016). SPOKES: Evaluation 
 - [For children eligible for free school meals, no reliable effect of SPOKES on reading was detected](spokes-no-fsm-impact.md) — related
 - [No reliable difference in reading was detected between SPOKES and control children six and twelve months on](spokes-no-followup-literacy-effect.md) — related
 - [In two of six SPOKES cohorts, children scored higher than controls on teacher-assessed reading at age seven, an outcome the trial had not planned](spokes-positive-ks1-literacy-effect.md) — related
+- [A four-session program for parents on starting school made no detectable difference to children's adjustment to school as rated by parents and teachers](parent-transition-program-no-child-adjustment-effect.md) — related

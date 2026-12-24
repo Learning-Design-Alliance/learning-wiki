@@ -13,7 +13,7 @@ generated:
 # Constructed-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 82 claims (25 for, 55 mixed, 2 against) · 61 studies (22 design, 13 causal, 11 review, 10 associational, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 61 report an effect size · 82 claims rest on one study
+> **Evidence** · 90 claims (26 for, 62 mixed, 2 against) · 65 studies (22 design, 14 causal, 12 associational, 11 review, 3 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 65 report an effect size · 90 claims rest on one study
 
 ## Description
 Constructed-response items ask students to recall information and produce their own answer rather than recognize a provided one, which reduces guessing compared with [selected-response items](selected-response-assessment-items.md). Two major kinds are used: **completion/short-answer** items (answerable in a word, phrase, number, or symbol — the same underlying format whether phrased as a statement to complete or a question to answer) and **extended-response** items (answers ranging from a paragraph to several pages, often called essay questions when they run long).
@@ -126,6 +126,14 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Concordance between LLM and human ratings is generally, not uniformly, higher for binary rubric components than for ternary components](../claims/higher-concordance-binary-than-ternary-components.md) [~W]
 - [Mistral 7B shows high ICCs but low Fleiss kappa when scoring summary statements](../claims/mistral-7b-high-icc-low-fleiss-kappa.md) [~W]
 - [The AI tended to award slightly generous scores and occasionally under-emphasised mechanistic reasoning](../claims/ai-tends-generous-scores-underemphasises-mechanistic-reasoning.md) [~W]
+- [The text features that best predicted human essay scores differed between two exams for learners of English, so one exam's scoring features may not suit another](../claims/aes-predictive-features-not-generalizable-across-corpora.md) [~W]
+- [How well human raters agreed on a short-answer item showed no reliable association with how well language models scored it, while reading items were scored less accurately than science items](../claims/human-difficulty-does-not-predict-llm-difficulty.md) [~W]
+- [Large language models agreed with human coders most on whether students' essays listed a theory concept and least on whether they defined it correctly](../claims/coding-dimension-listing-easier-than-correct-defining.md) [~W]
+- [An automated scoring model's scores correlated .64 with human scores on 97 unseen English exam essays, below the .75 of an earlier model that included coherence features](../claims/fce-regression-comparable-to-prior-aes-work.md) [~W]
+- [An automated scoring model using 114 language features put 73% of TOEFL essays in the same low, medium or high level as human raters, against 33% by chance](../claims/broad-linguistic-features-73-percent-toefl11-classification.md) [+W]
+- [Language models coded student essays with fewest errors for a theory with 6 concise concepts and most errors for one with 13 overlapping concepts](../claims/theory-complexity-affects-llm-coding-agreement.md) [~W]
+- [On one physics explanation task, eleven AI scoring approaches matched the expert score 67% to 78% of the time; trained classifiers erred more often by scoring too high, and two GPT models by scoring too low](../claims/ml-overestimates-llm-underestimates-pattern.md) [~W]
+- [The accuracy of language models at scoring short answers varied from item to item, and the pattern differed across studies and training approaches](../claims/item-implementation-instability-scoring.md) [~W]
 
 ## The evidence by question
 - *Which practice format: short answer, multiple choice, or matching the final test?* [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](../claims/short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) [~M]

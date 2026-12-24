@@ -46,7 +46,6 @@ Descriptive comparative analysis of student AP exam taking and passing rates in 
 
 
 ## Related Claims
-- [Students who received the personalized AP message were more likely to take an AP exam and passed a higher number of exams, making them eligible for college credit](personalized-ap-message-increases-exam-taking-and-passing.md) — related
+- [Students who received a personalized AP message and went over their PSAT report were more likely to take an AP exam and passed more exams, while the message had no detected effect in schools without that review](personalized-ap-message-increases-exam-taking-and-passing.md) — related
 - [Fewer than one-fifth of DCPS AP teachers participated in the APSI at least once every three years](fewer-one-fifth-ap-teachers-apsi-every-three-years.md) — related
-- [Mandated rigorous-curriculum policies in CPS sometimes had adverse consequences: the IDS initiative saw test scores decline and the college-prep-for-all policy increased course failure without achievement gains](mandated-rigor-policies-adverse-consequences.md) — related
 - [The evidence base for offering a college-ready curriculum is rated low, with mixed findings on rigorous curricula and positive findings on AP course taking](college-ready-curriculum-low-evidence.md) — related

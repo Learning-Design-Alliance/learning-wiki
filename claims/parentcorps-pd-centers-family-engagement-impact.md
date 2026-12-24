@@ -66,3 +66,4 @@ Study 2 DID trends by arm shown in Figure 4: comparison-arm parent ratings "tend
 ## Related Claims
 - [ParentCorps professional development improved parents' ratings of inclusive leadership and of communication and trust in teachers in pre-K schools (Study 1); its gain in trust in leaders is less certain](parentcorps-pd-schools-family-engagement-impact.md) — related
 - [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](parentcorps-family-engagement-school-survey.md) — related
+- [Children enrolled for two years in centers whose leaders and teachers received job-embedded professional development grew faster in teacher-rated social-emotional development than comparison children, with no reliable difference in language, cognitive, literacy or mathematics growth](ece-pdi-two-year-sel-growth-effect.md) — related

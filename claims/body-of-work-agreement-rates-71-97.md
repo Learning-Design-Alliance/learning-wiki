@@ -48,8 +48,8 @@ Single-state standard setting study with five or six raters per panel and fiftee
 
 ## Related Claims
 
-- [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — the general claim this finding bears on, with the studies behind it
 
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — the general claim this finding bears on, with the studies behind it
 - [In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means](mean-classification-cut-score-method-robust.md) — related
 - [MAP Reading Fluency SWCPM scores classify students into ARM proficiency categories with exact match rates of 74.6–90.8%, kappa 0.60–0.85, and overall accuracy 0.81–0.96](swcpm-classification-accuracy-arm-proficiency.md) — related
+- [Panelists setting performance standards on student portfolios shown in score order came to look for the change point between levels instead of judging each portfolio independently](ordered-portfolio-presentation-contamination.md) — related

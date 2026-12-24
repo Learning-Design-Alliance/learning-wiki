@@ -47,6 +47,5 @@ Authors' forward-looking statement in the Future directions and conclusion secti
 ## Related Claims
 - [Evidence for spatial training improving STEM achievement is promising but insufficient; rigorous research is still needed](spatial-training-stem-achievement-evidence-limited.md) — a broader claim this one bears on
 - [Reported barriers to immersive and VP-based communication training include limited authenticity of non-verbal interaction, unrealistic student perceptions, high institutional resource requirements, technical challenges, and scalability constraints](vp-communication-implementation-barriers-authenticity-resources.md) — related
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](cresst-tools-feasible-limited-validity.md) — related
 - [Instructional design models are rarely tested against outcomes; their credibility comes from practitioners finding them useful.](instructional-design-models-are-validated-by-adoption-not-testing.md) — a broader claim this one bears on
 - [The review concludes that low-cost simulation methods' ability to fully replace high-fidelity methods remains uncertain, as some critical psychomotor or situational skills may require more immersive training](low-cost-simulation-cannot-fully-replace-high-fidelity-uncertain.md) — related

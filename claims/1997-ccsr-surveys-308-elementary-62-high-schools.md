@@ -46,5 +46,4 @@ Descriptive participation statement from the report's introduction describing th
 
 
 ## Related Claims
-- [The 1997 Chicago surveys achieved the greatest return rate of any Consortium study, with 408 elementary and 62 high schools participating](1997-ccsr-surveys-greatest-return-rate-408-62-schools.md) — reports the opposite
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](charting-reform-surveys-266-elementary-40-high-schools.md) — related
+- [In 11 Chicago elementary schools, teachers' survey reports of how well their school's instructional programs fit together correlated 0.70 with researchers' field ratings](survey-field-rating-correlation-coherence.md) — related

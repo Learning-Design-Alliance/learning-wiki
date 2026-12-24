@@ -47,6 +47,5 @@ Correlational analysis of postsurvey responses versus final grade percentage for
 ## Related Claims
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — a broader claim this one bears on
-- [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](positive-mindsets-better-behaviors-grades.md) — reports the opposite
 - [Growth mindset beliefs are positively associated with academic achievement in nearly all nations, with stronger associations among structurally disadvantaged students](growth-mindset-achievement-association-global.md) — reports the opposite
 - [Results are similar for general-intelligence and astronomy-specific mindset questions, unlike prior findings of domain-specific mindset decline in other STEM courses](no-general-specific-mindset-gap-in-astronomy.md) — related

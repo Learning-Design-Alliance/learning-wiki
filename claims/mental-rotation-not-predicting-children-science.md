@@ -50,3 +50,4 @@ Partial correlation analysis (controlling for age and BPVS) in the 123-child sam
 ## Related Claims
 - [Mental folding uniquely predicts overall science achievement in 7- to 11-year-olds, controlling for age and verbal ability](mental-folding-predicts-primary-science-achievement.md) — related
 - [No significant associations between baseline anatomical knowledge or visuospatial ability and ultrasound performance](no-baseline-predictors-ultrasound-performance.md) — related
+- [After one session of mental rotation practice, 6- to 8-year-olds outscored children who did crossword puzzles on missing-term problems such as 4 + __ = 11, with no reliable difference on number facts or multi-digit calculation](spatial-training-missing-term-problems.md) — related

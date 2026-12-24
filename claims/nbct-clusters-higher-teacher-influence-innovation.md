@@ -46,7 +46,7 @@ Analysis controlling for school size, type, and demographic characteristics, com
 
 ## Related Claims
 - [Elementary schools with clusters of three or more NBCTs demonstrate greater strength on 7 of 12 essential supports measures](nbct-clusters-elementary-stronger-essential-supports.md) — related
-- [High schools with clusters of at least three NBCTs score higher on professional capacity measures](nbct-clusters-high-schools-professional-capacity.md) — related
+- [Chicago high schools with at least three national-board-certified teachers scored higher on collective responsibility, innovation and teacher-teacher trust than high schools without such clusters](nbct-clusters-high-schools-professional-capacity.md) — related
 - [Two LAUNCH elementary schools with NBCT clusters showed significantly positive differences on 8 of 16 school measures](launch-nbct-cluster-schools-dramatic-effects.md) — related
 - [Board-certified teachers were twice as likely as other teachers to hold school leadership roles, and about two-thirds led professional development](nbcts-twice-as-likely-leadership-roles.md) — related
 - [School organizational supports are associated with more interactive and less didactic instruction](school-organizational-supports-interactive-instruction.md) — related

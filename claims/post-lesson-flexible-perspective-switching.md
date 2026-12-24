@@ -72,3 +72,4 @@ Tom's post-interview episode comparing −8 and −12: he gave the mathematicall
 - [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — reports the opposite
 - [Some students who got stuck on a desk-scale number line used the walking number line, or their memory of it, to work out or check their answers](returning-to-bnl-perspectival-mutuality.md) — related
 - [First graders in the game group nearly all learned to identify negative integers after playing the board game, far exceeding control gains](negative-integer-identification-gains.md) — related
+- [On number lines with zero in the middle, kindergarteners often placed integers on the wrong side of zero, and less successful students either spread numbers over the whole line or clustered them](wrong-side-of-zero-error-patterns.md) — related

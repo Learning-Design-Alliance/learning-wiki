@@ -49,4 +49,3 @@ Cross-sectional analysis of the Florida Youth Substance Abuse Survey 2022 (n = 1
 
 ## Related Claims
 - [Each additional ACE type is associated with 25% lower odds of high school graduation in a nationally representative longitudinal sample](each-additional-ace-25-percent-lower-graduation-odds.md) — related
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — related

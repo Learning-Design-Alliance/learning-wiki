@@ -47,4 +47,3 @@ Self-reported perceived learning outcomes from the post-workshop evaluation surv
 ## Related Claims
 - [Participants reported increased familiarity with each Designing for Learning topic after attending the Edcamp sessions](edcamp-dfl-increased-topic-familiarity.md) — related
 - [Educators reported large increases in comfort leveraging their knowledge of the topics to share with peer educators](edcamp-dfl-comfort-sharing-with-peers.md) — related
-- [Statewide OPTEL webinars showed high self-reported impact on participant knowledge and perceived quality](optel-webinar-high-survey-impact.md) — related

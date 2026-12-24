@@ -49,4 +49,3 @@ Independent t-test on Chapman-Cook speed scores from 89 analyzed participants ra
 - [Timed reading activity significantly improves the reading speed of intermediate EFL learners compared to untimed reading of the same passages](timed-reading-improves-reading-speed.md) — related
 - [Reading speed (legibility) is more sensitive to typographical factors than comprehension and recall](legibility-more-sensitive-than-comprehension-recall.md) — a broader claim this one bears on
 - [Font type, font size, and line spacing have no significant effect on EFL learners' reading comprehension](typography-no-effect-comprehension-efl.md) — related
-- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

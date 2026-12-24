@@ -84,3 +84,4 @@ Cochran's Q test for paired proportions comparing the three models on the 44 mul
 - [Multimodal RAG with slide images outperforms text-only slide retrieval for a vision-capable LLM](multimodal-rag-slide-images-outperform-text.md) — related
 - [The Advanced Data Analysis plug-in did not consistently improve ChatGPT-4's TUG-K performance](ada-plugin-no-consistent-tug-k-improvement.md) — related
 - [Categorizing TUG-K items by knowledge objectives or procedures reveals few generalizable patterns of chatbot difficulty](item-categorizations-reveal-few-chatbot-patterns.md) — related
+- [Six multimodal AI models solved 34% to 58% of middle-school maths problems that depend on a figure, with no reliable difference detected between reasoning and non-reasoning models as groups](reasoning-mllms-higher-accuracy-image-required-math.md) — related

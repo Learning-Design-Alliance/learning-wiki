@@ -17,7 +17,7 @@ sources:
 # Six-step recipe for securing school district and IRB approval for classroom field tests
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors distill their 4-month approval process into implementable steps: "1) Begin the school district and university IRB process early, as both of these take many months to clear; 2) if possible, have an internal (or local) evaluator or project manager obtain local school district and university IRB approval"; 3) work with teachers who have buy-in; 4) allot time for pilot testing assessment items; 5) know the curricular sequence at the testing site; and 6) work the field test into teachers' schedules.
@@ -38,7 +38,6 @@ The authors distill their 4-month approval process into implementable steps: "1)
 
 ## Claims
 
-- [Gaining access to state test data involves FERPA constraints and data-request processes typically taking one to six months for review and approval](../claims/state-test-data-access-timeline-ferpa.md) [+M]
 - [Institutional approval processes, privacy regulations, technology access, and limited classroom time constrained chatbot adoption beyond instructional value](../claims/institutional-privacy-practical-barriers-chatbot-adoption.md) [+M]
 
 ## Related Strategies

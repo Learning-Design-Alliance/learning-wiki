@@ -52,4 +52,3 @@ Bootstrap mediation test (5000 samples) in the same SEM. The indirect path ASC�
 - [School climate and academic motivation chain-mediate the effect of academic self-concept on psychological truancy](chain-mediation-climate-motivation-truancy.md) — related
 - [Academic self-concept directly and negatively predicts psychological truancy among Chinese medical students](asc-direct-negative-predicts-psychological-truancy.md) — related
 - [Academic self-concept, school climate, and academic motivation correlate substantially with psychological truancy](correlations-four-study-variables.md) — related
-- [In a statistical model, self-reported motivation and engagement partially mediated the link between VR-supported sports training and learning outcomes](motivation-engagement-partial-mediation-vr-outcomes.md) — related

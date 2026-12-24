@@ -84,3 +84,4 @@ The review reports this randomized first-grade scheduling study comparing three 
 - [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](double-dose-time-not-increase-adequate-response.md) — related
 - [For primary-grade students, reading intervention in groups of three produces outcomes comparable to one-on-one intervention](group-of-three-comparable-to-one-on-one-reading-intervention.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related
+- [At-risk first graders given about 47 hours of one-on-one tutoring by trained pre-service teachers scored higher in reading than matched untutored peers in a small quasi-experiment](one-on-one-tutoring-improves-at-risk-first-grade-reading.md) — related

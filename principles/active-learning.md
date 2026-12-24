@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (71 for, 45 mixed, 4 against) · 98 studies (54 causal, 13 quant-synthesis, 10 review, 9 associational, 6 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 20 of 98 report an effect size · 109 claims rest on one study
+> **Evidence** · 123 claims (74 for, 45 mixed, 4 against) · 101 studies (57 causal, 13 quant-synthesis, 10 review, 9 associational, 6 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 20 of 101 report an effect size · 112 claims rest on one study
 
 ## Conditional relationship
 
@@ -252,6 +252,9 @@ Every claim this page cites is in the model above or under Further evidence (re-
 - [Gender had no significant influence on performance when taught solubility with practical activities](../claims/no-gender-difference-practical-activities-solubility.md) [~W]
 - [Students taught with integrated Rain Classroom and CBL scored significantly higher on subjective questions than students taught with traditional lectures](../claims/rain-classroom-cbl-higher-subjective-scores.md) [+W]
 - [Exam performance was marginally higher on the student-generated exam but not statistically significant in the intention-to-treat analysis](../claims/itt-exam-score-no-significant-difference.md) [+W]
+- [Secondary students taught economics concepts through demonstrations they took part in scored higher on a multiple-choice test than students taught the same topics by lecture](../claims/demonstration-more-effective-than-lecture-economics-borno.md) [+W]
+- [Singapore secondary classes taught algebra with networked, function-based generative activities gained more on an algebra test than traditionally taught classes in a comparable school](../claims/function-based-generative-intervention-improved-2010-algebra-gains.md) [+W]
+- [First-year engineering students who took a single-use camera apart proposed workable redesigns of it more often than students who had a lecture on the same camera](../claims/daa-transfer-variant-design-controlled-prior-knowledge.md) [+W]
 
 ## Related Principles
 - [Guided Practice](guided-practice.md)

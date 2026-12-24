@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 175 claims (83 for, 82 mixed, 10 against) · 112 studies (68 causal, 17 review, 10 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 43 of 112 report an effect size · 154 claims rest on one study
+> **Evidence** · 176 claims (83 for, 83 mixed, 10 against) · 113 studies (69 causal, 17 review, 10 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 43 of 113 report an effect size · 155 claims rest on one study
 
 ## Conditional relationship
 
@@ -301,6 +301,7 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](../claims/practice-testing-superior-to-restudy.md) [~W]
 - [Science effects differed by country of evaluation, with U.S. studies (g = 0.46) showing smaller effects than Turkish studies (g = 0.96)](../claims/country-moderates-5e-science-effects.md) [~W]
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](../claims/practice-tests-probably-more-effective-than-restudying.md) [+W]
+- [In a model of retrieval practice, each earlier correct answer predicted more later success when the questions were short answer, and slightly more when they were applied, than when they were multiple choice or factual](../claims/successful-difficult-retrieval-greater-future-success.md) [~W]
 
 ## Related Principles
 - [Pretesting (Prequestions Before Study)](pretesting.md)

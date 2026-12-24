@@ -17,7 +17,7 @@ sources:
 # Educator and leadership actions to address inequitable AP STEM offerings: advocacy, recruitment, dual enrollment, and funded leadership review
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article closes with a set of implementable actions for educators confronting the structural inequities its data reveal. Teachers and staff with privileged backgrounds should advocate for systemic changes, since faculty of color bear "cultural taxation" through unpaid equity labor. Schools without AP Physics should establish programs for equal access, existing programs should reflect the school population, collaboration with prior-course teachers can identify prospective students, and dual enrollment with local two-year colleges should be pursued where obstacles cannot be overcome.
@@ -42,7 +42,6 @@ The article closes with a set of implementable actions for educators confronting
 - [Roughly one-in-two Cohort 1 schools versus about one-in-eight Cohort 2 schools offer Calculus BC, AP Biology, AP Chemistry, and at least one AP Physics](../claims/full-ap-stem-combination-one-in-two-versus-one-in-eight.md) [+W]
 - [School size is effectively uncorrelated with the demographic categories of interest, suggesting offering disparities are not school size artifacts](../claims/school-size-uncorrelated-with-demographics-not-artifact.md) [+W]
 - [Second-year AP physics courses show wide parity gaps of 30% and lower between cohorts; total physics parity drops to 52%](../claims/second-year-ap-physics-parity-gaps-30-percent-lower.md) [+W]
-- [Funding dual-enrollment courses at high school campuses addresses transportation-based access inequities](../claims/dual-enrollment-campus-funding-access.md) [+W]
 
 ## Related Strategies
 

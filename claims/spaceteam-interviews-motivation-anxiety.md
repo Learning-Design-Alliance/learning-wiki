@@ -59,3 +59,4 @@ Interview comments from participants in a small study of Spaceteam ESL as a clas
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
 - [Foreign language knowledge influences attention and engagement in digital collaborative environments](foreign-language-knowledge-engagement.md) — related
 - [Learners perceived the Siri and CAPE integration as motivating and an effective tool for speaking development](siri-cape-learners-perceive-motivation-speaking-gains.md) — related
+- [First-year ESL students taught writing online said a discussion board made them more confident about expressing opinions than speaking up in class](discussion-board-lowers-l2-writing-anxiety.md) — related

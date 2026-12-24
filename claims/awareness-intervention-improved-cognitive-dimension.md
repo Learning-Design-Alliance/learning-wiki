@@ -46,3 +46,4 @@ Quasi-experimental pre–post study (no control group) of 287 pupils in Years 4�
 - [Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)](awareness-intervention-small-overall-gain.md) — related
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
 - [The intervention did not significantly change the behavioural dimension of attitudes, with scores slightly decreasing](awareness-intervention-no-behavioural-change.md) — related
+- [Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled gain in perception was not statistically reliable](disability-simulation-outcome-type-moderator-behavior-largest.md) — related

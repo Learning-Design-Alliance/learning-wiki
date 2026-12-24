@@ -17,7 +17,7 @@ sources:
 # Shorter work-aligned certificates as a credential type experiencing renewed market emphasis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 causal, 1 theoretical), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Certificates are described as one type of shorter, work-aligned credential. The paper notes community colleges' "long history in awarding certificates, one type of shorter work-aligned credential that is experiencing a new emphasis in today's market". Certificates serve as the paper's example of how community colleges' existing credentialing infrastructure maps onto the new demand for shorter, competency-focused credentials.
@@ -40,7 +40,6 @@ Certificates are described as one type of shorter, work-aligned credential. The 
 
 ## Claims
 
-- [Changes in the credentialing market have produced demand for shorter credentials focused around job market competencies](../claims/credentialing-market-demand-shorter-competency-credentials.md) [+W]
 - [Year Up may result in little to no change in industry-recognized credential, certificate, or license completion](../claims/year-up-no-effect-credential-completion.md) [-W]
 
 ## Related Elements

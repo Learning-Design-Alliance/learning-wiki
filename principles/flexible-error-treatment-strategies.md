@@ -31,7 +31,7 @@ sources:
 # Employ flexible error treatment strategies matched to objectives, competence, affect, and correction effectiveness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (26 for, 23 mixed) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 8 of 38 report an effect size · 45 claims rest on one study
+> **Evidence** · 50 claims (27 for, 23 mixed) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 8 of 38 report an effect size · 46 claims rest on one study
 
 ## Conditional relationship
 
@@ -175,6 +175,7 @@ Accuracy on the treated form straight after correction, accuracy at a delay, acc
 - [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](../claims/self-correction-improves-efl-pronunciation.md) [+W]
 - [Direct correction produces a large positive effect on learners' accurate use of English articles in delayed post-tests](../claims/direct-correction-large-delayed-effect-english-articles.md) [~W]
 - [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [~W]
+- [Across five controlled studies, second-language writers given written metalinguistic explanation of \"a\" and \"the\" errors used the articles more accurately in new writing than writers given no correction, right away (d = 0.91) and about a month later (d = 0.88)](../claims/metalinguistic-explanation-large-effects-english-articles.md) [+W]
 
 ## Related Principles
 

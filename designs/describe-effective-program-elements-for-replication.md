@@ -17,7 +17,7 @@ sources:
 # Describe the specific elements of an effective program so it can be replicated
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 After an intervention is shown effective, document its specific program elements so practitioners can replicate it. This paper follows that approach: given positive random-assignment results, "this new paper describes the specific elements of the successful program so it can be replicated." The elements documented are those present in the successful BELL summer program.
@@ -37,7 +37,6 @@ After an intervention is shown effective, document its specific program elements
 - Literacy and academic skill retention over the summer
 
 ### Claims
-- [Bell Summer Program Random Assignment Effective](../claims/bell-summer-program-random-assignment-effective.md) [+M]
 
 ## Related Designs
 - 

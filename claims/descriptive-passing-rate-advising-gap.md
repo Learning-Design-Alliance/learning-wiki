@@ -64,3 +64,4 @@ T-test of mean differences (Table 2) between advising and non-advising groups fo
 
 
 ## Related Claims
+- [At-risk business students who chose to come for midterm advising passed more often than those who did not (57.7% vs 33.3%), but the difference was not reliable once GPA and gender were controlled](advising-higher-pass-odds-at-risk-students.md) — possibly the same claim (merge candidate)

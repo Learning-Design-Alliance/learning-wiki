@@ -18,7 +18,7 @@ sources:
 # Five Essential Supports framework for improving student learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (9 for, 2 mixed) · 9 studies (4 associational, 2 design, 1 causal, 1 review, 1 theoretical), `q2` · 0 of 9 report an effect size · 10 claims rest on one study
+> **Evidence** · 9 claims (8 for, 1 mixed) · 8 studies (5 associational, 1 causal, 1 review, 1 design), `q2` · 0 of 8 report an effect size · 8 claims rest on one study
 
 ## Description
 The agenda describes the Consortium's Five Essential Supports framework, in which five dimensions of school organization are "known to be linked to improving student outcomes". Involved families is one of the five essential supports, documented for more than 20 years as linked to advances in student outcomes; supportive environment and ambitious instruction are measured by the annual 5Essentials Survey, whose re-validation showed its measures continue to predict improvement in outcomes. The framework structures both the agenda's research strands and CPS's accountability use of survey results.
@@ -41,15 +41,13 @@ The agenda describes the Consortium's Five Essential Supports framework, in whic
 
 ### Claims
 
-- [Student Reports Safe Supported Challenged Growth](../claims/student-reports-safe-supported-challenged-growth.md) [+M]
-- [Proximity Decided Post Closing Enrollment](../claims/proximity-decided-post-closing-enrollment.md) [~M]
 - [Programs with strong essential supports are more likely to have higher teacher-child interactions and better child attendance than programs with very weak supports](../claims/strong-essentials-linked-class-and-attendance.md) [+W]
 - [Parents offer a unique perspective best captured by a distinct sixth essential, Parent Voice](../claims/parent-voice-distinct-sixth-essential.md) [~W]
 - [Elementary GPA improved more in schools with strong 5Essentials Survey scores, a new outcome beyond the original validation](../claims/elementary-gpa-strong-5essentials-measures.md) [+W]
 - [Yearly high school attendance grew up to 3.55 percentage points more in schools with strong 5Essentials Survey measures than in schools with average scores](../claims/high-school-attendance-strong-5essentials-measures.md) [+W]
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](../claims/family-engagement-linked-better-outcomes.md) [+W]
 - [Family engagement in schools is closely linked to improved student academic achievement, social skills, and fewer behavior issues](../claims/family-engagement-linked-student-outcomes.md) [+W]
 - [Freshman OnTrack rates improved by as much as 3.25 percentage points more in high schools with strong 5Essentials Survey measures](../claims/freshman-ontrack-strong-5essentials-measures.md) [+W]
+- [Illinois high schools that surveys rated stronger on leadership, teacher collaboration, family involvement, supportive climate and ambitious instruction had higher ACT scores and graduation rates, by small margins outside Chicago and larger ones within it](../claims/illinois-high-school-essentials-outcomes-cps.md) [+W]
 
 ## The evidence by question
 - *Are schools strong on several of the five essential supports more likely to improve student learning than schools weak on them?* [Elementary schools strong in three or more of the five essential supports were ten times more likely to substantially improve student math and reading scores (attributed to Bryk et al., 2010)](../claims/schools-strong-three-plus-supports-ten-times-more-likely-improve.md) [+M]

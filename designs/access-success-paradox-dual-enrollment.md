@@ -17,7 +17,7 @@ sources:
 # The access–success paradox and its resolution through embedded support infrastructure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report names the access–success paradox: the assumption "that expanding access to more students who do not typically participate in advanced coursework must necessarily be accompanied by declining success, particularly for the students with the most to gain from expanded opportunity." Policy attention focuses on removing entry barriers while neglecting what enables enrolled students to succeed. OUSD's experience provides the report's answer: open-access dual enrollment can achieve equitable outcomes, but only when vague commitments to student support are transformed into concrete, systematic infrastructure—an embedded adult, continuous monitoring, proactive response to struggles, and structured communication between systems.
@@ -37,7 +37,6 @@ The report names the access–success paradox: the assumption "that expanding ac
 - Equitable participation and success in college coursework while in high school
 
 ### Claims
-- [Ousd Open Access Dual Enrollment High Pass Rates](../claims/ousd-open-access-dual-enrollment-high-pass-rates.md) [+M]
 
 ## Related Designs
 - 

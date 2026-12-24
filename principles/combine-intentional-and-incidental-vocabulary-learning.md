@@ -18,7 +18,7 @@ sources:
 # Combine intentional and incidental vocabulary learning rather than relying on incidental learning alone
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 33 studies (19 causal, 8 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 10 of 33 report an effect size · 29 claims rest on one study
+> **Evidence** · 41 claims (24 for, 15 mixed, 2 against) · 34 studies (20 causal, 8 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 10 of 34 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -156,6 +156,8 @@ Words recognised at the end of a session, words recalled at a delay, words used 
 - [The gloss-giver group made the most favorable vocabulary-learning progress over time compared with the receiver and control groups](../claims/giver-group-most-favorable-progress-over-time.md) [~W]
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](../claims/marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) [+W]
 - [Gloss conditions produce significant time, treatment, and interaction effects on the translation test](../claims/marginal-l1-glosses-translation-test-effects.md) [~W]
+- [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised vocabulary scores in grades 3-5 than the same basal readers alone, with a larger advantage in higher grades](../claims/inductive-vocabulary-model-itbs-vocabulary-effect.md) [+W]
+- [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](../claims/inductive-vocabulary-transfer-reading-comprehension.md) [~W]
 
 ## Related Principles
 - 

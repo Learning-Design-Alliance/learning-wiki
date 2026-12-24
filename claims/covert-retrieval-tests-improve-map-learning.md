@@ -51,4 +51,3 @@ Controlled within-subjects laboratory experiment with 50 undergraduates, each le
 - [Field-independent subjects more accurately reconstruct spatial arrays than field-dependent subjects](field-independent-better-map-feature-placement.md) — related
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
 - [Drawing after learning, both from scratch and with spatial scaffolds, improves absolute monitoring accuracy (calibration) compared with a time-matched mental reactivation control condition](drawing-after-learning-improves-absolute-monitoring-accuracy.md) — related
-- [Covert retrieval practice improves nonverbal map learning relative to additional study](covert-retrieval-improves-map-learning.md) — possibly the same claim (merge candidate)

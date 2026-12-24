@@ -50,5 +50,4 @@ Pearson χ2 test comparing memo prevalence of the Felt like a scientist code acr
 - [Did real research was rare in both conditions and more prevalent in PEPPER, though not practically meaningful](did-real-research-rare-not-practical.md) — related
 - [Students in the CURE-like PEPPER lab and the SALT lab show no statistically significant differences in postsurvey scores on five measured constructs](pepper-salt-no-significant-outcome-differences.md) — related
 - [Exploratory estimated marginal means show no meaningful differential effects of lab condition across demographic groups](no-differential-lab-effects-demographic-groups.md) — related
-- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — a broader claim this one bears on
 - [Under listwise deletion, PEPPER students scored significantly lower than SALT students on the PLIC](plic-negative-effect-listwise-deletion.md) — reports the opposite

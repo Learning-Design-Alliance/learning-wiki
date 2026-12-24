@@ -34,7 +34,7 @@ sources:
 # Longitudinal achievement growth analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 25 claims (22 for, 3 mixed) · 12 studies (10 associational, 1 design, 1 theoretical), `q1`–`q2` · 0 of 12 report an effect size · 25 claims rest on one study
+> **Evidence** · 24 claims (21 for, 3 mixed) · 11 studies (9 associational, 1 design, 1 theoretical), `q1`–`q2` · 0 of 11 report an effect size · 24 claims rest on one study
 
 ## Description
 This principle holds that educators and researchers should use longitudinal data analysis to track how academic achievement for DHH students progresses over time. The article argues that "Longitudinal data analysis is critical to understanding how academic achievement for DHH students progresses over time and where they may need additional support on their academic journey to achieve at the level of their hearing peers." It grounds support decisions in multi-year growth evidence rather than single snapshots.
@@ -68,7 +68,6 @@ This principle holds that educators and researchers should use longitudinal data
 - [Student growth modeling and teacher value-added modeling are complex due to non-random assignment, measurement error, multidimensionality, and covariates](../claims/growth-value-added-modeling-complexity-sources.md) [+W]
 - [Multiple sources of student information can be accumulated to estimate teacher effectiveness](../claims/multiple-sources-accumulate-teacher-effectiveness.md) [+W]
 - [Teacher effects may be heterogeneous across students of differing aptitudes, affecting growth modeling and teacher evaluation](../claims/teacher-effect-heterogeneity-across-aptitudes.md) [+W]
-- [During Phase I reform, a subset of very disadvantaged, racially isolated African-American schools showed weak improvement](../claims/phase-one-weak-gains-disadvantaged-schools.md) [+M]
 - [CPS elementary school productivity improvements stalled after 1997, with no evidence of significant productivity growth since then](../claims/cps-productivity-improvements-stalled-after-1997.md) [+W]
 - [ITBS test form progression systematically influences eighth-grade math gain scores, with Form L-to-M years showing the largest gains and Form K-to-L years the smallest](../claims/itbs-test-form-effects-on-eighth-grade-math-gains.md) [~W]
 - [CPS elementary ITBS scores improved across the 1990s in both reading and math for all age groups, but trend gains flattened after 1998](../claims/cps-itbs-decade-gains-flattened-after-1998.md) [~W]
@@ -300,7 +299,6 @@ The Consortium's academic productivity research uses a value-added approach in w
 
 ### Claims
 
-- [Phase One Weak Gains Disadvantaged Schools](../claims/phase-one-weak-gains-disadvantaged-schools.md) [+M]
 - [CPS elementary school productivity improvements stalled after 1997, with no evidence of significant productivity growth since then](../claims/cps-productivity-improvements-stalled-after-1997.md) [+W]
 - [ITBS test form progression systematically influences eighth-grade math gain scores, with Form L-to-M years showing the largest gains and Form K-to-L years the smallest](../claims/itbs-test-form-effects-on-eighth-grade-math-gains.md) [~W]
 - [CPS elementary ITBS scores improved across the 1990s in both reading and math for all age groups, but trend gains flattened after 1998](../claims/cps-itbs-decade-gains-flattened-after-1998.md) [~W]

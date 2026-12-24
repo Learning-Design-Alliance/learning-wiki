@@ -46,5 +46,4 @@ SEM indirect-effect analysis in the 794-student Macau sample. Table 4 and Figure
 
 ## Related Claims
 - [Grit dimensions exhibited small to large effect sizes with math self-efficacy and engagement dimensions](grit-engagement-effect-sizes-small-to-large.md) — related
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Only perseverance of effort significantly predicted math self-efficacy among Chinese primary school students in Macau](perseverance-predicts-math-self-efficacy-macau.md) — related

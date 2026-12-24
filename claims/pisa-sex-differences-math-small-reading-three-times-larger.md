@@ -126,3 +126,4 @@ Same PISA secondary analysis, Results section. The article reports the average r
 - [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](girls-outperform-boys-ans-overall.md) — reports the opposite
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related
 - [Boys and girls do not differ significantly in mathematics achievement](no-gender-difference-math-achievement.md) — reports the opposite
+- [Girls outscored boys in reading among seventh graders in the comparison group but not among those assigned self-affirmation writing, a result that did not hold in every analysis](self-affirmation-erased-female-reading-advantage.md) — related

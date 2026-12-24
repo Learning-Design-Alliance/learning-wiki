@@ -32,7 +32,7 @@ A supplemental kindergarten literacy curriculum developed by Notari-Syverson, Oâ
 - [No studies meeting WWC evidence standards addressed general reading achievement for Ladders to Literacy](../claims/ladders-to-literacy-no-general-reading-evidence.md) [~W]
 - [Ladders to Literacy shows potentially positive effects on alphabetics, with an average improvement index of +25 percentile points and a domain average effect size of 0.69](../claims/ladders-to-literacy-potentially-positive-alphabetics.md) [+W]
 - [Ladders to Literacy shows potentially positive effects on fluency based on a single non-significant finding with an effect size of 0.72 and an improvement index of +26](../claims/ladders-to-literacy-potentially-positive-fluency.md) [+W]
-- [Segmentation is the only alphabetics outcome the WWC confirmed statistically significant across multiple studies](../claims/segmentation-only-consistently-confirmed-outcome.md) [+W]
+- [In the WWC's recalculation of four Ladders to Literacy studies, effects on kindergartners' segmentation were statistically significant in three studies and effects on blending in two](../claims/segmentation-only-consistently-confirmed-outcome.md) [+W]
 
 ## Related Products and Programmes
 
@@ -74,7 +74,7 @@ Ladders to Literacy is "a supplemental early literacy curriculum published in La
 - [No studies meeting WWC evidence standards addressed general reading achievement for Ladders to Literacy](../claims/ladders-to-literacy-no-general-reading-evidence.md) [~W]
 - [Ladders to Literacy shows potentially positive effects on alphabetics, with an average improvement index of +25 percentile points and a domain average effect size of 0.69](../claims/ladders-to-literacy-potentially-positive-alphabetics.md) [+W]
 - [Ladders to Literacy shows potentially positive effects on fluency based on a single non-significant finding with an effect size of 0.72 and an improvement index of +26](../claims/ladders-to-literacy-potentially-positive-fluency.md) [+W]
-- [Segmentation is the only alphabetics outcome the WWC confirmed statistically significant across multiple studies](../claims/segmentation-only-consistently-confirmed-outcome.md) [+W]
+- [In the WWC's recalculation of four Ladders to Literacy studies, effects on kindergartners' segmentation were statistically significant in three studies and effects on blending in two](../claims/segmentation-only-consistently-confirmed-outcome.md) [+W]
 
 ## Related Elements
 - 

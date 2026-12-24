@@ -23,7 +23,7 @@ sources:
 # To&Through Project
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A public online data tool developed and maintained by the To&Through Project that lets users explore educational attainment rates by Chicago Public Schools school, district, and community area.
@@ -34,7 +34,6 @@ A public online data tool developed and maintained by the To&Through Project tha
 
 ### Claims
 
-- [In the decade or so to 2017, Chicago Public Schools saw large rises in freshman on-track rates (2006 to 2017), graduation, and college enrollment, with the greatest on-track increases among Black and Latino males](../claims/chicago-2006-2017-attainment-indicator-gains.md) [+W]
 
 ## Related Products and Programmes
 

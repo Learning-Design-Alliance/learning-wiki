@@ -58,3 +58,4 @@ Qualitative case study of Jennie, who never spoke one-on-one with a teacher or c
 - [Most interviewed CPS seniors describe senior year as unchallenging and easier than previous years](seniors-describe-senior-year-unchallenging.md) — related
 - [Information barriers disadvantage low-income students in the college transition: bright low-income students miss selective colleges, and mailed information packages raise application and enrollment](college-information-barriers-low-income-students.md) — related
 - [First-generation Native Hawaiian students face financial barriers that can interrupt college persistence, including dropping out over unpaid funding](financial-barriers-native-hawaiian-astronomy-students.md) — related
+- [In interviews, advisors and low-income high school graduates described unmet college costs in the summer before college reopening the decision about whether and where to enrol](financial-informational-barriers-reopen-college-decisions.md) — related

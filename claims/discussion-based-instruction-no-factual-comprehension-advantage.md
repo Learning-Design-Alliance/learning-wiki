@@ -46,5 +46,5 @@ One-way ANOVA on post-treatment factual comprehension scores across four conditi
 
 ## Related Claims
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — related
-- [Instructional Conversations and Literature Logs produce statistically significant positive effects on factual and interpretive story comprehension in a short-term randomized trial with English language learners](ic-ll-significant-story-comprehension-rct.md) — reports the opposite
+- [English language learners given Instructional Conversations and Literature Logs scored higher on factual (0.82) and interpretive (0.80) story comprehension, with only the factual result confirmed as significant in the WWC's text](ic-ll-significant-story-comprehension-rct.md) — reports the opposite
 - [When implemented alone, neither Literature Logs nor Instructional Conversations produced statistically significant comprehension effects, in contrast to the combined intervention](ic-ll-single-component-effects-nonsignificant.md) — related

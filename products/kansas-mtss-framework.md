@@ -24,7 +24,7 @@ A statewide multi-tiered system of support framework developed and implemented b
 
 ### Claims
 - [Schools with formal fidelity-monitoring processes achieved stronger MTSS implementation, and full implementers share leadership, professional development, and integration characteristics](../claims/kansas-mtss-fidelity-monitoring-stronger-implementation.md) [+M]
-- [Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%](../claims/kansas-mtss-schools-advance-implementation-stages.md) [+M]
+- [Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014](../claims/kansas-mtss-schools-advance-implementation-stages.md) [+M]
 
 ## Related Products and Programmes
 

@@ -74,5 +74,4 @@ Descriptive result from Table 1 (female formatted-to-unformatted group: posttest
 - [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) — related
 - [Student interviews indicate the formatted plan demanded more work and time, with mixed perceptions of step helpfulness](interview-perceptions-problem-solving-plan-steps.md) — related
-- [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — related
 - [Gender does not significantly affect students' creative thinking in problem solving](gender-no-effect-creative-thinking-problem-solving.md) — related

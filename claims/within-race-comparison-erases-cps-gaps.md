@@ -37,7 +37,7 @@ John Q. Easton, Stuart Luppescu, Todd Rosenkranz. (2007). 2006 ISAT Reading and 
 
 `q2 · i?` · `associational · r2`
 
-Observational comparison of 2006 ISAT scores disaggregated by race/ethnicity (African-American, Latino, White, Asian) between CPS and the rest of Illinois; no standardized effect size is printed for this summary statement.
+Observational comparison of 2006 ISAT scores disaggregated by race/ethnicity (African-American, Latino, White, Asian) between CPS and the rest of Illinois; the match is not complete: in grade 3 reading, African-American students in CPS still scored 0.27 standard deviations below those in the rest of the state.
 
 > "Our findings show that the big gaps between students in CPS and in the rest of the state disappear when we compare racial/ethnic groups in CPS to their counterparts in the rest of the state."
 
@@ -48,4 +48,3 @@ Observational comparison of 2006 ISAT scores disaggregated by race/ethnicity (Af
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Disaggregating by race and income can show aggregate subgroup gaps largely reflect differing subgroup compositions (hypothetical example)](intersectional-disaggregation-closes-aggregate-gaps-hypothetical.md) — a broader claim this one bears on

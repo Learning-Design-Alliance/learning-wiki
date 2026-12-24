@@ -17,7 +17,7 @@ sources:
 # Practitioner's Guide to Integrating Literacy and Science
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A companion guide listed under Associated Research for this brief, titled "Practitioner's Guide to Integrating Literacy and Science". It serves as the practitioner-facing companion to the research brief, translating the brief's research-based guidance on integrating science and literacy instruction at the elementary level into usable form for educators.
@@ -41,7 +41,6 @@ A companion guide listed under Associated Research for this brief, titled "Pract
 
 - [Integrating science and literacy instruction benefits elementary students](../claims/integrated-science-literacy-instruction-benefits-elementary.md) [+W]
 - [Science and literacy instruction are connected and mutually reinforcing](../claims/science-literacy-instruction-connection-partnership.md) [+W]
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](../claims/integrated-literacy-science-greater-learning-than-separate.md) [+W]
 
 ## Related Elements
 

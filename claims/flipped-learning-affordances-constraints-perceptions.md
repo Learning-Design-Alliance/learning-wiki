@@ -108,4 +108,3 @@ Same thematic analysis of open-ended responses: constraints included needing mor
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
 - [Students reported strengthened self-regulated learning, using instructional videos repeatedly for independent preparation before and during laboratory practice](medifa-self-regulated-learning-videos.md) — related
 - [Students often fail to engage with flipped-classroom pre-class resources or do so only shortly before class, adversely affecting in-class learning activities](students-fail-engage-pre-class-resources.md) — related
-- [There is some evidence, cited by the Guidelines, that students learn more from well-designed video demonstrations](well-designed-video-demonstrations-learning-advantage.md) — related

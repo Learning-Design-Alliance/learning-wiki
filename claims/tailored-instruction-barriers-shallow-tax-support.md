@@ -66,4 +66,3 @@ Survey of perceived barriers found "Pay for staff to carry out tailored instruct
 
 ## Related Claims
 - [Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability](tailored-instruction-preferred-schools-fall-short.md) — related
-- [Increases in school funding can improve student outcomes when funds support the specific needs of students](school-funding-improves-outcomes-when-targeted.md) — related

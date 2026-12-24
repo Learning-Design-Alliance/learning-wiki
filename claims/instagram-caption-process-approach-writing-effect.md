@@ -52,4 +52,3 @@ Quasi-experiment with two classes of thirty Multimedia students at an Indonesian
 - [Indonesian vocational EFL learners taught process writing with video-based mobile learning scored higher on a writing post-test than a class taught conventional process writing](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
 - [Students taught with the Process Approach improved significantly from pre-test to post-test on all essay-writing variables](process-approach-pre-post-gains-experimental.md) — a broader claim this one bears on
 - [Vocational students taught with JiTT through web technologies scored higher in writing than a conventionally taught class, but they had also scored higher at the start](jitt-web-writing-ability-significant.md) — related
-- [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](instagram-captions-improve-descriptive-writing-scores.md) — related

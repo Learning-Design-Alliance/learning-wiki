@@ -50,3 +50,4 @@ Bootstrapped planned contrast from the RCT's ANCOVA analyses (Table 6) comparing
 - [RRR showed no significant benefit for children's story comprehension at the one-year follow-up compared to either SSS or ABC](rrr-no-comprehension-benefit-one-year.md) — reports the opposite
 - [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](rrr-one-year-dialogue-quality-benefit.md) — related
 - [Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)](gender-differences-story-retelling-quality.md) — related
+- [In a three-week pilot with 23 preschoolers, adding animated e-books to printed picture books made no reliable difference to the vocabulary children used when retelling the stories](ebook-vocabulary-growth-both-groups-no-treatment-difference.md) — related

@@ -79,8 +79,7 @@ Preregistered 2 × 2 mixed ANOVA (random 25% vs. random 75% groups) on final acc
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Spacing study trials across sessions without mixing topics improves recall, but mixing adds no further benefit (Experiment 4)](exp4-spacing-without-mixing-improves-recall-mixing-adds-nothing.md) — related
 - [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](covert-retrieval-produces-testing-effect.md) — related
-- [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — related
-- [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](testing-effect-replicates-blocked-order.md) — related
+- [The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely](testing-effect-replicates-blocked-order.md) — related
 - [Testing with feedback enhances overall cued recall more than restudying across obscure facts and Swahili–English word pairs over intervals up to 42 days](testing-with-feedback-enhances-recall-over-restudy.md) — related
 - [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — related
 - [First-test response mode (typed vs. spoken) does not affect delayed final-test performance](first-test-response-mode-no-final-test-effect.md) — related

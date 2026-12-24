@@ -73,3 +73,4 @@ Review synthesis of performance outcomes; it reports "limited effects on learnin
 - [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related
 - [Chatbot-guided feedback SRL improved university students' reflection more than conventional SRL](srl-cgf-improves-reflection.md) — related
 - [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related
+- [Middle-school students' self-reports about generative AI and metacognition showed no reliable association with how they regulated chatbot use or how well they did on science tasks](self-reports-fail-to-predict-llm-regulation.md) — a narrower finding that bears on this claim

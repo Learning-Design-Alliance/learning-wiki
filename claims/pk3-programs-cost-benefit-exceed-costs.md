@@ -84,7 +84,5 @@ The review's compilation of cost-benefit findings (Table 5) reports that reduced
 
 ## Related Claims
 - [Extended Chicago Child-Parent Center participation through second or third grade is associated with higher achievement and lower remedial education than preschool and kindergarten services alone](cpc-extended-intervention-higher-achievement-lower-remediation.md) — related
-- [Cost analyses find community schools return $3 to $15 for every dollar spent](community-schools-return-on-investment.md) — related
 - [Cost-benefit research suggests returns of up to $15 in social value and economic benefits per dollar spent on school-based wraparound services](community-schools-cost-benefit-return.md) — related
-- [Early education investments generate $2 to $17 in returns for every dollar invested, with greater returns as children are followed further in life](early-education-investment-returns-two-to-seventeen-dollars.md) — related
 - [Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3](blended-reach-up-cost-benefit-ratio-12-3.md) — a narrower finding that bears on this claim

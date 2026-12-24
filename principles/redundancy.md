@@ -50,7 +50,7 @@ sources:
 # Redundancy Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (8 for, 16 mixed) · 44 studies (26 causal, 7 quant-synthesis, 7 review, 3 theoretical, 1 associational), `q1`–`q4` · 18 of 44 report an effect size · 6 claims rest on one study
+> **Evidence** · 25 claims (9 for, 16 mixed) · 46 studies (27 causal, 8 review, 7 quant-synthesis, 3 theoretical, 1 associational), `q1`–`q4` · 18 of 46 report an effect size · 7 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,10 @@ The designer's objective is usually understanding that transfers: explaining how
 ## What would revise this model?
 
 The picture rule should weaken if comparisons outside Mayer's programme, with comparable novices and transfer tests, find no cost of verbatim text over narrated animation; the review's reversals for older learners and learner-paced delivery point to where that might happen. The no-picture rule should weaken if spoken plus written words hurt fluent readers on transfer. The expertise rule should be extended, not reversed, by a test of when to withdraw text (the switching rule in the default is a proposal). Studies of live lectures, VR and phone-only video would extend the model to settings it does not yet cover.
+
+## Claims
+
+- [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](../claims/no-interaction-learning-approach-treatment-mode.md) [+W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

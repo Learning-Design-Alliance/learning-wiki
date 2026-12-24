@@ -66,3 +66,4 @@ Secondary analysis of eighth graders in the same 2012 study, whose teachers had 
 
 ## Related Claims
 - [Students using Wayang Outpost earned higher state standardized test (MCAS) scores at year end than matched control students](wayang-higher-mcas-scores.md) — related
+- [Eighth graders whose two weeks of extra mathematics lessons were targeted by reports of the thinking levels they had not mastered scored higher on an algebra test than matched students given the usual extra lessons](wbes-supportive-education-higher-academic-success.md) — related
