@@ -27,11 +27,11 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The Indonesian physics curriculum for Grades 11-12 (Phase F) deliberately streamlines content to essential core materials such as fluid dynamics, thermodynamics, and mechanics of materials, a "less is more" approach designed to free time for intensive project-based activities. [→ Bayu Setiaji 2026](#bayu-setiaji-2024)
+`q1 i?` The Indonesian physics curriculum for Grades 11-12 (Phase F) deliberately streamlines content to essential core materials such as fluid dynamics, thermodynamics, and mechanics of materials, a "less is more" approach designed to free time for intensive project-based activities. [→ Bayu Setiaji 2026](#bayu-setiaji-2026)
 
 ## Evidence
 
-### Bayu Setiaji 2024
+### Bayu Setiaji 2026
 
 Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2026). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. arXiv preprint. [doi:10.48550/arXiv.2604.03326](https://doi.org/10.48550/arXiv.2604.03326)
 

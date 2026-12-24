@@ -13,7 +13,7 @@ source_checked: 2026-12-22
 sources:
   - id: jing-li-2023
     resource: "https://doi.org/10.48550/arXiv.2308.02003"
-    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
+    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
     author: Jing Li, Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: jing-li-2023-2
     resource: "https://doi.org/10.48550/arXiv.2308.02003"
-    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
+    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
     author: Jing Li, Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -44,7 +44,7 @@ sources:
 
 ### Jing Li 2023
 
-Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
+Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
 
 `q2 · i?` · `causal · r2`
 
@@ -54,7 +54,7 @@ Quasi-experimental comparison across sections of a calculus-based introductory E
 
 ### Jing Li 2023 (2)
 
-Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
+Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
 
 `q2 · i?` · `causal · r2`
 

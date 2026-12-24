@@ -34,7 +34,9 @@ sources:
 
 ### Hsieh 2012
 
-Hsieh, P.-H., & Chen, N.-S. (2012). Effects of reflective thinking in the process of designing software on students' learning performances. *The Turkish Online Journal of Educational Technology, 11*(2), 88–99. https://eric.ed.gov/?id=EJ989016`q2 · i?` · `causal · r1`
+Hsieh, P.-H., & Chen, N.-S. (2012). Effects of reflective thinking in the process of designing software on students' learning performances. *The Turkish Online Journal of Educational Technology, 11*(2), 88–99. https://eric.ed.gov/?id=EJ989016
+
+`q2 · i?` · `causal · r1`
 
 Quasi-experimental comparison in a spring 2008 Windows Software Design course: seven lower quiz scorers wrote weekly reflective weblogs; six higher scorers did not. Overall score M=75.58 (experimental) vs 80.86 (control), T=1.95, p=0.08, insignificant at 0.05.
 
