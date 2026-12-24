@@ -1,0 +1,200 @@
+# Clements, Sarama, Baroody, Joswick & Wolfe (2019): preschoolers taught 2-D shape composition
+# one learning-trajectory level at a time, against preschoolers given only target-level puzzles.
+#
+# Recorded: the treatment contrast (g and its regression coefficient), the four Rasch means of
+# Table 1, the moderator nulls, and the far-transfer and field-note findings.
+#
+# The unit randomised was the small group (two to four in each of 15 classrooms), but the article
+# does not print how many groups there were. A cluster family requires that count, so the family
+# is recorded as a randomised trial and the clustering is stated in design_detail and in the ICC.
+#
+# Read from the accepted manuscript on ERIC (ED594902); page and table numbers are its own.
+
+schema_version: 2
+study:
+  key: clements-2019
+  citation: >-
+    Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B. (2019). Evaluating the
+    efficacy of a learning trajectory for early shape composition. American Educational Research
+    Journal, 56(6), 2509–2530.
+  doi: 10.3102/0002831219842788
+  design:
+    family: randomized-controlled-trial
+    design_detail: >-
+      Children within each of 15 prekindergarten classrooms were randomly assigned to small groups, and
+      the two to four groups in each classroom were then randomly assigned to condition: a three-level
+      randomised block design analysed as a cluster randomised trial. The number of groups randomised is
+      not printed. Analysed with a two-level model in Mplus.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+  - claim: teaching-each-trajectory-level-beats-skipping-to-target
+    anchor: clements-2019
+    bearing: supports
+evidence_base:
+  unit: participants
+  size: {value: 145, unit: participants}
+  additional_sizes:
+    - {value: 152, unit: participants, note: "children with parental consent; one was removed at pretest for already scoring at the target level, and six assigned children (2 trajectory, 4 skip) had no valid posttest"}
+    - {value: 15, unit: classes, note: "prekindergarten classrooms, the blocks within which small groups were randomised"}
+  population:
+    description: >-
+      Prekindergarten children in one large public-school district, about 57% male; 58% Caucasian, 14%
+      African American, 12% Hispanic, 7% Asian, 3% Indian/Pacific Islander, 6% other or not reported.
+    age_or_stage: "Prekindergarten (4-year-olds)"
+    age: {min: 3.38, max: 5.8, mean: 4.62, sd: 0.59, unit: years}
+    prior_knowledge: "The abstract says children were at least two trajectory levels below the target level; one child at the target level was removed"
+  context:
+    setting: "Small-group sessions run by trained graduate research assistants, not class teachers"
+    delivery_mode: "In person, small groups, physical pattern-block puzzles"
+    duration: "Five weeks; mean 8.07 sessions (SD 1.51, range 1 to 10) of 8.59 minutes on average"
+  arms:
+    - id: consecutive-levels
+      description: >-
+        Learning-trajectory instruction: puzzles one level above the level the child had shown, adjusted
+        as the child progressed, with scaffolds such as drawing in one internal line and then another.
+      size: {value: 82, unit: participants}
+      delivery: {grouping: small-group, role: add-on, basis: inferred}
+    - id: skip-to-target
+      description: >-
+        Skip-levels instruction: puzzles at the target level (Shape Composer) only, from the first
+        session, without any scaffold that might lower the level of the task. Encouragement and switching
+        to another puzzle at the same level were allowed.
+      size: {value: 63, unit: participants}
+      delivery: {grouping: small-group, role: add-on, basis: inferred}
+      implementation_notes:
+        - "Skips the levels between the child's own and the target; it does not teach the levels in another order"
+        - "The arms differ in adjustment and scaffolding as well as in which levels were taught"
+comparisons:
+  - id: consecutive-vs-skip
+    kind: between-groups
+    index_arm: consecutive-levels
+    reference_arm: skip-to-target
+    description: "Each level taught in turn against the target level only, for an equal amount of instruction."
+observations:
+  - id: shape-composition-posttest
+    comparison_ref: consecutive-vs-skip
+    sample: {value: 145, unit: participants}
+    outcome: &outcome
+      construct: "Composition of two-dimensional shapes"
+      source_language: "shape composition"
+      measure: "Shape-composition subtest of the Research-based Early Maths Assessment (REMA), scored for correctness and strategy"
+      scale: "Rasch measure"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: &time
+      label: "posttest at the end of the instructional period; no delayed test"
+    result:
+      measure_type: hedges_g
+      estimate: 0.55
+      p_value: ".003"
+      model: "Two-level model with posttest as outcome, pretest and condition as predictors"
+      clustering:
+        - {statistic: ICC, level: "small group, posttest, unconditional model", value: 0.24}
+      note: >-
+        Printed as "g = .55"; the article does not say which standard deviation it uses and prints no
+        interval. The p-value is that of the treatment coefficient.
+    moderators:
+      reported:
+        - variable: "Age, gender, ethnicity, time in sessions, and condition by group pretest"
+          relationship: "None was a significant moderator, entered together or separately"
+          source_quote: "None of the child-level moderators, including age, gender, ethnicity, or time in intervention sessions were significant"
+      candidate: []
+    observability: &observed
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    observability_notes: "The article does not say whether testers knew each child's group; assessors and interventionists came from the same pool of graduate assistants."
+    source_quote: "The difference between the treatment and control group represents a substantial effect (g = .55)."
+    source_location: "Results, manuscript p. 16"
+  - id: treatment-coefficient-basic-model
+    comparison_ref: consecutive-vs-skip
+    outcome: *outcome
+    time: *time
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.481
+      p_value: ".003"
+      model: "Basic model: condition and pretest"
+      note: "With age, race, gender and time in intervention added, the coefficient is .500 (p = .007). No standard error or interval is printed."
+    observability: *observed
+    source_quote: "The treatment indicator was also significant (β = .481, p = .003)."
+    source_location: "Results, manuscript p. 16"
+  - &mean
+    id: pretest-mean-consecutive
+    arm_ref: consecutive-levels
+    sample: {value: 82, unit: participants}
+    outcome: *outcome
+    time: {label: "pretest, before instruction"}
+    result:
+      measure_type: mean
+      estimate: -1.89
+      sd: 1.81
+      unit: "Rasch measure"
+      note: "Table 1's caption says the measures are on correctness; the text says they use correctness and process."
+    observability: {population_detail: observed, implementation_detail: observed, outcome_timing: observed, effect_size: unreported}
+    source_quote: "Table 1. Means and standard deviations of Rasch measures on correctness"
+    source_location: "Table 1, manuscript p. 30"
+  - <<: *mean
+    id: pretest-mean-skip
+    arm_ref: skip-to-target
+    sample: {value: 63, unit: participants}
+    result: {measure_type: mean, estimate: -2.14, sd: 2.17, unit: "Rasch measure"}
+  - <<: *mean
+    id: posttest-mean-consecutive
+    time: *time
+    result: {measure_type: mean, estimate: -0.99, sd: 1.41, unit: "Rasch measure"}
+  - <<: *mean
+    id: posttest-mean-skip
+    arm_ref: skip-to-target
+    sample: {value: 63, unit: participants}
+    time: *time
+    result: {measure_type: mean, estimate: -1.92, sd: 2.3, unit: "Rasch measure"}
+  - id: far-transfer-items
+    comparison_ref: consecutive-vs-skip
+    outcome:
+      construct: "Imagining composed and decomposed shapes without manipulatives"
+      source_language: "far transfer"
+      measure: "Two assessment items (9 and 10) using mental imagery, no manipulatives"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: *time
+    result:
+      measure_type: qualitative
+      perspective: researcher
+      finding: >-
+        No reliable difference between the groups; the skip group gained slightly more on item 9
+        (proportions correct .29 to .38, against .32 to .34) and gains were negligible on item 10. No
+        test statistic is printed.
+    observability: {population_detail: observed, implementation_detail: observed, outcome_timing: partial, effect_size: unreported}
+    source_quote: "For the far transfer items, gains were negligible and there were no reliable differences between the groups"
+    source_location: "Results, manuscript p. 16; Table 2, p. 32"
+  - id: frustration-field-notes
+    comparison_ref: consecutive-vs-skip
+    outcome:
+      construct: "Frustration during sessions"
+      source_language: "counter-productive frustration"
+      measure: "Interventionists' field notes, not systematically coded"
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time: {label: "during the instructional sessions"}
+    result:
+      measure_type: qualitative
+      perspective: researcher
+      finding: "Interventionists' notes described more counter-productive frustration in the skip group; the authors plan systematic coding in later work."
+    observability: {population_detail: observed, implementation_detail: observed, outcome_timing: observed, effect_size: unreported}
+    source_quote: "the skip-levels group expressed more counter-productive frustration than the LT group"
+    source_location: "Results, manuscript p. 17"

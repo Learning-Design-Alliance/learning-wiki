@@ -2,7 +2,7 @@
 
 Empirical claims with evidence ratings, sources, and competing views.
 
-**107064 entries** · 0 stable · 107064 in review · 0 drafts
+**107065 entries** · 0 stable · 107065 in review · 0 drafts
 
 ---
 
@@ -42003,6 +42003,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end](peripheral-teacher-tutoring-contributions.md) - In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end
 * [In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](students-focus-on-concrete-assignment-content-in-videos.md) - In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections
 * [In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures](coaching-improves-psychological-wellbeing.md) - In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures
+* [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) - In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start
 * [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) - In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally
 * [In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size](vimap-acceleration-spirals-continuous-change.md) - In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size
 * [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and one of the two noted better communication on later attempts](second-go-feedback-iteration-simulation.md) - In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and one of the two noted better communication on later attempts
