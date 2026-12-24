@@ -32,9 +32,11 @@ IGNORE_EXACT = {".nojekyll", "CNAME"}
 
 
 def gh_pages_files(branch: str) -> set[str]:
-    subprocess.run(
-        ["git", "fetch", "origin", branch], cwd=WIKI_ROOT, check=True, capture_output=True
-    )
+    # The branch's newest commit only, into its tracking ref: CI checks out one commit of main and has no such ref.
+    shallow = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=WIKI_ROOT, capture_output=True, text=True)
+    depth = ["--depth", "1"] if shallow.stdout.strip() == "true" else []
+    subprocess.run(["git", "fetch", *depth, "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}"],
+                   cwd=WIKI_ROOT, check=True, capture_output=True)
     # -z: NUL-separated, unquoted paths. Without it, git wraps any path containing
     # non-ASCII bytes (accented letters, curly quotes, ™, etc. — common in this wiki's
     # filenames) in a quoted, backslash-escaped string, which silently breaks any

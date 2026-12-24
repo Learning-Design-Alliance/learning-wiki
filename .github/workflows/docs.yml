@@ -32,9 +32,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
+      # One commit is enough: nothing in the build reads history, and fetching all of it took 12 minutes (2026-12-24).
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -60,34 +59,6 @@ jobs:
       # below removes them; this says what went.
       - name: Report files this deploy removes from gh-pages
         run: python3 scripts/find_orphaned_pages.py | tee -a "$GITHUB_STEP_SUMMARY"
-
-      # The open PR previews live on gh-pages under pr-preview/ (pr-preview.yml) and
-      # are not part of this build, so they are copied into it before the deploy
-      # replaces the published tree.
-      # Only previews of PRs that are still open. This step used to copy every folder
-      # under pr-preview/, so the previews the broken remove-preview job left behind
-      # (pr-12 to pr-30, pr-141, pr-165: every PR long closed) were carried into every
-      # deploy. Measured 2026-11-02 by site-size.json: 2,985 MB of a 3,689 MB site.
-      - name: Carry the open PR previews over
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json number --jq '.[].number')
-          size() { du -sb "$1" | cut -f1; }
-          for n in $open; do
-            if git cat-file -e "origin/gh-pages:pr-preview/pr-$n" 2>/dev/null; then
-              # A full preview is as large as the site itself. On 2026-12-23 one open PR's preview took
-              # the site from 770 MB to 1,519 MB and stopped two deploys. The site always goes first:
-              # a preview that would take it past 850 MB is left out, and comes back when its PR is pushed to.
-              git archive origin/gh-pages "pr-preview/pr-$n" | tar -x -C site
-              if [ "$(size site)" -gt 850000000 ]; then
-                rm -rf "site/pr-preview/pr-$n"
-                echo "::warning title=PR preview dropped::pr-preview/pr-$n does not fit beside the site under GitHub Pages' limit; this deploy leaves it out."
-              else
-                echo "carried pr-preview/pr-$n"
-              fi
-            fi
-          done
 
       # GitHub Pages publishes sites up to 1 GB. Measured 2026-10-27: 625 MB, of which the
       # long tail is 371 MB and Pagefind 113 MB, about 12 KB a long-tail page. Past 850 MB
@@ -115,29 +86,14 @@ jobs:
             echo "::warning title=Site near the GitHub Pages limit::The site is ${mb} MB of 1000 MB. Plan the long tail's move off GitHub Pages (CLAUDE.md, The site and the generated files)."
           fi
 
-      # keep_files: false replaces the published tree with this build. It was true,
-      # to keep the previews, and so kept every page ever renamed or deleted as well:
-      # the published site only grew (2026-10-10). Not `mkdocs gh-deploy`, which
-      # force-replaces the branch history.
-      # The action clones gh-pages, then pushes many minutes later. A PR preview written in between
-      # makes GitHub refuse the push (2026-12-24), so a refused push is tried once more on a fresh clone.
-      - name: Deploy to GitHub Pages
-        id: publish
-        continue-on-error: true
-        uses: peaceiris/actions-gh-pages@329bcc8f12caed2cefe5a5b80781499a6f3b361b  # v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./site
-          keep_files: false
-          # The custom domain lives in gh-pages/CNAME. keep_files: false replaces the branch,
-          # so without this every deploy deleted it and the domain fell back to a 404.
-          cname: wiki.learningdesignalliance.org
-
-      - name: Deploy to GitHub Pages, second try
-        if: steps.publish.outcome == 'failure'
-        uses: peaceiris/actions-gh-pages@329bcc8f12caed2cefe5a5b80781499a6f3b361b  # v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./site
-          keep_files: false
-          cname: wiki.learningdesignalliance.org
+      # Replaces the published tree with this build, so renamed and deleted pages do not accumulate, and carries over the previews of
+      # PRs still open (never those of closed ones: on 2026-11-02 they were 2,985 MB of a 3,689 MB site). A third-party action did this
+      # until 2026-12-24 and took 80 minutes; publish_site.sh says why that broke deploys.
+      - name: Publish to GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json number --jq '.[].number')
+          scripts/publish_site.sh site wiki.learningdesignalliance.org $open

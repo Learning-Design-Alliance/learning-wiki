@@ -5,6 +5,13 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · Deploys publish in under a minute instead of 80
+
+- **A deploy failed and the next waited three hours.** The publishing action empties a checkout with `git rm -r *`, which takes 75 minutes at 300,000 files. A PR preview written to gh-pages in that window made GitHub refuse
+  the push, twice in one run. `scripts/publish_site.sh` replaces it: it builds the new tree straight from the site folder without checking the branch out, adds the open PRs' previews from the branch as it stands at that moment, and
+  repeats a refused push on the newer branch. Timed locally at 150,000 files: 25 seconds.
+- The deploy also fetches one commit instead of all history (12 minutes).
+
 ## 2026-12-24 · Unused claims placed by the wiki's own links, and general claims compared with their sources
 
 - **The graph predicts where a claim belongs; words alone do not do as well.** Every topic-page link of 2,500 claims was hidden. Text found the right page among its first three for 54% of them, text and links
