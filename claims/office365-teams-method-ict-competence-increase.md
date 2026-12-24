@@ -45,7 +45,7 @@ Pedagogical experiment at Kamyanets-Podilskyi National University with masters o
 
 
 ## Related Claims
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related
 - [Blended learning professional development produces significantly higher gain means in ICT knowledge (TK, TPK, TCK, TPACK) than traditional training for in-service science teachers](blended-pd-higher-tpack-gains-than-traditional.md) — related
 - [Pre-service teachers' attitudes towards ICT (in education) and ease of use positively impact their ICT competence for educational practice](attitudes-ease-of-use-impact-ict-competence.md) — related
 - [Using the developed CoCalc method produced statistically significant differences in professional competency formation levels between experimental and control groups of pre-service mathematics teachers after the forming stage](cocalc-method-significant-competency-gains.md) — related

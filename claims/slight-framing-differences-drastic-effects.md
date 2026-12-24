@@ -45,7 +45,7 @@ Authors' summary of the quasi-experiment's condition contrast on transfer gains.
 
 
 ## Related Claims
-- [Instructors preferred the drawing-focused framing practice that was less effective than the control condition](instructors-prefer-less-effective-draw-framing.md) — possibly the same claim (merge candidate)
+- [Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition](instructors-prefer-less-effective-draw-framing.md) — possibly the same claim (merge candidate)
 - [Model-focused framing prompts yield higher transfer learning gains than business-as-usual, while drawing-focused prompts yield lower gains than the control condition](model-framing-higher-transfer-gains-draw-lower.md) — possibly the same claim (merge candidate)
 - [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — a broader claim this one bears on
 - [The editorial reports that a meta-analysis of 53 primary studies found CSCL collaboration scripts had a non-significant positive effect on motivation, countering criticism that scripts harm motivation](cscl-scripts-motivation-non-significant-meta-analysis.md) — a broader claim this one bears on

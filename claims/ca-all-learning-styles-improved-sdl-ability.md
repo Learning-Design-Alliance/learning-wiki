@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.19030/cier.v4i5.4235"
     title: "Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831. [doi:10.19030/cier.v4i5.4235](https://doi.org/10.19030/cier.v4i5.4235)"
     author: "Orawiwatnakul, W., & Wichadee, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` CA students in all four learning styles had significantly higher self-rated self-directed learning ability at post-test than at pre-test in one uncontrolled pre-post study. [→ Orawiwatnakul 2011](#orawiwatnakul-2011)
+`q1 i?` CA students in all four learning styles had significantly higher self-rated self-directed learning ability at post-test than at pre-test in one uncontrolled pre-post study. [→ Orawiwatnakul 2011](#orawiwatnakul-2011)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831. [doi:10.19030/cier.v4i5.4235](https://doi.org/10.19030/cier.v4i5.4235)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Learning-style subgroup t-tests of SDL questionnaire scores for the CA group (activist t=4.57, pragmatist t=3.74, theorist t=3.92, reflector t=2.91, all p≤.02). The article concludes "CA students in all learning styles gained higher self-directed ability at a significant level"; no effect sizes are printed.
 

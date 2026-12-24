@@ -40,7 +40,6 @@ The video project is the key component of a cross-cultural communication course:
 - self-assessment and reflection
 
 ### Claims
-- [Positive Student Response Cross Cultural Activities](../claims/positive-student-response-cross-cultural-activities.md) [+M]
 
 ## Related Patterns
 - 

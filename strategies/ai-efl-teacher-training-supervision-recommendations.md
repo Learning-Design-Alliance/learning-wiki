@@ -40,7 +40,7 @@ The article's implications and recommendations for EFL educators, administrators
 
 ## Claims
 
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](../claims/teacher-constraints-responsible-ai-integration.md) [+W]
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](../claims/teacher-constraints-responsible-ai-integration.md) [+W]
 
 ## Related Strategies
 

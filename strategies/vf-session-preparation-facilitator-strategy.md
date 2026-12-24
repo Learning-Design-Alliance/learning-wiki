@@ -44,7 +44,7 @@ The article's design recommendations for video-feedback sessions emphasize the f
 
 - [Residents reported discomfort being videotaped and watched in groups, and facilitators struggled to link video feedback with theoretical references](../claims/vf-real-consultations-challenges-discomfort-theory-linkage.md) [+W]
 - [Residents perceived video-based feedback with real consultations as beneficial for self-perception, peer feedback, patient-centered approach and reflective practice](../claims/vf-real-consultations-perceived-benefits-themes.md) [+W]
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](../claims/vad-stress-psychological-safety-threat.md) [~W]
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](../claims/chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) [+W]
 

@@ -24,7 +24,7 @@ ITAS is a conversational analytics agent that helps instructors and content deve
 ### Claims
 
 - [The analytics agent surfaced a Module 2 dead zone — students stopping around the 42-minute lecture mark where exercises ended — and the instructor revised the exercise set in response](../claims/itas-dead-zone-finding.md) [+M]
-- [Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system](../claims/itas-behavioral-archetypes.md) [+M]
+- [A one-semester tutoring system pilot with five graduate students showed four patterns of use (self-directed, tutor-reliant, late engager and passive consumer), one of them detected only by the analytics agent](../claims/itas-behavioral-archetypes.md) [+M]
 - [In deployment, 13% of sampled LLM agent responses were faulty and 37% very useful, with response quality improving over weeks of use](../claims/llm-agent-response-quality-evaluation.md) [+W]
 
 ## Related Products and Programmes

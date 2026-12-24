@@ -49,6 +49,6 @@ SEM mediation analysis (MLR estimation) in the quasi-experiment; the model showe
 - [AI-assisted pair programming significantly increased undergraduate intrinsic motivation compared to individual programming, with outcomes comparable to human–human pair programming](ai-assisted-pair-programming-increases-intrinsic-motivation.md) — related
 - [AI-assisted pair programming significantly reduced programming anxiety compared to individual programming](ai-assisted-pair-programming-reduces-programming-anxiety.md) — related
 - [Students in human–human pairs reported more collaboration and social presence than students working with an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — related
-- [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](msr-mediation-ai-interaction-outcomes.md) — related
+- [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](msr-mediation-ai-interaction-outcomes.md) — related
 - [Self-efficacy and motivation partially mediate the negative relationship between thoughtless GenAI use and self-directed learning, including a sequential SE→MOV pathway](se-mov-partial-mediation-tuga-sdl.md) — related
 - [AI-assisted pair programming groups outperformed both individual and human–human pair groups on programming performance](ai-assisted-pair-programming-outperforms-on-performance.md) — related

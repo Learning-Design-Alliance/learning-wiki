@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1136/postgradmedj-2020-138100"
     title: "Coughlan C, Nafde C, Khodatars S, Jeanes AL, Habib S, Donaldson E, Besi C, Kooner GK. (2021). COVID-19: lessons for junior doctors redeployed to critical care. Postgraduate Medical Journal. https://doi.org/10.1136/postgradmedj-2020-138100"
     author: Coughlan C, Nafde C, Khodatars S, Jeanes AL, Habib S, Donaldson E, Besi C, Kooner GK
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Early work suggests in situ simulation for staff managing critically ill COVID-19 patients can identify safety issues and optimise workflow. [→ Coughlan C 2021](#coughlan-c-2021)
+`q1 i?` Early work suggests in situ simulation for staff managing critically ill COVID-19 patients can identify safety issues and optimise workflow. [→ Coughlan C 2021](#coughlan-c-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Coughlan C, Nafde C, Khodatars S, Jeanes AL, Habib S, Donaldson E, Besi C, Kooner GK. (2021). COVID-19: lessons for junior doctors redeployed to critical care. Postgraduate Medical Journal. https://doi.org/10.1136/postgradmedj-2020-138100
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
-The article reports, citing early work (reference 41), that in situ simulation in the ICU setting "can identify safety issues and optimise workflow"; no effect size or study details are printed in this article.
+This article, a set of lessons from doctors at one London hospital, tested nothing itself. It reports, citing one early paper (reference 41), that in situ simulation in the ICU setting "can identify safety issues and optimise workflow"; no effect size or study details are printed in this article.
 
 > "Early work suggests that in situ simulation for staff responsible for managing patients who are critically ill with COVID-19 can identify safety issues and optimise workflow."
 

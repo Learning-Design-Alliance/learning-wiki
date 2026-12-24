@@ -49,7 +49,7 @@ The review reports, from a Chinese study of first-year medical students in an ex
 - [Large group size (4-5 members) limited individual participation and may have inflated self-assessed confidence](large-group-size-limited-participation-confidence.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
-- [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
+- [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [Despite generational familiarity with technology, students uniformly requested more familiarization with VR hardware and free exploration before managing a virtual patient](students-requested-vr-hardware-familiarization.md) — related
 - [Table-top VSRT interferometer labs give undergraduates hands-on, intuitive understanding of aperture synthesis without Fourier-transform mathematics](vsrt-labs-intuitive-aperture-synthesis-undergraduates.md) — related
 - [Students favour video-recorded experiments as a supplementary tool for pre-lab preparation rather than as a replacement for the real exercise](video-favoured-for-prelab-preparation-not-replacement.md) — related

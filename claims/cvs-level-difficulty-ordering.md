@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases"
-description: "Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases"
+title: "Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four"
+description: "Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four"
 id: cvs-level-difficulty-ordering
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-015-9344-y"
     title: "Joep van der Graaf, Eliane Segers, Ludo Verhoeven. (2015). Scientific reasoning abilities in kindergarten: dynamic assessment of the control of variables strategy. Instr Sci 43:381–400. https://doi.org/10.1007/s11251-015-9344-y"
     author: Joep van der Graaf, Eliane Segers, Ludo Verhoeven
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s11251-015-9344-y"
     title: "Joep van der Graaf, Eliane Segers, Ludo Verhoeven. (2015). Scientific reasoning abilities in kindergarten: dynamic assessment of the control of variables strategy. Instr Sci 43:381–400. https://doi.org/10.1007/s11251-015-9344-y"
     author: Joep van der Graaf, Eliane Segers, Ludo Verhoeven
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases
+# Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Levels were accurately ordered with subsequent levels more difficult (Ht = .84, strong ordering). [→ Joep van der Graaf 2015](#joep-van-der-graaf-2015)
-`q2 i?` Correctly designed experiments decreased significantly with level, with Level 1 easiest and Levels 3 and 4 not differing significantly. [→ Joep van der Graaf 2015 (2)](#joep-van-der-graaf-2015-2)
+`q1 i?` Levels were accurately ordered with subsequent levels more difficult (Ht = .84, strong ordering). [→ Joep van der Graaf 2015](#joep-van-der-graaf-2015)
+`q1 i?` Correctly designed experiments decreased significantly with level, with Level 1 easiest and Levels 3 and 4 not differing significantly. [→ Joep van der Graaf 2015 (2)](#joep-van-der-graaf-2015-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Joep van der Graaf, Eliane Segers, Ludo Verhoeven. (2015). Scientific reasoning abilities in kindergarten: dynamic assessment of the control of variables strategy. Instr Sci 43:381–400. https://doi.org/10.1007/s11251-015-9344-y
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Mokken scale analysis using the manifest invariant item ordering method on per-level scores of 45 kindergartners showed the levels ordered accurately by difficulty, with the item-ordering coefficient indicating "strong ordering" (Ht = .84).
 
@@ -55,7 +55,7 @@ Mokken scale analysis using the manifest invariant item ordering method on per-l
 
 Joep van der Graaf, Eliane Segers, Ludo Verhoeven. (2015). Scientific reasoning abilities in kindergarten: dynamic assessment of the control of variables strategy. Instr Sci 43:381–400. https://doi.org/10.1007/s11251-015-9344-y
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Repeated-measures ANOVA with Level as within-subjects factor and gender as between-subjects factor on experiment correct scores; gender had no effect. Post-hoc analyses showed performance higher on Level 1 than any other level and higher on Level 2 than Levels 3 and 4, while Levels 3 and 4 did not differ significantly.
 

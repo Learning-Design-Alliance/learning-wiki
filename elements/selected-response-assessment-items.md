@@ -93,7 +93,7 @@ Other common item-writing mistakes cut across formats: unclear wording (leaving 
 - [No significant difference in item discrimination index or point biserial correlation between ChatGPT 3.5 and human-generated MCQs](../claims/chatgpt-35-human-item-discrimination-no-difference.md) [~W]
 - [Multiple-choice question scores may not fully represent medical students' overall performance](../claims/mcq-scores-limited-assessment-scope.md) [-W]
 - [Blind expert assessment of GPT-4-generated MCQs found the majority valid as exam questions, with problematic-question rates varying by field](../claims/gpt4-blind-assessment-majority-valid.md) [~W]
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](../claims/humans-outperform-chatgpt-mcq-quality.md) [~W]
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](../claims/humans-outperform-chatgpt-mcq-quality.md) [~W]
 - [Most reviewed studies (5 of 8) demonstrated that LLMs can produce MCQs valid for medical exams](../claims/llm-mcq-generation-majority-valid.md) [+W]
 - [Chat-GPT generated more valid physiology MCQs than Bard and Bing, but at a lower difficulty level](../claims/chatgpt-more-valid-lower-difficulty-than-bard-bing.md) [~W]
 - [A post-search study found no significant difference in item difficulty between AI- and human-generated MCQs, but higher discriminatory power for human questions](../claims/laupichler-difficulty-equal-discrimination-human-higher.md) [~W]

@@ -107,7 +107,7 @@ This pattern is scoped to a course-length or unit-length span with a final score
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Experimental-group students outperformed control-group students on post-test feedback literacy after CEA implementation](../claims/cea-improved-feedback-literacy.md) [+M]
+- [Vocational college English students who used ChatGPT with an e-portfolio rated their feedback literacy higher at post-test than students using a conventional e-portfolio, though they also started higher](../claims/cea-improved-feedback-literacy.md) [+M]
 - [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](../claims/ca-pbi-higher-portfolio-scores.md) [~M]
 - [In the practice portfolio, only \"Discussion on basic care and literature\" was statistically below the 0.7 quality threshold](../claims/portfolio-items-below-threshold.md) [~M]
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](../claims/eportfolios-show-conceptualisation-practicality-application.md) [+M]

@@ -50,7 +50,7 @@ Bias-corrected Bootstrap mediation testing in the SEM study (229 valid responses
 - [Perceived AI empowerment is positively associated with university students' trust in AI and their dependence on GenAI](perceived-ai-empowerment-positively-associated-trust-genai-dependence.md) — related
 - [Perceived AI threat is negatively associated with university students' trust in AI and their dependence on GenAI](perceived-ai-threat-negatively-associated-trust-genai-dependence.md) — related
 - [Reliance, trust, and dependency are distinct constructs requiring separate measurement from AI-literacy totals](reliance-trust-dependency-separate-constructs.md) — related
-- [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](msr-mediation-ai-interaction-outcomes.md) — related
+- [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](msr-mediation-ai-interaction-outcomes.md) — related
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](sem-genai-dependence-positive-paths-creativity.md) — related
 - [Polychronicity moderates the relationships between effective AI use, AI over-reliance, and learning outcomes](polychronicity-moderates-ai-use-learning-relationships.md) — related
 - [Hedonic appeal, not trust, carries the indirect path from trace exposure to performance overestimation, consistent with a processing-fluency account](hedonic-appeal-mediates-overestimation.md) — related

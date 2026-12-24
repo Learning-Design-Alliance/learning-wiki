@@ -42,7 +42,7 @@ The article's implementable recipe: use a simple, clinician-familiar model whose
 ## Claims
 
 - [Medical students answered more cardiovascular knowledge questions correctly after optional access to an LPM-based e-learning environment than before, in an uncontrolled pre-post test](../claims/lpm-ele-improves-cvs-knowledge-questions.md) [+W]
-- [Medical students across years received a model-based cardiovascular e-learning environment positively](../claims/lpm-ele-positive-student-feedback.md) [+W]
+- [Medical students rated a model-based cardiovascular e-learning environment favourably and asked for more clinical cases, fewer abbreviations and less information per page](../claims/lpm-ele-positive-student-feedback.md) [+W]
 - [Baseline (pre-exposure) question performance improved between iterations of the environment, attributed by the authors to more senior student cohorts](../claims/baseline-improvement-between-iterations.md) [~W]
 
 ## Related Strategies

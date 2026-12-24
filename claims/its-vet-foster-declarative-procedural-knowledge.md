@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intelligent Tutoring Systems in VET foster declarative and procedural knowledge
-description: Intelligent Tutoring Systems in VET foster declarative and procedural knowledge
+title: "Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups"
+description: "Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups"
 id: its-vet-foster-declarative-procedural-knowledge
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Intelligent Tutoring Systems in VET foster declarative and procedural knowledge
+# Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The reviewed evidence indicates intelligent tutoring systems foster both declarative and procedural knowledge in vocational education settings. [→ Deutscher 2026](#deutscher-2026)
+`q2 i?` Studies of intelligent tutoring systems in vocational education generally report gains in test scores and hands-on performance, mostly from designs with no comparison group. [→ Deutscher 2026](#deutscher-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Deutscher, V., Thomann, H., Zlatkin-Troitschanskaia, O., Weyland, U., Abele, S.,
 
 `q2 · i?` · `review · r3`
 
-The review's qualitative synthesis of effectiveness across the 26 studies reports that "Intelligent Tutoring Systems foster declarative and procedural knowledge". Findings were synthesized qualitatively with descriptive statistics and effect sizes where available; no aggregate effect estimate is printed.
+The review's qualitative synthesis of effectiveness across the 26 studies reports that "Intelligent Tutoring Systems foster declarative and procedural knowledge". The results section rests this on pre-experimental studies: Chang et al. (2015) found higher test scores and hands-on performance after a remedial tutoring system in one group tested before and after, and Rattanakha et al. (2025) reported only descriptive means. No aggregate effect estimate is printed.
 
 > "Intelligent Tutoring Systems foster declarative and procedural knowledge; AI chatbots show promising effects on self-regulation and task performance."
 
@@ -48,7 +48,7 @@ The review's qualitative synthesis of effectiveness across the 26 studies report
 - [AI chatbots in VET show promising effects on self-regulation and task performance](ai-chatbots-vet-self-regulation-task-performance.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — a broader claim this one bears on
 - [AI in VET is predominantly implemented through behaviorist or cognitively oriented instructional designs emphasizing drill-and-practice and adaptive feedback, while approaches fostering learner agency and critical reflection remain underrepresented](ai-vet-behaviorist-designs-learner-agency-underrepresented.md) — related
-- [Intelligent Extended Reality interventions in VET show consistent positive effects on procedural competence, practical skills, and learner motivation](ixr-vet-positive-effects-procedural-motivation.md) — related
+- [Studies of intelligent extended reality in vocational training mostly report gains in practical skills, knowledge, or motivation, but the randomised trials disagree](ixr-vet-positive-effects-procedural-motivation.md) — related
 - [A systematic literature review of intelligent tutoring systems asserts, citing one source, that students in personalized learning environments outperform peers in standardized settings](personalized-learning-outperforms-standardized-settings.md) — related
 - [Anderson's structured cognitive tutoring systems and Papert's constructionist approach embody contrasting positions on control and learner agency](anderson-papert-comparative-models-control-agency.md) — related
 - [Viewers-only analysis shows positive effects on declarative and contextual knowledge](viewers-only-positive-effects-declarative-contextual.md) — related

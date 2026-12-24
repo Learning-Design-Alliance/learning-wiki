@@ -48,6 +48,6 @@ The review's cognitive-category synthesis, citing a systematic review by Silvera
 
 ## Related Claims
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
-- [A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
+- [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Medical students in a flipped competency-based curriculum frequently report planning and reflection strategies but rarely report monitoring strategies during pre-class independent learning](medical-students-srl-planning-reflection-over-monitoring.md) — related
 - [Low-prior-knowledge students struggle to deploy key self-regulatory processes during learning](low-prior-knowledge-students-struggle-self-regulation.md) — related

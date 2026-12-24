@@ -46,6 +46,6 @@ Review synthesis across the 19 included studies targeting low-SES preschoolers: 
 
 ## Related Claims
 - [Most tablet-based DGBL interventions in preschool settings improve young children's mathematical performance](tablet-dgbl-preschool-math-mostly-effective.md) — a broader claim this one bears on
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](prior-math-ability-mixed-moderator.md) — related
 - [Children from low-SES families were more negatively affected by COVID-19 school closures than children from high-SES families](covid-closures-low-ses-students-more-affected.md) — related
 - [COVID-19 widened the socio-economic performance gap on average, deteriorating more among disadvantaged students, significantly in mathematics and science](covid-widened-socio-economic-performance-gap.md) — related

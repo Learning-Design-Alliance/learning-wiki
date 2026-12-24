@@ -45,8 +45,8 @@ The review's synthesis of the included studies reports that with integrated virt
 
 
 ## Related Claims
-- [Gamified virtual reality learning environments were more motivating, engaging, and interactive than traditional learning environments](gamified-vr-more-motivating-engaging-interactive-than-traditional.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A systematic review concludes that students found gamified virtual reality more motivating, engaging, and interactive than traditional learning, mostly from subjective measures](gamified-vr-more-motivating-engaging-interactive-than-traditional.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — a narrower finding that bears on this claim
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Virtual reality use in TEPBLL positively boosted students' motivation, supporting a self-determination theory interpretation](vr-projects-boost-motivation-sdt.md) — related

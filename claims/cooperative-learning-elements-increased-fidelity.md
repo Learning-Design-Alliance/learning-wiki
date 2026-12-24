@@ -46,7 +46,7 @@ Wilcoxon-Rank test on the validated cooperative learning questionnaire in the sa
 
 ## Related Claims
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — a broader claim this one bears on
-- [CCCT participation improved prospective teachers' attitudes towards cooperativeness (g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
+- [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
 - [Students' positive attitudes toward cooperative learning strategies increased progressively during the study](positive-attitudes-cooperative-learning-increased-progressively.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](cooperative-learning-increases-self-approach-goals.md) — related

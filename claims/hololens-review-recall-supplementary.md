@@ -48,5 +48,5 @@ Qualitative interview study of 12 first-year medical students; thematic analysis
 - [Students perceived that HoloLens increased engagement, but immersion was fragile and contingent on technical reliability and physical comfort](hololens-engagement-fragile-immersion.md) — related
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](hololens-value-depends-on-implementation.md) — related
 - [Students reported that HoloLens made anatomy spatially intelligible but not fully realistic, describing holograms as simplified or cartoon-like](hololens-spatial-intelligibility-not-realism.md) — related
-- [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
+- [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [The authors argue that HoloLens-based mixed reality, by superimposing holograms onto the real world rather than isolating users, preserves haptic feedback and instructor interaction unlike fully immersive VR](mr-hololens-real-world-superimposition-argument.md) — related

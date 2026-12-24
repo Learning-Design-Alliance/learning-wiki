@@ -44,7 +44,7 @@ The article recommends overcoming the dichotomy between decorative and instructi
 - [No significant difference in aesthetic or affective ratings between the aesthetic and the classroom experiment picture for the spectrum topic](../claims/spectrum-topic-no-significant-ap-cep-difference.md) [~W]
 - [Related decorative pictures do not enhance transfer performance in either experiment (null results for correctness and metacognitive monitoring)](../claims/related-decorative-pictures-no-transfer-effect.md) [~W]
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [~S]
-- [Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items](../claims/related-pictures-improve-metacognitive-monitoring-exp2.md) [~W]
+- [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](../claims/related-pictures-improve-metacognitive-monitoring-exp2.md) [~W]
 
 ## Related Strategies
 

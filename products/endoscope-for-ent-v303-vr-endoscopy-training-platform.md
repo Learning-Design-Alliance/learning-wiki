@@ -28,7 +28,7 @@ A mixed-reality otorhinolaryngology endoscopy training platform developed by Zha
 - [VR-based training yields higher overall training satisfaction than model simulation](../claims/vr-training-higher-satisfaction.md) [+W]
 - [VR-based training yields higher objective structured endoscopic skills scores than model simulation](../claims/vr-training-higher-endoscopic-skills-scores.md) [+W]
 - [Knowledge-examination gains from VR training are domain-specific](../claims/vr-knowledge-gains-domain-specific.md) [~W]
-- [Transfer of VR training gains to real clinical practice remains unconfirmed](../claims/vr-training-transfer-unconfirmed.md) [~W]
+- [A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified](../claims/vr-training-transfer-unconfirmed.md) [~W]
 
 ## Related Products and Programmes
 -

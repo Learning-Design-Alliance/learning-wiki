@@ -67,7 +67,7 @@ Interview coding of heatmap rationales: most teachers reported finding the heatm
 - [Teachers ranked all whole class visualizations higher than any of the equity visualizations despite the equity visualizations' role in prompting equity reflections](teachers-prefer-whole-class-visualizations.md) — related
 - [Students find reflective prompts accompanied by visual elements more actionable and easier to interpret than plain-text prompts](visual-prompts-more-actionable-than-plain-text.md) — related
 - [Students avoided metaphorical visualizations they perceived as childish or insufficiently rigorous, signaling disciplinary legitimacy concerns even when the tools could help them](legitimacy-disciplinary-identity-resistance.md) — related
-- [Several teachers found the eBooks not user friendly, citing issues with images covering the text.](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related
+- [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related
 - [Students strongly prefer qualitative tree visualizations over quantitative radar charts of classroom collaboration](students-prefer-qualitative-tree-over-radar.md) — related
 - [Teachers perceived OUA as useful and easy to use, with positive cognitive evaluations suggesting low academic resistance](teachers-perceive-oua-useful-easy.md) — related
 - [Teachers used student performance and progress data at individual, class, and school levels, often presented via color-coded dashboard visualizations](digital-data-types-teachers-use.md) — related

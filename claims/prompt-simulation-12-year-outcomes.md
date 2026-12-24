@@ -46,7 +46,7 @@ The article cites PROMPT as evidence that simulation-based education using maste
 
 ## Related Claims
 - [Multidisciplinary simulation training for shoulder dystocia reduced neonatal brachial plexus injury rates (RR 0.37), but the effect declined over time](shoulder-dystocia-simulation-brachial-plexus-reduction.md) — related
-- [Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries](probe-training-brachial-plexus-injury-decrease.md) — related
+- [After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries](probe-training-brachial-plexus-injury-decrease.md) — related
 - [Annual obstetric emergency team training may reduce brachial plexus injury at birth, with low certainty evidence from cohort studies and a non-significant RCT result](obstetric-team-training-reduces-brachial-plexus-injury.md) — related
 - [Among shoulder dystocia cases, the risk of permanent brachial plexus birth injury was significantly lower after simulation training (43.5% vs 6.0%)](sd-cases-bpbi-risk-lower-post-training.md) — related
 - [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related

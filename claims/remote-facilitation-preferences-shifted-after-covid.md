@@ -84,4 +84,4 @@ Post-COVID studies involving remote facilitation only, reported in the Results: 
 ## Related Claims
 - [Student expectations that TAs facilitate high-quality interactions peaked during emergency remote teaching (51.6%) compared with pre-COVID (30.7%) and post-COVID (42.7%) periods](ta-interaction-expectations-peaked-during-ert.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related

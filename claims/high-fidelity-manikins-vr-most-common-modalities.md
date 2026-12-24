@@ -46,9 +46,9 @@ The review's synthesis of Table 3 modality data across the 30 included studies. 
 
 ## Related Claims
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related
 - [Manikins show anatomical discrepancies against human imaging data, yet may still support effective skill acquisition, suggesting educational fidelity can matter more than anatomical replication](anatomical-discrepancy-does-not-preclude-skill-acquisition.md) — related

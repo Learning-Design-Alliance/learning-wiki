@@ -141,7 +141,6 @@ The founding cognitive load paper. It argues that conventional problem solving b
 - [CLT-based instructional design is applied to very high element interactivity material (per Pollock, Chandler, & Sweller)](clt-design-very-high-element-interactivity.md) — related
 - [Incorporating interacting elements into a diagrammatic schema reduces cognitive load and enhances understanding](diagrammatic-schema-reduces-load-enhances-understanding.md) — a narrower finding that bears on this claim
 - [Understanding depends on the degree of interaction among elements of information](understanding-depends-on-element-interaction.md) — related
-- [Segmentation of instructional videos enhances learning outcomes](segmentation-enhances-video-learning.md) — a narrower finding that bears on this claim
 - [Higher interactivity in educational videos is associated with more time on-task and improved knowledge outcomes, but excessive interaction demands degrade learning](video-interactivity-time-on-task-mixed.md) — a narrower finding that bears on this claim
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](flipped-learning-video-overload-caution.md) — a narrower finding that bears on this claim
 - [Requiring computer-based data analysis after smartphone experiments poses extraneous cognitive load that may hinder physics learning](smartphone-experiment-data-analysis-extraneous-load.md) — a narrower finding that bears on this claim

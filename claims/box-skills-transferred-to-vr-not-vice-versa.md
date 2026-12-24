@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system
-description: Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system
+title: "In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back"
+description: "In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back"
 id: box-skills-transferred-to-vr-not-vice-versa
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1111/vsu.14201"
     title: "Hottmann NM , Fransson BA . (2025). Effects of short‐course virtual reality or video‐box training on basic laparoscopic skills and simulated surgical performance in veterinary students. Veterinary Surgery. https://doi.org/10.1111/vsu.14201"
     author: "Hottmann NM , Fransson BA "
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system
+# In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Based on between-group post-training score comparisons, basic skills trained on the box system were transferable to the VR system, but not vice versa. [→ Hottmann NM  2025](#hottmann-nm-2025)
+`q3 i?` Based on between-group post-training score comparisons, basic skills trained on the box system were transferable to the VR system, but not vice versa; the exception was VR intracorporeal suturing, where the VR group scored higher (p = .03). [→ Hottmann NM  2025](#hottmann-nm-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hottmann NM , Fransson BA . (2025). Effects of short‐course virtual reality or video‐box training on basic laparoscopic skills and simulated surgical performance in veterinary students. Veterinary Surgery. https://doi.org/10.1111/vsu.14201
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Inference drawn in the discussion from the randomized study's between-group post-training comparisons, used to assess skill transferability. The article states "the basic skills acquired by training on the box system were transferable to the VR system."
+Twelve veterinary students were randomised to box or VR training. After training, the box group scored higher on all four box tasks (p from < .01 to .04), and the groups did not differ on VR peg transfer, pattern cutting or ligature loop. The transfer conclusion is the authors' inference from these comparisons in a very small sample. The article states "the basic skills acquired by training on the box system were transferable to the VR system."
 
 > "Based on these results, the basic skills acquired by training on the box system were transferable to the VR system, but not vice versa."
 

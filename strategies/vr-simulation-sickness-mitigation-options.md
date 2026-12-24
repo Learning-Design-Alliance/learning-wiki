@@ -43,7 +43,7 @@ The study employed three mitigation techniques to minimize simulation sickness: 
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](../claims/ncpr-vr-low-simulator-sickness.md) [+W]
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](../claims/vr-sickness-minimal-unchanged.md) [+W]
 - [Most participants prefer the physical simulator over VR, and post-exposure simulator sickness moves from minimal to significant symptoms in VR, driven mainly by three participants](../claims/pfs-preference-simulator-sickness-vr.md) [+W]
-- [Reported barriers to the VR session include headset ergonomics and occasional motion sickness](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [+W]
+- [Medical students who answered a survey after a VR anatomy session named headset ergonomics and occasional motion sickness as drawbacks](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [+W]
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](../claims/3d-vr-mild-transient-cybersickness.md) [+W]
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](../claims/ivr-motion-sickness-negligible-minority-discomfort.md) [+W]
 

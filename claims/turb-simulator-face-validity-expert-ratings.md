@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s00345-026-06441-x"
     title: "Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x"
     author: Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Fourteen experts rated bladder geometry supporting resectoscope ergonomics and suitability for training basic TURB skills at 3.71 ± 0.47 each, visual feedback at 3.64 ± 0.63, and ureteric orifice/bladder neck location lowest at 3.07 ± 0.73. [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
+`q1 i?` Fourteen experts rated bladder geometry supporting resectoscope ergonomics and suitability for training basic TURB skills at 3.71 ± 0.47 each, visual feedback at 3.64 ± 0.63, and ureteric orifice/bladder neck location lowest at 3.07 ± 0.73. [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Face validity questionnaire for the TURB simulator completed by fourteen expert endourologists at EUREP 2025, reported as descriptive means with standard deviations. The article states "Mean scores were 3.71 ± 0.47 for bladder geometry supporting resectoscope ergonomics" and 3.71 ± 0.47 for basic TURB skills training; bladder surface texture scored 3.21 ± 0.80.
 

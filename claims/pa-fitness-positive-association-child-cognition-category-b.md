@@ -49,7 +49,7 @@ Systematic review synthesis of 64 included studies on cognition/learning/brain, 
 
 ## Related Claims
 - [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — a narrower finding that bears on this claim

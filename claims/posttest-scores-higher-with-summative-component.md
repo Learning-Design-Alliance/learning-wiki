@@ -45,5 +45,5 @@ Second two-way ANOVA comparing post-test scores between years with Group as the 
 
 
 ## Related Claims
-- [Embedding a summative component in online formative assessment doubled improvement scores (19% vs 38.5%, p < 0.0001)](summative-component-doubles-improvement-scores.md) — possibly the same claim (merge candidate)
+- [A student cohort whose online formative cases came with mandatory graded mini-tests improved about twice as much as the previous year's voluntary-use cohort (38.5% vs 19%)](summative-component-doubles-improvement-scores.md) — possibly the same claim (merge candidate)
 - [Seventh graders using ASSISTments significantly outperformed comparison students on year-end MCAS scores after adjusting for prior-year scores](assistments-year-long-use-raises-mcas-scores.md) — related

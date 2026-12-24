@@ -43,10 +43,10 @@ Game performance test on a basketball half-court immediately after learning, in 
 > "Further analysis indicated that when the content complexity was low, students achieved equal game performance scores whatever the levels of presentation speed ( p > 0.05). However, for contents with medium and high complexity, students achieved higher game performance scores with a low presentation speed than with a normal presentation speed (medium complexity: p < 0.001, d = 1.3; high complexity: p < 0.001, d = 1.7)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA degrees of freedom (1,19 and 2,38) fit a repeated-measures design, not the between-subjects design with 120 students that the methods describe, and a "non-significant" effect of complexity is printed with p < 0.01. The pairwise d values do agree with the means and SDs in Table 1.
 
 ## Related Claims
-- [Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — related
+- [Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — related
 - [Slow video presentation speed produces more efficient learning (game performance per unit mental effort) for medium and high complexity content, with no difference for low complexity content](slow-speed-learning-efficiency-complexity-interaction.md) — related
 - [The speed × content complexity interaction is significant for all three outcome measures (mental effort, game performance, learning efficiency)](speed-complexity-interaction-omnibus.md) — related
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](video-animation-features-student-perspectives.md) — related

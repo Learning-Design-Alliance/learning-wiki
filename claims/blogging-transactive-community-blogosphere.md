@@ -45,7 +45,7 @@ Editorial summary of Alterman and Larusson's extended theoretical and empirical 
 
 
 ## Related Claims
-- [The three groups exhibited three distinct collaboration forms—a centralized model, loosely coordinated collaboration, and balanced and regulated collaboration—with group 3 showing the highest regulative-action percentage (40% during synthesis)](three-discourse-patterns-across-groups.md) — related
+- [In one graduate class session, three student groups drawing on individual syntheses collaborated in three ways: led by one student, loosely coordinated, or balanced and regulated](three-discourse-patterns-across-groups.md) — related
 - [Component frequencies: elaboration, other transactivity and expert authority are frequent; multiple justification, personal positioning and questioning are rare](openness-component-frequency-pattern.md) — related
 - [Communication and coordination costs of transactive activities can annul the benefit of sharing cognitive load in a group](transactive-costs-annul-load-sharing-benefit.md) — related
 - [The more a CSCL practice requires transactive application of knowledge, the better that knowledge is learned](transactive-knowledge-application-improves-learning.md) — related

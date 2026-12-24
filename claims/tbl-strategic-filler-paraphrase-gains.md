@@ -45,7 +45,7 @@ Qualitative observation of strategic-competence activities (impromptu speech wit
 Problems in the article itself, found on checking this page against it: The four competency means do not add up to the printed overall means (pre 8.20 + 3.05 + 3.25 + 2.90 = 17.40 against 16.85; post 17.60 + 7.15 + 7.25 + 6.90 = 38.90 against 39.10), though the test is described as made up of these four competencies.
 
 ## Related Claims
-- [L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies](l1-interference-errors-fossilization-risk.md) — related
+- [One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization](l1-interference-errors-fossilization-risk.md) — related
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — related
 - [Students typing spontaneously paraphrased rather than self-explained, and paraphrasing correlated only with verbatim learning](spontaneous-typed-paraphrase-dominance-verbatim-only.md) — related
 - [Theme-based blended learning is associated with a statistically significant pre/post gain in overall oral performance (η² = 0.960) among Egyptian EFL university students](tbl-oral-performance-overall-gain.md) — related

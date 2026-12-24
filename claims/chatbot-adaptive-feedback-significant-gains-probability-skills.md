@@ -46,7 +46,7 @@ A quasi-experimental study of 48 third-year secondary students randomly divided 
 
 ## Related Claims
 - [Among recall, understanding and application, the chatbot group's most notable improvement was in application skills (mean = 72.3)](chatbot-application-skill-largest-gain-mean-72-3.md) — a narrower finding that bears on this claim
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Students taught with the Progressive Inquiry Model and a chatbot scored higher than a traditionally taught group on all four deep understanding dimensions, with 17% (application) to 44% (interpretation) of variance associated with group](pim-chatbot-dimension-effect-sizes.md) — related
 - [Female students outperformed male students on post-test performance after using generative chatbots](chatbot-female-students-outperformed-males-post-test.md) — related
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related

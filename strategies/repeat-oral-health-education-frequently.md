@@ -39,7 +39,7 @@ Because improved behavior, attitude and hygiene were temporary, the article reco
 ## Claims
 
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](../claims/behavior-attitude-gains-not-sustained.md) [+M]
-- [Experiential learning oral health education produced statistically significant better oral hygiene than traditional lecturing at 6 months, but not at 18 months](../claims/el-better-hygiene-than-tl-at-6-months.md) [+M]
+- [Children whose teachers ran a three-month experiential oral health program after a dentist's lecture had better oral hygiene at 6 months than children given only the lecture, but not at 18 months](../claims/el-better-hygiene-than-tl-at-6-months.md) [+M]
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](../claims/gingivitis-caries-no-group-differences.md) [+M]
 - [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](../claims/rr-ohe-behavior-hygiene-gains.md) [+M]
 - [One-time OHE produced significant but limited improvements: knowledge and gingivitis-prevention behavior improved but oral cancer prevention behavior and oral hygiene status did not](../claims/one-time-ohe-limited-effects.md) [+M]

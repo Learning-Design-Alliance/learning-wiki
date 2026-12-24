@@ -110,7 +110,7 @@ The pattern is scoped to training what learners notice and how they interpret cl
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Video-based professional development positively affects classroom interactions and assessment practices](../claims/vbpd-positive-effects-classroom-interactions.md) [+M]
+- [A review of assessment professional development cites one study reporting positive effects of video-based professional development on classroom interactions and assessment practices](../claims/vbpd-positive-effects-classroom-interactions.md) [+M]
 - [Experienced teachers can deduce student engagement profiles from visual observation, while beginning teachers struggle](../claims/experienced-teachers-deduce-engagement-profiles-visually.md) [+M]
 - [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](../claims/expert-teachers-interpret-classroom-phenomena-better.md) [+M]
 - [An expert appraisal workshop of an early VER prototype by twenty international experts stressed the importance of annotation to connect rubric and video](../claims/expert-workshop-stressed-annotation-importance.md) [+W]

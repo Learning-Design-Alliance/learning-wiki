@@ -125,7 +125,7 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — pre-questions and pretests are a well-studied activation format with errorful-generation benefits.
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the schema-theoretic foundation for why activation matters.
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — activated schemas free working-memory capacity for new learning
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [Helping students make connections between prior knowledge and the texts they read is among the practices most consistently related to student growth](prior-knowledge-text-connections-related-to-growth.md) — related

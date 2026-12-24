@@ -46,12 +46,12 @@ In the same study, the content comprehension sub-section of the Content Specific
 
 ## Related Claims
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
-- [Viewing captioned instructional videos significantly improves EFL learners' vocabulary acquisition compared to viewing without captions.](captions-improve-vocabulary-acquisition-efl.md) — related
+- [EFL undergraduates in a class that watched captioned instructional videos scored higher on vocabulary tests than a class that watched the same videos without captions](captions-improve-vocabulary-acquisition-efl.md) — related
 - [Viewing instructional videos improves EFL learners' language proficiency regardless of whether captions are present.](video-viewing-improves-proficiency-regardless-captions.md) — related
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — related
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
 - [The no-captions control group also improved significantly in listening comprehension over the treatment period](control-group-listening-gains-without-captions.md) — related
-- [EFL learners perceive captioned instructional videos as helpful for vocabulary acquisition but not as a distraction to comprehension.](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
+- [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
 - [Adding comprehension questions to self-study videos did not significantly raise combined knowledge-test scores in an inverted classroom, while instructing students to prepare in pairs did](instructions-outweigh-material-inverted-classroom.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-06725-7"
     title: "Elgheit Rehab E. Abo, Nashat Nagwa. (2025). Bringing theory to life: integrating case-based learning in applied physiology for undergraduate physiotherapy education. BMC Medical Education. https://doi.org/10.1186/s12909-025-06725-7"
     author: Elgheit Rehab E. Abo, Nashat Nagwa
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the same cohort, end-of-semester applied physiology grades rose from the first-semester TTMs period to the fourth-semester combined CBL-and-TTMs period in a pre-post comparison without a separate comparison group, with the minimum grade rising from 2.0 to 7.5 out of 10 and the median from 8.5 to 10.0. [→ Elgheit Rehab E. Abo 2025](#elgheit-rehab-e-abo-2025)
+`q1 i?` In the same cohort, end-of-semester applied physiology grades rose from the first-semester TTMs period to the fourth-semester combined CBL-and-TTMs period in a pre-post comparison without a separate comparison group, with the minimum grade rising from 2.0 to 7.5 out of 10 and the median from 8.5 to 10.0. [→ Elgheit Rehab E. Abo 2025](#elgheit-rehab-e-abo-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Elgheit Rehab E. Abo, Nashat Nagwa. (2025). Bringing theory to life: integrating case-based learning in applied physiology for undergraduate physiotherapy education. BMC Medical Education. https://doi.org/10.1186/s12909-025-06725-7
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Wilcoxon signed-rank comparison of the same cohort's first-semester (TTMs) and fourth-semester (hybrid) grades; Table 5 reports Z = −11.668, P < 0.001, median 8.5 vs 10.0. No standardised effect size printed.
+Wilcoxon signed-rank comparison of the same cohort's first-semester (TTMs) and fourth-semester (hybrid) grades; Table 5 reports Z = −11.668, P < 0.001, median 8.5 vs 10.0. The two semesters covered different content and there was no control group, which the authors say may have confounded the comparison. No standardised effect size printed.
 
 > "Although the maximum grades were the same between the two methods of teaching (10), the minimum grade was 2 out of 10 when applied physiology was taught through the TTMs in the first semester, compared to a minimum grade of 7.5 out of 10.0 with the integration of CBL with TTMs in the fourth semester."
 

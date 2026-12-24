@@ -40,7 +40,6 @@ A concrete implementation recipe drawn from content analysis of user feedback: "
 ## Claims
 
 - [Preregistration trainees and newly qualified pharmacists reported high usability and positive perceptions of an interactive clinical avatar simulation as a learning tool](../claims/avatar-simulation-positive-usability-perceptions.md) [+W]
-- [Newly qualified pharmacists were more undecided than preregistration trainees about whether the avatar simulation developed practice skills and allowed theory application](../claims/newly-qualified-pharmacists-less-agreeable-avatars.md) [~W]
 
 ## Related Strategies
 

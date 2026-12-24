@@ -30,7 +30,7 @@ A set of validated instruments used in health-professions education to assess ev
 ### Claims
 - [All but seven of the 20 included studies reported using valid and reliable instruments, including the Fresno test, Berlin questionnaire, and EBP competence questionnaire](../claims/validated-instruments-used-in-most-studies.md) [+M]
 - [Flipped-classroom EBM training produced significantly higher Fresno test scores than traditional lecture-based EBM training in medical technology interns](../claims/fresno-test-higher-flipped-ebm-medical-technology.md) [+M]
-- [The SAFT shows excellent test-retest and inter-rater reliability for total scores](../claims/saft-excellent-reliability.md) [+M]
+- [The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists](../claims/saft-excellent-reliability.md) [+M]
 - [SAFT total scores increase significantly after an interactive educational intervention, with a moderate effect size](../claims/saft-responsive-to-change.md) [+M]
 - [Blended-learning and didactic EBM courses produced no difference in EBM competency measured with the Berlin tool in graduate medical students](../claims/blended-vs-didactic-ebm-berlin-no-difference.md) [+M]
 

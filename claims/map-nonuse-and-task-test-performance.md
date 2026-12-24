@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nearly a third of students never used the navigation map and overall task-test performance was mediocre
-description: Nearly a third of students never used the navigation map and overall task-test performance was mediocre
+title: "Seven of 22 students never opened the navigation map in a hypermedia lesson, and the mean task-test score was 57.7 out of 100"
+description: "Seven of 22 students never opened the navigation map in a hypermedia lesson, and the mean task-test score was 57.7 out of 100"
 id: map-nonuse-and-task-test-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Nearly a third of students never used the navigation map and overall task-test performance was mediocre
+# Seven of 22 students never opened the navigation map in a hypermedia lesson, and the mean task-test score was 57.7 out of 100
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -64,4 +64,4 @@ Task-test outcomes in the same study: the mean score was 57.7 out of 100, and th
 
 
 ## Related Claims
-- [Greater use of the navigation map is associated with less relevant searching in a hypermedia learning task](map-use-negative-search-correlation.md) — related
+- [Among 22 students using a hypermedia lesson, more navigation-map use went with somewhat less relevant searching but with higher orientation and access ratios](map-use-negative-search-correlation.md) — related

@@ -45,4 +45,4 @@ Across the qualitative dataset of simulation sessions studied, the authors chara
 
 
 ## Related Claims
-- [Observed differentiation took place mainly through student independence and working pace, with lesson goals largely the same across groups](implementation-differentiation-independence-pace.md) — related
+- [In four observed lessons of a trial grouping students by learning strategies, differentiation was mostly in students' independence and working pace, not in lesson goals](implementation-differentiation-independence-pace.md) — related

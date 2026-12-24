@@ -67,12 +67,12 @@ Meta-analysis of three samples (n = 585) from two studies for attention performa
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — related
 - [In-classroom physical activity breaks show no significant effect on children's test anxiety](icpab-no-effect-test-anxiety.md) — related
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — a broader claim this one bears on
-- [Classroom-based physical activity breaks improve study-approach variables (motivation, organization, flexibility, concentration) and reduce anxiety, with no change in didactic material development or attitude towards school](active-breaks-improve-study-approach-qas.md) — related
+- [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](active-breaks-improve-study-approach-qas.md) — related
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — related
 - [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — reports the opposite
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — related

@@ -45,5 +45,5 @@ Single pretest-post-test study included in the review (Canada, n = 134); Table 1
 
 
 ## Related Claims
-- [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](ece-improves-clinical-skills.md) — a broader claim this one bears on
+- [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — a broader claim this one bears on
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](llm-digital-patient-improves-history-taking-rct.md) — related

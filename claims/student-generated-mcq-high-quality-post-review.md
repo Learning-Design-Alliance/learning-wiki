@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3205/zma000988"
     title: "Wagener S, Möltner A, Tımbıl S, Gornostayeva M, Schultz J-H, Brüstle P, Mohr D, Vander Beken A, Better J, Fries M, Gottschalk M, Günther J, Herrmann L, Kreisel C, Moczko T, Illg C, Jassowicz A, Müller A, Niesert M, Strübing F, Jünger J. (2015). Development of a competency-based formative progress test with student-generated MCQs: Results from a multi-centre pilot study. GMS Zeitschrift für Medizinische Ausbildung 32(4):Doc46. [doi:10.3205/zma000988](https://doi.org/10.3205/zma000988)"
     author: Wagener S, Möltner A, Tımbıl S, Gornostayeva M, Schultz J-H, Brüstle P, Mohr D, Vander Beken A, Better J, Fries M, Gottschalk M, Günther J, Herrmann L, Kreisel C, Moczko T, Illg C, Jassowicz A, Müller A, Niesert M, Strübing F, Jünger J.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After expert post-review, student-generated MCQs for the competency-based progress test were of very high quality: of the 118 student-written items in the 144-item test (26 were written by instructors), 3 were corrected and 4 excluded. [→ Wagener S 2015](#wagener-s-2015)
+`q1 i?` After expert post-review, the authors judged the student-generated MCQs for the competency-based progress test to be of very high quality, though too difficult: of the 118 student-written items in the 144-item test (26 were written by instructors), 3 were corrected and 4 excluded. [→ Wagener S 2015](#wagener-s-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Wagener S, Möltner A, Tımbıl S, Gornostayeva M, Schultz J-H, Brüstle P, Mohr D, Vander Beken A, Better J, Fries M, Gottschalk M, Günther J, Herrmann L, Kreisel C, Moczko T, Illg C, Jassowicz A, Müller A, Niesert M, Strübing F, Jünger J. (2015). Development of a competency-based formative progress test with student-generated MCQs: Results from a multi-centre pilot study. GMS Zeitschrift für Medizinische Ausbildung 32(4):Doc46. [doi:10.3205/zma000988](https://doi.org/10.3205/zma000988)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating statistical values and content. The authors conclude the trained students' drafting "led to MCQs of a very high quality", with 5 corrected and 4 excluded items out of 144. Of the 5 corrected items, 3 were student-written and 2 instructor-written; all 4 excluded items were student-generated. The 144 items included 26 written by instructors; 140 MCQs remained in the analysis.
+Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating statistical values and content. The authors conclude the trained students' drafting "led to MCQs of a very high quality", with 5 corrected and 4 excluded items out of 144. Of the 5 corrected items, 3 were student-written and 2 instructor-written; all 4 excluded items were student-generated. The 144 items included 26 written by instructors; 140 MCQs remained in the analysis. The authors add that the difficulty of the student-generated MCQs was too high (P = 0.496 across all academic levels).
 
 > "The drafting of MCQs by trained students based on the blueprint led to MCQs of a very high quality, which is confirmed by the low number of corrected (5) and excluded (4) MCQs out of the 144 questions in the post-review."
 
@@ -47,6 +47,6 @@ Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating 
 
 ## Related Claims
 - [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](students-cover-118-of-144-blueprint-items.md) — related
-- [Medical students can write cognitively challenging MCQs: 74% of student-generated pathology MCQs required application or analysis](student-mcqs-majority-application-analysis.md) — a broader claim this one bears on
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
+- [Medical students can write cognitively challenging MCQs: 74% of the expert-rated student pathology MCQs, drawn from those peers rated better, required application or analysis](student-mcqs-majority-application-analysis.md) — a broader claim this one bears on
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related

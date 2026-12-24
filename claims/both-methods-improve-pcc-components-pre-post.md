@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3389/fpubh.2024.1510620"
     title: "Cortés-Rodríguez, López-Rodríguez, Roman, Granero-Molina, Fernández-Sola and Hernández-Padilla. (2024). Effect of two teaching methods on nursing students' acquisition of patient-centered communication competence in older people care: a cluster randomized trial. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2024.1510620"
     author: Cortés-Rodríguez, López-Rodríguez, Roman, Granero-Molina, Fernández-Sola and Hernández-Padilla
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Cortés-Rodríguez 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-07)
 
 ## Subclaims
-`q3 i?` Within each intervention group, the proportion of students achieving benchmarks for knowledge, self-efficacy, skills, and overall competence rose significantly from pre-test to post-test (McNemar p < 0.05). [→ Cortés-Rodríguez 2024](#cortes-rodriguez-2024)
+`q1 i?` Within each intervention group, the proportion of students achieving benchmarks for knowledge, self-efficacy, skills, and overall competence rose significantly from pre-test to post-test (McNemar p < 0.05). [→ Cortés-Rodríguez 2024](#cortes-rodriguez-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Cortés-Rodríguez, López-Rodríguez, Roman, Granero-Molina, Fernández-Sola and Hernández-Padilla. (2024). Effect of two teaching methods on nursing students' acquisition of patient-centered communication competence in older people care: a cluster randomized trial. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2024.1510620
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-McNemar tests compared pre-test and post-test benchmark attainment within each group; e.g., overall competence rose from 1 (2%) to 35 (55%) in the standardized patient simulation group and from 2 (3%) to 33 (53%) in the role-play group, with "statistically significant improvement" (p < 0.05).
+McNemar tests compared pre-test and post-test benchmark attainment within each group; e.g., overall competence rose from 1 (2%) to 35 (55%) in the standardized patient simulation group and from 2 (3%) to 33 (53%) in the role-play group, with "statistically significant improvement" (p < 0.05). There was no untrained comparison group, so this change cannot be separated from retesting.
 
 > "The results showed a statistically significant improvement in the three components of the competence as well as on overall patient-centered communication in older people care competence in both intervention groups (p < 0.05)."
 

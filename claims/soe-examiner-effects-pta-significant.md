@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Examiner effects on total SOE scores were significant for pure tone audiometry (p = 0.001) but not for rhinomanometry (p = 0.078)
-description: Examiner effects on total SOE scores were significant for pure tone audiometry (p = 0.001) but not for rhinomanometry (p = 0.078)
+title: "In a structured oral ENT examination without examiner calibration, total scores differed between examiners for pure tone audiometry (p = 0.001) but not significantly for rhinomanometry (p = 0.078)"
+description: "In a structured oral ENT examination without examiner calibration, total scores differed between examiners for pure tone audiometry (p = 0.001) but not significantly for rhinomanometry (p = 0.078)"
 id: soe-examiner-effects-pta-significant
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s00106-025-01687-0"
     title: "Günther S.I., Lüdke T., Polk M.-L., Zahnert T., Neudert M. (2025). Competence-oriented assessment: the structured oral examination. HNO. https://doi.org/10.1007/s00106-025-01687-0"
     author: Günther S.I., Lüdke T., Polk M.-L., Zahnert T., Neudert M.
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Examiner effects on total SOE scores were significant for pure tone audiometry (p = 0.001) but not for rhinomanometry (p = 0.078)
+# In a structured oral ENT examination without examiner calibration, total scores differed between examiners for pure tone audiometry (p = 0.001) but not significantly for rhinomanometry (p = 0.078)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` A one-way ANOVA of 2023-cohort scores showed significant between-examiner differences for PTA (F = 3.789; p = 0.001) but not for RMM (F = 1.905; p = 0.078), indicating examiner effects held for one format only. [→ Günther S.I. 2025](#gunther-si-2025)
+`q2 i?` A one-way ANOVA of 2023-cohort scores showed significant between-examiner differences for PTA (F = 3.789; p = 0.001) but not for RMM (F = 1.905; p = 0.078); with both formats combined, examiners also differed (F = 5.033; p < 0.001). [→ Günther S.I. 2025](#gunther-si-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Günther S.I., Lüdke T., Polk M.-L., Zahnert T., Neudert M. (2025). Competence-oriented assessment: the structured oral examination. HNO. https://doi.org/10.1007/s00106-025-01687-0
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
-One-way ANOVA on 2023-cohort total scores by eight examiners; the article's own wording: "jedoch Unterschiede für RTA (F = 3.789; p = 0.001)" while "keine Unterschiede für RMM (F = 1.905; p = 0.078)"; Tukey post-hoc showed one pairwise difference, P5 vs P1 (p = 0.0287).
+One-way ANOVA on 2023-cohort total scores by eight examiners; the article's own wording: "jedoch Unterschiede für RTA (F = 3.789; p = 0.001)" while "keine Unterschiede für RMM (F = 1.905; p = 0.078)"; Tukey post-hoc showed one pairwise difference, P5 vs P1 (p = 0.0287). Each examiner tested different students, so the differences may partly reflect the students.
 
 > "Getrennt nach Befunden ergaben sich keine Unterschiede für RMM (F = 1.905; p = 0.078), jedoch Unterschiede für RTA (F = 3.789; p = 0.001). Im Tukey-Post-hoc-Test zeigte sich ein Unterschied zwischen P5 und P1 (p = 0.0287);"
 

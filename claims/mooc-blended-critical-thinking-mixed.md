@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity
-description: MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity
+title: "A nursing class taught with MOOC-based blended teaching gained more than a face-to-face class on four of seven self-reported critical thinking dispositions, but less on open mindedness and systemic capacity"
+description: "A nursing class taught with MOOC-based blended teaching gained more than a face-to-face class on four of seven self-reported critical thinking dispositions, but less on open mindedness and systemic capacity"
 id: mooc-blended-critical-thinking-mixed
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1097/MD.0000000000024829"
     title: "Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S. (2021). Massive Open Online Courses-based blended versus face-to-face classroom teaching methods for fundamental nursing course. Medicine. https://doi.org/10.1097/MD.0000000000024829"
     author: Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1097/MD.0000000000024829"
     title: "Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S. (2021). Massive Open Online Courses-based blended versus face-to-face classroom teaching methods for fundamental nursing course. Medicine. https://doi.org/10.1097/MD.0000000000024829"
     author: Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity
+# A nursing class taught with MOOC-based blended teaching gained more than a face-to-face class on four of seven self-reported critical thinking dispositions, but less on open mindedness and systemic capacity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean changes favoring the blended group were significant for truth seeking, analytical ability, critical thinking self-confidence, and inquisitiveness (all P < .001). [→ Cao W 2021](#cao-w-2021)
-`q3 i?` Improvements in open mindedness and systemic capacity were significantly inferior in the blended group, and cognitive maturity showed no significant difference between groups. [→ Cao W 2021 (2)](#cao-w-2021-2)
+`q2 i?` Mean changes favoring the blended group were significant for truth seeking, analytical ability, critical thinking self-confidence, and inquisitiveness (all P < .001). [→ Cao W 2021](#cao-w-2021)
+`q2 i?` Improvements in open mindedness and systemic capacity were significantly inferior in the blended group, and cognitive maturity showed no significant difference between groups. [→ Cao W 2021 (2)](#cao-w-2021-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S. (2021). Massive Open Online Courses-based blended versus face-to-face classroom teaching methods for fundamental nursing course. Medicine. https://doi.org/10.1097/MD.0000000000024829
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Cluster randomized controlled trial measuring critical thinking with the Chinese Critical Thinking Disposition Inventory (70 items, 6-point Likert). Mean changes on the named subdomains favored the blended group; the article prints medians and P values but no effect size.
+Trial with one nursing class randomly assigned to each method, measuring self-reported critical thinking dispositions with the Chinese Critical Thinking Disposition Inventory (70 items, 6-point Likert). Mean changes on the named subdomains favored the blended group; the article prints medians and P values but no effect size. The difference in analytical ability came mostly from a fall in the face-to-face class (median change -9.50, against 1.00 in the blended class).
 
 > "the items forming critical thinking ability, including truth seeking (P < .001), analytical ability (P < 0.001), critical thinking self-confidence (P < 0.001), inquisitiveness (P < .001), and cognitive maturity (P < 0.001), following the intervention in the MOOC-based blended group were significantly improved than those in face-to-face classroom teaching group."
 
@@ -54,14 +54,14 @@ Cluster randomized controlled trial measuring critical thinking with the Chinese
 
 Cao W, Hu L, Li X, Li X, Chen C, Zhang Q, Cao S. (2021). Massive Open Online Courses-based blended versus face-to-face classroom teaching methods for fundamental nursing course. Medicine. https://doi.org/10.1097/MD.0000000000024829
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Same trial, Table 4 mean-change comparisons: open mindedness and systemic capacity changes favored the face-to-face group (both P < .001), while cognitive maturity change did not differ (P = .473). No effect sizes are printed.
 
 > "However, the improvement in open mindedness (P < .001), and systemic capacity (P < .001) in MOOC-based blended group were inferior than those in face-to-face classroom teaching group. Finally, there was no significant difference between MOOC-based blended and face-to-face classroom teaching groups for the improvement in cognitive maturity (P = .473)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the abstract says daily performance was higher with blended teaching, while the results and Table 3 show it was lower (87 against 91); and cognitive maturity is reported both as significantly better after the course and as not different in change.
 
 ## Related Claims
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related

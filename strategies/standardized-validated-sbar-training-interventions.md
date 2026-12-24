@@ -42,7 +42,7 @@ The review's forward-looking recommendations are that "standardized and validate
 - [Earlier studies of SBAR reported 71–87% fidelity with moderate to considerable clarity gains in classrooms, and 53–83% fidelity with no or moderate gains in clinical settings](../claims/sbar-fidelity-moderates-clarity-gains.md) [+W]
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](../claims/sbar-simulation-divergent-other-outcomes.md) [+W]
 - [The evidence base on SBAR-based simulation for nursing students comprises 12 studies with 886 participants, most rated weak in methodological quality](../claims/sbar-simulation-evidence-base-weak-quality.md) [+W]
-- [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](../claims/sbar-simulation-improves-communication-clarity-nursing-students.md) [+W]
+- [In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation](../claims/sbar-simulation-improves-communication-clarity-nursing-students.md) [+W]
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](../claims/sbar-structured-communication-in-simulation.md) [+W]
 
 ## Related Strategies

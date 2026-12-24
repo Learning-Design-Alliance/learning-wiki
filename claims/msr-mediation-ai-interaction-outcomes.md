@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes
-description: Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes
+title: "In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving"
+description: "In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving"
 id: msr-mediation-ai-interaction-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes
+# In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Bias-corrected bootstrapped indirect effects through metacognitive self-regulation were significant for scaffolding (β = .012 and .013), verification literacy (β = .016 and .018), and offloading (β = −.031 and −.035) on both outcomes. [→ Davor I 2026](#davor-i-2026)
+`q2 i?` Bias-corrected bootstrapped indirect effects through metacognitive self-regulation were significant for scaffolding (β = .012 and .013), verification literacy (β = .016 and .018), and offloading (β = −.031 and −.035) on self-rated critical thinking and technical problem-solving; all were small. [→ Davor I 2026](#davor-i-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Davor I, Larbi E and Boateng FO (2026). Artificial intelligence-supported learni
 
 `q2 · i?` · `associational · r2`
 
-Mediation testing used bias-corrected bootstrapping with 5,000 resamples and 95% confidence intervals in the 533-student SEM; all six indirect effects were significant and "All confidence intervals excluded zero."
+Mediation testing used bias-corrected bootstrapping with 5,000 resamples and 95% confidence intervals in the 533-student SEM; all six indirect effects were significant and "All confidence intervals excluded zero." The authors state that the cross-sectional design does not allow causal inference and that the indirect associations are modest.
 
 > "metacognitive self-regulation significantly mediated the negative effects of cognitive offloading tendency on critical thinking (β = -.031, p = .016) and technical problem- solving (β = -.035, p = .006), supporting H6 and H9."
 

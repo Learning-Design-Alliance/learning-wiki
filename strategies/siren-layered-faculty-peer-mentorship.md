@@ -42,7 +42,7 @@ SIREN assigned each student team a faculty advisor and a peer mentor with prior 
 ## Claims
 
 - [Mentoring relationships in undergraduate research are highly influential in students' campus connection, retention in their major, and persistence to graduation](../claims/ur-mentoring-retention-persistence.md) [+W]
-- [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](../claims/siren-qualitative-four-themes.md) [+W]
+- [Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction](../claims/siren-qualitative-four-themes.md) [+W]
 
 ## Related Strategies
 

@@ -50,7 +50,7 @@ Moderator analysis of comprehension outcomes in the random-effects meta-analysis
 ## Related Claims
 - [Increasing germane cognitive load is not a significant moderator of drawing support effects on comprehension](germane-load-increase-non-significant-moderator.md) — related
 - [Cognitive Load Reduction Improves Learning](cognitive-load-reduction-improves-learning.md) — related
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [Structural equation modeling supports a causal connection between reduced extraneous cognitive load and enhanced learning gain for the reference-system sub-concept](sem-supports-ecl-reduction-causes-learning-gain.md) — reports the opposite
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related

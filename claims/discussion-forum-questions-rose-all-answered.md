@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1085398"
     title: "Jyotsna Dikshit, Suresh Garg, Santosh Panda. (2013). Pedagogic Effectiveness of Print, Interactive Multimedia, and Online Resources: A Case Study of IGNOU. International Journal of Instruction, 6(2). https://eric.ed.gov/?id=EJ1085398"
     author: Jyotsna Dikshit, Suresh Garg, Santosh Panda
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Questions posted in the discussion forum increased from 4 on Day 1 to 20 on Day 5, all questions were answered by mentors, and mentor interventions declined on Days 3 and 4. [→ Dikshit et al. 2013](#dikshit-et-al-2013)
+`q1 i?` Questions posted in the discussion forum increased from 4 on Day 1 to 20 on Day 5, all questions were answered by mentors, and mentor interventions declined on Days 3 and 4. [→ Dikshit et al. 2013](#dikshit-et-al-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Jyotsna Dikshit, Suresh Garg, Santosh Panda. (2013). Pedagogic Effectiveness of Print, Interactive Multimedia, and Online Resources: A Case Study of IGNOU. International Journal of Instruction, 6(2). https://eric.ed.gov/?id=EJ1085398
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Observational data from the discussion forum available to the two online centres for five days (Table 3). The article reports questions "increased from 4 on Day 1 to 20 on Day 5" with all answered, and attributes reduced mentor intervention on Days 3–4 to students' greater involvement.
 
@@ -45,4 +45,4 @@ Observational data from the discussion forum available to the two online centres
 
 
 ## Related Claims
-- [Online learners' chat engagement and question quality improved over the five days of the online module](chat-engagement-improved-over-five-days.md) — related
+- [Online learners' chat activity was higher, and their questions were judged better, on the last day of a five-day online module than on the first](chat-engagement-improved-over-five-days.md) — related

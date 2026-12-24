@@ -42,7 +42,7 @@ The article recommends a design process others can follow: iterative prompt engi
 - [Character fidelity was rated moderately to highly across all versions and changed little (no more than 0.75), suggesting the model sustains a convincing persona without extensive design effort](../claims/character-fidelity-stable-across-versions.md) [+W]
 - [Instructional clarity and support ratings improved most in the final dual-persona version, with clarity up 2.13 points and support up 1.47 points from version 2 to version 3](../claims/clarity-and-support-gains-version-3.md) [+W]
 - [In exploratory scripted testing, version 3 did not break character, did not comply with inappropriate requests, and responded to each risk disclosure with a safety message](../claims/version-3-exploratory-safety-behavior.md) [+W]
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
 
 ## Related Strategies
 

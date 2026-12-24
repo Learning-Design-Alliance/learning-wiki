@@ -46,6 +46,6 @@ Randomized experiment with 180 seventh graders; ANCOVA on posttest measures with
 
 ## Related Claims
 - [Seventh graders' treatment effects fade by follow-up, with only the strategy knowledge contrast remaining significant](grade7-effects-fade-at-follow-up.md) — related
-- [Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency](self-explanation-prompts-no-added-benefit.md) — related
+- [Adding self-explanation prompts to heuristic worked examples brought no added benefit for fifth or seventh graders, and seventh graders given prompts had lower modeling competency at follow-up](self-explanation-prompts-no-added-benefit.md) — related
 - [Heuristic worked examples improve fifth graders' modeling-specific strategy knowledge at posttest, but the effect fades by follow-up](worked-examples-improve-grade5-strategy-knowledge-posttest.md) — related
 - [Heuristic worked examples do not improve fifth graders' mathematical modeling competency](worked-examples-no-grade5-modeling-competency-effect.md) — related

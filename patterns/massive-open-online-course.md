@@ -142,7 +142,7 @@ Claims the earlier page cited, and neighbouring claims, that are not core eviden
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](../claims/video-views-declined-across-quarter.md) [~W] — voluntary video viewing in a campus course, not a MOOC; a parallel to the fall-off in optional MOOC content.
 - [Video-watching sequences involving pausing and rewinding are negatively correlated with math task performance in a flipped precalculus lesson](../claims/video-pause-rewind-sequences-negative-performance.md) [~W] — correlations in one flipped lesson; a possible signal in viewing logs, not tested in MOOCs.
 - [Potential early adopters of micro-credentials are driven by intrinsic motivations and heavy informal professional learning](../claims/early-vs-late-adopter-motivation-profiles.md) [~W] — a teacher survey in which early adopters were four times as likely to try a MOOC; bears on who enrols in a teachers' PD MOOC.
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — an authors' plan (`q1`), not a result; does not bear on the model.
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — an authors' plan (`q1`), not a result; does not bear on the model.
 
 ## Illustrative design instance and observation record
 
@@ -175,7 +175,7 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 - [MOOCs are evolving from self-contained educational platforms into socialized and politicized informational tools](../claims/moocs-becoming-socialized-informational-tools.md) [~W]
 - [In a case study of N = 3550 learners, network graph analysis of navigational sequences showed only 608 sequences were evidenced despite open-ended choice](../claims/network-analysis-3550-learners-608-sequences.md) [-W]
 - [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](../claims/psychiatry-mooc-cbt-score-gains-low-completion.md) [~W]
-- [Embedded questions focused on recognizing feelings and appearing at the end of videos were ranked significantly less helpful](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
+- [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
 - [Technical learning support and learners' familiarity with MOOC platforms are linkage variables requiring careful consideration](../claims/technical-support-linkage-variables-bmooc.md) [~W]
 
 ## Related Patterns

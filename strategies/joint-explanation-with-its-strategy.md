@@ -42,7 +42,7 @@ The article structures collaboration loosely in two ways: instructions prompting
 
 - [Dialog analysis suggests dyads remediated errors collaboratively and jointly interpreted top-level hints instead of requesting bottom-out hints](../claims/dyads-remediate-errors-in-dialog.md) [+W]
 - [The hint-usage advantage of joint-explanation dyads held on all problems except Problem 2](../claims/hint-advantage-all-but-problem-2.md) [+W]
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](../claims/joint-explanation-lower-bottom-out-hint-rate.md) [+M]
 
 ## Related Patterns

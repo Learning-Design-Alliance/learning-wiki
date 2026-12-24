@@ -47,5 +47,5 @@ Direct-effects row of the PLS-SEM structural results (Table 3, n = 699): the SDI
 ## Related Claims
 - [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](bpn-satisfaction-negatively-predicts-academic-motivation.md) — related
 - [In the SEM model, learning strategies had the greatest direct effect on CGPA among the three SCCT variables](sem-learning-strategies-greatest-effect-cgpa.md) — related
-- [Academic motivation directly predicts cognitive engagement strategies in post-crisis learning](am-directly-predicts-ces-post-crisis.md) — related
+- [Students with higher academic motivation report slightly more cognitive engagement in mathematics, over and above perceived school support](am-directly-predicts-ces-post-crisis.md) — related
 - [Student perceptions of autonomy support, structure, and involvement positively predict student self-determination, mediated by autonomy and competence need satisfaction](student-perceived-strategies-predict-sdi.md) — related

@@ -39,7 +39,7 @@ The authors propose building a comprehensive BG-PDT training protocol for reside
 
 ## Claims
 
-- [The simulator was built for a fixed cost of US $30 plus US $4 per use, enabling multiple iterations per assembly](../claims/bg-pdt-simulator-cost-us30-fixed-us4-per-use.md) [+W]
+- [A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times](../claims/bg-pdt-simulator-cost-us30-fixed-us4-per-use.md) [+W]
 - [The low-cost BG-PDT simulator discriminated experts from novices on success rates, procedural time, and motion-economy parameters](../claims/bg-pdt-simulator-discriminates-experts-novices.md) [+W]
 - [Experts rated the low-cost BG-PDT simulator highly for fidelity and endorsed simulation-based training in ICU residency curricula](../claims/bg-pdt-simulator-high-expert-satisfaction-fidelity.md) [+W]
 - [Hand motion tracking (ICSAD) parameters discriminated expertise in BG-PDT for the first time, with experts showing higher movement economy](../claims/icsad-motion-tracking-bg-pdt-expertise.md) [+W]

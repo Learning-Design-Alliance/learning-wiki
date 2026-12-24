@@ -45,7 +45,7 @@ This is the authors' position statement in the abstract of an experience paper, 
 
 
 ## Related Claims
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — related
 - [Students saw virtual patients as a safe, standardised complement to clinical rotations that guarantees exposure to representative diagnoses](vp-potential-safe-standardised-rotation-complement.md) — related
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related

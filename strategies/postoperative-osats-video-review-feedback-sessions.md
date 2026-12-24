@@ -39,7 +39,7 @@ The article proposes an implementable training activity: reviewing recorded surg
 ## Claims
 
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](../claims/vbc-higher-final-performance-scores.md) [+W]
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](../claims/joyce-mvr-osats-improvement.md) [+W]
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](../claims/joyce-mvr-osats-improvement.md) [+W]
 - [Higher OSATS scores on video-assessed robotic gastroenterostomy predict a lower rate of grade B/C delayed gastric emptying after robotic pancreatoduodenectomy](../claims/osats-rge-score-predicts-grade-bc-dge.md) [+W]
 
 ## Related Strategies

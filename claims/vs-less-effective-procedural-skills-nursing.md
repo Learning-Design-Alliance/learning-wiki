@@ -42,7 +42,7 @@ Subgroup analysis by discipline within the procedural-skills meta-analysis of 10
 > "Only the nursing group showed a significant difference between VSs and mannequins or RPs (SMD=0.06; 95% CI –0.33 to 0.46; I2=64%; P<.001 for medicine and SMD=–0.55; 95% CI –1.07 to –0.03, I2=69%; P=.04 for nursing)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The discussion once says virtual simulations were 'more effective' for nursing procedural skills; abstract, results (SMD = -0.55) and conclusion all say less effective, so this is a slip in the article.
 
 ## Related Claims
 - [Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a conclusive trial sequential analysis result](vs-mannequin-rp-no-difference-procedural-skills.md) — a broader claim this one bears on

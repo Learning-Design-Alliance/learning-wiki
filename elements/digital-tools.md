@@ -93,7 +93,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Undergraduate physiotherapy students who used iVR alongside traditional teaching scored higher on overall manual therapy performance one week later](../claims/ivr-complement-improves-manual-therapy-performance-score.md) [+W]
 - [Effects of technology-delivered literacy instruction did not significantly differ by outcome domain, though comprehension effects appeared particularly small (g = 0.12)](../claims/outcome-domain-effects-descriptive.md) [~W]
 - ['Innovative' schools used more different tools per learning arrangement than 'traditional' schools](../claims/innovative-schools-more-tools-per-arrangement.md) [+W]
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](../claims/prior-math-ability-mixed-moderator.md) [~W]
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](../claims/prior-math-ability-mixed-moderator.md) [~W]
 - [Optimistic Advocates view ChatGPT as a time-saving tool for storyboarding, content editing, and differentiating learning experiences](../claims/optimistic-advocates-time-saving-storyboarding-editing.md) [+W]
 - [Students perceived AI as helping their text comprehension in Greek language class](../claims/students-perceived-ai-text-comprehension-help.md) [+W]
 - [The GenAI-integrated group outperformed controls across course assessment components, with Cohen's d ranging from 0.65 to 0.88, and a higher proportion earning B+ or higher](../claims/genai-group-better-course-performance.md) [+W]
@@ -126,7 +126,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Wood study found a majority of participants passed the SBIRT software assessment and a large effect size for confidence increase](../claims/wood-passing-score-confidence-effect.md) [+W]
 - [Both video-based tools and interactive modules show beneficial effects on assessment outcomes, with interactive modules showing the larger pooled mean difference](../claims/videos-versus-interactive-modules-pooled-effects.md) [+W]
 - [Trainees and trainers hold mixed views on AI-generated heat maps for postoperative coaching](../claims/mixed-trainee-trainer-views-ai-heat-maps.md) [~W]
-- [Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education](../claims/dlrs-increase-prescribing-knowledge-test-scores.md) [+W]
+- [Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching](../claims/dlrs-increase-prescribing-knowledge-test-scores.md) [+W]
 - [Direct effects of digital learning on patient outcomes are rarely studied and not consistently detected](../claims/dlr-patient-outcomes-not-established.md) [~W]
 - [Interactive whiteboard groups showed more adaptive decision-making behavior earlier than traditional whiteboard groups in simulated medical emergencies](../claims/iwb-adaptive-decision-making-medical-emergency.md) [+W] — attached 2026-11-01 from Jun J (2014), which proposed "Interactive whiteboards and plasma screens as PBL interventions"; tests this page's relationship.
 - [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](../claims/blogging-positive-engagement-mixed-experimental.md) [~W]

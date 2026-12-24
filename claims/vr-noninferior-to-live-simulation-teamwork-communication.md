@@ -52,7 +52,7 @@ RCT comparing immersive VR with conventional live simulation in 120 medical and 
 ## Related Claims
 - [For lower-stakes basic skills, AR shows noninferiority rather than superiority over traditional instruction](ar-noninferiority-basic-skills.md) — a narrower finding that bears on this claim
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
-- [VR simulation better promoted lab-teaching knowledge development than live classroom simulation, while live simulation better fostered class-teaching knowledge development among university teaching assistants](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
+- [Live classroom simulation developed class-teaching knowledge better than VR simulation among university teaching assistants, while the VR advantage in lab-teaching knowledge was not statistically significant](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — possibly the same claim (merge candidate)
 - [Online CBT training satisfaction was noninferior to in-person training](online-cbt-training-noninferior-satisfaction.md) — related

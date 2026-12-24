@@ -47,6 +47,6 @@ Satisfaction survey (8 statements, 3 domains, 5-point Likert scale) completed by
 ## Related Claims
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
 - [More than 80% of SBME students were satisfied with the SBME course and its projects](sbme-student-satisfaction-over-80-percent.md) — related
-- [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
+- [After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [All participants were satisfied with VR training, and most preferred combined instructor-led plus VR instruction and did not believe VR could replace instructor-led explanation](post-training-perceptions-combined-instruction-preferred.md) — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related

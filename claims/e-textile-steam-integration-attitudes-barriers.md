@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier
-description: Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier
+title: "Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier"
+description: "Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier"
 id: e-textile-steam-integration-attitudes-barriers
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10597-z"
     title: "Mustafa Sat, Kursat Cagiltay. (2026). Weaving STEAM with threads: teacher professional development with e-textile projects. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10597-z"
     author: Mustafa Sat, Kursat Cagiltay
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10597-z"
     title: "Mustafa Sat, Kursat Cagiltay. (2026). Weaving STEAM with threads: teacher professional development with e-textile projects. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10597-z"
     author: Mustafa Sat, Kursat Cagiltay
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier
+# Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 88.9% agreed or strongly agreed that limited resources such as time and funding made implementing e-textile-supported STEAM activities difficult, versus 38.9% who cited curriculum standards. [→ Mustafa Sat 2026](#mustafa-sat-2026)
-`q2 i?` Attitudes were broadly positive: 97.2% agreed or strongly agreed an interdisciplinary framework could improve their current curriculum and 94.4% disagreed it would waste instructional time. [→ Mustafa Sat 2026 (2)](#mustafa-sat-2026-2)
+`q1 i?` 88.9% of 36 teachers agreed or strongly agreed that limited resources such as time and funding made implementing e-textile-supported STEAM activities difficult, versus 38.9% who cited curriculum standards. [→ Mustafa Sat 2026](#mustafa-sat-2026)
+`q1 i?` Attitudes were broadly positive: 97.2% agreed or strongly agreed an interdisciplinary framework could improve their current curriculum and 94.4% disagreed it would waste instructional time. [→ Mustafa Sat 2026 (2)](#mustafa-sat-2026-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Mustafa Sat, Kursat Cagiltay. (2026). Weaving STEAM with threads: teacher professional development with e-textile projects. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10597-z
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Attitude questionnaire (N = 36, 5-point scale) on interdisciplinary integration. The article reports "88.9% agreed or strongly agreed that limited resources (such as time and funding) made it difficult to implement new approaches" versus 38.9% citing curriculum standards; interviews cited inadequate spaces, materials, cost, and exam pressures.
+Attitude questionnaire (N = 36, 5-point scale) on interdisciplinary integration, answered by Turkish middle school science teachers after a training camp for which they had been selected partly for their keen interest in STEAM. The article reports "88.9% agreed or strongly agreed that limited resources (such as time and funding) made it difficult to implement new approaches" versus 38.9% citing curriculum standards; interviews cited inadequate spaces, materials, cost, and exam pressures.
 
 > "88.9% agreed or strongly agreed that limited resources (such as time and funding) made it difficult to implement new approaches, like e-textiles-supported STEAM activities."
 
@@ -55,7 +55,7 @@ Attitude questionnaire (N = 36, 5-point scale) on interdisciplinary integration.
 
 Mustafa Sat, Kursat Cagiltay. (2026). Weaving STEAM with threads: teacher professional development with e-textile projects. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10597-z
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Same attitude questionnaire (N = 36). Participants showed low reform skepticism (94.4% disagreed it was just another failing reform) and 100% willingness to receive training in interdisciplinary curriculum concepts.
 

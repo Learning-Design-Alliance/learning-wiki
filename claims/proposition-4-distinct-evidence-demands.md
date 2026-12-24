@@ -56,7 +56,7 @@ A theoretical proposition from the validation agenda of this conceptual article,
 | [Fenton 2025](https://doi.org/10.3102/0013189x251333638) | q2 · review · r2 | i? | [Students performed better on oral measures than written measures in comparison studies](students-perform-better-oral-than-written.md) (supports) |
 | Seng 1997 | q1 · theoretical · r2 | i? | [Static individual assessment misses developing functions; ZPD-based assessment reveals pot](static-assessment-misses-emerging-functions.md) (supports) |
 | [Randall et al. 2025](https://doi.org/10.1080/10508406.2025.2574311) | q2 · design · r2 | i? | [Assessment tasks built on family-identified funds of knowledge elicited computational thin](funds-of-knowledge-tasks-reveal-computational-thinking.md) (supports) |
-| Kirova 2002 | q2 · qualitative · r2 | i? | [Preschool children demonstrate behavioral knowledge of classification, one-to-one correspo](free-play-reveals-behavioral-math-knowledge.md) (supports) |
+| Kirova 2002 | q2 · qualitative · r2 | i? | [In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials](free-play-reveals-behavioral-math-knowledge.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

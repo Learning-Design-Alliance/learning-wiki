@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
     title: "Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007"
     author: Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests
-    q: 2
+    q: 3
     i: 3
     kind: causal
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
     title: "Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007"
     author: Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests
-    q: 2
+    q: 3
     i: 2
     kind: causal
     rigour: 2
@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
     title: "Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007"
     author: Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -44,9 +44,9 @@ sources:
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` For Year 10 novices on the immediate test, high guidance produced significantly higher scores than low guidance (d = .87), reflecting a worked example effect. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
-`q2 i2` For Year 11 more knowledgeable learners on the immediate test, low guidance produced significantly higher scores than high guidance (d = .59), reflecting a generation effect. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-2)
-`q2 i?` The three-way interaction of element interactivity, guidance and expertise was not significant on the immediate test. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (3)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-3)
+`q3 i3` For Year 10 novices on the immediate test, high guidance produced significantly higher scores than low guidance (d = .87), reflecting a worked example effect. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
+`q3 i2` For Year 11 more knowledgeable learners on the immediate test, low guidance produced significantly higher scores than high guidance (d = .59), reflecting a generation effect. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-2)
+`q3 i?` The three-way interaction of element interactivity, guidance and expertise was not significant on the immediate test. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (3)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-3)
 
 ## Evidence
 
@@ -54,9 +54,9 @@ sources:
 
 Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
-`q2 · i3` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Simple-effects test within the significant expertise x guidance interaction of the immediate-test ANOVA in this quasi-experimental school study: "the mean score for high guidance was significantly higher than for low guidance", d = .87, a worked example effect for novices.
+Simple-effects test within the significant expertise x guidance interaction of the immediate-test ANOVA in this school experiment, which randomly assigned students to guidance within each year group: "the mean score for high guidance was significantly higher than for low guidance", d = .87, a worked example effect for novices.
 
 > "for Year 10 students, the mean score for high guidance was significantly higher than for low guidance, t(42) = 3.18, SEdiff = 3.46, p = .002, d = .87 (see Figure 4), reflecting a worked example effect"
 
@@ -64,7 +64,7 @@ Simple-effects test within the significant expertise x guidance interaction of t
 
 Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
-`q2 · i2` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Simple-effects test for the more knowledgeable Year 11 group in the same immediate-test ANOVA: "the mean score for low guidance was significantly higher than for high guidance", d = .59, a generation effect.
 
@@ -74,7 +74,7 @@ Simple-effects test for the more knowledgeable Year 11 group in the same immedia
 
 Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Omnibus repeated-measures ANOVA on immediate test scores found no significant three-way interaction; equivalence was not tested. The expertise x guidance two-way interaction (F(1, 90) = 4.38, p = .039) carried the immediate-test pattern.
 

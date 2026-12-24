@@ -46,7 +46,7 @@ Correlational synthesis within the same meta-analysis, pooling k = 19 samples wi
 
 ## Related Claims
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
-- [Administering quizzes significantly improves college students' exam performance in a behavior-analytic course, replicating the testing effect](quizzes-improve-exam-performance-behavior-analytic-replication.md) — related
+- [In one college behavior-analysis course, giving quizzes improved scores on exam questions drawn from the same practice-quiz pool, replicating the testing effect](quizzes-improve-exam-performance-behavior-analytic-replication.md) — related
 - [Students in terms with online, open-book preclass reading quizzes earned 4.9% more exam points than control-term students with equivalent non-biology GPA](reading-quizzes-raise-community-college-exam-scores.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related

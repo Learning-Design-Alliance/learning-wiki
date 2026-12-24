@@ -45,5 +45,5 @@ Parallel-group randomized study of 94 medical students randomized 1:1 after iden
 
 
 ## Related Claims
-- [HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
+- [Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
 - [The high-fidelity simulation group achieved a significantly higher overall (knowledge plus skill) post-test score than the traditional instruction group](hfs-higher-overall-performance-score.md) — related

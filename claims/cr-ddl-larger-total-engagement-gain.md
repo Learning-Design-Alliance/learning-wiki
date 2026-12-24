@@ -48,4 +48,4 @@ Quasi-experimental comparison of 129 CR-DDL students with 123 comparison student
 - [CR-DDL participation was associated with a 3.41-point higher final course score after adjustment](cr-ddl-higher-final-course-score.md) — related
 - [Lower-SES students in CR-DDL courses showed larger descriptive engagement gains, but effect modification is unverified (exploratory)](cr-ddl-lower-ses-engagement-gains-exploratory.md) — a narrower finding that bears on this claim
 - [Instructor-designed AI showed no statistically significant effect on student engagement measures](no-engagement-effect-instructor-ai.md) — related
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related

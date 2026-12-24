@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Iterative revision of EPAs based on feedback was undertaken in two included studies.
-description: Iterative revision of EPAs based on feedback was undertaken in two included studies.
+title: "Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them"
+description: "Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them"
 id: iterative-revision-of-epas-from-feedback
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Iterative revision of EPAs based on feedback was undertaken in two included studies.
+# Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Revision and ongoing refinement of EPAs was undertaken in two included studies, using feedback from consensus surveys and surveys of students and supervisors. [→ Surace R 2025](#surace-r-2025)
+`q2 i?` Revision and ongoing refinement of EPAs was undertaken in two included studies, using feedback from consensus surveys in one (five EPAs reduced to four) and surveys of students and supervisors in the other (40 reduced to 23). [→ Surace R 2025](#surace-r-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Surace R, Palermo C, Porter J. (2025). Factors influencing the incorporation of 
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis reports that "revision and ongoing refinement of EPAs" was "undertaken in two included studies".
+Narrative synthesis reports that "revision and ongoing refinement of EPAs" was "undertaken in two included studies". One reduced five EPAs to four after consensus surveys; the other reduced 40 to 23 after surveying students and supervisors.
 
 > "Revision and ongoing refinement of EPAs developed for nutrition and dietetic education was undertaken in two included studies."
 

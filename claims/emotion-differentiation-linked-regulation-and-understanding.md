@@ -49,6 +49,6 @@ The review reports, citing Lindquist et al. (2016) and Erbas et al. (2016), that
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — a narrower finding that bears on this claim
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — a narrower finding that bears on this claim
 - [In CSCL written civic discussions, gaps exist between a composer's emotion labeling and others' emotion recognition](emotion-labeling-recognition-gap-digital-discussions.md) — related
 - [Emotion regulation variables predict interpersonal outcomes (peer nominations of understanding others and leadership potential) beyond Big Five traits and gender](era-predicts-interpersonal-outcomes-beyond-big-five.md) — related

@@ -46,7 +46,7 @@ In the discussion the authors recommend that clinical nursing education programs
 
 - [PBL teaching produced significantly higher post-intervention critical thinking ability scores than traditional teaching among nursing interns (P = 0.002)](../claims/pbl-higher-critical-thinking-nursing-interns.md) [+W]
 - [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on a health education ability questionnaire than traditionally taught interns (P = 0.003)](../claims/pbl-higher-health-education-ability-nursing-interns.md) [+W]
-- [PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)](../claims/pbl-higher-post-test-assessment-scores-nursing-interns.md) [+W]
+- [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)](../claims/pbl-higher-post-test-assessment-scores-nursing-interns.md) [+W]
 - [PBL teaching produced significantly higher post-intervention self-directed learning ability scores than traditional teaching among nursing interns (P = 0.005)](../claims/pbl-higher-self-directed-learning-nursing-interns.md) [+W]
 - [Nursing interns in the PBL group reported significantly higher teaching satisfaction than the traditional teaching group (P = 0.003)](../claims/pbl-higher-teaching-satisfaction-nursing-interns.md) [+W]
 - [Health education ability, self-directed learning, and critical thinking were significantly positively intercorrelated among nursing interns (r = 0.478–0.854)](../claims/positive-correlations-three-nursing-competencies.md) [+W]

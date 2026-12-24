@@ -51,6 +51,6 @@ Self-report survey data from the 2014 Kansas MTSS School Survey of Effective Ins
 - [Ever-below-benchmark rates differed sharply between top- and bottom-quartile grantee schools on high-need concentration, preschool attendance, discipline, attendance, and mobility](school-characteristic-quartile-benchmark-percentages.md) — related
 - [Kansas schools are progressing from exploration to more advanced MTSS implementation stages over time](kansas-mtss-implementation-stages-advancing.md) — related
 - [CSPP pre-referral processes mirror the K-12 MTSS approach and apply fundamentally the same steps to ML and non-ML children](cspp-prereferral-mirrors-mtss-same-for-ml-children.md) — related
-- [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
+- [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
 - [District-wide RTI implementations report increased achievement scores and decreased special education referrals, but multitier evidence on inadequate responders is limited](district-rti-implementation-outcomes.md) — related
 - [Well-implemented Tier 1 classroom instruction reduces the number of students requiring intervention and special education placement](tier1-instruction-reduces-risk.md) — related

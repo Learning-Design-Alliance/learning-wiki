@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives
-description: Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives
+title: "Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives"
+description: "Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives"
 id: reflective-writing-elearning-metacognitive-transformative
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08172-w"
     title: "Janssen, L., Schick, K., Pittroff, S. I. D., Reiser, S., Bauer, J., Berberat, P. O., Gartmeier, M. (2025). “It turns out I was wrong”: a thematic analysis of medical students’ reflective writing in an e-learning course on communication skills. BMC Medical Education. https://doi.org/10.1186/s12909-025-08172-w"
     author: Janssen, L., Schick, K., Pittroff, S. I. D., Reiser, S., Bauer, J., Berberat, P. O., Gartmeier, M.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives
+# Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Reflective writing within the e-learning course fostered metacognitive engagement, awareness of communication nuances, and transformative learning processes. [→ Janssen 2025](#janssen-2025)
-`q2 i?` Students uncovered aspects not part of the formal learning objectives, such as awareness of their own uncertainty. [→ Janssen 2025](#janssen-2025)
+`q1 i?` In a thematic analysis of 495 reflections by 55 students, the texts showed metacognitive engagement, awareness of communication nuances and changes of perspective, which the authors read as transformative learning. [→ Janssen 2025](#janssen-2025)
+`q1 i?` Students uncovered aspects not part of the formal learning objectives, such as awareness of their own uncertainty. [→ Janssen 2025](#janssen-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Janssen, L., Schick, K., Pittroff, S. I. D., Reiser, S., Bauer, J., Berberat, P. O., Gartmeier, M. (2025). “It turns out I was wrong”: a thematic analysis of medical students’ reflective writing in an e-learning course on communication skills. BMC Medical Education. https://doi.org/10.1186/s12909-025-08172-w
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Authors’ conclusion from the thematic analysis of 495 reflections: reflective writing “fostered students’ metacognitive engagement” and supported transformative learning. This is the article’s interpretive summary of the qualitative findings, not a measured effect.
 

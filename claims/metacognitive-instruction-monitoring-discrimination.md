@@ -46,7 +46,7 @@ Results-table row for posttest FCI confidence ratings: the experimental group's 
 
 ## Related Claims
 - [Adults' confidence judgments track answer accuracy: confidence is higher on correct than incorrect general-knowledge trials (metacognitive monitoring)](confidence-higher-correct-than-incorrect-trials.md) — a broader claim this one bears on
-- [Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
+- [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
 - [Pre-monitoring does not significantly improve children's relative monitoring accuracy (discrimination between correct and incorrect answers)](pre-monitoring-no-discrimination-improvement.md) — reports the opposite
 - [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](discrimination-unchanged-after-training.md) — reports the opposite
-- [Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items](related-pictures-improve-metacognitive-monitoring-exp2.md) — related
+- [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](related-pictures-improve-metacognitive-monitoring-exp2.md) — related

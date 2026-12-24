@@ -47,4 +47,4 @@ Cohen's d computed for the CSEM raw gains (non-MLM n = 44, MLM n = 33): d = 1.25
 ## Related Claims
 - [Students completing multimedia learning modules before tutorials achieve significantly higher normalized learning gains on the CSEM than students preparing via textbook reading and lecture](mlm-preparation-higher-csem-normalized-gain.md) — related
 - [Students completing multimedia learning modules score between 8 and 9% higher on mid-term examinations covering electrostatics and electromagnetism than non-MLM students](mlm-preparation-higher-exam-scores.md) — related
-- [Structured GenAI scaffolding training raises sophomore STEM students' posttest CSEM electromagnetism scores over problem-solving training (d = 0.81)](genai-scaffolding-training-improves-revision-performance.md) — related
+- [Structured GenAI scaffolding training raises sophomore STEM students' scores on electromagnetism answers revised with AI help, compared with problem-solving training (d = 0.81)](genai-scaffolding-training-improves-revision-performance.md) — related

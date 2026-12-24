@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.53761/1.19.2.4"
     title: "Khiat, H., & Vogel, S. (2022). A self-regulated learning management system: Enhancing performance, motivation and reflection in learning. Journal of University Teaching & Learning Practice, 19(2), 43-59. https://doi.org/10.53761/1.19.2.4"
     author: "Khiat, H., & Vogel, S."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The proportion of participants meeting the course completion deadline was significantly higher among system users (88.2%) than non-users (70.9%). [→ Khiat 2022](#khiat-2022)
+`q3 i?` The proportion of participants meeting the course completion deadline was significantly higher among system users (88.2%) than non-users (70.9%). [→ Khiat 2022](#khiat-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Khiat, H., & Vogel, S. (2022). A self-regulated learning management system: Enhancing performance, motivation and reflection in learning. Journal of University Teaching & Learning Practice, 19(2), 43-59. https://doi.org/10.53761/1.19.2.4
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Chi-square test of independence comparing course completion deadline attainment between the 76 intervention and 79 control students, significant at "χ2 (df = 1) = 7.053, p = 0.008 < 0.05"; attainment rates were 88.2% versus 70.9%. No effect size was printed.
+Chi-square test of independence comparing course completion deadline attainment between the 76 intervention and 79 control students, significant at "χ2 (df = 1) = 7.053, p = 0.008 < 0.05"; attainment rates were 88.2% versus 70.9%. No effect size was printed. Mean assessment results and attempts per quiz did not differ between the groups.
 
 > "The course completion deadline between the participants who used the ePSRL Management System and those who did not was statistically significant, χ2 (df = 1) = 7.053, p = 0.008 < 0.05. This showed that course deadline attainment varied as a function of the group type."
 

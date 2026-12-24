@@ -60,7 +60,7 @@ Observation from the study's thematic analysis: occasional human intervention wa
 
 
 ## Related Claims
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](human-in-the-loop-ai-design-pf.md) — related
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](human-in-the-loop-ai-design-pf.md) — related
 - [Situational-level real-time AI guidance for tutors raised students' topic mastery, especially for students of lower-rated tutors](tutor-copilot-raises-exit-ticket-mastery-4pp.md) — related
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](prompt-refinement-shifts-genai-toward-socratic-support.md) — related
 - [Retrieval-augmented generation reduces but does not eliminate hallucinations in AI-assisted verification](rag-reduces-not-eliminates-hallucinations.md) — a broader claim this one bears on

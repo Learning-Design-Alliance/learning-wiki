@@ -65,4 +65,4 @@ Feedback Wheel debrief data from child testers of the activity "The many looks o
 
 ## Related Claims
 - [Pre-service primary teachers rated the online oriented-globe lesson very positively and almost all planned to replicate the activities in school](pre-service-teachers-positive-evaluation-oriented-globe-lesson.md) — related
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related

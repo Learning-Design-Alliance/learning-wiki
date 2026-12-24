@@ -45,4 +45,3 @@ User-requirement survey (2015) completed by five physicians (N = 5) at the Acade
 
 
 ## Related Claims
-- [Physician residents rated the LSM prototype's nipples and breast tissue as realistic (5.5/7) and reported it helped them learn breast assessment in a 2017 workshop](resident-lsm-prototype-realism-2017.md) — related

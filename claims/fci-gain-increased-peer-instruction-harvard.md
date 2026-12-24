@@ -63,7 +63,7 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [First-year engineering students taught integration through group work achieved higher average exam performance ratios than a comparable class taught traditionally](group-work-higher-integration-performance-ratio.md) — related
 - [The interactive method C significantly improved first-year students' physics knowledge compared with traditional teaching in the 2010 experiment](interactive-method-c-significant-knowledge-gain.md) — related
 - [In the authors' conditions P&E outperformed both Interactive Lecture Demonstrations and Peer Instruction](pe-outperformed-ild-and-pi.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related
 - [Under traditional teaching the worst results occurred on tasks requiring specific and non-specific transfer, confirmed by the 2012 FCI](traditional-teaching-worst-on-transfer-tasks.md) — related
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — a broader claim this one bears on
 - [Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching](jitt-improves-gains-decreases-failure-attrition.md) — related

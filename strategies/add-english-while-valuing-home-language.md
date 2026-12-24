@@ -45,7 +45,7 @@ The article's concluding recommendation is a call to provide extra support for t
 
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+W]
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](../claims/heritage-language-preservation-supports-english-acquisition.md) [+W]
-- [Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end](../claims/spanish-home-use-does-not-limit-english-learning.md) [+W]
+- [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](../claims/spanish-home-use-does-not-limit-english-learning.md) [+W]
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](../claims/mother-tongue-preservation-predicts-l2-achievement.md) [+W]
 
 ## Related Strategies

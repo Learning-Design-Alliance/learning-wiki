@@ -43,6 +43,6 @@ Within-subjects lab study with 12 university students comparing the full Glitter
 
 ## Related Claims
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
-- [Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group](stepwise-conflict-guidance-reduces-idea-addition.md) — related
+- [Designers given stepwise constructive-conflict guidance added fewer new ideas than those who self-reflected, while those working with an antagonistic AI agent differed significantly from neither group](stepwise-conflict-guidance-reduces-idea-addition.md) — related
 - [Novice designers deleted ideas only when confronted with stakeholder friction; unsupported self-reflection produced no deletions](idea-deletion-requires-stakeholder-friction.md) — related
 - [Nine reviewed studies reported LA as reflective tools enhancing knowledge-building outcomes such as individual idea development and collective knowledge advancement](la-reflective-tools-improve-knowledge-building-outcomes.md) — a broader claim this one bears on

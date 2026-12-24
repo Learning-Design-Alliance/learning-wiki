@@ -40,7 +40,6 @@ In the experimental group's practical training, the session followed a fixed seq
 
 - [ICU nurses trained with ultrasound simulation achieve significantly higher practical operation scores than nurses taught traditionally](../claims/simulation-training-higher-practical-scores-icu-nurses.md) [+W]
 - [ICU nurses trained with ultrasound simulation achieve significantly higher theoretical test scores than nurses taught with the classic method](../claims/simulation-training-higher-theoretical-scores-icu-nurses.md) [+W]
-- [Teaching satisfaction after training is significantly higher among nurses trained with ultrasound simulation than among traditionally taught nurses](../claims/simulation-training-higher-teaching-satisfaction-icu-nurses.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

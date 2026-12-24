@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items
-description: Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items
+title: "After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics"
+description: "After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics"
 id: module-quiz-scores-weaker-on-appraisal-and-mesh
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5195/jmla.2017.179"
     title: "Aronoff N, Stellrecht E, Lyons AG, Zafron ML, Glogowski M, Grabowski J, Ohtake PJ. (2017). Teaching evidence-based practice principles to prepare health professions students for an interprofessional learning experience. Journal of the Medical Library Association. https://doi.org/10.5195/jmla.2017.179"
     author: Aronoff N, Stellrecht E, Lyons AG, Zafron ML, Glogowski M, Grabowski J, Ohtake PJ
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items
+# After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average total quiz scores were 83% for module 1 and 76% for module 2, with lower scores on critical appraisal (Q5) and on explaining search details and MeSH-only searching (Q3, Q5). [→ Aronoff N 2017](#aronoff-n-2017)
+`q1 i?` Average total quiz scores were 83% for module 1 and 76% for module 2, with lower scores on critical appraisal (Q5) and on explaining search details and MeSH-only searching (Q3, Q5). [→ Aronoff N 2017](#aronoff-n-2017)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Aronoff N, Stellrecht E, Lyons AG, Zafron ML, Glogowski M, Grabowski J, Ohtake PJ. (2017). Teaching evidence-based practice principles to prepare health professions students for an interprofessional learning experience. Journal of the Medical Library Association. https://doi.org/10.5195/jmla.2017.179
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Descriptive quiz results from the pilot's 39 participants; the article reports module 1 total of 83% (95% CI (75%, 91%)) and module 2 total of 76% (95% CI (72%, 80%)), and states "Student scores were lower on Q5, which assessed critical appraisal of an article."
+Descriptive quiz results from the pilot's 39 volunteer participants, with no comparison group; the article reports module 1 total of 83% (95% CI (75%, 91%)) and module 2 total of 76% (95% CI (72%, 80%)), and states "Student scores were lower on Q5, which assessed critical appraisal of an article."
 
 > "Student scores were lower on Q5, which assessed critical appraisal of an article."
 

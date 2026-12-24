@@ -41,7 +41,7 @@ The study recommends that educators support students with training on the functi
 ## Claims
 
 - [International students with prior LinkedIn experience show higher levels of engagement within the experimental LinkedIn group](../claims/international-students-higher-linkedin-engagement.md) [+W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 
 ## Related Strategies
 

@@ -54,10 +54,10 @@ The **problem-centered** principle further restructures the typical topic-by-top
 
 ## Claims
 
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 - [Students rated real-world projects and discussions with structured or guiding questions as the most beneficial learner-to-content strategies](../claims/real-world-projects-structured-questions-top-content-strategies.md) [+W]
 - [Systematically designed E&M instruction based on the First Principles of Instruction model produced significantly higher domain-specific CT scores than regular instruction](../claims/systematic-design-first-principles-higher-domain-specific-ct.md) [+W] — attached 2026-10-28 from Tiruneh et al. (2016), which proposed "First Principles of Instruction model as a framework for designing CT-embedded subject matter instruction"; tests this page's relationship.
-- [A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas](../claims/lo-2018-fpi-fc-greater-achievement.md) [+W]
+- [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](../claims/lo-2018-fpi-fc-greater-achievement.md) [+W]
 - [Merrill's First Principles-based training significantly improved healthcare providers' adolescent nutrition knowledge post-test versus conventional training after adjusting for pretest](../claims/merrill-principles-training-improved-provider-nutrition-knowledge.md) [+W] — attached 2026-12-23 from Maryam Sarfi et al. (2025), which proposed "Merrill's First Principles of Instruction as the article's organizing instructional-design framework"; tests this page's relationship.
 
 ## Related Theories

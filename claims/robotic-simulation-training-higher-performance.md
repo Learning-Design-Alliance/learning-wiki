@@ -47,6 +47,6 @@ Linear regression on 30 participants who were not assigned to training, modeling
 ## Related Claims
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](robotic-simulation-osats-decay-after-training-gap.md) — related
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related
 - [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related

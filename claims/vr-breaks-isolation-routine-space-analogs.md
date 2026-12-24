@@ -47,5 +47,5 @@ The authors' discussion-section observation about participants in space-analog f
 ## Related Claims
 - [Representative simulators are the safest way to gain repetitions in dynamic decision-making and fault response](simulators-safest-repetitions-dynamic-decisions.md) — related
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — related

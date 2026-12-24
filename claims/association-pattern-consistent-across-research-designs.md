@@ -45,6 +45,6 @@ Review subgroup analysis comparing results by research design. The review report
 
 
 ## Related Claims
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related
 - [Students receiving SMS learning support scored significantly higher on the programming posttest than control students](sms-support-higher-posttest-programming.md) — related
 - [Small group discussion improves nursing students' clinical self-efficacy, producing a 50.9% improvement (p = 0.02)](small-group-discussion-improves-nursing-self-efficacy.md) — related

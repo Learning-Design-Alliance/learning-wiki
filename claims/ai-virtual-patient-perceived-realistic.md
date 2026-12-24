@@ -44,7 +44,7 @@ Descriptive perception-of-AI-performance results from questionnaire 2 (Table 5).
 
 ## Related Claims
 - [Working with a GPT-4-based virtual patient e-learning tool improved dental students' self-perceived confidence to perform endodontic diagnostics independently](ai-virtual-patient-improved-endodontic-diagnostic-confidence.md) — related
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [Expert raters rated the virtual patients' profile consistency, character cohesion, and dialogue realism favorably across 20 interviews](virtual-patient-qualitative-realism-ratings.md) — related
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — reports the opposite
 - [Coherence is the weakest Dialogue Authenticity Scale dimension for LLM-based virtual patients, compromised by limited inferential reasoning and role-constraint violations](coherence-weakest-dimension-limited-inferential-reasoning.md) — reports the opposite

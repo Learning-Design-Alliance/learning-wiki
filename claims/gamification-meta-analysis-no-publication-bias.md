@@ -46,7 +46,7 @@ Four publication-bias analyses were run on the meta-analytic dataset: funnel plo
 
 ## Related Claims
 - [The pooled self-efficacy–partnership correlation appears robust to the file-drawer problem](publication-bias-robustness.md) — related
-- [The pooled gamification effect is robust across dependence assumptions, quality thresholds, and model specifications, with no evidence of publication bias](gamification-mathematics-robustness-publication-bias.md) — related
+- [The pooled gamification effect on mathematics motivation holds across dependence assumptions and shows no sign of publication bias, but it shrinks to a non-significant g = 0.107 when lower-quality studies are excluded](gamification-mathematics-robustness-publication-bias.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related

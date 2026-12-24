@@ -46,7 +46,7 @@ Thematic analysis of combined interview (n=16 students) and focus group (n=8 aca
 
 ## Related Claims
 - [Using practising CEPs as in-situ placement assessors faces barriers of assessor training, standardisation, workload, workforce size and lack of tariff](in-situ-assessor-barriers-cep.md) — related
-- [Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content](integrated-case-study-module-design-cep.md) — related
+- [Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching](integrated-case-study-module-design-cep.md) — related
 - [Stakeholders perceive the SP programme as a safe, standardised educational strategy that addresses ethical, cultural and exposure barriers of practising on real patients](stakeholders-perceive-sp-programme-safe-standardised.md) — related
 - [High-fidelity simulation serves as an alternative learning environment for male nursing students with limited hospital access and prepares them for real-world clinical practice](hfs-alternative-learning-environment-limited-clinical-access.md) — related
 - [Peer-to-peer simulated tasks are identified as lacking effectiveness for developing CEP practical competencies](peer-simulation-lacking-effectiveness-cep.md) — reports the opposite

@@ -47,6 +47,5 @@ Multigroup CFA of mean and covariance structures comparing middle and high schoo
 
 ## Related Claims
 - [SSE scale shows partial measurement invariance across Slovak- and English-program students, with Items 9 and 12 non-invariant](sse-partial-measurement-invariance-items-9-12.md) — related
-- [The EF measurement model showed configural and metric but not full scalar invariance across gender](ef-scale-configural-metric-invariance-only.md) — related
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [SPP and SOP-Critical show detrimental effects on grades that differ by age: SPP lowers grades in high school only, SOP-Critical lowers grades in middle school only](spp-sop-critical-grades-age-differences.md) — related

@@ -41,7 +41,7 @@ MWU! opens with Module 1, which uses bright solar-system targets because they ar
 
 ## Claims
 
-- [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W]
+- [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W]
 
 ## Related Strategies
 

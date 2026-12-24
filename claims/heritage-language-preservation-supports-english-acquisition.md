@@ -92,7 +92,7 @@ This account describes how preserving two shared languages between parent and ch
 | [Kohnert et al. 2005](<https://doi.org/10.1044/0161-1461(2005/025)>) | q2 · review · r? | i? | this claim |
 | Ebert 2005 | q1 · theoretical · r? | i? | this claim |
 | [Cummins 1979](https://doi.org/10.3102/00346543049002222) | q2 · theoretical · r3 | i? | [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) (supports); [Preservation of the mother tongue predicts second-language achievement among migrant child](mother-tongue-preservation-predicts-l2-achievement.md) (supports); [Semilingualism — less than native-like skill in both languages — is associated with detrim](semilingualism-associated-with-negative-cognitive-effects.md) (qualifies) |
-| Rolla 2024 | q2 · review · r2 | i? | [Spanish use at home does not limit English learning: young Spanish–English bilinguals with](spanish-home-use-does-not-limit-english-learning.md) (supports) |
+| Rolla 2024 | q2 · review · r2 | i? | [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](spanish-home-use-does-not-limit-english-learning.md) (supports) |
 | Cummins 1999 | q2 · theoretical · r2 | i? | [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades ent](l1-l2-calp-interdependence-no-adverse-consequences.md) (supports) |
 | Rivera 1984 | q2 · review · r2 | i? | [L1 and L2 academic proficiencies are developmentally interdependent, so instruction in eit](l1-l2-academic-interdependence-transfer.md) (supports) |
 <!-- synthesis:end -->
@@ -119,7 +119,7 @@ The three entries here are a review's recommendation, a practitioner account and
 - [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) — related
 - [Bilingual instruction pairs transfer technique knowledge across languages, more strongly to Indo-Aryan (∆TF = +3.2) than Dravidian (∆TF = +1.8) languages](bilingual-pairs-cross-lingual-technique-transfer.md) — related
 - [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades entails no adverse consequences for English](l1-l2-calp-interdependence-no-adverse-consequences.md) — related
-- [Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end](spanish-home-use-does-not-limit-english-learning.md) — a narrower finding that bears on this claim
+- [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](spanish-home-use-does-not-limit-english-learning.md) — a narrower finding that bears on this claim
 - [Mead argued that treating the mother tongue as inferior impedes movement between home and school language structures](mead-mother-tongue-status-affects-bilingual-learning.md) — related
 - [Children aged two to three acquire language more rapidly without teaching than college students taught by methods derived from older psychology](child-language-acquisition-outpaces-taught-college-students.md) — related
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — a narrower finding that bears on this claim

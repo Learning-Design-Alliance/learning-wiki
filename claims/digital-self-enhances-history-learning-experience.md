@@ -62,5 +62,5 @@ Within-subjects experiment (N=36) comparing a digital-self agent with a non-self
 
 ## Related Claims
 - [The digital-self agent increases uncanny-valley eeriness relative to a non-self agent in history learning videos](digital-self-increases-uncanny-eeriness.md) — related
-- [Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns](casa-primary-communication-immersive-agents.md) — a broader claim this one bears on
+- [Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture](casa-primary-communication-immersive-agents.md) — a broader claim this one bears on
 - [History retention quiz scores are significantly lower under the digital-self agent than under the non-self agent](digital-self-lowers-history-retention.md) — related

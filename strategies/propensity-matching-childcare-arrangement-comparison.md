@@ -39,7 +39,6 @@ The article compares formal vs informal childcare by matching treated (formal) w
 
 ## Claims
 
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](../claims/psm-baseline-equivalence-mtss-study.md) [+W]
 
 ## Related Strategies
 

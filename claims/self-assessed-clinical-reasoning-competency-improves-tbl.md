@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning
-description: Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning
+title: "Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study"
+description: "Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study"
 id: self-assessed-clinical-reasoning-competency-improves-tbl
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-06784-w"
     title: "Ishizuka K, Shikino K, Takada N, et al. (2025). Enhancing clinical reasoning skills in medical students through team-based learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-025-06784-w"
     author: Ishizuka K, Shikino K, Takada N, et al
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning
+# Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` All six self-assessed clinical reasoning competency items on a 7-point Likert scale were significantly higher after the TBL intervention, with effect sizes r = 0.612 to r = 0.776. [→ Ishizuka K 2025](#ishizuka-k-2025)
+`q1 i3` All six self-assessed clinical reasoning competency items on a 7-point Likert scale were significantly higher after the TBL intervention, with effect sizes r = 0.612 to r = 0.776. [→ Ishizuka K 2025](#ishizuka-k-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ishizuka K, Shikino K, Takada N, et al. (2025). Enhancing clinical reasoning skills in medical students through team-based learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-025-06784-w
 
-`q2 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
 Self-administered 7-point Likert questionnaire before and after TBL in the same 89-student before-and-after evaluation. All six items improved significantly (all p < 0.001); the largest effect was for "practicing the appropriate clinical reasoning process" with "r = 0.776".
 

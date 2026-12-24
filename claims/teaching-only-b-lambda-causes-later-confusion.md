@@ -45,7 +45,7 @@ The authors' pedagogical interpretation, based on their teaching experience, abo
 
 
 ## Related Claims
-- [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](wavelength-voltage-hard-to-learn-simulations.md) — related
+- [Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed](wavelength-voltage-hard-to-learn-simulations.md) — related
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](socratic-dialogue-needs-efficiency-and-summaries.md) — related
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — a broader claim this one bears on
 - [Students identify anatomy taught by body region as a specific shortcoming of PBL, leaving no coherent whole-body picture and hindering transfer to clinical tasks](regional-anatomy-teaching-hinders-coherent-picture.md) — a broader claim this one bears on

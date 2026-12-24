@@ -45,10 +45,10 @@ The review reports, citing Abaniel (2021), that open inquiry helped students "ga
 
 
 ## Related Claims
-- [Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking](open-inquiry-scientific-thinking-skills.md) — possibly the same claim (merge candidate)
+- [Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking](open-inquiry-scientific-thinking-skills.md) — possibly the same claim (merge candidate)
 - [Interviews with three science teachers corroborated the quantitative results, reporting perceived improvements in analytical reasoning, conceptual integration, inquiry-based exploration, and creative scientific thinking](teacher-interviews-corroborate-deep-learning-gains.md) — related
 - [Teachers reported that simulations, adaptive feedback, and hands-on STEM activities supported students' conceptual understanding and engagement with scientific problem solving](simulations-adaptive-feedback-support-engagement.md) — related
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Students in an open science citizen science platform gained understanding of experimental design and research ethics but struggled with peer review and aligning methods to questions](open-science-platform-students-gain-design-ethics-struggle-peer-review.md) — related
 - [Systematic inquiry behavior is associated with gaining quantitative understanding of simulation variables, while free exploration is associated with only qualitative understanding](systematic-strategy-quantitative-understanding.md) — a narrower finding that bears on this claim
 - [Marker-based AR supports students' spatial ability, practical skills and conceptual understanding, while location-based AR mainly supports inquiry-based science activities](marker-vs-location-ar-science-support.md) — related

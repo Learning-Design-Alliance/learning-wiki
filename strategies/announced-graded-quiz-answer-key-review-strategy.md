@@ -39,7 +39,7 @@ The article's concrete quiz recipe: quizzes were announced in the syllabus and r
 
 ## Claims
 
-- [Administering quizzes significantly improves college students' exam performance in a behavior-analytic course, replicating the testing effect](../claims/quizzes-improve-exam-performance-behavior-analytic-replication.md) [+M]
+- [In one college behavior-analysis course, giving quizzes improved scores on exam questions drawn from the same practice-quiz pool, replicating the testing effect](../claims/quizzes-improve-exam-performance-behavior-analytic-replication.md) [+M]
 - [Quizzes increase students' practice of quiz questions as a study strategy and class participation, but not attendance or reported reading](../claims/quizzes-improve-participation-and-practice-not-attendance-reading.md) [+M]
 
 ## Related Strategies

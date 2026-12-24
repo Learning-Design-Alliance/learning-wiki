@@ -48,7 +48,7 @@ A student interview quote within the Quality Learning theme illustrates that aft
 - [Paramedic students said peer teaching helped them consolidate their own clinical skills and knowledge, and wanted more PAL sessions](qualitative-consolidation-of-own-skills-knowledge.md) — related
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related
 - [Interleaved practice produces better long-term retention than repetitive practice via offline gains at 6 h and 24 h](ip-better-retention-than-rp.md) — related
-- [Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
+- [Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
 - [Anodal tDCS at left PMd, but not right PMd, during repetitive practice produces sleep-related offline gain similar to interleaved practice](left-pmd-tdcs-sleep-related-offline-gain.md) — related
 - [Teachers perceive that combining movement with academic content consolidates learning, particularly for practice-friendly concepts such as multiplication tables](pal-movement-academic-consolidates-learning-perceived.md) — related
 - [Seventy-three percent of students in one pre-post study with no comparison group reported in reflections that their understanding was higher after peer teaching, and 35% cited repeated teaching](reflections-repeat-teaching-deepened-understanding.md) — related

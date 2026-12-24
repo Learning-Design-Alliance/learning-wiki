@@ -1,7 +1,7 @@
 ---
 type: claim
-title: XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR
-description: XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR
+title: "Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR"
+description: "Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR"
 id: xr-training-transfers-to-live-patient-outcomes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR
+# Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Three studies validated the hypothesis that XR training improves outcomes on live-patient subjects versus residents without XR training. [→ Iop A. 2022](#iop-a-2022)
+`q2 i?` Three studies, two controlled and one longitudinal, reported better outcomes on live patients for XR-trained residents than for residents without XR training. [→ Iop A. 2022](#iop-a-2022)
 
 ## Evidence
 
@@ -51,6 +51,6 @@ The review reports that only three of the included studies projected XR training
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — a narrower finding that bears on this claim
 - [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — related
-- [Novice residents show marked OSATS performance improvement across consecutive SIMULATE curriculum scenarios with transfer to the operating room for both semi-rigid and flexible URS](simulate-curriculum-osats-improvement-or-transfer.md) — a narrower finding that bears on this claim
+- [Novice urology residents' ureteroscopy performance ratings rose across the SIMULATE simulation curriculum and into the operating room, in a study without a comparison group](simulate-curriculum-osats-improvement-or-transfer.md) — a narrower finding that bears on this claim
 - [The review reports domain-specific benefits of VR over traditional teaching approaches in road safety, basketball, Hajj training and abstract subjects](vr-domain-specific-benefits-over-traditional-teaching.md) — related
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related

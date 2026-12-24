@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-017-1017-x"
     title: "Hunukumbure Agra Dilshani, Smith Susan F, Das Saroj. (2017). Holistic feedback approach with video and peer discussion under teacher supervision. BMC Medical Education. https://doi.org/10.1186/s12909-017-1017-x"
     author: Hunukumbure Agra Dilshani, Smith Susan F, Das Saroj
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some students were unaware of their communication and technical skill mistakes until viewing their recorded OSCE performance, which may explain why they disregard teachers' feedback. [→ Hunukumbure Agra Dilshani 2017](#hunukumbure-agra-dilshani-2017)
+`q1 i?` Some students were unaware of their communication and technical skill mistakes until viewing their recorded OSCE performance, which may explain why they disregard teachers' feedback. [→ Hunukumbure Agra Dilshani 2017](#hunukumbure-agra-dilshani-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hunukumbure Agra Dilshani, Smith Susan F, Das Saroj. (2017). Holistic feedback approach with video and peer discussion under teacher supervision. BMC Medical Education. https://doi.org/10.1186/s12909-017-1017-x
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Thematic analysis of semi-structured interviews with seven third-year medical students after a formative OSCE feedback session. The article reports that video let students see "big disparity" between intended and actual performance, quoting F2 on suturing and compassion.
 
@@ -46,7 +46,7 @@ Thematic analysis of semi-structured interviews with seven third-year medical st
 
 ## Related Claims
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](task-cycle-activities-reported-benefits.md) — related
 - [Residents reported discomfort being videotaped and watched in groups, and facilitators struggled to link video feedback with theoretical references](vf-real-consultations-challenges-discomfort-theory-linkage.md) — related
 - [Specialists reflecting on their own consultations focused on generic communication skills rather than specific intercultural communication skills](specialists-focus-generic-not-icc-skills.md) — a narrower finding that bears on this claim

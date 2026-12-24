@@ -47,6 +47,6 @@ Meta-analysis of 15 empirical studies of gamification in SLA higher education pu
 ## Related Claims
 - [Gamification studies in SLA show positive results on learning achievement and motivation but without confirmed correlation between the two](gamification-sla-learning-motivation-no-confirmed-correlation.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — a broader claim this one bears on
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — a broader claim this one bears on
 - [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related
 - [A majority of reviewed empirical studies report positive effects from gamification, but most quantitative studies found positive effects for only part of the tested relationships](gamification-majority-positive-partial-quantitative.md) — related

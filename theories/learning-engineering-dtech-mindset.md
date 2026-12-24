@@ -39,7 +39,7 @@ Learning engineering, as described in this report, applies engineering problem-s
 ### Claims
 
 - [Design Sprints Prototype Learning Strategies](../claims/design-sprints-prototype-learning-strategies.md) [+M]
-- [After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+M]
+- [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+M]
 
 ## Related Theories
 

@@ -39,7 +39,6 @@ Propensity-score matching is a type of nonrandomized study that can minimize sel
 
 ## Claims
 
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](../claims/psm-baseline-equivalence-mtss-study.md) [+W]
 - [Propensity score analysis estimated a Texas generalizability index of 0.91, and post-stratification yielded a population average treatment effect of 1.47 versus a conventional estimate of 1.44](../claims/propensity-score-population-treatment-effect.md) [+W]
 
 ## Related Strategies

@@ -48,7 +48,7 @@ Homogeneity analysis using Q statistics (chi-square) on the Hedges' g distributi
 - [Effect sizes of technology-delivered literacy instruction are heterogeneous across studies (Q = 165.38, I2 = 68.56)](tech-literacy-effect-heterogeneity.md) — related
 - [Moderators of problem posing effects: educational setting, publication source, and presentation type relate to effect sizes, with preservice teachers strongly influenced](problem-posing-effect-moderators.md) — related
 - [Problem posing interventions show a large positive effect on students' levels and kinds of problems posed (mean Hedges' g = 0.77)](problem-posing-positive-effect-ability-based.md) — related
-- [Heterogeneity of experiential learning intervention effects is high for behaviour outcomes and low for attitude outcomes, with minimal publication bias](heterogeneity-publication-bias-experiential-pa.md) — related
+- [Effects of experiential learning interventions on children's physical activity behaviour vary widely between studies (I2 = 79.9%), while effects on attitudes vary little](heterogeneity-publication-bias-experiential-pa.md) — related
 - [Aggregated IQ-response effect sizes were homogeneous: type of IQ test, age, and reading outcome did not moderate the relation](iq-response-no-moderators-homogeneity.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
 - [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

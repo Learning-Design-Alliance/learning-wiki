@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The competitive Game Show increased students' tutoring engagement relative to baseline"
-description: "The competitive Game Show increased students' tutoring engagement relative to baseline"
+title: "A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more"
+description: "A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more"
 id: game-show-increases-tutoring-engagement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The competitive Game Show increased students' tutoring engagement relative to baseline
+# A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Matsuda 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 
 ## Subclaims
-`q3 i?` Game Show students responded to SimStudent's questions more often and with more 'deep' responses than Baseline students, despite equal self-reported motivation. [→ Matsuda 2013](#matsuda-2013)
+`q3 i?` Game Show students responded to SimStudent's questions more often and with more 'deep' responses than Baseline students, despite equal self-reported motivation, but tutored fewer problems (11.1 vs. 18.6) in less time and did not score reliably higher on the tests. [→ Matsuda 2013](#matsuda-2013)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Matsuda, N., Yarzebinski, E., Keiser, V., Raizada, R., Stylianides, G. J., & Koe
 
 `q3 · i?` · `causal · r2`
 
-Process-data comparison between Game Show and Baseline conditions in the classroom RCT. Game Show students also entered more "deep" responses (MGS=.24 vs. MBL=.16, t(85)=−2.34, p<.05) but tutored fewer problems in less total time.
+Process-data comparison between Game Show and Baseline conditions in the classroom RCT. Game Show students also entered more "deep" responses (MGS=.24 vs. MBL=.16, t(85)=−2.34, p<.05) but tutored fewer problems (11.1 vs. 18.6) in less total time (34.8 vs. 49.7 minutes). Post-test scores on procedural skill, adjusted for pre-test, did not differ reliably (p = .63), and conceptual scores did not differ. Six classes were randomised as whole classes and one within class.
 
 > "the mean probability of responding to SimStudent’s questions was MGS=.93 (SD=0.12) vs. MBL=.83 (SD=0.25); t(63)=2.27, p<.05"
 

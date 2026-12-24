@@ -22,7 +22,7 @@ A 13-item expert-consensus checklist for scoring serious errors in trainees' lum
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [An error-focused checklist is substantially more accurate than a conventional checklist at identifying procedural incompetence in lumbar puncture performances](../claims/error-focused-checklist-identifies-incompetence-lp.md) [+M]
+- [In 18 simulated lumbar punctures, an error-focused checklist identified incompetent performances with high accuracy (AUC 0.85), and two or more serious errors marked incompetence with no false positives](../claims/error-focused-checklist-identifies-incompetence-lp.md) [+M]
 - [Two or more errors on the error-focused LP checklist identified incompetence at 100% specificity](../claims/two-or-more-errors-100-specificity-incompetence.md) [+M]
 
 ## Related Products and Programmes

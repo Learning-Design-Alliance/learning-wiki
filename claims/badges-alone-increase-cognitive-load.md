@@ -48,6 +48,6 @@ Post-hoc Tukey comparisons on cognitive load from the RCT Results section, measu
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — related
-- [Solving practice problems invested less mental effort than contrasting or erroneous examples, contrary to the worked-example-effect hypothesis](practice-problems-lower-mental-effort.md) — related
+- [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related

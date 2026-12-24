@@ -44,7 +44,7 @@ Design gamified activities using "readily available collaborative tools (e.g., w
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](../claims/students-perceive-gamification-useful-motivating-enjoyable.md) [+W]
 - [Externalizing knowledge into a wiki can itself produce individual learning through deeper processing](../claims/externalization-produces-individual-learning.md) [+W]
 - [Four forms of learning and knowledge building with wikis: internal and external assimilation and accommodation](../claims/four-processes-assimilation-accommodation-wikis.md) [+W]
-- [Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [+W]
+- [A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [+W]
 
 ## Related Strategies
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09924-y"
     title: "Resnick Ortal, Matalka Leen, Foster Christy. (2026). Bridging the gap in adrenal crisis management: a pilot simulation-based pre post educational intervention to improve resident knowledge. BMC Medical Education. https://doi.org/10.1186/s12909-026-09924-y"
     author: Resnick Ortal, Matalka Leen, Foster Christy
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Correct responses on outpatient sick-day management rose from 2.9% to 85.3% (p < 0.001). [→ Resnick Ortal 2026](#resnick-ortal-2026)
+`q1 i?` Correct responses on the one question about outpatient sick-day management rose from 2.9% to 85.3% (p < 0.001) immediately after the simulation and debriefing. [→ Resnick Ortal 2026](#resnick-ortal-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Resnick Ortal, Matalka Leen, Foster Christy. (2026). Bridging the gap in adrenal crisis management: a pilot simulation-based pre post educational intervention to improve resident knowledge. BMC Medical Education. https://doi.org/10.1186/s12909-026-09924-y
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Item-level McNemar analysis in Table 1 of the pilot study; the article reports pre-test accuracy of 2.9% rising to 85.3% post-intervention, analyzed with McNemar's test.
 

@@ -64,13 +64,13 @@ Same training-phase analysis, on total performance score (time + error penalties
 
 
 ## Related Claims
-- [3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
+- [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
 - [3D-trained novices' final 2D performance was not significantly better than 2D-trained novices' performance](3d-trained-final-2d-performance-not-significantly-better.md) — reports the opposite
 - [3D-trained novices performed significantly faster than 2D-trained novices on every repetition of both box-trainer tasks](3d-faster-than-2d-every-repetition-box-trainer.md) — related
 - [In the transfer task with curved instruments, the 3D group showed better performance and significantly fewer errors than the 2D group](3d-transfer-task-better-performance-fewer-errors.md) — related
 - [3D training showed no significant error-count advantage over 2D in either box-trainer task](3d-no-significant-error-advantage-box-trainer.md) — related
 - [During laparoscopic skills training, psychological flexibility, perceived task demands, and bimanual manual dexterity predict training repetitions beyond viewing mode](psych-flexibility-predicts-training-repetitions.md) — related
-- [Test performance in laparoscopic tasks is dictated by the viewing mode used during testing, not the mode used during training](test-performance-dictated-by-test-viewing-mode.md) — related
+- [In basic laparoscopic tasks, novices' test performance depended on the viewing mode used during testing, with no significant difference by training mode](test-performance-dictated-by-test-viewing-mode.md) — related
 - [Laparoscopic novices trained on a 3D setup complete basic box-trainer tasks significantly faster than novices trained on a 2D-4 K setup](3d-faster-than-2d4k-novice-laparoscopy-speed.md) — related
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — related
 - [OCHRA detects performance differences linked to viewing conditions and ergonomics, e.g., more errors with 2D than 3D laparoscopic images and higher error rates under divided attention for novices](ochra-detects-viewing-and-attention-effects.md) — related

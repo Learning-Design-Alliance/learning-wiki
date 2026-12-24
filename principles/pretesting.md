@@ -168,7 +168,7 @@ The expectation should weaken if classroom comparisons with comparable learners 
 - [The pre/post-testing advantage cannot be attributed to extra training time: training time did not significantly predict final performance](../claims/training-time-null-covariate-latimier.md) [+W]
 - [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 - [Addressing did not enhance transfer performance in study 1](../claims/addressing-no-transfer-effect.md) [-W]
-- [Only the experimental group showed a significant pretest-to-posttest change in difference scores](../claims/gda-difference-scores-only-experimental-changed.md) [+W]
+- [L2 students taught writing with group dynamic assessment gained more from pretest to posttest than a control group, whose mean score did not rise](../claims/gda-difference-scores-only-experimental-changed.md) [+W]
 - [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](../claims/wikipedia-corpus-overall-posttest-significant-advantage.md) [~W]
 - [Phoneme deletion gains occurred in both experimental groups but not the control groups, and pretest L3 phoneme differences between the two experimental groups disappeared at posttest](../claims/phoneme-deletion-experimental-gains.md) [+W]
 

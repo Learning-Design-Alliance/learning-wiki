@@ -63,7 +63,7 @@ This is the weakest-evidence claim in this ingest batch: a qualitative synthesis
 - [Relational trust built through prior rigorous evaluation was a precondition for introducing participatory approaches](relational-trust-precondition-participatory.md) — related
 - [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work](relational-elements-precede-technical-restorative-results.md) — related
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
 - [Building educator capacity to use performance assessments in practice is a repeated finding for implementing performance assessments in accountability systems](educator-capacity-needed-for-performance-assessment-use.md) — related
 - [Research questions are rarely conceived in partnership with practitioners, which undermines research impact on educational decision making](research-questions-rarely-designed-with-practitioners.md) — related

@@ -40,7 +40,7 @@ The article reports that faculty development is essential because untrained facu
 ## Claims
 
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](../claims/sct-performance-improves-after-tbl-clinical-reasoning.md) [+W]
-- [Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning](../claims/self-assessed-clinical-reasoning-competency-improves-tbl.md) [+W]
+- [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](../claims/self-assessed-clinical-reasoning-competency-improves-tbl.md) [+W]
 
 ## Related Strategies
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12888-025-07737-9"
     title: "Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie. (2026). The effectiveness of multilingual AI-based simulator for suicide risk assessment training in improving self-efficacy among young psychiatrists: a pilot study across twenty languages. BMC Psychiatry, 26, 98. https://doi.org/10.1186/s12888-025-07737-9"
     author: Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie
-    q: 2
+    q: 1
     i: 2
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Self-rated willingness-to-treat scores rose significantly from pre-intervention (M = 6.5, SD = 1.7) to post-intervention (M = 7.59, SD = 1.5). [→ Elyoseph Zohar 2026](#elyoseph-zohar-2026)
+`q1 i2` Self-rated willingness-to-treat scores rose significantly from pre-intervention (M = 6.5, SD = 1.7) to post-intervention (M = 7.59, SD = 1.5). [→ Elyoseph Zohar 2026](#elyoseph-zohar-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie. (2026). The effectiveness of multilingual AI-based simulator for suicide risk assessment training in improving self-efficacy among young psychiatrists: a pilot study across twenty languages. BMC Psychiatry, 26, 98. https://doi.org/10.1186/s12888-025-07737-9
 
-`q2 · i2` · `causal · r1`
+`q1 · i2` · `causal · r1`
 
 Paired-sample t-test on the same 27-psychiatrist pilot sample, using a two-item willingness-to-treat composite (α = 0.775 pre, 0.892 post). The article reports "Hedge's g = 0.74" for the increase.
 

@@ -52,7 +52,7 @@ A scoping review of 18 studies of simulation in biomedical science teaching. Its
 - [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [Only the combined condition outperformed the control condition on a test of chemistry knowledge](combined-condition-only-outperformed-control-chemistry.md) — related
 - [Students perceived that HoloLens increased engagement, but immersion was fragile and contingent on technical reliability and physical comfort](hololens-engagement-fragile-immersion.md) — related
 - [Simulation-based biochemistry teaching yields significantly greater theoretical knowledge gains than traditional practical instruction](simulation-greater-theoretical-knowledge-gains-biochemistry.md) — related

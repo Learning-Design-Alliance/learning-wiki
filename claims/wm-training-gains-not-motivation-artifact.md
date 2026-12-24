@@ -45,7 +45,7 @@ In Experiment 1, an independent samples t-test on the 5-item attitude and motiva
 ## Related Claims
 - [Scenario-based animation training produced higher post-test e-learning motivation than routine skill video training in nursing students](rom-animation-higher-motivation.md) — related
 - [Scenario-based animation training produced higher post-test e-learning attitudes than routine skill video training, which alone did not change attitudes](rom-animation-higher-attitude.md) — related
-- [A 40-hour EBP training program produces statistically significant posttest improvements in all five HS-EBP competency domains relative to no intervention in hospital nurses](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
+- [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related

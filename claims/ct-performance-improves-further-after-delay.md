@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Performance on practiced reasoning items and on transfer items continued to improve after 3-week and 9-month delays
-description: Performance on practiced reasoning items and on transfer items continued to improve after 3-week and 9-month delays
+title: "Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise"
+description: "Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise"
 id: ct-performance-improves-further-after-delay
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-021-09559-0"
     title: "Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog. (2021). Enhancing students' critical thinking skills: is comparing correct and erroneous examples beneficial? Instructional Science. https://doi.org/10.1007/s11251-021-09559-0"
     author: Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11251-021-09559-0"
     title: "Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog. (2021). Enhancing students' critical thinking skills: is comparing correct and erroneous examples beneficial? Instructional Science. https://doi.org/10.1007/s11251-021-09559-0"
     author: Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Performance on practiced reasoning items and on transfer items continued to improve after 3-week and 9-month delays
+# Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Learning-item performance improved from the 3-week delayed posttest (M = 53.30) to the 9-month delayed posttest (M = 63.00). [→ Lara M. van Peppen 2021](#lara-m-van-peppen-2021)
-`q3 i?` Transfer-item performance was lower on the 3-week delayed test (M = 19.25) than the 9-month delayed test (M = 24.84). [→ Lara M. van Peppen 2021 (2)](#lara-m-van-peppen-2021-2)
+`q1 i?` Among 82 students retested, learning-item performance improved from the 3-week delayed posttest (M = 53.30) to the 9-month delayed posttest (M = 63.00). [→ Lara M. van Peppen 2021](#lara-m-van-peppen-2021)
+`q1 i?` Transfer-item performance was lower on the 3-week delayed test (M = 19.25) than the 9-month delayed test (M = 24.84); it had not changed significantly between the immediate and 3-week tests. [→ Lara M. van Peppen 2021 (2)](#lara-m-van-peppen-2021-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog. (2021). Enhancing students' critical thinking skills: is comparing correct and erroneous examples beneficial? Instructional Science. https://doi.org/10.1007/s11251-021-09559-0
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Exploratory 2x4 mixed ANOVA on learning items for the Safety and Security Management subsample (N = 82) showed a main effect of Test Moment, F(1,78) = 21.36, p < .001, ηp² = .22, with no Practice Type effect or interaction.
+Exploratory 2x4 mixed ANOVA on learning items for the Safety and Security Management subsample (N = 82) showed a main effect of Test Moment, F(1,78) = 21.36, p < .001, ηp² = .22, with no Practice Type effect or interaction. This is a change over time with no untreated group, and the authors say it could also reflect further instruction in courses between the two tests.
 
 > "participants' performance improved from 3-week delayed posttest (M = 53.30, SE = 2.69) to 9-month delayed posttest (M = 63.00, SE = 2.24)"
 
@@ -54,9 +54,9 @@ Exploratory 2x4 mixed ANOVA on learning items for the Safety and Security Manage
 
 Lara M. van Peppen, Peter P. J. L. Verkoeijen, Anita E. G. Heijltjes, Eva M. Janssen, Tamara van Gog. (2021). Enhancing students' critical thinking skills: is comparing correct and erroneous examples beneficial? Instructional Science. https://doi.org/10.1007/s11251-021-09559-0
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Exploratory 2x4 mixed ANOVA on transfer items (N = 82) showed a main effect of Test Moment, F(1,78) = 9.53, p = .003, ηp² = .11, with no Practice Type effect or interaction.
+Exploratory 2x4 mixed ANOVA on transfer items (N = 82) showed a main effect of Test Moment, F(1,78) = 9.53, p = .003, ηp² = .11, with no Practice Type effect or interaction. From the immediate to the 3-week test, transfer did not change significantly (p = .076).
 
 > "participants performed lower on the 3-week delayed test (M = 19.25, SE = 1.60) than the 9-month delayed test (M = 24.84, SE = 1.67)"
 

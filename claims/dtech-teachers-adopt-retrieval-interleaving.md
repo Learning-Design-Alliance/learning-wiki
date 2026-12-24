@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms
-description: After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms
+title: "After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning"
+description: "After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning"
 id: dtech-teachers-adopt-retrieval-interleaving
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716"
     title: "Digital Promise. (2017). Learning by Design: How Design Tech High School Uses Research. Digital Promise. https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716"
     author: Digital Promise
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
@@ -23,13 +23,13 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716"
     title: "Digital Promise. (2017). Learning by Design: How Design Tech High School Uses Research. Digital Promise. https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716"
     author: Digital Promise
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms
+# After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
@@ -37,8 +37,8 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Following the training, several d.tech teachers began using regular, low-stakes practice tests to improve students' retention of information. [→ Digital Promise 2017](#digital-promise-2017)
-`q2 i?` A biology teacher implemented interleaving by using flashcard software that showed students different material at spaced intervals of time. [→ Digital Promise 2017 (2)](#digital-promise-2017-2)
+`q1 i?` Following the training, several d.tech teachers began using regular, low-stakes practice tests to improve students' retention of information. [→ Digital Promise 2017](#digital-promise-2017)
+`q1 i?` A biology teacher implemented interleaving by using flashcard software that showed students different material at spaced intervals of time. [→ Digital Promise 2017 (2)](#digital-promise-2017-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Digital Promise. (2017). Learning by Design: How Design Tech High School Uses Research. Digital Promise. https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
-Practitioner accounts in the case study describe adoption of low-stakes practice tests after professional development on effective learning strategies. Adoption is described anecdotally; no retention outcome data are printed.
+Practitioner accounts in the case study describe adoption of low-stakes practice tests after professional development on effective learning strategies. Adoption is described anecdotally; no retention outcome data are printed. Several faculty said it was at times harder to motivate students to use practice tests and interleaving, because they take more effort than rereading and highlighting.
 
 > "Cerra said after the training, several d.tech teachers began using regular, low-stakes practice tests to improve students’ retention of information."
 
@@ -56,7 +56,7 @@ Practitioner accounts in the case study describe adoption of low-stakes practice
 
 Digital Promise. (2017). Learning by Design: How Design Tech High School Uses Research. Digital Promise. https://digitalpromise.dspacedirect.org/items/93bddee8-5856-4faf-8758-71aae4ce8716
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 The report describes biology teacher Neal Addicott implementing interleaved practice via flashcard software that reintroduced material after an appropriate forgetting interval. The account is descriptive with no learning outcome measures.
 

@@ -50,5 +50,5 @@ SEM results of Study 1 (N = 152) show triggered interest significantly predicted
 ## Related Claims
 - [Actual effort is a significantly stronger predictor of test achievement than actual interest in the CPT and the computer-based learning environment, but not in the MPT](actual-effort-stronger-than-actual-interest.md) — related
 - [Actual interest predicts test achievement indirectly through actual effort across all three learning tasks, while triggered interest does not carry forward into actual interest](actual-interest-acts-through-actual-effort.md) — related
-- [Actual effort is a significant positive predictor of test achievement across all three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
+- [Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
 - [Triggered interest is a significantly stronger predictor of test achievement than planned effort only for the CPT](triggered-interest-stronger-than-planned-effort-cpt.md) — related

@@ -52,7 +52,7 @@ Problems in the article itself, found on checking this page against it: The Mann
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](explicit-l2-grammar-instruction-superior-to-implicit.md) — the general claim this finding bears on, with the studies behind it
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related
 - [In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies](teacher-modeling-internalizes-reading-strategies.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related

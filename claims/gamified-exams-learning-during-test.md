@@ -48,6 +48,6 @@ Item 1 of the teacher questionnaire (learning during the test) scored 3.48 (gami
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
 - [Gamified examinations extend learning beyond the classroom (ubiquity) more than traditional examinations](gamified-exams-ubiquity-beyond-classroom.md) — related
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
-- [Gamified virtual reality learning environments were more motivating, engaging, and interactive than traditional learning environments](gamified-vr-more-motivating-engaging-interactive-than-traditional.md) — related
+- [A systematic review concludes that students found gamified virtual reality more motivating, engaging, and interactive than traditional learning, mostly from subjective measures](gamified-vr-more-motivating-engaging-interactive-than-traditional.md) — related
 - [No confirmed difference in effective use of class time between gamified and traditional examinations](gamified-exams-class-time-not-confirmed.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related

@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Within-person, study strategies moderate the relation between perceived study time and daily goal achievement, such that better strategies reduce the time needed to reach a given goal level. [→ Theobald 2025](#theobald-2025)
-`q2 i?` With low planning, the study time–goal achievement relation is stronger (β = .22) than with high planning (β = .33), indicating students compensate for less planning with more time. [→ Theobald 2025](#theobald-2025)
+`q2 i?` Within-person, study strategies moderate the relation between perceived study time and self-rated daily goal achievement: on days with better strategies, students reported reaching the same goal level in less time. [→ Theobald 2025](#theobald-2025)
+`q2 i?` The interaction between study time and planning was small and negative (estimate −0.01, p = .005), which the author reads as students making up for less planning with more time; the slopes printed for low planning (β = .22) and high planning (β = .33) run in the opposite direction. [→ Theobald 2025](#theobald-2025)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Theobald, M. (2025). Study longer or study effectively? Better study strategies 
 
 `q2 · i?` · `associational · r2`
 
-Hierarchical linear modelling of 30-day ambulatory assessment data from 231 university students (k = 3411 daily observations, person-mean centred predictors) tested the interaction. The article reports "Study strategies significantly moderated the relation between study time and goal achievement", with simple slopes for planning, monitoring, concentration and procrastination all significant.
+Hierarchical linear modelling of 30-day ambulatory assessment data from 231 university students (k = 3411 daily observations, person-mean centred predictors) tested the interaction. The article reports "Study strategies significantly moderated the relation between study time and goal achievement", with significant interactions for planning, monitoring, concentration and procrastination. Goal achievement, study time and strategies were all self-reported. The text calls the relation stronger when planning was low, which fits the negative interaction in Table 2 but not the simple slopes printed beside it (.22 for low and .33 for high planning).
 
 > "Study strategies significantly moderated the relation between study time and goal achievement (see Table 2, Model 3 & Figure 2). For example, the relation between perceived study time and goal achievement was stronger when planning was low (1 SD below personal mean, β = .22, 95% CI [.14, .29], p = .001) compared to when planning was high (1 SD above the personal mean; β = .33, 95% CI [.24, .41], p = .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The simple slopes for planning (.22 low, .33 high) contradict the text ("stronger when planning was low") and the negative interaction in Table 2; they look swapped.
 
 ## Related Claims
 - [Better daily study strategies independently predict higher daily goal achievement at the within-person level](daily-strategies-predict-goal-achievement.md) — related

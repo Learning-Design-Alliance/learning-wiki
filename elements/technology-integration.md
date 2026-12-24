@@ -131,7 +131,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [A peer-role robot in break-time science classrooms did not increase overall science curiosity, though it increased for students who asked it questions](../claims/robovie-science-curiosity-mixed-effect.md) [~W]
 - [Teachers used three free AI tools (DeepSeek, Doubao, Meta) mainly for lesson planning, assessment, and teaching material development](../claims/three-free-ai-tools-for-planning-assessment-materials.md) [+W]
 - [Students using the AVDS tool scored higher on an AVL-tree performance test than controls](../claims/avds-tool-improves-data-structures-test-scores.md) [+W]
-- [AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback](../claims/ai-tools-boost-engagement-real-time-adjustment.md) [+W]
+- [Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time](../claims/ai-tools-boost-engagement-real-time-adjustment.md) [+W]
 - [AWE shows moderate positive effects on overall writing performance, with effect sizes ranging from g = 0.39 to g = 0.67 across meta-analyses](../claims/awe-moderate-positive-effects-writing-performance.md) [+W]
 - [No significant improvement in science test performance from the robotics and programming unit](../claims/mbot-no-science-improvement.md) [-W]
 - [Undergraduate physiotherapy students who used iVR alongside traditional teaching scored higher on overall manual therapy performance one week later](../claims/ivr-complement-improves-manual-therapy-performance-score.md) [+W]

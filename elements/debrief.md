@@ -71,7 +71,7 @@ Debriefing is where much of the learning from experience is actually consolidate
 - [Graduate students in a simulated clinical course reported positive experiences with its weekly debriefing and guided exploration of psychometric properties](../claims/debriefing-psychometric-instruction-valued.md) [+W]
 - [In the debriefings, students who observed a scenario via live video join facilitators in attempts to reconceptualise the experiences expressed by scenario participants, using audiovisual appearances as a resource](../claims/peer-students-reconceptualisation-supported.md) [+W]
 - [Debriefing presence shows a numerical trend toward stronger knowledge gains but the subgroup difference is not significant](../claims/ivr-debriefing-knowledge-subgroup-trend.md) [~W]
-- [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
+- [Feedback from people or devices improves performance in cardiac arrest simulation training](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
 - [Debriefing was a central element of nearly all reviewed palliative/EOL communication SBLEs, but methods varied widely](../claims/debriefing-central-sble-palliative-communication.md) [+W]
 - [Learner DASH-SV ratings of instructor debriefing were high, with mean scores above 5.8/7 across all six elements and element three lowest](../claims/dash-sv-instructor-ratings-above-5-8.md) [~W]
 - [Roundtable debriefing in an emergency department was not followed by a statistically significant reduction in patient falls](../claims/roundtable-debriefing-no-fall-reduction.md) [-W]

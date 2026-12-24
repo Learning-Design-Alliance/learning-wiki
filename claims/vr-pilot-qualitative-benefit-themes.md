@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
-description: Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
+title: "Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions"
+description: "Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions"
 id: vr-pilot-qualitative-benefit-themes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08507-7"
     title: "Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T. (2025). Virtual patient simulation to enhance medical students’ clinical communication and decision-making skills: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08507-7"
     author: Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
+# Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative thematic analysis of open-ended questionnaire responses and two focus group interviews found students valued immersion, communication practice and risk-free decision-making. [→ Dávidovics A 2025](#davidovics-a-2025)
+`q1 i?` Qualitative thematic analysis of open-ended questionnaire responses and two focus group interviews found students valued immersion, communication practice and risk-free decision-making. [→ Dávidovics A 2025](#davidovics-a-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T. (2025). Virtual patient simulation to enhance medical students’ clinical communication and decision-making skills: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08507-7
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Braun and Clarke thematic analysis of two post-course focus groups (five and six students) and open-ended questionnaire responses, coded inductively with consensus review. The analysis surfaced themes of “perceived value and benefits”, communication and diagnostic skills, novelty and engagement, and suggestions for improvement.
 

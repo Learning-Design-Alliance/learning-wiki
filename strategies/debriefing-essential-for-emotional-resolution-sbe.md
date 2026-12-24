@@ -39,7 +39,7 @@ The review concludes that the emotional rollercoaster students experience during
 ## Claims
 
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](../claims/debriefing-valued-reflection-consolidation-vr.md) [+W]
-- [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
+- [Feedback from people or devices improves performance in cardiac arrest simulation training](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](../claims/emotional-rollercoaster-during-simulation.md) [+W]
 
 ## Related Patterns

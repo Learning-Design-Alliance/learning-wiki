@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3389/fpubh.2026.1910210"
     title: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210"
     author: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.3389/fpubh.2026.1910210"
     title: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210"
     author: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -30,7 +30,7 @@ sources:
     resource: "https://doi.org/10.3389/fpubh.2026.1910210"
     title: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210"
     author: "Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -44,9 +44,9 @@ sources:
 > **Design limits** · Segura-Fornieles 2026: the intervention came bundled with another change · Segura-Fornieles 2026 (2): the intervention came bundled with another change · Segura-Fornieles 2026 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` Self-rated skill scores rose significantly from pre-test (M = 5.74, SD = 2.19) to post-test (M = 8.67, SD = 1.18) (p < 0.001). [→ Segura-Fornieles 2026](#segura-fornieles-2026)
-`q2 i?` Self-rated confidence scores rose significantly from pre-intervention (M = 7.08, SD = 2.16) to post-intervention (M = 8.72, SD = 0.93) (p < 0.001). [→ Segura-Fornieles 2026 (2)](#segura-fornieles-2026-2)
-`q2 i?` Self-rated comfort scores rose significantly from pre-test (M = 5.91, SD = 1.59) to post-test (M = 7.58, SD = 1.68) (p < 0.001). [→ Segura-Fornieles 2026 (3)](#segura-fornieles-2026-3)
+`q1 i?` Self-rated skill scores rose significantly from pre-test (M = 5.74, SD = 2.19) to post-test (M = 8.67, SD = 1.18) (p < 0.001). [→ Segura-Fornieles 2026](#segura-fornieles-2026)
+`q1 i?` Self-rated confidence scores rose significantly from pre-intervention (M = 7.08, SD = 2.16) to post-intervention (M = 8.72, SD = 0.93) (p < 0.001). [→ Segura-Fornieles 2026 (2)](#segura-fornieles-2026-2)
+`q1 i?` Self-rated comfort scores rose significantly from pre-test (M = 5.91, SD = 1.59) to post-test (M = 7.58, SD = 1.68) (p < 0.001). [→ Segura-Fornieles 2026 (3)](#segura-fornieles-2026-3)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ sources:
 
 Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 One-group pretest-posttest study (N = 156); skill self-rated on a 0–10 scale. The article reports statistically significant differences with no printed effect size.
 
@@ -64,7 +64,7 @@ One-group pretest-posttest study (N = 156); skill self-rated on a 0–10 scale. 
 
 Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Same study (N = 156); confidence self-rated on a 0–10 scale. Statistically significant improvement reported with no printed effect size.
 
@@ -74,7 +74,7 @@ Same study (N = 156); confidence self-rated on a 0–10 scale. Statistically sig
 
 Segura-Fornieles, A. J., Márquez-Hernández, V. V., García-Viola, A., Rodríguez-García, M. C., & Garrido-Molina, J. M. (2026). Improving operational preparedness for armored vehicle casualty rescue: effectiveness of simulation-based training with a novel extrication device. Frontiers in Public Health, 14. https://doi.org/10.3389/fpubh.2026.1910210
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Same study (N = 156); comfort self-rated. Statistically significant improvement reported with no printed effect size.
 
@@ -88,7 +88,7 @@ Same study (N = 156); comfort self-rated. Statistically significant improvement 
 - [Checklist-assessed procedural performance was higher at post-test than pre-test across all observed parameters in one group with no comparison group after simulation-based training with the Snaid® extrication device](snaid-simulation-training-improves-procedural-checklist.md) — related
 - [Simulation-based training with the Snaid® extrication device significantly improves self-efficacy among military personnel](snaid-simulation-training-improves-self-efficacy.md) — related
 - [Turret position moderates post-training outcomes: turret 9 shows better skill and confidence, while turret 12 shows better comfort](snaid-turret-position-moderates-outcomes.md) — related
-- [Ability to teach others, readiness to use, and willingness to recommend the Snaid® extrication device rose from pre-test to post-test after simulation-based training in one uncontrolled pre-post study](snaid-simulation-training-improves-teach-readiness-recommend.md) — related
+- [Self-rated ability to teach others, readiness to use, and willingness to recommend the Snaid® extrication device rose from pre-test to post-test after simulation-based training in one uncontrolled pre-post study](snaid-simulation-training-improves-teach-readiness-recommend.md) — related
 - [Simulation-based training with the Snaid® extrication device significantly reduces extrication time from the Leopard 2E tank](snaid-simulation-training-reduces-extrication-time.md) — related
 - [Early-career psychiatrists' self-rated self-efficacy in conducting suicide risk assessments rose significantly from pre- to post-intervention after a 20-minute GenAI simulator session, in one uncontrolled pre-post study](genai-simulator-increases-suicide-assessment-self-efficacy.md) — related
 - [FICB procedural simulation produced positive but non-significant increases in residents' perceived comfort and knowledge with performing the procedure](ficb-procedural-simulation-confidence-trend-pilot.md) — related

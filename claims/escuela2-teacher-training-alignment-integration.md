@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Perceived alignment and relevance of professional development activities increases teachers' likelihood of integrating technology into their teaching. [→ Sáez-López 2016](#saez-lopez-2016)
+`q1 i?` The article cites Kanaya, Light and Culp (2005), who found that teachers who saw professional development as aligned with the content they were expected to teach, and as relevant and useful, were more likely to integrate technology. [→ Sáez-López 2016](#saez-lopez-2016)
 
 ## Evidence
 

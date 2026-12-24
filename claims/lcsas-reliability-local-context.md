@@ -47,5 +47,5 @@ Reliability analysis of SP and faculty LCSAS ratings in the RCT sample of eighty
 
 ## Related Claims
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
-- [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
+- [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — related
 - [Verbal feedback from trained simulated patients significantly improves the OSCE communication skills scores of final-year medical clerkship students](sp-feedback-improves-clerkship-communication-skills.md) — related

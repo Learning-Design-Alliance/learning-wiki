@@ -52,7 +52,7 @@ In the randomised EVS trial, repeated MCQ testing immediately before, immediatel
 - [The self-study-before-discussion advantage persisted at one-week delayed tests, with lecture-condition scores declining over time while self-study-condition scores remained stable](self-study-discussion-long-term-retention-transfer.md) — related
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related
 - [Understanding and knowledge retention is the same for basic-science topics taught by PBL and by lectures among Nepalese medical students](pbl-lecture-equal-retention-basic-science-nepal.md) — related
-- [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related
+- [Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most](simulator-practice-better-four-week-retention.md) — related
 - [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related
 - [Tutorial learning gains occurred regardless of whether the tutorial included the electronic voting system](tutorial-gains-regardless-of-evs.md) — related
 - [Traditional-classroom students reported a skill gap from a two-day delay between lecture and hands-on coding practice](lecture-lab-delay-skill-gap-traditional-classroom.md) — related

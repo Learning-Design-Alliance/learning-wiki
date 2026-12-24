@@ -44,7 +44,7 @@ Random-effects meta-analysis of three differentiated-instruction studies; pooled
 > "As a result of the analysis carried out with REM , the standard error was 0.729 and the upper limit for 95% of the confidence interval was 5.117 while the lower limit was -3.659 and the effect size was 0.729 and therefore, it can be interpreted that the use of DI has more positive effects on students’ academic achievement than traditional method."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: p>.05 beside z=6.876 (creativity-based learning) and z=3.859 (problem-based learning), and 0.729 as both effect size and standard error for differentiated instruction, whose three study effects were -3.86, 2.65 and 3.39.
 
 ## Related Claims
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related

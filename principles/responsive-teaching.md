@@ -151,7 +151,7 @@ Visible thinking, the teacher's accurate reading of it, a well-chosen move, the 
 ## Claims
 
 - [Learners' critical sharing of ideas and the teacher's intentional intervention were the two critical factors for effective folding back](../claims/critical-sharing-and-teacher-intervention-effective-folding-back.md) [~W]
-- [AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback](../claims/ai-tools-boost-engagement-real-time-adjustment.md) [~W]
+- [Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time](../claims/ai-tools-boost-engagement-real-time-adjustment.md) [~W]
 
 ## Related Principles
 - [Assessment for Learning](assessment-for-learning.md) — responsive teaching is formative assessment enacted at the level of moment-to-moment instructional decisions

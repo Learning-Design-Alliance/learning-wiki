@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An analytic rubric yields higher inter-evaluator agreement than a numeric rating scale when assessing preclinical endodontic portfolios
-description: An analytic rubric yields higher inter-evaluator agreement than a numeric rating scale when assessing preclinical endodontic portfolios
+title: "Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale"
+description: "Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale"
 id: analytic-rubric-higher-inter-evaluator-agreement-endodontics
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-023-04187-3"
     title: "Escribano Nuria, Belliard Virginia, Baracco Bruno, Da Silva Dayana, Ceballos Laura, Fuentes M. Victoria. (2023). Rubric vs. numeric rating scale: agreement among evaluators on endodontic treatments performed by dental students. BMC Medical Education. https://doi.org/10.1186/s12909-023-04187-3"
     author: Escribano Nuria, Belliard Virginia, Baracco Bruno, Da Silva Dayana, Ceballos Laura, Fuentes M. Victoria
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# An analytic rubric yields higher inter-evaluator agreement than a numeric rating scale when assessing preclinical endodontic portfolios
+# Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Inter-evaluator agreement was substantial with the rubric for radiographic assessment, access preparation, shaping procedure, obturation and overall scores, but ranged from moderate to fair with the numeric rating scale. [→ Escribano Nuria 2023](#escribano-nuria-2023)
+`q2 i?` Inter-evaluator agreement was substantial with the rubric for radiographic assessment, access preparation, shaping procedure, obturation and overall scores, but moderate to fair with the numeric rating scale (overall score ICC 0.696 and 0.502). Agreement on the content and presentation of the portfolio was only slight to fair with either method. [→ Escribano Nuria 2023](#escribano-nuria-2023)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Escribano Nuria, Belliard Virginia, Baracco Bruno, Da Silva Dayana, Ceballos Laura, Fuentes M. Victoria. (2023). Rubric vs. numeric rating scale: agreement among evaluators on endodontic treatments performed by dental students. BMC Medical Education. https://doi.org/10.1186/s12909-023-04187-3
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Blinded assessment study in which four evaluators rated 42 randomly selected portfolios of preclinical root canal treatments with both methods; agreement measured by intraclass correlation coefficients. The study reports "inter-evaluator agreement was substantial" with the rubric versus moderate to fair with the numeric rating scale.
+Blinded assessment study in which four evaluators rated 42 randomly selected portfolios of preclinical root canal treatments with both methods; agreement was measured by intraclass correlation coefficients. All evaluators used the rubric first, after calibration in its use, and the numeric scale six months later, so the order and the calibration may explain part of the difference. The study reports "inter-evaluator agreement was substantial" with the rubric versus moderate to fair with the numeric rating scale.
 
 > "When the analytic rubric was used, inter-evaluator agreement was substantial for radiographic assessment, access preparation, shaping procedure, obturation, and overall scores. Inter-evaluator agreement ranged from moderate to fair with the numeric rating scale."
 

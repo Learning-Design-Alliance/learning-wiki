@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3758/bf03194051"
     title: "Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L. (2007). The memorial consequences of multiple-choice testing. Psychonomic Bulletin & Review, 14(2), 194-199. https://doi.org/10.3758/bf03194051"
     author: "Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L."
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2007 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students answered more cued recall questions correctly when the fact had been previously tested by multiple choice than when it had not, even without feedback. [→ Marsh 2007](#marsh-2007)
+`q2 i?` Students answered more cued recall questions correctly when the fact had been previously tested by multiple choice than when it had not, even without feedback. [→ Marsh 2007](#marsh-2007)
 `q2 i?` When the final test was delayed one week, the testing effect was reduced but still significant. [→ Marsh 2007 (2)](#marsh-2007-2)
 
 ## Evidence
@@ -45,7 +45,7 @@ sources:
 
 Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L. (2007). The memorial consequences of multiple-choice testing. Psychonomic Bulletin & Review, 14(2), 194-199. https://doi.org/10.3758/bf03194051
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
 In Roediger and Marsh (2005) as described in this review, subjects read nonfiction passages; facts were tested on an initial multiple-choice test without feedback or not tested, then all subjects took a final cued recall test five minutes later, with tested facts at "M 63%" versus 40%; no standardized effect size is printed.
 

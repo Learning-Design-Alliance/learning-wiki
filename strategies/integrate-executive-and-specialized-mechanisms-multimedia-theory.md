@@ -46,7 +46,7 @@ Rather than switching from a multicomponent to an embedded-processes view, the c
 - [Schweppe and Rummer's rejection of the multicomponent model as a basis for multimedia theories rests on a misinterpretation of the working memory–long-term memory relationship](../claims/s-r-misinterpret-multicomponent-model-structural-separation.md) [+W]
 - [Whether working memory has a single capacity limit or multiple capacity limits from functional specialization is highly relevant for the design of multimedia materials](../claims/single-versus-multiple-capacity-limits-multimedia-design.md) [+W]
 - [Multimedia learning principles are not clearly attributable to the multicomponent model or to applied multimedia theories](../claims/multimedia-principles-not-attributable-to-multicomponent-model.md) [~W]
-- [Domain-specific interference, attributed by the embedded-processes model to similarity-based interference, underpins multimedia learning's modality benefits](../claims/domain-specific-interference-basis-of-multimedia-learning.md) [+W]
+- [Domain-specific interference, which the embedded-processes model attributes to similarity, can be regarded as the basis of the benefit of combining pictorial and verbal information](../claims/domain-specific-interference-basis-of-multimedia-learning.md) [+W]
 - [The central executive coordinates WM subsystems and supports higher-level language-learning functions such as attention switching and strategy switching](../claims/central-executive-coordinates-language-learning-functions.md) [+W]
 
 ## Related Strategies

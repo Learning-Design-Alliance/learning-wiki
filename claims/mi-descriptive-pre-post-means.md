@@ -48,7 +48,7 @@ Descriptive reporting of Table 1 means, standard deviations and standard error m
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](emi-raises-efl-morphological-awareness.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](emi-raises-efl-morphological-awareness.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related

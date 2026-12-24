@@ -42,7 +42,7 @@ The article identifies instructors' personal pedagogical content knowledge (PCK)
 - [Generative instructors integrated PCK and PK to plan lessons targeting common student difficulties](../claims/generative-instructors-integrate-pck-pk-target-difficulties.md) [+W]
 - [Generative instructors used pedagogical knowledge while teaching, creating opportunities to develop new pedagogical content knowledge in the moment](../claims/generative-instructors-develop-new-pck-while-teaching.md) [+W]
 - [Teacher efficacy underpins the ability to differentiate instruction effectively, with efficacy dependent on pedagogical content knowledge](../claims/teacher-efficacy-pck-underpin-differentiation.md) [+W]
-- [Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic](../claims/simulated-student-reasoning-pck-rehearsal.md) [+W]
+- [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](../claims/simulated-student-reasoning-pck-rehearsal.md) [+W]
 - [In an AI-guided PD program, rural teachers engaged with mathematical creativity, content knowledge, and PCK as interconnected forms of reasoning rather than isolated domains](../claims/ai-guided-pd-integrated-mc-ck-pck-engagement.md) [+W]
 - [The evidence type produced by formative assessment prompts shapes what can be diagnosed: closed-ended prompts reveal pervasiveness of ideas, while open-ended prompts reveal diversity of student thinking](../claims/prompt-evidence-type-shapes-diagnosis.md) [+W]
 

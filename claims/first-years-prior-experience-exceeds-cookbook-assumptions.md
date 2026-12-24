@@ -46,7 +46,7 @@ A survey of first-year students beginning laboratory work in autumn 2018, summar
 
 
 ## Related Claims
-- [In the first run of the transformed inquiry lab, students engaged with the work and identified known experimental nuances during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
+- [In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
 - [Post-course E-CLASS scores were indistinguishable from national norms, indicating the cookbook/inquiry admixture had no effect different from cookbook labs](mixed-inquiry-cookbook-labs-no-gain-over-national-norms.md) — related
 - [About 30% of student groups in an experimentation-focused intro physics lab recorded questionable research practices in their lab notes](thirty-percent-groups-questionable-research-practices.md) — related
 - [Lab task design influences students' on-task discourse styles, with high on-task styles more prevalent when labs require decision-making](lab-task-design-prompts-engagement.md) — related

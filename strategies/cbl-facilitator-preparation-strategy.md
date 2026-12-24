@@ -45,7 +45,7 @@ The article distils facilitators' accounts of what supported effective facilitat
 
 - [High-quality case handbooks with clear learning outcomes and role-play facilitator training were highly valued supports for CBL facilitation](../claims/cbl-handbooks-and-role-play-training-valued.md) [+W]
 - [Non-clinician facilitators' lack of case expertise initially undermined confidence, but confidence improved with facilitating experience](../claims/non-clinician-cbl-confidence-expertise-concerns.md) [~W]
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [~W]
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [~W]
 
 ## Related Strategies
 

@@ -47,6 +47,6 @@ In the ten-student judgment study, sentences d and f (manner adverbs sentence-fi
 
 
 ## Related Claims
-- [L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies](l1-interference-errors-fossilization-risk.md) — reports the opposite
+- [One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization](l1-interference-errors-fossilization-risk.md) — reports the opposite
 - [Mental representation is not amenable to direct explicit instruction because UG and parsers operate only on input data](mental-representation-not-directly-instructable.md) — related
 - [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992), that explicit negative evidence on English adverb placement produced only superficial change in French learners](white-adverb-placement-negative-evidence-failed.md) — related

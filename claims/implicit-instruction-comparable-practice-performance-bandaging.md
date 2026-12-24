@@ -45,9 +45,9 @@ Study 1 was a randomized comparison of 19 explicit-instruction and 23 implicit-i
 
 
 ## Related Claims
-- [After three training sessions, implicit- and explicit-group students performed equally well on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
+- [After three training sessions, implicit- and explicit-group nursing students did not differ significantly on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
 - [Explicit-protocol students spent more instruction-reading time during first practice attempts, with group-by-attempt interactions as reliance on instructions faded](explicit-protocol-more-reading-time-first-attempts.md) — related
-- [In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer](implicit-group-consistency-pressure-range-study3.md) — related
+- [Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol](implicit-group-consistency-pressure-range-study3.md) — related
 - [Explicitly instructed students memorized more movement-related rules than implicitly instructed students after three training sessions](explicit-group-recalled-more-rules.md) — related
 - [Three bandaging training sessions were insufficient for most students to reach the desired pressure range, regardless of instruction type](three-sessions-insufficient-bandaging-proficiency.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on

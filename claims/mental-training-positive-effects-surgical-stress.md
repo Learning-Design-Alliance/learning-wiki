@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-022-03841-6"
     title: "Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6"
     author: Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-022-03841-6"
     title: "Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6"
     author: Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mental training methods (coaching, mental practice, mental skills curricula, stress coping strategies, meditation and relaxation) reduced cognitive stress and improved technical performance in reviewed studies. [→ Tjønnås Maria Suong 2022](#tjnnas-maria-suong-2022)
-`q2 i?` The effect of mental training was not always reflected in physiological stress measurements, although participants reported positive experiences regardless of statistical significance. [→ Tjønnås Maria Suong 2022 (2)](#tjnnas-maria-suong-2022-2)
+`q3 i?` Mental training methods (coaching, mental practice, mental skills curricula, stress coping strategies, meditation and relaxation) reduced cognitive stress and improved technical performance in reviewed studies. [→ Tjønnås Maria Suong 2022](#tjnnas-maria-suong-2022)
+`q3 i?` The effect of mental training was not always reflected in physiological stress measurements, although participants reported positive experiences regardless of statistical significance. [→ Tjønnås Maria Suong 2022 (2)](#tjnnas-maria-suong-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review synthesis of 13 articles investigating mental training methods for stress management in surgical environments. The review reports the methods "demonstrated to have positive effects on participants’ stress experience" and improved technical performance.
 
@@ -54,7 +54,7 @@ Review synthesis of 13 articles investigating mental training methods for stress
 
 Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 Review synthesis noting a dissociation between subjective and physiological outcomes: "the effect of mental training was not always reflected in physiological stress measurements in participants". Most methods were initiated weeks ahead of the intervention.
 

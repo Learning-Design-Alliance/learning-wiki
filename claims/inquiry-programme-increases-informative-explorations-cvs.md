@@ -46,7 +46,7 @@ A repeated-measures MANOVA on mean informative exploration trials found a main e
 
 
 ## Related Claims
-- [Inquiry-based preschool science intervention increased informative explorations relative to controls](inquiry-preschool-science-informative-explorations.md) — possibly the same claim (merge candidate)
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — possibly the same claim (merge candidate)
 - [Intervention group showed a significant pre-test to post-test interaction for informative explorations](inquiry-preschool-science-informative-interaction.md) — possibly the same claim (merge candidate)
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — related
 - [Percentage of uninformative explorations decreased in experimental but not control children](inquiry-preschool-science-uninformative-decrease.md) — related

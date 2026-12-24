@@ -46,7 +46,7 @@ Random-effects meta-analysis pooling effect sizes from controlled gamification s
 
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — related
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [Gamified web and mobile learning show moderate knowledge effects with greater variability than serious games](gamified-web-mobile-moderate-knowledge-effects.md) — related
 - [Secondary students taught CPR through gamification scored higher on CPR quality than students taught with two other methods in one quasi-experimental study](gamification-effective-cpr-younger-learners.md) — related
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related

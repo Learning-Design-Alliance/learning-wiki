@@ -45,7 +45,7 @@ Close multimodal analysis of Episode 1, a pre-departure check of a course plan i
 
 
 ## Related Claims
-- [Students' spatial positions in the simulator display their understanding of bridge work roles, and instructors use these positions as a basis for embedded assessment and correction](spatial-positions-display-work-role-understanding.md) — related
+- [In one maritime simulator episode, the instructor read a student's position on the bridge as a sign of whether the team understood its work roles, and corrected it](spatial-positions-display-work-role-understanding.md) — related
 - [Feedback in full-mission simulator training is delivered through recurring, multidimensional, multimodal feedback cycles built on instructors' embedded assessments of the fit between learning objectives and the ongoing task](multimodal-feedback-cycles-embedded-assessment-simulator.md) — a broader claim this one bears on
 - [Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related

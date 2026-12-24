@@ -45,5 +45,5 @@ Masked simulation assessments at 1 year and 15 months from the same multicenter 
 
 
 ## Related Claims
-- [Simulation-based cataract surgical training produces an almost 3-fold increase in objectively assessed surgical competence at 3 months compared with conventional training alone](simulation-training-triples-cataract-surgical-competence-3-months.md) — related
+- [Adding a 5-day simulation course to conventional training raises trainee ophthalmologists' simulated cataract surgery scores at 3 months by 16.6 of 40 points over conventional training alone](simulation-training-triples-cataract-surgical-competence-3-months.md) — related
 - [A one-week intensive trabeculectomy simulation course produces a large, sustained increase in residents' simulated surgical competency scores](simulation-course-sustained-trabeculectomy-competency-gain.md) — related

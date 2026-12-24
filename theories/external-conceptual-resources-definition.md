@@ -37,7 +37,7 @@ The article defines external conceptual resources as "frameworks, tools, and con
 
 ### Claims
 
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
 
 ## Related Theories
 

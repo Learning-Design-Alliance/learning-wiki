@@ -47,7 +47,7 @@ Quasi-experiment with intact undergraduate classes in a Turkish Language course 
 ## Related Claims
 - [The flipped classroom model in live online classes produces no significant immediate learning achievement advantage over traditional teaching](fcm-loc-no-immediate-achievement-difference.md) — related
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — related
-- [Undergraduate nursing students taught with a flipped teaching strategy scored significantly higher in the therapeutic communication course than students taught traditionally, though the article characterizes the magnitude of the difference as very small](flipped-teaching-higher-course-scores-nursing.md) — related
+- [Undergraduate nursing and midwifery students in flipped course sections scored about 8 points higher in a therapeutic communication course than students in traditionally taught sections (83.3 vs 75.6 of 100)](flipped-teaching-higher-course-scores-nursing.md) — related
 - [Medical students' test scores improved substantially from pre-test to immediate and delayed post-tests after the flipped-classroom session](flipped-session-overall-score-gains.md) — related
 - [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related
 - [The FCM group scored significantly higher than the control group on the general science academic achievement test at post-test](fcm-academic-achievement-improvement-psts.md) — related

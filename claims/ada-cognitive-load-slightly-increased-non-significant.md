@@ -46,7 +46,7 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 
 
 ## Related Claims
-- [GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load](genai-training-comparable-load-marginal-intrinsic-increase.md) — possibly the same claim (merge candidate)
+- [GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving](genai-training-comparable-load-marginal-intrinsic-increase.md) — possibly the same claim (merge candidate)
 - [SRL skills and prior knowledge predict revision performance, while SRL predicts higher and prior knowledge lower cognitive load](learner-characteristics-predict-ai-collaboration-outcomes.md) — related
 - [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — related
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — related

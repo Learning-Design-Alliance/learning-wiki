@@ -45,7 +45,7 @@ Multivariate logistic regression on knowledge dichotomised at the 80% threshold,
 
 
 ## Related Claims
-- [Full participation independently predicted higher final scores (B=41.55, β=0.60, P<.001)](full-participation-predicts-final-scores.md) — related
+- [In a voluntary online auscultation course, attending all four sessions was associated with higher final quiz scores after adjustment](full-participation-predicts-final-scores.md) — related
 - [ICU nurses in China show inadequate enteral nutrition knowledge but positive attitudes and proactive practices](icu-nurses-inadequate-knowledge-positive-attitudes-enteral-nutrition.md) — related
 - [Multivariable regression confirms gender and university as independent predictors of knowledge score](regression-gender-university-predictors-knowledge-syria.md) — related
 - [SOC is the strongest independent predictor of GPA in simultaneous regression, with female gender and nursing major also significant](soc-strongest-regression-predictor-gpa.md) — related

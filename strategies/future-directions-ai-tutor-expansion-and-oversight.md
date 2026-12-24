@@ -43,7 +43,7 @@ The article recommends implementing AI tools "over extended periods and across v
 - [Over half of students used the GPT companion multiple times per week, mainly for understanding difficult topics, exam preparation, and formative quizzes](../claims/frequent-gpt-companion-usage-patterns-medical-students.md) [+W]
 - [Third-year medical students report high satisfaction with a customized GPT reproductive physiology companion](../claims/high-student-satisfaction-customized-gpt-reproductive-physiology-companion.md) [+W]
 - [Student perceptions of the GPT companion do not differ significantly by gender, academic background, or GPA](../claims/no-perception-differences-gender-stream-gpa-gpt-companion.md) [+W]
-- [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](../claims/no-significant-summative-performance-difference-ai-module.md) [+W]
+- [In one cohort of 47 medical students, final grades in a module with an AI tutor did not differ significantly from the same students' grades in two traditionally taught modules](../claims/no-significant-summative-performance-difference-ai-module.md) [+W]
 - [Students perceive the GPT companion as well aligned with curriculum and effective for explaining reproductive physiology concepts](../claims/perceived-curriculum-alignment-and-concept-explanation-gpt-companion.md) [+W]
 - [Students rate the GPT companion's formative assessment features highly, including question quality, feedback usefulness, and critical thinking support](../claims/positive-perceptions-formative-assessment-features-gpt-companion.md) [+W]
 

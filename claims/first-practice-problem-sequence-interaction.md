@@ -48,8 +48,8 @@ ANCOVA on first practice problem showed a significant interaction, F(1, 121) = 1
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Task sequence effects on mental effort reverse between learning phase and transfer test](effort-reversal-learning-versus-transfer-phase.md) — related
-- [Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — related
+- [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
+- [Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — related
 - [Example–problem pairs raise perceived competence but not perceived autonomy or enjoyment](example-problem-pairs-raise-perceived-competence.md) — related
 - [Gifted primary students report higher need for cognition, perceived competence and perceived autonomy than nongifted students](gifted-students-higher-nfc-competence-autonomy.md) — related
 - [Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study](giftedness-instruction-interaction-significant.md) — related

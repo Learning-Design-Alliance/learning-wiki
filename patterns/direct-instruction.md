@@ -207,7 +207,7 @@ This pattern is scoped to structured targets with a definable correct performanc
 - [Achievement effects of modelling vary by content domain, with probability and statistics highest but inflated by an outlier and calculus lowest](../claims/modelling-effects-vary-by-content-domain.md) [~W]
 - [Mixed responding (individual plus choral) was slightly more effective than choral responding alone in the one study that tested it](../claims/mixed-td-otr-slightly-more-effective.md) [~W]
 - [Interviewed students reported enjoying the demonstration method because of step-by-step explanation and verbal explanation with examples](../claims/students-enjoy-demonstration-method-step-by-step-explanation.md) [~W]
-- [Explicit reduced-forms instruction increases EFL learners' ability to produce reduced forms in their own speech, while regular instruction alone does not](../claims/reduced-forms-instruction-improves-production.md) [+W]
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](../claims/reduced-forms-instruction-improves-production.md) [+W]
 - [PBLCCS produces better N_Gain than EDI on each critical thinking indicator](../claims/pblccs-better-n-gain-each-mct-indicator.md) [-W]
 - [Prior meta-analytic evidence reported by the article indicates direct instruction succeeds in teaching academic skills to students with special needs](../claims/kinder-meta-analysis-direct-instruction-special-needs.md) [+W]
 - [Direct instruction strategy improves attitudes toward mathematics among students with learning difficulties](../claims/direct-instruction-improves-math-attitudes.md) [+W]

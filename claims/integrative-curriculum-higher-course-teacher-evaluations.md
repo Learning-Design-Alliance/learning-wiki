@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the integrative curriculum rated the Emergency Care course and teacher performance more highly than students in traditional teaching across all five evaluation dimensions
-description: Students in the integrative curriculum rated the Emergency Care course and teacher performance more highly than students in traditional teaching across all five evaluation dimensions
+title: "Nursing students taught Emergency Care with team-based PBL plus scenario simulation rated the course and teachers higher than traditionally taught students on all five evaluation dimensions"
+description: "Nursing students taught Emergency Care with team-based PBL plus scenario simulation rated the course and teachers higher than traditionally taught students on all five evaluation dimensions"
 id: integrative-curriculum-higher-course-teacher-evaluations
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Students in the integrative curriculum rated the Emergency Care course and teacher performance more highly than students in traditional teaching across all five evaluation dimensions
+# Nursing students taught Emergency Care with team-based PBL plus scenario simulation rated the course and teachers higher than traditionally taught students on all five evaluation dimensions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Huang Cheng-Yi, Wang Ya-huei. (2020). Toward an Integrative Nursing Curriculum: 
 
 `q2 · i?` · `causal · r1`
 
-XY scatter-diagram comparison of Teacher Performance Evaluation Scale ratings (five-point Likert scale aggregated, Cronbach's alpha 0.92) between the integrative group (n = 58) and the traditional group (n = 51). The integrative group "rated both the Emergency Care course and the instructors' performance more highly" on all five dimensions; no inferential statistics are printed.
+XY scatter-diagram comparison of Teacher Performance Evaluation Scale ratings (five-point Likert scale aggregated, Cronbach's alpha 0.92) between the integrative group (n = 58), taught with team-based problem-based learning and emergency-care scenario simulation, and the traditional group (n = 51). Students were not randomly assigned. The integrative group "rated both the Emergency Care course and the instructors' performance more highly" on all five dimensions; no inferential statistics are printed.
 
 > "compared to the group not receiving the intervention in their final academic year (means = 90.0, 88.0, 89. 0, 91.0, and 91.0), the students exposed to the integrative curriculum rated both the Emergency Care course and the instructors' performance more highly (means = 94.5, 95.0, 95.0, 94.5, and 95.0)"
 

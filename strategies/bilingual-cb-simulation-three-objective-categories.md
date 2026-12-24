@@ -45,7 +45,7 @@ The training was conceived around three learning objective categories: "(a) prop
 - [Training did not enhance perceived preparedness for CB-EMS operations, and transferability of training content was ranked lower after training](../claims/preparedness-and-transfer-not-enhanced.md) [-W]
 - [Self-assessed team performance reached a TEAM score of 39 ± 5.3 and a global rating of 8.2 ± 2.0, indicating good bilingual teamwork](../claims/team-score-good-bilingual-teamwork.md) [+W]
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](../claims/vs-challenges-realism-and-usability.md) [~W]
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](../claims/vr-pilot-qualitative-benefit-themes.md) [+W]
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](../claims/vr-pilot-qualitative-benefit-themes.md) [+W]
 
 ## Related Strategies
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-directed learning scores increased significantly within all three groups over the course
-description: Self-directed learning scores increased significantly within all three groups over the course
+title: "Self-rated readiness for self-directed learning rose significantly from pre-test to post-test in the blended group and in both face-to-face groups"
+description: "Self-rated readiness for self-directed learning rose significantly from pre-test to post-test in the blended group and in both face-to-face groups"
 id: sdl-gains-significant-in-all-groups
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Self-directed learning scores increased significantly within all three groups over the course
+# Self-rated readiness for self-directed learning rose significantly from pre-test to post-test in the blended group and in both face-to-face groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Pre-to-post self-directed learning gains were statistically significant in the experimental group and both control groups. [→ Uz 2018](#uz-2018)
+`q2 i?` Pre-to-post gains on a self-report scale of self-directed learning readiness were statistically significant in the blended group and in both face-to-face control groups. [→ Uz 2018](#uz-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Uz, R., & Uzun, A. (2018). The influence of blended learning environment on self
 
 `q2 · i?` · `causal · r1`
 
-Wilcoxon Signed Ranks tests per group printed Z = -4.172 (p = .000) for the experimental group, Z = -3.496 (p = .000) for Control 1 and Z = -2.192 (p = .028) for Control 2; the article states self-directed learning scores of all groups increased by the end of the course.
+Wilcoxon Signed Ranks tests per group printed Z = -4.172 (p = .000) for the experimental group, Z = -3.496 (p = .000) for Control 1 and Z = -2.192 (p = .028) for Control 2; the article states self-directed learning scores of all groups increased by the end of the ten-week course. The scores come from the Self-Directed Learning Readiness Scale, a self-report questionnaire. At post-test the blended group scored higher than both control groups (p = .013 and p = .007); the groups were intact classes, not randomly assigned.
 
 > "Table 5 reveals that the difference between the self -directed learning pre-test and post-test scores of the experimental, the first control group and the second control group were found statistically significant."
 
@@ -45,5 +45,5 @@ Wilcoxon Signed Ranks tests per group printed Z = -4.172 (p = .000) for the expe
 
 
 ## Related Claims
-- [Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2](srl-within-group-gains-mixed-across-controls.md) — reports the opposite
+- [Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group](srl-within-group-gains-mixed-across-controls.md) — reports the opposite
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

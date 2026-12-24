@@ -46,5 +46,5 @@ Observation of two CCC meetings (October 2016 and February 2017) using a semi-st
 
 ## Related Claims
 - [The CCC did not evaluate whether residents had addressed feedback provided after the previous meeting, leaving the feedback loop open](ccc-did-not-close-feedback-loop.md) — related
-- [Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related
+- [Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related
 - [Discussing 24 residents in one meeting caused time pressure; changing to four meetings of 12 residents per year ensured adequate discussion time](ccc-meeting-frequency-modification-removed-time-pressure.md) — related

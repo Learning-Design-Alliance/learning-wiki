@@ -45,5 +45,5 @@ Following a recommendation from Imperial College, the developers recruited "a pa
 
 
 ## Related Claims
-- [In the first run of the transformed inquiry lab, students engaged with the work and identified known experimental nuances during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
+- [In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized
-description: Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized
+title: "Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone"
+description: "Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone"
 id: ccc-group-discussion-identifies-problematic-excellent-performance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s40037-018-0490-1"
     title: "Duitsman ME, Fluit CRMG, van Alfen-van der Velden JAEM, de Visser M, ten Kate-Booij M, Dolmans DHJM, Jaarsma DADC, de Graaf J. (2019). Design and evaluation of a clinical competency committee. Perspectives on Medical Education. https://doi.org/10.1007/s40037-018-0490-1"
     author: Duitsman ME, Fluit CRMG, van Alfen-van der Velden JAEM, de Visser M, ten Kate-Booij M, Dolmans DHJM, Jaarsma DADC, de Graaf J.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized
+# Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` CCC members reported gaining a richer picture of residents and identifying problematic and excellent performance they would not have recognized individually. [→ Duitsman ME 2019](#duitsman-me-2019)
+`q1 i?` CCC members reported gaining a richer picture of residents and identifying problematic and excellent performance they would not have recognized individually. [→ Duitsman ME 2019](#duitsman-me-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Duitsman ME, Fluit CRMG, van Alfen-van der Velden JAEM, de Visser M, ten Kate-Booij M, Dolmans DHJM, Jaarsma DADC, de Graaf J. (2019). Design and evaluation of a clinical competency committee. Perspectives on Medical Education. https://doi.org/10.1007/s40037-018-0490-1
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Qualitative interviews with all members of a paediatric CCC after two meetings at Amalia Children's Hospital. Members reported "a richer picture of the residents by discussing their performance" and detection of performance extremes not recognized individually.
+Qualitative interviews with all members of a paediatric CCC after two meetings at Amalia Children's Hospital. Members reported "a richer picture of the residents by discussing their performance" and detection of performance extremes not recognized individually. This is the nine members' own account; their individual and group judgments were not compared.
 
 > "All CCC members perceived that they had gained a richer picture of the residents by discussing their performance. They had also identified problematic and excellent performance that they would not have recognized individually."
 

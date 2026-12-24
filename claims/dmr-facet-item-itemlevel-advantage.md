@@ -49,7 +49,7 @@ Problems in the article itself, found on checking this page against it: Table 5 
 
 ## Related Claims
 - [The experimental group showed large gains in high-level performance on every component, with the largest rises on the operational and motivational components](component-level-gains-experimental-group.md) — related
-- [In item-level essay analyses, the cooperative section showed a significantly higher percentage of students including the concept than the individual section in all 17 significant cases.](seventeen-of-fifty-nine-rubric-items-favor-cooperative.md) — related
+- [On 17 of 59 essay concepts, a higher share of students in the cooperative section than in the individual section included the concept; the other 42 showed no significant difference](seventeen-of-fifty-nine-rubric-items-favor-cooperative.md) — related
 - [RPT-guided PowerPoint DMRs produce higher conceptual understanding of infinite geometric series than traditional instruction after controlling for pretest scores](ppt-dmr-infinite-series-conceptual-gains.md) — related
 - [On one series-comparison problem, 60% of students taught with dynamic representations and 10% of control students compared the sums as whole objects](holistic-object-comparison-strategies.md) — related
 - [The DMR intervention's advantage is largest for object conception and representational fluency sub-constructs, per Group × Time interactions](dmr-subconstruct-interactions-totality.md) — related

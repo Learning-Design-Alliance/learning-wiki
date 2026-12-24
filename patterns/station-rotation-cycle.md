@@ -107,7 +107,6 @@ This pattern is scoped to one lesson that fits the circuit. It is a poor fit whe
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Co-design sessions with seven teachers reveal four distinct aspects of how teachers want to spend, invest, avoid, and lack time for orchestration of social transitions](../claims/teacher-time-four-aspects-orchestration.md) [~M]
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](../claims/treatment-more-student-pair-collaboration.md) [~M]
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](../claims/pbl-cumulative-learning-phase-model-study.md) [~M]
 - [COPUS classroom observations showed AL and TL sections differed in student group work and in instructor lecturing versus facilitation behaviors](../claims/cl-copus-al-tl-classroom-behavior-contrasts.md) [~M]
 
 ## Related Patterns

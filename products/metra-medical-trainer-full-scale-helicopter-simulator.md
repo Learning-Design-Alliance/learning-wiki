@@ -22,7 +22,7 @@ A high-fidelity helicopter simulation system developed by Central Helicopter Ser
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Experienced HEMS participants rate the MeTra simulator's enclosed environment and communication system as highly similar to a real helicopter](../claims/metra-simulator-fidelity-ratings.md) [+M]
+- [Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals](../claims/metra-simulator-fidelity-ratings.md) [+M]
 
 ## Related Products and Programmes
 -

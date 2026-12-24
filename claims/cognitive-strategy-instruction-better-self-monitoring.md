@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation
-description: Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation
+title: "Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation"
+description: "Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation"
 id: cognitive-strategy-instruction-better-self-monitoring
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation
+# Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` More teaching for cognitive strategies was related to better self-monitoring, as indicated by how strongly confidence judgments discriminated correct from incorrect responses. [→ Mariëtte H. van Loon 2021](#mariette-h-van-loon-2021)
+`q2 i?` The article's text says more teaching of cognitive strategies was related to better self-monitoring (how strongly confidence judgments discriminated correct from incorrect responses), but its table prints a negative coefficient (β = −.25, p = .028). [→ Mariëtte H. van Loon 2021](#mariette-h-van-loon-2021)
 `q2 i?` There was no effect of teaching metacognitive strategies on self-monitoring accuracy and no main effect of grade. [→ Mariëtte H. van Loon 2021](#mariette-h-van-loon-2021)
 
 ## Evidence
@@ -38,12 +38,12 @@ Mariëtte H. van Loon, et al. (2021). Connecting teachers' classroom instruction
 
 `q2 · i?` · `associational · r2`
 
-Multilevel regression on self-monitoring accuracy (Table 4c) in the same 308-child sample. The article reports a significant effect of cognitive strategy teaching on confidence-judgment discrimination; the printed coefficient is β = −.25, p = .028, with no metacognitive instruction effect (β = −.12, p = .266).
+Multilevel regression on self-monitoring accuracy (Table 4c) in the same 308-child sample. The article reports a significant effect of cognitive strategy teaching on confidence-judgment discrimination; the printed coefficient is β = −.25, p = .028, which has the opposite sign to the article's description, since a higher score on this measure means more accurate monitoring. There was no metacognitive instruction effect (β = −.12, p = .266). More teaching of cognitive strategies was also related to less effective restudy choices (β = −.24, p = .010).
 
 > "there was a significant effect of teaching cognitive strategies, such that more teaching for cognitive strategies was related to better self-monitoring, as indicated by the extent to which children's CJs discriminated between correct and incorrect performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4c prints the cognitive-strategy coefficient for self-monitoring accuracy as -.25, while the text and abstract describe the relation as positive; the article does not explain the sign.
 
 ## Related Claims
 - [More frequent cognitive strategy instruction is negatively related to the effectiveness of children's restudy selections](cognitive-strategy-instruction-negative-restudy-effectiveness.md) — reports the opposite

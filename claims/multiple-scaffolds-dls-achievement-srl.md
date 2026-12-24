@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
-description: A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
+title: "In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom"
+description: "In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom"
 id: multiple-scaffolds-dls-achievement-srl
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
+# In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using a DLS supported with multiple scaffolds led to better learning achievements and more student activity, and students scored higher on planning, self-monitoring, evaluation, reflection, and effort. [→ Rebecka Rundquist 2024](#rebecka-rundquist-2024)
+`q2 i?` The class using a digital learning system (DLS) supported with multiple scaffolds had better learning achievements and more student activity, and its students scored higher on planning, self-monitoring, evaluation, reflection, and effort. [→ Rebecka Rundquist 2024](#rebecka-rundquist-2024)
 `q2 i?` High-achieving students with multiple scaffolds performed significantly better than high-achieving students with traditional teaching, but not significantly differently from those in the flipped classroom. [→ Rebecka Rundquist 2024 (2)](#rebecka-rundquist-2024-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Rebecka Rundquist, Kristina Holmberg, John Rack, Zeynab Mohseni and Italo Masiel
 
 `q2 · i?` · `review · r2`
 
-The review reports Lin and Yang's (2021) experimental design comparing three classes: multiple scaffolds (SRL, computer supported collaborative learning, group presentation, teacher scaffolding), flipped classroom, and traditional teaching.
+The review reports Lin and Yang's (2021) quasi-experiment with 85 fifth graders, one class from each of three schools, comparing multiple scaffolds (SRL, computer supported collaborative learning, group presentation, teacher scaffolding), flipped classroom, and traditional teaching.
 
 > "The results show that using a DLS supported with multiple scaffolds can lead to better learning achievements and more student activity. Students also had a more positive attitude towards SRL as they scored higher on planning, self-monitoring, evaluation, reflection, and effort (Lin & Yang, 2021)."
 

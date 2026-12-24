@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training
-description: Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training
+title: "Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy"
+description: "Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy"
 id: simulation-larger-emotional-communication-gains
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09034-9"
     title: "Alghzawi A, Alhalaseh L, Khalifa S, Qudah R, Saleh A-A, Okour M, Arabas E, Samhouri S. (2026). Enhancing compassionate communication: comparing lecture and simulation training in breaking bad news training. BMC Medical Education. https://doi.org/10.1186/s12909-026-09034-9"
     author: Alghzawi A, Alhalaseh L, Khalifa S, Qudah R, Saleh A-A, Okour M, Arabas E, Samhouri S.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training
+# Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -28,8 +28,8 @@ sources:
 > **Design limits** · Alghzawi A 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i?` Sixth-year students reported larger changes in empathy (Year × Time p = 0.042), understanding emotional responses (p = 0.005), and responding to emotional cues (p < 0.001) than fifth-year students. [→ Alghzawi A 2026](#alghzawi-a-2026)
-`q3 i?` Sixth-year students also reported larger changes in delivering difficult information (Year × Time p < 0.001). [→ Alghzawi A 2026](#alghzawi-a-2026)
+`q2 i?` Sixth-year students reported a larger change in responding to emotional cues than fifth-year students (+0.82 versus +0.43 on a 5-point scale, Year × Time p < 0.001); changes were close for understanding emotional responses (+0.44 versus +0.38, p = 0.005) and empathy (+0.30 versus +0.28, p = 0.042). [→ Alghzawi A 2026](#alghzawi-a-2026)
+`q2 i?` Sixth-year students also reported a larger change in delivering difficult information (+1.12 versus +0.62, Year × Time p < 0.001). [→ Alghzawi A 2026](#alghzawi-a-2026)
 
 ## Evidence
 
@@ -37,14 +37,14 @@ sources:
 
 Alghzawi A, Alhalaseh L, Khalifa S, Qudah R, Saleh A-A, Okour M, Arabas E, Samhouri S. (2026). Enhancing compassionate communication: comparing lecture and simulation training in breaking bad news training. BMC Medical Education. https://doi.org/10.1186/s12909-026-09034-9
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Domain-specific Year × Time comparisons (Table 4) in the quasi-experimental cohort study: empathy 3.70→3.98 vs 3.88→4.18 (p = 0.042); understanding emotional responses p = 0.005; responding to emotional cues 3.48→3.91 vs 3.62→4.44 (p < 0.001); delivering difficult information p < 0.001. No effect sizes printed.
+Domain-specific Year × Time comparisons (Table 4) in the quasi-experimental cohort study: empathy 3.70→3.98 vs 3.88→4.18 (p = 0.042); understanding emotional responses p = 0.005; responding to emotional cues 3.48→3.91 vs 3.62→4.44 (p < 0.001); delivering difficult information 2.85→3.47 vs 2.69→3.81 (p < 0.001). Fifth-year (lecture) values come first. All outcomes are self-ratings, year of study was fully confounded with teaching method, and no effect sizes are printed for these comparisons.
 
 > "Both groups reported increases across the assessed communication-related domains. Sixth-year students reported larger changes in several domains, particularly in responding to emotional cues and communicating difficult information (Table 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints Year x Time p = 0.042 for empathy although the two gains differ by only 0.02 points (0.28 v 0.30, SDs about 1), which looks implausible; the p values may come from a different test, such as the baseline-adjusted comparison.
 
 ## Related Claims
 - [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](bbn-both-modalities-significant-prepost-gains.md) — related

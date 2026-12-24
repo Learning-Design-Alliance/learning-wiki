@@ -23,7 +23,7 @@ A commercial virtual-reality hip-arthroscopy simulator made by Simbionix that co
 - **Simbionix Arthro Mentor VR hip arthroscopy simulator (diagnostics module)**: A commercial virtual reality arthroscopy simulator comprising "a computer with monitor, a mannequin, and two haptic feedback devices that provide tactile feedback to a pair of instruments via connecting motors". The mannequin has four predefined 5-mm portals, and the virtual joint image responds to the operator's camera movements. In this study its hip diagnostics module was used to test face validity: participants located 12 targets in the central compartment via three portals. (Bartlett Jonathan D. et al. (2018))
 
 ### Claims
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+M]
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+M]
 
 ## Related Products and Programmes
 -

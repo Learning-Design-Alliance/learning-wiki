@@ -46,6 +46,6 @@ The author's observational analysis of the ITS field compares deployed systems (
 
 
 ## Related Claims
-- [A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms](a-little-intelligence-can-go-a-long-way.md) — related
+- [Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice](a-little-intelligence-can-go-a-long-way.md) — related
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — reports the opposite
 - [Many agentic multi-agent implementations remain at prototype or conceptual stage with limited large-scale deployment and empirical validation](agentic-multi-agent-systems-lack-empirical-validation.md) — related

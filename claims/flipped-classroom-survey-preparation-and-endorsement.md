@@ -46,5 +46,5 @@ Post-flipped-classroom survey completed by 127 of 158 students (80.4%); 98.4% at
 
 ## Related Claims
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
-- [About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — reports the opposite
+- [About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — reports the opposite
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related

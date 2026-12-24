@@ -46,6 +46,6 @@ Mixed model repeated-measures analysis of mean answer scores across the seven ph
 
 ## Related Claims
 
-- [Mean answer scores in the large group rose continually across the interaction phases, especially from phase 4 onward, but stagnated on question 3](large-group-mean-scores-rose-phases.md) — possibly the same claim (merge candidate)
-- [The small groups did not improve on questions 1 and 4, G2 declined on questions 2 and 3, and G3 improved only on question 2](small-groups-no-improvement-hate-speech-scores.md) — possibly the same claim (merge candidate)
+- [In an online collective-intelligence task on hate speech, mean answer scores in a large group rose across the interaction phases, mostly in the later phases, with only a slight rise on question 3](large-group-mean-scores-rose-phases.md) — possibly the same claim (merge candidate)
+- [In an online collective-intelligence task on hate speech, two small groups did not improve on questions 1 and 4; one declined on question 2 and the other improved only on question 2](small-groups-no-improvement-hate-speech-scores.md) — possibly the same claim (merge candidate)
 - [Pre-service teachers' answer scores on cyberbullying identification, typology, confrontation and prevention questions increase significantly across the seven phases of a Collective Learning session](collective-learning-cyberbullying-score-increase.md) — related

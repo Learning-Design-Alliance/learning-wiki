@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
     title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
     author: Ciğerci FM and Uygun N
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers described AI as a practical aid for structuring lessons and tailoring content to learner profiles during planning, and reported uses in attention-grabbing introductions, teaching-learning processes, reinforcement, assessment and feedback, and out-of-class support. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
+`q1 i?` Teachers described AI as a practical aid for structuring lessons and tailoring content to learner profiles during planning, and reported uses in attention-grabbing introductions, teaching-learning processes, reinforcement, assessment and feedback, and out-of-class support. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Phenomenological qualitative phase: thematic analysis of semi-structured Zoom interviews with 10 purposively sampled trained teachers, organized into themes covering planning, lesson introduction, implementation, assessment and feedback, and out-of-class learning.
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05936-8"
     title: "Huang Yue, Jia Jin, Zhan Jun, Li Bo, Gu Qiong, Li Zhengyu. (2024). Porcine stomach surgical simulation model for cesarean section and cervical laceration suturing. BMC Medical Education. https://doi.org/10.1186/s12909-024-05936-8"
     author: Huang Yue, Jia Jin, Zhan Jun, Li Bo, Gu Qiong, Li Zhengyu
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Twenty-one (91%) junior and seven (70%) senior residents thought the porcine stomach simulation model has higher tissue and physiologic fidelity than the towel uterus model. [→ Huang Yue 2024](#huang-yue-2024)
+`q1 i?` Twenty-one (91%) junior and seven (70%) senior residents thought the porcine stomach simulation model has higher tissue and physiologic fidelity than the towel uterus model. [→ Huang Yue 2024](#huang-yue-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Huang Yue, Jia Jin, Zhan Jun, Li Bo, Gu Qiong, Li Zhengyu. (2024). Porcine stomach surgical simulation model for cesarean section and cervical laceration suturing. BMC Medical Education. https://doi.org/10.1186/s12909-024-05936-8
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Anonymous questionnaire administered to the 23 junior and 10 senior residents who completed the course using both models, with the towel uterus model used "as a control". The comparison is a participant preference rating, not an objective fidelity test.
 

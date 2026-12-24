@@ -45,7 +45,7 @@ Cross-sectional follow-up comparison among the 42 of 88 participants who returne
 
 
 ## Related Claims
-- [Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
+- [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](vr-lp-training-rating-score-and-time-null.md) — related
 - [Students who received VR-supplemented LP training report higher interest in LP and higher training satisfaction than conventionally trained students](vr-training-higher-interest-and-satisfaction.md) — related
@@ -54,4 +54,4 @@ Cross-sectional follow-up comparison among the 42 of 88 participants who returne
 - [No significant performance differences between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
 - [AR and haptic feedback simulation training did not significantly improve lumbar puncture success rates compared to traditional bedside teaching](ar-simulation-no-lp-success-rate-improvement.md) — related
 - [Complication rates were low and comparable between simulation-trained and conventionally trained students](lp-complications-comparable-simulation.md) — related
-- [Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10](simulation-ascites-puncture-three-month-skill-retention.md) — related
+- [Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group](simulation-ascites-puncture-three-month-skill-retention.md) — related

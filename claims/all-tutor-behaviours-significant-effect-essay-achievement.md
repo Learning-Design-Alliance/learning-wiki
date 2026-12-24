@@ -47,4 +47,3 @@ ANCOVA (GPA covariate) of essay-test scores from the same 223 students, scored b
 ## Related Claims
 - [No significant effects of tutor subject-matter expertise or cognitive congruence were found on concept recall at any PBL phase](no-significant-expertise-cognitive-congruence-effect-learning-phases.md) — reports the opposite
 - [Tutor social congruence has a significant effect on the number of concepts students recall at the end of each PBL phase](social-congruence-significant-effect-concept-recall-each-pbl-phase.md) — related
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related

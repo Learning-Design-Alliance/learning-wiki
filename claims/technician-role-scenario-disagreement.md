@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Technicians and collaborators disagree on whether technicians should perform roles in simulation scenarios
-description: Technicians and collaborators disagree on whether technicians should perform roles in simulation scenarios
+title: "Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)"
+description: "Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)"
 id: technician-role-scenario-disagreement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Technicians and collaborators disagree on whether technicians should perform roles in simulation scenarios
+# Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -37,7 +37,7 @@ Korulczyk Jan, Horodeńska Magdalena, Bartoszczyk Martyna, Biskupski Maciej, Dzi
 
 `q2 · i?` · `associational · r1`
 
-Comparison between independent respondent groups (technicians vs. academic/clinical collaborators) using a test for the difference between two proportions; the article reports the significant contrast for role-playing in scenarios with the printed percentages and p-value.
+Comparison between independent respondent groups (technicians vs. academic/clinical collaborators) using a test for the difference between two proportions; the survey had 66 respondents from 23 of Poland's 81 simulation centres. Role-playing in scenarios was the task on which the two groups differed significantly; even so, 52% of technicians and 83% of collaborators said it should not be part of the role.
 
 > "A significant difference emerged between technicians and collaborators regarding performing roles in simulation scenarios (p = 0.014). Nearly half of technicians (48%) believed they should participate in scenarios, compared with only 17% of collaborators."
 

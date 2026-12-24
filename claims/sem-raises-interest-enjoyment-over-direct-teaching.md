@@ -46,7 +46,7 @@ Mann-Whitney U test of post-implementation attitudes in a 12-week quasi-experime
 
 ## Related Claims
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
-- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — related
 - [In a randomised experiment, AI access raised students' enjoyment of learning (p = 0.063) with no statistically detectable effect on self-assessed knowledge or felt effectiveness](genai-raises-learning-enjoyment.md) — related

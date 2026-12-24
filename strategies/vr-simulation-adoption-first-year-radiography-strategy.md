@@ -45,7 +45,7 @@ Based on their results, the authors recommend that "widespread adoption of VR si
 - [VR-trained radiography students made significantly fewer patient positioning errors than physical-simulation-trained students](../claims/vr-simulation-fewer-positioning-errors.md) [+W]
 - [VR-trained radiography students made significantly fewer total X-ray tube movements than physical-simulation-trained students](../claims/vr-simulation-fewer-tube-movements.md) [~W]
 - [First-year radiography students trained with VR simulation completed an OSCE significantly faster than students trained with physical simulation](../claims/vr-simulation-shorter-osce-time-radiography.md) [+W]
-- [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](../claims/vr-training-more-efficient-fewer-errors-radiography.md) [+W]
+- [An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation](../claims/vr-training-more-efficient-fewer-errors-radiography.md) [+W]
 
 ## Related Strategies
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 1998 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Schools with significant increases in focus on student learning also showed significant increases in teacher-parent communication, while schools with little instructional improvement saw communication decline. [→ Roderick 1998](#roderick-1998)
-`q3 i?` Schools where teachers reported more collaboration to improve instruction also improved parent communication and support. [→ Roderick 1998 (2)](#roderick-1998-2)
+`q2 i?` Schools with significant increases in focus on student learning also showed significant increases in teacher-parent communication, while schools with little instructional improvement saw communication decline. [→ Roderick 1998](#roderick-1998)
+`q2 i?` In schools where teacher collegiality rose significantly, teachers' reports of parent communication and support also rose, while they fell on average in the other schools. [→ Roderick 1998 (2)](#roderick-1998-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Analysis of 39 high schools surveyed in 1994 and 1997 (Figure 11). In the 15 schools with significant increases in focus on student learning, average teacher reports of communication with parents about academic work and the school's mission also increased significantly (.6); in the 10 schools with no-to-little improvement, mean communication declined.
+Comparison of teacher survey reports from high schools surveyed in both 1994 and 1997 (Figure 11, 36 schools). In the 15 schools with significant increases in focus on student learning, average teacher reports of communication with parents about academic work and the school's mission also increased significantly (.6); in the 10 schools with no-to-little improvement, mean communication declined.
 
 > "Between 1994 and 1997, 15 CPS high schools showed significant increases in the degree to which teachers reported that the instructional environment was focused more on student learning, such as setting high academic standards and providing the support for students to meet those standards"
 
@@ -55,9 +55,9 @@ Analysis of 39 high schools surveyed in 1994 and 1997 (Figure 11). In the 15 sch
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Same longitudinal analysis (Figures 12 and 13). Schools where teachers reported increased collegiality (16 schools) and innovation also showed improvements in parent communication, supporting a dual focus on instructional core and relational capacity.
+Same longitudinal analysis (Figures 12 and 13). Reported parent communication rose by .56 on average in the 16 schools with a significant increase in collegiality and fell by .19 in the other 20; it rose by .36 in the 18 schools with a significant increase in innovation and did not change in the other 18.
 
 > "Those schools where teachers report that they are working to-gether more, such as becoming more collegial (16 schools), and those schools that experiment more with innovative"
 

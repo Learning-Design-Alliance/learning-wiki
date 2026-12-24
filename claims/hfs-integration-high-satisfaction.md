@@ -45,6 +45,6 @@ Self-reported 14-item satisfaction questionnaire (5-point agreement scale, CVI =
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related
 - [HFS/curriculum integration significantly improves knowledge of nursing care during vaginal delivery (86% vs. 46%)](hfs-integration-vaginal-delivery-knowledge.md) — related
 - [First-year Biology students report high satisfaction with a QR-based active learning bioinformatics lesson, with 94.6% finding the lesson important and about 89% finding it effective for information-management skills](qr-gymkhana-bioinformatics-high-student-satisfaction.md) — related

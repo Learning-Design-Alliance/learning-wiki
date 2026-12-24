@@ -45,7 +45,7 @@ Results section of the same non-randomized controlled trial; the article reports
 
 
 ## Related Claims
-- [Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation](diversified-formative-assessment-improved-grade-discrimination.md) — related
+- [Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance](diversified-formative-assessment-improved-grade-discrimination.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related

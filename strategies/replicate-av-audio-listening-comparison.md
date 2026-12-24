@@ -40,7 +40,7 @@ To permit greater confidence in the results, the article proposes further resear
 
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](../claims/av-listening-tasks-higher-oral-accuracy-than-audio-only.md) [+W]
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](../claims/pet-homogeneity-av-a-groups.md) [+W]
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+M]
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+M]
 - [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](../claims/instructor-comprehension-cost-replication.md) [-W]
 - [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](../claims/instructor-visuals-impair-lecture-comprehension.md) [-W]
 - [Preregistered Wave 2 replicated Wave 1's finding of poorer audio-visual associative learning in children with dyslexia](../claims/wave2-replication-av-learning-deficit-dyslexia.md) [~W]

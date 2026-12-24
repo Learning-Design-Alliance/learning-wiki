@@ -65,6 +65,6 @@ Table 1 entry for van Peppen et al. (2021), an ErrEx vs PS comparison using prac
 
 ## Related Claims
 - [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](errexs-vs-correx-mixed-benefit.md) — related
-- [Solving practice problems invested less mental effort than contrasting or erroneous examples, contrary to the worked-example-effect hypothesis](practice-problems-lower-mental-effort.md) — related
+- [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md) — related
 - [In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone](errex-beneficial-only-with-elaborated-feedback.md) — related
 - [Traditional answer-oriented problem solving imposes severe cognitive load, predisposing students to means–ends analysis at the expense of pattern noticing](traditional-problems-cognitive-load-means-ends.md) — related

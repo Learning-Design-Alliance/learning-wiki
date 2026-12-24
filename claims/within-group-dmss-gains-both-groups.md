@@ -46,5 +46,5 @@ Related samples t-tests (Table 3): the SSI Group rose from 11.03 to 22.39 (t = 2
 
 ## Related Claims
 - [Before the intervention, the SSI and Conventional groups did not differ significantly on bioethical decision-making pretest scores](ssi-conventional-pretest-comparability.md) — related
-- [Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction](ssi-integration-improves-bioethical-decision-making.md) — possibly the same claim (merge candidate)
+- [A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally](ssi-integration-improves-bioethical-decision-making.md) — possibly the same claim (merge candidate)
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related

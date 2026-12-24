@@ -29,8 +29,8 @@ The ICC method compares item characteristic curves estimated separately for refe
 - **Differential item functioning as a psychometric procedure for detecting potential item bias across test-taker groups**: Differential item functioning (DIF) is a psychometric procedure for detecting whether items function differently across groups of test-takers with equal latent ability, indicating possible construct-irrelevant variance and bias. The article defines it: "DIF occurs when test-takers with the same latent ability but from different groups have an unequal probability of correctly answering a test item." It distinguishes uniform DIF (difficulty differences) from nonuniform DIF (discrimination differences), and treats statistical flagging as a first stage followed by expert sensitivity review to conclude potential bias. (Dale Esther Dasari et al. (2025))
 
 ### Claims
-- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy](../claims/irt-assumption-violations-cause-dif-method-discrepancy.md) [+W]
-- [Statistically significant DIF appears in 20%, 15%, and 11% of items on anatomy, histology, and physiology preclinical exams respectively](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
+- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods](../claims/irt-assumption-violations-cause-dif-method-discrepancy.md) [+W]
+- [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items functioned differently by sex or race](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
 
 ## Related Research Methods
 -

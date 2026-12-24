@@ -64,5 +64,5 @@ Same review facet analysis; the review reports "16 chatbots in the corpus we rev
 
 ## Related Claims
 - [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related
-- [All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control](ai-tools-predominantly-influence-performance-phase.md) — related
+- [AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases](ai-tools-predominantly-influence-performance-phase.md) — related
 - [No reviewed educational chatbot provided SRL support across all four Winne and Hadwin phases; most supported only the strategy enactment phase](chatbots-no-comprehensive-four-phase-srl-support.md) — related

@@ -47,7 +47,7 @@ Same retrospective two-group comparison; the theoretical component, modeled on t
 ## Related Claims
 - [Radiology residents in the flipped classroom group scored significantly higher on the practical examination than lecture-based residents](fc-higher-practical-exam-radiology-residents.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — reports the opposite
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — reports the opposite
 - [Flipped classroom students rated their theoretical knowledge mastery higher than lecture students (7.9 ± 0.7 vs 7.1 ± 0.8)](flipped-classroom-self-rated-theoretical-knowledge-gain.md) — related
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — related
 - [Excellence rates (score ≥ 85) did not differ significantly between the flipped classroom and lecture-based groups](mooc-flipped-excellence-rate-null.md) — related

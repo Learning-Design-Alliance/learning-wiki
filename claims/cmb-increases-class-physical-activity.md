@@ -64,12 +64,12 @@ Cross-over intervention (Jerome et al., n = 496) of height-adjustable sit-stand 
 
 
 ## Related Claims
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
 - [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [PAL and CMB interventions are feasible and acceptable to university students and staff](cmb-pal-feasible-acceptable-tertiary.md) — related
 - [Active Learning Classrooms predominantly reduce sitting time and increase standing time in children and adolescents](alc-reduce-sitting-increase-standing.md) — related
-- [Group work, the most common physically activating method, often produces only minimal movement](group-work-minimal-physical-activation.md) — related
+- [Lecturers say group work, the physically activating method they mention most, often leads to hardly any movement](group-work-minimal-physical-activation.md) — related
 - [Conventional measures — physical activity breaks and sit-stand desks — are hardly used in university teaching](conventional-measures-rarely-used-university-teaching.md) — related
 - [Meta-analysis of RCTs shows interventions reducing sedentary behaviour decrease mean BMI in children and youth](rct-meta-analysis-sedentary-reduction-bmi.md) — related
 - [Scoping study surveys and observation found widespread overeating, sedentary behaviour and low attention to nutritional information among University of Leeds students](scoping-study-student-eating-behaviour-findings.md) — related

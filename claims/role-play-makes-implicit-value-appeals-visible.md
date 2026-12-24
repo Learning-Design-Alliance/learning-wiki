@@ -45,6 +45,6 @@ Qualitative, exploratory evaluation of the newly developed pig transport role pl
 
 
 ## Related Claims
-- [In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them](observer-feedback-reveals-performative-impact.md) — related
+- [In the pig transport role play, instructors observed that students were often unaware of the impact of their own behaviour until peer observers reported it back to them](observer-feedback-reveals-performative-impact.md) — related
 - [In the pig transport role play, individual moral judgment differs from assuming responsibility in the moment, and playing the role play twice helps participants move from keeping up appearances to serious negotiation](role-play-twin-rounds-individual-judgment-versus-responsibility.md) — related
 - [Through the pig transport role play, students discover that bare factual information has little impact on the discussion and decisions made](role-play-shows-facts-have-little-impact.md) — related

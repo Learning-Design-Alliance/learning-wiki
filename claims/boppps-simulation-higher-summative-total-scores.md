@@ -51,7 +51,7 @@ Controlled comparison of 38 experimental versus 38 control students in a randomi
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
-- [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
+- [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
 - [The HIS-based BOPPPS teaching model group scored significantly higher than the traditional teaching group on case reading and total end-of-term exam scores in both semesters](boppps-his-higher-case-reading-total-scores.md) — related
 - [VR group's total teaching quality score was significantly higher than the control group's](vr-group-higher-total-teaching-quality-score.md) — related
 - [No significant difference in summative assessment scores between groups in either year](cleims-summative-assessment-null.md) — related

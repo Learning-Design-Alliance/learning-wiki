@@ -49,5 +49,5 @@ Theme 5 (uniformity) from participant quotes in the results: a dentistry FGD par
 - [Clinical students perceived VR-based training as a complementary method that enhances proficiency, confidence, and access](vtracs-perceived-complementary-proficiency-enhancement.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
-- [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
+- [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
 - [VR training standardises learning experiences by ensuring all learners complete the same scenarios, unlike variable participation in traditional simulation](vr-standardisation-of-scenarios.md) — a broader claim this one bears on

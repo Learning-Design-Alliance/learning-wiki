@@ -47,7 +47,7 @@ Between-subject experiment (N = 62) in which quiz question difficulty was varied
 
 ## Related Claims
 - [Constantly high complexity lowers reported intrinsic cognitive load and metacognitive strategy use compared with gradually increasing complexity](high-complexity-lowers-icl-and-metacognitive-strategy-use.md) — related
-- [Task difficulty strongly determined task performance: boredom conditions scored highest and overload conditions lowest in both ICL studies](difficulty-determines-task-performance-boredom-highest.md) — related
+- [Easy versions of a game and a quiz gave higher in-task scores than versions matched to or beyond participants' skill](difficulty-determines-task-performance-boredom-highest.md) — related
 - [An unexpected effect: task difficulty variation in the Tetris study also produced differences in reported extraneous cognitive load](unexpected-ecl-effect-tetris-study.md) — related
 - [In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages](mel-ts-criterion-validity.md) — related
 - [Subjective effort ratings are sensitive to variations in task complexity, with higher ratings for complex tasks](subjective-effort-ratings-sensitive-to-task-complexity.md) — related

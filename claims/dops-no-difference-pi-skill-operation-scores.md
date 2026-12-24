@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment
-description: DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment
+title: "After the same pressure injury training, nurses assessed with DOPS and nurses assessed traditionally had skill scores that did not differ significantly, each group scored with its own form"
+description: "After the same pressure injury training, nurses assessed with DOPS and nurses assessed traditionally had skill scores that did not differ significantly, each group scored with its own form"
 id: dops-no-difference-pi-skill-operation-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment
+# After the same pressure injury training, nurses assessed with DOPS and nurses assessed traditionally had skill scores that did not differ significantly, each group scored with its own form
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Zhang W, Peng Y, Zhuang H, Yu H, Liu Q, Gu Y, Yao J. (2024). Application of dire
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled trial of 82 nurses (41 per group) after a six-month PI training program; three skill operations scored by two assessors in each group. The article reports "no statistically significant difference (p > 0.05)"; both groups achieved a 100% pass rate. Equivalence was not tested.
+Randomized controlled trial of 82 nurses (41 per group) after a six-month PI training program; three skill operations scored by two assessors in each group. The article reports "no statistically significant difference (p > 0.05)"; both groups achieved a 100% pass rate. Equivalence was not tested. The groups were not scored on one common measure: DOPS nurses were rated on real patients with the DOPS form, converted to a percentage scale, and control nurses on a model with the hospital's own form.
 
 > "When comparing the study group to the control group in terms of the three PI skill operation scores, there was no statistically significant difference (p > 0.05)."
 

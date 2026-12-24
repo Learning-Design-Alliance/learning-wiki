@@ -91,7 +91,7 @@ An immediate change in what learners report, a change in engagement, later perfo
 - [Students' self-assessments of social well-being and work habits provide valuable information about their development](../claims/student-self-assessments-valuable-development-information.md) [~W]
 - [Confidence ratings do not impede category learning per se: no condition differences in training accuracy or on unambiguous and trained transfer items](../claims/no-confidence-rating-effect-training-or-unambiguous-items.md) [~W]
 - [Laboratory-identified behavioural markers of states such as confusion can, with care, indicate the same state in real online learning environments](../claims/lab-behavioural-markers-transfer-online.md) [~W]
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](../claims/confidence-competence-gap-sepsis-recognition.md) [~W]
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](../claims/confidence-competence-gap-sepsis-recognition.md) [~W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md) — check-ins are one lightweight way to gather evidence during learning rather than after it.

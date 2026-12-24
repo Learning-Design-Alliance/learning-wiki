@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.
-description: Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.
+title: "Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals"
+description: "Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals"
 id: organizational-change-as-important-as-individual-humanism-interventions
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11606-018-4470-2"
     title: "Rider, E. A., Gilligan, M. C., Osterberg, L. G., Litzelman, D. K., Plews-Ogan, M., Weil, A. B., Dunne, D. W., Hafler, J. P., May, N. B., Derse, A. R., Frankel, R. M., & Branch, W. T., Jr. (2018). Healthcare at the Crossroads: The Need to Shape an Organizational Culture of Humanistic Teaching and Practice. Journal of General Internal Medicine. https://doi.org/10.1007/s11606-018-4470-2"
     author: "Rider, E. A., Gilligan, M. C., Osterberg, L. G., Litzelman, D. K., Plews-Ogan, M., Weil, A. B., Dunne, D. W., Hafler, J. P., May, N. B., Derse, A. R., Frankel, R. M., & Branch, W. T., Jr"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.
+# Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors conclude that without positive organizational changes, actions focusing only on individuals are unlikely to achieve physician satisfaction, resilience, compassion, well-being, and optimal patient care. [→ Rider 2018](#rider-2018)
+`q1 i?` The authors conclude that without positive organizational changes, actions focusing only on individuals are unlikely to achieve physician satisfaction, resilience, compassion, well-being, and optimal patient care. [→ Rider 2018](#rider-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Rider, E. A., Gilligan, M. C., Osterberg, L. G., Litzelman, D. K., Plews-Ogan, M., Weil, A. B., Dunne, D. W., Hafler, J. P., May, N. B., Derse, A. R., Frankel, R. M., & Branch, W. T., Jr. (2018). Healthcare at the Crossroads: The Need to Shape an Organizational Culture of Humanistic Teaching and Practice. Journal of General Internal Medicine. https://doi.org/10.1007/s11606-018-4470-2
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Authors' conclusion from the qualitative survey of 68 faculty at eight medical schools, who attributed dissatisfaction to incongruence between core humanistic values and the business climate and bureaucratic requirements described in their reflections.
+Authors' conclusion from a qualitative survey in which 68 faculty at eight medical schools wrote about what in their institutions promotes or impedes humanism. The authors attribute the dissatisfaction they found to a mismatch between the physicians' humanistic values and the business climate and bureaucratic requirements they work under. No organizational or individual intervention was tested or compared.
 
 > "Our study findings suggest that addressing organizational factors is at least equally important. Without positive organizational changes, actions focusing only on individuals are unlikely to achieve physician satisfaction, resilience, compassion, and well-being along with optimal patient care."
 

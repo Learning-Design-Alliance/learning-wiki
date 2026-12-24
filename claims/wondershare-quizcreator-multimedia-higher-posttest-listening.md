@@ -53,7 +53,7 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 - [CALL instruction produced significantly better TOEIC listening score gains than traditional textbook instruction in a quasi-experiment with two groups of 25 Vietnamese college students](call-improves-toeic-listening-scores-over-traditional.md) — related
 - [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Audio-only listening test group outperformed video-only group on overall listening comprehension scores](audio-outperforms-video-efl-listening-test.md) — reports the opposite
 - [Students receiving written pre-placement materials outperform video-material students on the end-of-placement knowledge test](written-materials-better-knowledge-test-than-video.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related

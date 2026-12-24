@@ -38,7 +38,7 @@ Mohammed Saqr, Sonsoles López-Pernas, Tiina Törmänen. (2026). A temporal netw
 
 `q2 · i?` · `associational · r?`
 
-The article reports this trajectory finding from its sequence and transition analysis of weekly regulation patterns across the course (RQ2). The source text available to this extraction presents the finding in the article's summary; the detailed results section was truncated.
+The article reports this trajectory finding from its sequence and transition analysis of weekly regulation patterns across the course (RQ2). Transitions between patterns were infrequent, mostly confined to the first week and usually between similar patterns. Groups kept the same pattern from one week to the next 50% to 60% of the time in three of the four patterns; the regulated constructive pattern was mostly temporary.
 
 > "Most groups settled into stable regulatory patterns early on, with limited change over time, and transitions—when they occurred—were usually between similar patterns."
 

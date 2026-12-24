@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades
-description: Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades
+title: "In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams"
+description: "In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams"
 id: spencer-2022-accumulative-fc-achievements
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades
+# In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Spencer et al. (2022) found that better online learning outcomes tend to produce better in-class readiness, which further led to better after-class performances and exam grades. [→ Yan Shen 2025](#yan-shen-2025)
+`q2 i?` Spencer et al. (2022) found that better online learning outcomes tended to go with better in-class readiness, and that in turn with better after-class performance and exam grades. [→ Yan Shen 2025](#yan-shen-2025)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ Review's account of a secondary relational finding from Spencer et al.'s (2022) 
 
 
 ## Related Claims
-- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors attribute partly to varying design quality](fc-meta-analyses-small-effect-size.md) — related
-- [A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors argue may be partly due to varying design quality](fc-meta-analyses-small-effect-size.md) — related
+- [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related

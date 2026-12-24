@@ -48,4 +48,4 @@ Pearson correlation analysis between OPT scores and pretest/posttest scores for 
 ## Related Claims
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — related
 - [Statistical item selection that maximizes norm-referenced discrimination undermines criterion-referenced test definitions](statistical-item-selection-conflicts-criterion-referenced-definition.md) — related
-- [Criterion-referenced test items should represent skills essential to learning to read and be arranged in the hierarchy used for teaching](criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy.md) — related
+- [Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program](criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy.md) — related

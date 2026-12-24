@@ -42,7 +42,7 @@ The article situates its method within research that operationalizes noticing an
 - [Morphological noticing focuses mainly on verb forms, especially modals, and on preposition choice](../claims/morphological-noticing-verb-forms-modals-prepositions.md) [+W]
 - [Syntactical noticing focuses mainly on sentence length and ways of connecting clauses](../claims/syntactical-noticing-sentence-length-connecting-clauses.md) [+W]
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](../claims/syntax-outweighs-morphology-in-grammar-noticing.md) [+W]
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
 - [While producing L2 paragraphs, an EFL learner's self-noticed problems were overwhelmingly lexical (about 79%) rather than grammatical (about 21%)](../claims/output-noticing-predominantly-lexical.md) [+W]
 
 ## Related Theories

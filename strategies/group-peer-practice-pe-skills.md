@@ -38,7 +38,7 @@ Drawing on cited work, the article reports that "the students can more effective
 
 ## Claims
 
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](../claims/peer-roleplay-improves-msk-mini-cex-scores.md) [+W]
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](../claims/peer-roleplay-improves-msk-mini-cex-scores.md) [+W]
 - [Near-peer feedback improved clinical note scores compared to no feedback in one included study](../claims/near-peer-feedback-improves-clinical-note-scores.md) [+W]
 
 ## Related Strategies

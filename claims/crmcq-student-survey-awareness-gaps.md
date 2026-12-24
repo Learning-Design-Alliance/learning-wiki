@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-016-0783-1"
     title: "Luetsch Karen, Burrows Judith. (2016). Certainty rating in pre-and post-tests of study modules in an online clinical pharmacy course - A pilot study to evaluate teaching and learning. BMC Medical Education. https://doi.org/10.1186/s12909-016-0783-1"
     author: Luetsch Karen, Burrows Judith
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 92% agreed or strongly agreed the ratings made them think about how certain they were and made them aware of what they know and don't know; 83% said it assisted identifying knowledge gaps. [→ Luetsch Karen 2016](#luetsch-karen-2016)
+`q1 i?` 92% agreed or strongly agreed the ratings made them think about how certain they were and made them aware of what they know and don't know; 83% said it assisted identifying knowledge gaps. [→ Luetsch Karen 2016](#luetsch-karen-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Luetsch Karen, Burrows Judith. (2016). Certainty rating in pre-and post-tests of study modules in an online clinical pharmacy course - A pilot study to evaluate teaching and learning. BMC Medical Education. https://doi.org/10.1186/s12909-016-0783-1
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Anonymous online survey of 24 of 29 participants using a five-point Likert scale, adapted from prior CBM attitude instruments. Results show 92% agreed it made them think about certainty and aware of what they know and don't know, 83% that it assisted identifying knowledge gaps, and 96% disagreed it was a waste of time.
+Anonymous online survey of 24 of 29 participants using a five-point Likert scale, adapted from prior CBM attitude instruments. Results show 92% agreed it made them think about certainty and aware of what they know and don't know, 83% that it assisted identifying knowledge gaps, and 96% disagreed or were neutral that it was a waste of time.
 
 > "Twenty-four of the 29 participants completed an anonymous online survey containing eleven questions relating to their perceptions of benefit and usefulness of assigning a certainty rating to their answers in MCQs in structuring or advancing their learning."
 

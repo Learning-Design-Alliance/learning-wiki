@@ -110,11 +110,11 @@ An immediate isomorphic-question gain, delayed retention, transfer to an unfamil
 ## Claims
 
 - [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](../claims/low-own-confidence-drives-assumption-change.md) [~W]
-- [Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern](../claims/script-all-or-none-input-answering.md) [~W]
-- [The small groups did not improve on questions 1 and 4, G2 declined on questions 2 and 3, and G3 improved only on question 2](../claims/small-groups-no-improvement-hate-speech-scores.md) [-W]
+- [Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone](../claims/script-all-or-none-input-answering.md) [~W]
+- [In an online collective-intelligence task on hate speech, two small groups did not improve on questions 1 and 4; one declined on question 2 and the other improved only on question 2](../claims/small-groups-no-improvement-hate-speech-scores.md) [-W]
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](../claims/partner-confidence-no-effect-on-change.md) [~W]
 - [In the pre-study, dyads using the DDR script were far more likely to integrate their partner's evidence into their answers on the main topic question](../claims/prestudy-ddr-perspective-integration.md) [+W]
-- [The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface](../claims/script-improves-adherence-activity-order.md) [+W]
+- [Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface](../claims/script-improves-adherence-activity-order.md) [+W]
 - [Quality of explanations is higher in groups containing above-average students than in groups without them](../claims/group-expertise-raises-explanation-quality.md) [~W]
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](../claims/pi-item-level-improvement-nine-of-ten.md) [+W]
 

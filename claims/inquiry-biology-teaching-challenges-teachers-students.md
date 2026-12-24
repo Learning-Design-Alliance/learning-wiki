@@ -65,7 +65,7 @@ Problems in the article itself, found on checking this page against it: Table 6'
 
 ## Related Claims
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [A preliminary study found interaction-style issues in the existing fire safety games Help Mikey Make It Out and Fire Safety Challenge when tested with preschool children](preliminary-study-existing-fire-games-interaction-issues.md) — related
 - [Experimental-group students using the inquiry laboratory manual scored significantly higher on the biology achievement post-test than control-group students using existing textbooks](inquiry-manual-improves-biology-achievement.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related

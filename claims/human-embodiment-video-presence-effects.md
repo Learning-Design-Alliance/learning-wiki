@@ -107,12 +107,12 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [People preferred interacting with a humanoid robot over a comparable on-screen agent and showed less socially undesirable behaviour](robot-preferred-over-screen-agent-less-undesirable-behavior.md) — related
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](borup-2015-video-affective-text-efficiency.md) — related
 - [Lack of instructor embodiment in tutorials may limit effectiveness for DHH students](dhh-embodiment-limits-effectiveness.md) — related
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — a narrower finding that bears on this claim
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — a narrower finding that bears on this claim
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — related
 - [Research has shown that video feedback can help increase conversational and affective communication](video-feedback-increases-conversational-affective-communication.md) — related
 - [Prior research suggests student-student interaction treatments affect online learning more than student-teacher interactions, while oral versus text presentation of information shows no difference](interaction-type-and-presentation-background-claims.md) — related
 - [Online instructors perceived facilitators who communicated frequently as their best facilitators.](instructors-rate-frequent-communicators-best.md) — related
-- [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
+- [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](face-to-face-preferred-over-virtual.md) — related
 - [The vast majority of tools (79%) used virtual patients with the appearance of a real person, and 95% of these responded with a voice](tools-use-human-like-voiced-virtual-patients.md) — related
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](satmas-online-preference.md) — related
 - [A conversational, first-person script style increases engagement and attention compared with a formal presentation style](conversational-script-style-engagement.md) — related

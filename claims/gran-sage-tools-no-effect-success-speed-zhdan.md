@@ -51,5 +51,5 @@ A narrative-review attribution inside the monograph's survey of domestic softwar
 - [Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks](3d-start-worsens-after-switch-to-2d.md) — related
 - [3D-trained novices' final 2D performance was not significantly better than 2D-trained novices' performance](3d-trained-final-2d-performance-not-significantly-better.md) — related
 - [3D training showed no significant error-count advantage over 2D in either box-trainer task](3d-no-significant-error-advantage-box-trainer.md) — related
-- [3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
+- [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related

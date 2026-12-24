@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-014-0016-x"
     title: "Lenat, D. B., & Durlach, P. J. (2014). Reinforcing Math Knowledge by Immersing Students in a Simulated Learning-By-Teaching Experience. Int J Artif Intell Educ. https://doi.org/10.1007/s40593-014-0016-x"
     author: "Lenat, D. B., & Durlach, P. J."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In naturalistic peer tutoring and a clue-giving game, sixth-grade tutors had a tendency to take over the problem, provide inaccurate feedback, and fail to recognize alternative valid solution paths. [→ Lenat 2014](#lenat-2014)
+`q1 i?` In naturalistic peer tutoring and a clue-giving game, sixth-grade tutors had a tendency to take over the problem, provide inaccurate feedback, and fail to recognize alternative valid solution paths. [→ Lenat 2014](#lenat-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lenat, D. B., & Durlach, P. J. (2014). Reinforcing Math Knowledge by Immersing Students in a Simulated Learning-By-Teaching Experience. Int J Artif Intell Educ. https://doi.org/10.1007/s40593-014-0016-x
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 Observational sessions with sixth graders in Austin: naturalistic peer tutoring and a paper-and-pencil game (Clued In) with a solver and clue-giver. The authors report tutors "had a tendency to just take over the problem" and often provided inaccurate feedback.
 

@@ -52,7 +52,7 @@ This is a well-documented single-site qualitative case study (q2) with real meth
 - (none yet linked)
 - [Learner-centered teacher–student relationships are associated with better student outcomes](teacher-student-relationships-improve-engagement.md) — a broader claim this one bears on
 - [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [Elaborated discussion of narrated emotions supports teacher professional learning](elaborated-discussion-of-narrated-emotions-supports-teacher-learning.md) — related
 - [Honours community members report isolation and negative bias from regular students and lecturers](honours-community-isolation-from-regular-students.md) — related

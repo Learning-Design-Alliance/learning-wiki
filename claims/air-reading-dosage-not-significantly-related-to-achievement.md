@@ -48,7 +48,7 @@ Dosage analysis in the Louisiana RCT replaced the treatment indicator with atten
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [High-dosage Air Reading students (56+ sessions) showed larger significant gains (ES +0.32) than low-dosage students (ES +0.26), both significant versus control](air-reading-dosage-related-to-gains.md) — related
+- [Air Reading students outscored controls whether they attended 56 or more tutoring sessions (ES = +0.32) or fewer (ES = +0.26)](air-reading-dosage-related-to-gains.md) — related
 - [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related
 - [Among students receiving at least 24 hours of Air Tutors tutoring, no statistically significant long-term effect on statewide math assessments was detected](air-tutors-24-hour-dosage-no-long-term-impact.md) — related

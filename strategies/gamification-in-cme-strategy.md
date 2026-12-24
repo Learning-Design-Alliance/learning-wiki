@@ -40,7 +40,7 @@ The article suggests that "gamification must not necessarily be limited to gradu
 ## Claims
 
 - [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](../claims/siapec-quiz-achieved-educational-and-engagement-objectives.md) [+W]
-- [Gamified virtual reality learning environments were more motivating, engaging, and interactive than traditional learning environments](../claims/gamified-vr-more-motivating-engaging-interactive-than-traditional.md) [+W]
+- [A systematic review concludes that students found gamified virtual reality more motivating, engaging, and interactive than traditional learning, mostly from subjective measures](../claims/gamified-vr-more-motivating-engaging-interactive-than-traditional.md) [+W]
 - [The SIAPeC Quiz revealed a gap in digital resource literacy among trainees](../claims/siapec-quiz-digital-resource-literacy-gap.md) [+W]
 - [Participant performance in the SIAPeC Quiz varied widely, with correct response rates ranging from 0% to 100% across questions](../claims/siapec-quiz-performance-variation.md) [+W]
 

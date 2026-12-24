@@ -42,7 +42,6 @@ The RFPETM converts faculty research results into a teaching project library of 
 
 ### Claims
 - [Rfpetm Higher Qelp Scores Than Tpetm](../claims/rfpetm-higher-qelp-scores-than-tpetm.md) [+M]
-- [Rfpetm Positive Student Evaluations Over 80 Percent](../claims/rfpetm-positive-student-evaluations-over-80-percent.md) [+M]
 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the pharmacology experimental course from self-study foundations (literature, online resources, virtual simulations) through guided research-shaped planning (designing routes and feasibility analyses under teacher review) to students independently executing research-derived experiments as their own small studies

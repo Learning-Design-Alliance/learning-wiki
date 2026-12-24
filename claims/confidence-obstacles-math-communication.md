@@ -54,7 +54,7 @@ Pedagogical observations, quick interviews, and worksheet analysis during the ex
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
 - [Language difficulties, rather than inherent inability to grasp numerical concepts, may often underlie struggles in mathematics](language-difficulties-underlie-math-struggles.md) — related
-- [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](metacognitive-prompts-improve-collaborative-communication.md) — related
+- [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](metacognitive-prompts-improve-collaborative-communication.md) — related
 - [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Most students did not perceive the mathematical formalism as an obstacle, instead coming to see mathematics as an interpretative language](mathematics-as-interpretive-language-quantum.md) — related

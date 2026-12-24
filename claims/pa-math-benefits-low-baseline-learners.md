@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12966-019-0866-6"
     title: "Sneck S., Viholainen H., Syväoja H., Kankaapää A., Hakonen H., Poikkeus A.-M., Tammelin T. (2019). Effects of school-based physical activity on mathematics performance in children: a systematic review. The International Journal of Behavioral Nutrition and Physical Activity. https://doi.org/10.1186/s12966-019-0866-6"
     author: Sneck S., Viholainen H., Syväoja H., Kankaapää A., Hakonen H., Poikkeus A.-M., Tammelin T.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Subgroup analyses in two studies suggested children with lower IQ, lower baseline achievement or low school engagement may benefit more from PA interventions, but one study reported conflicting results. [→ Sneck S. 2019](#sneck-s-2019)
+`q3 i?` Subgroup analyses in two studies suggested children with lower IQ, lower baseline achievement or low school engagement may benefit more from PA interventions, but one study reported conflicting results. [→ Sneck S. 2019](#sneck-s-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sneck S., Viholainen H., Syväoja H., Kankaapää A., Hakonen H., Poikkeus A.-M., Tammelin T. (2019). Effects of school-based physical activity on mathematics performance in children: a systematic review. The International Journal of Behavioral Nutrition and Physical Activity. https://doi.org/10.1186/s12966-019-0866-6
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
-Narrative synthesis of subgroup findings across reviewed studies. The review reports trends implying greater benefit for "children with lower IQ or baseline achievement and low school engagement", while noting Beck and colleagues reported conflicting results.
+Narrative synthesis of subgroup findings across reviewed studies. The review reports trends implying greater benefit for "children with lower IQ or baseline achievement and low school engagement", while noting Beck and colleagues reported conflicting results: average mathematics performers, not low performers, benefited from maths-related gross motor activities.
 
 > "Two studies [9, 74] suggested trends implying that children with lower IQ or baseline achievement and low school engagement may benefit more from PA interventions than other participants. Nonetheless, Beck and colleagues [40] reported conflicting results."
 

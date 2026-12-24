@@ -70,7 +70,7 @@ This review addresses the "representation dilemma": students often must learn un
 |---|---|---|---|
 | [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | this claim |
 | [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | this claim |
-| [Lin 2016](https://doi.org/10.5539/elt.v9n10p1) | q3 · causal · r2 | i2 | [Video with concurrent narration and on-screen text yields higher immediate macrostructure ](video-narration-text-improves-immediate-macs-comprehension.md) (supports) |
+| [Lin 2016](https://doi.org/10.5539/elt.v9n10p1) | q3 · causal · r2 | i2 | [Students in a class given video with narration and on-screen text scored higher on immediate macrostructure comprehension than classes given text alone or narrated text](video-narration-text-improves-immediate-macs-comprehension.md) (supports) |
 | Steinbach 2022 | q2 · review · r2 | i? | [Combining voiced auditory descriptions with tactile graphics increased braille readers' li](auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) (supports) |
 | [Rakib 2025](https://doi.org/10.48550/arxiv.2607.00979) | q2 · causal · r1 | i? | [Participants valued multimodal experiences combining visualization with hands-on interacti](multimodal-valued-complex-visualizations-hinder.md) (qualifies) |
 | Douglas H. Clements 2013 | q2 · associational · r? | i? | [Using more representations of mathematical ideas is associated with increased student math](more-representations-mathematical-ideas-higher-achievement.md) (supports) |

@@ -52,7 +52,7 @@ Two-way ANOVA on pre/post case-analysis scores of 64 university students randoml
 - [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-self-efficacy.md) — related
 - [Lecture-based learning events show a clearer decline in EDA across within-event segments than flipped learning events](lecture-based-events-clearer-eda-decline-across-segments.md) — related
-- [A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
+- [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Structured teacher-student interaction yields higher interbrain synchrony in left DLPFC than spontaneous interaction](structured-interaction-increases-left-dlpfc-ibs.md) — related
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](flipped-classroom-two-components.md) — related
 - [The flipped classroom model does not significantly enhance student course interaction in live online classes](fcm-loc-no-interaction-difference.md) — related

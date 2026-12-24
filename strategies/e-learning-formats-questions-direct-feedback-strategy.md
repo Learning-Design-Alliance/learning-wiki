@@ -38,8 +38,8 @@ When developing the e-learning used in the flipped classroom, "conscious attenti
 
 ## Claims
 
-- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](../claims/flipped-classroom-higher-emergency-osce-total-score.md) [+W]
-- [Flipped classroom students outperform classic classroom students on nearly all OSCE item-group clusters, with non-significant differences in two clusters (BLS AED ABCDE and Stroke management)](../claims/flipped-classroom-osce-item-group-clusters.md) [+W]
+- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on all six stations of an emergency OSCE than students in classic classroom teaching with identical simulation training](../claims/flipped-classroom-higher-emergency-osce-total-score.md) [+W]
+- [Flipped classroom students score higher than classic classroom students on 19 of 22 OSCE item-group clusters, with no significant difference on two and a lower score on one (stroke basic measures)](../claims/flipped-classroom-osce-item-group-clusters.md) [+W]
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](../claims/media-rich-videos-more-engaging-than-text-only.md) [+W]
 
 ## Related Patterns

@@ -51,6 +51,6 @@ Control ANCOVA comparing the student HMD VR group with the expert control group;
 ## Related Claims
 - [VR simulator assessment scores significantly predict real-life training transfer performance in marine engineering (R2 adj = 0.436)](vr-assessment-predicts-real-life-transfer.md) — related
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
-- [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — related
+- [A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified](vr-training-transfer-unconfirmed.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
 - [Simulation-based training in neurosurgery supports improvements in selected operative measures during subsequent clinical performance, though findings are not uniformly favourable](sbt-neurosurgery-selected-operative-improvements.md) — related

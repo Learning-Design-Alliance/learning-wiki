@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Beginner participants improved their simulator scores after repeated practice, with significant improvement after 10 experiments
-description: Beginner participants improved their simulator scores after repeated practice, with significant improvement after 10 experiments
+title: "Seven beginners improved their epiduroscopy simulator scores with repeated practice, significantly so after 10 attempts"
+description: "Seven beginners improved their epiduroscopy simulator scores with repeated practice, significantly so after 10 attempts"
 id: epidurosim-beginners-improve-repeated-practice
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1155/2020/5428170"
     title: "Lee Jong Joo, Ko Junho, Yun Yeomin, Jang Seong-Wook, Ha Yoon, Kim Yoon Sang, Shin Dong Ah. (2020). Feasibility of the Epiduroscopy Simulator as a Training Tool: A Pilot Study. Pain Research & Management. https://doi.org/10.1155/2020/5428170"
     author: Lee Jong Joo, Ko Junho, Yun Yeomin, Jang Seong-Wook, Ha Yoon, Kim Yoon Sang, Shin Dong Ah
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Beginner participants improved their simulator scores after repeated practice, with significant improvement after 10 experiments
+# Seven beginners improved their epiduroscopy simulator scores with repeated practice, significantly so after 10 attempts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across 20 same-day simulator attempts, the beginner group's score improved significantly after 10 experiments, while the expert group's average score was higher throughout. [→ Lee Jong Joo 2020](#lee-jong-joo-2020)
+`q1 i?` Across 20 same-day simulator attempts, the beginner group's score improved significantly after 10 attempts, while the expert group's average score was higher throughout. [→ Lee Jong Joo 2020](#lee-jong-joo-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lee Jong Joo, Ko Junho, Yun Yeomin, Jang Seong-Wook, Ha Yoon, Kim Yoon Sang, Shin Dong Ah. (2020). Feasibility of the Epiduroscopy Simulator as a Training Tool: A Pilot Study. Pain Research & Management. https://doi.org/10.1155/2020/5428170
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Figure 4 result described in text: across the 20 repeated same-day attempts, the beginner group's score rose significantly after 10 experiments while experts stayed higher throughout the period.
+Figure 4 result described in text: across the 20 repeated same-day attempts, the score of the beginner group (7 neurosurgeons with 30 or fewer epiduroscopies) rose significantly after 10 attempts, while the 13 experts stayed higher throughout. Performance in real epiduroscopy was not measured.
 
 > "The average score of the expert group was higher than that of the beginner group during the whole experiment period, indicating that the simulator can distinguish different levels of experience. The score of the beginner group was significantly improved after 10 experiments."
 

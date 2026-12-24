@@ -45,7 +45,7 @@ Qualitative workshop finding: participants described the AI as "a lubricant for 
 
 ## Related Claims
 - [Participants in a probe study and co-design workshop perceived AI mediation in interdisciplinary student teams along both cognitive and relational dimensions](ai-mediation-cognitive-and-relational-dimensions.md) — a broader claim this one bears on
-- [Novice designers given stepwise constructive-conflict prompts or an antagonistic agent reported reconsidering what makes a design effective more than designers who reflected without support](constructive-conflict-guidance-increases-reconsideration.md) — related
+- [Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support](constructive-conflict-guidance-increases-reconsideration.md) — related
 - [Novice designers deleted ideas only when confronted with stakeholder friction; unsupported self-reflection produced no deletions](idea-deletion-requires-stakeholder-friction.md) — related
 - [The member check did not resolve the dissensus: the distrust item (C4) was the weakest-endorsed confirmatory item, with participants reframing what distrust meant](member-check-c4-weakest-endorsed.md) — related
 - [Nearly all peer critique disagreements were resolved, mostly through concession, with co-construction appearing only in soft and mixed disagreements](disagreement-resolution-consensus-concession.md) — related

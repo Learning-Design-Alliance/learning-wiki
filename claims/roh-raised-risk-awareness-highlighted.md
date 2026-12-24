@@ -48,6 +48,5 @@ Qualitative summary of open-ended evaluation questions on significant experience
 - [Domain Context](../learner-variables/domain-context.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](virtual-roe-prototype-pilot-positive-reception.md) — related
 - [Participants most cited improved teamwork and exposure to rare clinical scenarios as key benefits](simulation-participants-valued-teamwork-and-rare-scenario-exposure.md) — related
 - [First-semester nursing students recognized common patient-safety errors such as incorrect patient positioning, an open urinary catheter, and empty hand sanitizer in a room of horror simulation](roh-students-recognized-common-safety-errors.md) — related

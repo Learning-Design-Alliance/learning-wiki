@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts
-description: Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts
+title: "Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group"
+description: "Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group"
 id: faculty-rated-sp-communication-skills-increase-both-cohorts
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-14-92"
     title: "Carvalho IP, Pais VG, Silva FR, Martins R, Figueiredo-Braga M, Pedrosa R, Almeida SS, Correia L, Ribeiro-Silva R, Castro-Vale I, Teles A, Mota-Cardoso R. (2014). Teaching communication skills in clinical settings: comparing two applications of a comprehensive program with standardized and real patients. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-92"
     author: Carvalho IP, Pais VG, Silva FR, Martins R, Figueiredo-Braga M, Pedrosa R, Almeida SS, Correia L, Ribeiro-Silva R, Castro-Vale I, Teles A, Mota-Cardoso R.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts
+# Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Faculty SEGUE ratings of interviews with standardized patients rose significantly from T0 in both samples (2008: F(3, 72) = 40.31, p < 0.01; 2009: F(3, 57) = 48.69, p < 0.01), with significant gains at T1, T2 and T3 in each cohort. [→ Carvalho IP 2014](#carvalho-ip-2014)
+`q1 i?` Faculty SEGUE ratings of interviews with standardized patients rose significantly from T0 in both samples (2008: F(3, 72) = 40.31, p < 0.01; 2009: F(3, 57) = 48.69, p < 0.01), with significant gains at T1, T2 and T3 in each cohort. [→ Carvalho IP 2014](#carvalho-ip-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Carvalho IP, Pais VG, Silva FR, Martins R, Figueiredo-Braga M, Pedrosa R, Almeida SS, Correia L, Ribeiro-Silva R, Castro-Vale I, Teles A, Mota-Cardoso R. (2014). Teaching communication skills in clinical settings: comparing two applications of a comprehensive program with standardized and real patients. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-92
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-GLM repeated-measures analysis of two consecutive cohorts (25 professionals in 2008, 20 in 2009) evaluated at four time points on SEGUE-rated interviews with standardized patients. The article reports "F(3, 57) = 48.69, p < 0.01" for the 2009 sample and a significant effect for the 2008 group as well.
+GLM repeated-measures analysis of two consecutive cohorts (25 professionals in 2008, 20 in 2009) evaluated at four time points on SEGUE-rated interviews with standardized patients, with no control group. The article reports "F(3, 57) = 48.69, p < 0.01" for the 2009 sample and a significant effect for the 2008 group as well.
 
 > "Effects of the program on communication skills assessed by faculty are statistically significant for the 2009 sample (as shown by within-subjects tests, including corrected Greenhouse-Geisser, Huynh-Feldt and Lower-bound procedures, F(3, 57) = 48.69, p < 0.01), as well as the 2008 group"
 

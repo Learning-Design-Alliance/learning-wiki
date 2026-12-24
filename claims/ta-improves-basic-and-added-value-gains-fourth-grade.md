@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests"
-description: "Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests"
+title: "Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone"
+description: "Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone"
 id: ta-improves-basic-and-added-value-gains-fourth-grade
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://doi.org/10.1109/TLT.2013.24"
     title: "Doris B. Chin, Ilsa M. Dohmen, and Daniel L. Schwartz. (2013). Young Children Can Learn Scientific Reasoning with Teachable Agents. IEEE Transactions on Learning Technologies. https://doi.org/10.1109/TLT.2013.24"
     author: Doris B. Chin, Ilsa M. Dohmen, and Daniel L. Schwartz
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests
+# Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -29,8 +29,8 @@ sources:
 > **Design limits** · Doris B. Chin 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i3` Kit+TA students improved more than Kit-Only students on basic-value (curriculum) measures; the article prints an effect size of d = 1.1 for this learning-gain difference. [→ Doris B. Chin 2013](#doris-b-chin-2013)
-`q3 i3` Kit+TA students improved more than Kit-Only students on added-value hierarchical-reasoning measures; the article prints an effect size of d = 0.93 for this learning-gain difference. [→ Doris B. Chin 2013](#doris-b-chin-2013)
+`q2 i3` Kit+TA students improved more than Kit-Only students on basic-value (curriculum) measures; the article prints an effect size of d = 1.1 for this learning-gain difference. [→ Doris B. Chin 2013](#doris-b-chin-2013)
+`q2 i3` Kit+TA students improved more than Kit-Only students on added-value hierarchical-reasoning measures; the article prints an effect size of d = 0.93 for this learning-gain difference. [→ Doris B. Chin 2013](#doris-b-chin-2013)
 
 ## Evidence
 
@@ -38,9 +38,9 @@ sources:
 
 Doris B. Chin, Ilsa M. Dohmen, and Daniel L. Schwartz. (2013). Young Children Can Learn Scientific Reasoning with Teachable Agents. IEEE Transactions on Learning Technologies. https://doi.org/10.1109/TLT.2013.24
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-A 2-year quasi-experiment with seven fourth-grade classrooms (Kit+TA versus Kit-Only, same instructional time) analyzed with doubly repeated measures. The article prints the learning-gain effect sizes favoring Kit+TA: d ¼ 1:1 on basic-value and d ¼ 0:93 on added-value measures (i.e., d = 1.1 and d = 0.93 as reported).
+A 2-year quasi-experiment with seven fourth-grade classrooms (four Kit+TA classes of two teachers, three Kit-Only classes of three teachers). Teachers volunteered for their condition, and one control class without a basic-value post-test was left out of the main repeated measures analysis. The article prints the learning-gain effect sizes favoring Kit+TA: d ¼ 1:1 on basic-value and d ¼ 0:93 on added-value measures (i.e., d = 1.1 and d = 0.93 as reported).
 
 > "The Kit+TA students improved more on both measures; basic-value F ð1; 131Þ¼ 32:8;p < 0:001; added-value F ð1; 131Þ¼ 19:0;p < 0:001. The effect sizes for the learning gains of the Kit+TA condition over the Kit-Only condition were d ¼ 1:1, and d ¼ 0:93 for the basic- and added-value measures, respectively."
 

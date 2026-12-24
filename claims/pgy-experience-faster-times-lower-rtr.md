@@ -47,5 +47,5 @@ Secondary analysis by postgraduate year among 28 trainees (19 PGY 1–2, 9 PGY 3
 ## Related Claims
 - [Trainees' suture ligation times fell across three remote training sessions in a single-group pre-post study](suture-time-improves-across-sessions.md) — related
 - [Among PGY-1 and PGY-2 obstetrics and gynecology residents, task completion times were shorter in later weeks than in Week 1 of a structured four-week laparoscopic simulator curriculum, in one uncontrolled study with no pre-training baseline.](laparoscopic-simulator-training-improves-task-efficiency-pgy1-pgy2.md) — related
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — related
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — related
 - [Remote coaching yields no statistically significant difference in suture-time reduction compared with on-site coaching in laparoscopic training](remote-coaching-rtr-no-significant-difference.md) — related

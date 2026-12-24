@@ -45,4 +45,4 @@ Analysis of the 10 Kahoot! questions answered by 116 students, where scoring dep
 
 
 ## Related Claims
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related

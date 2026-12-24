@@ -43,7 +43,6 @@ The integrated PBL model organizes undergraduate medical teaching into two stage
 
 ### Claims
 - [Integrated Pbl Lbc Higher Clinical Exam Scores](../claims/integrated-pbl-lbc-higher-clinical-exam-scores.md) [+M]
-- [Integrated Pbl Student Satisfaction Feedback](../claims/integrated-pbl-student-satisfaction-feedback.md) [+M]
 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): running its PBL case groups layered on regular lecture-based courses, so direct teaching of basic and clinical content precedes and supports small-group problem-solving on clinical cases rather than being replaced by it

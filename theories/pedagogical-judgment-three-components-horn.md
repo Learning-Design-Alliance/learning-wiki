@@ -37,8 +37,8 @@ Drawing on Horn (2020), the article treats teacher learning as the development o
 
 ### Claims
 
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
-- [Contrasting workshop practices (random vs. purposeful grouping) framed the problem of labeling students around local context and teacher agency](../claims/grouping-practices-framed-labeling-problem.md) [+W]
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
+- [In one middle school debrief, comparing random with purposeful grouping led teachers to treat the labeling of students as a problem of their school that they could act on](../claims/grouping-practices-framed-labeling-problem.md) [+W]
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](../claims/teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) [+W]
 
 ## Related Theories

@@ -45,4 +45,4 @@ In the same cluster randomized controlled trial (N = 181), Table 3 reports media
 
 
 ## Related Claims
-- [MOOC-based blended teaching yields higher operational performance, theoretical achievements, and final grades than face-to-face teaching in Fundamental Nursing, but lower daily performance](mooc-blended-higher-final-grades-nursing.md) — possibly the same claim (merge candidate)
+- [A nursing class taught with MOOC-based blended teaching scored higher on operational performance, theory and final grades than a class taught face to face, but lower on daily performance](mooc-blended-higher-final-grades-nursing.md) — possibly the same claim (merge candidate)

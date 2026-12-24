@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work
-description: Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work
+title: "A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work"
+description: "A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work"
 id: inquiry-first-stimulates-interest-and-organizes-course
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work
+# A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
@@ -54,6 +54,6 @@ This is the author's experiential claim in the WHAT NEXT? section, offered witho
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance](prereading-annotations-inform-instructor.md) — a narrower finding that bears on this claim
-- [Problem-based presentation axes such as Cry for help and My worst experience promote interaction, prior-knowledge recall and creative problem solving](problem-based-presentation-axes-promote-interaction.md) — related
+- [Surgeons at a small workshop reported that problem-based presentation formats such as Cry for help and My worst experience promoted interaction, prior-knowledge recall and creative problem solving](problem-based-presentation-axes-promote-interaction.md) — related
 - [Tutors integrated interests either peripherally (inserted into prepared content at specific points) or centrally (interest as the lesson's organizing frame), with central integration used in most sessions](central-versus-peripheral-interest-integration.md) — related
 - [After user testing with primary-school pupils, PhD candidates' activity designs became more topic-specific, more focused on scientists and collaboration, and narrower in target age](phd-candidates-canvas-changes-after-user-testing.md) — related

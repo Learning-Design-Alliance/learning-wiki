@@ -46,5 +46,5 @@ Control analysis in the crossover study: independent sample t-tests on total sco
 
 ## Related Claims
 - [ChatGPT feedback significantly improved university students' answer scores in an AR quantum cryptography lab experiment, with a large effect](chatgpt-feedback-improves-ar-quantum-crypto-lab-scores.md) — related
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](concurrent-feedback-superior-during-practice-only.md) — related

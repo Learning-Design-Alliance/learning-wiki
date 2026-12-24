@@ -45,7 +45,7 @@ Factorial 2 × 4 (year cohort × evaluation time) GLM repeated-measures comparis
 
 
 ## Related Claims
-- [Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
+- [Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
 - [Participants' self-rated confidence in clinical communication rose significantly from T0 to T3 in both cohorts in one uncontrolled pre-post study](self-rated-confidence-increases-both-cohorts.md) — related
 - [Preservice special educators in the 2009 cohort showed significant pretest-to-posttest knowledge gains, with instruction replicated consistently across years](2009-cohort-significant-literacy-knowledge-gains.md) — related
 - [Preservice special educators in the 2008 cohort showed significant pretest-to-posttest knowledge gains after the 6-week co-taught literacy unit](2008-cohort-significant-literacy-knowledge-gains.md) — related

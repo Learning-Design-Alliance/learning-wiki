@@ -47,4 +47,4 @@ Cross-mapping of student outcomes, input data, and AI functions (Table 8) across
 ## Related Claims
 - [AI support in higher education is concentrated in instructional, assessment, and feedback decisions, with curriculum and learning-environment decisions least supported](ai-support-concentrated-instructional-assessment-feedback-decisions.md) — related
 - [Intelligent tutoring systems are reported to improve learning outcomes, especially in structured knowledge domains](its-improve-outcomes-structured-domains.md) — related
-- [AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
+- [In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related

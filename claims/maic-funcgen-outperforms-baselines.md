@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions"
-description: "MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions"
+title: "MAIC's script generation function was rated slightly higher overall than two baseline methods and human-written lecture scripts"
+description: "MAIC's script generation function was rated slightly higher overall than two baseline methods and human-written lecture scripts"
 id: maic-funcgen-outperforms-baselines
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions
+# MAIC's script generation function was rated slightly higher overall than two baseline methods and human-written lecture scripts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` MAIC-FuncGen achieved the highest overall script-generation score (4.00) among the compared configurations, including baselines and a human baseline. [→ Jifan Yu 2024](#jifan-yu-2024)
+`q2 i?` MAIC-FuncGen achieved the highest overall script-generation score (4.00) among the compared configurations, ahead of two baseline methods (3.67 and 3.90) and human scripts (3.86), though not on tone. [→ Jifan Yu 2024](#jifan-yu-2024)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jifan Yu, Zheyuan Zhang, Daniel Zhang-li, Shangqing Tu, Zhanxin Hao, Ruimiao Li,
 
 `q2 · i?` · `design · r2`
 
-Annotation study of generated lecture scripts: each slide was rated by three independent annotators on a 5-point Likert scale across tone, clarity, supportiveness, and alignment. The article reports 'our approach (MAIC-FuncGen) achieves the highest overall score of 4.00' versus S2T (3.67), SCP (3.90), and Human (3.86).
+Annotation study of generated lecture scripts: each slide was rated by three independent annotators on a 5-point Likert scale across tone, clarity, supportiveness, and alignment. The article reports 'our approach (MAIC-FuncGen) achieves the highest overall score of 4.00' versus S2T (3.67), SCP (3.90), and Human (3.86). On tone, SCP (4.03) and the human scripts (4.02) scored slightly higher than MAIC-FuncGen (4.00). No significance test is reported, and learning was not measured.
 
 > "As shown in Table 1, our approach (MAIC-FuncGen) achieves the highest overall score of 4.00, outperforming all baseline methods."
 

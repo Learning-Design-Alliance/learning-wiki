@@ -37,7 +37,7 @@ Teacher professional talk about students tends to sustain a shared **lived ideol
 
 ## Claims
 
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](../claims/reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) [+M]
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](../claims/reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) [+M]
 - [Individual trajectories varied: 9 of 14 teachers increased dialogic noticing per episode, while two teachers slightly decreased, which the authors attribute to limits of the nondirective intervention](../claims/individual-noticing-trajectories-vary.md) [~W]
 
 ## Related Theories

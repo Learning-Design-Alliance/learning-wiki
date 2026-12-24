@@ -43,6 +43,6 @@ Cognitive load questionnaire (Cierniak et al., 2009, modified) administered imme
 
 
 ## Related Claims
-- [Learning with tree diagrams increased experienced cognitive load across intrinsic, extraneous, germane, and overall measures](tree-diagrams-increase-cognitive-load.md) — related
+- [Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations](tree-diagrams-increase-cognitive-load.md) — related
 - [Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after](input-before-raises-germane-lowers-extraneous-load.md) — related
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](desktop-vr-scaffolded-self-explanation-cognitive-load.md) — related

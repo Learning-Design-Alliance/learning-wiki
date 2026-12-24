@@ -68,7 +68,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Knowledge benefit of HF simulation is greater against traditional training (SMD = 0.71 in the results, 0.51 in the abstract) than against LF simulation (SMD = 0.22)](hf-vs-traditional-knowledge-subgroup.md) — related
 - [VR benefits examination scores for medical students but not significantly for residents](vr-anatomy-benefit-medical-students-not-residents.md) — related
 - [A systematic review found advanced life support course participation was associated with improved return of spontaneous circulation and a favourable signal for survival.](als-courses-associated-improved-rosa-survival-signal.md) — related
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related
 - [Residents with three or more years of training outperformed first-two-year residents in the Opioid Side Effects domain, but not overall](senior-residents-better-opioid-side-effects-domain.md) — related
 - [Simulation-based training benefits are greater for residents under 26 years old](simulation-benefit-younger-residents-under-26.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related

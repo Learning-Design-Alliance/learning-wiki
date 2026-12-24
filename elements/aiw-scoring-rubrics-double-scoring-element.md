@@ -42,7 +42,6 @@ The project scored assignments and student work using measurement rubrics create
 ## Claims
 
 - [Scorer severity and standard difficulty were statistically adjusted using Many-Facet Rasch analysis before assignment and work measures were compared](../claims/rasch-adjustment-of-scorer-severity.md) [+W]
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](../claims/framework-scoring-high-consistency-physics.md) [+W]
 - [Expert former math teachers rated GPT-4o's dialogue annotations very highly for student correctness and moderate-to-high for knowledge components, with volatile inter-rater reliability.](../claims/expert-teachers-rate-gpt-4o-dialogue-annotations-as-largely-accurate.md) [~W]
 
 ## Related Elements

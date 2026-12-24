@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts
-description: In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts
+title: "In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them"
+description: "In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them"
 id: pisa-items-ses-gap-reverses-without-reading
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts
+# In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0` negligible
@@ -61,14 +61,14 @@ Secondary analysis within Study 3 of full-credit shares on the "Generate Diverse
 > "Consistent with the main text, SES differences in the share of students who receive full credit in the first item (based on the PISA's scoring guidelines) are reversed in the absence of reading requirements (p-value of difference-in-difference = 0.043)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The block quotation in rct-reading-requirements-eliminate-ses-gap says the gap "is less than 1/3 (0.068 s.d.)"; the article text supplied reads "is nearly 50% lower (0.068 s.d.)", so the quotation needs replacing by hand.
 
 ## Learner Variables
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [SES gap patterns in PISA-like items are robust to scoring responses with generative AI instead of hand-coding](genai-scoring-replicates-ses-gap-patterns.md) — related
-- [Experimentally removing reading requirements eliminates the SES gap in standard creativity measures: high-SES students outperform low-SES ones only when they read the prompts themselves](rct-reading-requirements-eliminate-ses-gap.md) — reports the opposite
+- [Scored by generative AI, PISA-like creativity items showed a high-SES advantage only when students read the prompts themselves, a pattern hand-coding of the same items did not show](genai-scoring-replicates-ses-gap-patterns.md) — related
+- [When enumerators read the prompts aloud, the SES gap in standard creativity measures was about half as large and no longer significant](rct-reading-requirements-eliminate-ses-gap.md) — reports the opposite
 - [In the whole sample, the creativity gap across reading-ability levels (0.470 s.d.) exceeds the SES creativity gap by far](reading-ability-gap-exceeds-ses-gap.md) — related
 - [The SES creativity gap becomes smaller and statistically non-significant among students who do not read at grade-5 level](ses-creativity-gap-nonsignificant-low-literacy.md) — related
 - [Standard creativity measures show a statistically significant SES gap among Brazilian 6-9th graders, with high-SES students scoring 0.154 s.d. higher than low-SES students](ses-gap-standard-creativity-measures-brazil.md) — related

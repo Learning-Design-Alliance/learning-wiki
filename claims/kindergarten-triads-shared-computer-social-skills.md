@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
-description: Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
+title: "Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads"
+description: "Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads"
 id: kindergarten-triads-shared-computer-social-skills
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
+# Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -38,7 +38,7 @@ Gerry Stahl. (2013). Transactive discourse in CSCL. Computer-Supported Collabora
 
 `q2 · i?` · `causal · r?`
 
-Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experiment in which kindergarten triads shared one computer with three mice and three screen areas. The editorial reports effectiveness for social skills without printing effect sizes.
+Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experiment in which kindergarten triads shared one computer with three mice and three screen areas. The editorial reports effectiveness for social skills without giving the comparison, how children were assigned or any effect sizes.
 
 > "Experimental results show that this combination of indiv idual roles and group interaction — typical of transactivity— are effective in enhancing the social skills of the young children, as measured individually by standardized psychological tests."
 

@@ -48,5 +48,5 @@ Descriptive pattern across the 106 validity coefficients summarized in Table 2; 
 ## Related Claims
 
 - [Traditional interview scores show modest predictive validity: average observed correlation ra = .15 and average corrected validity rac = .29 across 106 published validity coefficients](interview-corrected-validity-029.md)
-- [Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65](interview-reliability-042-limits-validity.md) — related
+- [Traditional unstructured and semi-structured selection interviews have low-to-moderate reliability (weighted average ra = .42, mostly from employment studies), which limits their maximum attainable validity to rx'y' = .65](interview-reliability-042-limits-validity.md) — related
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](oral-exam-distinct-validity-correlations.md) — related

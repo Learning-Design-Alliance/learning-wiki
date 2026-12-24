@@ -72,8 +72,8 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 - [After the intervention, the peer-review group showed significantly greater post-lecture knowledge gains than the control group (83 vs 76, p = 0.003)](peer-review-greater-post-lecture-knowledge-gains.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [Blended PbL students report course satisfaction, CbL attitudes and ILIAS familiarity comparable to conventional PbL students](bpbl-comparable-course-evaluation.md) — related
-- [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
-- [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
+- [Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL](bpbl-greater-knowledge-gain.md) — related
+- [Medical students in blended PBL rated their self-efficacy higher than students in original PBL](bpbl-higher-self-efficacy-motivation.md) — related
 - [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related
 - [The chatbot group scored significantly higher than both the traditional group and the control group, while the traditional group did not differ significantly from the control group](chatbot-beats-traditional-and-control-tukey.md) — related
 - [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related

@@ -16,7 +16,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -37,8 +37,8 @@ sources:
 > **Currency** · newest study 1998 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2003**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Ninth-grade teachers report significantly less emphasis on communicating and working with parents than eighth-grade teachers. [→ Roderick 1998](#roderick-1998)
-`q3 i?` Ninth-grade teachers hold more negative views of parents and report lower trust than eighth-grade teachers. [→ Roderick 1998 (2)](#roderick-1998-2)
+`q2 i?` Ninth-grade teachers report significantly less emphasis on communicating and working with parents than eighth-grade teachers. [→ Roderick 1998](#roderick-1998)
+`q2 i?` Ninth-grade teachers hold more negative views of parents and report lower trust than eighth-grade teachers. [→ Roderick 1998 (2)](#roderick-1998-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Consortium teacher surveys in 1994 and 1997; the brief focuses on 1,000 eighth- and ninth-grade teachers. Fewer ninth-grade teachers strongly agreed they work closely with parents, communicate about learning, or invite parents to observe instruction (Figure 2).
 
@@ -56,7 +56,7 @@ Consortium teacher surveys in 1994 and 1997; the brief focuses on 1,000 eighth- 
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Same teacher survey data (Figure 3). Ninth-grade teachers were less likely to see parents as supportive, felt less respected, and reported lower trust and partnership with parents than eighth-grade teachers.
 

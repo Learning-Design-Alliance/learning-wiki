@@ -67,4 +67,4 @@ Primary ANOVA on Task 3 raw parameters found no significant between-group differ
 ## Related Claims
 - [Participants rated the eoSim positively on realism, didactic value and usability, supporting face and content validity, with no overall differences between expertise groups](eosim-face-content-validity-ratings.md) — related
 - [The upside-down needle transfer task differentiates expertise groups on time, distance, off-screen percentage and working area](eosim-task2-construct-validity.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — related
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — related

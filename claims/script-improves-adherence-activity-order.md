@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface
-description: The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface
+title: "Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface"
+description: "Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface"
 id: script-improves-adherence-activity-order
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface
+# Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
@@ -47,7 +47,7 @@ Judith Schoonenboom. (2008). The effect of a script and a structured interface i
 
 `q2 · i3` · `causal · r1`
 
-Message-level coding (unit of analysis: message, N=263) of order adherence, scoring good messages 0, overlapping messages 1, and reversed-order 'bad messages' 2. The article reports the printed contrasts (d=0.8 and d=0.9), indicating students adhered better to grounding-first ordering when scripted.
+Message-level coding (unit of analysis: message, N=263) of order adherence, scoring good messages 0, overlapping messages 1, and reversed-order 'bad messages' 2. The article reports the printed contrasts (d=0.8 and d=0.9), indicating students adhered better to grounding-first ordering when scripted. The article does not say that groups were assigned at random, and only three of the ten groups were unscripted. The test treated each message as independent, although messages came from only ten groups.
 
 > "The score on 'bad messages ' was much higher in the unscripted than in the scripted condition ( p=0.000, Cohen 's d=0.8) and much higher in the script-only condition than in the script+interface condition ( p=0.000, Cohen 's d=0.9)."
 
@@ -68,7 +68,7 @@ Descriptive phase-pattern analysis per group displayed in Table 1 (I, G, C patte
 
 - [Scripted conditions more often produced a discussion phase on differences between group members, but no quality differences in those discussions were detected](script-increases-discussion-on-differences.md)
 - [A three-phased collaboration script leads distance students to provide more and longer input in grounding discussions, with the structured interface further increasing input length](script-increases-grounding-input-amount-length.md)
-- [Scripting shifted student effort toward grounding discussions and away from group-issue discussions](script-shifts-effort-toward-grounding.md) — related
+- [Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups](script-shifts-effort-toward-grounding.md) — related
 - [Teachers adhered less to scaffolding than to fully scripted curriculum components in two of three studies](scaffolding-lower-adherence-than-scripted-components.md) — related
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](scripting-little-difference-learning-outcomes.md) — related
-- [Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern](script-all-or-none-input-answering.md) — related
+- [Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone](script-all-or-none-input-answering.md) — related

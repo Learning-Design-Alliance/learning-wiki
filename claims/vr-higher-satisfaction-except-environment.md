@@ -49,5 +49,5 @@ Chi-square comparison of satisfaction survey scores between 174 experimental and
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
 - [Integrated-arm residents report the highest satisfaction on all five items, with a consistent Exp.2 > Exp.1 > control ranking](satisfaction-ranking-integrated-arm-highest.md) — related
-- [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
+- [A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
 - [VR-arm students score higher on self-assessment statements about the pharmacist role, skills, and responsibilities than traditional-visit students](vr-higher-self-assessment-pharmacist-role.md) — related

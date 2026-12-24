@@ -63,9 +63,9 @@ Descriptive means from the same Study 2 experiment: for below-average-AAT partic
 
 
 ## Related Claims
-- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](irrelevant-info-impairs-low-kmax-distal.md) — related
+- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition, a pattern resting on a marginally significant interaction](irrelevant-info-impairs-low-kmax-distal.md) — related
 - [Examinees score higher on academic aptitude test verbal reasoning questions with proximal than with distal content](proximal-content-higher-aat-accuracy.md) — related
 - [The proximal-content advantage on AAT questions is more pronounced for low-achieving examinees](proximity-advantage-low-achievers-corpus.md) — related
 - [In the lab study, distance and relevance of question content did not significantly affect accuracy overall, while AAT score and working-memory capacity each improved it and intensified each other](study2-main-effects-and-aat-kmax-interaction.md) — related
-- [In a high-stakes field exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
+- [In a field experiment within a high-stakes exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
 - [GazeTutor's attention-aware reorientation improved deep reasoning learning gains for high aptitude learners](gazetutor-deep-reasoning-gains-high-aptitude.md) — related

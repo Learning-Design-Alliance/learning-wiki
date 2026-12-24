@@ -46,7 +46,7 @@ Wilcoxon signed-rank follow-up comparison in 14 novices: DLT GRS rose from 2.4 �
 
 ## Related Claims
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — related
-- [Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
+- [After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related
 - [Skill gains from the Pavlik harness simulation module are retained at one month with no evidence of competency decay](pavlik-harness-simulation-skill-retention-one-month.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related

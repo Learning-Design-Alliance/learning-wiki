@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-020-09526-1"
     title: "Tino Endres, Lena Kranzdorf, Vivien Schneider, Alexander Renkl. (2020). It matters how to recall – task differences in retrieval practice. Instructional Science. https://doi.org/10.1007/s11251-020-09526-1"
     author: Tino Endres, Lena Kranzdorf, Vivien Schneider, Alexander Renkl
-    q: 2
+    q: 3
     i: 3
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Specific short-answer retrieval practice led to better one-week-delayed retention of targeted content sections than free-recall practice, in both posttest formats. [→ Tino Endres 2020](#tino-endres-2020)
+`q3 i3` Specific short-answer retrieval practice led to better one-week-delayed retention of targeted content sections than free-recall practice, in both posttest formats. [→ Tino Endres 2020](#tino-endres-2020)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Tino Endres, Lena Kranzdorf, Vivien Schneider, Alexander Renkl. (2020). It matters how to recall – task differences in retrieval practice. Instructional Science. https://doi.org/10.1007/s11251-020-09526-1
 
-`q2 · i3` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Within-subject experiment with 54 university students; one-week-delayed posttest after short-answer (targeted) or free-recall (holistic) practice on two expository texts. On the short-answer posttest the targeted condition scored higher, printed effect size ƞ2 = 0.195 (large by the authors' criteria); the free-recall posttest showed the same direction (ƞ2 = 0.071).
 
@@ -51,6 +51,6 @@ Within-subject experiment with 54 university students; one-week-delayed posttest
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Practicing retrieval of some portions of an educational text can enhance retention of related nontested portions (retrieval-induced facilitation), but not when relational encoding is disrupted](retrieval-induced-facilitation-of-nontested-text-material-requires-relational-encoding.md) — related
 - [Targeted retrieval via short-answer tasks improves metacognitive calibration more than holistic retrieval via free-recall](short-answer-tasks-improve-metacognitive-calibration.md) — related
-- [Holistic retrieval increases situational interest, with better recall performance predicting greater interest, contrary to the knowledge-deprivation hypothesis](free-recall-increases-situational-interest-performance-mediated.md) — related
+- [Students rate their situational interest higher after free-recall than after short-answer retrieval practice, and better recall performance predicts greater interest](free-recall-increases-situational-interest-performance-mediated.md) — related
 - [VeriForge's integrated workflow is associated with higher one-week delayed recall of domain terms and a higher retention rate (exploratory)](veriforge-delayed-recall-retention-rate.md) — related
 - [Closed-looped tasks show better retention than open-looped tasks, contrary to the study hypothesis](closed-looped-retained-better-than-open-looped.md) — related

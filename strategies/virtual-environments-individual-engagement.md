@@ -39,7 +39,7 @@ The authors conclude that "programme developers and institutions need to develop
 ## Claims
 
 - [Collaborative learning did not appear to sustain trainees' motivation in the online programme](../claims/collaborative-learning-did-not-sustain-motivation.md) [+W]
-- [Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool](../claims/forums-serial-monologues-mandatory-participation.md) [+W]
+- [Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool](../claims/forums-serial-monologues-mandatory-participation.md) [+W]
 
 ## Related Strategies
 - 

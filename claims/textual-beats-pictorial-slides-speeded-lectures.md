@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed
-description: Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed
+title: "Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed"
+description: "Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed"
 id: textual-beats-pictorial-slides-speeded-lectures
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed
+# Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -46,7 +46,7 @@ Ashley Chen, Suchita E. Kumar, Rhea Varkhedi, Dillon H. Murphy. (2024). The Effe
 
 `q2 · i?` · `causal · r2`
 
-Experiment 3 assigned 218 undergraduates to narration with textual or pictorial PowerPoint slides at 1x or 2x speed, followed by the 25-item Roman Empire comprehension test. The linear regression found "no significant effect of speed" on performance.
+Experiment 3 assigned 218 undergraduates to narration with textual or pictorial PowerPoint slides at 1x or 2x speed, followed by the 25-item Roman Empire comprehension test. The linear regression found that video type predicted performance, F(1, 202) = 4.14, p = .043, a difference of about 2 percentage points in favour of textual slides, and "no significant effect of speed".
 
 > "There was no significant effect of speed, F(1, 202) = 0.18, p = 0.668, /u1D6FD = -0.07, revealing comparable performance between the 1x speed (M = 0.57, SD = 0.20) and 2x speed group (M = 0.51, SD = 0.18)"
 
@@ -65,7 +65,7 @@ The same Experiment 3 regression tested the video type × interest interaction o
 
 ## Related Claims
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](interest-familiarity-predict-speeded-comprehension.md) — related
 - [Pictorial narratives are comprehended better than textual narratives across all education and age groups](pictorial-narratives-better-comprehended-than-textual.md) — reports the opposite

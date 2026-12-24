@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)"
-description: "HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs."
+title: "Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)"
+description: "Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)"
 id: hfs-integration-vaginal-delivery-osce
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)
+# Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd
 
 `q2 · i?` · `causal · r1`
 
-Independent t-test comparison of 20-item OSCE procedural skills scores. The intervention group scored "81% vs. 50%"; the largest item difference was "Urge the mother to void or defecate, if able" (90% vs. 32%). No effect size is printed for this comparison.
+Independent t-test comparison of 20-item OSCE procedural skills scores. The intervention group scored "81% vs. 50%"; the largest item difference was "Urge the mother to void or defecate, if able" (90% vs. 32%). No effect size is printed for this comparison. The two groups were convenience samples, not randomised, and the integrated session came after both courses had already covered the topics.
 
 > "For the students’ OSCE of nursing care during vaginal delivery, the total score of the students who were exposed to the HFS/curriculum‐integrated session was significantly higher than the control group’s mean (81% vs. 50%, p < 0.05)."
 
@@ -45,9 +45,9 @@ Independent t-test comparison of 20-item OSCE procedural skills scores. The inte
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related
 - [HFS/curriculum integration significantly improves knowledge of immediate newborn care (80% vs. 54%)](hfs-integration-newborn-care-knowledge.md) — related
-- [HFS/curriculum integration significantly improves OSCE performance in immediate newborn care (95% vs. 56%)](hfs-integration-newborn-care-osce.md) — related
+- [Nursing students who attended an integrated high-fidelity simulation session scored higher on an immediate newborn care OSCE than a non-randomised control group (95% vs. 56%)](hfs-integration-newborn-care-osce.md) — related
 - [HFS/curriculum integration significantly improves knowledge of nursing care during vaginal delivery (86% vs. 46%)](hfs-integration-vaginal-delivery-knowledge.md) — related
 - [Improvement in the low-exposure skill vaginal delivery assistance was significantly greater than improvement in IUD removal, with all five core skills improving significantly](simulation-gains-largest-low-exposure-procedures.md) — related
 - [HFS‐exposed nursing students scored higher combined final OSCE results than students without HFS exposure](hfs-exposure-higher-final-osce-results.md) — related

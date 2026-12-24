@@ -43,7 +43,7 @@ Qualitative thematic analysis of the 103 open-ended responses; the article state
 Problems in the article itself, found on checking this page against it: The rating scale is given as 1-5 in Methods and the figure captions but 1-4 in Results, and the text says all 103 students did both conditions while the figures report separate groups of 48 (without AI) and 55 (with AI).
 
 ## Related Claims
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](human-in-the-loop-ai-design-pf.md) — related
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](human-in-the-loop-ai-design-pf.md) — related
 - [Practitioners near-universally reject AI as a replacement for instructor expertise while affirming its supportive, collaborative role](rejection-of-ai-replacing-instructor-expertise.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](student-ethical-agency-genai-use.md) — related

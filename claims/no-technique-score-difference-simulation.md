@@ -45,7 +45,7 @@ Two-tailed t-test comparing surgeon rubric scores (1–25 scale) in the randomiz
 
 
 ## Related Claims
-- [Randomized cadaveric study: mentored cadaver practice after lecture and video doubles accurate subacromial injection rate versus lecture and video alone](cadaver-practice-improves-sai-accuracy.md) — related
+- [Randomised cadaveric study: ten minutes of mentored cadaver practice after a lecture and video gave more accurate subacromial injections (8 of 12) than the lecture and video alone (3 of 12)](cadaver-practice-improves-sai-accuracy.md) — related
 - [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — related
 - [Simulation training raises primary care physicians' post-testing self-confidence in subacromial injection more than lecture and video alone](simulation-training-raises-injection-self-confidence.md) — related
 - [Clinician training level shows no clear correlation with subacromial injection accuracy](training-level-no-accuracy-correlation.md) — related

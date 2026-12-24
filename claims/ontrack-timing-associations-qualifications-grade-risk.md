@@ -37,7 +37,7 @@ Pilchen, A., Klute, M., Mielicki, M., & Kumbroch, H. (2024). Examining implement
 
 `q2 · i?` · `associational · r2`
 
-Chi-square tests across 56 sites also found significant timing-by-grade (χ2(2) = 52.10, p < .01) and timing-by-baseline-DIBELS (χ2(2) = 27.26, p < .01) associations: over 80 percent of grade 1–2 students and 84 percent of at-risk students received during-school tutoring versus 68 percent of grade 3 students.
+Chi-square tests found timing associated with tutor qualifications across 56 sites and, among 1,126 full-year students, significant timing-by-grade (χ2(2) = 52.10, p < .01) and timing-by-baseline-DIBELS (χ2(2) = 27.26, p < .01) associations: over 80 percent of grade 1–2 students received during-school tutoring versus 68 percent of grade 3 students, and 84 percent of at-risk students did versus 67 percent of students at minimal or negligible risk.
 
 > "Chi-square tests of independence conducted to examine associations between pairs of tutoring implementation features found a significant association between the timing of tutoring and tutor qualifications ( χ2(2) = 6.20, p = .04)."
 

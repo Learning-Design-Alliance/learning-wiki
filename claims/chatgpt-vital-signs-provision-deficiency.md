@@ -48,5 +48,5 @@ Qualitative instructor feedback reported in the Results discussion of Table 2, a
 ## Related Claims
 - [Cross-debriefing analysis of AI-generated evaluations identified recurring patterns: consistent learner engagement alongside recurring weaknesses in debriefing structure and strategies for future performance](cross-debriefing-recurring-patterns.md) — related
 - [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Experts identified recurring quality problems in LLM-generated OSCEs: leading cues, vignette-script inconsistencies, and overly theoretical content](expert-identified-quality-problems-llm-generated-osces.md) — related

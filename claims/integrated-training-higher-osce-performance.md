@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students
-description: Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students
+title: "Nursing students given integrated training (simulation plus critical thinking strategies) scored higher on an OSCE than students given simulation-only training"
+description: "Nursing students given integrated training (simulation plus critical thinking strategies) scored higher on an OSCE than students given simulation-only training"
 id: integrated-training-higher-osce-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students
+# Nursing students given integrated training (simulation plus critical thinking strategies) scored higher on an OSCE than students given simulation-only training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,6 +45,6 @@ Quasi-experimental study with non-equivalent groups (n = 40) comparing integrate
 
 
 ## Related Claims
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
-- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on all six stations of an emergency OSCE than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related

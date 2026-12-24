@@ -49,6 +49,6 @@ Paired-sample t test comparing LLM-derived and faculty-derived Angoff cutoff sco
 - [Faculty- and LLM-derived Angoff cutoff scores produced identical pass and fail classifications](identical-pass-fail-classifications-faculty-llm-angoff.md) — related
 - [Angoff estimates correlated with observed item difficulty more strongly for LLMs than for faculty judges](llm-angoff-item-difficulty-correlation.md) — related
 - [Reliability of the modified Angoff procedure increases as the number of raters increases for both faculty and LLM panels](angoff-reliability-increases-with-rater-number.md) — related
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [AI agent's mean Angoff cut score closely matches human SMEs' mean (65.42% vs 65.18%) for 50 SBA items](ai-mean-cut-score-matches-human-smes.md) — related
 - [A single AI-generated Angoff estimate is not interchangeable with an individual human SME judgement (single-measure ICC = 0.391)](single-ai-estimate-not-interchangeable-individual-sme.md) — related

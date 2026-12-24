@@ -22,7 +22,6 @@ The article proposes a five-stage method — video recording, video tagging, eve
 - **Observer-based process mining method for process-oriented feedback in procedural medical training**: The article proposes a five-stage method — video recording, video tagging, event log generation, model discovery, and model analysis — inspired by the PM2 methodology, in which "event logs are not generated automatically" but are built from off-line observation of recorded videos by medical specialists. Discovery models of each student's execution are compared against expert (EXP) models to identify rework, incorrect activity order, and slow activities or transitions, complementing checklist- and GRS-based feedback with a process perspective. (Lira Ricardo; Salas-Morales Juan; Leiva Luis; de la Fuente Rene; Fuentes Ricardo; Delfino Alejandro; Hurtado Nazal Claudia; Sepúlveda Marcos; Arias Michael; Herskovic Valeria; Munoz-Gama Jorge (2019))
 
 ### Claims
-- [Students in ultrasound-guided CVC placement training positively evaluated all process-oriented feedback intervention actions, with 70–100% positive responses per action](../claims/process-oriented-feedback-positive-student-reaction-cvc.md) [+M]
 
 ## Related Research Methods
 -

@@ -45,7 +45,7 @@ Formative interviews with district improvement team members over four years foun
 
 
 ## Related Claims
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — a narrower finding that bears on this claim
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — a narrower finding that bears on this claim
 - [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Time constraints, limited capacity, funder expectations, and communication gaps were the most consistent barriers to participation, offset by recurring structures, relational trust, actionable data, and networked channels](barriers-and-supports-shaping-participation.md) — related
 - [The authors assert that Systems Review participation builds SEA teams' capacity for shared purpose, decision-making, and adaptive change management](systems-review-builds-capacity-outcomes.md) — related

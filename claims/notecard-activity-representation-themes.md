@@ -49,4 +49,4 @@ Qualitative thematic analysis of anonymous notecard responses over two semesters
 - [Racially marginalized students are less likely to report a sense of belonging in STEM education](marginalized-students-lower-stem-belonging.md) — related
 - [Students who remain in STEM majors report greater sense of belonging than leavers, and lack of science identity distinguishes leavers](belonging-associated-with-persistence-science-identity-differentiates-leavers.md) — related
 - [Four factors explain students' sense of belonging in STEM, with interpersonal relationships the most commonly cited](four-factors-interpersonal-relationships-competence-interest-identity-explain-belonging.md) — related
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related

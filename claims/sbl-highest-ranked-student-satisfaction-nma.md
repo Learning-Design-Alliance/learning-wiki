@@ -52,6 +52,6 @@ Problems in the article itself, found on checking this page against it: The prac
 - [Most new teaching methods reduce dissatisfaction relative to LBL, with WeChat-based combinations most favoured by residents](new-methods-reduce-dissatisfaction-versus-lbl.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [Participants in the e-learning group were more likely to recommend the learning method to a colleague than video-group participants](elearning-higher-recommendation-likelihood.md) — related
-- [Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
+- [Satisfaction with teaching was 96% among ultrasound residents taught with PBL plus lectures and 80% among those taught with lectures alone](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — related
 - [SBL interns reported significantly higher satisfaction with teaching method, professional skills, and overall evaluation](sbl-higher-satisfaction-three-dimensions.md) — related

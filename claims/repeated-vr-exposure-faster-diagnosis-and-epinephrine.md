@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
-description: Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
+title: "Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated"
+description: "Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated"
 id: repeated-vr-exposure-faster-diagnosis-and-epinephrine
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
+# Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large

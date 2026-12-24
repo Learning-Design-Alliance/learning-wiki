@@ -55,7 +55,7 @@ The article recommends that educators display captions on videos by default, bec
 - [Most surveyed K-12 educators had never turned on captions despite frequently showing videos](../claims/educators-rarely-turn-on-captions.md) [+W]
 - [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](../claims/same-language-subtitling-accelerates-adult-literacy.md) [+W]
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](../claims/same-language-captions-beat-native-language-captions-l2-recall.md) [+W]
-- [EFL learners perceive captioned instructional videos as helpful for vocabulary acquisition but not as a distraction to comprehension.](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]
+- [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]
 
 ## Related Strategies
 

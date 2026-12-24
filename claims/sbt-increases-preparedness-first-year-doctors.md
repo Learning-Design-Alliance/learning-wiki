@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1447-0"
     title: "Søren Marker, Marlene Mohr, Doris Østergaard. (2019). Simulation-based training of junior doctors in handling critically ill patients facilitates the transition to clinical practice: an interview study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1447-0"
     author: Søren Marker, Marlene Mohr, Doris Østergaard
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` First-year doctors gave examples of simulation-based training increasing their preparedness for handling critically ill patients, and reported diminished anxiety through a systematic approach. [→ Søren Marker 2019](#sren-marker-2019)
+`q1 i?` First-year doctors gave examples of simulation-based training increasing their preparedness for handling critically ill patients, and reported diminished anxiety through a systematic approach. [→ Søren Marker 2019](#sren-marker-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Søren Marker, Marlene Mohr, Doris Østergaard. (2019). Simulation-based training of junior doctors in handling critically ill patients facilitates the transition to clinical practice: an interview study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1447-0
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative interview study of 20 first-year doctors interviewed 6 months after a 4-day mandatory SBT course; systematic text condensation identified preparedness as a main theme. The article reports "increased preparedness for the handling of critically ill patients following attendance of the course". No effect size is printed.
 

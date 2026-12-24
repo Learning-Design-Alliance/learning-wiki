@@ -45,7 +45,7 @@ ANCOVA of children's HTKS-R post-test scores between groups controlling for pre-
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent. Parental stimulation F(1, 63) = 3.12 gives p of about 0.08, not < 0.05, and implies ηp2 = 0.047, not 0.061 (4.12 would fit both, so probably a misprint). Pre-test t(64) = 2.765 for parental self-regulation is reported as p > 0.5 but gives p of about 0.007, so the groups differed at baseline. The emotion-regulation text repeats F = 30.98 with p > 0.05.
 
 ## Related Claims
-- [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
+- [A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
 - [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — related
 - [Preschoolers in the OUT to IN group improved significantly more than controls on the Day and Night and HTKS tasks after a 10-week outdoor body-oriented intervention](out-to-in-improves-preschooler-self-regulation-tasks.md) — related
 - [YMP interventions improved behavioral self-regulation as measured by the HTKS task](ymp-improve-htks-behavioral-self-regulation.md) — related

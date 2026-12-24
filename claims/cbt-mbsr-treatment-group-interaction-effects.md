@@ -47,7 +47,6 @@ MANCOVA interaction (Treatment*Group) terms from the same RCT analysis. All thre
 ## Related Claims
 - [CBT-MBSR significantly improved academic achievement in a measurement and evaluation test, while the comparison group showed no significant change](cbt-mbsr-improved-academic-achievement-meat.md) — related
 - [MANCOVA showed a significant multivariate effect of CBT-MBSR on test anxiety, academic achievement, and well-being, with large effect sizes](cbt-mbsr-mancova-multivariate-effect.md) — related
-- [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related
 - [The CBT-MBSR program significantly improved subjective fitness among TVET students relative to waitlist control](cbt-mbsr-improved-subjective-fitness-tvet.md) — related
 - [The CBT-MBSR program significantly increased mindfulness among TVET students relative to waitlist control, continuing to rise at follow-up](cbt-mbsr-increased-mindfulness-tvet.md) — related
 - [CBT significantly reduced academic stress among rural community secondary school economics students compared with a waitlisted control group, with a large time-treatment interaction effect](cbt-reduces-academic-stress-rural-economics-students.md) — related

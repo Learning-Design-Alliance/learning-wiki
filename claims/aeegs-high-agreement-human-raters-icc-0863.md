@@ -61,4 +61,4 @@ Correlational study comparing AEEGS scores with those of 12 human raters, each m
 - [AI showed moderate to high correlations with human evaluators for essay grading and thematic analysis](ai-moderate-high-correlation-human-essay-grading.md) — a broader claim this one bears on
 - [AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations](ai-human-option12-agreement-feasibility.md) — a narrower finding that bears on this claim
 - [Single-essay scores are unlikely to be reliable enough for admission decisions, while reader training and monitoring maintain high scoring reliability](essay-reliability-single-task-insufficient.md) — related
-- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight](software-expert-score-agreement-poor.md) — related

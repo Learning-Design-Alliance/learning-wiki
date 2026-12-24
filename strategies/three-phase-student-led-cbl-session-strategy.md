@@ -38,7 +38,7 @@ The article prescribes a concrete three-phase implementation recipe for each cas
 
 ## Claims
 
-- [Preventive medicine students taught with case-based learning scored higher on the final exam (77.62) than traditionally taught peers (69.2)](../claims/cbl-higher-final-exam-preventive-medicine.md) [+W]
+- [Medical students in a joint programme taught preventive medicine with case-based learning averaged 77.62 on the final exam, against 69.2 for traditionally taught students in other programmes](../claims/cbl-higher-final-exam-preventive-medicine.md) [+W]
 - [Average CLEE scores after case teaching exceeded 80 points, and professional interest increased significantly as case teaching proceeded, in a single-group pre-post study](../claims/clee-positive-cbl-effectiveness-professional-interest.md) [+W]
 - [Instructor-evaluated classroom performance rose across the five CBL cases, with all dimensions improving significantly from the first case](../claims/instructor-evaluation-rose-across-cbl-cases.md) [+W]
 - [Student self-assessment scores were high across CBL cases but declined significantly in the final case, with cooperation and communication falling most](../claims/self-assessment-declined-final-cbl-case.md) [~W]

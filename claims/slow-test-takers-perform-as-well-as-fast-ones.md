@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.70215"
     title: "Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215"
     author: Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.70215"
     title: "Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215"
     author: Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students' pace on a timed exam does not reflect performance; slow students do on average just as well as fast ones when given sufficient time. [→ Weiner Saul J. 2026](#weiner-saul-j-2026)
-`q2 i?` On challenging test items, students who take more time may perform better, with imaging showing slower but more accurate problem solvers exhibit higher functional connectivity. [→ Weiner Saul J. 2026 (2)](#weiner-saul-j-2026-2)
+`q1 i?` Students' pace on a timed exam does not reflect performance; slow students do on average just as well as fast ones when given sufficient time. [→ Weiner Saul J. 2026](#weiner-saul-j-2026)
+`q1 i?` On challenging test items, students who take more time may perform better, with imaging showing slower but more accurate problem solvers exhibit higher functional connectivity. [→ Weiner Saul J. 2026 (2)](#weiner-saul-j-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 The commentary cites a body of studies going back to at least 1921 showing that "student's pace on a timed exam does not reflect performance," and that slow students do on average just as well as fast ones when all are given the time they need.
 
@@ -54,7 +54,7 @@ The commentary cites a body of studies going back to at least 1921 showing that 
 
 Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 The commentary reports, citing a 2023 Nature Communications study, that brain imaging "demonstrated that slower but more accurate problems solvers exhibit higher functional connectivity," suggesting knowing when to slow down predicts better performance.
 

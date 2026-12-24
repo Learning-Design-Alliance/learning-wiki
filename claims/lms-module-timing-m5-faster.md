@@ -47,5 +47,5 @@ Observational analysis of LMS event logs extracted with PM4Moodle, using each gr
 ## Related Claims
 - [Checkpoint artifacts prompted Master-level student groups to revise initial AI overestimates after baseline simulation evidence accumulated](cp4-evidence-driven-ai-revision.md) — related
 - [Instructor co-designed tagging transforms raw LMS log data into structured event data reflecting course design and temporal context](clickstream-tagging-transforms-logs-into-contextualized-events.md) — related
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](lms-process-indicators-pilot.md) — related
 - [Only the Collaborator group shows a complete significant sequential metacognitive chain from orientation through elaboration; the Replacement Tool group shows only self-loops](lsa-complete-chain-collaborator-only.md) — related

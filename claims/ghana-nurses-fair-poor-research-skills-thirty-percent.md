@@ -49,6 +49,6 @@ Descriptive cross-sectional survey of 480 clinical nurses and nurse educators in
 - [Search and critical-appraisal skills lacked credibility as core GP competencies in the systematic review](search-appraisal-skills-lack-credibility-gp-competencies.md) — related
 - [Nurse educators showed better research knowledge and skills than clinical nurses (89.6% vs 58.9% with better knowledge)](educator-clinician-ebp-knowledge-gap-ghana.md) — related
 - [GPs prefer pre-appraised evidence sources over independently searching and appraising primary research](gps-prefer-pre-appraised-evidence-sources.md) — related
-- [Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
+- [After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
 - [Nearly two-thirds of medical radiology technologists demonstrated poor EBM practice](mrt-poor-ebm-practice-prevalence.md) — related
 - [Shanghai nurses' competency in evidence searching, critical appraisal, and synthesis is lower than their competency in evidence transfer, situation assessment, and evidence implementation](nurses-evidence-searching-appraisal-synthesis-lower-than-implementation.md) — related

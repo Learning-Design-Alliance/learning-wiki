@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice
-description: Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice
+title: "Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice"
+description: "Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice"
 id: pmd-tdcs-no-early-6h-consolidation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-021-00109-4"
     title: "Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright. (2021). Improving online and offline gain from repetitive practice using anodal tDCS at dorsal premotor cortex. npj Science of Learning 6:31. https://doi.org/10.1038/s41539-021-00109-4"
     author: Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright
-    q: 3
-    i: 3
+    q: 2
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice
+# Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The change in total time from the immediate to the 6-h test was similar for R-PMd, L-PMd, and RP-sham conditions, and only the IP-sham condition improved over that interval. [→ Taewon Kim 2021](#taewon-kim-2021)
+`q2 i?` The change in total time from the immediate to the 6-h test was similar for R-PMd, L-PMd, and RP-sham conditions, and only the IP-sham condition improved over that interval. [→ Taewon Kim 2021](#taewon-kim-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright. (2021). Improving online and offline gain from repetitive practice using anodal tDCS at dorsal premotor cortex. npj Science of Learning 6:31. https://doi.org/10.1038/s41539-021-00109-4
 
-`q3 · i3` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-A between-subject ANOVA on difference scores between the immediate and 6-h tests showed a significant condition effect with printed effect size ηp² = 0.19; post hoc tests showed only the IP-sham condition improved performance across the 6-h interval.
+A between-subject ANOVA on difference scores between the immediate and 6-h tests showed a significant effect across the four conditions (ηp² = 0.19); post hoc tests showed only the IP-sham condition improved performance across the 6-h interval.
 
 > "Stimulation at PMd during RP however failed to induce time-dependent consolidation that is typical of IP but absent after RP during the initial 6-hr following practice, F(3,60) = 4.82, p < 0.01, ηp 2 = 0.19."
 

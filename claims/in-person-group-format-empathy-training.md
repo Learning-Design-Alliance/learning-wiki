@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In-person group formats were more effective than online or independent formats for empathy training
-description: In-person group formats were more effective than online or independent formats for empathy training
+title: "Across trials of empathy training for physicians and medical students, in-person group formats had larger average effects than online or independent formats"
+description: "Across trials of empathy training for physicians and medical students, in-person group formats had larger average effects than online or independent formats"
 id: in-person-group-format-empathy-training
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Ngo Hazel, Sokolovic Nina, Hu Julia, Jenkins Jennifer. (2025). A systematic review identifying effective teaching methods and their combinations for increasing empathy in physicians: pairwise and network meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07917-x"
     author: Ngo Hazel, Sokolovic Nina, Hu Julia, Jenkins Jennifer
     q: 3
-    i: 2
+    i: "?"
     kind: quant-synthesis
     rigour: 3
 ---
 
-# In-person group formats were more effective than online or independent formats for empathy training
+# Across trials of empathy training for physicians and medical students, in-person group formats had larger average effects than online or independent formats
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Format was a statistically significant moderator: in-person group formats (d = 0.66) were more effective than online/independent formats (d = 0.21). [→ Ngo Hazel 2025](#ngo-hazel-2025)
+`q3 i?` Format was a statistically significant moderator: trials of in-person group formats had a larger average effect against controls (d = 0.66) than trials of online/independent formats (d = 0.21). [→ Ngo Hazel 2025](#ngo-hazel-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ngo Hazel, Sokolovic Nina, Hu Julia, Jenkins Jennifer. (2025). A systematic review identifying effective teaching methods and their combinations for increasing empathy in physicians: pairwise and network meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07917-x
 
-`q3 · i2` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
-Meta-regression of intervention format in the pairwise meta-analysis (Table 2: format Q = 8.72, p = .03). The article reports "in-person group formats (d = 0.66, 95% CI: 0.50, 0.82) were more effective than interventions with online/independent formats". The authors link this to peer collaboration benefits for interpersonal skills.
+Meta-regression of intervention format in the pairwise meta-analysis (Table 2: format Q = 8.72, p = .03). The article reports "in-person group formats (d = 0.66, 95% CI: 0.50, 0.82) were more effective than interventions with online/independent formats". Each d compares a format with control groups (62 group trials, 15 online/independent trials); the formats were compared between trials, not within them. The authors link this to peer collaboration benefits for interpersonal skills.
 
 > "Interventions with in-person group formats (d = 0.66, 95% CI: 0.50, 0.82) were more effective than interventions with online/independent formats (d = 0.21, 95% CI: 0.08, 0.34)."
 

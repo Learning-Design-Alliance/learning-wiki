@@ -42,7 +42,7 @@ Before implementation, the study trained six standardized patients in a structur
 
 ## Claims
 
-- [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W]
+- [Nursing students found age-simulated standardized patients realistic, and some were reminded of older relatives; those with eldercare experience engaged more empathetically](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W]
 
 ## Related Strategies
 

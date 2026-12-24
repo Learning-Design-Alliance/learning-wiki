@@ -75,7 +75,7 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [School-based EdTech interventions show a moderate positive pooled effect on student attainment (d = 0.4), with high heterogeneity across studies](edtech-pooled-effect-attainment-d-0-4.md) — related
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classroom improves teacher-student interaction (pooled RR 1.35), based on few studies](fc-teacher-student-interaction-rr-135.md) — related
-- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — related
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — related
 - [Evidence on AI-driven simulation in dental education shows moderate-to-high heterogeneity and limited certainty](ads-evidence-heterogeneity-limited-certainty.md) — related
 - [E‐learning produces a pooled normalized knowledge gain of 26.8% in undergraduate ENT education, classified as low gain](elearning-ent-pooled-normalized-gain-26-8.md) — related
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related

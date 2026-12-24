@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education
-description: Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education
+title: "Feedback from people or devices improves performance in cardiac arrest simulation training"
+description: "Feedback from people or devices improves performance in cardiac arrest simulation training"
 id: feedback-debriefing-most-important-simulation-components
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s13049-025-01456-6"
     title: "Vella Rachael, Baker Elise, Akerjordet Kristin, Thyer Liz. (2025). The effectiveness and perceived value of feedback used in cardiac arrest simulation education: a mixed-method systematic review. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine. https://doi.org/10.1186/s13049-025-01456-6"
     author: Vella Rachael, Baker Elise, Akerjordet Kristin, Thyer Liz
-    q: 1
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education
+# Feedback from people or devices improves performance in cardiac arrest simulation training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Feedback and debriefing, as part of simulation-based learning, are the most important educational components, offering a meaningful link between actions and outcomes that will adapt future practice. [→ Vella Rachael 2025](#vella-rachael-2025)
+`q3 i?` Across 160 studies of cardiac arrest simulation, feedback from a person or a device improved performance, including skill acquisition and retention, compared with a control. [→ Vella Rachael 2025](#vella-rachael-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Vella Rachael, Baker Elise, Akerjordet Kristin, Thyer Liz. (2025). The effectiveness and perceived value of feedback used in cardiac arrest simulation education: a mixed-method systematic review. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine. https://doi.org/10.1186/s13049-025-01456-6
 
-`q1 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
-This is an author interpretation stated in the review's Background section, not a tested result. The review asserts that "feedback and debriefing, as a part of simulation-based learning, are the most important educational components," offering a link between actions and outcomes that adapts future practice.
+Mixed-method systematic review of 160 studies (154 quantitative, most of them randomised trials) with a narrative synthesis and no pooled effect size. Both human and device feedback improved performance, and skill retention did not differ between the two. Most outcomes were technical, such as compression rate and depth; few studies measured communication or teamwork. The sentence quoted below comes from the Background section and was not tested.
 
 > "However, feedback and debriefing, as a part of simulation-based learning, are the most important educational components, offering a meaningful link between actions and outcomes that will adapt future practice"
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08176-6"
     title: "Cai Z, Liu Y. (2025). A pilot study of digital technology combined with case-based learning in clinical implantology training for specialists. BMC Medical Education. https://doi.org/10.1186/s12909-025-08176-6"
     author: Cai Z, Liu Y.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Within the experimental group, the post-course standardized test score (9.50 ± 0.84) was significantly higher than the pre-course score (6.33 ± 1.03), t = 5.84, P = 0.002. [→ Cai Z 2025](#cai-z-2025)
+`q1 i?` Within the experimental group, the post-course standardized test score (9.50 ± 0.84) was significantly higher than the pre-course score (6.33 ± 1.03), t = 5.84, P = 0.002. [→ Cai Z 2025](#cai-z-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Cai Z, Liu Y. (2025). A pilot study of digital technology combined with case-based learning in clinical implantology training for specialists. BMC Medical Education. https://doi.org/10.1186/s12909-025-08176-6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Within-group pre/post comparison in the pilot study of six attending doctors trained with digital navigation plus CBL, scored on a ten-question standardized test. The article reports the significant within-group gain with t = 5.84, P = 0.002; no effect size is printed. The study also had a non-randomised control group of six attending doctors who had already completed traditional specialist training; it was tested only after the course, and its post-course score did not differ significantly (9.50 ± 0.84 in both), so the knowledge gain rests on the within-group comparison.
 

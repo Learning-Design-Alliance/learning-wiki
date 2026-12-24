@@ -44,7 +44,7 @@ The review recommends programmatic assessment as an institution- or program-leve
 - [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](../claims/high-stakes-exams-disadvantage-marginalised-groups.md) [+W]
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](../claims/high-stakes-exams-reduce-intrinsic-motivation.md) [+W]
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](../claims/low-stakes-regular-tests-beat-final-exams-for-retention.md) [+W]
-- [Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation](../claims/diversified-formative-assessment-improved-grade-discrimination.md) [+M]
+- [Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance](../claims/diversified-formative-assessment-improved-grade-discrimination.md) [+M]
 
 ## Related Strategies
 

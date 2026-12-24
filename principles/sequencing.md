@@ -216,13 +216,13 @@ Performance during practice, unaided performance at the end of the unit, delayed
 
 ## Claims
 
-- [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](../claims/cvs-level-difficulty-ordering.md) [+W]
+- [Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four](../claims/cvs-level-difficulty-ordering.md) [+W]
 - [After reading the first text, embedded-source trustworthiness evaluations did not vary between sequences](../claims/es-evaluation-no-sequence-difference-position-one.md) [-W]
 - [The authors' data supports that Calculus 1 need not be a prerequisite for lower-level CS courses](../claims/calculus1-need-not-prerequisite-lower-level-cs.md) [~W]
 - [Arithmetic work in the Bruckner free-order experiment was distinctly inferior to that of children with the same amount of schooling](../claims/bruckner-arithmetic-inferior.md) [+W]
 - [Sequences beginning with visual prompts produce higher full-response rates across subsequent time steps, while sequences beginning with physical prompts end at the lowest rates.](../claims/visual-prompts-sustained-response-physical-prompts-decline.md) [+W]
 - [Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments](../claims/order-effects-small-and-nonreplicating.md) [~W]
-- [Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation](../claims/activity-order-influences-strategy-adoption.md) [+W]
+- [Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first](../claims/activity-order-influences-strategy-adoption.md) [+W]
 - [The introduction reports that in a simulation study the CFLS planner, relying only on inferred learner behaviour, worked highly effectively even compared to a planner using external prerequisite metadata](../claims/cfls-planner-effective-without-external-metadata.md) [~W]
 
 ## Related Principles

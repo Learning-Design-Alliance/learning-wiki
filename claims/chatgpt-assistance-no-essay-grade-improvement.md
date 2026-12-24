@@ -66,5 +66,5 @@ Linear regression on the 18 students' overall essay scores tested group, writing
 - [ChatGPT assistance did not reduce essay writing time: both groups required a similar duration and writing duration was not a significant predictor of essay score](chatgpt-no-writing-time-reduction.md) — related
 - [ChatGPT-assisted essays showed slightly higher text unauthenticity (11.87%) than control essays (9.96%)](chatgpt-essays-higher-unauthenticity.md) — related
 - [Among students with higher GPAs, control-group students achieved higher essay scores than ChatGPT-assisted students](higher-gpa-control-outperformed-gpt-group.md) — related
-- [ChatGPT assistance disproportionately benefits dental students with low spatial ability; high spatial ability learners show no significant difference between modes](chatgpt-benefits-low-spatial-ability-learners-most.md) — related
+- [Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly](chatgpt-benefits-low-spatial-ability-learners-most.md) — related
 - [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related

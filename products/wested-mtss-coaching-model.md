@@ -22,7 +22,7 @@ WestEd's framework provides school-based coaching to support implementation of a
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](../claims/mtss-coaching-lower-likelihood-behavior-incident.md) [+M]
+- [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](../claims/mtss-coaching-lower-likelihood-behavior-incident.md) [+M]
 - [Students in MTSS-coached schools had significantly fewer days absent in both implementation years](../claims/mtss-coaching-fewer-days-absent.md) [+M]
 
 ## Related Products and Programmes

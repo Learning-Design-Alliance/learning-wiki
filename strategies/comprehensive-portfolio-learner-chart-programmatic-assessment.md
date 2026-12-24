@@ -46,7 +46,7 @@ The article recommends using the comprehensive portfolio just as the patient cha
 - [In time-scarce clinical practice, competency-driven portfolio checklists degenerate into bureaucratic exercises that stand between the learner and workplace learning opportunities](../claims/portfolio-bureaucracy-competency-based-checklists.md) [~W]
 - [Portfolios do not work by themselves; they only work if conditions such as mentoring, open structure, a supporting learning environment and direct learning gain are fulfilled](../claims/portfolio-conditions-for-success-mentoring-open-structure.md) [~M]
 - [Mixing reflection with high-stakes assessment turns reflection into confession, raising ethical concerns about mandatory, graded reflection](../claims/reflection-as-confession-ethics-mandatory-graded-reflection.md) [~W]
-- [Reflective portfolios cause student and teacher dissatisfaction because forced, fixed-format reflection offers little perceived gain and little learner direction](../claims/reflective-portfolio-dissatisfaction-forced-reflection.md) [~M]
+- [A portfolio researcher argues that reflective portfolios leave students and teachers dissatisfied because forced, fixed-format reflection offers little perceived gain and little learner direction](../claims/reflective-portfolio-dissatisfaction-forced-reflection.md) [~M]
 
 ## Related Strategies
 

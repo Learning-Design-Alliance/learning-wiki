@@ -15,7 +15,7 @@ sources:
     title: "Patrick, S. K. (2024). How preparation predicts teaching performance assessment results in California. Learning Policy Institute. https://doi.org/10.54300/544.849"
     author: Patrick, S. K.
     q: 2
-    i: 1
+    i: 2
     kind: associational
     rigour: 2
   - id: patrick-2024-2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` For preservice candidates, odds of passing across all attempts were more than 2 times higher in programs where almost all completers reported sufficient clinical feedback (more than 5 feedback episodes). [→ Patrick 2024](#patrick-2024)
-`q2 i?` Program-level ratings on clinical support were not predictive of internship candidates' success on the TPA. [→ Patrick 2024 (2)](#patrick-2024-2)
+`q2 i2` For preservice candidates, odds of passing across all attempts were 2.18 times higher in the top quarter of programs for sufficient clinical feedback (on average 99% of completers reported feedback more than 5 times) than in the bottom quarter (71%). [→ Patrick 2024](#patrick-2024)
+`q2 i?` Program-level ratings on clinical support, and on sufficient clinical feedback, were not predictive of internship candidates' success on the TPA. [→ Patrick 2024 (2)](#patrick-2024-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Patrick, S. K. (2024). How preparation predicts teaching performance assessment results in California. Learning Policy Institute. https://doi.org/10.54300/544.849
 
-`q2 · i1` · `associational · r2`
+`q2 · i2` · `associational · r2`
 
-Observational analysis linking program-level completer-survey ratings of clinical support (communication, observations, and feedback about teaching from program faculty) to preservice candidates' TPA pass rates across all credential areas. The printed odds ratio is more than 2.
+Observational regression analysis linking the share of a program's completers who reported feedback on their teaching more than 5 times to preservice candidates' TPA passing. The odds ratio for passing across all attempts was 2.18 for the highest-rated against the lowest-rated quarter of programs, or predicted pass rates of 95% and 90%; for passing on the first attempt it was 1.37.
 
 > "for preservice candidates, program-level ratings capturing the percent of completers who received clinical feedback more than 5 times were predictive of TPA pass rates across all credential areas. Based on these program-level ratings, the odds of passing a TPA across all attempts were more than 2 times higher for candidates from the programs in which almost all completers reported sufficient clinical feedback, compared to candidates from the programs in which a lower percentage of completers reported such support."
 
@@ -56,7 +56,7 @@ Patrick, S. K. (2024). How preparation predicts teaching performance assessment 
 
 `q2 · i?` · `associational · r2`
 
-The same observational analysis found the clinical-support rating did not predict TPA success for intern candidates, who served as teachers of record while completing preparation. No effect size is printed for this null finding.
+The same observational analysis found that neither the clinical-support rating nor the sufficient-feedback rating predicted TPA success for intern candidates, who served as teachers of record while completing preparation. No effect size is printed for this null finding.
 
 > "Program-level ratings on clinical support were not predictive of internship candidates’ success on the TPA."
 

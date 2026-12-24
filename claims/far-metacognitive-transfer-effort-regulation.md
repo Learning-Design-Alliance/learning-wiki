@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive learning strategy training yields preliminary evidence of far metacognitive transfer to effort regulation (Wirth et al., 2025)
-description: Cognitive learning strategy training yields preliminary evidence of far metacognitive transfer to effort regulation (Wirth et al., 2025)
+title: "Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)"
+description: "Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)"
 id: far-metacognitive-transfer-effort-regulation
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Cognitive learning strategy training yields preliminary evidence of far metacognitive transfer to effort regulation (Wirth et al., 2025)
+# Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -38,7 +38,7 @@ de Bruin, A. B. H., Janssen, E. M., Waldeyer, J., & Stebner, F. (2025). Cognitiv
 
 `q2 · i?` · `causal · r?`
 
-Experimental field study with 10-year-old students by Wirth et al. (2025), comparing direct and combined direct-and-indirect strategy training against a control condition. The editorial reports "preliminary evidence for far metacognitive transfer" of effort regulation, with no significant difference between training conditions and small effect sizes.
+Experimental field study with 10-year-old students by Wirth et al. (2025), comparing direct training, and direct plus indirect training, of a cognitive learning strategy and metacognitive regulation against a control condition. Effort regulation was the match between the mental effort students said a task required and the effort they said they invested. The editorial reports "preliminary evidence for far metacognitive transfer" of effort regulation, with no significant difference between training conditions and small effect sizes.
 
 > "the results provide preliminary evidence for far metacognitive transfer: students in the training conditions showed improved metacognitive regulation of effort, a cognitive strategy that had not been taught in the training."
 

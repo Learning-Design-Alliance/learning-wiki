@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1391-z"
     title: "Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z"
     author: Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1391-z"
     title: "Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z"
     author: Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Post-test ACE scores clustered at the high end of the 0–100% scale while Berlin and Fresno scores were more dispersed. [→ Buljan Ivan 2018](#buljan-ivan-2018)
-`q3 i?` Item difficulty analysis showed 7 of 15 ACE items (47%) had a difficulty index ≥0.9 versus 1 of 15 Berlin items (6%). [→ Buljan Ivan 2018 (2)](#buljan-ivan-2018-2)
+`q2 i?` Post-test ACE scores clustered at the high end of the 0–100% scale while Berlin and Fresno scores were more dispersed. [→ Buljan Ivan 2018](#buljan-ivan-2018)
+`q2 i?` Item difficulty analysis showed 7 of 15 ACE items (47%) had a difficulty index ≥0.9 versus 1 of 15 Berlin items (6%). [→ Buljan Ivan 2018 (2)](#buljan-ivan-2018-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Distributional analysis of post-test percent-of-maximum scores in the EBM group (Additional file 1: Figure S1; Friedman test P < 0.001, post hoc P ≤ 0.002) showing ACE score clustering at the high end.
 
@@ -55,7 +55,7 @@ Distributional analysis of post-test percent-of-maximum scores in the EBM group 
 
 Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Post-test item-difficulty analysis in the EBM group comparing ACE and Berlin items; most ACE items were answered correctly by more than 90% of students, indicating a ceiling effect.
 

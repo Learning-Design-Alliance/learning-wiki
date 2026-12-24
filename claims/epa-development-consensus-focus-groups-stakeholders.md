@@ -45,8 +45,8 @@ Frequency analysis of EPA development methodologies across the included studies 
 
 
 ## Related Claims
-- [Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies](epa-assessment-tools-validation-gap.md) — related
+- [Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies](epa-assessment-tools-validation-gap.md) — related
 - [Workplace observation by faculty is the dominant EPA implementation and assessment method, and logistical difficulties and faculty development issues are leading implementation barriers](epa-implementation-workplace-observation-logistical-barriers.md) — related
 - [EPA development and review processes require key stakeholder engagement in nutrition and dietetics education.](epa-development-requires-key-stakeholder-engagement.md) — related
-- [Iterative revision of EPAs based on feedback was undertaken in two included studies.](iterative-revision-of-epas-from-feedback.md) — related
+- [Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them](iterative-revision-of-epas-from-feedback.md) — related
 - [Royal College Entrustable Professional Activities de-emphasize ECG compared with PoCUS, with one ECG milestone versus nine for PoCUS](ecg-deemphasized-in-epas-versus-pocus.md) — related

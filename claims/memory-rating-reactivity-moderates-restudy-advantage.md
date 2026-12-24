@@ -15,8 +15,8 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09809-2"
     title: "Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Hadwin, J. A. (2023). Spaced Retrieval Practice: Can Restudying Trump Retrieval? Educational Psychology Review. https://doi.org/10.1007/s10648-023-09809-2"
     author: "Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Hadwin, J. A."
-    q: 2
-    i: "?"
+    q: 3
+    i: 1
     kind: causal
     rigour: 3
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` With the memory rating required, restudy performance exceeded retrieval performance; without the rating, the pattern was descriptively reversed. [→ Higham 2023](#higham-2023)
+`q3 i1` With the memory rating required, restudied pairs were recalled better than retrieved pairs (dz = 0.36); without the rating, the pattern was descriptively reversed but the difference was not significant (dz = 0.20). [→ Higham 2023](#higham-2023)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Hadwin, J. A. (2023). Spaced Retrieval Practice: Can Restudying Trump Retrieval? Educational Psychology Review. https://doi.org/10.1007/s10648-023-09809-2
 
-`q2 · i?` · `causal · r3`
+`q3 · i1` · `causal · r3`
 
-Experiment 2 manipulated whether the post-feedback memory rating was required, testing whether rating-induced reactivity interfered with retrieval and/or boosted restudy performance. Per the article's summary of the results, "both interference on retrieval trials and facilitation on restudy trials" contributed; the abstract adds the pattern was only descriptively reversed without ratings. No effect size was printed in the supplied text.
+Experiment 2 manipulated whether the post-feedback memory rating was required, testing whether rating-induced reactivity interfered with retrieval and/or boosted restudy performance. Per the article's summary of the results, "both interference on retrieval trials and facilitation on restudy trials" contributed; the abstract adds the pattern was only descriptively reversed without ratings. The condition by rating interaction was significant (n = 63, F(1, 62) = 12.58, p < 0.001); requiring the rating raised recall of restudied pairs (dz = 0.33) and lowered recall of retrieved pairs (dz = 0.28).
 
 > "The results sug- gested that both interference on retrieval trials and facilitation on restudy trials contrib- uted to the superiority of the restudy condition in Experiment 1."
 

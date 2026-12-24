@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic
-description: Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic
+title: "First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic"
+description: "First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic"
 id: social-interaction-indirect-effect-self-directed-study
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic
+# First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -37,7 +37,7 @@ Gherghel, C., Yasuda, S., & Kita, Y. (2023). Interaction during online classes f
 
 `q2 · i?` · `associational · r2`
 
-Multi-group path analysis (lavaan, 5000 bootstrap samples) of questionnaire data from first-year Japanese students (N = 1161 in the model) collected in 2020 and 2021. The article reports the total indirect effect was "positive at both time points" with the printed bootstrap estimates and CIs; the 2020–2021 difference was not significant (b = 0.087, p = .173).
+Multi-group path analysis (lavaan, 5000 bootstrap samples) of questionnaire data from first-year Japanese students (N = 1161 in the model) collected in 2020 and 2021. The article reports the total indirect effect was "positive at both time points" with the printed bootstrap estimates and CIs; the 2020–2021 difference was not significant (b = 0.087, p = .173). The data are cross-sectional self-reports from a different cohort each year, so the path does not show cause.
 
 > "the total indirect effect of opportunities for social interaction on self-directed study time through emotional and behavioral engagement was positive at both time points (2020 estimate: b = 0.203, SE = 0.05, p < .001, 95% CI [0.111, 0.314]; 2021 estimate: b = 0.116, SE = 0.04, p = .002, 95% CI [0.054, 0.202])"
 

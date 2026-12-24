@@ -57,7 +57,7 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [A two-feature combination of average time until skip and average time until first hint request statistically significantly describes students' accumulated perceived task-difficulty across a learning session.](log-feature-combination-significant-accumulated-difficulty.md) — related
 - [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](its-on-demand-features-significant-effects.md) — related
 - [Dialog analysis suggests dyads remediated errors collaboratively and jointly interpreted top-level hints instead of requesting bottom-out hints](dyads-remediate-errors-in-dialog.md) — related
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — reports the opposite
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — reports the opposite
 - [HNU Adaptive students received significantly more total hints than Control, with no difference in on-demand hints or overall hint justification rate](hnu-adaptive-hint-counts-and-justification.md) — related
 - [Participants requested far fewer ChatGPT hints than manual hints, but this yielded no time savings](fewer-chatgpt-hints-no-time-savings.md) — related
 - [Adaptivity condition shows no significant association with optional verbal interaction with the AI tutor](adaptivity-no-effect-verbal-interaction.md) — related

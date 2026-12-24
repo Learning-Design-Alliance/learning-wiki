@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students
-description: Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students
+title: "Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension"
+description: "Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension"
 id: curriculum-instruction-no-intertextual-gain
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.11114/jets.v4i10.1791"
     title: "Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791"
     author: Gulhiz Pilten
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students
+# Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Control group gains were statistically significant on intratextual, nontextual and total RCES scores, but the increase in intertextual understanding scores was not statistically significant. [→ Pilten 2016](#pilten-2016)
+`q1 i?` Control group gains were statistically significant on intratextual, nontextual and total RCES scores, but the increase in intertextual understanding scores was not statistically significant. [→ Pilten 2016](#pilten-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Dependent samples t-tests on the 28 control students' pre- and post-test RCES scores after 11 weeks of curriculum-projected activities. Intratextual, nontextual and total gains were significant; the intertextual dimension was not, with no effect size printed.
 

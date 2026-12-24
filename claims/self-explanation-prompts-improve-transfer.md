@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time
-description: Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time
+title: "Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)"
+description: "Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)"
 id: self-explanation-prompts-improve-transfer
 aliases: [self-explanation-prompts-tutored-practice-transfer]
 status: review
@@ -15,13 +15,13 @@ sources:
     resource: "https://doi.org/10.1111/j.1551-6709.2012.01245.x"
     title: "Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x"
     author: "Koedinger, K.R., Corbett, A.T., & Perfetti, C."
-    q: 3
+    q: 2
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time
+# Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3`
@@ -29,7 +29,7 @@ sources:
 
 ## Subclaims
 
-`q3 i?` Adding self-explanation prompts to tutored problem solving produced greater explanation ability and conceptual transfer to novel problems while maintaining performance on isomorphic problems. [→ Koedinger 2012](#koedinger-2012)
+`q2 i?` The two groups performed the same on isomorphic problems, but only the students who self-explained did well on the conceptual transfer items. [→ Koedinger 2012](#koedinger-2012)
 
 `q2 i?` Citing Aleven and Koedinger (2002), the article reports that self-explanation prompts added to tutored problem solving practice, without extra instructional time, produced greater explanation ability and conceptual transfer to novel problems while maintaining performance on isomorphic problems. [→ Koedinger 2012](#koedinger-2012)
 
@@ -39,7 +39,7 @@ sources:
 
 Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
 
-`q3 · i?` · `theoretical · r3`
+`q2 · i?` · `theoretical · r3`
 
 The article describes the Aleven and Koedinger (2002) experiment in KLI terms: changing instruction from pure practice to practice with self-explanation engaged more verbally mediated explanation-based learning, producing more verbal declarative knowledge in addition to non-verbal procedures, as inferred from contrasting isomorphic and transfer test items.
 

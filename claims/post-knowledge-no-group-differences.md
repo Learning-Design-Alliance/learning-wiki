@@ -46,6 +46,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Flipped classroom with short simulation yielded significantly higher post-intervention simulated performance than algorithm-only teaching for tracheostomy emergencies](flipped-classroom-simulation-beats-algorithm-tracheostomy.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — related
 - [E-learning with toolbox did not significantly outperform printed-algorithm teaching on post-intervention simulated performance](e-learning-no-better-than-algorithm-gps.md) — related
 - [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related

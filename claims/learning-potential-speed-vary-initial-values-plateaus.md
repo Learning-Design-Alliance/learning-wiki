@@ -45,7 +45,7 @@ Authors' interpretation of the fitted exponential decay parameters (plateau y0, 
 
 
 ## Related Claims
-- [3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
+- [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
 - [3D-trained novices' final 2D performance was not significantly better than 2D-trained novices' performance](3d-trained-final-2d-performance-not-significantly-better.md) — related
 - [3D-trained novices performed significantly faster than 2D-trained novices on every repetition of both box-trainer tasks](3d-faster-than-2d-every-repetition-box-trainer.md) — related
 - [3D training showed no significant error-count advantage over 2D in either box-trainer task](3d-no-significant-error-advantage-box-trainer.md) — a broader claim this one bears on

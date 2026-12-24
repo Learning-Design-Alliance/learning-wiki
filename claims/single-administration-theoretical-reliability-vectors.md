@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha
-description: Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha
+title: "In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha"
+description: "In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha"
 id: single-administration-theoretical-reliability-vectors
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha
+# In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q2`
@@ -45,7 +45,7 @@ Chakrabartty, S. N. (2021). Assessment of item and test parameters: Cosine simil
 
 `q2 · i?` · `theoretical · r2`
 
-Empirical verification on the 50-item test split into parallel halves by the iterative process (equal means 10.25; SDs 66.70 vs 67.11). With ‖Xg‖ = 315.6169, ‖Xh‖ = 315.6058 and Cosθgh = 0.975479, theoretical reliability was 0.551577, SE² = 5.362239, true score variance = 6.595749.
+Empirical verification on one 50-item selection test taken by 911 candidates, split into parallel halves by the iterative process (equal means 10.25; SDs 66.70 vs 67.11). With ‖Xg‖ = 315.6169, ‖Xh‖ = 315.6058 and Cosθgh = 0.975479, theoretical reliability was 0.551577, SE² = 5.362239, true score variance = 6.595749.
 
 > "Theoretical reliability of the test 𝑟𝑡𝑡 = 1 - ‖𝑋𝑔‖2+ ‖𝑋ℎ‖2− 2 ‖𝑋𝑔‖‖𝑋ℎ‖𝑐𝑜𝑠𝜃𝑔ℎ 𝑛.𝑆𝑋 2 = 0.551577"
 
@@ -60,7 +60,7 @@ Comparison of reliability estimates on the same data: split-half reliability rgh
 > "Theoretical reliability of the test was higher than the Split-half reliability but lower than Cronbach 𝛼(0.78)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints a mean of 20.50, median of 10, mode of 11 and variance of 11.96 for the same scores, which cannot all be right (a mean and median cannot differ by more than one standard deviation, here 3.46).
 
 ## Related Claims
 - [Test difficulty value defined as ratio of observed to maximum score vector length times cosine of their angle equals test mean divided by number of items](test-difficulty-value-cosine-definition.md) — related

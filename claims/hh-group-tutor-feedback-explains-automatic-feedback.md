@@ -44,7 +44,7 @@ Interview findings for the HH group: students "made good use of the tutor feedba
 
 ## Related Claims
 - [Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group](feedback-use-expertise-varies-by-student-group.md) — possibly the same claim (merge candidate)
-- [Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms](student-tutors-cognitive-congruency-focus-group.md) — related
+- [In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this](student-tutors-cognitive-congruency-focus-group.md) — related
 - [First-year students do not attach great importance to the tutor's domain specific expertise, which may explain why staff tutors' extra expertise does not yield achievement advantages](domain-expertise-less-important-first-year-pbl.md) — related
 - [Two of three high-attendance, medium-achievement students would not ask the tutor for help because they were shy](hm-group-shyness-avoided-tutor-help.md) — related
 - [Low attendance with high achievement was the largest category in the module cohort split, followed by high attendance with high achievement](lh-largest-category-cohort-split.md) — related

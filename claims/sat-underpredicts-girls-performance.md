@@ -54,7 +54,7 @@ Testimony of Phyllis Rosser, a consultant on sex bias in testing, at the April 2
 | Halpern 2007 | q2 · associational · r? | i? | [Girls score lower than boys on timed standardized math and science tests at the same cours](timed-test-gender-gap-underpredicts-college-performance.md) (supports) |
 | Elaine Allensworth 2008 | q2 · associational · r2 | i? | [Among students with the same high grades, ACT scores differ substantially by race/ethnicit](act-score-gaps-by-race-at-same-gpa.md) (supports) |
 | [Allensworth 2019](https://doi.org/10.3102/0013189x20902110) | q2 / q3 · associational · r3 | i? | [Students with the same HSGPA or the same ACT score graduate from college at different rate](high-school-effects-same-gpa-act-graduation-rates.md) (qualifies) |
-| Allensworth 2025 | q2 · associational · r2 | i? | [GPA combined with test scores was the best prediction of college degree attainment for all](gpa-test-scores-best-college-degree-prediction-el.md) (qualifies) |
+| Allensworth 2025 | q2 · associational · r2 | i? | [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school](gpa-test-scores-best-college-degree-prediction-el.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

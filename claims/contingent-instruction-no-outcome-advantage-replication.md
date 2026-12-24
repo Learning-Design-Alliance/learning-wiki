@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1037/edu0000965"
     title: "Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J. (2025). What it takes to tutor—A preregistered direct replication of the scaffolding experimental study by D. Wood et al. (1978). Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000965"
     author: "Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J."
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean posttest outcome scores (correct unaided operations) did not significantly differ by instructional condition, with Bayes evidence favoring the null. [→ Smit 2025](#smit-2025)
+`q4 i?` Mean posttest outcome scores (correct unaided operations) did not significantly differ by instructional condition, with Bayes evidence favoring the null. [→ Smit 2025](#smit-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J. (2025). What it takes to tutor—A preregistered direct replication of the scaffolding experimental study by D. Wood et al. (1978). Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000965
 
-`q3 · i?` · `causal · r3`
+`q4 · i?` · `causal · r3`
 
 Preregistered one-way ANOVA on posttest outcome scores in a randomized experiment with 285 three- to four-year-olds across four conditions; the article reports F(3, 281) = 0.97, p = .407, "BF = 17.9" favoring no mean differences. All planned contrasts were nonsignificant, including contingent versus other conditions, t(281) = −0.26, p = .795.
 

@@ -65,7 +65,7 @@ In the paired t-test comparisons between "immedi- ately after education and one 
 
 ## Related Claims
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — related
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — possibly the same claim (merge candidate)
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
 - [Knowledge gains from the IVR mLearning course persisted 10 months after training without further reinforcement](knowledge-gains-persisted-10-months-ivr-mlearning.md) — related

@@ -46,7 +46,7 @@ Descriptive design report of a module for a first-year Heat Transfer course with
 
 
 ## Related Claims
-- [Graduate students can effectively develop interactive educational online software modules as a curriculum component of an advanced science course](graduate-students-develop-interactive-modules-as-course-project.md) — related
+- [Fifteen graduate students in one advanced astronomy course each built an interactive educational software module as their term project](graduate-students-develop-interactive-modules-as-course-project.md) — related
 - [Learning styles measured by Kolb's inventory showed no significant change over one year of varied instruction](kolb-learning-style-stable-over-one-year.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
 - [The e-learning platform mapped onto the four stages of the Kolb experiential learning cycle within a blended learning design](kolb-cycle-blended-elearning-mapping.md) — related

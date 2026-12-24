@@ -41,7 +41,7 @@ The article demonstrates embedding highlighted target words in a digital reading
 
 ## Claims
 
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](../claims/video-annotations-outperform-pictures-for-difficult-words.md) [+W]
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](../claims/video-annotations-outperform-pictures-for-difficult-words.md) [+W]
 
 ## Related Strategies
 

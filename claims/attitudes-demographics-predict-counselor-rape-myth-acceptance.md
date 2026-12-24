@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Attitudes, gender, and age predict counselors' rape myth acceptance in both label conditions"
-description: "Attitudes, gender, and age predict counselors' rape myth acceptance in both label conditions"
+title: "Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels"
+description: "Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels"
 id: attitudes-demographics-predict-counselor-rape-myth-acceptance
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.15241/sdal.9.4.396"
     title: "Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396"
     author: Litam, S. D. A.
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.15241/sdal.9.4.396"
     title: "Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396"
     author: Litam, S. D. A.
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Attitudes, gender, and age predict counselors' rape myth acceptance in both label conditions
+# Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the APPS group, gender (β = .272), age (β = .236), and attitude (β = -.175) each significantly predicted rape myth acceptance, with the regression explaining 16% of variance. [→ Litam 2019](#litam-2019)
-`q3 i?` In the ATTS group, gender (β = .178) significantly predicted rape myth acceptance, explaining 7% of variance. [→ Litam 2019 (2)](#litam-2019-2)
+`q2 i?` In the APPS ('prostitute' labels) group, gender (β = .272), age (β = .236), and attitude (β = -.175) each significantly predicted rape myth acceptance, with the regression explaining 16% of variance. [→ Litam 2019](#litam-2019)
+`q2 i?` In the ATTS ('sex trafficking' labels) group, only gender (β = .178) significantly predicted rape myth acceptance, explaining 7% of variance. [→ Litam 2019 (2)](#litam-2019-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Hierarchical regression on the APPS group (N = 193) predicting IRMA-SF scores from demographics entered in order (gender, race, education, age, experience) then attitudes. Negative attitude coefficient indicates stronger sexual domination discourse attitudes predicted lower rape myth acceptance.
 
@@ -54,7 +54,7 @@ Hierarchical regression on the APPS group (N = 193) predicting IRMA-SF scores fr
 
 Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Parallel hierarchical regression on the ATTS group (N = 203). Only gender was an individually significant predictor; attitude was not significant in this group (p = .265 in Table 4).
 
@@ -64,7 +64,7 @@ Parallel hierarchical regression on the ATTS group (N = 203). Only gender was an
 
 
 ## Related Claims
-- [Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group](label-condition-moderates-empathy-predictors.md) — related
+- [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](label-condition-moderates-empathy-predictors.md) — related
 - [Male counselors reported more rape myth acceptance and lower empathy than female counselors](male-counselors-more-rape-myths-less-empathy.md) — related
 - [Counselors without prior training on prostitution/sex trafficking endorsed more stigmatizing beliefs and more rape myths](lack-of-trafficking-training-linked-stigma-rape-myths.md) — related
 - [Demographic variables (gender, year of study, fields of study, age) have trivial effects on prospective teachers' conception values and practices](demographics-trivial-effects-conceptions.md) — related

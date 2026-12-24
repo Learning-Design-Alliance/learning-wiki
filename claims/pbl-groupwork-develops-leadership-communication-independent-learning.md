@@ -48,5 +48,5 @@ Deductive thematic analysis of student feedback justifying peer assessment marks
 - [Thematic analysis of 120 free-form comments identified four themes: improved learning experience, engagement, collaborative learning and skill development](cartooning-feedback-four-themes.md) — related
 - [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](pbl-process-evaluation-skills-benefits.md) — related
 - [Frustrations with group work, especially unequal participation, recurred in every year group](groupwork-unequal-participation-frustration.md) — related
-- [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
+- [In Chinese pharmacy trials, students' questionnaire answers favored PBL over conventional teaching for learning interest, independent analysis, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
 - [Students reported that ASSC developed leadership and communication skills, which they saw as built on earlier collaboration skills](assc-leadership-communication-skill.md) — related

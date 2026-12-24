@@ -23,7 +23,7 @@ The article enumerates nine virtues a test may possess to varying degrees, from 
 
 ### Claims
 
-- [Validity is the only test criterion that applies to all five administrative uses of tests](../claims/validity-applies-to-all-five-test-uses.md) [+W]
+- [A test must measure what it purports to measure to be useful for any of five administrative uses of tests](../claims/validity-applies-to-all-five-test-uses.md) [+W]
 
 ## Related Research Methods
 -

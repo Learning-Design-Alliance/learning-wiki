@@ -94,7 +94,7 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 | Warren-Gordon 2019 | q1 · qualitative · r1 | i? | [Direct one-on-one interaction with community partners is reported to help students see com](csl-one-on-one-partner-contact-disrupts-stereotypes.md) (supports) |
 | [Sherman 2020](https://doi.org/10.22492/ije.8.3.05) | q2 · qualitative · r2 | i? | [Students perceive that interacting with others in experiential learning fosters empathy an](students-interaction-empathy-perspective-taking.md) (supports) |
 | [Adam Palmquist 2025](https://doi.org/10.1007/s40692-025-00354-1) | q2 · review · r2 | i? | [Review reports a game-based learning course increased adolescents' empathy and compassion ](game-based-learning-empathy-sec.md) (supports) |
-| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q3 · causal · r2 | i? | [Attitudes and demographics predicted empathy in the prostitute-label group but not the tra](label-condition-moderates-empathy-predictors.md) (qualifies) |
+| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q3 · causal · r2 | i? | [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](label-condition-moderates-empathy-predictors.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

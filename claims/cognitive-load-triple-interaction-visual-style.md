@@ -50,6 +50,6 @@ Analysis of the self-report cognitive load scale (18-point maximum, α = .72) wi
 ## Related Claims
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](triple-interaction-visual-style-pacing-visualization.md) — related
 - [No significant effects of verbal cognitive style on learning outcome in the pacing and visualization experiment](verbal-cognitive-style-null-learning-outcome.md) — reports the opposite
-- [System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones](system-pacing-beats-self-pacing-with-narration.md) — related
+- [Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test](system-pacing-beats-self-pacing-with-narration.md) — related
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related

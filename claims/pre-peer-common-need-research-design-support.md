@@ -47,4 +47,4 @@ Pre-PEER interview analysis across the three cases. Each participant articulated
 ## Related Claims
 - [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](get-started-information-roadmap-dber.md) — related
 - [In a three-person case study, project mapping at PEER was the program activity most linked to participants' more specific short-term plans for their first DBER projects](project-mapping-refines-short-term-plans.md) — related
-- [All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control](ai-tools-predominantly-influence-performance-phase.md) — related
+- [AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases](ai-tools-predominantly-influence-performance-phase.md) — related

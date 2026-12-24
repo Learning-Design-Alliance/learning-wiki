@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination
-description: Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination
+title: "Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it"
+description: "Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it"
 id: confidence-competence-gap-sepsis-recognition
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12873-026-01607-7"
     title: "Lewis Michael Steven Paul, Smith Paula J. W., Howard Ian Lucas, Farhat Hassan, Alinier Guillaume. (2026). Knowledge, attitudes, and practices of pre-hospital emergency medical care practitioners regarding sepsis recognition: a cross-sectional study in Qatar. BMC Emergency Medicine. https://doi.org/10.1186/s12873-026-01607-7"
     author: Lewis Michael Steven Paul, Smith Paula J. W., Howard Ian Lucas, Farhat Hassan, Alinier Guillaume
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination
+# Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Despite 81.9% of participants reporting confidence in recognising sepsis, scenario-based accuracy remained inconsistent, revealing a confidence–competence gap. [→ Lewis Michael Steven Paul 2026](#lewis-michael-steven-paul-2026)
+`q1 i?` While 81.9% of participants reported confidence in recognising sepsis, 33.5% correctly judged that the patient in the first scenario did not have sepsis and 79.2% recognised sepsis in the second, more overt scenario. [→ Lewis Michael Steven Paul 2026](#lewis-michael-steven-paul-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lewis Michael Steven Paul, Smith Paula J. W., Howard Ian Lucas, Farhat Hassan, Alinier Guillaume. (2026). Knowledge, attitudes, and practices of pre-hospital emergency medical care practitioners regarding sepsis recognition: a cross-sectional study in Qatar. BMC Emergency Medicine. https://doi.org/10.1186/s12873-026-01607-7
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Cross-sectional survey of 221 practitioners; the conclusion states that "Self-reported confidence and familiarity with screening tools did not reliably translate into accurate determination of whether sepsis was present".
+Cross-sectional survey of 221 practitioners (21.6% response rate) with two written scenarios. Confidence and accuracy were reported for the group as a whole, with no test of whether more confident practitioners were more accurate. The conclusion states that "Self-reported confidence and familiarity with screening tools did not reliably translate into accurate determination of whether sepsis was present".
 
 > "Self-reported confidence and familiarity with screening tools did not reliably translate into accurate determination of whether sepsis was present, highlighting a gap between perceived and actual competence."
 

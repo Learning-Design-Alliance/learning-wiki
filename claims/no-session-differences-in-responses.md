@@ -46,5 +46,4 @@ Discussion-section comparison of self-reported responses across the three course
 
 
 ## Related Claims
-- [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [Student perceived-gain responses did not differ significantly between the community-engaged course and the simulated incubator capstone course](no-significant-difference-between-two-el-courses.md) — related

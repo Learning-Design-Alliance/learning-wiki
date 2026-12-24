@@ -68,4 +68,4 @@ The review reports Hawn's (2019a) finding that the high-variety/high-rate user g
 - [Self-efficacy measures show high reliability and domain-specific validity](self-efficacy-measures-reliable-domain-specific.md) — related
 - [Self-efficacy correlates positively with conceptual understanding in both flipped classroom methods](self-efficacy-correlates-conceptual-understanding.md) — related
 - [Successful use of mastery learning has powerful but mixed effects on teacher variables, including more positive attitudes, altered attributions, and reduced teaching confidence](mastery-mixed-teacher-variable-effects.md) — related
-- [Teachers used platform data mainly to understand learning processes and derived differentiation, individualization, and whole-class instructional actions](platform-data-instructional-actions-differentiation.md) — related
+- [In all 11 reviewed studies teachers used platform data to understand learning processes, among other reasons, and they derived differentiation, individualization, and whole-class instructional actions](platform-data-instructional-actions-differentiation.md) — related

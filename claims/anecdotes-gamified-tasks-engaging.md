@@ -46,5 +46,5 @@ Item from the same anonymous questionnaire with 37 permanent ED staff testing th
 
 ## Related Claims
 - [Students reported that the dashboard boosted learning motivation and that predictive and prescriptive insights were beneficial to their learning](sensenablr-boosted-motivation-perceptions.md) — related
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — related
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [Most ED staff testers found the 3D gamified simulation helpful for understanding department topology and useful for new employees](ed-staff-rate-3d-onboarding-simulation-helpful.md) — related

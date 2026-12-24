@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student reflections at the clinic consistently show assumptions challenged and replaced with cultural awareness
-description: Student reflections at the clinic consistently show assumptions challenged and replaced with cultural awareness
+title: "Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness"
+description: "Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness"
 id: refugee-clinic-reflections-cultural-awareness
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1016/j.nedt.2022.105699"
     title: "Worabo Heidi J., Salt Rebekah, Grubesic Ruth, Farokhi Moshtagh R. (2023). Promoting social justice through experiential learning at an interprofessional refugee clinic. Nurse Education Today, 121, 105699. https://doi.org/10.1016/j.nedt.2022.105699"
     author: Worabo Heidi J., Salt Rebekah, Grubesic Ruth, Farokhi Moshtagh R.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# Student reflections at the clinic consistently show assumptions challenged and replaced with cultural awareness
+# Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Over the past decade, a consistent theme in students' reflective journals demonstrates how assumptions are challenged and replaced with cultural awareness. [→ Worabo Heidi J. 2023](#worabo-heidi-j-2023)
+`q1 i?` The clinic's faculty describe a consistent theme over the past decade in students' reflective journals: assumptions can be challenged and replaced with cultural awareness. [→ Worabo Heidi J. 2023](#worabo-heidi-j-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Worabo Heidi J., Salt Rebekah, Grubesic Ruth, Farokhi Moshtagh R. (2023). Promoting social justice through experiential learning at an interprofessional refugee clinic. Nurse Education Today, 121, 105699. https://doi.org/10.1016/j.nedt.2022.105699
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
-The article's qualitative observation of undergraduate nursing students' reflective journaling in their population health clinical rotation, which the authors say provides "a method to better understand students' critical thinking." No systematic analysis or effect size is reported.
+The article's qualitative observation of undergraduate nursing students' reflective journaling in their population health clinical rotation, which the authors say provides "a method to better understand students' critical thinking." No systematic analysis or effect size is reported; one student's reflection is quoted as the example.
 
 > "Over the past decade, there has been a consistent theme from the students' reflections that demonstrates how assumptions can be challenged and replaced with cultural awareness."
 

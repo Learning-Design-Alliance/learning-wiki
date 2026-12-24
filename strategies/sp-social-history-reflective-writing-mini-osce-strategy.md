@@ -46,7 +46,7 @@ The article describes a concrete activity sequence: standardized patients "authe
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](../claims/llm-digital-patient-improves-history-taking-rct.md) [+W]
 - [SDH-integrated CBL improves surgical interns' social factor identification and analysis (d = 1.39) versus CBL alone](../claims/sdh-integrated-cbl-improves-social-factor-analysis.md) [+M]
 - [SDH-integrated CBL improves history taking and medical record writing versus CBL alone (d = 0.54–0.60)](../claims/sdh-integrated-cbl-improves-history-taking-documentation.md) [+M]
-- [SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone](../claims/sdh-integration-preserves-core-clinical-knowledge.md) [~M]
+- [Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone](../claims/sdh-integration-preserves-core-clinical-knowledge.md) [~M]
 - [SDH-integrated CBL raises self-assessed core competencies on six dimensions (r = 0.48–0.67) versus CBL alone](../claims/sdh-cbl-raises-self-assessed-competencies.md) [+M]
 - [Students rate SDH-integrated CBL higher on content relevance, thinking training, and competence relevance, and lower perceived artificial integration](../claims/sdh-cbl-satisfaction-organic-integration.md) [+M]
 

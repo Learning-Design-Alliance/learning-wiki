@@ -64,6 +64,6 @@ The same step-level analysis identified the largest gains in IOL insertion, irri
 
 
 ## Related Claims
-- [Masked grading of simulation videos shows residents' surgical competency scores increased by 6.95 points after distance wet lab training](distance-wet-lab-improves-masked-oscar-competency-scores.md) — related
+- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](distance-wet-lab-improves-masked-oscar-competency-scores.md) — related
 - [Simulation training strategy showed no significant effect on intraoperative complication rates or total operation time in trainees' first three phacoemulsification surgeries](simulation-no-effect-complications-operation-time.md) — related
 - [A one-week intensive trabeculectomy simulation course produces a large, sustained increase in residents' simulated surgical competency scores](simulation-course-sustained-trabeculectomy-competency-gain.md) — related

@@ -47,7 +47,6 @@ Voluntary post-session survey of the pooled 2023 and 2024 human SP simulations, 
 ## Related Claims
 - [Student responses to the AI chatbot standardized patient experience were bimodal, with 65% agreeing it helped practice interview skills while 35% disagreed](ai-chatbot-sp-bimodal-acceptability.md) — related
 - [Mann-Whitney U tests found no significant difference between human SP and AI chatbot groups on any survey question](no-significant-difference-human-vs-ai-sp-acceptability.md) — related
-- [Students rate the simulation program highly acceptable and useful, with the simulation component rated most useful.](simulation-high-acceptability-ratings.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
 - [Learners rated the combined simulation experience positively and supported future sessions despite non-significant knowledge gains](combined-simulation-positive-learner-perceptions.md) — related
 - [Medical students rated the SP verbal de-escalation workshop highly, with 82% agreeing it met the learning objectives and 86% assigning it a letter grade A](sp-deescalation-workshop-high-student-ratings.md) — related

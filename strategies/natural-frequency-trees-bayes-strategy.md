@@ -42,7 +42,7 @@ The course teaches Bayes' theorem "using dot diagrams and natural frequency tree
 
 ## Claims
 
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](../claims/adding-equations-to-diagrams-reduced-load-not-outcomes.md) [+W]
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](../claims/adding-equations-to-diagrams-reduced-load-not-outcomes.md) [+W]
 - [Correct answers on Bayesian PPV estimation showed the largest rise, from 22.5% to 87.5%, while mortality rate as a screening-success measure remained the most difficult concept after training, in one single-group pre-test/post-test study with no comparison group](../claims/bayes-item-largest-gain-mortality-rate-hardest-after-training.md) [+W]
 
 ## Related Strategies

@@ -45,7 +45,7 @@ Cluster randomised controlled trial of 180 nursing students in six class cluster
 
 
 ## Related Claims
-- [Group 3 scored higher on graduation theses than Group 1, but no difference was found between Group 1 and Group 2 thesis scores](thesis-gain-only-with-practice-component.md) — related
+- [Nursing students given narrative medicine theory plus practice had higher graduation thesis scores than controls in a pairwise test, but the overall difference among the three groups was not significant](thesis-gain-only-with-practice-component.md) — related
 - [Group 3 students’ empathic ability increased significantly after the two-term intervention and remained higher than their pre-intervention baseline at every subsequent time point](group3-empathy-increase-after-two-term-intervention.md) — related
 - [The three intervention groups differed significantly in internship scores but not in graduation thesis achievement or empathic ability on omnibus ANOVA](omnibus-anova-internship-significant-thesis-not.md) — reports the opposite
 - [Reflective journals revealed three narrative shifts: dismantling generational stereotypes, empathic awakening to caregiver burden, and translating nonviolent communication into practice](three-qualitative-narrative-shifts.md) — related

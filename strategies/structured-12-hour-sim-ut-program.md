@@ -41,7 +41,7 @@ The FESIM III training program consisted of an introductory 90-minute seminar, t
 
 ## Claims
 
-- [After 12 hours of simulator-based training, novices complete all 23 second-trimester standard planes significantly faster than Ob/Gyn physicians](../claims/sim-ut-novices-faster-than-physicians-12-hours.md) [+W]
+- [After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator](../claims/sim-ut-novices-faster-than-physicians-12-hours.md) [+W]
 - [Ultrasound novices reach physician-level accuracy (RAI) in second-trimester standard plane acquisition after 8 hours of simulator-based training](../claims/sim-ut-novices-reach-physician-accuracy-8-hours.md) [+W]
 - [Total time to completion of the 23-plane protocol decreases significantly across the six-week training period, from 1238±283 to 620±189 seconds](../claims/sim-ut-ttc-decreases-over-training.md) [+W]
 - [The simulator's automatic plane rating shows a high false-rejection rate: 268 obtained images required expert reevaluation, of which only 32 were clinically insufficient](../claims/simulator-rating-discrepancy-268-reevaluated.md) [-W]

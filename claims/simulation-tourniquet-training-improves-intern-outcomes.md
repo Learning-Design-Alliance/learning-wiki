@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy"
-description: "Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy"
+title: "Medical interns' tourniquet knowledge and checklist-scored skills, and their self-rated attitudes, self-confidence and self-efficacy, rose after a three-hour simulation-based training"
+description: "Medical interns' tourniquet knowledge and checklist-scored skills, and their self-rated attitudes, self-confidence and self-efficacy, rose after a three-hour simulation-based training"
 id: simulation-tourniquet-training-improves-intern-outcomes
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09111-z"
     title: "Sahin Abdul Samet, Yilmaz Mutlu, Imamoglu Melih, Beser Muhammet Fatih, Karaca Yunus, Pasli Sinan, Gunduz Abdulkadir. (2026). Effectiveness and retention of extremity and junctional tourniquet training among medical interns. BMC Medical Education. https://doi.org/10.1186/s12909-026-09111-z"
     author: Sahin Abdul Samet, Yilmaz Mutlu, Imamoglu Melih, Beser Muhammet Fatih, Karaca Yunus, Pasli Sinan, Gunduz Abdulkadir
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy
+# Medical interns' tourniquet knowledge and checklist-scored skills, and their self-rated attitudes, self-confidence and self-efficacy, rose after a three-hour simulation-based training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Following training, significant improvements were observed in knowledge, skills (extremity and junctional), attitudes, self-confidence, and self-efficacy scores (p < 0.001). [→ Sahin Abdul Samet 2026](#sahin-abdul-samet-2026)
+`q1 i?` In one group of 32 interns with no comparison group, scores on a knowledge test and a skills checklist (extremity and junctional) and self-ratings of attitude, self-confidence and self-efficacy were higher 30 minutes after training than before it (p < 0.001). [→ Sahin Abdul Samet 2026](#sahin-abdul-samet-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sahin Abdul Samet, Yilmaz Mutlu, Imamoglu Melih, Beser Muhammet Fatih, Karaca Yunus, Pasli Sinan, Gunduz Abdulkadir. (2026). Effectiveness and retention of extremity and junctional tourniquet training among medical interns. BMC Medical Education. https://doi.org/10.1186/s12909-026-09111-z
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Prospective single-group pre-test/post-test study of 32 medical interns; Friedman tests across three time points showed significant improvement on all outcome measures, with Kendall's W effect sizes ranging from 0.18 (attitude) to 0.87 (extremity skill).
+Prospective single-group pre-test/post-test study of 32 medical interns; Friedman tests across three time points (before, 30 minutes after and two months after training) showed significant change on all outcome measures, with Kendall's W effect sizes ranging from 0.18 (attitude) to 0.87 (extremity skill). Extremity tourniquet skill had declined partly by two months (18.9 to 16.7 out of 20) but stayed well above its starting level (8.6). Attitude, self-confidence and self-efficacy were self-rated.
 
 > "Following training, significant improvements were observed in knowledge, skills (extremity and junctional), attitudes, self-confidence, and self- efficacy scores (p < 0.001)."
 
@@ -50,7 +50,7 @@ Prospective single-group pre-test/post-test study of 32 medical interns; Friedma
 - [Demographics and prior tourniquet experience do not significantly impact post-training outcomes](prior-experience-no-effect-on-post-training-scores.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [A multimodality simulation disaster education program improved hospital nurses' disaster competencies across outcomes](multimodality-simulation-improved-disaster-competency.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
 - [The Kolb-based VR program improves performance confidence more than e-book-based case simulation, with the control group's confidence declining](vr-experiential-simulation-improves-dka-performance-confidence.md) — a narrower finding that bears on this claim
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](vr-hfs-desaturation-confidence-gain.md) — related

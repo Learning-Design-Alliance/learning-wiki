@@ -45,8 +45,8 @@ The article recommends that trainee eye surgeons participate in focused, intense
 - [Simulation-based training improves live surgical competency on patients at 12 months, though scores are complex to interpret due to supervisory takeover](../claims/simulation-training-improves-live-surgical-competency-12-months.md) [+M]
 - [Simulation-trained cataract surgery trainees perform 2.5 times as many live surgical procedures as conventionally trained controls in the first year](../claims/simulation-training-increases-live-cataract-surgery-output.md) [+M]
 - [No significant difference in patient visual outcomes between simulation-trained and control trainee surgeons](../claims/simulation-training-no-difference-visual-outcomes.md) [~M]
-- [Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons](../claims/simulation-training-reduces-posterior-capsule-rupture-rates.md) [+M]
-- [Simulation-based cataract surgical training produces an almost 3-fold increase in objectively assessed surgical competence at 3 months compared with conventional training alone](../claims/simulation-training-triples-cataract-surgical-competence-3-months.md) [+M]
+- [Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations](../claims/simulation-training-reduces-posterior-capsule-rupture-rates.md) [+M]
+- [Adding a 5-day simulation course to conventional training raises trainee ophthalmologists' simulated cataract surgery scores at 3 months by 16.6 of 40 points over conventional training alone](../claims/simulation-training-triples-cataract-surgical-competence-3-months.md) [+M]
 - [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](../claims/cataract-simulation-lower-rupture-competency-normalizes.md) [+M]
 
 ## Related Strategies

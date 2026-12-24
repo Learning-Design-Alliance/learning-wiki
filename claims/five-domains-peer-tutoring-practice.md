@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2025.111"
     title: "Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111"
     author: Yoo Dong Mi, Cho A Ra, Kim Sun
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of 24 tutor activity reports identified five domains: diagnostic assessment of learning and routines, structured academic coaching, lifestyle and behavioral stabilization, management of communication and relational challenges, and iterative adjustment of goals and strategies. [→ Yoo Dong Mi 2026](#yoo-dong-mi-2026)
+`q1 i?` Thematic analysis of 24 tutor activity reports identified five domains: diagnostic assessment of learning and routines, structured academic coaching, lifestyle and behavioral stabilization, management of communication and relational challenges, and iterative adjustment of goals and strategies. [→ Yoo Dong Mi 2026](#yoo-dong-mi-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Thematic analysis of 24 tutor activity reports from two one-semester cycles (seven tutor–tutee pairs each in 2022 and 2023) identified the five practice domains; the article states these domains "illustrate how tutors integrated academic, behavioral, and emotional support throughout the tutoring process."
 
@@ -45,7 +45,7 @@ Thematic analysis of 24 tutor activity reports from two one-semester cycles (sev
 
 
 ## Related Claims
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — related
 - [Tutors reframed tutees' difficulties as stemming from unstable routines and ineffective study habits rather than specific content gaps](tutor-reframing-routines-not-content-gaps.md) — a narrower finding that bears on this claim
 - [Tutees in the program reported improvements in study methods, time management, motivation, and confidence, with high satisfaction and willingness to recommend](tutee-descriptive-survey-improvements.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on

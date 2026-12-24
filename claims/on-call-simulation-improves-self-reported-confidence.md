@@ -47,7 +47,7 @@ The review's synthesis of 23 articles: confidence measures were collected immedi
 ## Related Claims
 - [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](confidence-gains-decline-six-months-followup.md) — related
 - [Self-reported confidence and preparedness rose significantly from pre-test to post-test among newly appointed ENT ST3 registrars after a two-day ENT bootcamp, in one uncontrolled pre-post study](ent-bootcamp-increases-st3-confidence-preparedness.md) — related
-- [A blended tutorial-plus-simulation induction outperforms a didactic lecture alone for on-call preparedness](blended-induction-superior-to-lecture-alone.md) — related
+- [In one psychiatry on-call induction, junior doctors' self-rated confidence rose significantly after a virtual simulation that followed a didactic lecture](blended-induction-superior-to-lecture-alone.md) — related
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — related
 - [Confidence in managing ENT scenarios is higher among participants who received simulation training](simulation-raises-ent-confidence.md) — a narrower finding that bears on this claim
 - [First-year doctors report that simulation-based training in handling critically ill patients increased their preparedness for clinical practice six months after the course](sbt-increases-preparedness-first-year-doctors.md) — related

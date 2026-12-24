@@ -45,7 +45,7 @@ The author's interpretive explanation (not a tested result) for the perception-a
 
 
 ## Related Claims
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — reports the opposite
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — reports the opposite
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
 - [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related

@@ -45,7 +45,7 @@ Learning curves were generated using the cumulative sum (CUSUM) method based on 
 
 
 ## Related Claims
-- [LC-CUSUM trajectories showed progressive skill acquisition in both groups, with descriptive trends toward earlier competency in the mikoto arm](mikoto-lc-cusum-learning-curves.md) — related
+- [Colonoscopy trainees with and without mikoto simulator training both progressed along their learning curves; the simulator arm appeared to progress earlier, but its post-training completion rate was not significantly higher](mikoto-lc-cusum-learning-curves.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related
 - [Training modality preferences differ by proficiency level: juniors favor box-trainers and theory, intermediates perfused organs and box-trainers, seniors perfused and ex vivo organs](level-stratified-training-modality-preferences.md) — related
 - [The operative-time CUSUM identified a concordant proficiency point at case 26, suggesting technical efficiency and clinical outcomes mature in parallel](concordant-time-based-proficiency-case-26.md) — related

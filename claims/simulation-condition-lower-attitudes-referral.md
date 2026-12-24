@@ -47,7 +47,7 @@ In the study's comparison of student perceptions across the three conditions, at
 ## Related Claims
 - [A technology-enhanced flipped classroom better facilitated spreadsheet learning than simulation-based training in an introductory college information systems course](flipped-classroom-beat-simulation-spreadsheet-learning.md) — related
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — related
-- [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Students in the flipped histology course reported positive experiences, high ratings of stimulation and engagement, and unanimous willingness to take further flipped courses](positive-student-experience-flipped-histology.md) — related
 - [Simulation-based spreadsheet instruction was highly scalable but less effective than regular and flipped classroom approaches for student learning](simulation-spreadsheet-instruction-scalable-less-effective.md) — related

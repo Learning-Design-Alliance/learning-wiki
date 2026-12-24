@@ -14,7 +14,7 @@ sources:
     resource: "http://ecrp.uiuc.edu/v4n1/kirova.html"
     title: "Kirova, Anna; Bhargava, Ambika. (2002). Learning To Guide Preschool Children's Mathematical Understanding: A Teacher's Professional Growth. Early Childhood Research & Practice. http://ecrp.uiuc.edu/v4n1/kirova.html"
     author: Kirova, Anna; Bhargava, Ambika
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Professional growth in three areas was identified as critical in teachers' learning to guide young children's learning of mathematical concepts. [→ Kirova 2002](#kirova-2002)
+`q1 i?` Professional growth in three areas was identified as critical in teachers' learning to guide young children's learning of mathematical concepts. [→ Kirova 2002](#kirova-2002)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Kirova, Anna; Bhargava, Ambika. (2002). Learning To Guide Preschool Children's Mathematical Understanding: A Teacher's Professional Growth. Early Childhood Research & Practice. http://ecrp.uiuc.edu/v4n1/kirova.html
 
-`q2 · i? · the article prints no effect size for this finding` · `qualitative · r1`
+`q1 · i? · the article prints no effect size for this finding` · `qualitative · r1`
 
 Descriptive case study documenting one preschool teacher's master's project through observations and journal analysis. The authors report that "Professional growth in three areas was identified as critical" — recognizing children's demonstrated understanding, using mathematical language, and systematic assessment.
 

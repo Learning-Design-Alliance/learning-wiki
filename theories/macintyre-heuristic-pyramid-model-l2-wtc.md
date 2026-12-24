@@ -40,7 +40,7 @@ The article describes the comprehensive 1998 model of L2 willingness to communic
 
 - [Motivation Correlates With L2 Wtc Turkish Efl](../claims/motivation-correlates-with-l2-wtc-turkish-efl.md) [+M]
 - [Turkish EFL preparatory students were somewhat willing to communicate in English](../claims/turkish-efl-students-somewhat-willing-communicate.md) [+W]
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
 
 ## Related Theories
 

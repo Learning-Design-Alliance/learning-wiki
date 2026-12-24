@@ -46,7 +46,7 @@ The article recommends engaging in-service teachers in designing e-textile STEAM
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](../claims/e-textile-pd-future-engagement-satisfaction.md) [+W]
 - [Teachers report high perceived benefits from e-textile-supported STEAM PD, with interdisciplinary learning and creativity most endorsed and Arduino coding least](../claims/e-textile-pd-perceived-benefits.md) [+W]
 - [Teachers report strong perceived ability to transfer e-textile STEAM learning to classrooms, with art integration the weakest dimension](../claims/e-textile-pd-transfer-confidence.md) [+W]
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](../claims/e-textile-steam-integration-attitudes-barriers.md) [+W]
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](../claims/e-textile-steam-integration-attitudes-barriers.md) [+W]
 
 ## Related Strategies
 

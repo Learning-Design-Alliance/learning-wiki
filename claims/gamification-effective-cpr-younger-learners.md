@@ -47,7 +47,7 @@ The review reports, citing Otero-Agra et al. (2019), a quasi-experimental maniki
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — related
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - [Neonatal resuscitation VR gamification showed no significant anxiety improvement over simulation and control groups](neonatal-resuscitation-vr-no-significant-anxiety-gain.md) — related
 - [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related

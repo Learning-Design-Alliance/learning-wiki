@@ -48,6 +48,6 @@ OSCE comparison of the two matched cohorts, where positioning errors were define
 - [VR and physical simulation produced no significant difference in radiographic exposure-setting errors](vr-physical-simulation-no-exposure-error-difference.md) — related
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [VR-trained radiography students made significantly fewer total X-ray tube movements than physical-simulation-trained students](vr-simulation-fewer-tube-movements.md) — related
-- [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — a broader claim this one bears on
+- [An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation](vr-training-more-efficient-fewer-errors-radiography.md) — a broader claim this one bears on
 - [First-year radiography students trained with VR simulation completed an OSCE significantly faster than students trained with physical simulation](vr-simulation-shorter-osce-time-radiography.md) — related
 - [VR in radiography focuses on image acquisition with little support for building patient relationships, which hybrid simulation may address](vr-limits-non-technical-skills-hybrid-simulation.md) — related

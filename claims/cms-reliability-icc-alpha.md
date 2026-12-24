@@ -61,7 +61,7 @@ Internal consistency was examined using Cronbach's alpha. Values were acceptable
 
 
 ## Related Claims
-- [The full survey's test-retest reliability coefficient is 0.79, considered acceptable bordering on good](test-retest-reliability-079-full-survey.md) — related
+- [A survey of students' computing career intentions has acceptable test-retest reliability, 0.79 for the full version and 0.75 for the 12-item version](test-retest-reliability-079-full-survey.md) — related
 - [A 12-item short form of the survey retains acceptable-to-good reliability (alpha = 0.85; test-retest = 0.75)](short-form-survey-acceptable-reliability.md) — related
 - [Self-efficacy measures show high reliability and domain-specific validity](self-efficacy-measures-reliable-domain-specific.md) — a broader claim this one bears on
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related

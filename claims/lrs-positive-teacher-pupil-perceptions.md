@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work
-description: Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work
+title: "Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading"
+description: "Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading"
 id: lrs-positive-teacher-pupil-perceptions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work
+# Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
@@ -37,7 +37,7 @@ Meg Wiggins, Mary Sawtell and Dr John Jerrim. (2017). Learner Response System: E
 
 `q2 · i?` · `qualitative · r2`
 
-Process evaluation using classroom observations, teacher interviews, pupil focus groups, and teacher surveys in case study schools over two years. The report states "Classroom teachers and children were generally positive about the LRS" and that it "helped to engage pupils and allowed different pupils to work at their own pace".
+Process evaluation over two years using classroom observations, teacher interviews and pupil focus groups in case study schools, and online surveys of teachers across the intervention schools. About a quarter of teachers were ambivalent about the value it added, and the trial itself found no evidence of better maths or reading results. The report states "Classroom teachers and children were generally positive about the LRS" and that it "helped to engage pupils and allowed different pupils to work at their own pace".
 
 > "Classroom teachers and children were generally positive about the LRS. Teachers welcomed the ability to quickly assess pupil responses for certain types of tasks and give instant feedback."
 

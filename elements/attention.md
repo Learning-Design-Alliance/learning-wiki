@@ -37,7 +37,7 @@ Because working memory is severely limited and attention is selective, instructi
 
 ### Target Learners
 - Novices, who lack the knowledge to distinguish essential from incidental features and therefore benefit most from explicit cueing [Signaling essential information improves learning outcomes.](../claims/signaling-improves-learning.md) [+S]
-- Young learners and learners with attention difficulties, who need environmental structure and shorter segments; physical activity breaks can improve subsequent attention in children [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
+- Young learners and learners with attention difficulties, who need environmental structure and shorter segments; physical activity breaks can improve subsequent attention in children [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 - Experts need less external cueing and may find heavy signaling redundant or intrusive [~M]
 
 ### Target Learning Goals
@@ -85,7 +85,7 @@ Because working memory is severely limited and attention is selective, instructi
 - *Do cues that highlight the essential material and its organisation improve learning, and by how much?* [Signaling Improves Learning](../claims/signaling-improves-learning.md) [+S]
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]
 - *Does breaking a continuous presentation into segments improve learning over presenting it whole?* [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
-- *Does physical activity during the school day (movement breaks, active lessons, organised active recess) improve children's on-task behavior and readiness for class?* [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]
+- *Does physical activity during the school day (movement breaks, active lessons, organised active recess) improve children's on-task behavior and readiness for class?* [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]
 
 ## Related Elements
 - [Chunking](../principles/chunking.md) — defines the unit of attention; attention management without chunking has nothing well-sized to point at

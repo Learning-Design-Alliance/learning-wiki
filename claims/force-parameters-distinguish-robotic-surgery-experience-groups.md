@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity
-description: Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity
+title: "On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling"
+description: "On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling"
 id: force-parameters-distinguish-robotic-surgery-experience-groups
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s00464-023-09905-y"
     title: "Rahimi A. Masie, Hardon Sem F., Willuth E., Lang F., Haney Caelan M., Felinska Eleni A., Kowalewski Karl-Friedrich, Müller-Stich Beat P., Horeman Tim, Nickel F., Daams Freek. (2023). Force-based assessment of tissue handling skills in simulation training for robot-assisted surgery. Surgical Endoscopy. https://doi.org/10.1007/s00464-023-09905-y"
     author: Rahimi A. Masie, Hardon Sem F., Willuth E., Lang F., Haney Caelan M., Felinska Eleni A., Kowalewski Karl-Friedrich, Müller-Stich Beat P., Horeman Tim, Nickel F., Daams Freek
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity
+# On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Significant differences between novices, intermediates and experts were observed on total completion time, mean non-zero force, maximum impulse and force volume in a robotic suturing task. [→ Rahimi A. Masie 2023](#rahimi-a-masie-2023)
+`q2 i?` Significant differences between novices, intermediates and experts were observed on total completion time, mean non-zero force, maximum impulse and force volume in a robotic suturing task. [→ Rahimi A. Masie 2023](#rahimi-a-masie-2023)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Rahimi A. Masie, Hardon Sem F., Willuth E., Lang F., Haney Caelan M., Felinska Eleni A., Kowalewski Karl-Friedrich, Müller-Stich Beat P., Horeman Tim, Nickel F., Daams Freek. (2023). Force-based assessment of tissue handling skills in simulation training for robot-assisted surgery. Surgical Endoscopy. https://doi.org/10.1007/s00464-023-09905-y
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
-Multicenter prospective study in which 60 participants across three experience groups performed six trials of a standardized robotic suturing task; Kruskal-Wallis and Mann-Whitney U tests showed "Significant differences between the novices, intermediates and experts" on all four force/time parameters, with printed p-values and no effect sizes reported.
+Multicenter prospective study in which 60 participants across three experience groups performed six trials of a standardized robotic suturing task; Kruskal-Wallis and Mann-Whitney U tests showed "Significant differences between the novices, intermediates and experts" on completion time and three force measures, with printed p-values and no effect sizes reported. Maximum force is not among the reported differences. The text says intermediates did better than novices on every measure, but the printed trial-by-trial table for novices and intermediates shows differences only on time, in trials 1 and 3.
 
 > "Significant differences between the novices, intermediates and experts were observed regarding the total completion time (41 s vs 29 s vs 22 s p = 0.003), mean non zero force (29 N vs 33 N vs 19 N p = 0.032), maximum impulse (40 Ns vs 31 Ns vs 20 Ns p = 0.001) and force volume (38 N3 vs 32 N3 vs 22 N3 p = 0.018)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The group values quoted with units (41 s, 29 N, 40 Ns) look like Kruskal-Wallis mean ranks, not measurements: they sum to about 91.5 across three groups of 20, and Table 3 prints median times of 72 to 164 s and mean forces near 1 N.
 
 ## Related Claims
 - [Experts outperform intermediates on mean non-zero force, maximum impulse and force volume in robotic suturing](experts-better-than-intermediates-force-parameters.md) — a narrower finding that bears on this claim

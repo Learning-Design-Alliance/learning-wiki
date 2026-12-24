@@ -46,5 +46,5 @@ Theme C.1 (26 quotations) from the qualitative content analysis of 10 interviews
 
 ## Related Claims
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — related
 - [International first-year medical students report technical and didactic benefits from a peer-led exam preparation course, including content specification, teaching materials, repetition and mock exams](peer-exam-prep-technical-didactic-benefits.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching
-description: About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching
+title: "About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching"
+description: "About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching"
 id: flipped-classroom-two-thirds-preference-physiotherapy
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://doi.org/10.1186/s12909-019-1728-2"
     title: "Røe Y, Rowe M, Ødegaard NB, Sylliaas H, Dahl-Michelsen T. (2019). Learning with technology in physiotherapy education: design, implementation and evaluation of a flipped classroom teaching approach. BMC Medical Education. https://doi.org/10.1186/s12909-019-1728-2"
     author: Røe Y, Rowe M, Ødegaard NB, Sylliaas H, Dahl-Michelsen T.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching
+# About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Røe Y 2019: no comparison group (read from the study by two models, 2026-11-09)
 
 ## Subclaims
-`q2 i?` Of 46 survey respondents, 29 preferred the flipped classroom approach, 8 preferred conventional teaching and 9 were not sure. [→ Røe Y 2019](#re-y-2019)
+`q1 i?` Of 46 survey respondents, 29 preferred the flipped classroom approach, 8 preferred conventional teaching and 9 were not sure. [→ Røe Y 2019](#re-y-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Røe Y, Rowe M, Ødegaard NB, Sylliaas H, Dahl-Michelsen T. (2019). Learning with technology in physiotherapy education: design, implementation and evaluation of a flipped classroom teaching approach. BMC Medical Education. https://doi.org/10.1186/s12909-019-1728-2
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Post-course survey with six open-ended questions analysed by thematic analysis; 46 of 54 students (87%) responded. The article reports "29 students reported that they preferred the flipped classroom approach in comparison to conventional teaching".
+Post-course survey with six open-ended questions analysed by thematic analysis; 46 students (reported as 87%) responded, from a course of 54. The article reports "29 students reported that they preferred the flipped classroom approach in comparison to conventional teaching".
 
 > "Altogether 46 students (87%) responded to the survey. Of these, 29 students reported that they preferred the flipped classroom approach in comparison to conventional teaching, 8 preferred conventional teaching and 9 reported that they were “not sure”."
 

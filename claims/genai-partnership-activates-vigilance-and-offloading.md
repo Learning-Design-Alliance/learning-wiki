@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s41239-026-00585-x"
     title: "Wang, S. and Zhang, H. (2026). Pedagogical partnerships with generative AI in higher education: how dual cognitive pathways paradoxically enable transformative learning. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00585-x"
     author: Wang, S. and Zhang, H.
-    q: 3
+    q: 2
     i: 2
     kind: associational
     rigour: 2
@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Partnership is positively associated with cognitive vigilance (β = 0.335, p < 0.001, f2 = 0.131). [→ Wang 2026](#wang-2026)
-`q3 i2` Partnership is positively associated with cognitive offloading (β = 0.351, p < 0.001, f2 = 0.144). [→ Wang 2026](#wang-2026)
+`q2 i2` Partnership is positively associated with cognitive vigilance (β = 0.335, p < 0.001, f2 = 0.131). [→ Wang 2026](#wang-2026)
+`q2 i2` Partnership is positively associated with cognitive offloading (β = 0.351, p < 0.001, f2 = 0.144). [→ Wang 2026](#wang-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Wang, S. and Zhang, H. (2026). Pedagogical partnerships with generative AI in higher education: how dual cognitive pathways paradoxically enable transformative learning. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00585-x
 
-`q3 · i2` · `associational · r2`
+`q2 · i2` · `associational · r2`
 
-PLS-SEM structural model on a three-wave survey of 912 business students across China, Europe, and the United States. The partnership construct significantly predicted both "Cognitive Vigilance" and "Cognitive Offloading", supporting H1a and H1b.
+PLS-SEM structural model on a three-wave survey of 912 business students across China, Europe, and the United States, with all measures self-reported. The partnership construct significantly predicted both "Cognitive Vigilance" and "Cognitive Offloading", supporting H1a and H1b.
 
 > "this partnership was positively and significantly associated with both Cognitive Vigilance (β = 0.335, p < 0.001, f2 = 0.131) and Cognitive Offloading (β = 0.351, p < 0.001, f2 = 0.144), supporting Hypotheses 1a and 1b"
 

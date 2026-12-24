@@ -66,7 +66,7 @@ Same first-assessment key-point comparison (Table 2). "the VRT group outperforme
 ## Related Claims
 - [No significant differences found between virtual reality training and simulation training in GOALS scores or time to completion](vrt-versus-st-no-significant-difference.md) — related
 - [Students who received VR-supplemented LP training report higher interest in LP and higher training satisfaction than conventionally trained students](vr-training-higher-interest-and-satisfaction.md) — related
-- [Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
+- [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](vr-lp-training-rating-score-and-time-null.md) — related
 - [Structured training students are significantly less likely to use local anesthesia before their first arterial puncture than students with usual teaching](structured-training-reduces-anesthesia-use-first-arterial-puncture.md) — related
 - [VR/augmented-reality epidural anesthesia localization systems achieve higher positioning success rates than conventional palpation-based localization](vr-epidural-localization-85-percent-success.md) — related

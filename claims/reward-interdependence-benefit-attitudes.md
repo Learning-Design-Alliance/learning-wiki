@@ -63,7 +63,7 @@ One experiment is recorded (Brewer & Klein 2003); the outcome is self-reported a
 - [Participants reported that group processing affected their broader university experience and their experiences after university](group-processing-affects-broader-university-and-post-university-experience.md) — related
 - [Anonymous asynchronous online peer review of writing: lower-skill students sometimes felt inferior yet increased determination, while better writers felt they learned less](anonymous-online-peer-review-differential-responses.md) — related
 - [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](pbl-attitudes-valuing-interdependence-self.md) — related
-- [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](kindergarten-triads-shared-computer-social-skills.md) — related
+- [Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads](kindergarten-triads-shared-computer-social-skills.md) — related
 - [Resistance messages in asynchronous discussions elicit most messages with perspectival understanding](resistance-messages-elicit-perspectival-understanding.md) — related
 - [A dynamic adaptive reward mechanism in Comtella regulated online community contributions sustainably at an instructor-predefined level](comtella-adaptive-incentive-regulation.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related

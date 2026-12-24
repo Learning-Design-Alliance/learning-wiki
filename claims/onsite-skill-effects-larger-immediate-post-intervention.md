@@ -45,7 +45,7 @@ Subgroup analysis based on assessment points found a significant difference for 
 
 
 ## Related Claims
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](hybrid-training-larger-skill-effects-than-onsite.md) — related
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — related
 - [Knowledge outcomes do not differ between immediate post‐intervention and follow‐up for online or hybrid training](knowledge-no-difference-assessment-points.md) — related
 - [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related

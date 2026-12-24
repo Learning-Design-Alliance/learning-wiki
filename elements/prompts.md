@@ -73,7 +73,7 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Framing reminders as losses reduces, but does not eliminate or reverse, the reminder bias in both between- and within-participants designs](../claims/loss-framing-reduces-reminder-bias.md) [~W]
 - [Prompting metacognitive strategies before cognitive strategies improves strategy quality and conceptual knowledge](../claims/metacognitive-first-prompt-sequence.md) [~W]
 - [Correlations between the number of prompt mistakes and number of messages sent were non-significant or weak, giving little evidence that mistake count influenced prompting effort](../claims/mistake-count-message-count-weak-correlation.md) [~W]
-- [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
+- [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
 - [Navigation features and self-explanation prompts do not interact in their effect on video learning](../claims/no-interaction-navigation-prompts-learning.md) [~W]
 - [Task accuracy is far higher with reminders than internal memory and is unaffected by reminder framing](../claims/reminder-accuracy-unaffected-by-framing.md) [+W]
 - [Explicit training in constraint-seeking questions showed only moderate, non-generalizing benefits, whereas prompting explanation supports better question asking](../claims/question-asking-interventions-mixed-success.md) [~W]

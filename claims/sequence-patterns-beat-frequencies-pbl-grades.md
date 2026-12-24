@@ -50,5 +50,5 @@ In this observational multilevel regression study of 8,009 coded interactions, a
 - [PTA-derived traits significantly improve explained exam-score variance over a prior-outcome baseline in one semester of StudyChat but not the other](pta-traits-explain-studychat-exam-variance-semester-inconsistent.md) — related
 - [PTA traits show stronger statistical explanatory power than dialogue-act and Bloom's taxonomy coded baselines on StudyChat](pta-traits-beat-dialogue-act-bloom-baselines.md) — related
 - [Interactions kindle similar-level interactions: argumentation triggers high-cognitive exchanges while sharing and discussing without reasoning keep interactions low-cognitive](high-cognitive-kindles-high-cognitive.md) — related
-- [Online PBL group interaction follows the scripted sequence initially, but co-regulation derails over time into social bonding with fewer high-cognitive interactions](pbl-group-sequence-derails-to-social.md) — related
+- [Online PBL groups follow the scripted sequence at first, but the longest discussions drift into social bonding with fewer high-cognitive interactions](pbl-group-sequence-derails-to-social.md) — related
 - [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) — related

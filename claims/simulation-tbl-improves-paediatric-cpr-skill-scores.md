@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-08694-x"
     title: "Zhang Li-dan, Wang Li, Li Ya-ting, Guo Yao-yu, Lin Hong-xin, Ye Xiao-ting, Chen Hua-bao, Tang Yan-lai, Chen Chun, Xu Ling-ling. (2026). Effectiveness of integrated simulation and team-based learning in paediatric postgraduates for cardiopulmonary resuscitation training: a multiple methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08694-x"
     author: Zhang Li-dan, Wang Li, Li Ya-ting, Guo Yao-yu, Lin Hong-xin, Ye Xiao-ting, Chen Hua-bao, Tang Yan-lai, Chen Chun, Xu Ling-ling
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After integrated simulation with TBL, operational scores for hands-on CPR, endotracheal intubation, and defibrillation all rose significantly (P < 0.05) in a pre-post self-comparison of 24 paediatric postgraduates. [→ Zhang Li-dan 2026](#zhang-li-dan-2026)
+`q1 i?` After integrated simulation with TBL, operational scores for hands-on CPR, endotracheal intubation, and defibrillation all rose significantly (P < 0.05) in a pre-post self-comparison of 24 paediatric postgraduates. [→ Zhang Li-dan 2026](#zhang-li-dan-2026)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Zhang Li-dan, Wang Li, Li Ya-ting, Guo Yao-yu, Lin Hong-xin, Ye Xiao-ting, Chen Hua-bao, Tang Yan-lai, Chen Chun, Xu Ling-ling. (2026). Effectiveness of integrated simulation and team-based learning in paediatric postgraduates for cardiopulmonary resuscitation training: a multiple methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08694-x
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pre-post self-comparison of 24 paediatric postgraduates at one hospital; skills scored on a 100-point Skills Evaluation Scale. Operational scores rose for hands-on CPR, intubation and defibrillation with paired t-tests at "P < 0.05"; no effect sizes printed.
+Pre-post self-comparison of 24 paediatric postgraduates at one hospital; skills scored on a 100-point Skills Evaluation Scale. Operational scores rose for hands-on CPR, intubation and defibrillation with paired t-tests at "P < 0.05"; no effect sizes printed. The rises in one-time pass rates for the three skills were not significant (P > 0.05).
 
 > "The integrated simulation with TBL approach produced significant improvements in clinical operation scores: hands-on CPR (80.95 ± 5.81 vs. 88.46 ± 7.35), endotracheal intubation (76.03 ± 6.51 vs. 81.89 ± 9.72), defibrillation (79.96 ± 4.37 vs. 89.84 ± 3.98), and teamwork (28.33 ± 2.46 vs. 32.99 ± 2.85) (P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 is loose: single-choice exam t = 2.04 is printed with P = 0.17 although the text says that score improved significantly, and the t values match unpaired tests although paired tests are described.
 
 ## Related Claims
 - [Case-based theory scores improve after integrated simulation with TBL while single-choice scores do not change significantly](case-questions-improve-single-choice-do-not.md) — related
@@ -57,7 +57,7 @@ Pre-post self-comparison of 24 paediatric postgraduates at one hospital; skills 
 - [Total simulator time for awake fiberoptic intubation decreased from pre-test to three-month post-test](rcdp-simulation-decreases-afio-simulator-time.md) — related
 - [Within the peer-assisted scenario simulation group, all five trauma first aid procedure scores improved significantly from pre- to post-training](pal-scenario-within-group-procedure-gains.md) — related
 - [Trainees were more confident in endotracheal intubation and postnatal surfactant administration than in nasal intubation, ECMO referral, and tracheostomy referral](trainee-confidence-varies-by-procedure.md) — related
-- [Final-year SLP students' knowledge of infant feeding observation skills rose significantly from pre-test to post-test after the integrated TBL-SBL clinic, in one group with no comparison group (n = 40)](tbl-sbl-clinic-knowledge-gain-whole-class.md) — related
+- [Final-year SLP students scored higher on a six-item infant feeding observation quiz when they retook it in teams in class than when they first took it individually (n = 40, one group)](tbl-sbl-clinic-knowledge-gain-whole-class.md) — related
 - [Three months after a PAL high-fidelity simulation course, PGY trainees reported significantly higher clinical confidence, reasoning ability, resuscitation familiarity, and teamwork in TRM (all p < 0.001).](pal-simulation-pgy-cpe-significant-gains.md) — related
 - [Teamwork ability and clinical thinking ability scores rose from pretraining to day 1 after simulation and day 30 of clinical practice in one single-group pre-post study (Kirkpatrick learning level)](cpr-training-improves-teamwork-clinical-thinking.md) — related
 - [Within the mobile-based learning group, skill scores rose significantly from pre-test to post-test on all four operating theatre procedures](mbl-within-group-skill-gains-pre-post.md) — related

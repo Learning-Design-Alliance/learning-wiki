@@ -47,5 +47,5 @@ Performance overview of the 109-student OSCE dataset: mean CL score 34.71 (SD = 
 ## Related Claims
 - [Contrasting groups' standard setting establishes a pass-or-fail score of 19 points, with 19% false positives among novices and 5% false negatives among experienced students](vr-contrasting-groups-pass-score-19.md) — related
 - [Limitations of OSCE scoring instruments — dichotomous checklists and global scores reserved for standard setting — motivate the MNSP safety net](osce-checklist-scoring-limitations.md) — related
-- [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
+- [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators](osce-tus-pass-fail-71-no-false-classifications.md) — related
 - [Most passing students scored below the 5/5 tightness ceiling, including 25 passers (5.8%) in the lowest rubric category (0/5, clearly visible gap)](passers-below-tightness-ceiling-knot-osce.md) — related

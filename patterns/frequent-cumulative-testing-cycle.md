@@ -100,7 +100,7 @@ The pattern is scoped to courses where content arrives in chunks and quiz result
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+M]
+- [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+M]
 
 ## Related Patterns
 - [Spaced Learning](../patterns/spaced-learning.md): centred on the schedule of repeated exposure. This pattern adds a quiz tied to each content chunk, feedback after each quiz and recurrence of missed items.

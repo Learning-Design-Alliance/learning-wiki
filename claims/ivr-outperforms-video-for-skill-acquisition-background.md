@@ -46,7 +46,7 @@ The review reports, citing Yoganathan et al, a randomized controlled trial in wh
 
 ## Related Claims
 - [Physical simulator training improved suturing and knot-tying performance versus conventional methods in a cited randomized controlled trial](physical-simulator-suturing-knot-tying-rct.md) — related
-- [Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
+- [Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
 - [Randomized controlled trials show improved trainee performance with iVR relative to control in analogous operating room assessments, but skill-translation evidence was previously limited to surrogate operating rooms](ivr-rct-evidence-improved-trainee-performance.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
 - [Final-year medical students learning knot-tying online with household items reported high confidence and ease of use, practicing a median of 7 times before submission](online-knot-tying-high-confidence-self-practice.md) — related

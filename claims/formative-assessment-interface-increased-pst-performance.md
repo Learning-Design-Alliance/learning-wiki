@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course"
-description: "An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course"
+title: "Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported"
+description: "Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported"
 id: formative-assessment-interface-increased-pst-performance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3390/educsci10100283"
     title: "Jin Su Jeong; David González-Gómez; Félix Yllana Prieto. (2020). Sustainable and Flipped STEM Education: Formative Assessment Online Interface for Observing Pre-Service Teachers' Performance and Motivation. Educ. Sci. 10(10), 283. https://doi.org/10.3390/educsci10100283"
     author: Jin Su Jeong; David González-Gómez; Félix Yllana Prieto
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course
+# Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a randomized 2017/2018 course study, feedback to PSTs along with adaptive assignments delivered through the online interface helped increase their performance. [→ Jin Su Jeong; David González-Gómez; Félix Yllana Prieto 2020](#jin-su-jeong-david-gonzalez-gomez-felix-yllana-prieto-2020)
+`q1 i?` In a 2017/2018 flipped STEM course with online feedback and adaptive assignments, pre-service teachers' mean grade was 6.93 before and 7.54 after; no result for a comparison group is reported. [→ Jin Su Jeong; David González-Gómez; Félix Yllana Prieto 2020](#jin-su-jeong-david-gonzalez-gomez-felix-yllana-prieto-2020)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Jin Su Jeong; David González-Gómez; Félix Yllana Prieto. (2020). Sustainable and Flipped STEM Education: Formative Assessment Online Interface for Observing Pre-Service Teachers' Performance and Motivation. Educ. Sci. 10(10), 283. https://doi.org/10.3390/educsci10100283
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Randomized examination of 71 PSTs (70 participating) in a sustainable and flipped STEM course; performance measured via essay, quiz, numerical exercise, final exam, and adaptive assignments compared pre- and post-test on a 0 to 10 scale. The article reports that "feedback to PSTs along with adaptive assignments helped them to increase their performance."
+Study of 71 pre-service teachers (PSTs; 70 participating) in a sustainable and flipped STEM course. The article calls it randomized, but it placed PSTs who did not attend regularly in a waiting condition and reports no results for that condition; performance measured via essay, quiz, numerical exercise, final exam, and adaptive assignments compared pre- and post-test on a 0 to 10 scale. Table 1 gives a mean grade of 6.93 before and 7.54 after, with no significance test for the change. The article reports that "feedback to PSTs along with adaptive assignments helped them to increase their performance."
 
 > "Thus, feedback to PSTs along with adaptive assignments helped them to increase their performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article calls itself a randomized experiment, yet allocates irregular attenders to the waiting condition and prints no results for it; only a before-after grade for the whole sample is given.
 
 ## Related Claims
 - [Log records showed intensive interface use: 28 video assignments totalling 315.07 min, with PSTs averaging 1192 min watching time and spending more than four times the original video length per assignment](interface-log-records-intensive-video-engagement.md) — related

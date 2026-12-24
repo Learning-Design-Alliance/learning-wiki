@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins
-description: Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins
+title: "In a video mentoring program for dialysis patients, sessions preceded by a staff walkthrough call ended in successful logins, with no comparison group"
+description: "In a video mentoring program for dialysis patients, sessions preceded by a staff walkthrough call ended in successful logins, with no comparison group"
 id: proactive-engagement-support-logins
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1093/jamia/ocaf226"
     title: "Veinot Tiffany C, et al. (2026). Closing the digital divide for hemodialysis patients: implementing technology training and support in a digital patient activation intervention. Journal of the American Medical Informatics Association. https://doi.org/10.1093/jamia/ocaf226"
     author: Veinot Tiffany C, et al
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins
+# In a video mentoring program for dialysis patients, sessions preceded by a staff walkthrough call ended in successful logins, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After support shifted from reactive to proactive, all first-session logins and engagement calls for sessions 2-5 resulted in successful mentoring session logins. [→ Veinot Tiffany C 2026](#veinot-tiffany-c-2026)
+`q1 i?` After staff began calling participants before sessions, all first-session logins and all engagement calls for sessions 2-5 were followed by successful mentoring session logins; no comparison was made with sessions without a call. [→ Veinot Tiffany C 2026](#veinot-tiffany-c-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Veinot Tiffany C, et al. (2026). Closing the digital divide for hemodialysis patients: implementing technology training and support in a digital patient activation intervention. Journal of the American Medical Informatics Association. https://doi.org/10.1093/jamia/ocaf226
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Program delivery tracking data from the trial: 136 engagement support calls were made to 55 mentees and 4 mentors; staff called before the first session to "walkthrough" logging in and monitored login success, calling participants not logged in within 2 minutes of start time.
+Program delivery tracking data from the intervention arm of a trial, reported as a case report: 136 engagement support calls were made to 55 mentees and 4 mentors; staff called before the first session to "walkthrough" logging in and monitored login success, calling participants not logged in within 2 minutes of start time.
 
 > "All first-session logins and engagement calls for sessions 2-5 (Table 1) resulted in successful mentoring session logins (Table 2 for examples)."
 

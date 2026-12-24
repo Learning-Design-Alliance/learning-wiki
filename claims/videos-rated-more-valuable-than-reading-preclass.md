@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.17-12-0288"
     title: "Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E. (2018). A Course-Embedded Comparison of Instructor-Generated Videos of Either an Instructor Alone or an Instructor and a Student. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.17-12-0288"
     author: Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E.
-    q: 3
+    q: 1
     i: 2
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students rated instructor-generated videos significantly higher in value than other types of reading and textbook reading. [→ Cooper Katelyn M. 2018](#cooper-katelyn-m-2018)
+`q1 i2` Students rated instructor-generated videos significantly higher in value than other types of reading and textbook reading. [→ Cooper Katelyn M. 2018](#cooper-katelyn-m-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E. (2018). A Course-Embedded Comparison of Instructor-Generated Videos of Either an Instructor Alone or an Instructor and a Student. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.17-12-0288
 
-`q3 · i2` · `causal · r2`
+`q1 · i2` · `causal · r2`
 
 Survey in the Fall 2017 physiology course (217 consenting students) asked students to rate three preclass assignment types from 1 to 5; Wilcoxon signed-rank tests showed videos rated "significantly higher than either other types of reading" or textbook reading, with d = 0.76 and d = 1.00.
 
@@ -46,4 +46,4 @@ Survey in the Fall 2017 physiology course (217 consenting students) asked studen
 
 ## Related Claims
 - [Students rated pre-class assignments that included a PhET activity as more enjoyable than text-only assignments](phet-preclass-enjoyment-higher.md) — related
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related

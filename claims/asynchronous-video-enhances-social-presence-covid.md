@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online
-description: Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online
+title: "Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online"
+description: "Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online"
 id: asynchronous-video-enhances-social-presence-covid
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.1007/s11423-020-09897-9"
     title: "Regina Kaplan-Rakowski. (2021). Addressing students' emotional needs during the COVID-19 pandemic: a perspective on text versus video feedback in online environments. Education Tech Research Dev. https://doi.org/10.1007/s11423-020-09897-9"
     author: Regina Kaplan-Rakowski
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online
+# Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Asynchronous video and video-mediated feedback enhance social presence. [→ Regina Kaplan-Rakowski 2021](#regina-kaplan-rakowski-2021)
-`q2 i?` Asynchronous video proved useful during the rapid COVID-19 transfer to online learning by increasing engagement and sustaining connections between socially isolated faculty and students. [→ Regina Kaplan-Rakowski 2021](#regina-kaplan-rakowski-2021)
+`q1 i?` Asynchronous video and video-mediated feedback are said to enhance social presence, citing Borup et al. (2012, 2014). [→ Regina Kaplan-Rakowski 2021](#regina-kaplan-rakowski-2021)
+`q1 i?` Asynchronous video was reported by Lowenthal et al. (2020) to be useful during the rapid COVID-19 transfer to online learning by increasing engagement and sustaining connections between socially isolated faculty and students. [→ Regina Kaplan-Rakowski 2021](#regina-kaplan-rakowski-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Regina Kaplan-Rakowski. (2021). Addressing students' emotional needs during the COVID-19 pandemic: a perspective on text versus video feedback in online environments. Education Tech Research Dev. https://doi.org/10.1007/s11423-020-09897-9
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The article attributes to Lowenthal et al. (2020) the report that "asynchronous video proved useful during the rapid transfer from face-to-face format to online learning" during COVID-19, increasing engagement and sustaining connections. Lowenthal et al. (2020) also promoted screencasting for feedback on projects involving visuals.
 

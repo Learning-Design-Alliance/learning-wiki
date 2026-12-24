@@ -45,6 +45,6 @@ Single-instructor interview conducted with the participants' online annotations 
 
 
 ## Related Claims
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — a broader claim this one bears on
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — a broader claim this one bears on
 - [In a five-participant user study, instructors found the emoji heat map saved time and helped identify interesting and difficult reading sections](emoji-heat-map-instructor-user-study.md) — related
 - [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

@@ -44,7 +44,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Only three studies (23%) reported inter-rater reliability statistics, with coefficients ranging from 0.76 to 089; no studies reported generalizability coefficients or decision consistency indices. [→ McGrath Harry 2026](#mcgrath-harry-2026)
+`q3 i?` Only three studies (23%) reported inter-rater reliability statistics, with coefficients ranging from 0.76 to 0.89; no studies reported generalizability coefficients or decision consistency indices. [→ McGrath Harry 2026](#mcgrath-harry-2026)
 `q3 i?` No studies examined whether virtual OSCE performance generalized to in-person clinical settings; the single comparative study found score equivalence without establishing true competence equivalence. [→ McGrath Harry 2026 (2)](#mcgrath-harry-2026-2)
 `q3 i?` No studies examined relationships between virtual assessment scores and subsequent clinical performance, supervisor ratings, or patient outcomes. [→ McGrath Harry 2026 (3)](#mcgrath-harry-2026-3)
 

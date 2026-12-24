@@ -47,7 +47,7 @@ The review reports, citing Navío-Inglés et al. (2025), a mixed-methods study i
 ## Related Claims
 - [Hybridization of authorship blends human and AI-generated content, often without learners' explicit awareness of the boundary, normalizing formulaic rhetorical structures](hybridization-of-authorship-argumentation.md) — related
 - [Installing the synthetic position as promoter can raise self-narrative coherence while lowering authorship of it (authorship-coherence dissociation)](authorship-coherence-dissociation-prediction.md) — related
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [AI use in training carries risks of uncritical acceptance and overreliance, including undetected conceptual errors and increased delegation of problem solving](ai-training-risks-uncritical-acceptance-overreliance.md) — a broader claim this one bears on
 - [Pre-service teachers anticipated ChatGPT would support questioning (16/29), individualized learning support (9/29), formative evaluation (8/29), critical thinking (5/29), and digital literacy (4/29)](anticipated-benefits-chatgpt-science-learning.md) — related
 - [The co-designed health education unit is anticipated to increase preservice teachers’ HL and eHL levels (anticipated, not yet tested)](anticipated-hl-ehl-increase-pilot-unit.md) — related

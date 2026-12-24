@@ -51,7 +51,7 @@ Observational study using the BROMP protocol across four sessions; researchers c
 - [Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.](hero-elementary-in-school-student-engagement-increased.md) — a broader claim this one bears on
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
-- [Digital game loading time caused issues but students had no significant navigation problems once the game loaded.](hero-elementary-game-loading-time-navigation-issues.md) — related
+- [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](hero-elementary-game-loading-time-navigation-issues.md) — related
 - [Percentage of on-topic ties over time revealed distinct group behaviors, with Group 2 declining toward off-topic and Group 3 staying on-topic](on-topic-percentage-group-differences.md) — related
 - [Off-task interactions during assigned tasks drop sharply over the course of the two-week IMPRESS program, from 15% of ties on day 2 to 3% on day 7](off-task-ties-decrease-impress-program.md) — related
 - [The grain level for emotion labels in sensor-free affect detection ranges from seconds to weeks depending on the collection approach](sensor-free-emotion-grain-varies.md) — related

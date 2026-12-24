@@ -46,7 +46,7 @@ Retention analysis with only 18 of 23 participants returning after a minimum one
 
 ## Related Claims
 - [Task completion time for rotational alignment decreased significantly across runs and remained significantly lower at retention](ar-simulator-alignment-time-decrease.md) — related
-- [Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs](ar-simulator-fluoroscopic-image-count-decline.md) — related
+- [The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention](ar-simulator-fluoroscopic-image-count-decline.md) — related
 - [Implant placement accuracy remained stable across simulation and retention runs with no significant improvement](ar-simulator-implant-accuracy-stable.md) — related
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — a broader claim this one bears on
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related

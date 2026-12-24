@@ -42,7 +42,7 @@ Experiment 2 independent t-test (Bonferroni-corrected p < 0.025) on the 10-item 
 > "the actual learning outcomes were higher for the interleaved study condition (M = 6.92, SD = 2.06) than for the blocked study condition (M = 5.83, SD = 1.60). However, in contrast to our expectations, this difference was not statistically significant, t(297) = -1.99, p = 0.048, Cohen's d = -0.23."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 2 prints the blocked test score as M = 5.83, SD = 1.60, the same figures as that group's predicted score a few lines earlier. With the interleaved mean of 6.92 (SD 2.06) they do not give the printed t = -1.99 or d = -0.23, so the blocked mean looks like a copying error in the article.
 
 ## Related Claims
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related

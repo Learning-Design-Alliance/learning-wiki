@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study
-description: Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study
+title: "Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant"
+description: "Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant"
 id: repetition-versus-previewing-listening
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study
+# Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The repetition group (M = 19.77) scored higher than the previewing group (M = 15.44), yet the article reports no statistically significant difference between the previewing and repetition groups. [→ Rouhi 2014](#rouhi-2014)
+`q3 i?` The repetition group (M = 19.77) scored higher than the previewing group (M = 15.44), but the article is inconsistent on significance: its abstract reports no significant difference, while its results and discussion say the repetition group outperformed the previewing group. [→ Rouhi 2014](#rouhi-2014)
 
 ## Evidence
 
@@ -37,13 +37,13 @@ Rouhi, A., Nabavi, S.-M., & Mohebbi, H. (2014). The effects of previewing questi
 
 `q3 · i?` · `causal · r2`
 
-Descriptive comparison between the repetition of input group and the previewing questions group in the four-group classroom experiment; descriptive means are reported, and the article's abstract states the difference between these two groups was not statistically significant.
+Descriptive comparison between the repetition of input group and the previewing questions group in the four-group classroom experiment; the abstract states that the difference was not statistically significant, while the results section reports a significant difference between repetition and other groups and names only topic preparation versus repetition, and previewing versus control, as non-significant.
 
 > "Moreover, the participants in the repetition of input group (M = 19.77, SD = 4.59) did better than their counterparts in the previewing questions group (M = 15.44, SD = 2.67)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the abstract says previewing and repetition did not differ significantly, but the results and discussion say repetition outperformed previewing (19.77 vs 15.44, SDs 4.59 and 2.67, n = 26 and 25).
 
 ## Related Claims
-- [Topic preparation produced the highest listening comprehension scores among the four treatment groups](topic-preparation-highest-listening-scores.md) — related
+- [Topic preparation gave higher listening comprehension scores than previewing questions alone or no support, but not significantly higher than repeated input](topic-preparation-highest-listening-scores.md) — related
 - [No statistically significant difference between groups in understanding of teaching objectives, satisfaction with the preview method, or satisfaction with the curriculum](flipped-classroom-null-objectives-preview-curriculum-satisfaction.md) — related

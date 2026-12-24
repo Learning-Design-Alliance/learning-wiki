@@ -121,7 +121,7 @@ The core interpretive point is that "is lecture effective?" is the wrong questio
 - [Unassisted discovery produces less learning than explicit instruction, while discovery enhanced with guidance outperforms other instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
 - [E-teachers reported shifting from lecture-based, teacher-as-source teaching toward a facilitator role in the online classroom](e-teachers-widen-object-toward-independent-learning.md) — related
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Sharing experiences in discussion is argued to modify learners' attitudes and interpretations (Dewey, quoted in an essay on adult education)](sharing-experiences-modifies-attitudes.md) — related
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](socratic-dialogue-needs-efficiency-and-summaries.md) — related
@@ -153,8 +153,8 @@ The core interpretive point is that "is lecture effective?" is the wrong questio
 - [Lecture only, lecture plus seeing peer BSDS responses, and lecture plus the BSDS activity were equally effective at shifting student attitudes](three-teaching-methods-equally-effective.md) — a narrower finding that bears on this claim
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — related
 - [Lectures are effective for conveying factual information but less effective for promoting active thought and influencing attitudes](lectures-factual-not-attitude-effective.md) — related
-- [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
-- [Limiting each EWAPS presentation to about three minutes followed by a twelve-minute discussion reduced the lecture-centred approach and promoted dialogue and critical reflection](short-presentation-long-discussion-cme-format.md) — related
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — related
+- [Surgeons at a small workshop reported that three-minute presentations followed by twelve-minute discussions made it less lecture-centred and left time for dialogue and critical reflection](short-presentation-long-discussion-cme-format.md) — related
 - [The article argues that traditional teacher-centered lecturing fails to provide interaction and that active engagement is measurably more effective for understanding](traditional-lecture-fails-interaction-active-engagement-more-effective.md) — related
 - [Open play time with an interactive simulation supports the teacher in leading student-centered, inquiry-based classroom discourse](open-play-sim-time-supports-inquiry.md) — related
 - [The author observes that student audiences pay more attention to peer-delivered astronomy talks than to the same topic in a teacher's lecture](peer-delivered-astronomy-talks-higher-attention.md) — related

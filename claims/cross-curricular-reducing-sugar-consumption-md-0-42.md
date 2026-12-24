@@ -45,6 +45,6 @@ Meta-analysis of two cross-curricular studies reducing SLB or fruit juice consum
 
 
 ## Related Claims
-- [Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects](experiential-learning-fv-consumption-md-0-68.md) — related
+- [School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal](experiential-learning-fv-consumption-md-0-68.md) — related
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](gardening-large-effects-fruits-vegetables-primary-school.md) — related
 - [Enhanced curriculum approaches alone show minimal effect on reducing food consumption or energy intake (Md = 0.12) but improve nutritional knowledge (Md = 0.75) and FV consumption or preference (Md = 0.45)](curriculum-approaches-effects-vary-by-outcome.md) — related

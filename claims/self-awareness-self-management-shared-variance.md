@@ -45,8 +45,8 @@ Supplementary multivariable MSEMs placing Self-Awareness and Self-Management in 
 
 
 ## Related Claims
-- [Social Awareness, Relationship Skills and Responsible Decision-Making show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
-- [Self-Awareness and Self-Management remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
+- [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Making in Year 6 show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
+- [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
 - [Year 6 Self-Management is significantly and meaningfully associated with Year 7 reading and numeracy achievement in bivariate multi-level models](self-management-predicts-year7-reading-numeracy-bivariate.md) — related
 - [Trait self-control and conscientiousness overlap substantially, and conscientiousness slightly outperforms self-control for grades](tsc-conscientiousness-overlap-and-comparison.md) — a broader claim this one bears on
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related

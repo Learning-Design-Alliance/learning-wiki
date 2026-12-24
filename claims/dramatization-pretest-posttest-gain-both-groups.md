@@ -49,6 +49,6 @@ Within-group comparison on the 13-item cardiac cycle assessment administered imm
 - [Reasoning scores of both prospective and current faculty teachers increased significantly during the short pedagogical training, but noticing did not improve significantly in either group](training-improves-reasoning-not-noticing.md) — related
 - [Both the GenAI-permitted and control groups improved significantly in instructional design performance and AI readiness over the course, but not in SRL or critical thinking](within-group-gains-design-and-ai-readiness-only.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
-- [Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment](dramatization-six-month-retention-equal-groups.md) — related
+- [Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores](dramatization-six-month-retention-equal-groups.md) — related
 - [Scores rose significantly from pretest to immediate posttest after both the case-based panel sessions and the didactic lectures (p < 0.0001)](cbpd-cm-and-dl-pre-post-gains.md) — related
 - [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pathology topics (p < 0.0001)](cbpd-cm-outperformed-dl-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance
-description: Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance
+title: "Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores"
+description: "Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores"
 id: repeated-kahoot-quiz-enhances-team-scores
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance
+# Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ Felszeghy Szabolcs, Pasonen-Seppänen Sanna, Koskela Ali, Nieminen Petteri, Här
 
 `q2 · i?` · `causal · r2`
 
-In the same five-group quasi-experiment, Group 5 played Kahoot® team-based at both the beginning and end of the teaching session. The article reports the repeated quiz "had a positive effect on the score ratios (G5 90%; p < 0.05)".
+In the same five-group quasi-experiment, Group 5 played Kahoot® team-based at both the beginning and end of the teaching session. Both rounds used the same questions in a different order, so the score reflects repeated items. The article reports the repeated quiz "had a positive effect on the score ratios (G5 90%; p < 0.05)".
 
 > "The team-based outcome was enhanced when the students played the online quiz twice, which had a positive effect on the score ratios (G5 90%; p < 0.05)."
 
@@ -46,7 +46,7 @@ In the same five-group quasi-experiment, Group 5 played Kahoot® team-based at b
 
 
 ## Related Claims
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [In paired individual-then-group quizzes, group quiz grades exceeded the individual grades of term high achievers, and matched the daily top performer's grades](group-quiz-grades-exceed-high-achievers.md) — related
 - [Introducing Kahoot into theoretical sessions produced a significant time-of-assessment by group interaction on examination scores (η² = 0.105)](kahoot-repeated-measures-interaction-effect.md) — related

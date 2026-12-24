@@ -37,7 +37,7 @@ Hans van der Meij, Jan van der Meij. (2016). Demonstration-based training (DBT) 
 
 `q3 · i3` · `causal · r2`
 
-Quasi-experiment comparing a demonstration-only control (n = 27) with a demonstration-with-review condition (n = 28) under experimenter-controlled video play. "All of these comparisons favored the review tutorial"; ANCOVAs with pre-test as covariate confirmed the findings.
+Experiment with random assignment, stratified by school and classroom, comparing a demonstration-only control (n = 27) with a demonstration-with-review condition (n = 28) under experimenter-controlled video play. "All of these comparisons favored the review tutorial"; ANCOVAs with pre-test as covariate confirmed the findings. The reviews added about 20% to video time, which may explain part of the advantage.
 
 > "Condition had a signiﬁcant effect on the practice test score, F(1, 54) = 9.55, p = 0.002, d = 0.83, on the immediate post-test score, F(1, 54) = 3.90, p = 0.027, d = 0.53, on the delayed post-test score, F(1, 54) = 3.63, p = 0.031, d = 0.52. All of these comparisons favored the review tutorial (see Table 1)."
 
@@ -45,6 +45,6 @@ Quasi-experiment comparing a demonstration-only control (n = 27) with a demonstr
 
 
 ## Related Claims
-- [DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests](dbt-video-tutorials-improve-procedural-knowledge.md) — related
+- [Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later](dbt-video-tutorials-improve-procedural-knowledge.md) — related
 - [Procedural knowledge gained during video training declines significantly from practice to the post-tests](practice-to-posttest-decline-software-video.md) — related
 - [The review tutorial yields higher post-training task relevance than the control, but no condition effect on self-efficacy](review-condition-raises-task-relevance-not-self-efficacy.md) — related

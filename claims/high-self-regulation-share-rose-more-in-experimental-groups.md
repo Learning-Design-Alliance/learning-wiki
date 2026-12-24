@@ -47,6 +47,6 @@ Descriptive comparison of level distributions across initial, intermediate and f
 ## Related Claims
 - [Control groups showed no significant change in self-regulation level between the initial and final stages of the experiment](control-groups-no-significant-self-regulation-change.md) — related
 - [The experimental group's distribution across motivational levels shifted toward higher levels from pre-test to post-test while the control group's did not](experimental-group-level-shift-motivational-component.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related
 - [Blended learning with Google Classroom in the course Regional Economic and Social World Geography was followed by an increase in students at sufficient and high achievement levels and a decrease at low level, while the traditionally taught group showed no significant changes](google-classroom-blended-geography-achievement-levels.md) — related
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related

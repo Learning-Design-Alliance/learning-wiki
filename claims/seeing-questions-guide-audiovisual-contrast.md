@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-017-9252-z"
     title: "Elin Johansson, Oskar Lindwall, Hans Rystedt. (2017). Experiences, appearances, and interprofessional training: The instructional use of video in post-simulation debriefings. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-017-9252-z"
     author: Elin Johansson, Oskar Lindwall, Hans Rystedt
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The design and sequential environment of facilitators' questions made it relevant for students to comment on appearances versus experiences. [→ Elin Johansson 2017](#elin-johansson-2017)
+`q1 i?` The design and sequential environment of facilitators' questions made it relevant for students to comment on appearances versus experiences. [→ Elin Johansson 2017](#elin-johansson-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Elin Johansson, Oskar Lindwall, Hans Rystedt. (2017). Experiences, appearances, and interprofessional training: The instructional use of video in post-simulation debriefings. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-017-9252-z
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Finding from the analysis of the 40 recorded debriefings: facilitator questions (e.g. 'Do you see something that works well here?') project responses based on what is visible in the clip rather than on first-person experience, contrasting appearances with "their experiences from the situation".
 

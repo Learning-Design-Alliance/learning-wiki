@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/bmb.21869"
     title: "McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869"
     author: McKinlay JB, Kearns K.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across four years, negative-emotion responses about metabolism decreased and positive responses increased from week 4 to week 16, with significant improvement of about 1 point for 'Metabolism is…' in three of four years. [→ McKinlay JB 2025](#mckinlay-jb-2025)
+`q1 i?` Across four years, negative-emotion responses about metabolism decreased and positive responses increased from week 4 to week 16, with significant improvement of about 1 point for 'Metabolism is…' in three of four years. [→ McKinlay JB 2025](#mckinlay-jb-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Impressions survey across four semesters (participation 85–100%) scored feeling words as negative, neutral, or positive; the study reports negative responses decreased and positive increased, and "changes in impressions for “Metabolism is…” was significantly improved by about 1 point" in three of four years. No effect size printed.
 
@@ -45,7 +45,7 @@ Impressions survey across four semesters (participation 85–100%) scored feelin
 
 
 ## Related Claims
-- [Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations](storytelling-ranked-top-learning-resource.md) — related
+- [Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive](storytelling-ranked-top-learning-resource.md) — related
 - [Control-group students' attitudes towards geography declined significantly over the six weeks while experimental-group attitudes rose](control-group-attitude-declined.md) — related
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](functional-knowledge-exam-questions-mixed.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related

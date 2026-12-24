@@ -38,7 +38,6 @@ The authors recommend the MEES as "a valuable and practical tool for evaluating 
 
 ## Claims
 
-- [MEES motivation, learning enhancers, and real-world translation domains were highly rated, while barriers and learning discouragers received low scores](../claims/mees-domain-scores-pediatric-elearning.md) [+W]
 - [Real-world translation was the most frequently endorsed strength, with 92% of users saying content and examples are translatable to daily clinical work](../claims/real-world-translation-top-strength.md) [+W]
 
 ## Related Strategies

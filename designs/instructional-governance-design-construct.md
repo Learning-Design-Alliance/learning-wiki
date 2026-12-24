@@ -39,7 +39,7 @@ The article defines instructional governance as "the designed allocation of peda
 ### Claims
 
 - [Learner agency in GenAI-mediated learning is enacted through prompting, questioning, verification, comparison, revision, and disciplinary judgment](../claims/learner-agency-genai-verification-revision.md) [+W]
-- [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](../claims/distributed-epistemic-agency-machine-authority.md) [+W]
+- [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](../claims/distributed-epistemic-agency-machine-authority.md) [+W]
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](../claims/student-ethical-agency-genai-use.md) [+W]
 
 ## Related Designs

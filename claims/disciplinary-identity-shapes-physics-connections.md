@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections"
-description: "Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections"
+title: "In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas"
+description: "In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas"
 id: disciplinary-identity-shapes-physics-connections
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections
+# In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`

@@ -45,7 +45,7 @@ This is the authors' interpretation, a theoretical argument rather than a tested
 
 
 ## Related Claims
-- [A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related
-- [After VR training, inexperienced surgeons completed the test faster than experienced arthroscopic surgeons, but not statistically significantly (p = 0.4)](vr-trained-interns-match-experienced-surgeons-on-vr.md) — related
+- [A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related
+- [After VR training, inexperienced surgeons completed the VR simulator test faster than experienced arthroscopic surgeons, but not statistically significantly (p = 0.4)](vr-trained-interns-match-experienced-surgeons-on-vr.md) — related
 - [Experienced arthroscopic surgeons show no significant dominant/non-dominant difference on simulator performance, indicating greater ambidexterity](experienced-surgeons-ambidexterity-simulator.md) — related
 - [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — related

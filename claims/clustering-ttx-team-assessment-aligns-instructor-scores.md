@@ -51,6 +51,6 @@ Quantitative comparison (RQ1) of DBSCAN-based consensus clustering outputs again
 - [GPT-4o's rubric-guided grading of team communication disagreed with instructors at near-chance levels (55% RMSE), while GPT-5.2 improved but remained insufficiently aligned (35%)](llm-communication-grading-insufficient-alignment-ttx.md) — related
 - [Technology-enhanced tabletop exercises delivered via IXP across 25 exercises and 743 participants showed increased student engagement and collaboration and clearer instructor visibility.](ttx-ixp-25-exercises-743-participants-engagement.md) — related
 - [Milestone logic lets designers adapt TTX pacing to each team instead of delivering injects at predefined times.](milestones-adapt-exercise-pace-per-team.md) — related
-- [Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration](discipline-interaction-improved-team-cohesion.md) — related
+- [A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge](discipline-interaction-improved-team-cohesion.md) — related
 - [Clustering solutions by AI grading scores and similarity-of-approach roughly aligns with manual grading clusters and total scores](ai-clustering-aligns-manual-grading.md) — related
 - [AI-based grouping methods outperform traditional random or instructor-assigned grouping methods, yielding more engaged, productive, and communicative student teams (as reported by the review)](ai-grouping-outperforms-traditional-methods.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.jshs.2019.05.007"
     title: "Daly-Smith A., Quarmby T., Archbold V.S.J., Routen A.C., Morris J.L., Gammon C., Bartholomew J.B., Resaland G.K., Llewellyn B., Allman R., Dorling H. (2019). Implementing physically active learning: Future directions for research, policy, and practice. Journal of Sport and Health Science. https://doi.org/10.1016/j.jshs.2019.05.007"
     author: Daly-Smith A., Quarmby T., Archbold V.S.J., Routen A.C., Morris J.L., Gammon C., Bartholomew J.B., Resaland G.K., Llewellyn B., Allman R., Dorling H.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Inductive analysis of workshop discussions with 35 stakeholders produced main themes for PAL implementation (opportunities, delivery environments, learning approaches, intensity), practice (teacher confidence and competence, resources, community of practice), policy (self-governance, Ofsted, ITT investment, curriculum reform), and research (evidence base, school-based implementation, whole-systems approach). [→ Daly-Smith A. 2019](#daly-smith-a-2019)
+`q1 i?` Inductive analysis of workshop discussions with 35 stakeholders produced main themes for PAL implementation (opportunities, delivery environments, learning approaches, intensity), practice (teacher confidence and competence, resources, community of practice), policy (self-governance, Ofsted, ITT investment, curriculum reform), and research (evidence base, school-based implementation, whole-systems approach). [→ Daly-Smith A. 2019](#daly-smith-a-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Daly-Smith A., Quarmby T., Archbold V.S.J., Routen A.C., Morris J.L., Gammon C., Bartholomew J.B., Resaland G.K., Llewellyn B., Allman R., Dorling H. (2019). Implementing physically active learning: Future directions for research, policy, and practice. Journal of Sport and Health Science. https://doi.org/10.1016/j.jshs.2019.05.007
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative co-design workshop with 35 stakeholders forming 5 multi-disciplinary groups; discussions were audio-recorded, transcribed, and analyzed inductively by 4 authors, with themes assigned to 4 predetermined categories. The study reports that "A total of 35 stakeholders (policymakers n = 9; commercial education sector, n = 8; teachers, n = 3; researchers, n = 15)" attended.
 

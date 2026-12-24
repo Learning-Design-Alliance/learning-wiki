@@ -49,4 +49,4 @@ Figure 2 course analysis of individual performance trajectories for the task "ro
 - [3D display reduces overall Parkour performance time compared to 4K across all experience levels in a randomized cross-over training trial](3d-display-shorter-parkour-time-than-4k.md) — related
 - [Sequence order affected performance time and mistakes: later runs were faster, and switching to 3D reduced mistakes in the 4K-first sequence](sequence-order-effects-parkour-performance.md) — related
 - [Switching from a trained implicit motor sequence to a new, compatible, or incompatible sequence significantly reduces sequence-specific performance compared with continuing the same sequence, in both experiments.](sequence-switch-deteriorates-implicit-msl-performance.md) — related
-- [Test performance in laparoscopic tasks is dictated by the viewing mode used during testing, not the mode used during training](test-performance-dictated-by-test-viewing-mode.md) — related
+- [In basic laparoscopic tasks, novices' test performance depended on the viewing mode used during testing, with no significant difference by training mode](test-performance-dictated-by-test-viewing-mode.md) — related

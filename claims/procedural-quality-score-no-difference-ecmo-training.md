@@ -45,8 +45,8 @@ In the same randomized trial, blinded video-based assessment using a Delphi-deri
 
 
 ## Related Claims
-- [The catheterization domain score is significantly higher after procedural workshop training than after high-fidelity simulation training](catheterization-domain-higher-procedural-workshop-ecmo.md) — reports the opposite
-- [High-fidelity simulation training is associated with better surgical draping performance than procedural workshop training](high-fidelity-simulation-better-surgical-draping-ecmo.md) — related
+- [Residents scored higher on the catheterization domain after a procedural workshop than after high-fidelity simulation, mainly because of better communication; cannulation time and total quality score did not differ](catheterization-domain-higher-procedural-workshop-ecmo.md) — reports the opposite
+- [More residents draped the surgical field correctly after high-fidelity simulation than after a procedural workshop, but cannulation time and total quality score did not differ](high-fidelity-simulation-better-surgical-draping-ecmo.md) — related
 - [High-fidelity simulation and procedural simulation workshops yield similar cannulation times for VA-ECMO training](high-fidelity-vs-procedural-simulation-ecmo-cannulation-time.md) — related
 - [Procedural simulation workshop training is associated with better advanced communication performance than high-fidelity simulation training](procedural-workshop-better-advanced-communication-ecmo.md) — related
 - [Median procedural performance rubric scores improved from 16 to 26.5 after simulation-based mastery learning training (p < 0.001)](sbml-probing-rubric-score-improvement.md) — related

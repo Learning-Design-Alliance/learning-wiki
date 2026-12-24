@@ -45,7 +45,6 @@ The review recommends designing educational escape rooms that address broad glob
 - [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](../claims/er-engagement-motivation-knowledge-gains.md) [+W]
 - [In the review's included dermatology study, the medical escape room was equally effective as case-based learning, with a significant post-test increase in the ER group](../claims/faysal-er-vs-cbl-dermatology-posttest.md) [+W]
 - [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](../claims/liu-pediatric-radiology-sustained-retention.md) [+W]
-- [A research-based escape room was rated 3.7 ± 0.31 out of 5 for overall experience by health professions student participants](../claims/morad-escape-overall-experience-rating.md) [+W]
 
 ## Related Patterns
 - [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern

@@ -130,7 +130,7 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — a narrower finding that bears on this claim
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — reports the opposite
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — a narrower finding that bears on this claim
-- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite

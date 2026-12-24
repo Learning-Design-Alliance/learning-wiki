@@ -50,5 +50,4 @@ Viewpoint assertion from the section comparing traditional and ChatGPT-enhanced 
 - [GenAI can provide personalised feedback in group work, but the depth of personalisation is contested](genai-personalised-feedback-contested-depth.md) — related
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](ai-personalization-benefits-performance-motivation.md) — related
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](adaptation-needed-for-personalised-instruction.md) — a broader claim this one bears on
-- [Providing all students with instant personalised guidance at the same time is a challenge for flipped learning that ChatGPT-FLGA was designed to address](flipped-learning-personalised-guidance-gap.md) — related
 - [The article asserts that training with ChatGPT can enhance medical learners' clinical reasoning and decision-making capabilities](chatgpt-training-enhances-clinical-reasoning-assertion.md) — related

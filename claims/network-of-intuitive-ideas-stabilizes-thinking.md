@@ -54,7 +54,7 @@ Qualitative analysis of transcript episodes in which students described shorter 
 - [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — related
 - [Coordinating attention between whole-strip length and dot spacing does not disrupt and may stabilize the idea that shorter strips take less time](part-whole-coordination-preserves-initial-idea.md) — related
 - [Linguistic coherence predicts productive collaboration, strengthened by joint visual attention data](linguistic-coherence-predicts-productive-collaboration.md) — related
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [Students using more coherent physics conceptions showed greater lOFC-V5/MT+ activity, while less coherent reasoners showed greater primary visual and salience network activity](conceptual-coherence-brain-network-differences.md) — related
 - [Teacher-centered thinking may persist among candidates despite constructivist curriculum](teacher-centered-thinking-persists-candidates.md) — related
 - [The Ohm's p-prim can be modeled as emerging within the wavepulse context rather than being activated as a pre-existing idea](ohm-p-prim-emerges-from-blend.md) — related

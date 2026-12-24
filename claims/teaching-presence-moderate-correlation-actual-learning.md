@@ -46,5 +46,5 @@ Random-effects meta-analysis subgroup of six studies reporting correlations betw
 
 ## Related Claims
 - [Cognitive presence (r = .250) and social presence (r = .199) show small correlations with actual learning, with no significant differences among the three presences](cognitive-social-presence-small-correlation-actual-learning.md) — a broader claim this one bears on
-- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — a broader claim this one bears on
+- [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](three-presences-predict-performance-blended.md) — a broader claim this one bears on
 - [Cognitive presence is strongly correlated with perceived learning (r = .663), significantly more so than social presence (r = .432) and teaching presence (r = .392)](cognitive-presence-strongest-perceived-learning.md) — related

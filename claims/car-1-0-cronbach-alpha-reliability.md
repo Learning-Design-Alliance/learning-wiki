@@ -53,7 +53,6 @@ Reliability calibration study in which three raters (the authors) independently 
 - [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](inter-rater-reliability-writing-scores.md) — related
 - [The CAR showed moderate inter-rater reliability (ICC = 0.692 for total score)](car-moderate-interrater-reliability.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related
-- [Inter-rater reliability of the drawing assessments was high, with an average-measures ICC of 0.988 for the total score](high-inter-rater-reliability-drawing-assessments.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
 - [The CAR differentiated conclusion-making performance between first-semester and third-semester biology students](car-differentiates-learner-performance-by-experience.md) — related
 - [Expert reviewers agreed the CAR's five key components sufficiently describe an excellent scientific conclusion](car-expert-content-validity-review.md) — related

@@ -108,7 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC](../claims/prototyping-exercise-promotes-idea-exchange-shared-image.md) [+M]
 - [After a boundary crossing intervention, most interprofessional design team members reported that a set of HLC design principles helped them structure their knowledge and get an overview of HLC design](../claims/boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) [+M]
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](../claims/student-reported-competencies-gamified-quizzing.md) [+M]
-- [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](../claims/siren-qualitative-four-themes.md) [+M]
+- [Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction](../claims/siren-qualitative-four-themes.md) [+M]
 
 ## Related Patterns
 - [Team Based Learning](../patterns/team-based-learning.md): organizes a course around teams over a longer span; this pattern is a single time-limited event with a public product.

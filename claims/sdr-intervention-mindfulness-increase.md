@@ -46,5 +46,4 @@ Repeated measures ANOVA in a randomized controlled trial with two intervention g
 - [Mindfulness Mediation Sdr Outcomes](mindfulness-mediation-sdr-outcomes.md)
 - [The MBSR intervention prevented a significant drop in mindfulness, which declined significantly in controls](mbsr-maintained-mindfulness-six-months.md) — related
 - [MFP improved sport-specific mindfulness skills (awareness, acceptance, refocusing) relative to waitlist, with gains retained six weeks post-intervention](mfp-improves-mis-mindfulness-skills-basketball.md) — related
-- [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related
 - [SD-R-based online interventions do not change social support from lecturers or psychological demands, which worsened over the semester in waitlist controls](sdr-intervention-social-support-demands-null.md) — related

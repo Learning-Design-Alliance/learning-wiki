@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.70215"
     title: "Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215"
     author: Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Of students who received accommodations at their medical school and applied for USMLE accommodations, over half were denied, and over a third of denied students failed the exam unaccommodated. [→ Weiner Saul J. 2026](#weiner-saul-j-2026)
+`q1 i?` Of students who received accommodations at their medical school and applied for USMLE accommodations, over half were denied, and over a third of denied students failed the exam unaccommodated. [→ Weiner Saul J. 2026](#weiner-saul-j-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Weiner Saul J., Park Yoon Soo, Gernsbacher Morton Ann, Petersen Kristina H. (2026). The myth that slow test-takers are worse students: Implications for time-limited testing. Medical education. https://doi.org/10.1111/medu.70215
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
-A national survey of student affairs officers at US medical schools found "over half were denied" USMLE accommodations despite receiving them at their school, and "over a third failed the exam after taking it unaccommodated."
+The commentary cites an earlier national survey, led by one of its authors, of student affairs officers at US medical schools, in which "over half were denied" USMLE accommodations despite receiving them at their school, and "over a third failed the exam after taking it unaccommodated."
 
 > "Of the students who received accommodations at their medical school who applied for USMLE accommodations, over half were denied. Within this group of students who were denied, over a third failed the exam after taking it unaccommodated"
 

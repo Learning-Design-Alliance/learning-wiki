@@ -148,7 +148,7 @@ Understanding shown in an oral explanation of one's own work, judgement of a new
 ## Claims
 
 - [Contrasting cases without explicit guidance on their use showed no significant effect on conceptual understanding or solution-attempt quality](../claims/unguided-contrasting-cases-no-learning-effect.md) [-W]
-- [Empirical case of martial arts instruction grounds the argument that practice can support discovery](../claims/martial-arts-instruction-case-practice-discovery.md) [+W]
+- [In a taiji teaching case, directed repetition of a movement led up to a student's own discovery of the principle behind it](../claims/martial-arts-instruction-case-practice-discovery.md) [+W]
 - [One student asked for a disciplinary explanation twelve times during a 53-minute problem-solving process without anyone clarifying it sufficiently](../claims/twelve-unanswered-conceptual-questions.md) [-W]
 - [Hillocks's meta-analysis found task-specific inquiry-focused instruction the most effective composition focus contrasted](../claims/hillocks-metaanalysis-task-specific-inquiry-most-effective.md) [+M]
 

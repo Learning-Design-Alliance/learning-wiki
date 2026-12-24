@@ -138,7 +138,7 @@ Surprise or confusion during the lesson, a correct answer immediately after it, 
 - [Higher internal disequilibrium is associated with more regressive (minus) changes as well as more progressive changes](../claims/high-mixture-increases-regressive-changes.md) [~W]
 - [Perturbation type determines the interaction types needed: conflicting evidence elicits argumentation](../claims/conflicting-evidence-increases-argumentation.md) [+W]
 - [Refutation texts produce greater conceptual change about multimedia-learning misconceptions than standard texts in student teachers](../claims/refutation-texts-greater-conceptual-change-than-standard.md) [+W]
-- [Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [~W]
+- [A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [~W]
 - [Readers with misconceptions engage in more conceptual change strategies than readers without misconceptions, but only when reading a refutation text](../claims/misconception-refutation-conceptual-change-strategies.md) [+W]
 - [Reviews of cognitive conflict interventions find benefits that are typically smaller than expected, with no measurable benefit in the majority of studies.](../claims/cognitive-conflict-interventions-weak-effects.md) [-W]
 - [Refutation text type shows no significant effect on binary True/False posttest scores](../claims/refutation-texts-no-tf-effect.md) [-M]

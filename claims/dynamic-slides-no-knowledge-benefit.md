@@ -51,7 +51,7 @@ In the between-subjects experiment with 238 preservice teachers, hierarchical mu
 - [The animation advantage is largest when instruction includes no accompanying text](animation-advantage-largest-without-accompanying-text.md) — reports the opposite
 - [Screencast design findings: static vs. dynamic screen movement, explicit vs. implicit narration, and handwriting preferred though typefaces judged more legible](screencast-design-movement-narration-handwriting.md) — related
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — reports the opposite
-- [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
+- [Static and dynamic graphics led to similar gains in children's knowledge of water molecules from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
 - [Students strongly prefer short, single-topic voiceovers with embedded formative quizzes and a provided script](voiceover-design-preferences.md) — related
 - [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](media-comparison-moderates-dynamic-static-effect.md) — related
 - [Spoken text helps more with dynamic pictures than with static ones](modality-effect-larger-dynamic-than-static-pictures.md) — reports the opposite

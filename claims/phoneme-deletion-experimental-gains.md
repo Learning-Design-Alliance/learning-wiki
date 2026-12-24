@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.14746/ssllt.2015.5.1.6"
     title: "Pfenninger, S. E. (2015). MSL in the digital ages: Effects and effectiveness of computer-mediated intervention for FL learners with dyslexia. Studies in Second Language Learning and Teaching, 5(1), 109-133. https://doi.org/10.14746/ssllt.2015.5.1.6"
     author: Pfenninger, S. E.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.14746/ssllt.2015.5.1.6"
     title: "Pfenninger, S. E. (2015). MSL in the digital ages: Effects and effectiveness of computer-mediated intervention for FL learners with dyslexia. Studies in Second Language Learning and Teaching, 5(1), 109-133. https://doi.org/10.14746/ssllt.2015.5.1.6"
     author: Pfenninger, S. E.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There were statistically significant pre- and posttest differences for the Test Dyslexic group (z = -2.78, p = .005) and the Test Nondyslexic group (z = -2.78, p = .005), in contrast to the two control groups (in all cases p > .05). [→ Pfenninger 2015](#pfenninger-2015)
-`q2 i?` While the Test Nondyslexic group outscored the Test Dyslexic group on pre-PHON-L3 (U = 76, p = .053), the post-PHON-L3 results indicated no more differences between the two experimental groups. [→ Pfenninger 2015 (2)](#pfenninger-2015-2)
+`q3 i?` There were statistically significant pre- and posttest differences for the Test Dyslexic group (z = -2.78, p = .005) and the Test Nondyslexic group (z = -2.78, p = .005), in contrast to the two control groups (in all cases p > .05). [→ Pfenninger 2015](#pfenninger-2015)
+`q3 i?` While the Test Nondyslexic group outscored the Test Dyslexic group on pre-PHON-L3 (U = 76, p = .053), the post-PHON-L3 results indicated no more differences between the two experimental groups. [→ Pfenninger 2015 (2)](#pfenninger-2015-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Pfenninger, S. E. (2015). MSL in the digital ages: Effects and effectiveness of computer-mediated intervention for FL learners with dyslexia. Studies in Second Language Learning and Teaching, 5(1), 109-133. https://doi.org/10.14746/ssllt.2015.5.1.6
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Pre-post Wilcoxon comparisons on the L2/L3 phoneme deletion tasks (maximum = 7) in the intervention study; both experimental groups improved while neither control group did.
+Pre-post Wilcoxon comparisons on the L2/L3 phoneme deletion tasks (maximum = 7) in the intervention study, in which 20 dyslexic and 20 nondyslexic third graders were randomly assigned to training or no training, 10 per group; both experimental groups improved while neither control group did.
 
 > "There were sta- tistically significant pre- and posttest differences for the Test Dyslexic group ( z = -2.78, p = .005) and the Test Nondyslexic group (z = -2.78, p = .005), in contrast to the two control groups (in all cases p > .05)"
 
@@ -54,7 +54,7 @@ Pre-post Wilcoxon comparisons on the L2/L3 phoneme deletion tasks (maximum = 7) 
 
 Pfenninger, S. E. (2015). MSL in the digital ages: Effects and effectiveness of computer-mediated intervention for FL learners with dyslexia. Studies in Second Language Learning and Teaching, 5(1), 109-133. https://doi.org/10.14746/ssllt.2015.5.1.6
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Mann-Whitney comparisons between the two experimental groups on the L3 phoneme deletion task in the intervention study; the pretest gap closed after training, with the Test Dyslexic group reaching 6.2 (88.57%) and the Test Nondyslexic group 6 (85.71%).
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry
-description: Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry
+title: "A small review reports better interviewing and communication among medical students after psychiatry simulation, based on two non-randomised studies"
+description: "A small review reports better interviewing and communication among medical students after psychiatry simulation, based on two non-randomised studies"
 id: simulation-develops-clinical-skills-undergraduate-psychiatry
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry
+# A small review reports better interviewing and communication among medical students after psychiatry simulation, based on two non-randomised studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review concludes that simulation-based education appears effective for developing key clinical skills in undergraduate psychiatry, particularly communication, interviewing and therapeutic engagement, and supports learner preparedness. [→ Pulido Francisco Rodríguez 2026](#pulido-francisco-rodriguez-2026)
+`q2 i?` The review, which included four publications of which two were empirical studies, concludes that simulation-based education appears effective for developing key clinical skills in undergraduate psychiatry, particularly communication, interviewing and therapeutic engagement, and supports learner preparedness. [→ Pulido Francisco Rodríguez 2026](#pulido-francisco-rodriguez-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Pulido Francisco Rodríguez, García Ángeles Rodríguez, Estebaranz Nayra Cabal
 
 `q2 · i?` · `review · r2`
 
-The review's concluding synthesis of four included studies, including a quasi-experimental clerkship study reporting improved interviewing skills and an educational evaluation reporting improved psychiatric interviewing and empathic communication, supports this overall effectiveness conclusion.
+The review's concluding synthesis of four included studies, including a quasi-experimental clerkship study reporting improved interviewing skills and an educational evaluation reporting improved psychiatric interviewing and empathic communication, supports this conclusion. The other two included publications were a critical review and a narrative review with no learner data, and the authors caution that the evidence base is small and varied.
 
 > "Simulation-based education appears to be an effective strategy for developing key clinical skills in undergraduate psychiatry, particularly in relation to communication, interviewing and therapeutic engagement."
 

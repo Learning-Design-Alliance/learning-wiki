@@ -41,7 +41,7 @@ The article recommends positioning holistic review at the qualified-applicant-po
 - [Holistic rubric ranking was associated with slightly higher mean GPAs in the interview-invited pool than vGRE ranking, an untested descriptive difference](../claims/hr-ranking-iti-mean-gpas-slightly-higher.md) [~W]
 - [Ranking qualified applicants by a race-neutral holistic review rubric showed no significant racial/ethnic difference between the interview-invited and waitlisted pools](../claims/hr-rubric-ranking-no-racial-ethnic-difference-iti-wli.md) [+M]
 - [Racial/ethnic distributions of matriculating cohorts did not differ significantly between the vGRE-ranked and holistic-rubric-ranked cycles](../claims/matriculated-cohorts-no-significant-difference.md) [+M]
-- [Ranking qualified applicants by verbal GRE produced a statistically significant racial/ethnic imbalance, with White/non-Hispanic applicants overrepresented in the interview-invited pool](../claims/vgre-ranking-white-overrepresented-iti-pool.md) [+M]
+- [When one physical therapy programme ranked qualified applicants by verbal GRE, White/non-Hispanic applicants were overrepresented among those invited to interview; under a holistic rubric the next year there was no significant imbalance](../claims/vgre-ranking-white-overrepresented-iti-pool.md) [+M]
 
 ## Related Strategies
 

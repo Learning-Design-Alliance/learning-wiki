@@ -47,7 +47,7 @@ Focus-group theme on practical experience: students wanted opportunities to prac
 
 ## Related Claims
 - [LTT is valued for practising rare technical skills, especially haemorrhage control, that learners are not otherwise exposed to in clinical practice](ltt-valued-rare-haemorrhage-skills.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Stakeholders perceive the SP programme as a safe, standardised educational strategy that addresses ethical, cultural and exposure barriers of practising on real patients](stakeholders-perceive-sp-programme-safe-standardised.md) — related
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Clinical simulation is perceived as a safe environment that allows learning from mistakes without risk to patients](simulation-safe-environment-learning-from-errors.md) — possibly the same claim (merge candidate)
@@ -55,7 +55,7 @@ Focus-group theme on practical experience: students wanted opportunities to prac
 - [Virtual dissection tables allow students to practice procedures in a low-risk environment where errors can be recognized and virtually reverted without consequences](vdt-low-risk-error-recovery-practice.md) — related
 - [Facilitators demonstrated breathing techniques in nearly all cases but only about half of participants were heard practising them back](breathing-technique-practice-back-half-of-participants.md) — related
 - [Most trainees held favourable perceptions of simulation-based learning: 72.2% believed it reduces procedure-related risks, 81.1% favoured combining it with traditional teaching, and 82.2% wanted it mandatory in pre-doctoral education](trainees-favour-sbl-integration-perceptions.md) — related
-- [Blended simulation using virtual environments and simulated patients improved students' patient communication on placement](blended-simulation-improved-patient-communication.md) — related
+- [An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients](blended-simulation-improved-patient-communication.md) — related
 - [Students perceived outside-OR robotic simulation as a safe place to learn and make mistakes, contrasting with high-stakes robotic OR settings](simulation-safe-place-versus-high-stakes-or.md) — related
 - [Participants perceive formal training as less effective than informal techniques but still valuable, preferring simulation and didactics combined with hands-on methods over didactics alone](formal-training-valued-but-secondary.md) — related
 - [Trainees rated interactive lectures the most beneficial boot camp component, ahead of simulated case scenarios and procedural skills training](ent-boot-camp-interactive-lectures-preferred.md) — reports the opposite

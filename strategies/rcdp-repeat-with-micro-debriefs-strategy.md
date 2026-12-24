@@ -46,7 +46,7 @@ Rapid cycle deliberate practice (RCDP) is a simulation technique in which "learn
 - [Knowledge of high-quality CPR principles improves from a mean 68% to 85% after the RCDP simulation, with improvement significant by role for advanced practice providers and resident/fellows but not reaching significance for nurses](../claims/rcdp-simulation-improves-cpr-knowledge-scores.md) [+W]
 - [Participants rate the RCDP resuscitation simulation as very or extremely helpful, with a mean helpfulness score of 4.8 on a 5-point Likert scale](../claims/rcdp-resuscitation-simulation-rated-highly-helpful.md) [+W]
 - [Participant takeaways from the simulation emphasize clear communication, practical orientation to the physical environment and equipment, real-time correction of techniques, and early action before the code team arrives](../claims/rcdp-simulation-takeaways-communication-environment-early-action.md) [+W]
-- [Simulation-based rapid-cycle deliberate practice curriculum improved GRS-rated awake fiberoptic intubation performance at three months](../claims/rcdp-simulation-improves-afio-grs.md) [+W]
+- [Emergency physicians' global ratings on simulated awake fiberoptic intubation were higher three months after a rapid-cycle deliberate practice course than before it, in one uncontrolled pilot study](../claims/rcdp-simulation-improves-afio-grs.md) [+W]
 
 ## Related Strategies
 

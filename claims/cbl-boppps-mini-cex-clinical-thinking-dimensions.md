@@ -43,7 +43,7 @@ Randomized controlled study; students receiving emergency patients were observed
 > "Except for the medical history writing level without statistically significant difference (P > 0.05), the other four items and total scores of the experimental group were better than those of the control group, with statistically significant difference (P < 0.05), as shown in Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 p values do not follow from its t values (t = 12.438 with p = 0.021; t = 2.3335 with p = 0.002, where about 0.02 is expected), and a paired t test is named for independent groups.
 
 ## Related Claims
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related

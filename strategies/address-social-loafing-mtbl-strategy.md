@@ -39,7 +39,7 @@ Because M-TBL drops peer evaluation, students reported a sense of unfairness whe
 
 ## Claims
 
-- [Group opinion on peer evaluation (for or against) has no significant impact on team approach scores in M-TBL](../claims/peer-evaluation-opinion-no-impact-team-approach.md) [+W]
+- [In a modified team-based learning course without peer evaluation, self-rated team approach did not differ significantly between groups that favoured peer evaluation and groups that opposed it](../claims/peer-evaluation-opinion-no-impact-team-approach.md) [+W]
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](../claims/photovoice-tbl-practical-barriers.md) [+W]
 
 ## Related Strategies

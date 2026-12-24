@@ -47,7 +47,7 @@ Random-effects meta-analysis with robust-variance estimation of 71 studies (76% 
 ## Related Claims
 - [Longer-run effects of targeted secondary interventions are small and not statistically significant, with only seven studies providing follow-up evidence](long-run-effects-null-seven-studies.md) — related
 - [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — related
-- [Effect sizes based on mathematics tests are significantly larger than effect sizes based on reading tests in targeted secondary interventions](math-test-effects-larger-than-reading.md) — related
+- [In targeted interventions for at-risk students in Grades 7–12, effect sizes are about 0.2 larger on mathematics tests than on reading tests once study design is taken into account](math-test-effects-larger-than-reading.md) — related
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
 - [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — related
 - [The Family–School Partnership first-grade intervention shows few significant long-term academic effects, with only overall math performance reaching significance.](fsp-intervention-few-significant-academic-effects.md) — related

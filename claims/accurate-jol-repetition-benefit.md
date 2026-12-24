@@ -46,7 +46,7 @@ In the same 24-subject free recall experiment, subjects rated twice-presented it
 
 
 ## Related Claims
-- [Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse](judgments-overconfidence-massed-items.md) — related
+- [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — related
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — related
 - [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](jol-predicts-relative-recall-within-types.md) — related
 - [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](rating-boosts-recall-overall-level.md) — related

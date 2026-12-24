@@ -40,7 +40,7 @@ The article derives, from its Grounded-Theory analysis of the change process at 
 
 - [Automated visual evaluations of mapping data made benefits evident and opened faculty and lecturers to curricular change](../claims/automated-graphs-door-opener.md) [+W]
 - [Mapping the novel professional doctors' roles chapters met the biggest lecturer resistance despite being judged practice-relevant](../claims/biggest-resistance-roles-chapters.md) [+W]
-- [Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort](../claims/blueprint-premapping-and-portioning.md) [+W]
+- [Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort](../claims/blueprint-premapping-and-portioning.md) [+W]
 - [An experienced bottom-up manager with communication and structuring skills improved acceptance and early successes in curriculum mapping](../claims/bottom-up-manager-acceptance.md) [+W]
 - [Broad, continuous information and personal persuasion increased familiarity with the mapping project and participation; limited committee access delayed progress substantially](../claims/continuous-communication-participation.md) [+W]
 - [Official top-down support from the dean is associated with faster curriculum-mapping progress, and its absence with very slow progress](../claims/dean-top-down-support-mapping-progress.md) [+W]

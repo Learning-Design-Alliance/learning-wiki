@@ -45,7 +45,7 @@ The article proposes a framework in which metaverse environments with LLM-driven
 
 - [The metaverse environment enables delivery of consistent and reproducible scenarios supporting objective assessment of communication and diagnostic reasoning skills](../claims/metaverse-consistent-reproducible-scenarios.md) [+W]
 - [Four clinical scenario types were identified as suitable for metaverse-based assessment based on expert consensus criteria](../claims/metaverse-scenario-selection-criteria.md) [+W]
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](../claims/genai-virtual-patient-short-term-gains-mixed.md) [~W]
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](../claims/vr-ar-more-favorable-than-screen-based-vps-communication.md) [+W]
 

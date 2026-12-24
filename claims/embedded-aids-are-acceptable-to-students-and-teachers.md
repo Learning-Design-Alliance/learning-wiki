@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book."
-description: "Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book."
+title: "Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas"
+description: "Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas"
 id: embedded-aids-are-acceptable-to-students-and-teachers
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED136196"
     title: "Manzo, Anthony V. (1977). 'Imbedded Aids' to Readers: Alternatives to Traditional Textual Material. https://eric.ed.gov/?id=ED136196"
     author: Manzo, Anthony V.
-    q: 2
-    i: 1
+    q: 1
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.
+# Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Approximately 90% of students said they had no difficulty understanding or using the Aids, and over 75% indicated they would like to see similar Aids throughout the book. [→ Manzo 1977](#manzo-1977)
+`q1 i?` Approximately 90% of students said they had no difficulty understanding or using the Aids, and over 75% wanted similar Aids throughout the book; they graded précis summaries, vocabulary helpers, mini-notes and reader-helper notes very high, and the cloze-like deletion and research ideas low. [→ Manzo 1977](#manzo-1977)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Manzo, Anthony V. (1977). 'Imbedded Aids' to Readers: Alternatives to Traditional Textual Material. https://eric.ed.gov/?id=ED136196
 
-`q2 · i1` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Student attitude survey data reported in the article alongside the experimental study. The article states "approximately 90% of the students said that they had no difficulty" and "over 75% indicated that they would like to see similar Aids throughout the book."
+Student and teacher poll reported alongside two studies with tenth graders, with no comparison group. Teachers rated the individual aids as students did, but were split on whether students were more motivated by them. The article states "approximately 90% of the students said that they had no difficulty" and "over 75% indicated that they would like to see similar Aids throughout the book."
 
 > "approximately 90% of the students said that they had no difficulty understanding or using the Aids, and over 75% indicated that they would like to see similar Aids throughout the book."
 
@@ -46,7 +46,7 @@ Student attitude survey data reported in the article alongside the experimental 
 
 
 ## Related Claims
-- [Textual material treated with embedded aids produced 10-15% higher reading comprehension scores than conventional text, statistically significant at the .01 level, in a science-material study with approximately 200 tenth graders across three schools.](embedded-aids-improve-reading-comprehension.md) — related
+- [Embedded text aids went with 10-15% higher comprehension scores in a chemistry-text study of about 200 tenth graders, but a larger social studies replication found no significant difference](embedded-aids-improve-reading-comprehension.md) — related
 - [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) — related
 - [Optional 'What is Biology Good For?' essays achieved >75% weekly participation and >90% of students reported they made science relevance clear](good-for-essays-relevance-motivation.md) — related
 - [Children showed high engagement and enjoyment of MIXER, with nearly 90% wanting to use it again](mixer-high-engagement-enjoyment.md) — related

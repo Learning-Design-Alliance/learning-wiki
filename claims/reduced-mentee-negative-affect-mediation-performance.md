@@ -64,8 +64,8 @@ Study 4 meta-analysis pooling mentee effects across Studies 1 and 3 (interracial
 
 
 ## Related Claims
-- [Increased mentor rapport is the pathway through which self-disclosure promotes warmer feedback](mentor-rapport-mediation-feedback-warmth.md) — related
-- [Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors](self-disclosure-reduces-negative-affect-mentoring.md) — related
+- [Mutual self-disclosure is linked to warmer mentor feedback indirectly, through higher mentor rapport](mentor-rapport-mediation-feedback-warmth.md) — related
+- [Mutual self-disclosure lowers negative affect for minority mentees over video and for both mentees and mentors face to face, but not for mentors over video](self-disclosure-reduces-negative-affect-mentoring.md) — related
 - [Self-disclosure did not affect mentors' negative affect in the online Study 2](self-disclosure-no-effect-mentor-negative-affect.md) — related
 - [Mutual self-disclosure increases mentees' and mentors' rapport in novel mentoring interactions](self-disclosure-increases-rapport-mentoring.md) — related
 - [Mentor rapport predicts more helpful feedback only in the cross-study meta-analysis, not in either mentor study alone](rapport-helpfulness-meta-only.md) — related

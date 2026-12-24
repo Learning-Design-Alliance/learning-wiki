@@ -54,7 +54,7 @@ Survey and interview findings from district participants. The report states ther
 |---|---|---|---|
 | Morrison 2014 | q2 · associational · r1 | i? | this claim |
 | Improving Ed-Tech Purchasing: Identifying the key obstacles and potential solutions for the discovery and acquisition of K-12 personalized learning tools 2015 | q2 · associational · r1 | i? | [Districts rely more on peer recommendations and pilots than on rigorous evidence when choo](districts-rely-peer-recommendations-pilots-over-rigorous-evidence.md) (supports) |
-| Digital Promise 2015 | q2 · associational · r? | i? | [Most surveyed ed tech developers report their products are informed by research, but purch](developers-report-research-informed-products.md) (supports) |
+| Digital Promise 2015 | q2 · associational · r? | i? | Most surveyed ed tech developers report their products are informed by research, but purch (supports) |
 | Research and the Promise of Personalized Learning 2015 | q2 · theoretical · r2 | i? | [More than 70 percent of the 180 most popular literacy applications referenced no research ](literacy-apps-lack-research-reference.md) (supports) |
 | Simone 2017 | q2 · associational · r1 | i? | [More than 70 percent of the 180 most popular literacy applications referenced no research ](literacy-apps-lack-research-reference.md) (supports) |
 <!-- synthesis:end -->
@@ -66,8 +66,7 @@ Survey and interview findings from district participants. The report states ther
 - [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — related
 - [Districts rely more on peer recommendations and pilots than on rigorous evidence when choosing ed-tech products](districts-rely-peer-recommendations-pilots-over-rigorous-evidence.md) — related
 - [Existing school-based behavioral health TA in California is siloed, and equitable access depends on local leaders' individual knowledge and networks](siloed-behavioral-health-ta-unequal-access.md) — related
-- [Most surveyed ed tech developers report their products are informed by research, but purchasers struggle to evaluate that research](developers-report-research-informed-products.md) — related
 - [More than 70 percent of the 180 most popular literacy applications referenced no research in their design](literacy-apps-lack-research-reference.md) — related
 - [Districts defined pilot success differently, making it difficult to set a standard for evaluating product effects on student improvement](varied-success-definitions-hinder-evaluation.md) — related
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related
 - [Most popular EdTech products lack research evidence of positive learning impact](edtech-products-lack-evidence-base.md) — a narrower finding that bears on this claim

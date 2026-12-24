@@ -44,7 +44,7 @@ The article recommends that educational systems, especially those short of human
 
 ## Claims
 
-- [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](../claims/pbl-cognition-tasks-increase-speaking-proficiency.md) [+W]
+- [Iranian intermediate EFL learners taught with tutored problem-based tasks scored higher on a speaking test than learners taught with objective-based tasks](../claims/pbl-cognition-tasks-increase-speaking-proficiency.md) [+W]
 
 ## Related Strategies
 

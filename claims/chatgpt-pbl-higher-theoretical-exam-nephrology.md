@@ -37,12 +37,12 @@ Tong Xiaoya, Hu Ying, Long Yanjun, Zhang Qian, Yang Yao, Yuan Jing, Zha Yan. (20
 
 `q3 · i?` · `causal · r2`
 
-Randomized comparison of 54 nephrology residents (28 experimental, 26 control) taught for eight weeks; t-test on post-training theoretical exam scores showed the experimental group scored "91.82 ± 2.25" versus 87.69 ± 3.99, P < 0.001. No effect size was printed.
+Comparison of 54 residents training in a nephrology department, assigned by odd or even number (28 experimental, 26 control) and taught for eight weeks. The control group had neither ChatGPT nor PBL, so the two cannot be separated; t-test on post-training theoretical exam scores showed the experimental group scored "91.82 ± 2.25" versus 87.69 ± 3.99, P < 0.001. No effect size was printed.
 
 > "after the training, the experimental group demonstrated a significantly higher score of 91.82 ± 2.25 in the theoretical exam compared to 87.69 ± 3.99 in the control group (P < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article describes odd/even allocation of 54 numbered residents as simple randomisation, which would give 27 and 27, but reports groups of 28 and 26.
 
 ## Related Claims
 - [ChatGPT-guided PBL residents scored significantly higher on the clinical practice assessment than traditionally taught residents](chatgpt-pbl-higher-clinical-practice-score.md) — related
@@ -53,7 +53,7 @@ Randomized comparison of 54 nephrology residents (28 experimental, 26 control) t
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [AI-assisted PBL-CBL combined teaching raises medical interns' theoretical examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-theoretical-examination-scores.md) — related
 - [PBL-trained kidney transplantation specialist trainees achieve higher post-training theoretical examination scores than traditionally trained trainees across all tested domains](pbl-higher-theoretical-scores-kidney-transplant-training.md) — related
-- [Preventive medicine students taught with case-based learning scored higher on the final exam (77.62) than traditionally taught peers (69.2)](cbl-higher-final-exam-preventive-medicine.md) — related
+- [Medical students in a joint programme taught preventive medicine with case-based learning averaged 77.62 on the final exam, against 69.2 for traditionally taught students in other programmes](cbl-higher-final-exam-preventive-medicine.md) — related
 - [Both PBL-ChatGPT and traditionally taught urology interns significantly improved their theoretical knowledge exam scores from before to three days after the course](pbl-chatgpt-and-traditional-both-improve-theory-exam-scores.md) — related
 - [Urology interns taught with ChatGPT-assisted PBL scored significantly higher on the post-course theoretical exam than interns taught with traditional teaching](pbl-chatgpt-higher-post-course-theory-exam-than-traditional.md) — related
 - [Fourth-year medical students taught with combined CBL and clinical pathway scored significantly higher on post-internship theoretical and skill tests than students taught traditionally](cbl-clinical-pathway-higher-postinternship-scores-gynecology.md) — related

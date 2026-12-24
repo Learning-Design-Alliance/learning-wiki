@@ -51,4 +51,4 @@ GLM analysis of learning outcome with verbal cognitive style as covariate (N = 2
 - [Cognitive load shows a triple interaction with visual cognitive style, pacing, and visualization, driven by the static pictures condition](cognitive-load-triple-interaction-visual-style.md) — reports the opposite
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](triple-interaction-visual-style-pacing-visualization.md) — related
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — related
-- [System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones](system-pacing-beats-self-pacing-with-narration.md) — related
+- [Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test](system-pacing-beats-self-pacing-with-narration.md) — related

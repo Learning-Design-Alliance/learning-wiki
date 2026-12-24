@@ -49,5 +49,5 @@ Multisite, single-blind, parallel randomized controlled trial (study [98]) in wh
 
 - [The most common use of gesture-based COTS devices in surgery was image manipulation in interventional radiology environments or the operating room (42 studies), followed by virtual or augmented reality for educational or interventional purposes (16 studies)](image-manipulation-most-common-cots-use-surgery.md)
 - [IR-based surgical training improved novice surgeons' self-confidence in oral surgery studies](ir-boosts-novice-surgeon-confidence.md) — possibly the same claim (merge candidate)
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — a broader claim this one bears on
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — a broader claim this one bears on
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related

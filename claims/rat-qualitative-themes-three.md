@@ -51,7 +51,7 @@ Reflexive thematic analysis following Braun and Clarke's six-phase framework on 
 - [Students rated Remote Anatomage Teaching as more engaging than regular theory classes (76.6% combined positive response)](rat-more-engaging-than-regular-classes.md) — related
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
 - [Remote Anatomage Teaching via a smart digital podium is technically feasible for large-group anatomy lectures without interruption](rat-technically-feasible-large-group-lectures.md) — related
-- [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
+- [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](face-to-face-preferred-over-virtual.md) — related
 - [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](icm-openness-digital-teaching-methods.md) — related
 - [Most students wanted more laboratory time and to try other modalities, with cross-modality preferences favoring the alternative they had not experienced](students-want-more-lab-time-and-other-modalities.md) — related
 - [Interviews revealed three themes: e-learning structure and control, the need of technical background information, and mnemonic strategies including PLI color visualization](brainstem-elearning-interview-themes.md) — related

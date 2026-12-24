@@ -38,8 +38,8 @@ Krashen's Monitor Model divides classroom activities into acquisition activities
 
 ### Claims
 
-- [Monitoring significantly improves a second language learner's accuracy on learnable rules (subject-verb agreement, regular past tense) in the most monitored style](../claims/monitoring-improves-learnable-rule-accuracy.md) [+W]
-- [Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less accurate in the more monitored style](../claims/monitoring-lowers-preposition-accuracy.md) [+W]
+- [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](../claims/monitoring-improves-learnable-rule-accuracy.md) [+W]
+- [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](../claims/monitoring-lowers-preposition-accuracy.md) [+W]
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](../claims/drill-and-grammar-focus-ineffective-for-l2-acquisition.md) [+W]
 
 ## Related Theories

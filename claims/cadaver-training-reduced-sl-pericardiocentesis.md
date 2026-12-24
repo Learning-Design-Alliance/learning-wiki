@@ -46,5 +46,5 @@ Pre/post external assessment in the same monocentric observational evaluation of
 
 ## Related Claims
 - [Cadaver-based emergency skill training reduced externally assessed required supervision levels for chest tube insertion in ICU fellows](cadaver-training-reduced-sl-chest-tube-insertion.md) — related
-- [Cadaver-based skill training reduced externally assessed supervision levels for cricothyroidotomy in all assessed fellows](cadaver-training-reduced-sl-cricothyroidotomy.md) — related
+- [Consultants rated all 29 assessed ICU fellows as needing less supervision for cricothyroidotomy after cadaver-based skill training than before it](cadaver-training-reduced-sl-cricothyroidotomy.md) — related
 - [Agreement between fellows' self-assessed and consultants' externally assessed supervision levels varied by skill, correlating for chest tube insertion but not for pericardiocentesis or post-training cricothyroidotomy](self-external-sl-agreement-varies-by-skill.md) — related

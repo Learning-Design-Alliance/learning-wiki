@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity"
-description: "Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity"
+title: "In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight"
+description: "In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight"
 id: software-expert-score-agreement-poor
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1097/SIH.0000000000000924"
     title: "Azher Sayed, Abi-Nader Samer, Grewal Keerat, Zini Lizianne, Harley Jason M. (2026). Haptic Feedback's Role in Dental Implantology Virtual Simulations: A Multicohort Analysis. Simulation in Healthcare. https://doi.org/10.1097/SIH.0000000000000924"
     author: Azher Sayed, Abi-Nader Samer, Grewal Keerat, Zini Lizianne, Harley Jason M.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity
+# In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Agreement between software-generated and expert-assigned scores was moderate for the first simulation (ICC=0.50) and poor for the second (ICC=0.43). [→ Azher Sayed 2026](#azher-sayed-2026)
+`q2 i?` Agreement between software-generated and expert-assigned scores was moderate for the first simulation (ICC=0.50) and poor for the second (ICC=0.43). [→ Azher Sayed 2026](#azher-sayed-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Azher Sayed, Abi-Nader Samer, Grewal Keerat, Zini Lizianne, Harley Jason M. (2026). Haptic Feedback's Role in Dental Implantology Virtual Simulations: A Multicohort Analysis. Simulation in Healthcare. https://doi.org/10.1097/SIH.0000000000000924
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Concurrent validity analysis comparing software-generated performance scores with scores from a calibrated expert dentist rubric; inter-rater reliability among human raters was excellent (ICC=0.976 to 0.978), but software-expert agreement was "moderate to poor" across the two simulations.
 

@@ -29,7 +29,7 @@ The body of work approach is a standard setting methodology in which "Reviewers 
 
 ### Claims
 - [A body of work standard setting process produced classification agreement rates ranging from 71% to 97% for an alternate portfolio assessment](../claims/body-of-work-agreement-rates-71-97.md) [+M]
-- [A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers](../claims/mean-classification-cut-score-method-robust.md) [~W]
+- [In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means](../claims/mean-classification-cut-score-method-robust.md) [~W]
 
 ## Related Research Methods
 -
@@ -65,7 +65,7 @@ The body of work approach is a standard setting methodology in which "Reviewers 
 ### Claims
 
 - [Body Of Work Agreement Rates 71 97](../claims/body-of-work-agreement-rates-71-97.md) [+M]
-- [A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers](../claims/mean-classification-cut-score-method-robust.md) [~W]
+- [In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means](../claims/mean-classification-cut-score-method-robust.md) [~W]
 
 ## Related Theories
 - 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1136/postgradmedj-2013-132486"
     title: "Nevin Christa R, Westfall Andrew O, Rodriguez J Martin, Dempsey Donald M, Cherrington Andrea, Roy Brita, Patel Mukesh, Willig James H. (2014). Gamification as a tool for enhancing graduate medical education. Postgraduate Medical Journal. https://doi.org/10.1136/postgradmedj-2013-132486"
     author: Nevin Christa R, Westfall Andrew O, Rodriguez J Martin, Dempsey Donald M, Cherrington Andrea, Roy Brita, Patel Mukesh, Willig James H.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2014 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In focus groups, residents reported the leaderboard was the most important motivator of participation. [→ Nevin Christa R 2014](#nevin-christa-r-2014)
+`q1 i?` In focus groups, residents reported the leaderboard was the most important motivator of participation, although those who found themselves or their team near the bottom reported losing motivation as the competition went on. [→ Nevin Christa R 2014](#nevin-christa-r-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nevin Christa R, Westfall Andrew O, Rodriguez J Martin, Dempsey Donald M, Cherrington Andrea, Roy Brita, Patel Mukesh, Willig James H. (2014). Gamification as a tool for enhancing graduate medical education. Postgraduate Medical Journal. https://doi.org/10.1136/postgradmedj-2013-132486
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Four focus groups of 17 residents who participated in round 1 of Kaizen-IM, audio recorded and transcribed, coded by two independent reviewers using a combined deductive/inductive approach. Residents named "the single most important motivator for participation identified was the leaderboard". Residents also valued immediate feedback and anonymous usernames.
 

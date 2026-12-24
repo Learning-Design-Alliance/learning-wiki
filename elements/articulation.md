@@ -60,7 +60,7 @@ Articulation strengthens metacognition and conceptual clarity because converting
 - [The think-aloud measure predicts word problem solving performance, explaining 33 percent of variance](../claims/think-aloud-measure-predicts-problem-solving.md) [+W]
 - [Oral and explanation-based evaluation of AI-leveraged projects is complicated because students may break down on counterfactual questions even when they did the work](../claims/counterfactual-breakdown-complicates-oral-evaluation.md) [~W]
 - [The most prevalent verbalization type was labeling text parts as important without stating any reason for selection](../claims/labeling-text-parts-most-prevalent-verbalization.md) [-W]
-- [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
+- [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
 - [Children develop and demonstrate task-specific strategies through peer interaction, including instructing others and explaining why strategies work](../claims/task-specific-strategies-scaffolded-peer-interaction.md) [+W]
 
 ## Related Elements

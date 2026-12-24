@@ -37,12 +37,12 @@ Tawfik A. Saleh. (2011). Statistical Analysis of Cooperative Strategy Compared w
 
 `q2 · i?` · `causal · r1`
 
-Statistical analysis of final semester examination scores (Table 4): the cooperative group obtained a mean of 84.90 (SD 3.5) versus 78.10 (SD 6.9) for the individualistic group; the article reports the difference was statistically significant. The article concludes the cooperative strategy "had produced positive effects".
+Statistical analysis of final semester examination scores (Table 4): the cooperative group obtained a mean of 84.90 (SD 3.5) versus 78.10 (SD 6.9) for the individualistic group; the article reports the difference was statistically significant. The article concludes the cooperative strategy "had produced positive effects". The groups were formed by purposive sampling, not at random, and the number of students is not reported.
 
 > "The mean difference of 6.80 with t = 6.10 and P = 0.001 indicates that the difference between the control group and the experimental group was significant at p<0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Statistics do not agree with each other: the critical t of 1.96 implies a large sample, but the printed p values (t = 11.63 with p = 7.8 x 10^-6; t = 0.277 with p = 0.808; t = 6.10 with p = 0.001) fit only a handful of degrees of freedom; no sample size is reported, and Table 2 and the text swap the two groups' pre-test means.
 
 ## Related Claims
 - [Students taught with a cooperative learning strategy scored significantly higher on laboratory reports than students taught with an individualistic strategy in a general chemistry laboratory course](cooperative-learning-higher-lab-report-scores-chemistry.md) — related

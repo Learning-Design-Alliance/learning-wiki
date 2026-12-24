@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation
-description: Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation
+title: "Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review"
+description: "Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review"
 id: ai-assisted-cbl-fc-comparable-total-study-time
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation
+# Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Although the AI-assisted model required more intensive pre-class preparation, this was offset by reduced post-class review time, yielding comparable total cumulative study time between groups. [→ Wang 2026](#wang-2026)
+`q2 i?` Although the AI-assisted model required more intensive pre-class preparation, this was offset by reduced post-class review time, yielding comparable total cumulative study time between groups in a survey taken after the course. [→ Wang 2026](#wang-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Wang, Q., Hu, C., Li, Y., Zhang, T., & Zhang, S. (2026). AI-assisted case-based 
 
 `q2 · i?` · `causal · r2`
 
-A post-hoc survey quantified pre- and post-learning time for both groups. The article reports that greater pre-class preparation in the intervention group was offset by reduced post-class review time; no standardized effect size is printed.
+A post-hoc survey quantified pre- and post-learning time for both groups. The article reports that greater pre-class preparation in the intervention group was offset by reduced post-class review time; no standardized effect size is printed. The authors also list as a limitation that exact pre-class preparation time was not measured.
 
 > "Although the AI-assisted CBL + FC model required more intensive pre-class preparation compared to the traditional model, which was offset by a significant reduction in post-class review time. The total cumulative study time remained comparable between the two cohorts (Supplementary Table S2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports a post-hoc survey quantifying pre- and post-class time, but its limitations say exact pre-class time was not measured; the times themselves are only in Supplementary Table S2.
 
 ## Related Claims
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — related

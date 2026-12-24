@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Playing modern board games in class produced greater pre-post improvement in working-memory updating than regular classes, in both first-grade and second-to-sixth-grade samples
-description: Playing modern board games in class produced greater pre-post improvement in working-memory updating than regular classes, in both first-grade and second-to-sixth-grade samples
+title: "Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task"
+description: "Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task"
 id: board-games-improve-updating-primary
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Playing modern board games in class produced greater pre-post improvement in working-memory updating than regular classes, in both first-grade and second-to-sixth-grade samples
+# Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -37,7 +37,7 @@ sources:
 > **Design limits** · Nuria Vita-Barrull 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` In first grade, a significant time-group effect was found in block three of the updating task (five elements), with the experimental group showing a higher percentage of success not found in the control group. [→ Nuria Vita-Barrull 2024](#nuria-vita-barrull-2024)
+`q3 i?` In first grade, a significant time-group effect was found in block three of the updating task (five elements), with the experimental group showing a higher percentage of success not found in the control group; the other blocks and the total score showed no significant effect. [→ Nuria Vita-Barrull 2024](#nuria-vita-barrull-2024)
 `q3 i?` In grades two to six, group-time effects were found in updating block three and the total task, with the experimental group having the biggest increase in the percentage of correct answers. [→ Nuria Vita-Barrull 2024 (2)](#nuria-vita-barrull-2024-2)
 
 ## Evidence
@@ -67,6 +67,6 @@ Mixed-model analysis of the second-to-sixth-grade subsample (n = 270 play, n = 2
 
 ## Related Claims
 - [The board-game group showed greater pre-post improvement than controls in reading fluency, maths fluency and calculus in grades two to six](board-games-improve-reading-maths.md) — related
-- [Classroom board-game play improved inhibition in first grade but not in grades two to six, where inhibition and flexibility improved in both groups](board-games-inhibition-grade-dependent.md) — related
+- [Classroom board-game play improved inhibition reaction time, but not errors or efficiency, in first grade; in grades two to six, inhibition reaction time and flexibility efficiency improved in both groups](board-games-inhibition-grade-dependent.md) — related
 - [Adaptive working-memory and cognitive-flexibility game training showed no statistically significant group differences over mock training in children with ASD, with a 26% attrition rate](braingame-brian-executive-function-training-no-group-differences.md) — related
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

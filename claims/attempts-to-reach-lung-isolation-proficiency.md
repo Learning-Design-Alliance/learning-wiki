@@ -45,6 +45,6 @@ Descriptive training-dose result reported in the Results section: simulation nov
 
 
 ## Related Claims
-- [Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
+- [After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
 - [Novices reach the minimum passing LISA-AT score of 39/40 in a median of 6 attempts (range 4–9) within one 90-minute simulation session with per-attempt feedback](lisa-at-mastery-six-attempts.md) — related
 - [Video-didactic training is comparable to simulation-based training for teaching novices basic lung isolation skills](video-didactic-comparable-simulation-lung-isolation.md) — related

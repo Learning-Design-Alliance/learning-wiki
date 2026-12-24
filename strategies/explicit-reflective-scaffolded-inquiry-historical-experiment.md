@@ -40,7 +40,7 @@ This implementable instructional strategy underpins the article's TLS: instructi
 
 - [After the TLS, students internalized the experimental logic underlying Griffith's work and recognized the importance of creativity and imagination in scientific practice.](../claims/post-tls-experimental-logic-creativity-recognition.md) [+W]
 - [Following the TLS, students showed more sophisticated understanding of the role of research questions in guiding experimental design and a richer conception of scientific hypotheses.](../claims/post-tls-research-questions-hypotheses-understanding.md) [+W]
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](../claims/ai-scaffold-fading-independent-justification.md) [+W]
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](../claims/ai-scaffold-fading-independent-justification.md) [+W]
 
 ## Related Strategies
 

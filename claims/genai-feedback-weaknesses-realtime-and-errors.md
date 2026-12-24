@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.31811/ojomus.1897062"
     title: "Yakup Aksoy. (2026). Yapay zekâ, yapay zekâ söyle bana: Keman eğitiminde yapay zekâ destekli geri bildirimin entonasyona etkisine yönelik bir model çalışması. Online Journal of Music Sciences, 11(2). https://doi.org/10.31811/ojomus.1897062"
     author: Yakup Aksoy
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.31811/ojomus.1897062"
     title: "Yakup Aksoy. (2026). Yapay zekâ, yapay zekâ söyle bana: Keman eğitiminde yapay zekâ destekli geri bildirimin entonasyona etkisine yönelik bir model çalışması. Online Journal of Music Sciences, 11(2). https://doi.org/10.31811/ojomus.1897062"
     author: Yakup Aksoy
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Participants particularly noted the absence of live, real-time feedback while playing, and that using the pipeline required knowing an audio-processing program. [→ Yakup Aksoy 2026](#yakup-aksoy-2026)
-`q2 i?` Some students encountered incorrect or inconsistent information, such as a wrong string name that the system corrected after being notified. [→ Yakup Aksoy 2026 (2)](#yakup-aksoy-2026-2)
+`q1 i?` Participants particularly noted the absence of live, real-time feedback while playing, and that using the pipeline required knowing an audio-processing program. [→ Yakup Aksoy 2026](#yakup-aksoy-2026)
+`q1 i?` Some students encountered incorrect or inconsistent information, such as a wrong string name that the system corrected after being notified. [→ Yakup Aksoy 2026 (2)](#yakup-aksoy-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Yakup Aksoy. (2026). Yapay zekâ, yapay zekâ söyle bana: Keman eğitiminde yapay zekâ destekli geri bildirimin entonasyona etkisine yönelik bir model çalışması. Online Journal of Music Sciences, 11(2). https://doi.org/10.31811/ojomus.1897062
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Qualitative findings from participant interviews and diaries in the weaknesses (Zayıf Yönler) section. Students wished the system "canlı çalarken tepki verseydi" and noted economic access difficulties; no effect size applies.
 
@@ -55,7 +55,7 @@ Qualitative findings from participant interviews and diaries in the weaknesses (
 
 Yakup Aksoy. (2026). Yapay zekâ, yapay zekâ söyle bana: Keman eğitiminde yapay zekâ destekli geri bildirimin entonasyona etkisine yönelik bir model çalışması. Online Journal of Music Sciences, 11(2). https://doi.org/10.31811/ojomus.1897062
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Same qualitative dataset; the discussion also notes ChatGPT's wrong string name ("Si teli") was listed among weaknesses and that the interface warns "ChatGPT hata yapabilir. Önemli bilgileri kontrol edin". No effect size applies.
 

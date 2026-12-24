@@ -14,7 +14,7 @@ sources:
     title: "Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C. (2018). The Effectiveness of Direct Instruction Curricula: A Meta-Analysis of a Half Century of Research. *Review of Educational Research, 88*(4), 479-507. [doi:10.3102/0034654317751919](https://doi.org/10.3102/0034654317751919)"
     author: "Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C."
     q: 4
-    i: "?"
+    i: 2
     n: 328 studies / ~4,000 effects
     kind: quant-synthesis
     rigour: "?"
@@ -27,11 +27,11 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Direct instruction improves learning outcomes -->
 
-Explicit, teacher-led instruction — clear objectives, modeling, guided practice with feedback, and independent practice — produces stronger learning outcomes than discovery-only approaches, particularly for novices and structured domains.
+The finding concerns Direct Instruction in the Engelmann–Becker tradition, not explicit or teacher-led instruction in general. In three fifths of the studies the comparison was the school's usual programme, and most effects came from students in Grade 3 or younger.
 
 ## Subclaims
 
-`q4 i?` A meta-analysis of half a century of research on Direct Instruction curricula finds positive estimated effects on academic, ability and affective outcomes across reading, math, language and spelling, all statistically significant except results from metaregressions involving affective outcomes. [→ Stockard et al. 2018](#stockard-et-al-2018)
+`q4 i2` A meta-analysis of half a century of research on Direct Instruction curricula finds positive estimated effects on academic, ability and affective outcomes across reading, math, language and spelling, all statistically significant except results from metaregressions involving affective outcomes. [→ Stockard et al. 2018](#stockard-et-al-2018)
 
 ## Evidence
 
@@ -39,9 +39,9 @@ Explicit, teacher-led instruction — clear objectives, modeling, guided practic
 
 Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C. (2018). The Effectiveness of Direct Instruction Curricula: A Meta-Analysis of a Half Century of Research. *Review of Educational Research, 88*(4), 479-507. [doi:10.3102/0034654317751919](https://doi.org/10.3102/0034654317751919)
 
-`q4 · meta-analysis (328 studies, 413 study designs)` · `i? · described as moderate to large; no pooled effect size in the abstract` · `n=328 studies / ~4,000 effects` · `quant-synthesis · r?`
+`q4 · meta-analysis (328 studies, 413 study designs)` · `i2 · average effect 0.54, 95% CI 0.49 to 0.59; 0.60 after adjustment` · `n=328 studies / ~4,000 effects` · `quant-synthesis · r?`
 
-Quantitative mixed models pooled literature from 1966–2016 on curricula built on Engelmann's Direct Instruction model (explicit, scripted, teacher-led sequences with modeling, guided and independent practice), covering reading, math, language, spelling and other academic subjects as well as ability measures, affective outcomes, and teacher/parent views. Every estimated effect was positive and statistically significant except affective-outcome metaregressions; effects were "educationally significant, moderate to large when using the traditional psychological benchmarks," held up during maintenance, and grew larger with more program exposure.
+Quantitative mixed models pooled literature from 1966–2016 on curricula built on Engelmann's Direct Instruction model (explicit, scripted, teacher-led sequences with modeling, guided and independent practice), covering reading, math, language, spelling and other academic subjects as well as ability measures, affective outcomes, and teacher/parent views. Every estimated effect was positive and statistically significant except affective-outcome metaregressions; effects were "educationally significant, moderate to large when using the traditional psychological benchmarks," showed little decline during maintenance, and were larger for academic subjects with more program exposure. The average effects were 0.51 for reading, 0.55 for math, 0.54 for language, 0.66 for spelling and 0.33 for affective outcomes. Study designs varied, and only some assigned students at random.
 
 ## Studies bearing on this claim
 

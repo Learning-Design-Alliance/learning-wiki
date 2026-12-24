@@ -66,4 +66,4 @@ Problems in the article itself, found on checking this page against it: The corr
 ## Related Claims
 - [Specific IC training shortened standardized procedural time on the trained intravenous cannulation task, with a large group effect](trained-procedure-spt-group-effect.md) — related
 - [Virtual-reality simulator training alone failed to show significant transfer to in vivo porcine suturing in a cited prior randomized trial, contrasting with the present physical-simulator findings](vr-simulator-training-no-transfer-porcine-suturing.md) — related
-- [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — related
+- [A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified](vr-training-transfer-unconfirmed.md) — related

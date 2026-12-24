@@ -46,7 +46,7 @@ Manikin-based two-minute CPR cycle assessment of 80 students immediately after A
 
 
 ## Related Claims
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Gaza doctors and nurses show significant BLS knowledge gaps in resuscitation sequence, compression depth, advanced-airway ventilation and choking response](gaza-hcw-bls-knowledge-gaps.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
 - [Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related

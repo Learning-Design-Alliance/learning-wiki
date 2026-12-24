@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6963-10-72"
     title: "Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72"
     author: Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Coping measured by the Ways of Coping subscales for problem-solving, seeking support, and escape-avoidance showed no significant pre-post change in the full sample. [→ Maunder Robert G 2010](#maunder-robert-g-2010)
+`q1 i?` Coping measured by the Ways of Coping subscales for problem-solving, seeking support, and escape-avoidance showed no significant pre-post change in the full sample. [→ Maunder Robert G 2010](#maunder-robert-g-2010)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Intention-to-treat paired t-test analysis of all course starters on the three Ways of Coping subscales (alphas 0.76, 0.77, 0.73). "did not change over the course"; Table 3 prints p = 0.95 (problem-solving), p = 0.40 (seeking support), p = 0.06 (escape-avoidance).
 

@@ -45,7 +45,7 @@ Narrative review of DGBL research: the article reports that findings are mixed, 
 
 
 ## Related Claims
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](prior-math-ability-mixed-moderator.md) — related
 - [Prior research on educational computer games shows mixed effects on cognitive and academic achievement outcomes](mixed-prior-evidence-games-cognitive-gains.md) — a broader claim this one bears on
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related
 - [A meta-analysis of 17 studies finds digital games have a small overall weighted effect (d = 0.37) on mathematics learning, with effect sizes varying widely across studies](dgbl-mathematics-meta-analysis-d-037.md) — related

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Emotion Labeling Improves Regulation
+title: "Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear"
 status: review
 generated:
   by: claude/unspecified
@@ -21,13 +21,13 @@ sources:
     rigour: 2
 ---
 
-# Emotion Labeling Improves Regulation
+# Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=88 (22 per group)
 > **Currency** · newest study 2012 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
-Putting feelings into words — naming an emotional state with a specific label — helps learners understand and manage that state, supporting self-regulation during learning.
+Tested with spider-fearful adults facing a live tarantula, not with learners during study.
 
 ## Subclaims
 
@@ -41,7 +41,7 @@ Kircanski, K., Lieberman, M. D., & Craske, M. G. (2012). Feelings into words: Co
 
 `q3 · randomized between-subjects experiment (not pre-registered)` · `i2 · medium-to-large effect, d=0.64–0.85 at 1-week follow-up` · `n=88 (22 per group)` · `causal · r2`
 
-88 spider-fearful adults (undergraduates and community members, 82% female) were randomly assigned to one of four groups (22 each) during repeated live-exposure trials to a tarantula: affect labeling (describing the feared stimulus and one's reactions using negative-emotion words), reappraisal, distraction, or exposure alone. At a one-week follow-up, the affect-labeling group showed a significantly larger drop in skin conductance response (a physiological arousal measure) than the reappraisal group (*d* = 0.85, *p* = .005), the distraction group (*d* = 0.74, *p* = .017), and the exposure-alone group (*d* = 0.64, *p* = .044); a contrast comparing labeling against all other groups combined was significant (*p* = .004). Labeling also showed marginally greater behavioral approach toward the spider than distraction (*d* = 0.59, *p* = .054) at the same follow-up. However, the affect-labeling group did **not** differ from the other groups in self-reported fear at any test occasion — the benefit showed up only in the physiological and (marginally) behavioral measures, not in what participants said they felt. In a bivariate correlation across the three verbalizing groups (labeling, reappraisal, distraction), a greater percentage of anxiety and fear words in participants' sentences was associated with greater reduction in skin conductance from the immediate to the one-week posttest (*r* = −.288, *p* = .019); this is a correlation and does not by itself show that word use caused the reduction.
+88 spider-fearful adults (undergraduates and community members, 82% female) were randomly assigned to one of four groups (22 each) during repeated live-exposure trials to a tarantula: affect labeling (describing the feared stimulus and one's reactions using negative-emotion words), reappraisal, distraction, or exposure alone. The groups did not differ significantly in skin conductance change from the pretest to the immediate posttest. From the immediate posttest to the one-week follow-up, the affect-labeling group showed a significantly larger drop in skin conductance response (a physiological arousal measure) than the reappraisal group (*d* = 0.85, *p* = .005), the distraction group (*d* = 0.74, *p* = .017), and the exposure-alone group (*d* = 0.64, *p* = .044); a contrast comparing labeling against all other groups combined was significant (*p* = .004). Labeling also showed marginally greater behavioral approach toward the spider than distraction (*d* = 0.59, *p* = .054) at the same follow-up. However, the affect-labeling group did **not** differ from the other groups in self-reported fear at any test occasion — the benefit showed up only in the physiological and (marginally) behavioral measures, not in what participants said they felt. In a bivariate correlation across the three verbalizing groups (labeling, reappraisal, distraction), a greater percentage of anxiety and fear words in participants' sentences was associated with greater reduction in skin conductance from the immediate to the one-week posttest (*r* = −.288, *p* = .019); this is a correlation and does not by itself show that word use caused the reduction.
 
 ## Discussion
 

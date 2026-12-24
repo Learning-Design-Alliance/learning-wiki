@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1097/SLA.0000000000006692"
     title: "Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692"
     author: Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1097/SLA.0000000000006692"
     title: "Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692"
     author: Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Gentleness was the strongest predictive OSATS element for grade B/C DGE (AUC 0.719, P < 0.001). [→ Zwart Maurice J.W. 2025](#zwart-maurice-jw-2025)
-`q3 i?` An adjusted OSATS score comprising only the significant elements showed a higher predictive value for DGE than the complete OSATS score (AUC 0.713 vs 0.668). [→ Zwart Maurice J.W. 2025 (2)](#zwart-maurice-jw-2025-2)
+`q2 i?` Gentleness was the strongest predictive OSATS element for grade B/C DGE (AUC 0.719, P < 0.001). [→ Zwart Maurice J.W. 2025](#zwart-maurice-jw-2025)
+`q2 i?` An adjusted OSATS score comprising only the significant elements showed a higher predictive value for DGE than the complete OSATS score (AUC 0.713 vs 0.668). [→ Zwart Maurice J.W. 2025 (2)](#zwart-maurice-jw-2025-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Receiver operator analysis of individual OSATS elements in the 192-video cohort. "Gentleness (AUC: 0.719, P < 0.001)", "instrument handling (AUC: 0.595, P = 0.043)", "tissue exposure (AUC: 0.625, P = 0.009)", and the "summary score (AUC: 0.665, P < 0.001)" significantly predicted grade B/C DGE.
 
@@ -55,9 +55,9 @@ Receiver operator analysis of individual OSATS elements in the 192-video cohort.
 
 Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Sensitivity analysis restricting the OSATS to its significant elements. The "adjusted OSATS score ... revealed a higher predictive value for DGE compared with the complete OSATS score (AUC: 0.713, P < 0.001 vs 0.668, P < 0.001, respectively)".
+Sensitivity analysis restricting the OSATS to its significant elements, chosen and tested in the same 192 patients. The "adjusted OSATS score ... revealed a higher predictive value for DGE compared with the complete OSATS score (AUC: 0.713, P < 0.001 vs 0.668, P < 0.001, respectively)".
 
 > "The adjusted OSATS score comprised of significantly predictive OSATS elements from the current study (gentleness, instrument handling, tissue exposure, and summary score), revealed a higher predictive value for DGE compared with the complete OSATS score (AUC: 0.713, P < 0.001 vs 0.668, P < 0.001, respectively)."
 

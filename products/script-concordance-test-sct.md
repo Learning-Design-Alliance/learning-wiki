@@ -34,7 +34,7 @@ The Script Concordance Test, developed by Charlin and colleagues, is a medical-e
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](../claims/sct-performance-improves-after-tbl-clinical-reasoning.md) [+M]
 - [A script concordance test developed for first-year DPT students achieves satisfactory internal consistency (Cronbach's alpha 0.74)](../claims/sct-dpt-first-year-cronbach-alpha-074.md) [+M]
 - [The SCT significantly differentiates first-year DPT students from an experienced physical therapist reference panel, with the panel scoring higher](../claims/sct-differentiates-students-reference-panel.md) [+M]
-- [SCT scores for acute-abdomen clinical reasoning reached acceptable reliability (Cronbach's α > 0.75) with every scoring method except single best answer](../claims/sct-acute-abdomen-reliability-acceptable-except-sba.md) [+M]
+- [A script concordance test on the acute abdomen was more reliable with aggregate or distance scoring (Cronbach's α 0.75 to 0.79) than with single-best-answer scoring (0.68)](../claims/sct-acute-abdomen-reliability-acceptable-except-sba.md) [+M]
 - [Medical students' SCT scores fell more than three expert standard deviations below the expert mean, clearly differentiating students from experts](../claims/sct-students-three-expert-sd-below-experts.md) [+M]
 
 ## Related Products and Programmes

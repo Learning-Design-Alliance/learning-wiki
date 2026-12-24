@@ -53,7 +53,6 @@ The review's synthesis of reliability findings across included primary studies r
 - [Few procedural skills assessment tools for medical students report reliability figures, and those reported range from 0.65 to 0.93](limited-reliability-procedural-tools-kappa-range.md) — related
 - [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](inter-rater-reliability-writing-scores.md) — related
 - [Reliability of the modified Angoff procedure increases as the number of raters increases for both faculty and LLM panels](angoff-reliability-increases-with-rater-number.md) — a narrower finding that bears on this claim
-- [The pediatric SCT instrument with aggregate scoring showed good-to-excellent inter-rater reliability and acceptable internal consistency](sct-aggregate-scoring-reliability-pediatric-topics.md) — related
 - [Two independent Angoff panels from different Swedish universities rate licensure exam items consistently (ρ ≥ 0.70) with no significant differences](angoff-inter-panel-consistency-across-institutions.md) — a narrower finding that bears on this claim
 - [The R-OSATS dry lab assessment tool shows construct validity, and a minimum competence benchmark of 14 per drill was set using modified Angoff and contrasting-groups methods](r-osats-construct-validity-benchmark-14.md) — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related

@@ -44,7 +44,7 @@ Replace group-based PBL with individualized non-linear slide deck assessments th
 
 - [Female students outperformed males in non-linear PBL in one of five years, with no difference in the other four](../claims/gender-differences-non-linear-pbl-one-year-only.md) [~W]
 - [Overall module grades showed no significant difference across five academic years of non-linear PBL use](../claims/module-grades-stable-across-five-years.md) [+W]
-- [Non-linear PBL grades comparable to essays and oral presentations but lower than online quizzes](../claims/non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) [~W]
+- [Grades on non-linear PBL assessments did not differ significantly from grades on essays or oral presentations, and were lower than grades on online quizzes](../claims/non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) [~W]
 
 ## Related Strategies
 

@@ -38,8 +38,7 @@ The authors implemented numerous in-session activities to make pharmacology enga
 
 ## Claims
 
-- [Student satisfaction with pharmacology content on the AAMC Graduate Questionnaire showed an upward trend from 2015 that continued to increase after the 2017 curriculum redesign](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+W]
-- [Pharmacology assessment items written under the integrated flipped case-based curriculum showed significantly higher item difficulty than legacy items while maintaining item discrimination](../claims/integrated-curriculum-higher-item-difficulty.md) [+W]
+- [After a move to an integrated, flipped, case-based curriculum, medical students answered a larger share of pharmacology exam items correctly than under the earlier lecture curriculum (0.84 vs 0.77), with item discrimination unchanged](../claims/integrated-curriculum-higher-item-difficulty.md) [+W]
 
 ## Related Strategies
 

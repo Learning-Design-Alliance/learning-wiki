@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Novices' median total procedure time fell from 561 s to 216 s from pre-test to post-test in the novice group after self-training (p = 0.002)"
-description: "Novices' median total procedure time fell from 561 s to 216 s from pre-test to post-test in the novice group after self-training (p = 0.002)"
+title: "Eight novice bronchoscopists' median procedure time on a simulator was 561 s before self-training and 216 s after it (p = 0.002), with no untrained comparison group"
+description: "Eight novice bronchoscopists' median procedure time on a simulator was 561 s before self-training and 216 s after it (p = 0.002), with no untrained comparison group"
 id: self-training-halves-novice-procedure-time
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1304-1"
     title: "Veaudor Martin, Gérinière Laurence, Souquet Pierre-Jean, Druette Loïc, Martin Xavier, Vergnon Jean-Michel, Couraud Sébastien. (2018). High-fidelity simulation self-training enables novice bronchoscopists to acquire basic bronchoscopy skills comparable to their moderately and highly experienced counterparts. BMC Medical Education. https://doi.org/10.1186/s12909-018-1304-1"
     author: Veaudor Martin, Gérinière Laurence, Souquet Pierre-Jean, Druette Loïc, Martin Xavier, Vergnon Jean-Michel, Couraud Sébastien
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Novices' median total procedure time fell from 561 s to 216 s from pre-test to post-test in the novice group after self-training (p = 0.002)
+# Eight novice bronchoscopists' median procedure time on a simulator was 561 s before self-training and 216 s after it (p = 0.002), with no untrained comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Novices' median total procedure time on the simulator fell significantly from 561 s (IQR = 134) to 216 s (IQR = 257) after self-training (p = 0.002). [→ Veaudor Martin 2018](#veaudor-martin-2018)
+`q1 i?` Novices' median total procedure time on the simulator fell significantly from 561 s (IQR = 134) to 216 s (IQR = 257) after self-training (p = 0.002). [→ Veaudor Martin 2018](#veaudor-martin-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Veaudor Martin, Gérinière Laurence, Souquet Pierre-Jean, Druette Loïc, Martin Xavier, Vergnon Jean-Michel, Couraud Sébastien. (2018). High-fidelity simulation self-training enables novice bronchoscopists to acquire basic bronchoscopy skills comparable to their moderately and highly experienced counterparts. BMC Medical Education. https://doi.org/10.1186/s12909-018-1304-1
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pre-post comparison of the eight novices' simulator procedure times before and after self-training; the article calls the reduction remarkable, with median procedure time "reduced by more than 50%". No effect size printed.
+Pre-post comparison of eight novices' simulator procedure times before and after self-training, on the same exercise and with no untrained group; 22 novices were invited and only these eight finished; the article calls the reduction remarkable, with median procedure time "reduced by more than 50%". No effect size printed.
 
 > "The median total procedure time fell from 561 s (IQR = 134) in ev-A to 216 s (IQR = 257) in ev-A-bis (p = 0.002) (Fig. 2)."
 

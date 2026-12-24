@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students preferred face-to-face delivery over virtual delivery for both CBL and GBL
-description: Students preferred face-to-face delivery over virtual delivery for both CBL and GBL
+title: "After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact"
+description: "After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact"
 id: face-to-face-preferred-over-virtual
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students preferred face-to-face delivery over virtual delivery for both CBL and GBL
+# After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -37,7 +37,7 @@ Amini Mahtab, Amini Shahideh, Alizadeh Maryam. (2026). Flipped classroom showdow
 
 `q1 · i?` · `causal · r2`
 
-Open-ended questionnaire responses on strengths, weaknesses and suggestions in the randomized comparison; respondents felt working virtually was not as effective as learning face-to-face, and CBL discussion time was limited.
+Open-ended questionnaire responses on strengths, weaknesses and suggestions in the randomized comparison; both groups were taught entirely online, so no face-to-face version was compared. Respondents felt working virtually was not as effective as learning face-to-face, and CBL discussion time was limited.
 
 > "Hence, all the groups preferred face-to-face contact because of better group dynamics and improved communication."
 

@@ -43,7 +43,7 @@ An alternate assessment in which student portfolios—a purposeful and systemati
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [A body of work standard setting process produced classification agreement rates ranging from 71% to 97% for an alternate portfolio assessment](../claims/body-of-work-agreement-rates-71-97.md) [+W]
-- [A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers](../claims/mean-classification-cut-score-method-robust.md) [+W]
+- [In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means](../claims/mean-classification-cut-score-method-robust.md) [+W]
 
 ## Related Elements
 - 

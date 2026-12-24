@@ -50,7 +50,7 @@ The brief reports, citing Robinson (2010), that "Spanish–English bilinguals pe
 ## Related Claims
 
 - [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end](spanish-home-use-does-not-limit-english-learning.md) — related
+- [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](spanish-home-use-does-not-limit-english-learning.md) — related
 - [English and Spanish MAP Growth Reading scales were statistically linked via a bilingual group design despite measuring similar but not identical constructs](spanish-english-reading-scale-linking-bilingual-group-design.md) — related
 - [Situated perspective explains Latino students' mathematical meaning-making in bilingual classrooms better than a discontinuity model (review reports Moschkovich, 1996)](situated-perspective-bilingual-math-meaning.md) — related
 - [English Learner classification in kindergarten negatively impacts teachers' perceptions of students' academic abilities, with a reduced negative effect in bilingual classroom settings](el-classification-negative-teacher-perceptions.md) — related

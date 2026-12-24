@@ -46,5 +46,5 @@ Pearson correlation analysis between individual principle scores and cognitive/m
 
 ## Related Claims
 - [Total adherence to instructional design principles does not correlate with learning outcomes, mental effort, or motivational variables](principle-adherence-no-correlation-with-outcomes.md) — a broader claim this one bears on
-- [Task sequence effects on mental effort reverse between learning phase and transfer test](effort-reversal-learning-versus-transfer-phase.md) — related
+- [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
 - [Most students' self-regulated task selections match instructional design principles, with the simple-to-complex principle least often fully applied](task-selections-match-instructional-design-principles.md) — related

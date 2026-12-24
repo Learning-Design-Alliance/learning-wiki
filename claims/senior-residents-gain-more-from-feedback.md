@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-06090-x"
     title: "Tee Yu-San, Cheng Chi-Tung, Li Pei-Hua, Hsieh Ming-Ju, Liao Chien-Hung, Fu Chih-Yuan. (2024). Optimizing modern surgical simulation through instructor feedback – insights from a retrospective observational study in a tertiary hospital. BMC Medical Education. https://doi.org/10.1186/s12909-024-06090-x"
     author: Tee Yu-San, Cheng Chi-Tung, Li Pei-Hua, Hsieh Ming-Ju, Liao Chien-Hung, Fu Chih-Yuan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After instructor feedback, the senior group's median LapSim score rose from 52.0 to 77.0 (nearly 50%), while the junior group's improvement was less than 10% (90.0 to 97.0), with different tasks per group. [→ Tee Yu-San 2024](#tee-yu-san-2024)
+`q1 i?` After instructor feedback, the senior group's median LapSim score rose from 52.0 to 77.0 (nearly 50%), while the junior group's improvement was less than 10% (90.0 to 97.0), with different tasks per group. [→ Tee Yu-San 2024](#tee-yu-san-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Tee Yu-San, Cheng Chi-Tung, Li Pei-Hua, Hsieh Ming-Ju, Liao Chien-Hung, Fu Chih-Yuan. (2024). Optimizing modern surgical simulation through instructor feedback – insights from a retrospective observational study in a tertiary hospital. BMC Medical Education. https://doi.org/10.1186/s12909-024-06090-x
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Prefeedback–postfeedback paired comparison of median LapSim scores from the retrospective training program; juniors (n = 17) performed pattern cutting, seniors (n = 15) performed laparoscopic appendectomy. The article prints only descriptive medians and IQRs; the Wilcoxon signed rank test result is not printed for this contrast, so no effect size is reported.
 

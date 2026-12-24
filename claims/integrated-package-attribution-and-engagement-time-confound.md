@@ -67,4 +67,4 @@ Authors' interpretive statement in the Discussion, not a measured comparison. Th
 ## Related Claims
 - [The flipped classroom plus 3D simulation group scored significantly higher on a blinded practical skill assessment in neuraxial anesthesia than the lecture-based control group](flipped-3d-simulation-higher-practical-skill-scores.md) — related
 - [The observed effects reflect the combined educational package, not the BOPPPS-CBL model itself, because instructor identity was confounded with group and dosage was unequal](instructor-confounding-unequal-dosage-limit-package-interpretation.md) — related
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — related
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — related

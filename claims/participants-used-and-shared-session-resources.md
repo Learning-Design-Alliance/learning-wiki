@@ -45,4 +45,4 @@ Post-series survey of 228 respondents (7.5% response rate) with open-ended respo
 
 
 ## Related Claims
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related

@@ -45,8 +45,8 @@ Same Wilcoxon rank-sum comparison of simulation (N = 64) versus control (N = 26)
 
 
 ## Related Claims
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
-- [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [Role-play scores for history-taking and physical examination did not track next-day patient-encounter scores when the complaint was the same (13 students), though communication scores did](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — reports the opposite

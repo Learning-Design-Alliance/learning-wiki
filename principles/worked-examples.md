@@ -164,7 +164,7 @@ The authors recommend assigning worked-example type by prior knowledge: "by appl
 
 ## Claims
 
-- [Solving practice problems invested less mental effort than contrasting or erroneous examples, contrary to the worked-example-effect hypothesis](../claims/practice-problems-lower-mental-effort.md) [-W]
+- [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](../claims/practice-problems-lower-mental-effort.md) [-W]
 - [Worked examples did not significantly increase self-explanation quality compared to problem-solving; both groups generated self-explanations of similar quality](../claims/worked-examples-no-self-explanation-quality-advantage.md) [-W]
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](../claims/worked-examples-no-improvement-knowledge-application.md) [-W]
 - [Erroneous examples and problem solving do not differ significantly on an immediate posttest](../claims/erroneous-examples-no-immediate-difference.md) [~W]

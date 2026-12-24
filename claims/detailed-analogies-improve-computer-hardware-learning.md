@@ -42,7 +42,7 @@ One Factor ANCOVA on pre-/post-test scores of 86 volunteers split into control (
 > "Moreover, there was a significant difference between the elaborate analogy used for computer hardware learning and the posttest, F(1-83) = 34.14 (sig. = 0.00), p < 0.05, as shown in Table 4. It was 61.97 % for the control group and 84.18 % for the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: the female and male post-test means (57.18 and 55.92; 73.12 and 82.22) cannot average to the printed totals of 61.97 and 84.18; they give about 56.4 and 78.8, which also fit the ANCOVA sums of squares. The direction and size of the difference hold.
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

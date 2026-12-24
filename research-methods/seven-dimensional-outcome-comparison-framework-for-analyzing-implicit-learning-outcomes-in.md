@@ -29,8 +29,7 @@ The article develops and applies a comparison framework that identifies characte
 
 ### Claims
 - [Engineering physics exam questions demand more approach selection or synthesis while Technology questions often prescribe a specific approach](../claims/engineering-physics-questions-higher-scaffolding-autonomy.md) [+W]
-- [Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence](../claims/exam-questions-capped-at-apply-and-standardized-analysis.md) [+W]
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](../claims/framework-scoring-high-consistency-physics.md) [+W]
+- [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](../claims/exam-questions-capped-at-apply-and-standardized-analysis.md) [+W]
 - [No significant differences between Engineering and Technology exam questions in novelty and level of communication](../claims/no-significant-difference-novelty-communication.md) [+W]
 - [Technology programs examine discipline-related physics topics at higher cognitive levels within a disciplinary context](../claims/technology-programs-discipline-specific-physics-emphasis.md) [+W]
 - [Variation among Engineering programs is as large as variation between Engineering and Technology programs](../claims/within-sector-variability-rivals-between-sector.md) [+W]
@@ -69,8 +68,7 @@ The article develops and applies a comparison framework that identifies characte
 ### Claims
 
 - [Engineering physics exam questions demand more approach selection or synthesis while Technology questions often prescribe a specific approach](../claims/engineering-physics-questions-higher-scaffolding-autonomy.md) [+W]
-- [Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence](../claims/exam-questions-capped-at-apply-and-standardized-analysis.md) [+W]
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](../claims/framework-scoring-high-consistency-physics.md) [+W]
+- [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](../claims/exam-questions-capped-at-apply-and-standardized-analysis.md) [+W]
 - [No significant differences between Engineering and Technology exam questions in novelty and level of communication](../claims/no-significant-difference-novelty-communication.md) [+W]
 - [Technology programs examine discipline-related physics topics at higher cognitive levels within a disciplinary context](../claims/technology-programs-discipline-specific-physics-emphasis.md) [+W]
 - [Variation among Engineering programs is as large as variation between Engineering and Technology programs](../claims/within-sector-variability-rivals-between-sector.md) [+W]

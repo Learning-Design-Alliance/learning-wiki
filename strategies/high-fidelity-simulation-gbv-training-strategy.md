@@ -44,7 +44,7 @@ The authors recommend adopting high-fidelity clinical simulation, delivered as s
 ## Claims
 
 - [Students identified presupposing, failure to generate trust, and lack of contextual analysis as aspects of their GBV scenario performance to improve](../claims/gbv-simulation-aspects-for-improvement.md) [+W]
-- [Simulated GBV video consultations increased nursing students' awareness of the GBV problem and the nursing role in detecting and addressing it](../claims/gbv-simulation-awareness-role-learning.md) [+W]
+- [Nursing students said that simulated GBV video consultations made them more aware of the GBV problem and of the nursing role in detecting and addressing it](../claims/gbv-simulation-awareness-role-learning.md) [+W]
 - [Students reported gaining non-technical skills (active listening, communication, empathy, trust-building) from simulated GBV video consultations](../claims/gbv-simulation-non-technical-skills.md) [+W]
 - [Students identified socio-emotional skills, interview technique, holistic approach, and not presupposing as skills requiring continued training for real GBV cases](../claims/gbv-simulation-skills-to-continue-training.md) [+W]
 

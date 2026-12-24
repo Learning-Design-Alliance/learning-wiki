@@ -47,7 +47,7 @@ Experiment 2: 98 undergraduates practiced under short or long contracting or fix
 ## Related Claims
 - [The pattern of diminishing returns with increasing criterion level is not attributable to a contracting ISI during practice](diminishing-returns-not-due-to-contracting-isi.md) — related
 - [First key press latencies confirm that retrieval is more difficult after longer ISIs and becomes less difficult as the number of correct retrievals increases](latency-confirms-isi-and-criterion-difficulty-assumptions.md) — related
-- [The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item](dropout-effectiveness-depends-on-interval.md) — related
+- [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — related
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
 - [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventional schedules while using significantly fewer test-restudy trials in two experiments](dropout-long-isi-similar-performance-fewer-trials.md) — related
 - [Longer interstimulus interval significantly increases conditioned response percentage](longer-isi-increases-cr-percentage.md) — related

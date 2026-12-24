@@ -38,7 +38,7 @@ The article attributes its ability to detect changes in knowledge, self-efficacy
 
 ### Claims
 
-- [Service learning participation is associated with more positive attitudes and greater willingness toward oral health practice](../claims/service-learning-improves-attitudes-willingness.md) [+W]
+- [Dental students' self-rated understanding of oral health and willingness to practise it were higher after a service learning programme](../claims/service-learning-improves-attitudes-willingness.md) [+W]
 
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): structuring the dental programme as a real service project serving vulnerable populations, with students carrying out the service and processing challenges and emotional responses in structured reflection sessions

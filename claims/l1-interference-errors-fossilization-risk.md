@@ -1,7 +1,7 @@
 ---
 type: claim
-title: L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
-description: L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
+title: "One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization"
+description: "One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization"
 id: l1-interference-errors-fossilization-risk
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
+# One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q1 i?` Most of the author's errors came from L1 interference, such as "from your behind" produced by subconscious translation from Chinese. [→ Yu Liming 1990](#yu-liming-1990)
-`q1 i?` Advanced learners are likely to fossilize at a proficiency level if content with compensatory strategies such as paraphrase or circumlocution. [→ Yu Liming 1990 (2)](#yu-liming-1990-2)
+`q1 i?` The author argues that advanced learners are likely to fossilize at a proficiency level if they are content with compensatory strategies such as paraphrase or circumlocution; this was not tested. [→ Yu Liming 1990 (2)](#yu-liming-1990-2)
 
 ## Evidence
 

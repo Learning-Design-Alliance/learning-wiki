@@ -50,10 +50,10 @@ Qualitative video-graph comparison of thematic episodes across 11 groups' transc
 
 ## Related Claims
 
-- [Groups' distribution of the four problem-solving processes deviated less from the ideal distribution (lower Gini coefficients) on scaffolded than non-scaffolded tasks](scaffolds-lower-gini-cps-process-distribution.md) — related
-- [Scaffolded ill-structured tasks elicit a higher proportion of solution-evaluation (P4) turns and a lower proportion of problem-solving (P3) turns than non-scaffolded tasks](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
+- [Engineering groups' talk was spread across four problem-solving processes closer to a predetermined ideal on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-lower-gini-cps-process-distribution.md) — related
+- [Engineering groups devoted a larger share of talk to evaluating solutions, and a smaller share to solving, on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
 - [Explicit scaffolding prompts elicited P1 (exploring) and P2 (planning) engagement at task start that groups did not show on the non-scaffolded task](scaffolds-prompt-p1-p2-engagement-at-start.md) — related
-- [Groups' final solution scores were significantly higher on the scaffolded task than the non-scaffolded task](scaffolds-higher-final-solution-scores.md) — related
+- [Engineering groups scored higher on their final solution to a scaffolded ill-structured task than to a later, different non-scaffolded one](scaffolds-higher-final-solution-scores.md) — related
 - [Practices P1, P2, P3, P4 and P7 received the highest percentages at the Redefinition level](p1-p2-p3-p4-p7-highest-redefinition-percentages.md) — related
 - [In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8](cycloid-p4-minimum-descent-time-verified.md) — related
 - [A proposed, untested theory holds that learners with lower creative self-efficacy need more scaffolding to reach equivalent creative activation (P4a)](p4a-creative-self-efficacy-scaffolding-condition.md) — related

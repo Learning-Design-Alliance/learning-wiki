@@ -37,7 +37,7 @@ A task deployed in an undergraduate introductory physics course in which student
 
 ### Claims
 
-- [Disciplinary AI interaction competencies are observable in student response artifacts and scorable with rubrics grounded in student data and expert knowledge](../claims/ai-interaction-competencies-observable-scorable.md) [+W]
+- [Rubrics built for two introductory physics tasks show how students' skill in directing and critiquing GenAI could be scored from their prompts and critiques](../claims/ai-interaction-competencies-observable-scorable.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

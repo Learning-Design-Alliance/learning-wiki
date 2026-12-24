@@ -50,7 +50,7 @@ This is the article's own summary of its case study of three students (Beverly, 
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — related
+- [In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas](disciplinary-identity-shapes-physics-connections.md) — related
 - [Two-category distinctions between describing the real world and caring about everyday physics are insufficient for life-science students' connections](two-category-distinction-insufficient.md) — a broader claim this one bears on
 - [Students may make real-world physics connections without valuing or labeling them as physics, adding complexity to interpreting attitude measures](connections-without-labeling-as-physics.md) — related
 - [A peer network, especially an engineering friend, supported a life-science student in making physics connections in social and everyday settings](peer-network-supports-everyday-physics-connections.md) — related

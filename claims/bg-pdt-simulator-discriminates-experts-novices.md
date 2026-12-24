@@ -50,4 +50,4 @@ Novice-expert comparison in the simulator with 9 novices and 8 experts, using no
 - [Hand motion tracking (ICSAD) parameters discriminated expertise in BG-PDT for the first time, with experts showing higher movement economy](icsad-motion-tracking-bg-pdt-expertise.md) — a narrower finding that bears on this claim
 - [Experts rated the low-cost BG-PDT simulator highly for fidelity and endorsed simulation-based training in ICU residency curricula](bg-pdt-simulator-high-expert-satisfaction-fidelity.md) — related
 - [Blind OSATS global rating scoring of simulator sessions showed high interrater agreement between two expert observers](osats-high-interrater-agreement-bg-pdt-simulator.md) — related
-- [The simulator was built for a fixed cost of US $30 plus US $4 per use, enabling multiple iterations per assembly](bg-pdt-simulator-cost-us30-fixed-us4-per-use.md) — related
+- [A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times](bg-pdt-simulator-cost-us30-fixed-us4-per-use.md) — related

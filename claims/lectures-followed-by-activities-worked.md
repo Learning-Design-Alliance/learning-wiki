@@ -45,6 +45,6 @@ This is the author's discussion-section reflection on the taught delivery across
 
 
 ## Related Claims
-- [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
+- [First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
 - [High school students taught with self-study followed by discussion achieved higher immediate retention and near-transfer scores than those taught with lecture followed by discussion](self-study-discussion-immediate-retention-transfer-high-school.md) — related
 - [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related

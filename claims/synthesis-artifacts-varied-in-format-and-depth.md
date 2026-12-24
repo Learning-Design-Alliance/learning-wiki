@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the graduate course, most individual synthesis artifacts remained at surface level, with format and depth varying by group and reflecting differing conceptions of synthesis
-description: In the graduate course, most individual synthesis artifacts remained at surface level, with format and depth varying by group and reflecting differing conceptions of synthesis
+title: "In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation"
+description: "In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation"
 id: synthesis-artifacts-varied-in-format-and-depth
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09463-6"
     title: "Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6"
     author: Xinran Zhu · Bodong Chen · David DeLiema
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09463-6"
     title: "Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6"
     author: Xinran Zhu · Bodong Chen · David DeLiema
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# In the graduate course, most individual synthesis artifacts remained at surface level, with format and depth varying by group and reflecting differing conceptions of synthesis
+# In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most student syntheses listed key points without integrating themes or connections, with group 2 students producing more elaborated syntheses than groups 1 and 3. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026](#xinran-zhu-bodong-chen-david-deliema-2026)
-`q2 i?` Artifact differences aligned with three survey-expressed orientations toward synthesis: aggregation, connection-building, and knowledge advancement. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026 (2)](#xinran-zhu-bodong-chen-david-deliema-2026-2)
+`q1 i?` Most student syntheses listed key points without integrating themes or connections, with group 2 students producing more elaborated syntheses than groups 1 and 3. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026](#xinran-zhu-bodong-chen-david-deliema-2026)
+`q1 i?` Survey answers showed three orientations toward synthesis (aggregation, connection-building, and knowledge advancement), which the authors suggest may explain differences between the artifacts. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026 (2)](#xinran-zhu-bodong-chen-david-deliema-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Descriptive analysis of the ten consenting students' individual synthesis artifacts in the second synthesis week. The authors report that "most syntheses remained at a surface level", with group 2 students creating more elaborate syntheses emphasizing connections across readings and peers' annotations.
 
@@ -54,7 +54,7 @@ Descriptive analysis of the ten consenting students' individual synthesis artifa
 
 Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Open-ended pre-intervention survey responses analyzed descriptively. Responses revealed three orientations, from "synthesis as aggregation" to "knowledge advancement", which the authors offer as a possible explanation for artifact differences, e.g., Sophia's keyword list versus Chloe's elaborated essay.
 

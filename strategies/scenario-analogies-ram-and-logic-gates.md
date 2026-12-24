@@ -39,7 +39,7 @@ The article gives two extended verbal analogies. For storage, a school workbench
 ## Claims
 
 - [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](../claims/detailed-analogies-improve-computer-hardware-learning.md) [+M]
-- [Most students taught with detailed analogies evaluated the technique positively, though some misinterpreted analogies](../claims/students-view-detailed-analogies-positively.md) [~M]
+- [Most students taught with detailed analogies rated the technique very good, but average-scoring students reported misunderstanding some of the analogies](../claims/students-view-detailed-analogies-positively.md) [~M]
 
 ## Related Strategies
 - Human Body Analogy Computer Hardware

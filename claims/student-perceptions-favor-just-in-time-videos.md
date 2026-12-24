@@ -45,7 +45,6 @@ End-of-rotation survey of all 22 participating students (alpha=0.97); students r
 
 
 ## Related Claims
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [First-time use of just-in-time iPod touch videos before patient encounters improves medical students' faculty-rated case presentations](first-time-mobile-video-improves-case-presentations.md) — related
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](students-prefer-flipped-video-case-format.md) — related
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related

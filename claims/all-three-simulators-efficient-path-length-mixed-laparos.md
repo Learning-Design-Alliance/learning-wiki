@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All three simulators trained the same basic laparoscopic skills efficiently, but path-length improvement did not reach significance in the LaparoS-first group
-description: All three simulators trained the same basic laparoscopic skills efficiently, but path-length improvement did not reach significance in the LaparoS-first group
+title: "Exercise time fell from entry to exit whichever of three virtual reality simulators trainees started on, but path length did not fall significantly in the LaparoS-first group"
+description: "Exercise time fell from entry to exit whichever of three virtual reality simulators trainees started on, but path length did not fall significantly in the LaparoS-first group"
 id: all-three-simulators-efficient-path-length-mixed-laparos
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05574-0"
     title: "Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan. (2024). Virtual reality simulation training in laparoscopic surgery – does it really matter, what simulator to use? Results of a cross-sectional study. BMC Medical Education 24, 589. https://doi.org/10.1186/s12909-024-05574-0"
     author: Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,20 +22,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05574-0"
     title: "Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan. (2024). Virtual reality simulation training in laparoscopic surgery – does it really matter, what simulator to use? Results of a cross-sectional study. BMC Medical Education 24, 589. https://doi.org/10.1186/s12909-024-05574-0"
     author: Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# All three simulators trained the same basic laparoscopic skills efficiently, but path-length improvement did not reach significance in the LaparoS-first group
+# Exercise time fell from entry to exit whichever of three virtual reality simulators trainees started on, but path length did not fall significantly in the LaparoS-first group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In all groups exit-exercise time was significantly reduced compared to entry, and path lengths were significantly reduced for LAP Mentor III and LapSim starters but not LaparoS starters. [→ Sparn Moritz B. 2024](#sparn-moritz-b-2024)
+`q1 i?` In all groups exit-exercise time was significantly reduced compared to entry, and path lengths were significantly reduced for LAP Mentor III and LapSim starters but not LaparoS starters. [→ Sparn Moritz B. 2024](#sparn-moritz-b-2024)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ sources:
 
 Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan. (2024). Virtual reality simulation training in laparoscopic surgery – does it really matter, what simulator to use? Results of a cross-sectional study. BMC Medical Education 24, 589. https://doi.org/10.1186/s12909-024-05574-0
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Groupwise comparison by first simulator (six participants per group) using Welch's t-test. The article reports path-length p = 0.47 for VirtaMed LaparoS, p = 0.003 for LAP Mentor III, p = 0.004 for LapSIM; time p-values 0.008, <0.001, <0.001.
 
@@ -53,7 +53,7 @@ Groupwise comparison by first simulator (six participants per group) using Welch
 
 Sparn Moritz B., Teixeira Hugo, Chatziisaak Dimitrios, Schmied Bruno, Hahnloser Dieter, Bischofberger Stephan. (2024). Virtual reality simulation training in laparoscopic surgery – does it really matter, what simulator to use? Results of a cross-sectional study. BMC Medical Education 24, 589. https://doi.org/10.1186/s12909-024-05574-0
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Authors' interpretation in the Discussion of the null path-length result for LaparoS: they attribute it to "the specific complexity of the exercises given".
 
@@ -63,6 +63,6 @@ Authors' interpretation in the Discussion of the null path-length result for Lap
 
 
 ## Related Claims
-- [Trainees' basic laparoscopic skills path length and completion time fell from entry to exit after short virtual reality simulation training on commercial simulators, regardless of training sequence, in a pre-post study with no comparison group](vrst-improves-basic-laparoscopic-skills-regardless-of-sequence.md) — a broader claim this one bears on
+- [Trainees completed basic laparoscopic exercises faster and with shorter instrument paths after short virtual reality simulation training, in a pre-post study without an untrained comparison group](vrst-improves-basic-laparoscopic-skills-regardless-of-sequence.md) — a broader claim this one bears on
 - [Improvement varied by exercise: time improved significantly in all exercises except the PVT1 knot-tying exercise, and path length improved significantly in only five of eight exercises](per-exercise-improvement-varies-pvt1-null.md) — related
 - [In all three groups, time decreased and smoothness values rose significantly from pre-test to later tests, with no significant group differences in handedness or distance between instrument tips](within-group-improvement-all-groups.md) — related

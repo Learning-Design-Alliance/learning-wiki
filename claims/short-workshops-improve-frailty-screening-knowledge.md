@@ -45,7 +45,7 @@ The review reports this finding, citing Kotsani et al., a quantitative education
 
 
 ## Related Claims
-- [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
+- [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
 - [Pharmacists have limited frailty knowledge, recognizing mainly physical aspects](pharmacists-limited-frailty-knowledge-physical-aspects.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — a broader claim this one bears on
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — related

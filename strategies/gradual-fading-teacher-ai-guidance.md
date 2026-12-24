@@ -39,7 +39,7 @@ Teachers progressively withdrew support for AI-mediated reading so students took
 
 ## Claims
 
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](../claims/ai-scaffold-fading-independent-justification.md) [+W]
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](../claims/ai-scaffold-fading-independent-justification.md) [+W]
 
 ## Related Strategies
 

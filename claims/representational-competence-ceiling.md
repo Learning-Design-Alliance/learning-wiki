@@ -49,6 +49,6 @@ Descriptive analysis of the representational competence test for IG2 and IG3 (49
 ## Related Claims
 - [Authorship scores were highly concentrated near the maximum of the rubric scale](authorship-ceiling-concentration.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher self-directed learning ability than controls, with the experimental mean near the scale ceiling](spoc-blended-package-higher-self-directed-learning.md) — related
-- [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — related
+- [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](self-constructed-fbd-correlates-with-performance.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher teaching satisfaction than controls, with a marked ceiling pattern in the experimental group](spoc-blended-package-higher-teaching-satisfaction.md) — related

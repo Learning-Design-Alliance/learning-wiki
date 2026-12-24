@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perspective taking increases the creativity of dyadic interactions
-description: Perspective taking increases the creativity of dyadic interactions
+title: "Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)"
+description: "Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)"
 id: perspective-taking-increases-dyad-creativity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Perspective taking increases the creativity of dyadic interactions
+# Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`

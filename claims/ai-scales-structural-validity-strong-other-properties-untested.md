@@ -58,7 +58,7 @@ COSMIN and GRADE-based quality assessment (Table 2) of the 16 scales; the review
 - [All 6 instruments received only moderate-quality GRADE evidence due to single-study evidence, limited cross-context validation, and absent temporal stability data](moderate-grade-evidence-ethics-teaching-instruments.md) — related
 - [Only 16% of validated measures examined construct validity; none tested criterion validity](few-measures-construct-validity-none-criterion.md) — related
 - [The HLC-N shows high internal consistency (total α = 0.958) and temporal stability (test–retest = 0.927)](hlc-n-reliability-alpha-retest.md) — related
-- [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](reliability-validity-evidence-generative-ai-teacher-scale.md) — related
+- [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](reliability-validity-evidence-generative-ai-teacher-scale.md) — related
 - [Psychometric profile of evaluation instruments: satisfactory Cronbach's alpha for most questionnaires, but criterion and construct validity data often lacking](psychometrics-evaluation-instruments.md) — a broader claim this one bears on
 - [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related
 - [There is no consensus on the most effective tool to measure leadership or teamwork, and most measurement tools have not been rigorously psychometrically validated](no-validated-consensus-leadership-measurement-tool.md) — related

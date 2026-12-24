@@ -42,7 +42,7 @@ During student-led sessions, one physician remains present to safeguard learning
 - [Peer-taught simulation leads to equivalent knowledge acquisition compared with physician-taught simulation in an emergency medicine clerkship](../claims/peer-taught-simulation-equivalent-knowledge-acquisition.md) [+W]
 - [Students rated physician-taught simulation more favorably than peer-taught simulation across attitude measures](../claims/peer-taught-simulation-lower-satisfaction.md) [-W]
 - [Peer-taught simulation reduced required physician time from nine hours to three hours per month](../claims/peer-taught-simulation-reduced-physician-time.md) [+W]
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
 
 ## Related Strategies
 - 

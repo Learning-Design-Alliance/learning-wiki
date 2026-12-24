@@ -44,7 +44,7 @@ The review's first theoretical perspective holds that linguistic comprehension d
 - [Differential Language Outcomes Small Vocabulary Grammar Moderate Narrative Listening](../claims/differential-language-outcomes-small-vocabulary-grammar-moderate-narrative-listening.md) [+M]
 - [Linguistic comprehension instruction shows no clear immediate effect on generalized reading comprehension outcomes](../claims/linguistic-comprehension-instruction-no-immediate-reading-comprehension-effect.md) [-W]
 - [Linguistic comprehension instruction shows a small immediate effect on generalized linguistic comprehension outcomes](../claims/linguistic-comprehension-instruction-small-immediate-generalized-effect.md) [+W]
-- [Vocabulary-focused programs are probably insufficient to accelerate vocabulary development and close the vocabulary gap](../claims/vocabulary-programs-insufficient-to-close-vocabulary-gap.md) [~W]
+- [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](../claims/vocabulary-programs-insufficient-to-close-vocabulary-gap.md) [~W]
 - [Reading and listening comprehension are not unitary: both consist of similar and different subskills](../claims/rc-lc-not-unitary-similar-and-different-subskills.md) [-W]
 
 ## Related Theories

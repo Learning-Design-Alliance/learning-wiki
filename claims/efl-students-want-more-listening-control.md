@@ -15,7 +15,7 @@ sources:
     resource: "http://www.ccsenet.org/elt"
     title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt"
     author: Yushan Wang
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In a questionnaire survey of two classes, about 71% of students thought they should be given more control of their own study, and 78.8% expressed this expectation on the open-ended question. [→ Wang 2010](#wang-2010)
+`q1 i?` In a questionnaire survey of two classes, about 71% of students thought they should be given more control of their own study, and 78.8% expressed this expectation on the open-ended question. [→ Wang 2010](#wang-2010)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Questionnaire survey of two intact classes of second-year non-English majors at Huaiyin Normal University. The article reports "about 71% of students thought that they should be given more control of their own study"; 78.8% expressed this on the open-ended question.
 
 > "According to the results of one questionnaire survey conducted by the researcher in two classes at Huaiyin Normal University, about 71% of students thought that they should be given more control of their own study."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the survey: the introduction says two classes answered it, the methods say it was given to the experimental group only. It also calls the listening tests both CET-4 and TOEFL papers.
 
 ## Related Claims
 - [Prior knowledge, but not interest or estimated prior knowledge, predicts use of learner control options](prior-knowledge-predicts-interactive-behavior.md) — related

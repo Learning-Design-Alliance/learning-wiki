@@ -45,7 +45,7 @@ Multivariate test-retest ANOVA on PsyCap subscales and eagerness to study in the
 
 
 ## Related Claims
-- [Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
+- [Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
 - [Conventional internship instruction alone produced no significant change in self-directed learning or academic self-efficacy over the five-week course](conventional-instruction-no-sdl-selfefficacy-change.md) — related
 - [Physical therapy self-efficacy increases during year two regardless of educational approach](pt-self-efficacy-increases-both-conditions.md) — related
 - [PBL and SDL do not differ significantly in self-efficacy, learning confidence, or academic performance gains](pbl-sdl-no-difference-self-efficacy-confidence-performance.md) — related

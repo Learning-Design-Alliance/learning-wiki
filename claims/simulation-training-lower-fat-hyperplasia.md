@@ -42,10 +42,10 @@ Adverse-outcome comparison in the 120-patient study; the trial group had "3.3% v
 > "The level of subcutaneous fat hyperplasia in the trial group was significantly lower compared to the control group (3.3% vs 15.0%; P = .027)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says patients were "randomly assigned", but describes alternate allocation (first patient to intervention, second to control) and calls the design quasi-experimental.
 
 ## Related Claims
 - [Simulation-tool training shortens the detailed teaching and mastery stages of insulin injection learning compared with traditional training](simulation-tool-shortens-insulin-injection-learning-time.md) — related
 - [First subcutaneous injection success rate is higher with simulation-tool training (73.33%) than traditional training (46.67%)](simulation-training-first-injection-success-rate.md) — related
-- [Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
+- [Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
 - [In the control group, practical-skill scores showed statistically significant pre/post differences only for subcutaneous and intramuscular injection, not for the two venous techniques](control-group-gains-limited-to-subcutaneous-intramuscular-injection.md) — related

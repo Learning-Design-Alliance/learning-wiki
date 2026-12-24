@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed
-description: Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed
+title: "Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)"
+description: "Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)"
 id: audio-visual-outperforms-audio-only-at-speed
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed
+# Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In Experiment 2, format was a significant predictor of test performance, with the audio-visual group (M = 0.56) outperforming the audio-only group (M = 0.49). [→ Ashley Chen 2024](#ashley-chen-2024)
-`q2 i?` The 2x speed audio-only group scored significantly less than the 1x speed audio-visual group (about a 12% difference), while 1x and 2x audio-visual groups did not differ significantly. [→ Ashley Chen 2024 (2)](#ashley-chen-2024-2)
+`q2 i?` The 2x speed audio-only group scored significantly less than the 1x speed audio-visual group (about a 12% difference), a contrast that differs in both format and speed, while 1x and 2x audio-visual groups did not differ significantly. [→ Ashley Chen 2024 (2)](#ashley-chen-2024-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Ashley Chen, Suchita E. Kumar, Rhea Varkhedi, Dillon H. Murphy. (2024). The Effe
 
 `q2 · i?` · `causal · r2`
 
-Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format contrast: the 2x audio-only group scored significantly less than the 1x audio-visual group (ptukey = .005), while audio-visual groups at 1x vs 2x did not differ significantly (ptukey = .606).
+Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format contrast: the 2x audio-only group scored significantly less than the 1x audio-visual group (ptukey = .005), while audio-visual groups at 1x vs 2x did not differ significantly (ptukey = .606). The article reports no post-hoc comparison of audio-visual with audio-only clips at 2x speed.
 
 > "Performance for the 2x speed audio-only group was significantly less than that of the 1x speed audio-visual group (about a 12% difference), ptukey = .005, whereas there were no significant differences in performance between the 1x and 2x speed audio-visual groups (about a 6% difference), ptukey = .606."
 
@@ -66,10 +66,10 @@ Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format co
 
 ## Related Claims
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
-- [Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
+- [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
-- [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
+- [A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
 - [Students prefer weblectures with a visible lecturer over audio and slides only](student-preference-visible-lecturer-weblectures.md) — related
 - [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](instructor-comprehension-cost-replication.md) — reports the opposite
 - [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related

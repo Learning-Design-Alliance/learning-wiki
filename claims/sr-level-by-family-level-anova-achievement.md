@@ -49,7 +49,7 @@ ANOVA/MANOVA 3 × 3 (SR level × socio-educational context level, n = 430) found
 
 ## Related Claims
 - [Self-regulation is negatively associated with academic procrastination in adolescents](self-regulation-negatively-associated-adolescent-procrastination.md) — a narrower finding that bears on this claim
-- [Socio‐emotional differentiation aligns more closely with academic achievement than with socioeconomic position across the full distribution of profiles](socio-emotional-differentiation-aligns-with-achievement-not-ses.md) — related
+- [Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation](socio-emotional-differentiation-aligns-with-achievement-not-ses.md) — related
 - [Academically resilient students (low SES, high achievement) reported higher intrinsic motivation than disadvantaged low achievers, with levels comparable to socioeconomically advantaged high achievers](resilient-students-intrinsic-motivation-comparable-to-advantaged-high-achievers.md) — related
 - [Family SES was moderately associated with academic achievement (r = 0.42) but only weakly associated with socio‐emotional skills](ses-moderately-associated-achievement-weakly-socio-emotional.md) — related
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — a narrower finding that bears on this claim

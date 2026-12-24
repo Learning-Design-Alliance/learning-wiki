@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this
-description: Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this
+title: "Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort"
+description: "Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort"
 id: death-perceived-as-failure-mitigated-by-debrief
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this
+# Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -38,7 +38,7 @@ Apara Teleireoluwa, Hogan Tom, Peterson Jennifer L H. (2024). Death of the paedi
 
 `q2 · i?` · `review · r3`
 
-Qualitative theme from the included studies, particularly Lizotte 2015, where professionals found a non-responding manikin felt 'unusual'. All participants agreed experiencing manikin death scenarios was beneficial for their training.
+Qualitative theme from the three included articles (two of them on the same trial of 42 paediatric trainees, the third a focus group of 14 paediatric nurses and doctors), particularly Lizotte 2015, where professionals found a non-responding manikin felt 'unusual'. All participants agreed experiencing manikin death scenarios was beneficial for their training.
 
 > "Reassurance from the facilitator that death of the manikin was a learning objective for the scenario and the opportunity to participate in a facilitated debrief allowed participants to work through their discomfort."
 

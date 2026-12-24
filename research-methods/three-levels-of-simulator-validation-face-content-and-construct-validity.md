@@ -28,7 +28,7 @@ The review organizes simulator validation into "different levels of validation o
 - [The review reports construct validity evidence that experts perform significantly better than intermediates and beginners on a neonatal echocardiography simulator](../claims/neonatal-echo-simulator-construct-validity.md) [+M]
 - [Surgeons and residents rate the LABOT simulator highly for realism and training usefulness](../claims/labot-high-face-and-content-validity-ratings.md) [+M]
 - [Residents outperform students on execution time and errors in the simplest laparoscopic tasks (construct validity)](../claims/labot-construct-validity-residents-outperform-students.md) [+M]
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+M]
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+M]
 
 ## Related Research Methods
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Replacing traditional seminars with standardized-patient training does not compromise factual knowledge as measured by written examination
-description: Replacing traditional seminars with standardized-patient training does not compromise factual knowledge as measured by written examination
+title: "Written examination scores did not differ significantly between medical students taught emergencies with standardized patients and those taught in traditional seminars"
+description: "Written examination scores did not differ significantly between medical students taught emergencies with standardized patients and those taught in traditional seminars"
 id: standardized-patients-no-written-exam-difference
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Herbstreit Frank, Merse Stefanie, Schnell Rainer, Noack Marcel, Dirkmann Daniel, Besuch Anna, Peters Jürgen. (2017). Impact of standardized patients on the training of medical students to manage emergencies. Medicine 96(5):e5933. https://doi.org/10.1097/MD.0000000000005933"
     author: Herbstreit Frank, Merse Stefanie, Schnell Rainer, Noack Marcel, Dirkmann Daniel, Besuch Anna, Peters Jürgen
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# Replacing traditional seminars with standardized-patient training does not compromise factual knowledge as measured by written examination
+# Written examination scores did not differ significantly between medical students taught emergencies with standardized patients and those taught in traditional seminars
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Written multiple-choice examination scores did not differ between the standardized-patient cohort (27.4 ± 2.4) and the traditional seminar cohort (27.0 ± 4.4; P = 0.341). [→ Herbstreit Frank 2017](#herbstreit-frank-2017)
+`q3 i0` Written multiple-choice examination scores did not differ between the standardized-patient cohort (27.4 ± 2.4) and the traditional seminar cohort (27.0 ± 4.4; P = 0.341). [→ Herbstreit Frank 2017](#herbstreit-frank-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Herbstreit Frank, Merse Stefanie, Schnell Rainer, Noack Marcel, Dirkmann Daniel, Besuch Anna, Peters Jürgen. (2017). Impact of standardized patients on the training of medical students to manage emergencies. Medicine 96(5):e5933. https://doi.org/10.1097/MD.0000000000005933
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 Written 30-question multiple-choice test of factual knowledge in the same randomized trial. The comparison was not significant ("P = 0.341, Cohen d: −0.123"); equivalence was not formally tested.
 

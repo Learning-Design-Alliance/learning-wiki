@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-020-09528-z"
     title: "Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z"
     author: Christian Hartmann, Tamara van Gog, Nikol Rummel
-    q: 3
+    q: 1
     i: 0
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i0` In the PF condition, neither solution quality (r = 0.10) nor quantity (r = 0.12) correlated significantly with conceptual knowledge acquisition. [→ Christian Hartmann 2021](#christian-hartmann-2021)
+`q1 i0` In the PF condition, neither solution quality (r = 0.10) nor quantity (r = 0.12) correlated significantly with conceptual knowledge acquisition. [→ Christian Hartmann 2021](#christian-hartmann-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z
 
-`q3 · i0` · `causal · r2`
+`q1 · i0` · `causal · r2`
 
 Within the PF condition (n = 55), correlations between solution attempt measures (coded 0–4 canonical components; number of solutions, M = 2.95, SD = 1.25) and conceptual knowledge were non-significant: "Neither solution quality, r(55) = 0.10, p = 0.453, nor quantity, r(55) = 0.12, p = 0.374".
 

@@ -47,7 +47,7 @@ Allensworth, Elaine M., & Clark, Kallie. (2019). Are GPAs an Inconsistent Measur
 
 `q2 · i?` · `associational · r3`
 
-Hierarchical models parallel to the HSGPA models, substituting ACT scores (n=17,753). The article reports an unstandardized "odds coefficient of 1.14" and a "negative quadratic term", so the relationship is larger among low achievers and negative among the highest achievers.
+Hierarchical models parallel to the HSGPA models, substituting ACT scores (n=17,753). The article reports an "odds coefficient of 1.14" per standard deviation of ACT score and a "negative quadratic term", so the relationship is larger among low achievers and negative among the highest achievers.
 
 > "The standardized linear term is much smaller than that of standardized HSGPA scores (0.129 vs. 0.703), with the odds of graduating increasing by 14 percent (odds coefficient of 1.14) for every standard deviation increase in ACT scores when the quadratic term equals zero."
 

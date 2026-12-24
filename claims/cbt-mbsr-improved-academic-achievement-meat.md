@@ -47,7 +47,6 @@ One-way ANOVA on the 50-item Measurement and Evaluation Academic Test (MEAT) acr
 ## Related Claims
 - [The CBT-MBSR program significantly increased mindfulness among TVET students relative to waitlist control, continuing to rise at follow-up](cbt-mbsr-increased-mindfulness-tvet.md) — related
 - [The CBT-MBSR program significantly improved subjective fitness among TVET students relative to waitlist control](cbt-mbsr-improved-subjective-fitness-tvet.md) — related
-- [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related
 - [Treatment-by-group interaction effects in the MANCOVA were significant across all three outcomes, suggesting tailored CBT-MBSR strategies were especially effective](cbt-mbsr-treatment-group-interaction-effects.md) — related
 - [MANCOVA showed a significant multivariate effect of CBT-MBSR on test anxiety, academic achievement, and well-being, with large effect sizes](cbt-mbsr-mancova-multivariate-effect.md) — related
 - [CBT improved students' school functioning — academic performance after follow-up and attendance — while pre-treatment measures showed no group differences](cbt-improves-school-functioning-attendance-grades.md) — related

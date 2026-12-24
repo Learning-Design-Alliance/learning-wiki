@@ -24,7 +24,7 @@ A longitudinal dataset from the Transition and Innovation (TRAIN) study containi
 ### Claims
 
 - [Academic orientation mediated the effect of class mean interest on subsequent individual interest in German](../claims/academic-orientation-mediates-interest-composition-german.md) [+W]
-- [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+W]
+- [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+W]
 - [Negative boredom–interest factor correlations grew stronger over the four waves, indicating increasing divergence during secondary school](../claims/boredom-interest-correlations-increase-over-waves.md) [+W]
 
 ## Related Products and Programmes

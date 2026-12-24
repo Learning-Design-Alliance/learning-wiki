@@ -23,7 +23,7 @@ A mannequin-based echocardiography simulation system that provides synthetic tra
 - **Schallware Ultrasound Simulator for echocardiography training and evaluation**: The Schallware Ultrasound Simulator is the mannequin-based echocardiography simulator this study used for both practical training and evaluation of residents. The article states it "enables the "visiting " of the cardiac anatomy in its globality with high-quality synthetic imaging in transthoracic echocardiography" for a normal heart and a variety of pathological situations. Residents practiced and were scored on five reference views, with five criteria scored from 1 (bad) to 5 (very good). (Maatouk Iyed et al. (2023))
 
 ### Claims
-- [All mannequin-based practical parameters of echocardiographic view acquisition improved significantly after training, with median view-obtaining time at or under 10 seconds](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+M]
+- [Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+M]
 
 ## Related Products and Programmes
 -

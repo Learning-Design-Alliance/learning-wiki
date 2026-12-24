@@ -38,7 +38,7 @@ This strategy operationalizes [Reflexive Noticing](../theories/reflexive-noticin
 - Teachers in school-based professional-development or intervention settings, especially where a shared "our students can't do X" narrative has become entrenched
 
 ### Target Learning Goals
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](../claims/reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) [+W]
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](../claims/reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) [+W]
 
 ### Instructions
 1. Bring concrete evidence from real classroom trials (video, pilot-unit results) to the session, prioritizing moments that surprise teachers' expectations of their students.

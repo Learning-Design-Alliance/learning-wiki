@@ -48,5 +48,5 @@ Meta-analytic scatterplot with unweighted regression lines relating alpha and ge
 - [Osce Reliability Unexplained Variability](osce-reliability-unexplained-variability.md)
 - [Generalisability coefficients for OSCEs average lower than alpha coefficients](osce-generalisability-lower-than-alpha.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related
-- [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — reports the opposite
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
+- [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — reports the opposite
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related

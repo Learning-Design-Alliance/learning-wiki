@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target
-description: Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target
+title: "Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target"
+description: "Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target"
 id: real-time-feedback-no-ventilation-improvement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target
+# Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Piñeros-Alvarez JL, Portuguez-Jaramillo NE, Urbano-Cano AL. (2026). Effect of R
 
 `q3 · i?` · `causal · r2`
 
-In the randomized study's 30:2 test, ventilation target compliance was 0% in both groups (P = .99), with median tidal volumes of "265 mL (206–390)" and "291 ml (219–373)".
+In the randomized study's 30:2 test, median ventilation target compliance was 0% in both groups (P = .99), although the feedback group could see the device's feedback during the test, with median tidal volumes of "265 mL (206–390)" and "291 ml (219–373)".
 
 > "No significant differences were found between groups in the total ventilation target: intervention group 0% (0–22.5) vs control group 0% (0–20); P = .99. Overall, the administered tidal volumes were below the recommended range in both groups: intervention group 265 mL (206–390) vs control group: 291 ml (219–373)"
 
@@ -46,7 +46,7 @@ In the randomized study's 30:2 test, ventilation target compliance was 0% in bot
 
 
 ## Related Claims
-- [Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles](real-time-feedback-improves-compression-30-2-cycles.md) — related
+- [In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback](real-time-feedback-improves-compression-30-2-cycles.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — reports the opposite
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](some-feedback-devices-reduce-compression-depth.md) — related
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](ar-cpr-training-no-improvement-over-manikin.md) — related

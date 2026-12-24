@@ -43,7 +43,6 @@ The article recommends that future CBCL studies move beyond subjective perceptio
 ## Claims
 
 - [CBCL cases designed for contextualized application of principles can function as triggers for a full clinical-radiological reasoning chain](../claims/cbcl-case-as-reasoning-chain-trigger.md) [+W]
-- [A CBCL session on spinal infection was feasible and well accepted in a Brazilian radiology residency program](../claims/cbcl-feasible-accepted-brazilian-radiology-residency.md) [+W]
 - [Participant feedback yielded four central themes: engagement, clinical reasoning development, collaborative learning, and professional relevance](../claims/cbcl-feedback-four-themes-radiology-residency.md) [+W]
 
 ## Related Strategies

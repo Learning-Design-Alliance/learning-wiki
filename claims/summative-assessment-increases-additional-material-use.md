@@ -46,6 +46,6 @@ Secondary outcome (self-reported use of additional ECG learning material) in the
 
 ## Related Claims
 - [No significant interaction between examination consequences and teaching intensity for ECG performance or study time, but a stronger summative-examination effect on additional material use under peer teaching](no-interaction-examination-consequences-teaching-intensity.md) — related
-- [Summative examinations increase the odds of correctly identifying at least three of five ECG diagnoses about five-fold compared with formative examinations](summative-assessment-increases-ecg-diagnosis-odds.md) — related
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — related
 - [Summative examinations quadruple the odds of students spending more than two hours per week on voluntary ECG self-study](summative-assessment-increases-self-study-time.md) — related
 - [Peer teaching and lectures increase learning effort: peer teaching more than quadruples the odds of over two hours weekly ECG self-study versus self-directed learning](teaching-intensity-increases-learning-effort.md) — related

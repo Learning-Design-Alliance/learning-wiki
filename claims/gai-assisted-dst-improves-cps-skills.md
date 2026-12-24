@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1186/s41239-025-00526-0"
     title: "Wei, X., Wang, L., Lee, L.-K., & Liu, R. (2025). The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study. International Journal of Educational Technology in Higher Education, 22:23. https://doi.org/10.1186/s41239-025-00526-0"
     author: "Wei, X., Wang, L., Lee, L.-K., & Liu, R."
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
@@ -31,9 +31,9 @@ sources:
 
 ## Subclaims
 
-`q3 i3` Students who employed GAI tools for DST creation achieved higher overall CPS scores than those using traditional digital tools (Photoshop, After Effects, Premiere Pro) in the same programme and teacher, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
+`q2 i3` Students who employed GAI tools for DST creation gave themselves higher overall CPS scores on a questionnaire than those using traditional digital tools (Photoshop, After Effects, Premiere Pro) in the same programme and teacher, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
 
-`q3 i2` The experimental group showed a strong within-group CPS improvement (Cohen's d = 1.18) while the control group showed a moderate improvement (Cohen's d = 0.64). [→ Wei 2025](#wei-2025)
+`q2 i2` The experimental group showed a strong within-group rise in self-rated CPS (Cohen's d = 1.18) while the control group showed a moderate rise (Cohen's d = 0.64). [→ Wei 2025](#wei-2025)
 
 ## Evidence
 
@@ -41,9 +41,9 @@ sources:
 
 Wei, X., Wang, L., Lee, L.-K., & Liu, R. (2025). The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study. International Journal of Educational Technology in Higher Education, 22:23. https://doi.org/10.1186/s41239-025-00526-0
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-ANCOVA with pretest CPS as covariate compared 30 experimental (GAI tools) vs 30 control (traditional tools) students in a 20-week randomized design. The article reports "a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)."
+ANCOVA with pretest CPS as covariate compared 30 experimental (GAI tools) vs 30 control (traditional tools) students over 20 weeks; two intact classes were assigned at random, one to each condition, and CPS was a 17-item self-report questionnaire. The article reports "a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)."
 
 > "there was a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)"
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0294340"
     title: "Howie Erin K., Perryman Kristi L., Moretta Joseph, Cameron Laura. (2023). Educational outcomes of recess in elementary school children: A mixed-methods systematic review. PLOS ONE. https://doi.org/10.1371/journal.pone.0294340"
     author: Howie Erin K., Perryman Kristi L., Moretta Joseph, Cameron Laura
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Observed on-task behavior increased following a single 25-minute recess period, without a control comparison. [→ Howie Erin K. 2023](#howie-erin-k-2023)
+`q1 i?` Observed on-task behavior increased following a single 25-minute recess period, without a control comparison. [→ Howie Erin K. 2023](#howie-erin-k-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Howie Erin K., Perryman Kristi L., Moretta Joseph, Cameron Laura. (2023). Educational outcomes of recess in elementary school children: A mixed-methods systematic review. PLOS ONE. https://doi.org/10.1371/journal.pone.0294340
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Acute pre-post experimental study (Stapp, 2018) with 12 fifth graders observed before and after a 25-minute recess; a paired test showed time on-task rose from 36.6% to 70.3%. The review notes the study "did not have a control comparison". No effect size was printed.
 
@@ -46,6 +46,6 @@ Acute pre-post experimental study (Stapp, 2018) with 12 fifth graders observed b
 
 ## Related Claims
 - [Doubling recess to two 15-minute periods was followed by increased discipline referrals but improved math achievement](doubled-recess-discipline-referrals-math-achievement.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
 - [Sustained attention, but not creativity, improved following a single recess period](sustained-attention-improves-after-single-recess.md) — related
 - [A low glycaemic load breakfast increases time on-task in young children, but the effect is short-lived and specific to the first observation period](low-gl-breakfast-on-task-shortlived.md) — related

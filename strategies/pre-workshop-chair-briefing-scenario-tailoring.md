@@ -40,7 +40,7 @@ Before each workshop, the facilitation team reviewed public materials about boar
 
 - [Health service board members rated the simulation-based training as relevant and useful, and reported behaviour change in board meetings](../claims/board-members-rated-simulation-training-useful.md) [+W]
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](../claims/simulation-effect-smaller-than-clinical-meta-analyses.md) [~W]
-- [Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)](../claims/simulation-training-communication-skills-confidence.md) [+W]
+- [After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)](../claims/simulation-training-communication-skills-confidence.md) [+W]
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](../claims/simulation-training-improved-board-meeting-processes.md) [+W]
 
 ## Related Strategies

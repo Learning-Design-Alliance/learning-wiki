@@ -153,7 +153,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 ## Claims
 
 - [The Synthesizer is expected to support uptake and action planning compared with unsynthesized feedback](../claims/synthesizer-expected-support-uptake-action-planning.md) [+W]
-- [Guided reflection was the most frequently applied individual support activity in the included interventions](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
+- [Guided reflection was the most common support activity in interventions for early-career teachers, but it was not linked to larger self-efficacy gains](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
 - [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](../claims/video-comparative-reflection-response-modification.md) [+W]
 - [The monitoring and reflection intervention had no significant effect on post-intervention academic performance](../claims/no-academic-performance-effect.md) [-W]
 - [Reflection deepens over time as students move from describing observations to intuitive evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
@@ -492,7 +492,7 @@ Purposeful reflection works when learners revisit a specific performance, decisi
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] — reflection is strongest when it helps learners evaluate progress and choose a better next move
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — putting reasoning into words can deepen understanding of what happened and why
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [~M] — beginners usually reflect better when prompts focus on process, cues, and next actions
-- [Novice designers given stepwise constructive-conflict prompts or an antagonistic agent reported reconsidering what makes a design effective more than designers who reflected without support](../claims/constructive-conflict-guidance-increases-reconsideration.md) [~W]
+- [Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support](../claims/constructive-conflict-guidance-increases-reconsideration.md) [~W]
 - [In one design report on 25 cybersecurity tabletop exercises, the authors observed that trainees consistently wanted more debriefing time than the schedule allowed](../claims/reflection-debriefing-time-underscheduled.md) [+W]
 - [Reflective methods carry inherent dangers of overanalysis and of becoming ends rather than means, and can go wrong](../claims/reflective-methods-overanalysis-limits.md) [~W]
 

@@ -45,7 +45,7 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 
 
 ## Related Claims
-- [CBL multimodal imaging teaching produced higher multimodal image analysis scores than traditional teaching in postgraduate ophthalmology residents](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on multimodal image analysis than an earlier cohort taught one imaging mode at a time](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
@@ -53,7 +53,7 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Students receiving simulation-based education rate the teaching higher than traditionally taught students for learning interest, imaging thinking, teamwork, and communication skills](sbe-higher-ratings-nontechnical-domains.md) — related
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](microskills-cptm-questionnaire-engagement.md) — related
-- [CBL multimodal imaging teaching produced higher final theoretical examination and case analysis scores than traditional teaching](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on the final theory and case analysis examinations than an earlier, traditionally taught cohort](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
 - [Students in the 3D+CBL group rated the teaching higher than the CBL group on hip fundamentals, diagnostic and treatment-planning ability, interest, willingness to communicate, and satisfaction](3d-cbl-higher-questionnaire-ratings-ddh.md) — related
 - [Interns and trainees rated the disease-teaching application positively, with overall scores above 4 of 5 across satisfaction, efficiency, learning, usability and scientific-educational domains](positive-student-evaluation-med-app-five-domains.md) — related

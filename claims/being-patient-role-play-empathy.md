@@ -46,6 +46,6 @@ In the discussion of the thematic analysis of 327 narratives, the authors state 
 
 ## Related Claims
 - [Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development](multimodal-training-role-plays-feedback-field-practice.md) — related
-- [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
+- [Learners' accounts of powerful simulation experiences credited five mechanisms for learning: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
 - [Students value role-play for interpersonal engagement and virtual patients for reducing stress and supporting reflective learning](qualitative-mechanisms-roleplay-vs-virtual-patients.md) — related
-- [Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training](simulation-larger-emotional-communication-gains.md) — related
+- [Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy](simulation-larger-emotional-communication-gains.md) — related

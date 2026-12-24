@@ -64,7 +64,7 @@ The article reports significant between-group differences on medical interviewin
 
 
 ## Related Claims
-- [Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation](ai-assisted-cbl-fc-comparable-total-study-time.md) — related
+- [Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review](ai-assisted-cbl-fc-comparable-total-study-time.md) — related
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — related
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related

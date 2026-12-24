@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Scaffolding in a handheld sensor-based vocabulary game significantly improved low-achieving EFL students' motivation and performance"
-description: "Scaffolding in a handheld sensor-based vocabulary game significantly improved low-achieving EFL students' motivation and performance"
+title: "With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study"
+description: "With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study"
 id: scaffolding-sensor-vocabulary-game-improves-low-achievers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Scaffolding in a handheld sensor-based vocabulary game significantly improved low-achieving EFL students' motivation and performance
+# With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -37,12 +37,12 @@ Yu-Ju Lan, Nian-Shing Chen, Ping Li, Scott Grant. (2015). Embodied cognition and
 
 `q2 · i?` · `causal · r?`
 
-Huang and Huang's study of embedding a scaffolding strategy in a handheld sensor-based vocabulary game for EFL students; the editorial reports that "the low-achieving students’ motivation and perfor- mance in vocabulary learning improved signiﬁcantly." No effect size is printed.
+Huang and Huang's study of embedding a scaffolding strategy in a handheld sensor-based vocabulary game for EFL students; the editorial reports that "the low-achieving students’ motivation and perfor- mance in vocabulary learning improved signiﬁcantly." The editorial gives no sample, comparison group or effect size.
 
 > "they found that with the supports of scaffolding, the low-achieving students’ motivation and perfor- mance in vocabulary learning improved signiﬁcantly."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is the special-issue editorial, not the studies: the scaffolding claim comes from Huang and Huang and the Chinese vocabulary claim from Lan, Fang, Legault and Li, each summarised in a few sentences; the original papers should be cited.
 
 ## Related Claims
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — a broader claim this one bears on

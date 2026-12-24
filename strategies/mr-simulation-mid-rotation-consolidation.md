@@ -40,7 +40,7 @@ The article presents EyelearnMR as a mid-rotation consolidation session that can
 ## Claims
 
 - [Medical students using EyelearnMR plus traditional teaching scored significantly higher on a video-based ocular motility assessment than students receiving traditional teaching alone, despite less clinical exposure time](../claims/eyelearnmr-higher-video-assessment-scores.md) [+W]
-- [All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students](../claims/eyelearnmr-full-marks-technique-portion.md) [+W]
+- [All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students](../claims/eyelearnmr-full-marks-technique-portion.md) [+W]
 - [No statistically significant difference between EyelearnMR and control groups on the examination-signs and pathology portions of the assessment](../claims/eyelearnmr-no-difference-examination-pathology.md) [~W]
 
 ## Related Patterns

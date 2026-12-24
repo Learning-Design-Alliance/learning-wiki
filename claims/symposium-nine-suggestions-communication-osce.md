@@ -45,5 +45,5 @@ Qualitative thematic analysis of data from a two-day symposium with 29 experts, 
 
 
 ## Related Claims
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [Communication competencies appear harder to assess reliably than other clinical skills, showing low inter-case and low inter-rater reliability in OSCEs](communication-osce-low-reliability-claim.md) — related

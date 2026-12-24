@@ -46,7 +46,7 @@ The chapter reports, citing Seaborn & Fels (2015) and Toda, Valle, & Isotani (20
 
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — reports the opposite
-- [PointSolutions wagering questions help keep poorly performing teams engaged in review games](wager-questions-engagement.md) — related
+- [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](wager-questions-engagement.md) — related
 - [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — reports the opposite

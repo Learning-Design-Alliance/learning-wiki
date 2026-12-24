@@ -45,9 +45,9 @@ Qualitative observation of EG students' end-of-activity drawings made without vi
 
 
 ## Related Claims
-- [Teacher-mediated learning activity with an animation film produces greater gains in Solar System knowledge than individual viewing alone in first-graders](teacher-mediated-animation-film-solar-system-gains.md) — related
+- [In a group of 13 first-graders, Solar System test scores rose more after re-watching a film with teacher-led discussion (2.11 points) than after first watching it alone (1.08 points)](teacher-mediated-animation-film-solar-system-gains.md) — related
 - [The authors selected the animation film using criteria of soundtrack, animated character, short duration, age-appropriate content, and depiction of planetary motion](animation-film-selection-criteria.md) — related
 - [Individual viewing of an animation film about the Solar System yields low knowledge gains in first-graders](individual-viewing-animation-low-gains.md) — related
-- [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](animation-information-density-single-viewing.md) — related
+- [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](animation-information-density-single-viewing.md) — related
 - [Twenty-one of 30 deaf students correctly marked where the Sun rises and sets after observation-based activities](sun-rise-set-drawing-21-of-30-correct.md) — related
 - [Human Orrery activities with 10 to 16 year old children activate and link cognitive activities about kinematics and dynamics to sensori-motor activities](human-orrery-kinematics-sensorimotor-activation.md) — related

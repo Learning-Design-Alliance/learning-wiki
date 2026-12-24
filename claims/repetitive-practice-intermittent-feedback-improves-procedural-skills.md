@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency
-description: Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency
+title: "Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback"
+description: "Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback"
 id: repetitive-practice-intermittent-feedback-improves-procedural-skills
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-015-0286-5"
     title: "Bosse Hans Martin, Mohr Jonathan, Buss Beate, Krautter Markus, Weyrich Peter, Herzog Wolfgang, Jünger Jana, Nikendei Christoph. (2015). The benefit of repetitive skills training and frequency of expert feedback in the early acquisition of procedural skills. BMC Medical Education. https://doi.org/10.1186/s12909-015-0286-5"
     author: Bosse Hans Martin, Mohr Jonathan, Buss Beate, Krautter Markus, Weyrich Peter, Herzog Wolfgang, Jünger Jana, Nikendei Christoph
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency
+# Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both the HFF and LFF groups improved significantly from T1 to T2 on binary checklist ratings (p < .001 in both groups). [→ Bosse Hans Martin 2015](#bosse-hans-martin-2015)
+`q1 i?` Both the high-frequency (HFF) and low-frequency (LFF) feedback groups scored higher at the sixth repetition (T2) than at the first independent performance (T1) on binary checklist ratings (p < .001 in both groups). [→ Bosse Hans Martin 2015](#bosse-hans-martin-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bosse Hans Martin, Mohr Jonathan, Buss Beate, Krautter Markus, Weyrich Peter, Herzog Wolfgang, Jünger Jana, Nikendei Christoph. (2015). The benefit of repetitive skills training and frequency of expert feedback in the early acquisition of procedural skills. BMC Medical Education. https://doi.org/10.1186/s12909-015-0286-5
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Within-group improvement in the randomized mannequin training study: both groups scored higher at the final sixth repetition than at the first independent performance; the article reports "both groups scored higher on binary checklist ratings compared to T1 (p < .001)". No effect size is printed.
+Within-group improvement in the randomized mannequin training study: both groups scored higher at the final sixth repetition than at the first independent performance; the article reports "both groups scored higher on binary checklist ratings compared to T1 (p < .001)". There was no group without practice, so the rise cannot be separated from other causes. At the sixth repetition the groups did not differ significantly on the checklist (p = .093), but global performance ratings were higher with high-frequency feedback (p = .004). No effect size is printed.
 
 > "At T2, both groups scored higher on binary checklist ratings compared to T1 (p < .001) with the HFF group showing higher scores at T2, although not significantly (p < .093; see Table 4)."
 

@@ -169,12 +169,12 @@ Accuracy on the treated form straight after correction, accuracy at a delay, acc
 ## Claims
 
 - [The politeness effect: learners learn better with polite instructions or feedback than with direct language forms](../claims/politeness-effect-polite-instructions-feedback.md) [~W]
-- [Most learners (85%) prefer to work through error correction on their own, with proficiency moderating help use](../claims/learners-prefer-own-error-correction-85-percent.md) [~W]
+- [In one study of computer-assisted language learning, most students (85%) worked through error correction on their own, while lower-proficiency learners made more use of system help](../claims/learners-prefer-own-error-correction-85-percent.md) [~W]
 - [More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)](../claims/students-prefer-direct-wcf.md) [+W]
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](../claims/students-prefer-focused-wcf.md) [~W]
 - [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](../claims/self-correction-improves-efl-pronunciation.md) [+W]
 - [Direct correction produces a large positive effect on learners' accurate use of English articles in delayed post-tests](../claims/direct-correction-large-delayed-effect-english-articles.md) [~W]
-- [Focused feedback targeted at a specified error type has a large beneficial effect on long-term learning, contrary to Truscott's conclusion](../claims/focused-feedback-large-beneficial-long-term-effect.md) [~W]
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [~W]
 
 ## Related Principles
 

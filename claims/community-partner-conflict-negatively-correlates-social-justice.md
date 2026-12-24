@@ -51,7 +51,7 @@ One correlational study is recorded. The correlations are moderate to large by r
 ## Related Claims
 - [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) — possibly the same claim (merge candidate)
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
-- [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
+- [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [Service-learning students with a SLAM peer mentor scored higher on posttest civic action than non-mentored students, in a non-randomised comparison](peer-mentoring-increases-civic-action-service-learning.md) — related

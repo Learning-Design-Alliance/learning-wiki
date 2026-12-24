@@ -46,6 +46,6 @@ Timing analysis in the 8-participant comparative study: no significant complexit
 
 ## Related Claims
 - [Lesson-plan sequence length increased with task complexity for both systems, with no significant between-system difference in how complexity affected sequence length](sequence-length-increases-complexity.md) — related
-- [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
+- [In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages](vats-simulator-suture-time-decrease.md) — related
 - [On the Sea Spikes 1 dVSS task, only the test group showed a significant reduction in instrument collisions across trials](sea-spikes-collision-reduction-test-group-only.md) — related
 - [In all three groups, time decreased and smoothness values rose significantly from pre-test to later tests, with no significant group differences in handedness or distance between instrument tips](within-group-improvement-all-groups.md) — related

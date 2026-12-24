@@ -46,5 +46,5 @@ Repeated confidence questionnaires across teaching and examination stages in the
 
 ## Related Claims
 - [Lecture-only students significantly overestimate their future catheterisation confidence, unlike simulator-practice and observer students](didactic-students-overestimate-future-confidence.md) — related
-- [Hands-on simulator practice (interactive teaching) yields higher urinary catheterisation scores at index examination than observation-only or lecture-only teaching](hands-on-simulator-practice-higher-index-catheter-scores.md) — related
+- [Medical students who practised on a simulator scored higher on urinary catheterisation straight after teaching than those who only observed or only had a lecture](hands-on-simulator-practice-higher-index-catheter-scores.md) — related
 - [Self-assessed clinical skills confidence correlates only weakly with objectively assessed performance, though it predicts OSCE performance better than year group or examiner allocation](self-assessed-confidence-weakly-correlates-osce-performance.md) — related

@@ -46,6 +46,6 @@ Descriptive survey results from 37 students on a 6-point Likert scale across cla
 
 ## Related Claims
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related
-- [Students rated faculty-reviewed AI-generated pharmacology feedback favourably, with median scores of 4 out of 5 across clarity, actionability, confidence and usefulness](students-rate-moderated-ai-feedback-median-4-of-5.md) — related
+- [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](students-rate-moderated-ai-feedback-median-4-of-5.md) — related
 - [Students who continued feedback conversations with ChatGPT perceived more utility in AI feedback than one-shot users](continued-ai-conversations-linked-to-perceived-utility.md) — related
 - [Individual feedback impacted perceived utility of retrieval practice only to a limited extent, and perceived utility was lower after general feedback than before it (Experiment 2)](perceived-utility-limited-impact-individual-feedback.md) — related

@@ -42,7 +42,6 @@ A three-session workshop implementing all six BOPPPS stages for pre-anesthesia c
 ### Claims
 
 - [Boppps Skill Subscale Posttest Gains](../claims/boppps-skill-subscale-posttest-gains.md) [+M]
-- [Boppps High Satisfaction](../claims/boppps-high-satisfaction.md) [+M]
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](../claims/boppps-posttest-knowledge-skills-superiority.md) [+W]
 - [Traditionally taught control students showed no significant pre-to-post gains in patient preparation or drug preparation skills](../claims/control-group-limited-skill-gains.md) [-W]
 

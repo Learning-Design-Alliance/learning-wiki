@@ -65,5 +65,4 @@ Descriptive analysis of end-activity evaluation semantic-differential ratings sh
 
 
 ## Related Claims
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Students produced 33 varied health education videos using everyday tools, with quality ranging from good to very good](thirty-three-videos-everyday-tools.md) — related

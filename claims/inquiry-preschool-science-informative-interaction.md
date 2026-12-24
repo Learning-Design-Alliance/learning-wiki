@@ -46,7 +46,7 @@ Same quasi-experimental sample of 57 preschool children. The repeated-measures a
 
 ## Related Claims
 - [Gender interacted with pre-test/post-test change in informative explorations](inquiry-preschool-science-gender-interaction.md) — related
-- [Inquiry-based preschool science intervention increased informative explorations relative to controls](inquiry-preschool-science-informative-explorations.md) — related
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — related
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](inquiry-preschool-science-uninformative-decrease.md) — related
 - [Intervention group explored more overall at post-test relative to controls](inquiry-preschool-science-overall-exploration-increase.md) — related
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — related

@@ -25,7 +25,7 @@ The article organizes its inquiry around composition effects, which "occur when 
 ### Claims
 - [Class mean mathematics achievement composition effects were smaller and less often statistically significant than in the original Flemish study, underscoring the value of conceptual replications](../claims/math-composition-effects-smaller-in-german-replication.md) [+M]
 - [Students with higher initial achievement in German benefited more from higher class mean achievement levels](../claims/german-class-mean-achievement-benefits-high-initial-achievers.md) [+M]
-- [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+M]
+- [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+M]
 
 ## Related Research Methods
 -

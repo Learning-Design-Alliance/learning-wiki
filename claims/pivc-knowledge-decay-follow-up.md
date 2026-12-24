@@ -47,7 +47,7 @@ Within-group comparison in the randomized crossover trial at two-month follow-up
 ## Related Claims
 - [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](sbe-ophthalmology-three-month-retention.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [Management competency improved by 13.5% immediately after the lecture but declined by 6% at the two-month follow-up](management-competency-gain-declines-at-follow-up.md) — related

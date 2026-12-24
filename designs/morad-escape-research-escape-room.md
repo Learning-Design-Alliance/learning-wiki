@@ -38,7 +38,6 @@ MORAD ESCAPE is a research-based escape room at Tehran University of Medical Sci
 
 ### Claims
 - [Statistics Station Highest Difficulty Discrimination](../claims/statistics-station-highest-difficulty-discrimination.md) [+M]
-- [Morad Escape Team Competency Scores](../claims/morad-escape-team-competency-scores.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

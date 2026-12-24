@@ -46,6 +46,6 @@ The article reports an experiment by Bause et al. (2018) in which 219 students i
 
 ## Related Claims
 - [A collaboration kit with joint and private multi-touch table spaces outperformed comparison groups, showing less biased communication and more collaborative processes.](multi-touch-collaboration-kit-reduced-discussion-bias.md) — related
-- [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](metacognitive-prompts-improve-collaborative-communication.md) — related
+- [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](metacognitive-prompts-improve-collaborative-communication.md) — related
 - [Two people discussing perceptual decisions can outperform the better individual, via weighted confidence sharing](group-advantage-joint-perceptual-decision-discussion.md) — related
 - [Leadership in collaborative learning is an interactional group phenomenon requiring bids to be taken up](leadership-interactional-group-phenomenon.md) — related

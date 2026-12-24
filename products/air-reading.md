@@ -25,7 +25,7 @@ Air Reading is an assessment-driven virtual tutoring programme that provides fre
 
 ### Claims
 - [Air Reading virtual tutoring significantly improved early literacy in a full-year RCT, with an effect size of +0.29 SD](../claims/air-reading-full-year-rct-positive-impact.md) [+M]
-- [High-dosage Air Reading students (56+ sessions) showed larger significant gains (ES +0.32) than low-dosage students (ES +0.26), both significant versus control](../claims/air-reading-dosage-related-to-gains.md) [+M]
+- [Air Reading students outscored controls whether they attended 56 or more tutoring sessions (ES = +0.32) or fewer (ES = +0.26)](../claims/air-reading-dosage-related-to-gains.md) [+M]
 - [Air Reading virtual tutoring significantly improved reading achievement for below-grade-level elementary students compared with business-as-usual controls (ES = +0.31)](../claims/air-reading-virtual-tutoring-improves-reading-achievement.md) [+M]
 
 ## Related Products and Programmes

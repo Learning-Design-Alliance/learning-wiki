@@ -60,6 +60,6 @@ Same technical evaluation comparing knowledge states containing code. AlgoBo 'ac
 
 ## Related Claims
 - [Correct tutoring improves AlgoBo's MCQ scores while random irrelevant conversation does not](correct-tutoring-improves-algobo-mcq-scores.md) — related
-- [The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning](no-three-way-interaction-test-question-type-transfer.md) — reports the opposite
-- [The training-by-content interaction did not vary with retention interval duration in the human experiment](no-training-retention-interval-interaction.md) — related
+- [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](no-three-way-interaction-test-question-type-transfer.md) — reports the opposite
+- [The effect of training type (practice-only or example-integrated) did not vary with the length of a short retention interval in the human experiment](no-training-retention-interval-interaction.md) — related
 - [Classroom testing benefits facts (g = 0.524), concept learning (g = 0.644), and knowledge application in problem solving (g = 0.453).](testing-benefits-facts-concepts-problem-solving.md) — related

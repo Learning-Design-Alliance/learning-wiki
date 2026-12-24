@@ -46,7 +46,7 @@ Focus group finding in the debriefing theme. Participants valued the experienced
 
 ## Related Claims
 - [Participants found the death simulation valuable and reported feeling better prepared to face patient death after the course](death-simulation-feels-better-prepared.md) — related
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](death-perceived-as-failure-mitigated-by-debrief.md) — related
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](death-perceived-as-failure-mitigated-by-debrief.md) — related
 - [The unexpected character of the confrontation with death was considered the key to the simulation's success](unexpected-death-confrontation-key-to-success.md) — related
 - [Unexpected simulated patient death evokes varying degrees of emotional distress, with the active renunciation of life-sustaining measures felt as particularly formative](simulated-death-emotional-distress-active-renunciation.md) — related
 - [Self-rated perceived self-efficacy for managing sudden-death situations rose significantly from before to after the debriefing phase of a simulation involving unexpected manikin death](debriefing-increases-pse-after-simulated-death.md) — related

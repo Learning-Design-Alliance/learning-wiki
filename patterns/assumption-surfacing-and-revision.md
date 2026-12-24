@@ -104,7 +104,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](../claims/sensemaking-approaches-varied.md) [+M]
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [~M]
 - [Latent transition analysis extracted four ability-profiles of hypothesis-based reasoning across affirmative, refuting, and irrelevant evidence](../claims/four-hbr-ability-profiles-lta.md) [~M]
-- [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](../claims/distributed-epistemic-agency-machine-authority.md) [~M]
+- [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](../claims/distributed-epistemic-agency-machine-authority.md) [~M]
 
 ## Related Patterns
 - [Peer Instruction](../patterns/peer-instruction.md): a short routine in which learners commit to an answer and revisit it after discussion. This pattern spans a unit, targets assumptions and positions rather than a single conceptual question, and ends in a produced artifact.

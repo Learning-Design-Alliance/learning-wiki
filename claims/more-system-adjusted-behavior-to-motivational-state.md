@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-015-0052-1"
     title: "du Boulay, B., & del Soldato, T. (2016). Implementation of Motivational Tactics in Tutoring Systems: 20 years on. International Journal of Artificial Intelligence in Education, 26, 170-182. https://doi.org/10.1007/s40593-015-0052-1"
     author: "du Boulay, B., & del Soldato, T."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In a brief formative evaluation, MORE adjusted its behaviour as intended, but some tactics, such as refusing requested help when confidence was adequate but independence low, were not appreciated by participants. [→ du Boulay 2016](#du-boulay-2016)
+`q1 i?` In a brief formative evaluation, MORE adjusted its behaviour as intended, but some tactics, such as refusing requested help when confidence was adequate but independence low, were not appreciated by participants. [→ du Boulay 2016](#du-boulay-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 du Boulay, B., & del Soldato, T. (2016). Implementation of Motivational Tactics in Tutoring Systems: 20 years on. International Journal of Artificial Intelligence in Education, 26, 170-182. https://doi.org/10.1007/s40593-015-0052-1
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 The authors' brief formative evaluation of MORE gathered comments from a small number of participants about their experiences. It showed the system "did indeed adjust its behavior", but the help-refusal tactic raised issues about the social rules of felicitous engagement between learner and system.
 

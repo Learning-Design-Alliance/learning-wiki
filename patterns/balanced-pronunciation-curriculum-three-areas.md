@@ -144,8 +144,8 @@ This pattern is scoped to pronunciation for intelligibility and comprehensibilit
 ## Claims
 
 - [Fluency training shows the largest intervention effect (g = 1.78) among intervention methods](../claims/fluency-training-largest-effect-chinese-children.md) [+W]
-- [Explicit reduced-forms instruction increases EFL learners' ability to produce reduced forms in their own speech, while regular instruction alone does not](../claims/reduced-forms-instruction-improves-production.md) [+W]
-- [Native-speaker raters of Arabic-accented English speech focused more on prosodic elements (stress, rhythm, intonation, speech rate, sentence melody) than on individual sounds](../claims/ns-raters-focus-on-prosodic-elements.md) [+W]
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](../claims/reduced-forms-instruction-improves-production.md) [+W]
+- [Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate](../claims/ns-raters-focus-on-prosodic-elements.md) [+W]
 - [Connected speech is a natural feature of native-speaker English that contributes to speech naturalness and intelligibility](../claims/connected-speech-naturalness-importance.md) [+W]
 - [Connected speech includes phonological processes of reduction, elision, assimilation, and contraction](../claims/connected-speech-phonological-processes.md) [+W]
 

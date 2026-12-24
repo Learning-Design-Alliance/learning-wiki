@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment
-description: Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment
+title: "Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment"
+description: "Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment"
 id: genai-scaffolded-augments-human-judgment-design-thinking
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.53761/tjse2f36"
     title: "Rana, V., Verhoeven, B., & Sharma, M. (2025). Generative AI in Design Thinking Pedagogy: Enhancing Creativity, Critical Thinking, and Ethical Reasoning in Higher Education. Journal of University Teaching and Learning Practice, 22(4). https://doi.org/10.53761/tjse2f36"
     author: "Rana, V., Verhoeven, B., & Sharma, M."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment
+# Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When integrated with pedagogical scaffolding in a design thinking course, GenAI augmented rather than replaced students' human judgment. [→ Rana 2025](#rana-2025)
+`q1 i?` In reflections written during a design thinking course with scaffolded GenAI use, students described the tools as supporting rather than replacing their own judgment. [→ Rana 2025](#rana-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Rana, V., Verhoeven, B., & Sharma, M. (2025). Generative AI in Design Thinking Pedagogy: Enhancing Creativity, Critical Thinking, and Ethical Reasoning in Higher Education. Journal of University Teaching and Learning Practice, 22(4). https://doi.org/10.53761/tjse2f36
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-Mixed-methods analysis of 112 student reflections from a 12-week undergraduate design thinking course integrating GenAI tools; the authors' headline finding is that "GenAI, when pedagogically scaffolded, augments rather than replaces human judgment." No effect size is printed.
+Mixed-methods analysis of 112 student reflections from a 12-week undergraduate design thinking course integrating GenAI tools; the authors' headline finding is that "GenAI, when pedagogically scaffolded, augments rather than replaces human judgment." There was no comparison group, and the authors note that learning gains were not assessed.
 
 > "Findings demonstrate that GenAI, when pedagogically scaffolded, augments rather than replaces human judgment."
 

@@ -100,9 +100,9 @@ This pattern is scoped to a lesson-level cycle that needs an instructor who can 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](../claims/jitt-better-newtons-third-law-understanding.md) [+M]
-- [An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course](../claims/formative-assessment-interface-increased-pst-performance.md) [+M]
+- [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](../claims/formative-assessment-interface-increased-pst-performance.md) [+M]
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](../claims/feedback-effects-emerge-by-week-three.md) [~M]
-- [Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes](../claims/qualitative-interviews-support-learning-support.md) [+M]
+- [In 23 interviews, students generally said the digital tutor supported their learning](../claims/qualitative-interviews-support-learning-support.md) [+M]
 - [Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems](../claims/evaluate-my-work-dominant-formative-usage.md) [~M]
 - [Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework](../claims/quilt-student-survey-effectiveness.md) [~M]
 

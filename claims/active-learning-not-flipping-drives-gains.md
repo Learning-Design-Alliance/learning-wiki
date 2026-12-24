@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation
-description: Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation
+title: "When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one"
+description: "When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one"
 id: active-learning-not-flipping-drives-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation
+# When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When active learning is held constant, flipping the classroom adds no measurable benefit to learning or attitudes; prior flipped-vs-lecture successes may reflect the shift to active learning. [→ Jensen Jamie L. 2015](#jensen-jamie-l-2015)
+`q2 i?` When active learning is held constant, flipping the classroom adds no measurable benefit to exam scores, scientific reasoning gains or overall attitudes; the authors propose that earlier gains of flipped classes over lectures reflect the shift to active learning. [→ Jensen Jamie L. 2015](#jensen-jamie-l-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jensen Jamie L., Kummer Tyler A., Godoy Patricia D. d. M. (2015). Improvements f
 
 `q2 · i?` · `causal · r2`
 
-Authors' interpretation of their quasi-experimental results: with the 5-E learning cycle in both conditions and only the instructor's role varied, no learning or attitudinal advantages of flipping emerged, supporting active learning as the operative causal factor.
+Quasi-experiment with two sections of a nonmajors biology course taught by the same instructor (53 nonflipped and 55 flipped students), both using the 5-E learning cycle. Unit exams, low-level and high-level final exam items and reasoning gains did not differ between sections (overall final exam 66.6% nonflipped, 67.9% flipped). There was no lecture-only section, so the authors' view that active learning drives the gains is their interpretation and was not tested directly.
 
 > "This study shows that the flipped classroom does not result in higher learning gains or better attitudes over the nonflipped classroom when both utilize an active-learning, constructivist approach."
 

@@ -50,7 +50,6 @@ SUS usability scale administered as part of the survey; the modified 10-item SUS
 - [First-time builders completed the v4.1 build in a mean of 39.1 minutes with SUS 74.6 (Good), but showed higher assembly Mental Demand than developers and tactile fragility concerns around snap-fit components](first-time-builder-v41-validation.md) — a narrower finding that bears on this claim
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related
-- [93% of students rated usability and control as important to their learning](usability-and-control-rated-important-by-93-percent.md) — related
 - [OLabX received modest System Usability Scale scores across two independent evaluation events (60.8 at ULAC, 65.83 at AUTH)](olabx-sus-scores-two-workshops.md) — related
 - [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
 - Students using Vantage reported high self-reported critical thinking engagement and usability, but were divided on enjoyment and on the quality of AI teammates — related

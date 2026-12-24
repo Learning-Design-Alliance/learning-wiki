@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery"
-description: "Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery"
+title: "The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training"
+description: "The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training"
 id: sbt-improves-valve-surgery-trainee-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery
+# The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Studies that evaluated outcomes showed significant improvement in time to completion of tasks, proportion of trainees committing technical errors, skills scores and theoretical knowledge after participation in SBT. [→ EL-Andari R 2023](#el-andari-r-2023)
+`q3 i?` The studies that measured outcomes reported significant improvement in time to completion of tasks, proportion of trainees committing technical errors, skills scores and theoretical knowledge after participation in SBT. [→ EL-Andari R 2023](#el-andari-r-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ EL-Andari R, Bozso SJ, Kang JJH, Fialka NM, Adams C, Nagendran J. (2023). Teachi
 
 `q3 · i?` · `review · r2`
 
-Systematic review (PRISMA) of PubMed and Embase to May 2022; 1322 articles screened, 67 full texts reviewed, 10 included. The review reports that "Significant improvement in surgical trainees' time to completion of tasks, number of mistakes, skills scores and theoretical knowledge" was found across the included studies.
+Systematic review (PRISMA) of PubMed and Embase to May 2022; 1322 articles screened, 67 full texts reviewed, 10 included. The review reports that "Significant improvement in surgical trainees' time to completion of tasks, number of mistakes, skills scores and theoretical knowledge" has been reported after simulation training. The authors caution that relatively few studies measured performance after training, that not all used objective measures, and that the measures differed too much to compare studies directly or pool them.
 
 > "Significant improvement in surgical trainees' time to completion of tasks, number of mistakes, skills scores and theoretical knowledge after participation in SBT has been reported.5,11,12,26–28,30,35–37"
 
@@ -49,7 +49,7 @@ Systematic review (PRISMA) of PubMed and Embase to May 2022; 1322 articles scree
 - [Flexible bronchoscopy simulation-based training improves novice trainees' skills when evaluated in a simulation setting](fb-sbt-effective-simulation-setting.md) — a narrower finding that bears on this claim
 - [In a 39-session simulation curriculum, first-year cardiothoracic residents improved their aortic valve replacement skill scores from the first to the final session](feins-39-session-sbt-avr-likert-gains.md) — a narrower finding that bears on this claim
 - [Four weeks of minimally invasive mitral valve simulation training reduced task completion time and raised skills scores for both students and residents](jebran-mimv-simulator-time-and-skills-gains.md) — a narrower finding that bears on this claim
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — a narrower finding that bears on this claim
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — a narrower finding that bears on this claim
 - [Three months of bovine-heart mitral valve repair simulation improved coaptation depth and regurgitation scores in junior and senior residents](tavlasoglu-coaptation-regurgitation-gains.md) — a narrower finding that bears on this claim
 - [In a randomized trial of robotic mitral annuloplasty training, wet-laboratory, dry-laboratory and control groups improved on time-based scores while the virtual reality group did not](valdis-robotic-sbt-group-differences.md) — related
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — a narrower finding that bears on this claim

@@ -40,7 +40,7 @@ The authors recommend design improvements for future studies of accent bias in O
 ## Claims
 
 - [OSCE checklist item scores do not differ significantly between performances with and without a non-native English accent](../claims/nnea-no-effect-osce-checklist-scores.md) [+W]
-- [OSCE global scores show no statistically significant difference by accent, though a minor non-significant increase favouring unaccented videos was observed](../claims/nnea-no-significant-effect-osce-global-scores.md) [+W]
+- [OSCE global scores did not differ significantly between videos with and without a non-native (Indian) English accent, in a pilot too small to rule out a difference](../claims/nnea-no-significant-effect-osce-global-scores.md) [+W]
 - [Inter-rater reliability of OSCE scores was fair and similar for accented and non-accented videos](../claims/osce-fleiss-kappa-fair-reliability-both-accents.md) [+W]
 - [The pattern of checklist score change from first to second video differed between examiner groups, suggesting viewing order as a possible confound](../claims/osce-video-order-effect-checklist-scores.md) [+W]
 

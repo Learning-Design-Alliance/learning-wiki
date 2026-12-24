@@ -24,7 +24,7 @@ An open-source AI-assisted bilingual geospatial visualization prototype created 
 
 ### Claims
 - [Co-design dialogue with museum educators revealed an unmet need for digital infrastructure, which students addressed with a bilingual cultural map extending the museum's spatial storytelling](../claims/museum-codesign-revealed-digital-infrastructure-need.md) [+M]
-- [The bilingual cultural map functioned as a boundary object supporting divergent interpretations across students, museum educators, and end-users without requiring semantic consensus](../claims/cultural-map-boundary-object-distributed-cognition.md) [+M]
+- [The authors of a two-student case study interpret their bilingual cultural map as a boundary object that students, museum educators and end-users can each read differently without needing to agree on its meaning](../claims/cultural-map-boundary-object-distributed-cognition.md) [+M]
 
 ## Related Products and Programmes
 -

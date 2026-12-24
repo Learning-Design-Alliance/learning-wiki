@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive strategies predict L2 writing more strongly than L1 writing
-description: Metacognitive strategies predict L2 writing more strongly than L1 writing
+title: "Metacognitive strategies had a larger predictive path to L2 writing than to L1 writing, though the difference was not tested for significance"
+description: "Metacognitive strategies had a larger predictive path to L2 writing than to L1 writing, though the difference was not tested for significance"
 id: metacognitive-strategies-stronger-predictor-l2-than-l1-writing
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11409-024-09387-w"
     title: "Wandong Xu, Xinhua Zhu. (2024). Examining metacognitive strategy use in L1 and L2 task-situated writing: effects, transferability, and cross-language facilitation. Metacognition and Learning. https://doi.org/10.1007/s11409-024-09387-w"
     author: Wandong Xu, Xinhua Zhu
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Metacognitive strategies predict L2 writing more strongly than L1 writing
+# Metacognitive strategies had a larger predictive path to L2 writing than to L1 writing, though the difference was not tested for significance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The predictive role of metacognitive strategies is more prominent in English (L2) writing than in Chinese (L1) writing. [→ Wandong Xu 2024](#wandong-xu-2024)
+`q2 i?` The predictive role of metacognitive strategies is more prominent in English (L2) writing than in Chinese (L1) writing. [→ Wandong Xu 2024](#wandong-xu-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wandong Xu, Xinhua Zhu. (2024). Examining metacognitive strategy use in L1 and L2 task-situated writing: effects, transferability, and cross-language facilitation. Metacognition and Learning. https://doi.org/10.1007/s11409-024-09387-w
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Multigroup SEM comparison of the two structural paths showed the L2 path (β = 0.41) exceeded the L1 path (β = 0.32), supporting that "metacognitive strategies afforded a more prominent predictive role in English (L2) writing than in Chinese (L1) writing".
+In a structural equation model of data from 502 Chinese undergraduates, the L2 path (β = 0.41) was larger than the L1 path (β = 0.32). No significance test of this difference is reported; the multigroup analyses compared L2 proficiency and academic major groups. The authors conclude that "metacognitive strategies afforded a more prominent predictive role in English (L2) writing than in Chinese (L1) writing".
 
 > "metacognitive strategies afforded a more prominent predictive role in English (L2) writing than in Chinese (L1) writing"
 
@@ -48,5 +48,5 @@ Multigroup SEM comparison of the two structural paths showed the L2 path (β = 0
 
 - [Metacognitive strategies directly and positively predict writing performance in both L1 and L2 task-situated writing](metacognitive-strategies-predict-l1-l2-writing-performance.md) — related
 - [Students unanimously report positive effects of metacognitive strategy use on writing in both L1 and L2, with strategies compensating for limited L2 linguistic knowledge](interview-evidence-metacognitive-strategies-help-l2-writing-compensatorily.md) — related
-- [L1 writing metacognitive strategies facilitate L2 writing performance indirectly via L2 writing metacognitive strategies](cross-language-facilitation-l1-strategies-l2-writing-via-mediation.md) — related
+- [L1 writing metacognitive strategies predict L2 writing performance only indirectly, through L2 writing metacognitive strategies](cross-language-facilitation-l1-strategies-l2-writing-via-mediation.md) — related
 - [L1 writing metacognitive strategies transfer to L2 writing, invariant across L2 proficiency and academic major groups](l1-l2-transfer-of-writing-metacognitive-strategies-invariant.md) — related

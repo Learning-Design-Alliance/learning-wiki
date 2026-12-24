@@ -38,8 +38,8 @@ The article adopts Flavell's and Schraw's framework in which metacognition compr
 
 ### Claims
 
-- [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](../claims/skilled-writers-audience-awareness.md) [+M]
-- [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](../claims/skilled-writers-planning-revising-strategies.md) [+M]
+- [Skilled EFL writers say they keep readers in mind, asking whether their writing can be understood and is coherent](../claims/skilled-writers-audience-awareness.md) [+M]
+- [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](../claims/skilled-writers-planning-revising-strategies.md) [+M]
 
 ## Related Theories
 

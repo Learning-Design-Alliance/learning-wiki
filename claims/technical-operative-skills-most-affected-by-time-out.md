@@ -46,5 +46,5 @@ The review's thematic synthesis of the included studies. It reports that "across
 
 ## Related Claims
 - [Speed and accuracy are the technical skills most adversely affected by time out of training, shown quantitatively in robotic VR studies](speed-and-accuracy-most-affected-surgical-skills.md) — a narrower finding that bears on this claim
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — related
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — related
 - [Blinded consultant-rated technical skill does not differ between haptic VR-trained and traditionally trained students on a SawBone hemiarthroplasty](haptic-vr-technical-skill-rating-null.md) — related

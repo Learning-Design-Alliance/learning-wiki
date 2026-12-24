@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts
-description: Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts
+title: "After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts"
+description: "After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts"
 id: novices-trained-to-basic-lung-isolation-proficiency-simulator
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12871-015-0169-7"
     title: "Latif Rana K., VanHorne Edgar M., Kandadai Sunitha Kanchi, Bautista Alexander F., Neamtu Aurel, Wadhwa Anupama, Carter Mary B., Ziegler Craig H., Memon Mohammed Faisal, Akça Ozan. (2016). Teaching basic lung isolation skills on human anatomy simulator: attainment and retention of lung isolation skills. BMC Anesthesiology 16:7. https://doi.org/10.1186/s12871-015-0169-7"
     author: Latif Rana K., VanHorne Edgar M., Kandadai Sunitha Kanchi, Bautista Alexander F., Neamtu Aurel, Wadhwa Anupama, Carter Mary B., Ziegler Craig H., Memon Mohammed Faisal, Akça Ozan
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts
+# After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After training, novices' passing rates on double lumen tube and bronchial blocker placement were similar to experts' (P >0.99). [→ Latif Rana K. 2016](#latif-rana-k-2016)
+`q2 i?` After training, 28 of 30 novices (93%) passed double lumen tube placement and 28 of 30 passed bronchial blocker placement, against 5 of 5 experts on each (P >0.99). [→ Latif Rana K. 2016](#latif-rana-k-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Latif Rana K., VanHorne Edgar M., Kandadai Sunitha Kanchi, Bautista Alexander F., Neamtu Aurel, Wadhwa Anupama, Carter Mary B., Ziegler Craig H., Memon Mohammed Faisal, Akça Ozan. (2016). Teaching basic lung isolation skills on human anatomy simulator: attainment and retention of lung isolation skills. BMC Anesthesiology 16:7. https://doi.org/10.1186/s12871-015-0169-7
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Randomized controlled simulation study: 30 senior medical students trained to a benchmark proficiency level and tested against 5 experts on the HAAS. Post-training passing rates reached 28/30 (93%) for both devices, matching the abstract's report that "passing rates showed similar success rates after training (P >0.99)".
+Thirty senior medical students were randomized to video-didactic training or to simulator practice up to a benchmark set by 5 experts, and all were tested on the Human Airway Anatomy Simulator (HAAS). The comparison with the experts was not randomized, and with only 5 experts it could miss a real difference. Before training, 10 of 30 novices passed with the double lumen tube and 5 of 30 with the bronchial blocker. Post-training passing rates reached 28/30 (93%) for both devices, matching the abstract's report that "passing rates showed similar success rates after training (P >0.99)".
 
 > "Experts’ and novices’ double lumen endobronchial tube and bronchial blocker passing rates showed similar success rates after training (P >0.99)."
 

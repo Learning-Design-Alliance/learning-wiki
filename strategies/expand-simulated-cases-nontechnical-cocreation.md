@@ -40,7 +40,6 @@ Based on the study's results and qualitative feedback, the authors recommend bro
 ## Claims
 
 - [Students reported increased confidence across technical and non-technical skills, highest for dental dam placement and lowest for endodontic therapy](../claims/simulated-cases-confidence-item-ratings.md) [+W]
-- [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](../claims/simulated-cases-positive-perceptions.md) [+W]
 - [Learning support from simulated patient cases correlates positively with dental student confidence (r s = 0.50, p < .001)](../claims/simulated-patient-cases-confidence-correlation.md) [+W]
 
 ## Related Patterns

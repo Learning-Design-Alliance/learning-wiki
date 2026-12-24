@@ -147,7 +147,7 @@ Recall of the taught items, near transfer, far transfer, delayed transfer and us
 
 ## Claims
 
-- [The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning](../claims/no-three-way-interaction-test-question-type-transfer.md) [+W]
+- [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](../claims/no-three-way-interaction-test-question-type-transfer.md) [+W]
 - [Transfer of test-enhanced learning is greatest across test formats, to application and inference questions, to medical diagnosis problems, and to mediator and related word cues](../claims/transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) [+W]
 - [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](../claims/variation-theory-transfer-novel-issues.md) [+W]

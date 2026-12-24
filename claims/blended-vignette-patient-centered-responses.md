@@ -67,4 +67,4 @@ Table 2 row for the WEMS vignette: 47 of 76 controls (62%) versus 27 of 88 inter
 - [Blended learning improves knowledge in four communication domains but not in communication structure](blended-domain-gains-structure-null.md) — related
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
-- [Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training](simulation-larger-emotional-communication-gains.md) — related
+- [Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy](simulation-larger-emotional-communication-gains.md) — related

@@ -51,4 +51,4 @@ Overall competency was rated across four equally weighted five-point domains (cl
 - [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
 - [MDT-CDIO integrated teaching yields higher overall performance scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-overall-performance-scores.md) — related
 - [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — reports the opposite
-- [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
+- [A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related

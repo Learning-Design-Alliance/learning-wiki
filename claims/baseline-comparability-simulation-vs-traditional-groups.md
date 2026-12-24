@@ -46,4 +46,3 @@ Baseline comparison in the Results section of the randomized controlled study (n
 
 ## Related Claims
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
-- [Teaching satisfaction after training is significantly higher among nurses trained with ultrasound simulation than among traditionally taught nurses](simulation-training-higher-teaching-satisfaction-icu-nurses.md) — related

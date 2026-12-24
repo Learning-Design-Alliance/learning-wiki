@@ -69,5 +69,5 @@ The review's discussion asserts, without new data, that "No theory isolated is s
 - [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [The authors argue that constructivists talking about constructivist learning environments is not necessarily a paradox](no-paradox-constructivist-learning-environments.md) — related
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
-- [Bedside teaching is rooted in experiential learning theory and facilitates diverse skill acquisition in clinical contexts](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim
+- [Kolb's experiential learning cycle offers a framework for structuring bedside teaching, but its direct use there still needs empirical testing](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim
 - [VR improves learning outcomes when aligned with pedagogical theories such as constructivism, experiential learning, and collaborative learning](vr-aligned-with-theories-improves-outcomes.md) — related

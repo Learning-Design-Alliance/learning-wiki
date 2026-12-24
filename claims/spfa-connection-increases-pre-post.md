@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison"
-description: "After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison"
+title: "After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison"
+description: "After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison"
 id: spfa-connection-increases-pre-post
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.15-10-0212"
     title: "Wilson Kristy J. and Rigakos Bessie. (2016). Scientific Process Flowchart Assessment (SPFA): A Method for Evaluating Changes in Understanding and Visualization of the Scientific Process in a Multidisciplinary Student Population. CBE—Life Sciences Education 15(4). https://doi.org/10.1187/cbe.15-10-0212"
     author: Wilson Kristy J. and Rigakos Bessie
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1187/cbe.15-10-0212"
     title: "Wilson Kristy J. and Rigakos Bessie. (2016). Scientific Process Flowchart Assessment (SPFA): A Method for Evaluating Changes in Understanding and Visualization of the Scientific Process in a Multidisciplinary Student Population. CBE—Life Sciences Education 15(4). https://doi.org/10.1187/cbe.15-10-0212"
     author: Wilson Kristy J. and Rigakos Bessie
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison
+# After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2`–`r3` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The inspiration/problem-to-question connection rose threefold from 7.7 to 23.1% of flowcharts pre to post. [→ Wilson Kristy J. and Rigakos Bessie 2016](#wilson-kristy-j-and-rigakos-bessie-2016)
-`q2 i?` Conclusion-to-hypothesis doubled from 15.4 to 30.8%, conclusion-to-communication rose 3.5-fold from 15.4 to 53.8%, and society connections rose from 0 to 30.8% (input) and 7.7 to 30.8% (output). [→ Wilson Kristy J. and Rigakos Bessie 2016 (2)](#wilson-kristy-j-and-rigakos-bessie-2016-2)
+`q1 i?` The inspiration/problem-to-question connection rose from 7.7 to 23.1% of flowcharts pre to post (1 to 3 of 13). [→ Wilson Kristy J. and Rigakos Bessie 2016](#wilson-kristy-j-and-rigakos-bessie-2016)
+`q1 i?` Conclusion-to-hypothesis rose from 15.4 to 30.8% (2 to 4 of 13), conclusion-to-communication from 15.4 to 53.8% (2 to 7 of 13), and society connections rose from 0 to 30.8% (input) and 7.7 to 30.8% (output). [→ Wilson Kristy J. and Rigakos Bessie 2016 (2)](#wilson-kristy-j-and-rigakos-bessie-2016-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Wilson Kristy J. and Rigakos Bessie. (2016). Scientific Process Flowchart Assessment (SPFA): A Method for Evaluating Changes in Understanding and Visualization of the Scientific Process in a Multidisciplinary Student Population. CBE—Life Sciences Education 15(4). https://doi.org/10.1187/cbe.15-10-0212
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Pre/post comparison of specific-connection coding in the 13 paired summer program flowchart pairs; percentages are descriptive, no significance test is printed for these shifts, and with no control group the comparison cannot attribute the change to the program.
 
@@ -55,7 +55,7 @@ Pre/post comparison of specific-connection coding in the 13 paired summer progra
 
 Wilson Kristy J. and Rigakos Bessie. (2016). Scientific Process Flowchart Assessment (SPFA): A Method for Evaluating Changes in Understanding and Visualization of the Scientific Process in a Multidisciplinary Student Population. CBE—Life Sciences Education 15(4). https://doi.org/10.1187/cbe.15-10-0212
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Same pre/post connection analysis; the article also reports conclusion connected back to hypothesis increasing from 15.4 to 30.8% and conclusion connected to communication from 15.4 to 53.8%. There was no control group, so these descriptive increases cannot be attributed to the program.
 

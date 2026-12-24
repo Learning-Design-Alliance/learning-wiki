@@ -15,7 +15,7 @@ sources:
     title: "Baten, E., Vansteenkiste, M., De Muynck, G., De Poortere, E., Desoete, A. (2020). How Can the Blow of Math Difficulty on Elementary School Children's Motivational, Cognitive and Affective Experiences be Dampened? The Critical Role of Autonomy-Supportive Instructions. Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000444"
     author: Baten, E., Vansteenkiste, M., De Muynck, G., De Poortere, E., Desoete, A.
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The instructional-style manipulation produced fewer effects than the difficulty manipulation, with autonomy-supportive conditions reporting greater autonomy satisfaction; the effect on interest/enjoyment was only marginally significant. [→ Baten 2020](#baten-2020)
+`q3 i2` The instructional-style manipulation produced fewer effects than the difficulty manipulation, with autonomy-supportive conditions reporting greater autonomy satisfaction (d = 0.42); the effect on interest/enjoyment was only marginally significant. [→ Baten 2020](#baten-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Baten, E., Vansteenkiste, M., De Muynck, G., De Poortere, E., Desoete, A. (2020). How Can the Blow of Math Difficulty on Elementary School Children's Motivational, Cognitive and Affective Experiences be Dampened? The Critical Role of Autonomy-Supportive Instructions. Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000444
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-MANCOVA main effect of instructional style in the randomized experiment; the multivariate style effect was significant, F(8, 370) = 2.78, p = .005, ηp² = .06, but univariately limited to autonomy satisfaction, with interest/enjoyment only marginally significant. No univariate effect size printed.
+MANCOVA main effect of instructional style in the randomized experiment; the multivariate style effect was significant, F(8, 370) = 2.78, p = .005, ηp² = .06, but univariately limited to autonomy satisfaction, with interest/enjoyment only marginally significant. The univariate effect on autonomy satisfaction was d = 0.42 (ηp² = .04) in favour of autonomy-supportive instructions; for interest/enjoyment it was d = 0.12.
 
 > "The effects for instructional style were limited, 15 with children in the autonomy -supportive conditions reporting greater autonomy satisfaction 16 compared to those in the controlling conditions. Although instructional style tended to have an 17 additional effect on interest/enjoyment, this effect was only marginally significant."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation
-description: MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation
+title: "Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation"
+description: "Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation"
 id: indirect-assessment-does-not-substitute-bhit-observation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1177/19160216241288817"
     title: "Lelli Danny A., Rourke Ryan, Tse Darren. (2024). Competence of Senior Otolaryngology Residents with the Bedside Head Impulse Test—Has There Been Improvement After 5 Years of Competency By Design? Journal of Otolaryngology - Head & Neck Surgery. https://doi.org/10.1177/19160216241288817"
     author: Lelli Danny A., Rourke Ryan, Tse Darren
-    q: 3
+    q: 1
     i: 3
     kind: associational
     rigour: 1
 ---
 
-# MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation
+# Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` MCQ scores correlated moderately with mean bHIT ratings (Pearson r = .52), but video interpretation scores showed no correlation with bHIT ratings (Pearson r = .11). [→ Lelli Danny A. 2024](#lelli-danny-a-2024)
+`q1 i3` MCQ scores correlated moderately with mean bHIT ratings (Pearson r = .52), but video interpretation scores showed no correlation with bHIT ratings (Pearson r = .11). [→ Lelli Danny A. 2024](#lelli-danny-a-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lelli Danny A., Rourke Ryan, Tse Darren. (2024). Competence of Senior Otolaryngology Residents with the Bedside Head Impulse Test—Has There Been Improvement After 5 Years of Competency By Design? Journal of Otolaryngology - Head & Neck Surgery. https://doi.org/10.1177/19160216241288817
 
-`q3 · i3` · `associational · r1`
+`q1 · i3` · `associational · r1`
 
-Pearson correlations among the three assessment forms in the 30-resident cohort. The quote reports r = .52 for MCQ versus bHIT rating and r = .11 for video interpretation versus bHIT rating.
+Pearson correlations among the three assessment forms in the 30-resident cohort. The quote reports r = .52 for MCQ versus bHIT rating and r = .11 for video interpretation versus bHIT rating. The authors report that an earlier cohort showed the opposite pattern, and conclude that neither measure could replace direct observation.
 
 > "The scores on the MCQ quiz had fair correlation with mean bHIT rating scores (Pearson r = .52), but there was no correlation between video interpretation and mean bHIT rating scores (Pearson r = .11)."
 

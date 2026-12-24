@@ -66,4 +66,4 @@ Follow-up open question asking why the protocol was not followed; the most commo
 ## Related Claims
 - [Students rated the flipped clerkship 3.48 of 5 as a learning tool and their shift-focusing ability 2.66 of 4](flipped-clerkship-student-ratings-3-48-of-5.md) — related
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related
-- [About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related
+- [About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related

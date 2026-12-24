@@ -48,7 +48,7 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 ## Related Claims
 - [Mentors of color were especially valuable to apprentices of color, who wanted more intentional mentor matching](rtap-mentors-of-color-especially-valuable.md) — a narrower finding that bears on this claim
 - [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](west-kern-student-climate-survey-outcomes.md) — related
-- [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — a broader claim this one bears on
+- [Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states](principal-internships-expert-coaching-value.md) — a broader claim this one bears on
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
 - [A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs](sl-duration-and-mentor-moderators.md) — related

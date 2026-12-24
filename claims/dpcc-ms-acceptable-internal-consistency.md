@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-017-1026-9"
     title: "Renaud Jean-Sébastien; Côté Luc. (2017). Validation of the 5-item doctor-patient communication competency instrument for medical students (DPCC-MS) using two years of assessment data. BMC Medical Education. https://doi.org/10.1186/s12909-017-1026-9"
     author: Renaud Jean-Sébastien; Côté Luc
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Cronbach's alpha was acceptable (.75 for junior and .83 for senior students), inter-item correlations were positive with no redundancy, and all items had good or very good discrimination. [→ Renaud Jean-Sébastien; Côté Luc 2017](#renaud-jean-sebastien-cote-luc-2017)
+`q2 i?` Cronbach's alpha was acceptable (.75 for junior and .83 for senior students), inter-item correlations were positive with no redundancy, and all items had good or very good discrimination. [→ Renaud Jean-Sébastien; Côté Luc 2017](#renaud-jean-sebastien-cote-luc-2017)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Renaud Jean-Sébastien; Côté Luc. (2017). Validation of the 5-item doctor-patient communication competency instrument for medical students (DPCC-MS) using two years of assessment data. BMC Medical Education. https://doi.org/10.1186/s12909-017-1026-9
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Analysis of 4991 clinical rotation assessments from 634 students (2011–2013), analyzed separately for junior and senior students. The article reports "Cronbach’s alpha values, over .70, were acceptable", with all inter-item correlations positive and discrimination indices above .30 for all items.
 
@@ -47,5 +47,5 @@ Analysis of 4991 clinical rotation assessments from 634 students (2011–2013), 
 
 ## Related Claims
 - [Internal consistency of the DPCC-MS is lower for junior than senior students, possibly due to less uniform assessor expectations](dpcc-ms-lower-reliability-junior-students.md) — related
-- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability](dpcc-ms-compares-favorably-to-longer-scale.md) — related
+- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs](dpcc-ms-compares-favorably-to-longer-scale.md) — related
 - [DPCC-MS scores correlate modestly with admission Multiple Mini Interview scores](dpcc-ms-mmi-convergent-correlation.md) — related

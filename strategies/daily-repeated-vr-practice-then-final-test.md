@@ -39,7 +39,7 @@ The article's training regimen: students complete a formative test with real-tim
 
 ## Claims
 
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](../claims/vr-facial-wound-suture-score-improvement.md) [+M]
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](../claims/vr-facial-wound-suture-score-improvement.md) [+M]
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](../claims/vr-suture-practice-plateau.md) [+M]
 
 ## Related Patterns

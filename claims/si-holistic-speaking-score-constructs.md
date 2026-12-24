@@ -50,4 +50,4 @@ Definitional statement about the S&I practice test design: scores are given per 
 - [PBL and hybrid PBL improve EFL speaking proficiency, including fluency, grammar, vocabulary, and pronunciation](pbl-improves-efl-speaking-proficiency.md) — related
 - [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](tts-self-study-improved-pronunciation-scores.md) — related
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — related

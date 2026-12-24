@@ -51,6 +51,6 @@ Qualitative thematic analysis of three open-ended acceptability questions answer
 ## Related Claims
 - [Participants rated the ACP-SCT program beneficial for ACP discussions, scoring it 5 to 9 on a 0-10 scale with a mean of 7.8](acp-sct-benefit-rating-mean-7-8.md) — related
 - [A three-week ACP-SCT program achieved 100% recruitment, consent, and retention among hemodialysis nurses in a pilot study](acp-sct-pilot-full-recruitment-retention.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [After the communication course, dental students paid significantly more attention to asking open-ended questions of patients](open-ended-questions-attention-increased-after-training.md) — related
 - [Providers' self-rated readiness for engaging in ACP did not change from pre-test to post-test after the ACP workshop, in one single-group pre-post study](acp-workshop-no-readiness-change.md) — related

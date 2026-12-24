@@ -41,7 +41,7 @@ The authors propose that future iterations of the A-SPIRE model could incorporat
 
 ## Claims
 
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](../claims/student-ethical-agency-genai-use.md) [+W]
 
 ## Related Strategies

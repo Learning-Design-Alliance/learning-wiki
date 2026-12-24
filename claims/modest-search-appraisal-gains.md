@@ -48,7 +48,7 @@ Table 2: Q3 Search 4.8 to 22.6 (CI 12.0-23.6); Q6 Internal validity 28.2 to 38.2
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
+- [After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
 - [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [Participants in the Essential Searching Skills course showed increased pre-test to post-test confidence and knowledge on skills covered in the course](srss-course-pre-post-knowledge-gains.md) — related
 - [Students' competency scores concerning search strategy design and conducting a search rose from pre-test to post-test in one uncontrolled pre-post study](training-improves-search-strategy-design.md) — related

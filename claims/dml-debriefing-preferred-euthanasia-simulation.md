@@ -47,6 +47,6 @@ Thematic content analysis of three audio-recorded group interviews with 17 final
 ## Related Claims
 - [Participants regard post-simulation debriefing, role allocation, and interprofessional knowledge-sharing as critical to learning CRM skills](fgd-debriefing-role-allocation-knowledge-sharing-crm.md) — related
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](debriefing-valued-reflection-consolidation-vr.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Students experienced the euthanasia taboo themselves once they stepped into their simulation roles](euthanasia-taboo-experienced-in-roleplay.md) — related
 - [Students perceived the euthanasia simulation module as a substantial added value to their nursing education and future practice](simulation-module-added-value-nursing-education.md) — related

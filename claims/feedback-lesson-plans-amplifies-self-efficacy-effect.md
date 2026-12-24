@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Providing feedback on lesson plans amplifies the intervention effect on teacher self-efficacy (large effect, near-significant)
-description: Providing feedback on lesson plans amplifies the intervention effect on teacher self-efficacy (large effect, near-significant)
+title: "Interventions with feedback on lesson plans had a larger effect on early-career teachers' self-efficacy than those without support, but the difference was not significant"
+description: "Interventions with feedback on lesson plans had a larger effect on early-career teachers' self-efficacy than those without support, but the difference was not significant"
 id: feedback-lesson-plans-amplifies-self-efficacy-effect
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: "?"
 ---
 
-# Providing feedback on lesson plans amplifies the intervention effect on teacher self-efficacy (large effect, near-significant)
+# Interventions with feedback on lesson plans had a larger effect on early-career teachers' self-efficacy than those without support, but the difference was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r?` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Providing feedback on lesson plans was the only individual support activity moderator close to the .05 significance level, showing a large effect (g = 1.033, p = .056). [→ Mok 2022](#mok-2022)
-`q3 i3` The feedback-on-lesson-plans moderator remained a large effect (g = .849) but was slightly reduced and no longer significant (p = .082) after controlling for methodological variables. [→ Mok 2022 (2)](#mok-2022-2)
+`q3 i3` Interventions that gave feedback on lesson plans had an estimated effect of g = 1.033, against g = 0.629 for those with none of the four support activities; the difference (g = 0.404) was not significant (p = .056). [→ Mok 2022](#mok-2022)
+`q3 i3` After controlling for methodological variables, the estimated effect of interventions with feedback on lesson plans was g = 0.849, and the difference from those without support (g = 0.339) was still not significant (p = .082). [→ Mok 2022 (2)](#mok-2022-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support a
 
 `q3 · i3` · `quant-synthesis · r?`
 
-Meta-regression model 1, controlling for mastery experience, across the meta-analytic sample. The moderator for feedback on lesson plans showed "a large effect (g = 1.033" with p = .056, slightly missing the .05 significance level.
+Meta-regression model 1, controlling for mastery experience, across the meta-analytic sample. The g = 1.033 is the estimated effect of interventions that gave feedback on lesson plans (5 studies, 7 effects). It adds the moderator coefficient of 0.404 (95% CI -0.013 to 0.821, p = .056) to the 0.629 found for interventions with none of the four support activities.
 
 > "providing feedback on a lesson plan was the only moderator of the overall effect on teacher self-efficacy that was very close to the significance level of .05 and it showed a large effect (g = 1.033, SE = .273, p = .056, CI[-.013, .821], Table 3a)."
 
@@ -56,7 +56,7 @@ Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support a
 
 `q3 · i3` · `quant-synthesis · r?`
 
-Meta-regression model 2 additionally controlled for research design, teacher self-efficacy measurement, and teacher group. The moderator effect was "slightly reduced" to g = .849 with p = .082, still above the .05 threshold.
+Meta-regression model 2 additionally controlled for research design, teacher self-efficacy measurement, and teacher group. The estimated effect was "slightly reduced" to g = .849; the moderator coefficient was 0.339 (95% CI -0.057 to 0.736, p = .082), and a Wald test also found no significant difference from interventions without support (p = .139).
 
 > "providing feedback on lesson plans remained a moderator of the overall effect on teacher self-efficacy –again close to the significance level of .05– and was slightly reduced when controlling for the methodological variables, but still indicated a large effect (g = .849, SE = .785, p = .082, CI[-.057, .736]; Table 3b)."
 
@@ -65,5 +65,5 @@ Meta-regression model 2 additionally controlled for research design, teacher sel
 
 ## Related Claims
 - [No individual support activity other than feedback on lesson plans significantly moderated the intervention effect](no-other-support-activity-moderators-significant.md) — possibly the same claim (merge candidate)
-- [Guided reflection was the most frequently applied individual support activity in the included interventions](guided-reflection-most-frequent-support-activity.md) — related
+- [Guided reflection was the most common support activity in interventions for early-career teachers, but it was not linked to larger self-efficacy gains](guided-reflection-most-frequent-support-activity.md) — related
 - [Interventions with individual support activities improve pre-service and beginning teachers' self-efficacy with a medium-sized overall effect](interventions-medium-effect-teacher-self-efficacy.md) — related

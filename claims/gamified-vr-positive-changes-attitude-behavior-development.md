@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Positive changes in student attitude, behavior, and mentality and improved cognitive, physical, and social-emotional development were observed
-description: Positive changes in student attitude, behavior, and mentality and improved cognitive, physical, and social-emotional development were observed
+title: "Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development"
+description: "Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development"
 id: gamified-vr-positive-changes-attitude-behavior-development
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10351-3"
     title: "Lampropoulos, G., & Kinshuk. (2024). Virtual reality and gamification in education: a systematic review. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10351-3"
     author: "Lampropoulos, G., & Kinshuk"
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Positive changes in student attitude, behavior, and mentality and improved cognitive, physical, and social-emotional development were observed
+# Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review reports positive changes in student attitude, behavior, and mentality as well as improved cognitive, physical, and social-emotional development. [→ Lampropoulos 2024](#lampropoulos-2024)
+`q3 i?` The review reports positive changes in student attitude, behavior, and mentality as well as improved cognitive, physical, and social-emotional development, although 93.94% of the empirical studies focused on cognitive development alone. [→ Lampropoulos 2024](#lampropoulos-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lampropoulos, G., & Kinshuk. (2024). Virtual reality and gamification in education: a systematic review. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10351-3
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
-The review's synthesis reports that "positive changes in student attitude, behavior, and mentality" and improved cognitive, physical, and social-emotional development were observed across the included studies.
+The review's synthesis reports that "positive changes in student attitude, behavior, and mentality" and improved cognitive, physical, and social-emotional development were observed. Of the 66 empirical studies, 93.94% focused on cognitive development, 4.55% on cognitive and social-emotional development, and 1.52% on physical development; most measures were subjective, and no effect sizes are pooled.
 
 > "Positive changes in student attitude, behavior, and mentality as well as improved cognitive, physical, and social–emotional development were observed."
 

@@ -64,7 +64,7 @@ Its defining commitment is **derivation**: nothing enters the course that cannot
 
 ### Claims
 
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~W]
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~W]
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](../claims/linear-id-models-suppress-creativity.md) [-W]
 
 #### Supporting

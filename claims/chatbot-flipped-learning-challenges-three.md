@@ -45,9 +45,8 @@ Content analysis of the nine reviewed studies surfaced three challenge themes. P
 
 
 ## Related Claims
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
-- [Providing all students with instant personalised guidance at the same time is a challenge for flipped learning that ChatGPT-FLGA was designed to address](flipped-learning-personalised-guidance-gap.md) — related
 - [Evidence base on chatbot-supported flipped learning is small and mostly self-reported, limiting generalizability](chatbot-flipped-learning-evidence-base-scarce.md) — related
 - [Integrating chatbots into flipped learning yields five reported benefits, led by immediate feedback and increased student-chatbot interaction](chatbot-flipped-learning-benefits-five.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related

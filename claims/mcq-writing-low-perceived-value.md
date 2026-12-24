@@ -45,5 +45,5 @@ End-of-course paper-based survey of 62 consenting students (67% response rate) u
 
 
 ## Related Claims
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related

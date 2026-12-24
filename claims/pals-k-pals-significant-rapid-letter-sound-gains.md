@@ -1,7 +1,7 @@
 ---
 type: claim
-title: K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students in all three training-support conditions
-description: K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students in all three training-support conditions
+title: "K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students, compared with usual teaching, in all three training-support conditions"
+description: "K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students, compared with usual teaching, in all three training-support conditions"
 id: pals-k-pals-significant-rapid-letter-sound-gains
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/364"
     title: "Peer-Assisted Learning/Literacy Strategies. (2012). WWC Intervention Report, Beginning Reading. U.S. Department of Education, What Works Clearinghouse. https://ies.ed.gov/ncee/wwc/InterventionReport/364"
     author: Peer-Assisted Learning/Literacy Strategies
-    q: 4
+    q: 3
     i: 3
     kind: causal
     rigour: 3
 ---
 
-# K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students in all three training-support conditions
+# K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students, compared with usual teaching, in all three training-support conditions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i3` large
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i3` The WWC confirmed a statistically significant positive difference between the K-PALS group and the comparison group on Rapid Letter Sounds for each of the three K-PALS conditions (workshop, workshop plus booster, workshop plus booster plus helper), with a domain average effect size of 0.86 and improvement index of +30. [→ Peer-Assisted Learning/Literacy Strategies 2012](#peer-assisted-learningliteracy-strategies-2012)
+`q3 i3` The WWC confirmed a statistically significant positive difference between the K-PALS group and the comparison group on Rapid Letter Sounds for each of the three K-PALS conditions (workshop, workshop plus booster, workshop plus booster plus helper), with a domain average effect size of 0.86 and improvement index of +30. [→ Peer-Assisted Learning/Literacy Strategies 2012](#peer-assisted-learningliteracy-strategies-2012)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Peer-Assisted Learning/Literacy Strategies. (2012). WWC Intervention Report, Beginning Reading. U.S. Department of Education, What Works Clearinghouse. https://ies.ed.gov/ncee/wwc/InterventionReport/364
 
-`q4 · i3` · `causal · r3`
+`q3 · i3` · `causal · r3`
 
 Randomized controlled trial (Stein et al., 2008) in 67 schools with 2,959 kindergarten students, reviewed by the WWC; the report confirms "a statistically significant positive difference between the K-PALS group and the comparison group" on Rapid Letter Sounds. Appendix C.1 shows a domain average effect size of 0.86 (+30 improvement index), p < 0.01 per comparison.
 

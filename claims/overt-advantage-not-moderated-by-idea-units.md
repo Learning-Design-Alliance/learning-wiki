@@ -47,7 +47,7 @@ Exploratory repeated-measures ANOVA in Experiment 1 on definitions with three ve
 
 ## Related Claims
 - [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — related
-- [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](transfer-across-term-definition-formats-mixed.md) — related
+- [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](transfer-across-term-definition-formats-mixed.md) — related
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](overt-beats-covert-retrieval-key-terms-smaller.md) — related
 - [Both overt and covert retrieval practice outperform restudy when practice and test match (the testing effect)](both-retrieval-formats-beat-restudy.md) — related
 - [Covert retrieval is the most time-efficient practice strategy, yielding the largest gains per minute of practice for both terms and definitions](covert-retrieval-most-efficient-gains-per-minute.md) — related

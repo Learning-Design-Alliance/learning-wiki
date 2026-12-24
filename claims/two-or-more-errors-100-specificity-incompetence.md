@@ -46,6 +46,6 @@ Cut-score analysis (Table 4) of the 18 performances against the global rating re
 
 
 ## Related Claims
-- [A conventional checklist is more accurate than an error-focused checklist at identifying procedural competence](conventional-checklist-identifies-competence-lp.md) — related
-- [An error-focused checklist is substantially more accurate than a conventional checklist at identifying procedural incompetence in lumbar puncture performances](error-focused-checklist-identifies-incompetence-lp.md) — related
+- [In 18 simulated lumbar punctures, a conventional checklist identified competent performances with high accuracy (AUC 0.89), but only scores of 93% or more ruled out incompetence](conventional-checklist-identifies-competence-lp.md) — related
+- [In 18 simulated lumbar punctures, an error-focused checklist identified incompetent performances with high accuracy (AUC 0.85), and two or more serious errors marked incompetence with no false positives](error-focused-checklist-identifies-incompetence-lp.md) — related
 - [The error-focused checklist shows lower internal consistency than the conventional checklist despite high inter-rater reliability for both](error-focused-checklist-low-internal-consistency.md) — related

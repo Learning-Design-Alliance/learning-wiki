@@ -43,7 +43,7 @@ Mediation analysis testing the cognitive load hypothesis found the no-prompt vs.
 > "Our analyses showed no significant mediation via ECL for recall (b = -0.02, 95%BootCI [-0.56–0.001]) and transfer (b = 0.11, 95%BootCI [-0.08–0.04])."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree: F(1,112) = 16.430 gives a partial eta squared of about .13, not .074; the transfer mediation estimate (b = 0.11) lies outside its own interval [-0.08, 0.04]; the abstract gives N = 247, the methods 248. The verdicts do not depend on them.
 
 ## Related Claims
 

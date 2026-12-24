@@ -46,8 +46,8 @@ In the randomized controlled trial (Results section), the self-leadership gain w
 
 ## Related Claims
 - [The developed web-based PFA program passed expert and user usability evaluations before trial deployment](web-pfa-program-usability-evaluation.md) — related
-- [The web-based PFA simulation program improves nurses' problem-solving ability more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
+- [A web-based PFA simulation program raised nurses' self-rated problem-solving more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
 - [A web-based PFA simulation program raised nurses' self-reported disaster response competence more than e-book self-learning (medium effect)](web-pfa-sim-raises-disaster-competencies.md) — related
 - [RAPID-PFA training improved nursing students' perceived competencies, disaster preparedness, helping capacity, and self-efficacy with effects maintained at follow-up](rapid-pfa-improved-student-competencies-maintained.md) — related
 - [PFA training improved nursing students' self-efficacy in disaster intervention and perception of disaster preparedness](pfa-training-improved-student-self-efficacy-preparedness.md) — related
-- [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](vr-experiential-simulation-improves-dka-problem-solving.md) — related
+- [A Kolb-based VR simulation program raises nursing students' self-rated problem-solving ability more than e-book-based case simulation](vr-experiential-simulation-improves-dka-problem-solving.md) — related

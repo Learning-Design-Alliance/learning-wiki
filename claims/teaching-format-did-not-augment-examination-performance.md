@@ -47,7 +47,7 @@ Primary outcome in the adjusted multivariate regression of the 534-student trial
 ## Related Claims
 - [No significant interaction between examination consequences and teaching intensity for ECG performance or study time, but a stronger summative-examination effect on additional material use under peer teaching](no-interaction-examination-consequences-teaching-intensity.md) — related
 - [Sensitivity analysis on continuous exit-exam percentage scores shows a much larger effect of examination consequences (η2p = 0.328) than of teaching format (η2p = 0.012)](sensitivity-anova-examination-consequences-larger-effect.md) — related
-- [Summative examinations increase the odds of correctly identifying at least three of five ECG diagnoses about five-fold compared with formative examinations](summative-assessment-increases-ecg-diagnosis-odds.md) — related
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — related
 - [Peer teaching and lectures increase learning effort: peer teaching more than quadruples the odds of over two hours weekly ECG self-study versus self-directed learning](teaching-intensity-increases-learning-effort.md) — related
 - [In the TEL group, neither number of lectures attended nor time spent on e-learning modules correlates significantly with examination results](no-correlation-attendance-or-module-time-with-exam.md) — related
 - [Summative examinations quadruple the odds of students spending more than two hours per week on voluntary ECG self-study](summative-assessment-increases-self-study-time.md) — related

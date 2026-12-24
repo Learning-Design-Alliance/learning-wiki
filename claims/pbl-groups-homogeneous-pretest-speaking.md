@@ -45,5 +45,5 @@ Independent-samples t-test confirming pretest homogeneity of the two 24-particip
 
 
 ## Related Claims
-- [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
+- [Iranian intermediate EFL learners taught with tutored problem-based tasks scored higher on a speaking test than learners taught with objective-based tasks](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — possibly the same claim (merge candidate)

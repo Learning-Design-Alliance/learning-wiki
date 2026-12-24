@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.bja.2025.03.043"
     title: "Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043"
     author: Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1016/j.bja.2025.03.043"
     title: "Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043"
     author: Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 3
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the intention-to-treat analysis, 100% of the instructor-guided group and 99.1% of the self-directed group passed the assessment station test. [→ Gutersohn Caterina 2025](#gutersohn-caterina-2025)
-`q3 i?` The difference in success rate between the instructor-guided and self-directed groups was -0.9% (90% CI: -3.8% to 1.7%), within the prespecified noninferiority margin. [→ Gutersohn Caterina 2025 (2)](#gutersohn-caterina-2025-2)
+`q4 i?` In the intention-to-treat analysis, 100% of the instructor-guided group and 99.1% of the self-directed group passed the assessment station test. [→ Gutersohn Caterina 2025](#gutersohn-caterina-2025)
+`q4 i?` The difference in success rate between the instructor-guided and self-directed groups was -0.9% (90% CI: -3.8% to 1.7%), within the prespecified noninferiority margin. [→ Gutersohn Caterina 2025 (2)](#gutersohn-caterina-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043
 
-`q3 · i?` · `causal · r2`
+`q4 · i?` · `causal · r2`
 
 Intention-to-treat analysis of the randomised trial's primary endpoint at the objective structured clinical examination-style assessment station: '100% of participants (n=108/108, 95% confidence interval [95% CI]: 96.6–100%) passed the test' in the instructor-guided group versus 99.1% (n=113/114) in the self-directed group.
 
@@ -54,7 +54,7 @@ Intention-to-treat analysis of the randomised trial's primary endpoint at the ob
 
 Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043
 
-`q3 · i?` · `causal · r3`
+`q4 · i?` · `causal · r3`
 
 Noninferiority test of the primary outcome in the randomised trial: the success-rate 'difference in the success rate between the instructor-guided and self-directed group was −0.9% (90% CI: −3.8%–1.7%)', within the prespecified margin, demonstrating noninferiority.
 

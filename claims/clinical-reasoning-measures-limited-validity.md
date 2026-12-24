@@ -68,5 +68,5 @@ Predictive validity analysis correlating both reasoning measures with diagnostic
 - [Knowledge and self-reported competence represent distinct but weakly correlated constructs within the DKSCQ-N (r = 0.13).](dkscqn-knowledge-competence-distinct-constructs.md) — related
 - [MBEA scores correlate weakly with percussion note identification competency among pre-clinical medical students (r≈0.18)](mbea-weak-correlation-percussion-competency.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
-- [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
+- [A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested](indicator-system-predictive-validity-unverified.md) — related
 - [Predictive validity was shown in two simulators, with a positive correlation between simulator outcomes and future performance](ips-predictive-validity-positive-correlation.md) — related

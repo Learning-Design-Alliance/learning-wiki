@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent
-description: The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent
+title: "The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test"
+description: "The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test"
 id: guided-deliberate-practice-explanation-error-reduction
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent
+# The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -38,7 +38,7 @@ Nair Akshay Gopinathan et al. (2021). Effectiveness of simulation-based training
 
 `q1 · i?` · `causal · r2`
 
-This is the authors' interpretation in the Discussion, not a separately tested result. They argue trainees could "repeatedly practice each step in tunnel construction" until assessed competent, at no additional cost in VR simulation, and that repetitive deliberate practice explains the effect favouring the experimental group.
+In this randomized trial (19 trainees analyzed), simulator-trained surgeons made fewer major errors in their first 20 tunnel constructions (4.86 vs 10.09, P = 0.02); the differences in total errors (P = 0.05) and minor errors (P = 0.16) were not statistically significant. The explanation is the authors' interpretation in the Discussion, not a separately tested result. They argue trainees could "repeatedly practice each step in tunnel construction" until assessed competent, at no additional cost in VR simulation, and that repetitive deliberate practice explains the effect favouring the experimental group.
 
 > "Thus, the likely explanation for the observed effect favouring EG is the guided deliberate practice on the HelpMeSee Eye Surgery Simulator."
 

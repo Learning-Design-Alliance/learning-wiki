@@ -41,7 +41,6 @@ A reusable session-level design in which interprofessional teams of about five e
 
 ### Claims
 
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](../claims/virtual-roe-prototype-pilot-positive-reception.md) [+W]
 - [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](../claims/physical-roe-hazard-detection-under-half.md) [+W]
 - [Interprofessional teams identified pressure ulcer risks better than individuals in a simulation study](../claims/interprofessional-teams-better-pressure-ulcer-hazard-identification.md) [+W]
 - [Medical students and interns poorly identified pressure ulcer risk in a patient-safety simulation](../claims/poor-pressure-ulcer-risk-identification-room-of-horrors.md) [+W]

@@ -37,7 +37,7 @@ Shakir T, Lingam G, Boal M, Francis N, Chand M. (2026). Technology-enhanced trai
 
 `q2 · i?` · `review · r3`
 
-The review's narrative synthesis of its seven VR studies states this qualification on the otherwise positive VR findings; it is the authors' synthesis statement rather than a single pooled estimate, and no effect size is printed.
+The review's discussion states this qualification on its otherwise positive VR findings. The repetition figures it prints come from one randomised trial of 87 novices, filed under sensor-based training, in which the live robotic console group needed fewer repetitions to reach proficiency than the VR group on Ring Tower Transfer (2.48 vs. 5.45), Knot Tying (5.34 vs. 8.13) and Vessel Energy Dissection (2.0 vs. 2.38). No effect size is printed.
 
 > "However, in some instances VR enhanced training required more repetitions than conventional training to achieve equivalent proficiency, with some cases being more than double."
 
@@ -51,4 +51,4 @@ The review's narrative synthesis of its seven VR studies states this qualificati
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [VR training's effect on OSATS-assisted skill acquisition shows conflicting evidence](vr-osats-conflicting-evidence.md) — related
 - [Skills trained in a haptic simulator were not transferable to a non-haptic simulator in one randomized trial](haptic-trained-skills-not-transferable-non-haptic-simulator.md) — related
-- [Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training](vr-training-intensity-confound.md) — related
+- [Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself](vr-training-intensity-confound.md) — related

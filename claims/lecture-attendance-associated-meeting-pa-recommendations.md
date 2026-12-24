@@ -47,4 +47,4 @@ Cross-sectional analysis within the intervention group (n = 56) relating attenda
 ## Related Claims
 - [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](gamification-program-improves-crf-college-students.md) — related
 - [Meeting physical activity recommendations every week of the program was associated with larger CRF improvement](meeting-pa-recommendations-all-weeks-larger-crf-gain.md) — related
-- [Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.](fc-doubles-odds-of-meeting-pa-guidelines.md) — related
+- [Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course](fc-doubles-odds-of-meeting-pa-guidelines.md) — related

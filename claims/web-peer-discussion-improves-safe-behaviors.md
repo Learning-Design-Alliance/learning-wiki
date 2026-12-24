@@ -47,6 +47,6 @@ Six-month follow-up survey of 251 experimental and 259 control nursing students 
 ## Related Claims
 - [Web-based learning with peer-facilitated discussion improves nursing students' knowledge of work-related biological exposure compared to traditional lectures](web-peer-discussion-improves-biological-exposure-knowledge.md) — related
 - [Web-based learning with peer-facilitated discussion reduces work-related biological exposure rates and improves reporting compliance among nursing students](web-peer-discussion-reduces-exposure-improves-reporting.md) — related
-- [Behavioral effects of web-based learning with peer-facilitated discussion are mostly consistent across education levels but show some subgroup differences](web-peer-discussion-behavior-subgroup-differences.md) — related
-- [Knowledge gains from web-based learning with peer-facilitated discussion hold across both bachelor-degree and associate-degree nursing students](web-peer-discussion-knowledge-gains-across-education-levels.md) — related
+- [Nursing interns taught by web-based learning with peer-facilitated discussion reported safer sharps and glove behaviors than a lecture cohort, with one exception among associate-degree students](web-peer-discussion-behavior-subgroup-differences.md) — related
+- [Both bachelor-degree and associate-degree nursing interns taught by web-based learning with peer-facilitated discussion scored higher on a biological-exposure knowledge test than a lecture cohort](web-peer-discussion-knowledge-gains-across-education-levels.md) — related
 - [Despite satisfactory knowledge, trainee nurses showed poor attitudes and unsafe practices toward hepatitis B, including needle recapping](trainee-nurses-poor-attitude-unsafe-practices-hepatitis-b.md) — related

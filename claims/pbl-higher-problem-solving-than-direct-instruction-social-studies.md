@@ -52,5 +52,5 @@ Quasi-experiment with 120 seventh-grade students in intact classes (60 PBL, 60 D
 - [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — related
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [PSBLW improves mathematical problem-solving ability more than direct instruction](psblw-improves-math-problem-solving-ability.md) — related
-- [Students taught through the STAD model of cooperative learning achieved significantly higher problem solving ability than students taught through problem-based learning.](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
+- [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored higher on problem solving after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
 - [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](pbl-greater-literacy-gain-than-direct-instruction.md) — related

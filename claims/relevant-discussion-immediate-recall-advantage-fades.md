@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later
-description: Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later
+title: "Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later"
+description: "Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later"
 id: relevant-discussion-immediate-recall-advantage-fades
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later
+# Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
@@ -46,7 +46,7 @@ Floris M. van Blankenstein, Diana H. J. M. Dolmans, Cees P. M. van der Vleuten, 
 
 `q3 · i2` · `causal · r2`
 
-Planned contrast on immediate recall in the randomized three-condition experiment: the combined relevant-discussion conditions outscored the irrelevant-discussion control, "t(67) = 2.31, p\ .05 (two-tailed), r = 0.27".
+Planned contrast on immediate recall in the randomized three-condition experiment: the combined relevant-discussion conditions outscored the irrelevant-discussion control, "t(67) = 2.31, p\ .05 (two-tailed), r = 0.27". The overall test across the three conditions was not significant (p = .068).
 
 > "Planned contrasts revealed that, directly after the group discussion, the participants who had given explanations (M = 57.50, SD = 22.72) or listened (M = 54.63, SD = 15.01) had higher recall scores than the participants in the control condition (M = 44.86, SD = 17.99), t(67) = 2.31, p\ .05 (two-tailed), r = 0.27."
 
@@ -56,7 +56,7 @@ Floris M. van Blankenstein, Diana H. J. M. Dolmans, Cees P. M. van der Vleuten, 
 
 `q3 · i1` · `causal · r2`
 
-Planned contrast on delayed recall in the same experiment: the combined relevant-discussion conditions did not outscore the control at one month, "t(67) = 1.49, p = .14, r = 0.18"; the immediate advantage of mere participation faded.
+Planned contrast on delayed recall in the same experiment: the combined relevant-discussion conditions did not outscore the control at one month, "t(67) = 1.49, p = .14, r = 0.18"; at one month explainers averaged 49.29 propositions, listeners 39.04 and controls 38.05.
 
 > "the participants who had provided explanations (M = 49.29, SD = 19.71) or listened during the radar discussion (M = 39.04, SD = 13.56) had no higher recall scores than the participants in the control condition (M = 38.05, SD = 13.72), t(67) = 1.49, p = .14, r = 0.18."
 

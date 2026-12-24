@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Question-level differences favoured Visual-text over Text-only on four questions and Video over Text-only on one question](question-level-differences-visual-text-video-versus-text-only.md) — a narrower finding that bears on this claim
 - [Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students](video-podcast-higher-gain-scores-bed-psychology.md) — related

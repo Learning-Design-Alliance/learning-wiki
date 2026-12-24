@@ -43,7 +43,7 @@ One-way independent ANOVAs on two post-test-only essay tasks not used in either 
 > "The results show significant effects of the variation theory teaching intervention on students' ability to alternate between points of view on these tasks also, F (1, 90) = 7.38, MSE = 0.55, p < 0.05, ηp2 = 0.08; F (1, 90) = 7.28, MSE = 0.55, p < 0.001, ηp2 = 0.07."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints p < 0.001 for F(1, 90) = 7.28, which gives about p = .008; the result is still significant, and the misprint is only in the quotation.
 
 ## Related Claims
 

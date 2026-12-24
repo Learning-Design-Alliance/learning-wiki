@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Year 2 PBL collaboration networks are denser, more transitive, and have shorter average path lengths than Year 1 networks
-description: Year 2 PBL collaboration networks are denser, more transitive, and have shorter average path lengths than Year 1 networks
+title: "In one medical school, Year 2 PBL collaboration networks were denser, more transitive and had shorter average path lengths than Year 1 networks, with no significance test reported for these differences"
+description: "In one medical school, Year 2 PBL collaboration networks were denser, more transitive and had shorter average path lengths than Year 1 networks, with no significance test reported for these differences"
 id: year2-pbl-networks-denser-more-transitive-shorter-paths
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09397-z"
     title: "Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah. (2026). Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL. BMC Medical Education. https://doi.org/10.1186/s12909-026-09397-z"
     author: Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09397-z"
     title: "Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah. (2026). Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL. BMC Medical Education. https://doi.org/10.1186/s12909-026-09397-z"
     author: Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Year 2 PBL collaboration networks are denser, more transitive, and have shorter average path lengths than Year 1 networks
+# In one medical school, Year 2 PBL collaboration networks were denser, more transitive and had shorter average path lengths than Year 1 networks, with no significance test reported for these differences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: local conditions change quickly
 
 ## Subclaims
-`q3 i?` Year 2 PBL networks showed higher density (.313 vs .277), higher transitivity (.532 vs .443), and shorter average path length (1.72 vs 2.06) than Year 1 networks. [→ Ahmad Azman Ahmad Hathim 2026](#ahmad-azman-ahmad-hathim-2026)
-`q3 i?` Year 2 students were more likely to form tightly interconnected peer triads, while Year 1 networks showed greater reciprocity. [→ Ahmad Azman Ahmad Hathim 2026 (2)](#ahmad-azman-ahmad-hathim-2026-2)
+`q2 i?` Year 2 PBL networks showed higher density (.313 vs .277), higher transitivity (.532 vs .443), and shorter average path length (1.72 vs 2.06) than Year 1 networks. [→ Ahmad Azman Ahmad Hathim 2026](#ahmad-azman-ahmad-hathim-2026)
+`q2 i?` Year 2 students were more likely to form tightly interconnected peer triads, while Year 1 networks showed greater reciprocity. [→ Ahmad Azman Ahmad Hathim 2026 (2)](#ahmad-azman-ahmad-hathim-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah. (2026). Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL. BMC Medical Education. https://doi.org/10.1186/s12909-026-09397-z
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Comparative SNA of 17 complete PBL groups (72 Year 1, 94 Year 2 students) reported group-level metrics in Table 3. The article reports Year 1 "longer average path length" and larger diameter than Year 2, with density .277 vs .313 and transitivity .443 vs .532.
 
@@ -55,9 +55,9 @@ Comparative SNA of 17 complete PBL groups (72 Year 1, 94 Year 2 students) report
 
 Ahmad Azman Ahmad Hathim, Tiong Nee, Kamarudin Mohammad Arif, Zamzuri Zamira Hasanah. (2026). Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL. BMC Medical Education. https://doi.org/10.1186/s12909-026-09397-z
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
-Group-level network comparison by cohort using Mann-Whitney U tests. The article also notes reciprocity was greater in Year 1 (Mean = .50) than Year 2 (Mean = .40), suggesting mutual nomination exchanges were more common among Year 1 students.
+Group-level network comparison of two different cohorts. The methods name Mann-Whitney U tests, but the results give only means for these group-level measures, with no test statistic or p value. The article also notes reciprocity was greater in Year 1 (Mean = .50) than Year 2 (Mean = .40), suggesting mutual nomination exchanges were more common among Year 1 students.
 
 > "In terms of clustering, transitivity was higher in Year 2 (Mean = .53) than in Year 1 (Mean = .44), indicating that Year 2 students were more likely to form tightly interconnected peer triads."
 

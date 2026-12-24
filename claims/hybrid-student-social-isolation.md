@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers
-description: Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers
+title: "Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online"
+description: "Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online"
 id: hybrid-student-social-isolation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11845-025-03918-3"
     title: "Joyce P, Cunningham M, Alexander L. (2025). Evaluation of a hybrid model of a Physician Associate Studies programme: students, teachers, and examiner perspectives. Irish Journal of Medical Science 194(2):431-438. https://doi.org/10.1007/s11845-025-03918-3"
     author: Joyce P, Cunningham M, Alexander L.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers
+# Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` One second-year hybrid student reported feeling isolated at the start of the programme because guest lecturers were unaware of students attending online, and other students agreed that some lecturers seemed unaware of them. [→ Joyce P 2025](#joyce-p-2025)
+`q1 i?` One second-year hybrid student reported feeling isolated at the start of the programme because guest lecturers were unaware of students attending online, and other students agreed that some lecturers seemed unaware of them. [→ Joyce P 2025](#joyce-p-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Joyce P, Cunningham M, Alexander L. (2025). Evaluation of a hybrid model of a Physician Associate Studies programme: students, teachers, and examiner perspectives. Irish Journal of Medical Science 194(2):431-438. https://doi.org/10.1007/s11845-025-03918-3
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Theme from thematic analysis of focus group interviews with six first-year and five second-year hybrid students; one student reported feeling isolated "not by the primary lecturers but the guest ones…not aware of us", and other students agreed some lecturers seemed unaware of online students. The isolation feeling was exacerbated during online exams.
 

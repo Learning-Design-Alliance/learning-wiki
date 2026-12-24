@@ -46,5 +46,5 @@ Effectiveness results from the original randomized controlled trial of 50 anesth
 
 ## Related Claims
 - [Self-debriefing costs less than instructor debriefing in CRM simulation training (Can$233.50 vs Can$437.60)](self-debriefing-lower-cost-than-instructor-debriefing.md) — related
-- [Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — related
+- [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — related
 - [Cognitive load and positive/negative activating emotions did not differ among feedback conditions, but instructor-led debriefing produced stronger positive deactivating emotions (relief/relaxation)](affective-cognitive-load-equivalence-instructor-relief.md) — related

@@ -46,6 +46,6 @@ Secondary outcome of the Lizotte 2017 randomised trial reported in the review: p
 
 ## Related Claims
 - [Healthcare professionals report that paediatric manikin death increases the realism of simulation scenarios](manikin-death-increases-scenario-realism.md) — related
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](death-perceived-as-failure-mitigated-by-debrief.md) — related
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](death-perceived-as-failure-mitigated-by-debrief.md) — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](prebrief-death-disclosure-not-essential.md) — related

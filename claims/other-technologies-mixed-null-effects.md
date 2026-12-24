@@ -47,6 +47,6 @@ Systematic review synthesis of studies on wikis, blogging, and podcasts. Wikis s
 ## Related Claims
 - [Web 2.0 technologies (wikis and blogs) show a positive, moderate pooled effect on academic performance (E++ = 0.740) across 19 quasi-experimental studies](web20-pooled-effect-academic-performance-0740.md) — reports the opposite
 - [Wiki and blog effects on academic performance are stronger at K12 level (E++ = 0.845) than higher education (E++ = 0.71), with negative effect sizes occurring only in higher education studies](web20-effect-stronger-k12-than-higher-education.md) — reports the opposite
-- [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
+- [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [The 2007 open course design allowed anyone to participate and prefigured the first MOOC](open-course-design-prefigured-moocs.md) — related
 - [Websites improve practical skills performance in physiotherapy education](websites-improve-practical-skills-physiotherapy.md) — related

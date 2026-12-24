@@ -48,7 +48,7 @@ Authors' design interpretation (type e) from the Discussion, describing how the 
 ## Related Claims
 - [A four-quadrant FEA-supported experiential module was implemented across three heat transfer topics without formal assessment](elt-fea-module-implemented-three-topics-unassessed.md) — related
 - [In-situ simulation is used in healthcare for four mapped purposes: assessment, system readiness and safety culture, clinical skills and patient outcomes, and non-technical skills, knowledge and confidence](iss-four-purpose-mapping-categories.md) — related
-- [Healthcare providers' learning experiences during single-port robotic surgery transition training align with Kolb's four-stage experiential learning cycle](sp-transition-training-aligns-kolb-cycle.md) — related
+- [Most surgical staff described single-port robotic surgery training in terms that fit Kolb's four learning stages, but some highly experienced surgeons reported learning little](sp-transition-training-aligns-kolb-cycle.md) — related
 - [Thematic analysis of occupational therapy students' interviews yielded four overarching themes mapped onto the four stages of Kolb's experiential learning cycle](dvsim-four-kolb-themes-qualitative.md) — related
 - [School-based constructivist learning frameworks guide robotics learning experiences](school-based-constructivist-robotics-frameworks.md) — related
 - [Mapping the pilot course onto the 3P Framework revealed a large gap in Physics content, filled by Fall 2019](curriculum-mapping-revealed-physics-gap.md) — related

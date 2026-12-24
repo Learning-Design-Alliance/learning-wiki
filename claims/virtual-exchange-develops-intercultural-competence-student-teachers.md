@@ -47,7 +47,6 @@ A quasi-experimental pre-/post-test design with control group across 25 virtual 
 ## Related Claims
 - [Student teachers report high satisfaction with virtual exchange](student-teachers-satisfied-with-virtual-exchange.md) — related
 - [Student mobility alone is insufficient for developing intercultural competence in student teachers](student-mobility-insufficient-intercultural-competence.md) — a broader claim this one bears on
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [The course showed no significant pre-post interaction effects on intercultural sensitivity, with only a marginal endpoint difference on acceptance and adaptation](sis-course-no-intercultural-sensitivity-interaction.md) — reports the opposite
 - [Course participants scored higher on social awareness than controls at the end of the course, though the pre-post interaction was not significant](sis-course-social-awareness-endpoint-difference.md) — related
 - [Foreign language competence development through virtual exchange is contextual and not measured by standardised tests](virtual-exchange-foreign-language-gains-contextual.md) — related

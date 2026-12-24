@@ -47,4 +47,4 @@ The review's theoretical argument for LRI holds that the sequencing of explicit 
 ## Related Claims
 - [Expertise reversal effect: learners with developed fluency do not benefit from unnecessarily explicit instruction and benefit more from open problem-solving approaches](expertise-reversal-effect-lri.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07242-3"
     title: "Luo Yitian, Wang Jingjie, Yan Zongting, He Jingjing, Fu Liye, Wang Shenghan, Han Ying, Fu Yaoyu, Wang Xiandi, Li Kang, Yin Rong, Pu Dan. (2025). Enhancing laparoscopic surgery training: a comparative study of traditional models and automated error detection system. BMC Medical Education. https://doi.org/10.1186/s12909-025-07242-3"
     author: Luo Yitian, Wang Jingjie, Yan Zongting, He Jingjing, Fu Liye, Wang Shenghan, Han Ying, Fu Yaoyu, Wang Xiandi, Li Kang, Yin Rong, Pu Dan
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Within Group A, mean errors fell from 78.1 to 59.4 after AEDS activation (t = 8.57, p < 0.001). [→ Luo Yitian 2025](#luo-yitian-2025)
+`q1 i?` Within Group A, mean errors fell from 78.1 to 59.4 after AEDS activation (t = 8.57, p < 0.001). [→ Luo Yitian 2025](#luo-yitian-2025)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Luo Yitian, Wang Jingjie, Yan Zongting, He Jingjing, Fu Liye, Wang Shenghan, Han Ying, Fu Yaoyu, Wang Xiandi, Li Kang, Yin Rong, Pu Dan. (2025). Enhancing laparoscopic surgery training: a comparative study of traditional models and automated error detection system. BMC Medical Education. https://doi.org/10.1186/s12909-025-07242-3
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Paired t-test on Group A's within-subject crossover design (20 novices, 10 min baseline without AEDS then 10 min with AEDS), preceded by Shapiro-Wilk normality checks. Errors fell from "an average of 78.1 errors initially to 59.4 errors post-intervention" (t = 8.57, p < 0.001). No effect size is printed.
+Paired t-test within Group A (20 novices, 10 min baseline without AEDS then 10 min with AEDS, always in that order, so practice may account for part of the change), preceded by Shapiro-Wilk normality checks. Errors fell from "an average of 78.1 errors initially to 59.4 errors post-intervention" (t = 8.57, p < 0.001). Group B, 20 novices randomly allocated to 20 min of traditional training without AEDS, averaged 67.4 errors at its single assessment. No effect size is printed.
 
 > "the mean number of errors decreased significantly when participants engaged with the AEDS during their second session of laparoscopic tasks. This outcome is illustrated by the decline in errors across participants from an average of 78.1 errors initially to 59.4 errors post-intervention"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The between-group test is printed as U = 92.6, p = 0.0001 for 20 against 20; U cannot take that value and would give p of about 0.004. The within-group t test is not affected.
 
 ## Related Claims
 - [Novice trainees' confidence in laparoscopic skill rose from pre-test to post-test within Group A after training with AEDS real-time feedback](aeds-feedback-increases-novice-confidence.md) — related

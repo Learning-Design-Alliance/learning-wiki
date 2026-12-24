@@ -45,7 +45,7 @@ Deductive–inductive thematic analysis of three focus groups (12 participants e
 
 
 ## Related Claims
-- [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](mathsflip-implementation-support-resources.md) — related
+- [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](mathsflip-implementation-support-resources.md) — related
 - [Thematic analysis of teacher interviews identifies barriers to implementation and factors for success](mast-implementation-barriers-success-factors.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Targeted mentorship programs improve match outcomes for underrepresented medical students in urology](mentorship-programs-underrepresented-urology-students.md) — related

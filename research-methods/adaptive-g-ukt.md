@@ -28,9 +28,9 @@ Adaptive G-UKT is a knowledge tracing framework that models each learner's evolv
 - **Adaptive G-UKT: a unified probabilistic knowledge tracing framework coupling Gaussian state representations, adaptive graph topology learning, Wasserstein attention, and uncertainty-gated contrastive regularization**: Adaptive G-UKT is a knowledge tracing framework that models each learner's evolving latent state as a Gaussian distribution rather than a point vector, tracking "semantic activation levels and estimation confidence through diagonal covariance". It couples an end-to-end differentiable Adaptive Graph Topology Learner, an Adaptive Gaussian-HGNN that propagates means and variances across the learned topology, a Wasserstein attention mechanism for distribution-aware sequence retrieval, and an uncertainty-guided contrastive learning strategy for robustness against noisy interactions. (Jia Nan et al. (2026))
 
 ### Claims
-- [Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes](../claims/adaptive-g-ukt-competitive-performance-sparse-regimes.md) [+W]
+- [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large](../claims/adaptive-g-ukt-competitive-performance-sparse-regimes.md) [+W]
 - [Visualization analysis indicates the learned graph topology recovers interpretable relational structures such as modular node clusters and directed dependency hierarchies](../claims/adaptive-g-ukt-learned-topology-interpretable.md) [+W]
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
 
 ## Related Research Methods
 -
@@ -64,9 +64,9 @@ Adaptive G-UKT is a knowledge tracing framework that models each learner's evolv
 
 ### Claims
 
-- [Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes](../claims/adaptive-g-ukt-competitive-performance-sparse-regimes.md) [+W]
+- [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large](../claims/adaptive-g-ukt-competitive-performance-sparse-regimes.md) [+W]
 - [Visualization analysis indicates the learned graph topology recovers interpretable relational structures such as modular node clusters and directed dependency hierarchies](../claims/adaptive-g-ukt-learned-topology-interpretable.md) [+W]
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
 
 ## Related Theories
 

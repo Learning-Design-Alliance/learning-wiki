@@ -40,7 +40,7 @@ The article recommends that training rotas be designed with protected time for s
 
 - [Respondents reported a median of 5 hours of simulation training on a robotic console, and restricted simulation access was a key barrier](../claims/median-5-hours-simulation-training-restricted-access-barrier.md) [+W]
 - [Thematic analysis identified structured training approach and dual-console access as the most frequently cited improvements trainees want, with 18 and 20 references respectively](../claims/thematic-analysis-structured-training-dual-console-top-improvements.md) [+W]
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](../claims/robotic-simulation-osats-decay-after-training-gap.md) [+W]
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](../claims/robotic-simulation-osats-decay-after-training-gap.md) [+W]
 - [Task completion time worsens after training gaps, with efficiency loss evident by six months](../claims/robotic-simulation-efficiency-loss-by-six-months.md) [+W]
 
 ## Related Strategies

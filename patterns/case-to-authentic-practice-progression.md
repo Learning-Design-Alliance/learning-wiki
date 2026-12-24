@@ -100,10 +100,9 @@ This pattern is scoped to units where an authentic setting with supervision exis
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](../claims/qualitative-nine-themes-four-clusters-simulation-cbl.md) [+M]
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](../claims/qualitative-nine-themes-four-clusters-simulation-cbl.md) [+M]
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](../claims/pbp-elearning-highest-post-simulation-proficiency.md) [+M]
 - [No significant between-group differences in learning-process measures across the simulator's clinical cases](../claims/pocus-process-measures-no-between-group-difference.md) [~M]
-- [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](../claims/simulated-cases-positive-perceptions.md) [+M]
 - [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](../claims/cbl-ss-higher-clinical-skills-nursing-interns.md) [+M] — attached 2026-12-17 from Liao Xiaoyu et al. (2026), which proposed "CBL combined with scenario simulation as a structured CCU internship teaching pattern: case scripts, role assignment, weekly rehearsal and guided debriefing".
 
 ## Related Patterns

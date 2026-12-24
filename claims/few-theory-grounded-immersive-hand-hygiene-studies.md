@@ -45,7 +45,7 @@ The review's analysis of pedagogical foundations across 11 studies found "Two st
 
 
 ## Related Claims
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Hand hygiene technique scores increase after AR/VR training while knowledge gains are minimal](hand-hygiene-skill-gains-knowledge-minimal.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Immersive VR training decreases hand hygiene confidence from baseline while AR training improves it](immersive-vr-confidence-decrease-ar-increase.md) — related

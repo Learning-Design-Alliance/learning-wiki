@@ -66,5 +66,5 @@ Teacher interviews in the same natural experiment showed that a previous conditi
 ## Related Claims
 - [The realism of the didactic design and its adaptability to different educational contexts were the main facilitators of applying the gamified exergaming intervention in primary schools](gamified-exergaming-facilitators-realism-adaptability.md) — related
 - [Teachers judged the intervention applicable because it was compatible with conventional didactic methods and the school curriculum](intervention-compatible-with-curriculum.md) — possibly the same claim (merge candidate)
-- [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-commitment-behaviour-learning.md) — related
+- [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](gamified-exergaming-better-commitment-behaviour-learning.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related

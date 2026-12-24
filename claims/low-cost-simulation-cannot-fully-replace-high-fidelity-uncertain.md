@@ -47,7 +47,7 @@ This is the review authors' interpretive statement in the Discussion, not a test
 ## Related Claims
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [Low- and high-fidelity simulation settings do not produce different results regarding situation awareness.](no-sa-difference-between-fidelity-settings.md) — a narrower finding that bears on this claim
 - [Serious games could supplement traditional simulation-based education and enhance access to training in resource-limited areas, but clinical outcomes remain unexamined](serious-games-supplement-sbe-access-limited-evidence.md) — related
 - [The authors argue low-fidelity equipment with high environmental and psychological fidelity can impact clinical outcomes, making in situ simulation feasible for resource-limited institutions](low-fidelity-iss-high-psychological-fidelity.md) — a narrower finding that bears on this claim

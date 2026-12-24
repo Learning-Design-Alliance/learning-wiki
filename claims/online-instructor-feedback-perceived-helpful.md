@@ -47,7 +47,7 @@ Diary data from 5 of 9 experimental participants, triangulated with interviews; 
 
 ## Related Claims
 - [Adding asynchronous Voice Thread online speaking tasks did not outperform face-to-face-only tasks in reducing hypothetical conditional errors](vt-asynchronous-no-outperform-face-to-face-accuracy.md) — related
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [Instructors focused OCF on pronunciation and grammar errors and withheld correction unless errors impeded communication](ocf-focused-pronunciation-grammar-communication-impeding.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Teachers adjusted their OCF provision in response to learner reactions, providing feedback when accepted and stopping when it was challenged or ignored](teachers-adjust-ocf-to-learner-reactions.md) — related

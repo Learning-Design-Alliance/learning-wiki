@@ -16,7 +16,7 @@ sources:
     title: "Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z"
     author: Christian Hartmann, Tamara van Gog, Nikol Rummel
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
   - id: christian-hartmann-2021-2
@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Condition interacted with prior knowledge on conceptual knowledge (F(2, 166) = 3.13, p = 0.047); the moderation coefficient was b 3 = 0.34, p = 0.011. [→ Christian Hartmann 2021](#christian-hartmann-2021)
+`q3 i1` Condition interacted with prior knowledge on conceptual knowledge (F(2, 166) = 3.13, p = 0.047, ηp2 = 0.04); the moderation coefficient was b 3 = 0.34, p = 0.011. [→ Christian Hartmann 2021](#christian-hartmann-2021)
 `q3 i3` Within conditions, prior knowledge correlated strongly with conceptual post-test performance in VF-process (r = 0.53) but not in PF (r = 0.13, non-significant). [→ Christian Hartmann 2021 (2)](#christian-hartmann-2021-2)
 
 ## Evidence
@@ -45,9 +45,9 @@ sources:
 
 Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z
 
-`q3 · i?` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Regression moderation analysis (PROCESS Model 1) following up the significant condition × prior knowledge interaction, F(2, 166) = 3.13, p = 0.047, found "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011". No standardised effect size was printed for the moderation.
+Regression moderation analysis (PROCESS Model 1) following up the significant condition × prior knowledge interaction, F(2, 166) = 3.13, p = 0.047, found "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011". The interaction effect size was ηp2 = 0.04, and the VF-process advantage was significant only from a prior knowledge score of 4.52 out of 10.
 
 > "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011"
 

@@ -39,7 +39,6 @@ The intervention is a "structured 14-week guided self-help program" delivered in
 - Enhancing mindfulness and subjective well-being
 
 ### Claims
-- [Cbt Mbsr Reduced Test Anxiety Tvet Rct](../claims/cbt-mbsr-reduced-test-anxiety-tvet-rct.md) [+M]
 - [Cbt Mbsr Increased Mindfulness Tvet](../claims/cbt-mbsr-increased-mindfulness-tvet.md) [+M]
 - [Cbt Mbsr Improved Academic Achievement Meat](../claims/cbt-mbsr-improved-academic-achievement-meat.md) [+M]
 

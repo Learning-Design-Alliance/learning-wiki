@@ -46,6 +46,6 @@ Descriptive result from the observational study: after a two-hour pediatric BLS 
 
 ## Related Claims
 - [With reinforcement of up to 28 minutes after initial training, 90% of students achieved iCC competence within four months and 86% retained it at follow-up](icc-competence-90-percent-28-minutes-reinforcement.md) — related
-- [Once competence in infant chest compression is achieved, the likelihood of retaining it at follow-up does not differ by how many months it took to achieve competence](icc-retention-independent-of-months-to-competence.md) — related
+- [Most healthcare students who reached infant chest compression competence retained it at follow-up, with no significant difference by how many months they took to reach it](icc-retention-independent-of-months-to-competence.md) — related
 - [Prior theoretical coursework does not ensure adequate chest-compression quality: 89% of participants had prior pediatric CRA training yet pre-test technique was inadequate](prior-cra-coursework-insufficient-for-compression-quality.md) — related
 - [Manikin audiovisual feedback reveals low overall compression accuracy (17%) despite adequate rate and recoil](cpr-manikin-feedback-quality-metrics.md) — related

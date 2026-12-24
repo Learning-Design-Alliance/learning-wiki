@@ -45,8 +45,8 @@ Feedback was measured with an 18-item, five-part scale designed for this study (
 
 
 ## Related Claims
-- [MOOC-based blended teaching yields higher operational performance, theoretical achievements, and final grades than face-to-face teaching in Fundamental Nursing, but lower daily performance](mooc-blended-higher-final-grades-nursing.md) — related
+- [A nursing class taught with MOOC-based blended teaching scored higher on operational performance, theory and final grades than a class taught face to face, but lower on daily performance](mooc-blended-higher-final-grades-nursing.md) — related
 - [Teachers report significantly higher satisfaction with the MOOC-HFS blended model across all questionnaire items](mooc-hfs-higher-teacher-satisfaction.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [MOOC-HFS blended model improves course experience across all CEQ subscales with large effect sizes](mooc-hfs-improves-course-experience-ceq.md) — related
 - [Blended learning differs from face-to-face learning in satisfaction with structure rationality and promotion of self-learning, but not on six other satisfaction items](bl-ecg-satisfaction-structure-self-learning.md) — related

@@ -57,4 +57,4 @@ Pairwise contrasts from the same ANCOVA: hands-on groups "outperformed the virtu
 - [The same student groups scored higher on the analysis and support dimensions after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-advantage-analysis-support-dimensions.md) — related
 - [Students rated their own purposefulness (active reflection) higher after a virtual-simulation workshop than after the authentic-video workshop that followed it](vs-higher-purposefulness-reflection.md) — related
 - [Identical overt behaviors can reflect different engagement modes: a video-watching example](identical-overt-behavior-different-modes.md) — related
-- [Hands-on booster practice produced significantly fewer life-supporting skill errors than video booster or control at follow-up](hands-on-booster-fewer-life-supporting-errors.md) — related
+- [Family medicine residents given a supervised hands-on booster made fewer life-supporting skill errors at follow-up than the video-booster and control groups combined](hands-on-booster-fewer-life-supporting-errors.md) — related

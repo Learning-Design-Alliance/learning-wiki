@@ -120,7 +120,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Short-term self-regulatory strategy training, including within regular mathematics lessons, enhances students' self-regulatory judgments and mathematics performance](short-srl-strategy-training-enhances-math-performance.md) — a narrower finding that bears on this claim
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a narrower finding that bears on this claim
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — possibly the same claim (merge candidate)
-- [Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught](poor-working-memory-hinders-srsd-planning-implementation.md) — a narrower finding that bears on this claim
+- [SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies](poor-working-memory-hinders-srsd-planning-implementation.md) — a narrower finding that bears on this claim
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a narrower finding that bears on this claim
 - [Video modeling training of self-assessment and task-selection skills improves secondary students' problem-solving performance after a self-regulated learning phase](video-modeling-srl-training-improves-posttest-performance.md) — a narrower finding that bears on this claim
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related

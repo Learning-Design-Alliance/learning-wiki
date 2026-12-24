@@ -46,4 +46,4 @@ Discussion of the regression and ROC results: six top-10% improvers defined exce
 
 ## Related Claims
 - [Students who reported frequent use of both social and material resources earned significantly lower grades than students in other resource-use profiles.](high-frequency-resource-use-lower-grades.md) — reports the opposite
-- [In-class engagement (responses to periodic prompts) independently predicted higher final scores (B=4.79 per response, β=0.70, P<.001)](in-class-engagement-predicts-final-scores.md) — related
+- [In a voluntary online auscultation course, answering more in-class prompts was associated with higher final quiz scores after adjustment](in-class-engagement-predicts-final-scores.md) — related

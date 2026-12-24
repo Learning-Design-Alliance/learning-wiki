@@ -65,7 +65,7 @@ Within-subject Pearson correlations between NASA-TLX and performance score acros
 
 ## Related Claims
 - [A PCA-derived composite performance score improves reliably across the one-hour teleoperation training session](pca-composite-performance-improves-training.md) — related
-- [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
+- [Task errors (drops, collisions, collision duration) were lower after teleoperation practice than in the first training block, on a retention test given immediately after training](teleoperation-error-metrics-decrease-over-training.md) — related
 - [Teleoperation trainees become more efficient over training, with reduced translational path length and faster trial durations retained at delayed testing](teleoperation-efficiency-improves-over-training.md) — related
 - [Rotational path length does not reliably decrease over teleoperation training, suggesting continued exploration of joint-level strategies](rotational-path-length-no-training-reduction.md) — related
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related

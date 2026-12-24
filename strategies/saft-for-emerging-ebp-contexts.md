@@ -38,7 +38,7 @@ The article recommends the SAFT for contexts where EBP is an emerging approach a
 
 ## Claims
 
-- [The SAFT shows excellent test-retest and inter-rater reliability for total scores](../claims/saft-excellent-reliability.md) [+M]
+- [The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists](../claims/saft-excellent-reliability.md) [+M]
 - [SAFT total scores increase significantly after an interactive educational intervention, with a moderate effect size](../claims/saft-responsive-to-change.md) [+M]
 
 ## Related Strategies

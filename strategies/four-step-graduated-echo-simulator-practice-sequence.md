@@ -39,7 +39,7 @@ During the three-hour practical training, the trainer used a graduated four-step
 
 ## Claims
 
-- [All mannequin-based practical parameters of echocardiographic view acquisition improved significantly after training, with median view-obtaining time at or under 10 seconds](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+W]
+- [Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+W]
 - [Medical residents' echocardiography interpretation skills and theoretical test responses rose from pre-test to post-test after simulation-based training, in a single-group pre-post study](../claims/sim-training-improved-self-reported-echo-interpretation-skills.md) [+W]
 
 ## Related Strategies

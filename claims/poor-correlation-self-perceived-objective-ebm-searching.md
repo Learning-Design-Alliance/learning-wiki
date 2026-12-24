@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-11-25"
     title: "Lai Nai Ming, Teng Cheong Lieng. (2011). Self-perceived competence correlates poorly with objectively measured competence in Evidence Based Medicine among medical students. BMC Medical Education. https://doi.org/10.1186/1472-6920-11-25"
     author: Lai Nai Ming, Teng Cheong Lieng
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2011 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the searching domain, the correlation between self-rated competence and adapted Fresno test performance was r = 0.13 (p = 0.4), not statistically significant. [→ Lai Nai Ming 2011](#lai-nai-ming-2011)
+`q1 i?` In the searching domain, the correlation between self-rated competence and adapted Fresno test performance was r = 0.13 (p = 0.4), not statistically significant. [→ Lai Nai Ming 2011](#lai-nai-ming-2011)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Lai Nai Ming, Teng Cheong Lieng. (2011). Self-perceived competence correlates poorly with objectively measured competence in Evidence Based Medicine among medical students. BMC Medical Education. https://doi.org/10.1186/1472-6920-11-25
 
-`q3 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Cross-sectional study of 45 final-year Malaysian medical students completing a self-perceived competence questionnaire and adapted Fresno test concurrently. Pearson correlation in the searching domain was r = 0.13 (p = 0.4), not statistically significant.
 

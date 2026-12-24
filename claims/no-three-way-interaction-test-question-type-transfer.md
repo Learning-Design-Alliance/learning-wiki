@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning
-description: The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning
+title: "The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning"
+description: "The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning"
 id: no-three-way-interaction-test-question-type-transfer
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning
+# The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
@@ -45,8 +45,8 @@ Posttest analysis of Experiment 1's mixed-effects model found the training-by-KC
 
 
 ## Related Claims
-- [In a human experiment, verbatim facts are learned better from practice-only training while general skills are learned better from example-integrated training (cross-over content-treatment interaction)](crossover-content-treatment-interaction-facts-practice-skills-examples.md) — related
-- [The training-by-content interaction did not vary with retention interval duration in the human experiment](no-training-retention-interval-interaction.md) — related
+- [In a human experiment, whether practice-only or example-integrated training gave larger gains depended on the content: practice-only did better for verbatim facts and example-integrated for general skills (cross-over interaction)](crossover-content-treatment-interaction-facts-practice-skills-examples.md) — related
+- [The effect of training type (practice-only or example-integrated) did not vary with the length of a short retention interval in the human experiment](no-training-retention-interval-interaction.md) — related
 - [Learning of second language morphosyntactic rules is highly skill-specific: comprehension practice yields comprehension skill and production practice yields production skill](skill-specificity-l2-grammar-practice.md) — related
 - [The effect of retrieval practice format on reading comprehension does not differ significantly between lower-order and higher-order thinking questions](retrieval-format-by-levels-of-thinking-interaction-not-significant.md) — related
 - [In simulated learners with forgetting, study-practice yields higher skill gains while practice-only yields higher fact gains, mirroring the human pattern](al-simple-effects-mirror-human-pattern.md) — related

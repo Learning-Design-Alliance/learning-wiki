@@ -41,8 +41,7 @@ Two interactive, multimedia web-based RLOs were developed on meta-analysis for h
 - [Most students rated RLO media components such as animations as helping them understand concepts including Forest plots](../claims/rlo-animations-helped-most-students-understand-concepts.md) [+W]
 - [External users outside the target cohorts rated the RLOs as excellent or good, with no difference between Nottingham and non-Nottingham respondents](../claims/external-users-rated-rlos-excellent-or-good.md) [+W]
 - [There were no significant differences in understanding ratings between MPH and PGD student groups](../claims/no-group-difference-meta-analysis-understanding-ratings.md) [+W]
-- [93% of students rated usability and control as important to their learning](../claims/usability-and-control-rated-important-by-93-percent.md) [+W]
-- [A minority of students stated they needed lecturer support alongside the RLOs](../claims/minority-students-needed-lecturer-support-alongside-rlos.md) [~W]
+- [Most students who used online learning objects on meta-analysis after a lecture said they did not need a lecturer's help to understand the content](../claims/minority-students-needed-lecturer-support-alongside-rlos.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

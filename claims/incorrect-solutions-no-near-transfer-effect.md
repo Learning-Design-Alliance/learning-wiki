@@ -68,5 +68,5 @@ Experiment 2 (39 students after one exclusion; two groups) near-transfer GLM: "n
 - [Mixing correct and incorrect solutions in worked examples fosters far transfer only for learners with high prior knowledge and hinders low-prior-knowledge learners](erroneous-examples-prior-knowledge-interaction.md) — related
 - [When learning with incorrect solutions, the quality of self-explanations was strongly related to transfer performance](self-explanation-quality-transfer-incorrect-solutions.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — related
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — reports the opposite
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — reports the opposite
 - [Order of exploration and instruction did not affect procedural knowledge](procedural-knowledge-unaffected-by-order.md) — related

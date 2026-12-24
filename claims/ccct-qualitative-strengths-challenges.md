@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1038/s41598-026-50770-1"
     title: "Özgür Tutal. (2026). Artificial intelligence assisted design of a novel cooperative learning technique for higher education. Scientific Reports. https://doi.org/10.1038/s41598-026-50770-1"
     author: Özgür Tutal
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Interviewed experimental-group participants highlighted CCCT's strengths in communication, teamwork and engagement, while reporting unequal participation and time constraints as challenges. [→ Özgür Tutal 2026](#ozgur-tutal-2026)
+`q1 i?` Interviewed experimental-group participants highlighted CCCT's strengths in communication, teamwork and engagement, while reporting unequal participation and time constraints as challenges. [→ Özgür Tutal 2026](#ozgur-tutal-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Özgür Tutal. (2026). Artificial intelligence assisted design of a novel cooperative learning technique for higher education. Scientific Reports. https://doi.org/10.1038/s41598-026-50770-1
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Thematic analysis of semi-structured interviews with 17 volunteering experimental-group prospective teachers, conducted after the CCCT intervention; themes covered strengths, limitations and suggestions for the technique.
 
@@ -51,8 +51,8 @@ Thematic analysis of semi-structured interviews with 17 volunteering experimenta
 
 - [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [CCCT participation improved prospective teachers' co-regulation situations (g = 0.512)](ccct-improved-co-regulation.md) — related
-- [CCCT participation improved prospective teachers' attitudes towards cooperativeness (g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
-- [Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)](ccct-outperformed-lecture-achievement.md) — related
+- [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
+- [Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)](ccct-outperformed-lecture-achievement.md) — related
 - [Within-group achievement gains were significant for the CCCT group but not for the control group](ccct-within-group-achievement-gain.md) — related
 - [No significant relative pre–post changes for attitudes toward collaborative learning, overall teamwork, or remaining teamwork subscales](genarch-null-did-collaborative-attitudes-teamwork.md) — related
 - [Students identify communication and emotional regulation as their main weaknesses and teamwork as a strength after simulation](simulation-self-assessment-weaknesses-strengths.md) — related

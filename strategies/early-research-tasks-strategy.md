@@ -45,7 +45,7 @@ The article recommends that faculty integrate "structured opportunities for lite
 - [Students at a medical university understand research in four qualitatively distinct ways of increasing complexity: spark of curiosity, exploring a knowledge gap, examining and providing new knowledge, and continuous practice](../claims/four-categories-student-understanding-research.md) [+W]
 - [Students' understandings of research range from passive exposure to active, reflective engagement in research-informed learning](../claims/passive-to-active-research-engagement-continuum.md) [+W]
 - [The four categories of understanding research are structured by three themes of expanding awareness: students' own engagement, perceptions of faculty as research-active educators, and experiences of teaching and learning activities](../claims/three-themes-expanding-awareness.md) [+W]
-- [Teaching and learning activities reported by students shift across categories from memorising facts to independent research reports](../claims/tla-progression-across-categories.md) [+W]
+- [Students with a more complex understanding of research described more independent, research-based learning activities, while those with the simplest understanding described memorising and repeating facts](../claims/tla-progression-across-categories.md) [+W]
 
 ## Related Patterns
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Guided research practice

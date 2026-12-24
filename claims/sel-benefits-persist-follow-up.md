@@ -53,7 +53,7 @@ Students who participate in social-emotional learning (SEL) programs retain gain
 
 `q3 i1` A randomized-controlled trial of an enriched Head Start preschool SEL/language curriculum found significant intervention-group advantages on 7 of 11 measures of well-being (small-to-moderate effects, d=.21 to .33) when participants were followed up as young adults, 17 years after the preschool intervention ended. [→ Bierman et al. 2026](#bierman-et-al-2026)
 
-`q3 i1` Two meta-analyses examining longer-term effects found sustained positive impacts, with effect sizes ranging from 0.13 to 0.33 at follow-up on behavioral, academic, mental health, and life outcomes. [→ Greenberg 2023](#greenberg-2023)
+`q3 i1` Two meta-analyses examining longer-term effects found sustained positive impacts; in the one by Taylor and colleagues, effect sizes ranged from 0.13 to 0.33 at follow-up on behavioral, academic, mental health, and life outcomes. [→ Greenberg 2023](#greenberg-2023)
 
 ## Evidence
 
@@ -111,7 +111,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — related
 - [SEL can be improved by both short-term targeted interventions and longer-term strategies to improve school contextual factors](sel-improvable-short-and-long-term.md) — related
 - [Research on summer programs addresses their implementation, design, and efficacy for literacy, math, and social-emotional learning outcomes](summer-programs-research-implementation-design-efficacy.md) — related
-- [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
+- [Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
 - [Students reported statistically significant pre-post improvements in attitudes about learning after the summer ed-tech programs](summer-edtech-attitude-gains-significant.md) — a narrower finding that bears on this claim
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — related
 - [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — related

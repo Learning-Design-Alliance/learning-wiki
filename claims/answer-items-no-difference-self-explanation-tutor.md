@@ -73,7 +73,7 @@ Experiment 2 result, with both conditions at equal tutor time (511 ± 73 vs. 503
 
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — related
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — related
 - [In Experiment 1, geometry students required to explain their steps with a Cognitive Tutor improved significantly more from pretest to post-test than students in a Problem-Solving condition](self-explanation-cognitive-tutor-experiment1-gains.md) — related
 - [In Experiment 2, with time on task controlled by a 7-hour limit, the Explanation condition showed a marginally significant learning-gain advantage, concentrated on Reason and Not Enough Info items](self-explanation-cognitive-tutor-experiment2-time-controlled.md) — related
 - [Tutor log data show no difference in learning rate between the Explanation and Problem-Solving conditions over the first 237 problem-solving steps](self-explanation-no-faster-learning-rate.md) — related

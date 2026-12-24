@@ -66,5 +66,5 @@ The review's Determinant factors section links guidance to quality: instruction 
 ## Related Claims
 - [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — related
 - [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — a narrower finding that bears on this claim
-- [Medical students can write cognitively challenging MCQs: 74% of student-generated pathology MCQs required application or analysis](student-mcqs-majority-application-analysis.md) — related
+- [Medical students can write cognitively challenging MCQs: 74% of the expert-rated student pathology MCQs, drawn from those peers rated better, required application or analysis](student-mcqs-majority-application-analysis.md) — related
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — related

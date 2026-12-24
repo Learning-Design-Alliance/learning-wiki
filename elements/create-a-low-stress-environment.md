@@ -31,7 +31,6 @@ Create a low-stress environment is the element of designing routines, norms, and
 - [Studying flashcards in pairs raised negative affect in Experiment 1, but not in Experiment 2, which added an icebreaker and relaxed feedback rules](../claims/paired-flashcards-negative-affect-icebreaker.md) [+W]
 - [Lower-than-average math ability, low working memory capacity, susceptibility to public embarrassment, and a nonsupportive teacher are proposed risk factors for developing math anxiety](../claims/risk-factors-for-developing-math-anxiety.md) [~W]
 - [Voice recording during DA sessions was stressful for learners and affected their performance, especially in initial sessions](../claims/voice-recording-stress-mediation-problem-da.md) [+W]
-- [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](../claims/sbs-evaluation-survey-overwhelmingly-positive.md) [+W]
 
 ## The evidence by question
 

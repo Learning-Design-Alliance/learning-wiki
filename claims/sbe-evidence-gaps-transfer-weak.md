@@ -46,7 +46,7 @@ The discussion paper's synthesis of its literature search (20 peer-reviewed arti
 
 ## Related Claims
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](vp-communication-long-term-retention-transfer-inconsistent.md) — a broader claim this one bears on
-- [Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking](simulation-skill-transfer-outcomes-lacking.md) — possibly the same claim (merge candidate)
+- [In cardiac electrophysiology and device training, comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking](simulation-skill-transfer-outcomes-lacking.md) — possibly the same claim (merge candidate)
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related
 - [Evidence on simulation-based leadership training lacks longitudinal follow-up and objective patient-centered outcomes, limiting causal inference](limited-longitudinal-evidence-simulation-leadership.md) — related
 - [Introducing SBE as a third learning site may increase the theory-practice split for student nurses](sbe-may-increase-theory-practice-split.md) — related

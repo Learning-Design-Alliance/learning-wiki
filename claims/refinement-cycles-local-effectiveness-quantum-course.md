@@ -45,5 +45,5 @@ The abstract and introduction report design-based refinement of the course, stat
 Problems in the article itself, found on checking this page against it: The source text is cut off ("[TRUNCATED]") in section IV, before the data on the cycles of refinement; judged from the abstract and design sections only.
 
 ## Related Claims
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
 - [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related

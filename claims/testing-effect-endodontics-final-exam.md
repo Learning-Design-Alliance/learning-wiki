@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Regular low-stakes post-lecture testing produces higher final exam scores on tested than on non-tested material in undergraduate endodontics
-description: Regular low-stakes post-lecture testing produces higher final exam scores on tested than on non-tested material in undergraduate endodontics
+title: "Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one"
+description: "Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one"
 id: testing-effect-endodontics-final-exam
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1111/iej.70022"
     title: "Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P. (2026). The “Testing Effect” in Undergraduate Endodontic Education: The Impact of Regular Low Stakes Testing on Learning Outcomes and Student Engagement. International Endodontic Journal, 59(6), 1227–1235. https://doi.org/10.1111/iej.70022"
     author: "Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,13 +23,13 @@ sources:
     resource: "https://doi.org/10.1111/iej.70022"
     title: "Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P. (2026). The “Testing Effect” in Undergraduate Endodontic Education: The Impact of Regular Low Stakes Testing on Learning Outcomes and Student Engagement. International Endodontic Journal, 59(6), 1227–1235. https://doi.org/10.1111/iej.70022"
     author: "Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P."
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# Regular low-stakes post-lecture testing produces higher final exam scores on tested than on non-tested material in undergraduate endodontics
+# Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -37,8 +37,8 @@ sources:
 > **Design limits** · Kalyva 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i?` Students scored higher on final exam questions covering tested material (Mean = 25.284) than on questions covering non-tested material (Mean = 21.111). [→ Kalyva 2026](#kalyva-2026)
-`q3 i3` The mean difference between tested and non-tested exam subscores was statistically significant in a repeated measures ANOVA with a very large effect size (partial η² = 0.575). [→ Kalyva 2026 (2)](#kalyva-2026-2)
+`q2 i?` Students scored higher on final exam questions covering tested material (Mean = 25.284) than on questions covering non-tested material (Mean = 21.111). [→ Kalyva 2026](#kalyva-2026)
+`q2 i3` The mean difference between tested and non-tested exam subscores was statistically significant in a repeated measures ANOVA with a very large effect size (partial η² = 0.575). [→ Kalyva 2026 (2)](#kalyva-2026-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P. (2026). The “Testing Effect” in Undergraduate Endodontic Education: The Impact of Regular Low Stakes Testing on Learning Outcomes and Student Engagement. International Endodontic Journal, 59(6), 1227–1235. https://doi.org/10.1111/iej.70022
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Within-participants experiment in which 81 third-year dental students were tested after half the course lectures. Descriptive results show higher performance on tested material ("Mean = 25.284, SD = 4.202") than non-tested material (mean = 21.111, SD = 3.847); no effect size is printed for the descriptive contrast.
+Within-participants experiment in which 81 third-year dental students were tested after every second course lecture. All students were tested on the same lectures, so the difference could partly reflect the content of those lectures; the authors describe the lectures as equal in importance and difficulty. Descriptive results show higher performance on tested material ("Mean = 25.284, SD = 4.202") than non-tested material (mean = 21.111, SD = 3.847); no effect size is printed for the descriptive contrast.
 
 > "On average, students scored higher on tested material (Mean = 25.284, SD = 4.202) compared to non‐tested material (mean = 21.111, SD = 3.847)."
 
@@ -56,9 +56,9 @@ Within-participants experiment in which 81 third-year dental students were teste
 
 Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P. (2026). The “Testing Effect” in Undergraduate Endodontic Education: The Impact of Regular Low Stakes Testing on Learning Outcomes and Student Engagement. International Endodontic Journal, 59(6), 1227–1235. https://doi.org/10.1111/iej.70022
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-Repeated measures ANOVA on the two final exam subscores of the same 81 students confirmed the difference was "statistically significant with a very large effect size" (F 1,80 = 108.329, p < 0.001), effect size partial η² (ηp²) = 0.575, a large effect.
+Repeated measures ANOVA on the two final exam subscores of the same 81 students confirmed the difference was "statistically significant with a very large effect size" (F 1,80 = 108.329, p < 0.001), effect size partial η² (ηp²) = 0.575, a large effect. With previous course grade and sex in the model it was smaller but still significant (ηp² = 0.107).
 
 > "Repeated measures ANOVA between the scores on the tested and non‐tested material showed that the mean difference between the two scores was statistically significant with a very large effect size (F 1,80 = 108.329, p < 0.001, η p 2 = 0.575)"
 

@@ -40,7 +40,7 @@ The article details how the IDR methodology is made applicable to the wider comm
 
 ## Claims
 
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](../claims/iterative-follow-up-supports-lasting-change.md) [+W]
 
 ## Related Strategies

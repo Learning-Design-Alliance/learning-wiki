@@ -54,5 +54,4 @@ Reliability testing of the 20-item Likert questionnaire created for evaluating v
 - [A pilot study (N = 10) established timed-administration parameters, showing high internal consistency and minimal speededness for the SCS1 12-item subset](pilot-timed-scs1-subset-reliability-speededness.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [Preregistration trainees and newly qualified pharmacists reported high usability and positive perceptions of an interactive clinical avatar simulation as a learning tool](avatar-simulation-positive-usability-perceptions.md) — related
-- [Newly qualified pharmacists were more undecided than preregistration trainees about whether the avatar simulation developed practice skills and allowed theory application](newly-qualified-pharmacists-less-agreeable-avatars.md) — related
 - [Parent questionnaire survey of 60 preschoolers showed basically qualified reliability and validity](parent-questionnaire-reliability-validity-qualified.md) — related

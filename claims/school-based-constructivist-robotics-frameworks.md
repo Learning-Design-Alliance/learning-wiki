@@ -45,5 +45,5 @@ A descriptive account (type d) of two Singapore schools' practice: school-based 
 
 
 ## Related Claims
-- [Healthcare providers' learning experiences during single-port robotic surgery transition training align with Kolb's four-stage experiential learning cycle](sp-transition-training-aligns-kolb-cycle.md) — related
+- [Most surgical staff described single-port robotic surgery training in terms that fit Kolb's four learning stages, but some highly experienced surgeons reported learning little](sp-transition-training-aligns-kolb-cycle.md) — related
 - [The e-learning platform mapped onto the four stages of the Kolb experiential learning cycle within a blended learning design](kolb-cycle-blended-elearning-mapping.md) — related

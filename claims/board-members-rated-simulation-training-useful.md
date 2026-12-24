@@ -46,7 +46,6 @@ Secondary-outcome survey of the intervention arm only, analysed with thematic an
 
 ## Related Claims
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](simulation-training-improved-board-meeting-processes.md) — related
-- [Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)](simulation-training-communication-skills-confidence.md) — related
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](virtual-roe-prototype-pilot-positive-reception.md) — related
+- [After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)](simulation-training-communication-skills-confidence.md) — related
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
 - [Clinical behaviour change after the pilot training was limited and inconsistent, reported by some individuals but not others](responds-training-clinical-behaviour-change-limited.md) — related

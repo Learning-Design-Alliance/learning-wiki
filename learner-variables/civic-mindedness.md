@@ -42,7 +42,7 @@ It is related to [social awareness and relationship skills](social-awareness-and
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](../claims/civic-subject-alone-insufficient.md) [~M] — instruction changes it
-- [A syllabus that clearly connects service work to course content shows the strongest relationship with civic competence outcomes](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [+M] — instruction changes it
+- [A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [+M] — instruction changes it
 - [An open classroom climate fosters adolescents' intention to be an informed voter](../claims/open-classroom-climate-fosters-informed-voter-intention.md) [+W] — instruction changes it
 - [An open classroom climate has a positive impact on adolescents' civic knowledge and appreciation of political conflict, controlling for individual, classroom, school, and district characteristics](../claims/open-classroom-climate-boosts-civic-knowledge-conflict-appreciation.md) [+W] — instruction changes it
 - [Civic-education-focused schooling can boost civic participation in adulthood](../claims/civic-focused-education-boosts-adult-participation.md) [+W] — instruction changes it
@@ -52,7 +52,7 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Democracy Prep charter schools boost student voting, according to the article's headline finding](../claims/democracy-prep-charter-schools-boost-student-voting.md) [+M] — instruction changes it
 - [Democracy Prep charter schools increase students' voter-registration rates by about 16 percentage points](../claims/democracy-prep-increases-voter-registration-16-points.md) [+S] — instruction changes it
 - [Democracy Prep charter schools increase students' voting rates by about 12 percentage points in the 2016 election](../claims/democracy-prep-increases-voting-rates-12-points.md) [+S] — instruction changes it
-- [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](../claims/diversity-enhances-all-civic-competence-outcomes.md) [+M] — instruction changes it
+- [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](../claims/diversity-enhances-all-civic-competence-outcomes.md) [+M] — instruction changes it
 - [Extracurricular activities provide only modest support for civic commitment, and sports participation is unrelated to it](../claims/extracurriculars-modest-sports-unrelated-civic-commitment.md) [~W] — instruction changes it
 - [General academic supports and quality instruction are insufficient to foster civic commitment; supportive teachers and quality instruction were not statistically related to it](../claims/academic-outcomes-focus-insufficient-civic-commitment.md) [-M] — instruction changes it
 - [High school civic engagement is associated with higher graduation rates for all students regardless of age at entry, race, or gender](../claims/civic-engagement-higher-graduation-all-students.md) [+M] — learners who differ on it differ in outcomes

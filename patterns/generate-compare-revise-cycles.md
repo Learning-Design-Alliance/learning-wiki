@@ -105,7 +105,7 @@ This pattern is scoped to a lesson-level routine. It is not a full course design
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [A multi-step three-prompt model with human control between steps generated more acceptable MCQ prototypes than a single direct prompt](../claims/multi-step-prompt-model-mcq-prototypes.md) [~M]
-- [One round of self-critique improves GPT-4's GMSL reframings, and nearly doubles students' hypothetical challenge-seeking relative to original utterances](../claims/self-critique-improves-gmsl-reframings.md) [~M]
+- [One round of self-critique raised ratings of GPT-4's growth-mindset reframings only slightly (1-6%), and the reframings nearly doubled students' hypothetical choice of a hard assignment relative to the original utterances](../claims/self-critique-improves-gmsl-reframings.md) [~M]
 - [Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds](../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) [~M]
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](../claims/facet-single-iteration-sufficient.md) [-M]
 - [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](../claims/pedagogical-prompting-intervention-improves-prompt-writing.md) [+M]

@@ -50,6 +50,6 @@ Authors' interpretive conclusion in the Discussion section, drawing on their own
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
 - [SMS use improved both vocabulary retention and reading comprehension among Iranian EFL learners relative to a control group](sms-vocabulary-retention-reading-comprehension-efl.md) — related
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
-- [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
+- [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — a narrower finding that bears on this claim
 - [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](reading-speed-comprehension-enhanced-both-modalities.md) — related

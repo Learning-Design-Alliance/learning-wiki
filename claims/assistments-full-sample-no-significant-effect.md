@@ -54,6 +54,5 @@ Quasi-experimental national study comparing 2,855 treatment students with a matc
 - [Low-performing students (below the 50th pretest percentile) showed significant improvement with vPLC-augmented ASSISTments](vplc-assistments-low-performing-significant-gain.md) — related
 - [Rural students in the 2nd baseline achievement quartile significantly outperformed their comparison peers by 1.53 points](assistments-rural-q2-significant-gains.md) — related
 - [Catapult Learning Wraparound SES significantly improves middle school math achievement (ES +0.21)](wraparound-ses-improves-math-achievement.md) — related
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
-- [Both treatment and comparison students scored below the 7th-grade national norm on average, and bottom-quartile treatment students remained below the national average despite relative gains](assistments-gains-below-national-norms.md) — related
+- [Students in the bottom two prior-achievement quartiles who used ASSISTments did better than matched comparison students but still ended the year below the 7th-grade national average](assistments-gains-below-national-norms.md) — related
 - [In an experiment on computer-assisted instruction, low- and high-SES students benefited equally relative to conventional instruction, and the SES achievement gap remained the same](cai-equal-ses-benefits-gap-unchanged.md) — related

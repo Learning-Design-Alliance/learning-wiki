@@ -54,4 +54,4 @@ Case-study interview finding about an emerging vendor partnership under the cons
 - [Edtech tool access per district grew more than 350% between 2019 and 2025, yet most tools are unused or used at low intensity](edtech-procurement-implementation-gap.md) — related
 - [Denver Public Schools' cross-functional AI-edtech review cut its edtech portfolio from over 1,000 tools to fewer than 350 while saving millions of dollars](denver-cross-functional-review-shrunk-edtech-portfolio.md) — related
 - [Districts are not yet systematically using TPE-generated information, with technology serving mainly as a repository](districts-not-systematically-using-tpe-data.md) — related
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](student-modules-online-use-cmooc-reuse.md) — related
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](student-modules-online-use-cmooc-reuse.md) — related

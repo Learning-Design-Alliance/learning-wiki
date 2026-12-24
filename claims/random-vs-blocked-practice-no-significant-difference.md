@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The feed
 
 ## Related Claims
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — a broader claim this one bears on
-- [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related
 - [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — related
 - [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](ci-random-practice-slows-acquisition.md) — related

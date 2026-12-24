@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking"
-description: "Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking"
+title: "Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking"
+description: "Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking"
 id: open-inquiry-scientific-thinking-skills
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking
+# Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Through open inquiry students gained higher metacognitive skills than through conventional models. [→ Muhamad Dah 2024](#muhamad-dah-2024)
-`q2 i?` Students significantly progressed in science inquiry performance and divergent and convergent thinking under open inquiry. [→ Muhamad Dah 2024 (2)](#muhamad-dah-2024-2)
+`q2 i?` In one study, students gained higher metacognitive skills through open inquiry than through conventional models. [→ Muhamad Dah 2024](#muhamad-dah-2024)
+`q2 i?` In one study, students progressed significantly in science inquiry performance and in divergent and convergent thinking during open inquiry; the review mentions no comparison group for this result. [→ Muhamad Dah 2024 (2)](#muhamad-dah-2024-2)
 
 ## Evidence
 
@@ -68,7 +68,7 @@ The review reports, citing Yang et al. (2016), that students "significantly prog
 
 ## Related Claims
 - [Open inquiry improves students' conceptual understanding of science, supported by seven reviewed studies](open-inquiry-improves-conceptual-understanding.md) — possibly the same claim (merge candidate)
-- [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](open-inquiry-science-literacy-skills.md) — related
+- [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](open-inquiry-science-literacy-skills.md) — related
 - [Interviews with three science teachers corroborated the quantitative results, reporting perceived improvements in analytical reasoning, conceptual integration, inquiry-based exploration, and creative scientific thinking](teacher-interviews-corroborate-deep-learning-gains.md) — related
 - [The review reports, citing Karamustafaoğlu and Pektaş (2023), that inquiry-based STEM activities significantly enhance students' problem-solving skills and STEM awareness](inquiry-based-stem-activities-enhance-problem-solving-reported.md) — related
 - [AI-supported inquiry-based learning significantly improved secondary students' creative mathematical performance compared with traditional instruction](ai-ibi-improves-creative-mathematical-performance.md) — related

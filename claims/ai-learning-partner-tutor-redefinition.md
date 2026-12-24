@@ -55,7 +55,7 @@ Qualitative trio-ethnography: the student consistently portrayed AI as a learnin
 - [53% of student essays named at least one AI behavior that supports rather than replaces thinking](students-name-scaffolding-ai-behaviors.md) — related
 - [US K-12 teachers judge AI companion roles along a gradient from academic to intimate, ranking Romantic Partner most concerning and Tutor or Study Buddy most acceptable](teachers-judge-ai-companions-academic-to-intimate-gradient.md) — related
 - [Post-solution dialogues in physics tutoring most prominently serve explaining conceptual knowledge and integrating it with strategic problem-solving knowledge](post-solution-dialogue-roles-conceptual-integration.md) — related
-- [A simulated learning companion using menu-based dialogue in an ITS encourages student reflection and articulation, enhancing learning](menu-based-learning-companion-encourages-reflection-articulation.md) — related
+- [The developers of a simulated learning companion with menu-based dialogue argue that it encourages students to reflect on and articulate what they are learning](menu-based-learning-companion-encourages-reflection-articulation.md) — related
 - [Lower-experience students used GPTs as conceptual tutors while technically stronger students used them as professional collaborators, consistent with adaptive scaffolding](gpt-differentiated-use-by-experience.md) — related
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related
 - [Students perceived group scaffolding as helpful for initiating solution pathways on non-routine problems](students-perceive-group-scaffolding-initiation-help.md) — related

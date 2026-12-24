@@ -66,7 +66,7 @@ During iterative testing, players were often unaware of their virtual hands. The
 
 ## Related Claims
 - [Eight basic ABCDE observations were selected for the VR application based on UK resuscitation guidelines and expert input](eight-abcde-observations-selected.md) — related
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
 - [The IDR methodology and workshop model were iteratively developed and refined through use by a project team and at international conferences](idr-iterative-development-and-refinement.md) — related
 - [Authenticity and realism are the most frequent failure modes in initial LLM-personalized math problems, and a single refinement iteration substantially reduces failures](single-refinement-iteration-reduces-personalization-failures.md) — related
 - [CosmoQuest's mandated low-text website redesign correlated with a significant reduction in project participation, reversed in 2019 by a text-heavy design that explained data use and credit](cosmoquest-low-text-redesign-reduced-participation.md) — related

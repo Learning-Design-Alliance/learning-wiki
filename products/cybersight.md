@@ -22,7 +22,7 @@ Cybersight is Orbis International's telemedicine and learning platform for deliv
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Masked grading of simulation videos shows residents' surgical competency scores increased by 6.95 points after distance wet lab training](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+M]
+- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -24,7 +24,7 @@ A researcher-administered hands-on ramp-task assessment adapted from Chen and Kl
 ### Claims
 
 - [Mokken scale analysis establishes content validity of the ramp task as a unidimensional measure of CVS use](../claims/mokken-content-validity-ramp-task.md) [+M]
-- [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](../claims/cvs-level-difficulty-ordering.md) [+W]
+- [Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four](../claims/cvs-level-difficulty-ordering.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -46,7 +46,7 @@ The review attributes to the Wanzek and Vaughn (2007) synthesis the finding of "
 
 ## Related Claims
 - [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — related
-- [Effect sizes based on mathematics tests are significantly larger than effect sizes based on reading tests in targeted secondary interventions](math-test-effects-larger-than-reading.md) — related
+- [In targeted interventions for at-risk students in Grades 7–12, effect sizes are about 0.2 larger on mathematics tests than on reading tests once study design is taken into account](math-test-effects-larger-than-reading.md) — related
 - [Effects on reading comprehension are larger for primary schoolers than secondary schoolers and larger for typical readers than struggling readers, with no such differences for affirming motivations](comprehension-effects-sample-moderators.md) — related
 - [Interventions delivered by researchers have larger effects on reading comprehension than interventions delivered by others, mostly teachers](researcher-delivered-larger-comprehension-effects.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related

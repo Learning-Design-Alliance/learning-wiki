@@ -60,5 +60,5 @@ Likert-scale perception survey of all 14 participants. While 71.5% agreed images
 - [Functional fidelity matters more than visual realism in simulator design, though enough visual cues are needed for senior trainee buy-in](functional-fidelity-over-visual-realism.md) — related
 - [Students rated the VR system as more realistic and immersive than theoretical coursework and complementary to it](vr-system-rated-realistic-immersive-complementary.md) — related
 - [Nurse-midwifery students rated Essential and Advanced LSMs realistic when engorged (6.3/7) and not engorged (6.5/7) but were unsure the skin felt realistic (4.3/7)](midwifery-student-lsm-realism-2017.md) — related
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — related
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — related
 - [Interviewed emergency nurses said virtual reality trauma training falls short on touch, for example in controlling force during hemostasis and bandaging](nurses-report-vr-trauma-training-lacks-tactile-feedback.md) — related

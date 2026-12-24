@@ -39,7 +39,6 @@ The editorial closes with forward-looking questions for expanding the literature
 ## Claims
 
 - [Stegman (2021) proposes blended designs combining simulations/games with strategically placed authentic home-based experiences for iterative learning](../claims/stegman-blended-design-iterative-learning.md) [+W]
-- [West et al. (2020) provide value-added guidance examples for each CoSIL phase, addressing three phases that lacked sufficient guidance examples](../claims/west-cosil-phase-guidance-examples.md) [+W]
 - [Zhai (2021) proposes machine learning methods to increase CoSIL personalization without creating additional burdens to teachers](../claims/machine-learning-personalize-cosil-guidance.md) [+W]
 
 ## Related Strategies

@@ -42,7 +42,7 @@ Three appended checklists (Appendices I–III) trace staged development of match
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Preschool children demonstrate behavioral knowledge of classification, one-to-one correspondence, and seriation during everyday free play with everyday materials](../claims/free-play-reveals-behavioral-math-knowledge.md) [+W]
+- [In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials](../claims/free-play-reveals-behavioral-math-knowledge.md) [+W]
 - [Preschool children seriated pinecones by size largely by trial and error, and seriating in reverse order was more challenging and needed extensive verbal cueing](../claims/pinecone-seriation-reverse-order-harder.md) [+W]
 
 ## Related Elements

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulated GBV video consultations increased nursing students' awareness of the GBV problem and the nursing role in detecting and addressing it"
-description: "Simulated GBV video consultations increased nursing students' awareness of the GBV problem and the nursing role in detecting and addressing it"
+title: "Nursing students said that simulated GBV video consultations made them more aware of the GBV problem and of the nursing role in detecting and addressing it"
+description: "Nursing students said that simulated GBV video consultations made them more aware of the GBV problem and of the nursing role in detecting and addressing it"
 id: gbv-simulation-awareness-role-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Simulated GBV video consultations increased nursing students' awareness of the GBV problem and the nursing role in detecting and addressing it
+# Nursing students said that simulated GBV video consultations made them more aware of the GBV problem and of the nursing role in detecting and addressing it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

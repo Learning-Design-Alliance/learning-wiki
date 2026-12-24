@@ -43,8 +43,8 @@ The EMIP is a short enrichment program organized thematically along two units: u
 ## Claims
 
 - [Within the explicit morphology instruction group, the pre-to-post gain ratio was above Blake's 1.2 minimum for morphological awareness (1.28) and below it for reading comprehension (1.06)](../claims/emi-effect-size-larger-for-awareness-than-comprehension.md) [+W]
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](../claims/emi-raises-efl-morphological-awareness.md) [+W]
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](../claims/emi-raises-efl-reading-comprehension.md) [+W]
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](../claims/emi-raises-efl-morphological-awareness.md) [+W]
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](../claims/emi-raises-efl-reading-comprehension.md) [+W]
 
 ## Related Elements
 - 

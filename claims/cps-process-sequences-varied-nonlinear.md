@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2023.101823"
     title: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823"
     author: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only two of the 13 think-aloud students showed a completely linear process; most students alternated between elements, e.g. exploring additional data while generating ideas. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
+`q1 i?` Only two of the 13 think-aloud students showed a completely linear process; most students alternated between elements, e.g. exploring additional data while generating ideas. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Descriptive analysis of the 13 coded think-aloud protocols from Study 1. The data indicated that "processes occurred in different sequences", with only two students showing a completely linear process and five students alternating idea generation with data exploration and selection. No effect size is printed.
 

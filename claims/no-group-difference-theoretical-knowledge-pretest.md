@@ -45,7 +45,7 @@ Independent samples t test on a 10-question expert-validated multiple-choice kno
 
 
 ## Related Claims
-- [ChatGPT assistance disproportionately benefits dental students with low spatial ability; high spatial ability learners show no significant difference between modes](chatgpt-benefits-low-spatial-ability-learners-most.md) — related
+- [Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly](chatgpt-benefits-low-spatial-ability-learners-most.md) — related
 - [Dental students using ChatGPT-3.5 alongside videos achieve higher operational skill test scores than students using videos alone](chatgpt-supplement-raises-dental-operational-skill-scores.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — a broader claim this one bears on
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](personalised-video-feedback-knowledge-not-significant.md) — related

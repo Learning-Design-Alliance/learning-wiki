@@ -44,7 +44,7 @@ Observational engagement counts recorded during sessions: Rain Classroom respons
 > "In the experimental group, a greater number of responses were recorded during question-and-answer sessions (58 responses across five questions) compared to the control group (11 responses for the same questions). Additionally, student-initiated questions were more frequently observed in the experimental group (19 vs. 7 in the control group)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says students were randomly assigned; the methods and limitations say they were allocated by alternating rotation week, not at random.
 
 ## Related Claims
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related

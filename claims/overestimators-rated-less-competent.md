@@ -48,7 +48,7 @@ Comparison of expert evaluation scores between overestimation and underestimatio
 - [Learner anxiety affects self-assessment but not expert evaluation of technical skill](anxiety-affects-sa-not-ee.md) — related
 - [Low self-confidence leads trainees to underestimate and examiners to give lower grades](low-self-confidence-underestimation-lower-grades.md) — related
 - [Trainee doctors specializing in gynecology tended to overestimate themselves](gynecology-overestimation.md) — related
-- [Self-assessment and expert evaluation scores correlate strongly on a suture exercise](sa-ee-strong-correlation-suture.md) — related
+- [First-year surgical trainees' self-assessment and expert scores correlate strongly on a suture exercise, though trainees score themselves about 2 points lower on average](sa-ee-strong-correlation-suture.md) — related
 - [Trainee surgeons' self-assessment scores are lower than expert evaluation scores on a suture exercise](sa-lower-than-ee-suture-scores.md) — related
 - [Teletherapy experts nonetheless self-report being less skilful in teletherapy than in-person therapy, indicating self-assessment bias](experts-underestimate-teletherapy-skills.md) — related
 - [Healthcare professionals who rate themselves as very knowledgeable tend to overestimate their actual Alzheimer's disease knowledge](self-rated-ad-knowledge-overestimation.md) — related

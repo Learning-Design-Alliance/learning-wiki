@@ -48,7 +48,7 @@ Based on the study findings, the authors recommend that the PlaSurIn game could 
 - [Game-based virtual training with the PlaSurIn serious game yields higher post-training theoretical knowledge test scores than lecture-based virtual training among OR novices](../claims/plasurin-game-higher-post-training-knowledge-than-lecture.md) [+W]
 - [Game-based virtual training with PlaSurIn yields longer remained time for OSCE setup completion than lecture-based virtual training among OR novices](../claims/plasurin-game-longer-remained-time-than-lecture.md) [+W]
 - [VSG students took longer on some procedures at post-test, which the authors interpret as more thorough execution rather than reduced performance](../claims/vsg-longer-procedure-times-thoroughness.md) [+W]
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+M]
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+M]
 
 ## Related Strategies
 

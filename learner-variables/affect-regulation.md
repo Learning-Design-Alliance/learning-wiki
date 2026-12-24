@@ -35,7 +35,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 
 ## Claims
 - [Math anxiety degrades performance](../claims/math-anxiety-degrades-performance.md) [-M] — the clearest case of affect consuming the resource the task needed
-- [Emotion labeling improves regulation](../claims/emotion-labeling-improves-regulation.md) [+M] — why naming is the first move rather than a soft one
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](../claims/emotion-labeling-improves-regulation.md) [+M] — why naming is the first move rather than a soft one
 - [Productive failure improves conceptual learning](../claims/productive-failure-improves-conceptual-learning.md) [~M] — failure helps when it is designed and framed — the framing is the condition
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W] — learners who differ on it differ in outcomes
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](../claims/co-regulation-supports-climate-and-youth-emotion-regulation.md) [+M] — instruction changes it

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone"
-description: "Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone"
+title: "A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test"
+description: "A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test"
 id: emi-raises-efl-morphological-awareness
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone
+# A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -47,7 +47,7 @@ Mohamed Farrag Ahmed Badawi. (2019). The Effect of Explicit English Morphology I
 
 `q2 · i?` · `causal · r2`
 
-Post-test on the 90-point MAT for the same quasi-experimental design (n=49 per group): experimental 67.6 (SD 12.85) vs control 17.96 (SD 7.76), "the t value is (23.03)" and p < 0.0001.
+Post-test on the 90-point morphological awareness test (MAT) in a quasi-experiment with two intact classes of 49 students, which did not differ significantly at pre-test: experimental 67.6 (SD 12.85) vs control 17.96 (SD 7.76), "the t value is (23.03)" and p < 0.0001.
 
 > "Table 4 shows that the mean scores of the experimental group (67.6) surpassed the mean scores of the control group (17.96) on the post-Morphological Awareness Test MAT. According to the t-test results, the difference between the two mean scores is statistically significant where the t value is (23.03)"
 
@@ -69,7 +69,7 @@ Within-group pre-post comparison on the MAT for the 49 experimental students: pr
 
 ## Related Claims
 - [Within the explicit morphology instruction group, the pre-to-post gain ratio was above Blake's 1.2 minimum for morphological awareness (1.28) and below it for reading comprehension (1.06)](emi-effect-size-larger-for-awareness-than-comprehension.md) — related
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related
 - [Morphological awareness contributes to pseudoword reading and reading comprehension beyond phonological awareness](morphological-awareness-contributes-reading-development.md) — related
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — a broader claim this one bears on
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related

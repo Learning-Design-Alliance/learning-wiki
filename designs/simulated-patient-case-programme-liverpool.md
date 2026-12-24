@@ -40,7 +40,6 @@ A hybrid learning intervention for 4th- and 5th-year dental students consisting 
 
 ### Claims
 - [Simulated Patient Cases Confidence Correlation](../claims/simulated-patient-cases-confidence-correlation.md) [+M]
-- [Simulated Cases Positive Perceptions](../claims/simulated-cases-positive-perceptions.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -67,5 +67,5 @@ Factor-analytic validity testing of the same ten-item questionnaire. It "perform
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
-- [The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy](se-12-reliable-partially-valid-instrument.md) — related
+- [The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect](se-12-reliable-partially-valid-instrument.md) — related
 - [Graduate TAs' total teaching self-efficacy declined significantly after completing the pre-job TA training program at Peking University](ta-training-decline-total-self-efficacy.md) — related

@@ -46,5 +46,5 @@ Profession-stratified analysis of the randomized trial (Table 2). Therapists gai
 
 ## Related Claims
 - [Both debriefing strategies raise compliance toward 100% by the third simulated scenario](compliance-approaches-100-percent-third-scenario.md) — related
-- [Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — related
+- [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — related
 - [Compliance scores rise substantially after each debriefing episode, with video-assisted gains of 33.55% and oral gains of 26.29% per scenario](per-scenario-compliance-gains-debriefing.md) — a broader claim this one bears on

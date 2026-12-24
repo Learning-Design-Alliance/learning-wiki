@@ -41,7 +41,6 @@ The manufacturer tested LSM prototypes across three user groups between 2017 and
 ## Claims
 
 - [Nurse-midwifery students rated Essential and Advanced LSMs realistic when engorged (6.3/7) and not engorged (6.5/7) but were unsure the skin felt realistic (4.3/7)](../claims/midwifery-student-lsm-realism-2017.md) [+W]
-- [Physician residents rated the LSM prototype's nipples and breast tissue as realistic (5.5/7) and reported it helped them learn breast assessment in a 2017 workshop](../claims/resident-lsm-prototype-realism-2017.md) [+W]
 - [A 2015 survey of five physicians at the Academy of Breastfeeding Medicine conference rated a breastfeeding simulator as valuable and defined its desired form and function](../claims/user-requirement-survey-2015-simulator-value.md) [+W]
 
 ## Related Strategies

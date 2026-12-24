@@ -16,7 +16,7 @@ sources:
     title: "Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z"
     author: Christian Hartmann, Tamara van Gog, Nikol Rummel
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who observed another student's complete problem-solving-and-failing process scored higher on the conceptual knowledge post-test than students who generated their own solution attempts. [→ Christian Hartmann 2021](#christian-hartmann-2021)
+`q3 i2` Students who observed another student's complete problem-solving-and-failing process scored higher on the conceptual knowledge post-test than students who generated their own solution attempts (ηp2 = 0.04); the difference was significant only for students scoring at least 4.52 of 10 on the prior knowledge pre-test. [→ Christian Hartmann 2021](#christian-hartmann-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Randomized experiment with N = 173 secondary students assigned to PF, VF-process, or VF-outcome; the ANCOVA contrast on conceptual knowledge post-test scores, controlling for mathematical ability and prior knowledge, showed VF-process "was actually more effective for conceptual knowledge acquisition than PF" (F(1, 166) = 6.91, p = 0.009).
+Randomized experiment with N = 173 secondary students assigned to PF, VF-process, or VF-outcome; the ANCOVA contrast on conceptual knowledge post-test scores, controlling for mathematical ability and prior knowledge, showed VF-process "was actually more effective for conceptual knowledge acquisition than PF" (F(1, 166) = 6.91, p = 0.009, ηp2 = 0.04). Because of an interaction with prior knowledge, the difference reached significance only for the 58.56% of these students who scored at least 4.52 of 10 points on the prior knowledge pre-test.
 
 > "was actually more effective for conceptual knowledge acquisition than PF, F(1, 166) = 6.91, p = 0.009, ηp 2 = 0.04"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)"
-description: "No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)"
+title: "A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation"
+description: "A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation"
 id: transmedia-math-supplement-no-htks-effect
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S. (2015). Preschool Teachers Can Use a PBS KIDS Transmedia Curriculum Supplement to Support Young Children's Mathematics Learning: Results of a Randomized Controlled Trial. SREE Spring 2015 Conference Abstract. https://sree.org/conferences/2015-conference/"
     author: "Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S."
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)
+# A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No significant effects were detected for Head-Toes-Knees-Shoulders scores in any contrast. [→ Llorente 2015](#llorente-2015)
+`q3 i0` No significant effects were detected for Head-Toes-Knees-Shoulders scores in any contrast. [→ Llorente 2015](#llorente-2015)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S. (2015). Preschool Teachers Can Use a PBS KIDS Transmedia Curriculum Supplement to Support Young Children's Mathematics Learning: Results of a Randomized Controlled Trial. SREE Spring 2015 Conference Abstract. https://sree.org/conferences/2015-conference/
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-The HTKS, described as a validated measure of young children's behavioral self-regulation, was administered pre/post; Table 3 shows all three HTKS contrasts non-significant (e.g., Supplement vs Business as Usual g=0.00, p=0.991).
+The HTKS, described as a validated measure of young children's behavioral self-regulation, was administered pre/post; Table 3 shows all three HTKS contrasts non-significant (Supplement vs Business as Usual g=0.00, p=0.991; Supplement vs Technology & Media g=0.05, p=0.524).
 
 > "No significant effects were detected for Head-Toes- Knees-Shoulders scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's text and Table 4 disagree on teachers' use of technology: the text reports a significantly greater increase in the supplement condition for shapes, numeracy and patterns, while the table shows larger rises for numerals and patterns with technology alone.
 
 ## Related Claims
 - [The ISI intervention shows no main effect on first graders' self-regulation gains from fall to spring](isi-no-main-effect-self-regulation-gains.md) — related

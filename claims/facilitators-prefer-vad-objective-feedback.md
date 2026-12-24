@@ -55,7 +55,7 @@ Individual interviews with the five facilitators of the SIMMed training cycle. F
 - [Low facilitator-to-student ratios (roughly 1:6 to 1:16) are preferred in CBD- and simulation-based IPE and were associated with more interaction and feedback opportunities](low-facilitator-ratios-ipe.md) — related
 - [Objective, device-based feedback is preferred in cardiac arrest simulation education](device-based-feedback-preferred.md) — related
 - [The source described shared visualisation between instructor and learner and immediate corrections during videolaryngoscopy intubation training](vl-shared-view-supports-instructor-feedback.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Audit team satisfaction with communication during feedback sessions rose from pre-test to post-test after training, in one group with no comparison group](feedback-satisfaction-increased-after-training.md) — related
 - [Instructors identified debriefing as critical to training success but felt anxious about their debriefing expertise, especially across hierarchies](instructor-debriefing-anxiety-hierarchy.md) — related
 - [Trainees accept Peyton's approach well: Peyton-group students felt they learned more and control-group women preferred the Peyton group](peyton-approach-acceptance-evaluation.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.13783"
     title: "Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783"
     author: Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M.
-    q: 3
+    q: 2
     i: 3
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` Many-facet Rasch modelling of a Year-3 OSCE showed examiner cohorts differed in stringency/leniency by up to 0.47 of 7.0 global score points for the same student ability, a Cohen's d of 0.96. [→ Yeates P 2019](#yeates-p-2019)
+`q2 i3` Many-facet Rasch modelling of a Year-3 OSCE showed examiner cohorts differed in stringency/leniency by up to 0.47 of 7.0 global score points for the same student ability, a Cohen's d of 0.96. [→ Yeates P 2019](#yeates-p-2019)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783
 
-`q3 · i3` · `design · r2`
+`q2 · i3` · `design · r2`
 
 Many-facet Rasch modelling of 116 students' global scores across eight examiner cohorts in a four-lane OSCE, modelling student, station and cohort facets. "a difference of 0.47 out of 7.0" for cohorts 3 versus 6, "a Cohen's d effect size of 0.96 for the maximal difference between examiner cohorts"; Rasch separation reliability 0.79.
 

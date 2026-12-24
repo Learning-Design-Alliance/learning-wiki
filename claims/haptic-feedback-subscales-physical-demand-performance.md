@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Haptic-feedback simulation training reduces physical demand and improves perceived performance in both simulation and live OR settings, with setting-specific effects on effort and mental demand
-description: Haptic-feedback simulation training reduces physical demand and improves perceived performance in both simulation and live OR settings, with setting-specific effects on effort and mental demand
+title: "Residents given haptic feedback in simulation training reported lower physical demand and better perceived performance than controls in both simulation and the live OR, with setting-specific differences in effort and mental demand"
+description: "Residents given haptic feedback in simulation training reported lower physical demand and better perceived performance than controls in both simulation and the live OR, with setting-specific differences in effort and mental demand"
 id: haptic-feedback-subscales-physical-demand-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Haptic-feedback simulation training reduces physical demand and improves perceived performance in both simulation and live OR settings, with setting-specific effects on effort and mental demand
+# Residents given haptic feedback in simulation training reported lower physical demand and better perceived performance than controls in both simulation and the live OR, with setting-specific differences in effort and mental demand
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -46,7 +46,7 @@ Gomez ED, Husin HM, Dumon KR, Williams NN, Kuchenbecker KJ. (2024). Simulation t
 
 `q2 · i?` · `causal · r1`
 
-ANCOVA on individual NASA-TLX subscales from 60 simulated cases (Haptic: n = 30, Control: n = 30), adjusted for PGY level and sleep, found significantly lower physical demand, better perceived performance, and lower effort in the haptic group; mental demand, temporal demand, and frustration were not significant (all p > 0.19).
+Twelve residents were assigned to the two groups by alternation. ANCOVA on individual NASA-TLX subscales from 60 simulated cases (Haptic: n = 30, Control: n = 30), adjusted for PGY level and sleep, found significantly lower physical demand, better perceived performance, and lower effort in the haptic group; mental demand, temporal demand, and frustration were not significant (all p > 0.19).
 
 > "the haptic group had a significantly lower scores of physical demand (2.77 ± 0.204 vs. 3.99 ± 0.20, F(1) = 14.436, p < 0.001), higher levels of satisfaction regarding their performance (2.46 ± 0.27 vs. 3.41 ± 0.27, F(1) = 4.896, p = 0.031, and lower effort required (3.18 ± 0.17 vs. 4.29 ± 0.17, F(1) = 17.012, p < 0.001)"
 
@@ -65,7 +65,7 @@ ANCOVA of NASA-TLX subscales across all 76 live OR cases (Haptic: n = 45, Contro
 
 ## Related Claims
 - [Haptic feedback of instrument vibrations during simulation lowers residents' overall NASA-TLX workload in later simulated procedures, driven by a group-by-procedure interaction](haptic-feedback-lowers-simulation-workload.md) — related
-- [Simulation training with haptic feedback lowers residents' overall NASA-TLX workload during subsequent live robot-assisted sleeve gastrectomies performed without haptic feedback](haptic-training-lowers-live-or-workload.md) — a narrower finding that bears on this claim
+- [Residents trained in simulation with haptic feedback reported lower overall NASA-TLX workload than controls across later live robot-assisted sleeve gastrectomies performed without it, though not in their first three cases](haptic-training-lowers-live-or-workload.md) — a narrower finding that bears on this claim
 - [PGY-3 residents report about 10% higher overall workload than PGY-7 residents in both simulated and live robotic bariatric surgery](pgy7-lower-workload-than-pgy3.md) — related
 - [No significant workload benefit of haptic-feedback training appears in the first three live OR procedures](no-haptic-benefit-first-three-or-cases.md) — related
 - [AR workshop students reported significantly higher physical demand and effort on NASA-TLX than non-AR students](ar-higher-physical-demand-effort-nasa-tlx.md) — related

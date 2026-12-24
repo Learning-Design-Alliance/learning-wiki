@@ -121,7 +121,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Novice designers produced acceptable training program designs with the MASTER-TPD method and accompanying support](../claims/novices-produce-acceptable-designs-with-tpd-support.md) [+M]
 - [The general-purpose platform scored higher in early EDBL stages while the education-focused platform scored higher in feedback-intensive iterative stages](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [~M]
 - [After a boundary crossing intervention, most interprofessional design team members reported that a set of HLC design principles helped them structure their knowledge and get an overview of HLC design](../claims/boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) [~M]
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~M]
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~M]
 
 ## Related Patterns
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a more general cycle of experience and reflection; Design-Based Learning requires an artifact tested against explicit criteria and revised.

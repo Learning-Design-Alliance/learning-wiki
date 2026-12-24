@@ -45,7 +45,7 @@ Meta-regression moderator analyses across participant and study characteristics 
 
 
 ## Related Claims
-- [Effect sizes based on mathematics tests are significantly larger than effect sizes based on reading tests in targeted secondary interventions](math-test-effects-larger-than-reading.md) — reports the opposite
+- [In targeted interventions for at-risk students in Grades 7–12, effect sizes are about 0.2 larger on mathematics tests than on reading tests once study design is taken into account](math-test-effects-larger-than-reading.md) — reports the opposite
 - [Single-case effects of self-management interventions are not moderated by intervention characteristics (duration, fidelity assessment, fidelity method, or training)](sm-effects-not-moderated-intervention-characteristics.md) — related
 - [Early reading interventions (Grades K–1) show larger effects than interventions provided in Grades 2–5](earlier-reading-intervention-larger-effects.md) — related
 - [Targeted school-based interventions for Grades 7–12 students with or at risk of academic difficulties have positive, statistically significant short-run effects on standardised reading and maths tests (ES = 0.22)](targeted-secondary-interventions-positive-short-run-effects.md) — related

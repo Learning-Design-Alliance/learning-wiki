@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-016-0116-x"
     title: "Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I. (2016). An Educational System for Learning Search Algorithms and Automatically Assessing Student Performance. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-016-0116-x"
     author: "Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I."
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-016-0116-x"
     title: "Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I. (2016). An Educational System for Learning Search Algorithms and Automatically Assessing Student Performance. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-016-0116-x"
     author: "Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` There was a very strong, positive correlation between tutor's marks and automated marking system ones (r=.96, n=400, p<.0005). [→ Grivokostopoulou 2016](#grivokostopoulou-2016)
-`q3 i?` Linear regression showed r²=.934, meaning 93.4% of the total variation in tutor marks can be explained by the linear relationship with automated marker scores. [→ Grivokostopoulou 2016 (2)](#grivokostopoulou-2016-2)
+`q2 i?` There was a very strong, positive correlation between tutor's marks and automated marking system ones (r=.96, n=400, p<.0005). [→ Grivokostopoulou 2016](#grivokostopoulou-2016)
+`q2 i?` Linear regression showed r²=.934, meaning 93.4% of the total variation in tutor marks can be explained by the linear relationship with automated marker scores. [→ Grivokostopoulou 2016 (2)](#grivokostopoulou-2016-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I. (2016). An Educational System for Learning Search Algorithms and Automatically Assessing Student Performance. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-016-0116-x
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Corpus of 400 student answers to search algorithm exercises from 80 undergraduate students, jointly marked by three experienced tutors on a 100-point scale as gold standard, then assessed by the automated marker. Pearson correlation calculated between the two sets of marks. The study found "a very strong, positive correlation between tutor's marks and automated marking system ones."
 
@@ -55,7 +55,7 @@ Corpus of 400 student answers to search algorithm exercises from 80 undergraduat
 
 Grivokostopoulou, F., Perikos, I., & Hatzilygeroudis, I. (2016). An Educational System for Learning Search Algorithms and Automatically Assessing Student Performance. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-016-0116-x
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Linear regression on the same 400-answer corpus with automated marker scores as independent variable and tutor marks as dependent variable. The regression yielded y = 9.697 + 0.894x with r²=.934, indicating "93.4 % of the total variation in y can be explained by the linear relationship between x and y."
 

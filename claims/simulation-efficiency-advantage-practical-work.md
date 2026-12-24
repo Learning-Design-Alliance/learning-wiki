@@ -45,7 +45,7 @@ Authors' discussion of observed advantages during the study, citing Yildiz and A
 
 
 ## Related Claims
-- [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — possibly the same claim (merge candidate)
+- [An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation](vr-training-more-efficient-fewer-errors-radiography.md) — possibly the same claim (merge candidate)
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [VR and physical simulation produced no significant difference in radiographic exposure-setting errors](vr-physical-simulation-no-exposure-error-difference.md) — related

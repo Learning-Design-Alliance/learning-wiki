@@ -244,7 +244,7 @@ def cmd_apply(args):
                                     "at": datetime.date.today().isoformat()}, ensure_ascii=False) + "\n")
                 # what is said about our copy or our page, not about the article, stays in the record only
                 about = " ".join(x for x in re.split(r"(?<=[.;]) +(?=[A-Z])", note) if not re.search(
-                    r"abstract only|not retracted|wiki|\bcit(ation|es the|ed as)|editor and reviewers|appl(y|ying) (the |this |each )?edit"
+                    r"abstract only|not retracted|wiki|\baddress\b|\bDOI\b|\bcit(ation|es the|ed as)|editor and reviewers|appl(y|ying) (the |this |each )?edit"
                     r"|src_|\b(text|source|copy|file|packet)\b.{0,40}\b(is|are|holds|contains|stops|has) (only|just|the|a|an|cut|before|not)\b|landing page|abstract page"
                     r"|could not be (checked|read|confirmed|judged)|not checked|\b(claims?|entry|entries|page) (here|above|quotes?|follows?|prints?|rests?|uses?|depends?)\b|this claim|\bclaim\b.*-.*-", x, re.I))
                 if len(about.strip()) < 60 or re.search(r"\bcitation|author list|\bno (retained )?(claim|entry)\b|do(es)? not affect the claim", note, re.I):

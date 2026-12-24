@@ -42,7 +42,7 @@ Meta-regression testing the first analytical theme (class size of 24 or less) as
 > "As a result of the meta-regression analysis, the model tried to explain the effect sizes of academic achievement with the presence of the implementation class was not found to be significant (p>.05). Therefore, it can be said that there is no significant relation ship between the size of the class in which the implementation is made and the effect size of academic achievement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion says class size was associated with success in the moderator analysis and meta-regression, contradicting the results section, which reports no significant relationship (p>.05).
 
 ## Related Claims
 - [Duration of the TPR intervention in weeks significantly predicts effect size, explaining 35% of the variance](tpr-intervention-duration-predicts-effect.md) — related

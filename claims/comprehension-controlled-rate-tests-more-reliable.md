@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests
-description: Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests
+title: "Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion"
+description: "Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion"
 id: comprehension-controlled-rate-tests-more-reliable
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests
+# Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 1921 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` A rate test with no comprehension control (Courtis) is less reliable than one with partial control (Brown), and mechanically controlled tests (Burgess, Directions, Monroe) are best. [→ Arthur I. Gates 1921](#arthur-i-gates-1921)
+`q2 i?` Gates concluded that a rate test with no comprehension control (Courtis) gives less reliable results than one with partial control (Brown), and that mechanically controlled tests (Burgess, Directions, Monroe) are best; mean correlations with the rate criterion were nonetheless close, from 0.76 to 0.87. [→ Arthur I. Gates 1921](#arthur-i-gates-1921)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Arthur I. Gates. (1921). An Experimental and Statistical Study of Reading and Re
 
 `q2 · i?` · `associational · r2`
 
-In the conclusions on rate tests, the article reports mean grade correlations with the rate criteria: Brown 0.82, Monroe 0.87, Directions 0.79, Courtis 0.76, and concludes "mechanically controls comprehension" tests are best, assuming criterion validity.
+In the conclusions on rate tests, the article reports mean grade correlations with the rate criteria: Brown 0.82, Monroe 0.87, Directions 0.79, Courtis 0.76, and says that on this criterion "one of these tests appears to be as good as any other". From closer study of the tests he concludes that a test which "mechanically controls comprehension" is best.
 
 > "That a rate test which provides no control of compre- hension (Courtis) gives less reliable results than one which provides a partial control by requiring a repro- duction following the reading (Brown)."
 

@@ -46,7 +46,7 @@ Null comparison on the eight-item self-confidence subscale of the NLN scale in t
 
 ## Related Claims
 - [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](inacsl-simulation-improves-design-perceptions.md) — related
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [INACSL-standard-based training shows no significant differences on EPSS collaboration, diverse ways of learning, high expectations, or total score](inacsl-simulation-null-epss-dimensions.md) — related
 - [INACSL-standard-based simulation training increases active learning scores versus standard simulation training](inacsl-simulation-raises-active-learning.md) — related

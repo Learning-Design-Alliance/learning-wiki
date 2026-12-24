@@ -45,12 +45,12 @@ The Results section states, citing Raison et al., that "activities in a dry-lab 
 
 
 ## Related Claims
-- [VR simulation better promoted lab-teaching knowledge development than live classroom simulation, while live simulation better fostered class-teaching knowledge development among university teaching assistants](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
+- [Live classroom simulation developed class-teaching knowledge better than VR simulation among university teaching assistants, while the VR advantage in lab-teaching knowledge was not statistically significant](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
 - [In a randomized trial of robotic mitral annuloplasty training, wet-laboratory, dry-laboratory and control groups improved on time-based scores while the virtual reality group did not](valdis-robotic-sbt-group-differences.md) — a narrower finding that bears on this claim
 - [Dry lab training on the da Vinci Surgical System was the most common training modality in robotic surgery training studies](da-vinci-dry-lab-most-common-training-modality.md) — related
 - [All 29 comprehensive RAS curricula included simulation training, with VR simulation (n = 16), dry lab (n = 11), and wet lab/bio-tissue/cadaveric (n = 12) as the most common modalities.](ras-curricula-all-include-simulation.md) — related
 - [A systematic review identified 131 original studies describing 93 different ophthalmic simulation models, distributed across virtual reality, wet-lab, dry-lab and e-learning modalities.](131-studies-93-ophthalmic-simulators-four-modalities.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [Evidence on surgical console simulators for skill development is mixed, with some studies showing no benefit or inferior performance versus dry lab or cadaveric training](simulator-training-effectiveness-mixed-evidence.md) — a broader claim this one bears on
 - [Training on the dV-Trainer VR simulator improves dry lab console performance compared with dry lab training alone, in a review-reported resident study](dv-trainer-training-improves-console-performance.md) — reports the opposite
 - [No consensus exists on the most effective tasks and metrics for the da Vinci Skills Simulator and dV-Trainer; RoSS consensus rests on only two studies with four exercises](no-consensus-tasks-metrics-dvss-dvtrainer.md) — related

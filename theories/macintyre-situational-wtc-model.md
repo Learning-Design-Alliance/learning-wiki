@@ -41,7 +41,7 @@ The article describes WTC in a second language via the model of MacIntyre et al.
 
 - [Class Size Significant Wtc Difference Iranian Efl](../claims/class-size-significant-wtc-difference-iranian-efl.md) [+M]
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](../claims/motivation-correlates-with-l2-wtc-turkish-efl.md) [+W]
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
 - [Only the smallest class differs significantly from the other two; classes of 10 and 15 do not differ significantly](../claims/tukey-smallest-class-differs-only.md) [+W]
 - [WTC decreases as class size increases on both talk-time and turns of talk](../claims/wtc-decreases-as-class-size-increases.md) [+W]
 

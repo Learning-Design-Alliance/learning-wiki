@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Digital game loading time caused issues but students had no significant navigation problems once the game loaded.
-description: Digital game loading time caused issues but students had no significant navigation problems once the game loaded.
+title: "Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded"
+description: "Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded"
 id: hero-elementary-game-loading-time-navigation-issues
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://www.cde.ca.gov/ds/dd/index.asp"
     title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp"
     author: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Digital game loading time caused issues but students had no significant navigation problems once the game loaded.
+# Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Li 2020: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` During in-school implementation, teachers reported issues with digital game loading time, though students navigated the game without significant problems once it loaded. [→ Li 2020](#li-2020)
+`q1 i?` During in-school implementation, teachers reported issues with digital game loading time, though students navigated the game without significant problems once it loaded. [→ Li 2020](#li-2020)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Teacher report on the digital game during in-school implementation, where most teachers implemented the game as an individual activity completed simultaneously. The article notes "issues with the loading time of the digital game" but no significant navigation problems thereafter; no effect size is reported.
 

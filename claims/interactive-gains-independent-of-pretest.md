@@ -49,7 +49,7 @@ Authors' conclusion drawn from the overall and partial didactic-test evaluations
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](2010-posttest-means-experimental-vs-control.md)
 - [The interactive method C significantly improved first-year students' physics knowledge compared with traditional teaching in the 2010 experiment](interactive-method-c-significant-knowledge-gain.md)
 - [In the authors' conditions P&E outperformed both Interactive Lecture Demonstrations and Peer Instruction](pe-outperformed-ild-and-pi.md)
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md)
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md)
 - [Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge](interactive-beats-reproductive-low-prior-knowledge-anatomy.md) — reports the opposite
 - [The sophomore-lab gains appear not to be selection effects: continuing students were not exceptional in first-year behaviours, and continuing experimental and control students did not differ significantly on MBT or BEMA](sophomore-gains-not-selection-effects.md) — related
 - [Year-2 students with less prior clinical exposure showed larger pretest-to-posttest knowledge gains than year-3 students, regardless of instructional method](year-2-students-larger-knowledge-gains.md) — related

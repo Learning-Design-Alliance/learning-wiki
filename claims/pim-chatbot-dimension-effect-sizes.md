@@ -49,6 +49,6 @@ Problems in the article itself, found on checking this page against it: The repo
 
 ## Related Claims
 - [Third-grade intermediate girls taught science with the Progressive Inquiry Model and a chatbot scored much higher on a deep understanding post-test than a traditionally taught group (ω² = 0.64)](pim-chatbot-improves-deep-understanding.md) — related
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Grade 11 students using AI chatbots with adaptive feedback outscored a control group on recall, understanding and application in mathematics and probability](chatbot-adaptive-feedback-significant-gains-probability-skills.md) — related
 - [Interviews with three science teachers corroborated the quantitative results, reporting perceived improvements in analytical reasoning, conceptual integration, inquiry-based exploration, and creative scientific thinking](teacher-interviews-corroborate-deep-learning-gains.md) — related

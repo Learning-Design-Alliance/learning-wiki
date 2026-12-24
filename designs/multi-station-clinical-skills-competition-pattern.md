@@ -47,7 +47,6 @@ The Guanghua Cup was organized as two sections with seven stations: six operativ
 - [Participation in the Guanghua Cup grew across its three years, reaching 24 schools and 228 undergraduate dental students from all geographical regions of China](../claims/guanghua-cup-participation-growth-24-schools.md) [+W]
 - [The authors report that digital objective evaluation systems reduced teachers' subjective evaluation bias and enabled students' critical self-assessment](../claims/digital-objective-evaluation-systems-reduced-subjective-bias.md) [+W]
 - [Cooperation was the personal ability most frequently reported as enhanced by the competition, endorsed by roughly 89–93% of team leaders, students, and volunteers](../claims/guanghua-cup-cooperation-most-reported-benefit.md) [+W]
-- [Participating schools invested substantial non-working-time precompetition training, averaging 44.76 ± 8.09 hours per participating student](../claims/guanghua-cup-precompetition-training-44-76-hours.md) [~W]
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](../claims/angoff-rating-item-difficulty-discipline-variation.md) [~W]
 
 ## Sequence

@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED574946"
     title: "Takeshi Sato and Akio Suzuki. (2012). From a Gloss to a Learning Tool: Does Visual Aids Enhance Better Sentence Comprehension? EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574946"
     author: Takeshi Sato and Akio Suzuki
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The image-type main effect showed no statistical significance between the two groups, so configuration of the visual gloss did not differentially affect learning. [→ Takeshi Sato and Akio Suzuki 2012](#takeshi-sato-and-akio-suzuki-2012)
+`q3 i?` The image-type main effect showed no statistical significance between the two groups, so configuration of the visual gloss did not differentially affect learning. [→ Takeshi Sato and Akio Suzuki 2012](#takeshi-sato-and-akio-suzuki-2012)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Takeshi Sato and Akio Suzuki. (2012). From a Gloss to a Learning Tool: Does Visual Aids Enhance Better Sentence Comprehension? EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574946
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 ANOVA on the 52-participant pre/post experiment found the image factor non-significant (the article prints Images: F(1,50) = .018, p > .05), while the test factor was significant. No effect size is printed for the image contrast.
 
@@ -45,6 +45,6 @@ ANOVA on the 52-participant pre/post experiment found the image factor non-signi
 
 
 ## Related Claims
-- [No interaction was found between image type and test occasion in learning preposition senses with visual glosses](no-interaction-image-type-test-occasion.md) — related
+- [Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses](no-interaction-image-type-test-occasion.md) — related
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](multimodal-glosses-improve-incidental-vocabulary-learning.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

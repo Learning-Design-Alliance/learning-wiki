@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency"
-description: "Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency"
+title: "Adding self-explanation prompts to heuristic worked examples brought no added benefit for fifth or seventh graders, and seventh graders given prompts had lower modeling competency at follow-up"
+description: "Adding self-explanation prompts to heuristic worked examples brought no added benefit for fifth or seventh graders, and seventh graders given prompts had lower modeling competency at follow-up"
 id: self-explanation-prompts-no-added-benefit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency
+# Adding self-explanation prompts to heuristic worked examples brought no added benefit for fifth or seventh graders, and seventh graders given prompts had lower modeling competency at follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For fifth graders, there was no effect of the self-explanation prompt contrast at posttest or follow-up. [→ Hänze 2022](#hanze-2022)
+`q3 i?` For fifth graders, there was no effect of the self-explanation prompt contrast at posttest or follow-up; for seventh graders it was not significant at posttest, and at follow-up unprompted examples led to better modeling competency than prompted ones. [→ Hänze 2022](#hanze-2022)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Hänze, M., & Leiss, D. (2022). Using heuristic worked examples to promote solvi
 
 `q3 · i?` · `causal · r2`
 
-In the fifth-grade ANCOVAs, the contrast comparing prompted with unprompted worked examples was not significant at either measurement point; no effect size was printed for this contrast.
+In the fifth-grade ANCOVAs, the contrast comparing prompted with unprompted worked examples was not significant at either measurement point; no effect size was printed for this contrast. Among the 180 seventh graders, the contrast was not significant at posttest (modeling competency p = .07), and at follow-up it favored unprompted examples for modeling competency (p < .05) but not for strategy knowledge. Students were randomly assigned within classes.
 
 > "There was no effect of Cprompts neither for post- test nor for follow up measurement."
 

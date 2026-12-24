@@ -46,4 +46,4 @@ Post-intervention Google questionnaire with 11 four-level Likert-scale questions
 
 ## Related Claims
 - [The observed performance improvement cannot be attributed specifically to PeLe-assisted testing](pele-gain-not-attributable-specifically-to-pele.md) — related
-- [Most students taught with detailed analogies evaluated the technique positively, though some misinterpreted analogies](students-view-detailed-analogies-positively.md) — related
+- [Most students taught with detailed analogies rated the technique very good, but average-scoring students reported misunderstanding some of the analogies](students-view-detailed-analogies-positively.md) — related

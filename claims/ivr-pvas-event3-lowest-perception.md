@@ -47,5 +47,5 @@ Per-event analysis in the implementation case study (Table 1 reports Event 3's c
 ## Related Claims
 - [In the IVR-based PVAS case study, most student teachers identified misbehaving students in all events, but a quarter made 10 or more perception errors](ivr-pvas-perception-performance-case-study.md) — related
 - [Perception performance was superior for independent-study events (6–7) than for lecture events (1–5)](ivr-pvas-perception-better-independent-study-events.md) — related
-- [Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance](ivr-pvas-low-cognitive-load-poor-performance.md) — related
+- [Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory](ivr-pvas-low-cognitive-load-poor-performance.md) — related
 - [Student teachers made the likely interpretation in only about half of post-perception interpretations in the IVR-based PVAS case study](ivr-pvas-interpretation-type-distribution.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SCS training produced a statistically significant greater reduction in procedure time in the intervention group than in the control group (–15.98 versus –1.14 min; P = 0.024)
-description: SCS training produced a statistically significant greater reduction in procedure time in the intervention group than in the control group (–15.98 versus –1.14 min; P = 0.024)
+title: "Surgical trainees given cognitive simulation training cut their time on a simulated gallbladder removal more than untrained trainees (–15.98 versus –1.14 min; P = 0.024; n = 14)"
+description: "Surgical trainees given cognitive simulation training cut their time on a simulated gallbladder removal more than untrained trainees (–15.98 versus –1.14 min; P = 0.024; n = 14)"
 id: scs-reduces-procedure-time-simulated-cholecystectomy
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1093/bjsopen/zrab003"
     title: "Cragg J, Mushtaq F, Lal N, Garnham A, Hallissey M, Graham T, Shiralkar U. (2021). Surgical cognitive simulation improves real-world surgical performance: randomized study. BJS Open. https://doi.org/10.1093/bjsopen/zrab003"
     author: Cragg J, Mushtaq F, Lal N, Garnham A, Hallissey M, Graham T, Shiralkar U.
-    q: 2
-    i: 0
+    q: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# SCS training produced a statistically significant greater reduction in procedure time in the intervention group than in the control group (–15.98 versus –1.14 min; P = 0.024)
+# Surgical trainees given cognitive simulation training cut their time on a simulated gallbladder removal more than untrained trainees (–15.98 versus –1.14 min; P = 0.024; n = 14)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` Randomized trainees who received SCS training reduced their time to complete a simulated laparoscopic cholecystectomy by –15.98 min on average versus –1.14 min in controls, a statistically significant between-group difference. [→ Cragg J 2021](#cragg-j-2021)
+`q3 i?` Randomized trainees who received surgical cognitive simulation (SCS) training reduced their time to complete a simulated laparoscopic cholecystectomy by –15.98 min on average versus –1.14 min in controls, a statistically significant between-group difference. [→ Cragg J 2021](#cragg-j-2021)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Cragg J, Mushtaq F, Lal N, Garnham A, Hallissey M, Graham T, Shiralkar U. (2021). Surgical cognitive simulation improves real-world surgical performance: randomized study. BJS Open. https://doi.org/10.1093/bjsopen/zrab003
 
-`q2 · i0` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Randomized trial with complete objective data for seven intervention and seven control trainees; blinded assessors graded videos of laparoscopic cholecystectomy on porcine specimens before and 4 months after training. The study reports "procedure times (–15.98 min in intervention group versus –1.14 min in control group; P = 0.024)"; Table 2 prints Cohen's d = 0.1060 for time.
+Randomized trial of 21 trainees, with recordings lost for seven, leaving seven intervention and seven control trainees; blinded assessors graded videos of laparoscopic cholecystectomy on porcine specimens before and 4 months after training. The study reports "procedure times (–15.98 min in intervention group versus –1.14 min in control group; P = 0.024)"; Table 2 prints Cohen's d = 0.1060 for time, but beside a mean difference of 1.071 min, which does not match this contrast.
 
 > "A greater improvement was observed in the intervention group in terms of procedure times (–15.98 min in intervention group versus –1.14 min in control group; P = 0.024)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 does not match the text: it gives a time difference of 1.071 min (d = 0.1060, CI -6.8 to 8.9) and an overall-score difference of 0.357, while the text reports changes of -15.98 versus -1.14 min (P = 0.024) and +1.742 versus +0.357 (P = 0.011).
 
 ## Related Claims
 - [SCS training produced a statistically significant greater improvement in global performance score than control (+1.742 versus +0.357; P = 0.011)](scs-improves-global-performance-score.md) — related

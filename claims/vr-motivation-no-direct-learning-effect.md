@@ -50,5 +50,5 @@ SEM submodels on the 91-student dataset testing CAMIL's motivation-to-learning p
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
-- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
 - [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](bpn-satisfaction-negatively-predicts-academic-motivation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Several teachers found the eBooks not user friendly, citing issues with images covering the text.
-description: Several teachers found the eBooks not user friendly, citing issues with images covering the text.
+title: "Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text"
+description: "Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text"
 id: hero-elementary-ebooks-not-user-friendly-images-covering-text
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://www.cde.ca.gov/ds/dd/index.asp"
     title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp"
     author: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Several teachers found the eBooks not user friendly, citing issues with images covering the text.
+# Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Li 2020: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Teachers encountered issues getting eBooks to read to students and found them not user friendly due to images covering the text. [→ Li 2020](#li-2020)
+`q1 i?` Teachers encountered issues getting eBooks to read to students and found them not user friendly due to images covering the text. [→ Li 2020](#li-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Teacher report on eBook implementation during in-school use. Several teachers implemented eBooks as individual activities with support; a few read them whole-class first. Teachers cited "issues with the images covering the text". No effect size is reported for this finding.
 

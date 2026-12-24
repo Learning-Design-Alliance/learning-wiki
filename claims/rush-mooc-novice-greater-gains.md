@@ -46,7 +46,7 @@ Mann-Whitney U comparison of quiz-score gains between participants without versu
 
 ## Related Claims
 - [OUCAT operational skill scores rose significantly from pre-test to post-test after a 4-hour modular simulation course among inexperienced and experienced obstetric ultrasound residents, and gain scores did not differ significantly between groups in a pre-test–post-test study](obstetric-sim-oucat-score-gains.md) — reports the opposite
-- [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
+- [Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
 - [LIC-LMIC participants had substantially less access to prior ultrasound training than HIC-UMIC participants (37.5% vs 62.1% course attendance, p = 0.002)](ultrasound-training-access-gap-income.md) — related
 - [Prior attendance at non-cadaveric ultrasound courses raises pre-course confidence but not post-course confidence, and non-attendees improve more for hip and ankle but not knee injections](prior-course-attendance-confidence-compensation.md) — related
 - [Cadaveric ultrasound-guided injection workshops significantly increase physicians' self-reported confidence for hip, knee, and ankle injections, with the largest gain for hip injections](cadaveric-workshop-confidence-gains-three-joints.md) — related

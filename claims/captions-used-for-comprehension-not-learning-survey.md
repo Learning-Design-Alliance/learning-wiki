@@ -47,7 +47,7 @@ Survey of 61 respondents recruited via university mailing lists on caption usage
 ## Related Claims
 - [Standard captions achieved the highest perceived language comprehension, while timed keyword-only captions were rated significantly worse than all other types](standard-captions-best-perceived-language-comprehension.md) — related
 - [DHH students' communication preferences partly predict which multimedia tutorial features they attend to](dhh-communication-preference-predicts-feature-attention.md) — related
-- [EFL learners perceive captioned instructional videos as helpful for vocabulary acquisition but not as a distraction to comprehension.](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
+- [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related

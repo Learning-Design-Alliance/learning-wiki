@@ -60,7 +60,7 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
 - [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
-- [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
+- [After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [Most surveyed TCM students want better clinical skill training and are willing to try VSP-TCM](prequestionnaire-student-demand-vsp-tcm.md) — related
 - [Most students held positive attitudes toward the virtual simulation system but found its operation training more difficult than jaw-model training](student-attitudes-virtual-simulation-system.md) — related
 - [More than 80% of SBME students were satisfied with the SBME course and its projects](sbme-student-satisfaction-over-80-percent.md) — related

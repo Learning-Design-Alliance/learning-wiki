@@ -45,7 +45,7 @@ A repeatable weekly session structure for implementing DBSS: after a unified lec
 
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](../claims/dbss-cctdi-subscales-except-inquisitiveness-improve.md) [+W]
 - [NAs reported higher teaching satisfaction after DBSS than after traditional teaching](../claims/dbss-higher-teaching-satisfaction-than-tt.md) [+W]
-- [In practicing nurse anesthetists, core anesthesia nursing skill scores rose from after traditional teaching to after DBSS training in a one-group before–after study](../claims/dbss-improves-na-core-skill-scores.md) [+W]
+- [In one group of 43 practicing nurse anesthetists, core anesthesia nursing skill scores were higher after defect-based scenario simulation than after the traditional teaching that preceded it](../claims/dbss-improves-na-core-skill-scores.md) [+W]
 - [Self-rated critical thinking disposition scores of nurse anesthetists rose from the measurement after traditional teaching to the measurement after DBSS in one group with no comparison group, though both values remained below the positive-disposition threshold](../claims/dbss-improves-na-critical-thinking-disposition.md) [+W]
 - [In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching](../claims/dbss-reduces-clinical-practice-error-rates.md) [+W]
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1391-z"
     title: "Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z"
     author: Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Post-test estimates of EBM knowledge differed substantially across the ACE, Berlin and Fresno tests administered to the same students. [→ Buljan Ivan 2018](#buljan-ivan-2018)
+`q2 i?` Post-test estimates of EBM knowledge differed substantially across the ACE, Berlin and Fresno tests administered to the same students. [→ Buljan Ivan 2018](#buljan-ivan-2018)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Within-group comparison of the three tests in the EBM group (n = 39) after the course, using the Friedman test with post hoc Wilcoxon signed-rank tests; the tests "substantially differed" in post-test percent-of-maximum scores (P < 0.001).
+Within-group comparison of the three tests in the EBM group (n = 39) after the course, using the Friedman test with post hoc Wilcoxon signed-rank tests; the tests "substantially differed" in post-test percent-of-maximum scores (P < 0.001). Median scores were 73% on the ACE test, 60% on the Berlin test and 45% on the Fresno test (n = 35 for Fresno).
 
 > "Regarding the estimates of post-test EBM knowledge expressed as percentage of maximum possible score on a scale, the tests also substantially differed (Friedman test, P < 0.001; post hoc tests P ≤ 0.036)."
 

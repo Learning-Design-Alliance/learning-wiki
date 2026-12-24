@@ -46,7 +46,7 @@ Exploratory post-hoc analysis in the RCT comparing the proportion achieving 'exc
 
 ## Related Claims
 - [Integrated PBL-CBL-CTTM teaching yields higher clinical-skills and composite scores than PBL+LBL and LBL alone in endocrine residents](integrated-pbl-cbl-cttm-higher-clinical-skills.md) — related
-- [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
+- [More simulation-trained midwifery students than controls were rated good or excellent at vaginal birth skills, with the widest gap in the first semester assessed](simulation-group-good-excellent-skill-levels.md) — related
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related
 - [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](integrated-arm-highest-self-efficacy-sources.md) — related
 - [Exploratory analysis: all guideline-group participants improved versus 45% (knowledge) and 75% (performance) in the comparison group](guideline-vr-consistent-improvement-exploratory.md) — related

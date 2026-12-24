@@ -103,7 +103,7 @@ This pattern is scoped to the structure of a single lesson. It is not a physical
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](../claims/exercise-breaks-increase-school-mvpa-2-9-min.md) [+M]
 - [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](../claims/active-breaks-improve-objective-study-tests.md) [+M]
-- [Classroom-based physical activity breaks improve study-approach variables (motivation, organization, flexibility, concentration) and reduce anxiety, with no change in didactic material development or attitude towards school](../claims/active-breaks-improve-study-approach-qas.md) [~M]
+- [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](../claims/active-breaks-improve-study-approach-qas.md) [~M]
 - [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M]
 - [Student and teacher physical activity levels during lessons were higher in A+PAAC schools, and lesson intensity averaged 4.2 METs versus 1.9 in controls](../claims/apaac-sofit-and-intensity-higher-intervention.md) [+M]
 

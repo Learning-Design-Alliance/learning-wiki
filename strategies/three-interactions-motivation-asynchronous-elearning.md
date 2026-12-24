@@ -40,7 +40,7 @@ The review recommends designing asynchronous e-learning around three interaction
 
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](../claims/reward-interdependence-benefit-attitudes.md) [+W]
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](../claims/structured-interdependence-contribution-obligation-attitude.md) [+W]
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](../claims/asynchronous-video-enhances-social-presence-covid.md) [+W]
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](../claims/asynchronous-video-enhances-social-presence-covid.md) [+W]
 - [A dynamic adaptive reward mechanism in Comtella regulated online community contributions sustainably at an instructor-predefined level](../claims/comtella-adaptive-incentive-regulation.md) [+W]
 
 ## Related Strategies

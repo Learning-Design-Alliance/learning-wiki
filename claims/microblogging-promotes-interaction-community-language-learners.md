@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners
-description: Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners
+title: "Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners"
+description: "Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners"
 id: microblogging-promotes-interaction-community-language-learners
 status: review
 generated:
@@ -37,7 +37,7 @@ sources:
     rigour: 2
 ---
 
-# Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners
+# Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2`
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Microblogging (Twitter) encouraged EFL students to participate in cross-cultural communication and produce the target language actively. [→ Jaeseok Yang 2013](#jaeseok-yang-2013)
-`q2 i?` Mobile blogging by students abroad promoted interaction and a sense of community in informal settings. [→ Jaeseok Yang 2013 (2)](#jaeseok-yang-2013-2)
+`q2 i?` The authors of a pilot study of students abroad in Spain concluded that mobile blogging promotes interaction and a sense of community in informal settings. [→ Jaeseok Yang 2013 (2)](#jaeseok-yang-2013-2)
 `q2 i?` A mobile blog helped physically separated French-class communities foster social interaction and feel more included. [→ Jaeseok Yang 2013 (3)](#jaeseok-yang-2013-3)
 
 ## Evidence
@@ -89,7 +89,6 @@ The review reports Petersen, Divitini, and Chabert's (2009) evaluation of a mobi
 
 - [Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
 - [Augmented reality and QR-code mobile systems enable context-aware language learning in designated physical zones](ar-qr-codes-context-aware-language-learning.md) — related
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [SMS use improved both vocabulary retention and reading comprehension among Iranian EFL learners relative to a control group](sms-vocabulary-retention-reading-comprehension-efl.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related

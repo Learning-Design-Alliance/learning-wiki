@@ -130,7 +130,7 @@ Claims this page cited before it was rewritten, and other claims bearing on jour
 - [Teacher-feedback collaborative journaling produced the highest posttest self-efficacy, significantly outperforming no-feedback and no-journal conditions](../claims/teacher-feedback-journaling-highest-self-efficacy.md) [+W] — attached 2026-11-03 from Baleghizadeh et al. (2014), which proposed "Use collaborative reflective journals with teacher or peer feedback to build EFL learners' self-efficacy".
 - [Peer-feedback collaborative journaling significantly outperformed no-feedback and no-journal conditions on self-efficacy](../claims/peer-feedback-journaling-beats-no-feedback-control.md) [+W] — attached 2026-11-03 from Baleghizadeh et al. (2014), which proposed "Use collaborative reflective journals with teacher or peer feedback to build EFL learners' self-efficacy".
 - [Non-collaborative reflective journaling without feedback still improves self-efficacy relative to no journaling](../claims/no-feedback-journaling-still-improves-self-efficacy.md) [+W] — attached 2026-11-03 from Baleghizadeh et al. (2014), which proposed "Use collaborative reflective journals with teacher or peer feedback to build EFL learners' self-efficacy".
-- [Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives](../claims/reflective-writing-elearning-metacognitive-transformative.md) [+W] — attached 2026-11-05 from Janssen et al. (2025), which proposed "Steer reflective writing in e-learning with guided prompts covering awareness, understanding, and transfer"; tests this page's relationship.
+- [Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives](../claims/reflective-writing-elearning-metacognitive-transformative.md) [+W] — attached 2026-11-05 from Janssen et al. (2025), which proposed "Steer reflective writing in e-learning with guided prompts covering awareness, understanding, and transfer"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -146,10 +146,10 @@ Better entries, more entries, self-regulation questionnaire scores, course exams
 
 ## Claims
 
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](../claims/journaling-system-improves-srl-all-groups.md) [~W]
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](../claims/journaling-system-improves-srl-all-groups.md) [~W]
 - [A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed](../claims/personal-utility-prompt-motivation-comprehension.md) [+W]
 - [Learning journal writing improves learning outcomes, but learners often do not apply sufficient strategies without support; prompts, worked examples and fading are the supports studied](../claims/journal-writing-improves-outcomes-with-support.md) [+W]
-- [Learning Cycle Model, Use of Animation, Reflective Diaries and Multiple Intelligence Theory Based Teaching each had very large retention effect sizes for pre-service teachers](../claims/retention-very-large-effect-sizes-meta-analysis.md) [+W]
+- [Learning cycle model, animation, reflective diaries and multiple intelligence based teaching each showed a very large retention effect for pre-service teachers, each in a single study](../claims/retention-very-large-effect-sizes-meta-analysis.md) [+W]
 - [Reflective journaling raises EFL learners' general self-efficacy: one-way ANOVA on posttest SGSES scores was significant across the four journaling conditions](../claims/reflective-journaling-raises-efl-self-efficacy-anova.md) [+W]
 - [Teacher feedback and peer feedback on collaborative journals did not differ significantly in their effect on self-efficacy](../claims/teacher-peer-feedback-no-significant-difference.md) [~W]
 - [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](../claims/reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) [+W]

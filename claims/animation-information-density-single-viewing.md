@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding
-description: A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding
+title: "Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10"
+description: "Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10"
 id: animation-information-density-single-viewing
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding
+# Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
@@ -66,5 +66,5 @@ Authors' conclusion drawn from the low Test 2 gains and the film's information d
 ## Related Claims
 - [The authors selected the animation film using criteria of soundtrack, animated character, short duration, age-appropriate content, and depiction of planetary motion](animation-film-selection-criteria.md) — related
 - [Individual viewing of an animation film about the Solar System yields low knowledge gains in first-graders](individual-viewing-animation-low-gains.md) — related
-- [Teacher-mediated learning activity with an animation film produces greater gains in Solar System knowledge than individual viewing alone in first-graders](teacher-mediated-animation-film-solar-system-gains.md) — related
+- [In a group of 13 first-graders, Solar System test scores rose more after re-watching a film with teacher-led discussion (2.11 points) than after first watching it alone (1.08 points)](teacher-mediated-animation-film-solar-system-gains.md) — related
 - [Drawing the Solar System without visual support revealed that experimental-group students formed accurate representations of planet order, size, and characteristics](drawing-assessment-solar-system-representations.md) — related

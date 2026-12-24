@@ -22,7 +22,6 @@ A Delphi-developed pair of weighted five-domain OSCE checklists for assessing sh
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Inter-rater agreement was near perfect for the shoulder checklist (97%; kappa 0.9) and moderate for the knee (87%; kappa 0.6)](../claims/osce-shoulder-knee-interrater-agreement.md) [+M]
 - [Trainees correctly identified rotator cuff pathology 88% and meniscal disease 89% of the time in the shoulder and knee OSCEs](../claims/osce-rotator-cuff-meniscal-diagnostic-accuracy.md) [+M]
 
 ## Related Products and Programmes

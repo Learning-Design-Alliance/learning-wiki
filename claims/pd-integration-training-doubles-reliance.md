@@ -58,7 +58,7 @@ The report cites survey statistics on teacher training and technology reliance i
 | Connor Rooney 2023 | q2 · review · r? | i? | [Regular and tailored support helped teachers integrate Ecree and MI Write into their teach](regular-tailored-support-helped-teachers-integrate-tools.md) (supports) |
 | Isabel Callaway 2023 | q2 · qualitative · r? | i? | [Teachers need tailored technical support and time to understand how to use Ecree and integ](teachers-need-tailored-support-time-ecree-integration.md) (supports) |
 | Tareena Musaddiq 2023 | q2 · associational · r? | i? | [Teachers used Ecree less than intended, and some reported they did not have enough time to](teachers-used-ecree-less-than-intended-lacking-time.md) (qualifies) |
-| [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Teachers tended to adopt district-provided tools, and single-application step-by-step trai](district-provided-tools-single-tool-training.md) (qualifies) |
+| [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) (qualifies) |
 | Niess 2018 | q2 · qualitative · r1 | i? | [In-service mathematics teachers in the online TPACK program shifted from teacher-centered ](online-tpack-program-shift-student-centered-strategies.md) (supports) |
 <!-- synthesis:end -->
 
@@ -74,7 +74,7 @@ The report cites survey statistics on teacher training and technology reliance i
 - [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — related
 - [Integrated instructional hours correlate more positively with technology integration ability than stand-alone technology courses](integrated-hours-beat-standalone-tech-courses.md) — related
 - [Teachers need tailored technical support and time to understand how to use Ecree and integrate it with their instruction](teachers-need-tailored-support-time-ecree-integration.md) — related
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — a broader claim this one bears on
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — related
 - [Receiving additional training in physical activity support is associated with higher capability and motivation of direct support professionals to support physical activity in people with ID](pa-training-higher-capability-motivation-dsp.md) — related

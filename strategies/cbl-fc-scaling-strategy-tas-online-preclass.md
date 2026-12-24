@@ -41,7 +41,7 @@ The authors propose adaptations for settings with larger classes or limited facu
 ## Claims
 
 - [Students in the CBL-FC group report high learning interest, positive experience, and overall satisfaction](../claims/cbl-fc-high-satisfaction-learning-experience.md) [+W]
-- [CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education](../claims/cbl-fc-higher-post-test-scores-pulmonary-imaging.md) [+W]
+- [In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions](../claims/cbl-fc-higher-post-test-scores-pulmonary-imaging.md) [+W]
 - [Students taught pulmonary imaging with CBL-FC scored higher than an LBL group on application of imaging principles and diagnostic reasoning, in a quasi-randomized comparison where CBL-FC also added peer interaction](../claims/cbl-fc-improves-application-and-diagnostic-reasoning.md) [+W]
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](../claims/cbl-fc-no-gain-theoretical-knowledge.md) [~W]
 - [Baseline test scores did not differ significantly between the CBL-FC and LBL groups](../claims/cbl-fc-lbl-baseline-equivalence-untested.md) [+W]

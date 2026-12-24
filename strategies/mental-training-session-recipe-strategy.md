@@ -41,10 +41,10 @@ The article's Mental Training protocol fits in a 60-minute session: students fir
 
 ## Claims
 
-- [Mental Training produced significantly better structured facial examination performance than See One, Do One immediately after training](../claims/mental-training-beats-sodo-immediate-facial-examination.md) [+W]
+- [Thirty minutes of supervised practice plus mental rehearsal led to better facial examination performance right after training than 60 minutes of See One, Do One practice (quasi-randomised)](../claims/mental-training-beats-sodo-immediate-facial-examination.md) [+W]
 - [Mental Training showed significantly better long-term retention of the structured facial examination skill at 5–10 weeks](../claims/mental-training-better-retention-five-ten-weeks.md) [+W]
 - [A Mental Training protocol was feasible to implement in a curricular setting with full participation](../claims/mental-training-curricular-feasibility.md) [+W]
-- [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](../claims/sodo-improved-t1-t2-mental-training-maintained.md) [+W]
+- [See One, Do One students scored higher 5–10 weeks after training than directly after it (significant for one of two raters), while the Mental Training group kept its already high level](../claims/sodo-improved-t1-t2-mental-training-maintained.md) [+W]
 
 ## Related Strategies
 

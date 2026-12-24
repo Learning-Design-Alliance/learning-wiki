@@ -47,7 +47,7 @@ Score compositions by procedure step across PGY groups (Fig. 2c; Table 3) showed
 
 ## Related Claims
 - [Task-level discrimination varies: paracentesis and cortex removal discriminate groups, tunnel dissection does not](helpmesee-task-level-discrimination.md) — related
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — related
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — related
 - [HelpMeSee MSICS simulator overall scores increase significantly with ophthalmic surgical experience, supporting construct validity](helpmesee-msics-score-increases-with-experience.md) — a broader claim this one bears on
 - [Global rating scales discriminate between performance levels without a ceiling effect, making them useful for high-stakes summative assessment of advanced residents](global-rating-scales-summative-advanced-residents.md) — a broader claim this one bears on
 - [PGY-5 residents committed fewer errors on average than PGY-3 residents at baseline, which the authors cite as construct validity for error-based assessment](pgy5-fewer-errors-than-pgy3-construct-validity.md) — related

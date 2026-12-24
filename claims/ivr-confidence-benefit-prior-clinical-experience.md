@@ -46,4 +46,4 @@ In the focus group discussions, diploma-upgrading participants with prior proced
 
 ## Related Claims
 - [Focus groups identified three themes on IVR refresher training: enjoyable way to refresh clinical knowledge, learning outside classroom, and limitations in maneuver](fgd-themes-ivr-refresher-nurses.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related

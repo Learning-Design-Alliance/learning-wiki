@@ -156,9 +156,8 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear](../claims/weak-correlation-questions-attainment-shift.md) [~W]
 - [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](../claims/ei-no-within-instruction-effect.md) [~W]
 - [No significant differences emerged among the four instructional groups on the oral production task, despite PI learners never producing the target form during instruction](../claims/pi-pbi-equal-oral-production.md) [~W]
-- [Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work](../claims/lrs-positive-teacher-pupil-perceptions.md) [+W]
-- [Nursing students report moderate scores for PI, educator competence perception, and willingness to engage in geriatric nursing](../claims/descriptive-scores-pi-gents-weans.md) [~W]
-- [PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated](../claims/pairwise-correlations-pi-competence-willingness.md) [+W]
+- [Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading](../claims/lrs-positive-teacher-pupil-perceptions.md) [+W]
+- [Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated](../claims/pairwise-correlations-pi-competence-willingness.md) [+W]
 
 ## Related Patterns
 

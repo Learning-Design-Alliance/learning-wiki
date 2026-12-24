@@ -62,7 +62,7 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 | [Ansari 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.185) | q1 · causal · r1 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | Calderon 1982 | q2 · theoretical · r1 | i? | [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitiv](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) (counts against) |
 | Young-Scholten 1999 | q2 · review · r1 | i? | [Successes of form-focused manipulation of input in adult L2 are illusory with respect to l](form-focused-input-manipulation-illusory-for-competence.md) (counts against) |
-| Adamson 1983 | q2 · causal · r1 | i? | [Monitoring significantly improves a second language learner's accuracy on learnable rules ](monitoring-improves-learnable-rule-accuracy.md) (qualifies); [Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less](monitoring-lowers-preposition-accuracy.md) (qualifies) |
+| Adamson 1983 | q2 · causal · r1 | i? | [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) (qualifies); [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](monitoring-lowers-preposition-accuracy.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

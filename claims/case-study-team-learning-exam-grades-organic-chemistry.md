@@ -46,4 +46,4 @@ Second-hand report: the article attributes to Dinan and Frydrychowski (1995) gre
 
 ## Related Claims
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
-- [Case comparisons produced significantly higher learning gains than single cases for organic chemistry students with low prior knowledge (attributed to Kranz et al., under review)](case-comparisons-higher-learning-gain-low-prior-knowledge.md) — related
+- [An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge](case-comparisons-higher-learning-gain-low-prior-knowledge.md) — related

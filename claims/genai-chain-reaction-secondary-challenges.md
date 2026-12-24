@@ -47,5 +47,5 @@ Deductive argument from the abstract and conclusion of this perspective study. T
 ## Related Claims
 - [GenAI could act as a catalyst for systemic change in teacher education in developing countries by alleviating the burden of content knowledge acquisition, freeing time for pedagogical modeling and performance-based assessments](genai-frees-educators-from-content-burden-for-modeling.md) — related
 - [Faculty reluctance and limited expertise are common challenges in implementing IPE, which can harm interprofessional relationships if poorly planned](faculty-reluctance-ipe-challenge.md) — related
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — related

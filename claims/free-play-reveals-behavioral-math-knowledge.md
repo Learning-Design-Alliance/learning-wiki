@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Preschool children demonstrate behavioral knowledge of classification, one-to-one correspondence, and seriation during everyday free play with everyday materials
-description: Preschool children demonstrate behavioral knowledge of classification, one-to-one correspondence, and seriation during everyday free play with everyday materials
+title: "In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials"
+description: "In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials"
 id: free-play-reveals-behavioral-math-knowledge
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "http://ecrp.uiuc.edu/v4n1/kirova.html"
     title: "Kirova, Anna; Bhargava, Ambika. (2002). Learning To Guide Preschool Children's Mathematical Understanding: A Teacher's Professional Growth. Early Childhood Research & Practice. http://ecrp.uiuc.edu/v4n1/kirova.html"
     author: Kirova, Anna; Bhargava, Ambika
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Preschool children demonstrate behavioral knowledge of classification, one-to-one correspondence, and seriation during everyday free play with everyday materials
+# In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2002 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2007**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Observation of a dramatic-play episode revealed children's behavioral knowledge of seriation, classification, and one-to-one correspondence, at different stages for the two children. [→ Kirova 2002](#kirova-2002)
+`q1 i?` Observation of a dramatic-play episode revealed children's behavioral knowledge of seriation, classification, and one-to-one correspondence, with the two children at different stages in seriation. [→ Kirova 2002](#kirova-2002)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Kirova, Anna; Bhargava, Ambika. (2002). Learning To Guide Preschool Children's Mathematical Understanding: A Teacher's Professional Growth. Early Childhood Research & Practice. http://ecrp.uiuc.edu/v4n1/kirova.html
 
-`q2 · i? · the article prints no effect size for this finding` · `qualitative · r2`
+`q1 · i? · the article prints no effect size for this finding` · `qualitative · r2`
 
 Observational analysis of a play episode in which Rachel placed plates for each bear (one-to-one correspondence) and Tiffany rearranged spoons by bear size (double seriation). The teacher recognized "the different stages they had reached in the development of their knowledge of seriation."
 

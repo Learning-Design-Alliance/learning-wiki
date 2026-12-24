@@ -42,13 +42,13 @@ Randomized controlled trial of 101 nurses and residents randomized 1:1 to blende
 > "Health care providers exposed to BL showed fewer median total errors per participant for the three electrical procedures pooled (2 [IQR: 1‐4]) than those exposed to FFL only (3 [IQR: 2‐5]), approaching statistical significance (P = .06)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14). None is significant either way, so the claims stand.
 
 ## Related Claims
 - [The effect of blended learning on errors is not modified by PALS training or years of experience, while occupation category favours error reduction for residents exposed to blended learning versus nurses](blended-learning-effect-modifiers-occupation-category.md) — related
 - [Both blended and face-to-face learning performed only once are insufficient to maintain defibrillator skills over 2 months, with error increases independent of the intervention](single-session-defibrillator-skills-decay-two-months.md) — related
 - [More blended learning participants performed error-free procedures than face-to-face participants, though not statistically significant, with cardioversion the most error-prone procedure](blended-learning-more-error-free-procedures.md) — related
-- [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
+- [Novices' total errors were not significantly lower in VR than in cross-sectional viewing of temporal bones, although their fiducial measurement errors were](novices-fewer-errors-vr-trend.md) — related
 - [Dyads showed only a non-significant trend toward a lower error rate than individuals](dyads-error-rate-trend-not-significant.md) — related
 - [More patient-student touchpoints showed a non-significant trend toward greater A1c improvement](touchpoints-a1c-nonsignificant-trend.md) — related
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related

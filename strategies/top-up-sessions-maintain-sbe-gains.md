@@ -40,7 +40,7 @@ Because knowledge gained in a short simulation workshop declined significantly b
 ## Claims
 
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](../claims/sbe-ophthalmology-three-month-retention.md) [+W]
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](../claims/pr-knowledge-decline-at-3-months-above-baseline.md) [+W]
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](../claims/pr-knowledge-decline-at-3-months-above-baseline.md) [+W]
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](../claims/zlotos-confidence-knowledge-trajectory.md) [+W]
 - [A short simulation-based ophthalmology workshop immediately improves medical students' ophthalmology knowledge, confidence, and interest in the specialty](../claims/sbe-ophthalmology-workshop-immediate-gains.md) [+W]
 

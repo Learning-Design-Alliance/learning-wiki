@@ -55,7 +55,7 @@ The articles also mark the hypothesis's weak points. Barnawi (eric-ej930155) not
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](../claims/syntax-outweighs-morphology-in-grammar-noticing.md) [~M]
 - [Learners resolve grammar-related noticing with intuition, reasoning, rephrasing and explicit rules rather than external resources](../claims/grammar-lres-solved-with-own-resources-not-external.md) [~M]
 - [While producing L2 paragraphs, an EFL learner's self-noticed problems were overwhelmingly lexical (about 79%) rather than grammatical (about 21%)](../claims/output-noticing-predominantly-lexical.md) [~M]
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](../claims/model-comparison-noticing-lexical.md) [~W]
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](../claims/model-comparison-noticing-lexical.md) [~W]
 - [Proactive FOF improved grammar more than reactive FOF at both beginner and upper-intermediate proficiency levels](../claims/proactive-fof-advantage-both-proficiency-levels.md) [~M]
 - [Dialogue journals inherently meet conditions deemed necessary for second language acquisition](../claims/dialogue-journals-meet-sla-conditions.md) [+W]
 - [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](../claims/form-focused-input-manipulation-illusory-for-competence.md) [-M]

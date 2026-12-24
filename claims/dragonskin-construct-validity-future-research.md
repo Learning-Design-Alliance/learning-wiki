@@ -46,6 +46,6 @@ Authors' stated limitation and forward-looking recommendation in the Conclusions
 
 
 ## Related Claims
-- [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
+- [A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested](indicator-system-predictive-validity-unverified.md) — related
 - [Surgeons rated the DragonSkin model representative, easy to use and useful for training, but not handling or gliding like human tendon](dragonskin-face-content-validity-feedback.md) — related
 - [DragonSkin silicone shows intermediate load to failure between sealant and porcine tendon in simulated tendon repair models](dragonskin-intermediate-load-to-failure.md) — related

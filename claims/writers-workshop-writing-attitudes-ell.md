@@ -46,5 +46,5 @@ Patricia's action research project in a first-grade Title I predominantly Latino
 
 ## Related Claims
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — a broader claim this one bears on
-- [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](skilled-writers-audience-awareness.md) — related
+- [Skilled EFL writers say they keep readers in mind, asking whether their writing can be understood and is coherent](skilled-writers-audience-awareness.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on

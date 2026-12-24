@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration"
-description: "Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration"
+title: "A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge"
+description: "A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge"
 id: discipline-interaction-improved-team-cohesion
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration
+# A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The author reports that designing the first assignment so biology/biochemistry knowledge was needed to identify decoded images improved team cohesion and collaboration. [→ J. M. Deutsch 2013](#j-m-deutsch-2013)
+`q1 i?` The author reports that designing the first assignment so biology/biochemistry knowledge was needed to identify decoded images was found to improve team cohesion, with more collaboration later; neither was measured. [→ J. M. Deutsch 2013](#j-m-deutsch-2013)
 
 ## Evidence
 
@@ -48,4 +48,4 @@ Author's observational report (§4.2, type (e)) from teaching the course three t
 - [Differences in shared epistemic agency between design teams change across prototyping phases](epistemic-agency-changes-across-phases.md) — related
 - [All teams showed divergent-then-convergent idea improvement patterns across prototyping sessions](divergent-convergent-idea-improvement-prototyping.md) — related
 - [Clustering of TTX activity logs aligns with instructor-assigned milestone scores and outperforms a baseline averaged over all possible groupings in both exercises](clustering-ttx-team-assessment-aligns-instructor-scores.md) — related
-- [A three-theme spiral (Fourier transforms, diffusion, molecular simulations) made a broad biophysics territory teachable in ten weeks](three-theme-spiral-ten-week-biophysics.md) — related
+- [A ten-week interdisciplinary biophysics course was organised around three recurring themes (Fourier transforms, diffusion, molecular simulations) so that students could build on what they had learned](three-theme-spiral-ten-week-biophysics.md) — related

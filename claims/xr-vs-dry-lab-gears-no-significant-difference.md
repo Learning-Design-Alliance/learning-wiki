@@ -45,7 +45,7 @@ Meta-analysis comparing XR training to dry lab training on GEARS scores. The res
 
 
 ## Related Claims
-- [Independent samples t-test shows significantly higher GEARS scores for XR-trained novices versus no additional training](t-test-gears-xr-significantly-higher-than-no-training.md) — related
+- [Pooling participants across studies, robotic novices trained with extended reality averaged higher GEARS scores than novices with no additional training, but the random-effects meta-analysis of the same comparison was not significant](t-test-gears-xr-significantly-higher-than-no-training.md) — related
 - [Independent samples t-test shows no significant GEARS score difference between XR-trained and dry lab-trained novices](t-test-gears-xr-vs-dry-lab-no-significant-difference.md) — possibly the same claim (merge candidate)
 - [Extended reality training shows no statistically significant difference in time to complete compared to dry lab training](xr-vs-dry-lab-time-to-complete-no-significant-difference.md) — related
 - [XR training shows a large but non-significant effect on GEARS scores compared to no additional training](xr-gears-vs-no-training-large-non-significant-effect.md) — related

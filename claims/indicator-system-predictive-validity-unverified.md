@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing"
-description: "The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing"
+title: "A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested"
+description: "A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested"
 id: indicator-system-predictive-validity-unverified
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing
+# A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` The authors state the framework is consensus-based and its predictive validity (correlation with clinical performance and patient outcomes) has not been empirically tested. [→ Yu Caixia 2026](#yu-caixia-2026)
+`q1 i?` Nineteen experts agreed a framework of 34 third-level competency indicators in two Delphi rounds, but the authors state that its predictive validity (correlation with clinical performance and patient outcomes) has not been empirically tested. [→ Yu Caixia 2026](#yu-caixia-2026)
 
 ## Evidence
 

@@ -62,6 +62,7 @@ Narrative synthesis of immersive-technology studies in Results §4.2.6, includin
 > "head-mounted VR provided novices with “hands-on” assembly experiences rated as effective by 85.00% of students, engaging by 90.00%, and motivating by 80.00% [ 134]"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Section 4.2.1 appears to swap its group labels: 34 studies are gamified (35.79%) and 61 game-based (64.21%), but the printed 29.41% and 52.94% fit 10/34 and 18/34, and 31.15% and 57.38% fit 19/61 and 35/61. The conclusion of no difference is unaffected.
 
 ## Learner Variables
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: instruction changes it
@@ -69,7 +70,7 @@ Narrative synthesis of immersive-technology studies in Results §4.2.6, includin
 ## Related Claims
 
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
-- [GBL and gamified approaches show comparable rates of quantifiable learning gains and affective outcomes in robotics education](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
+- [Similar shares of game-based and gamified robotics studies report measured learning gains (about 30%) and affective outcomes (53–57%)](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
 - [Gamified robotics studies skew toward higher programming/software development skill tiers than GBL studies](gamified-studies-higher-programming-skill-tiers.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — reports the opposite
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
@@ -77,7 +78,7 @@ Narrative synthesis of immersive-technology studies in Results §4.2.6, includin
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
 - [Proportions of significant CT gains vary by instructional approach, but approach alone does not determine effectiveness](instructional-approach-alone-does-not-determine-ct-effectiveness.md) — related
 - [Non-immersive devices, especially smartphone/tablet-based AR, dominated VR/AR-supported K-12 STEM studies; immersive AR was rarely used](smartphone-tablet-ar-dominates-k12-stem-devices.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [Higher levels of technology support during simulation are associated with greater effects on learning outcomes](technology-support-associated-with-greater-effects.md) — related
 - [Simulation games were the most-used game type for educational assessment (N = 7, 33%), followed by immersive (N = 6, 29%) and video games (N = 5, 24%)](gba-game-types-simulation-most-used.md) — related
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — related

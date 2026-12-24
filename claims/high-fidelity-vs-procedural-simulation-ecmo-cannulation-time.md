@@ -45,8 +45,8 @@ Randomized controlled trial of 30 anesthesiology and critical care residents, ra
 
 
 ## Related Claims
-- [The catheterization domain score is significantly higher after procedural workshop training than after high-fidelity simulation training](catheterization-domain-higher-procedural-workshop-ecmo.md) — related
-- [High-fidelity simulation training is associated with better surgical draping performance than procedural workshop training](high-fidelity-simulation-better-surgical-draping-ecmo.md) — related
+- [Residents scored higher on the catheterization domain after a procedural workshop than after high-fidelity simulation, mainly because of better communication; cannulation time and total quality score did not differ](catheterization-domain-higher-procedural-workshop-ecmo.md) — related
+- [More residents draped the surgical field correctly after high-fidelity simulation than after a procedural workshop, but cannulation time and total quality score did not differ](high-fidelity-simulation-better-surgical-draping-ecmo.md) — related
 - [Total procedural quality scores do not differ significantly between high-fidelity simulation and procedural workshop groups](procedural-quality-score-no-difference-ecmo-training.md) — related
 - [Procedural simulation workshop training is associated with better advanced communication performance than high-fidelity simulation training](procedural-workshop-better-advanced-communication-ecmo.md) — related
 - [A 25-minute skill-focused ultrasound training curriculum enabled all 30 participants to successfully complete US-guided cannulation on a simulation model](brief-skill-focused-us-training-100-cannulation-success.md) — related

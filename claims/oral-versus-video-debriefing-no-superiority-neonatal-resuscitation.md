@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other
-description: Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other
+title: "Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior"
+description: "Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior"
 id: oral-versus-video-debriefing-no-superiority-neonatal-resuscitation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other
+# Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a simple blind randomized clinical trial of 24 professionals, the two debriefing strategies increased technical and behavioral neonatal resuscitation skills without one being superior to the other. [→ Gamboa Oscar Andrés 2018](#gamboa-oscar-andres-2018)
+`q3 i?` In a simple blind randomized clinical trial of 24 professionals, technical and behavioral neonatal resuscitation scores rose over three scenarios with both debriefing strategies, without one being superior to the other. [→ Gamboa Oscar Andrés 2018](#gamboa-oscar-andres-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gamboa Oscar Andrés, Agudelo Sergio Iván, Maldonado María Jose, Leguizamón D
 
 `q3 · i?` · `causal · r2`
 
-Simple blind randomized clinical trial in which 24 professionals (12 per arm) were randomized to oral or video-assisted debriefing after three standardized simulated scenarios, with a blinded reviewer scoring a checklist. The difference coefficient was "− 3.6% (95% CI − 13.77% to 6.47%)"; no significant difference between strategies.
+Simple blind randomized clinical trial in which 24 professionals (12 per arm) were randomized to oral or video-assisted debriefing after three standardized simulated scenarios, with a blinded reviewer scoring a checklist. The difference coefficient was "− 3.6% (95% CI − 13.77% to 6.47%)"; no significant difference between strategies. There was no group without debriefing, so the rise in scores cannot be separated from practice on the scenarios.
 
 > "The two debriefing strategies increased the technical and behavioral neonatal resuscitation skills of the participants, without one being superior to the other. The coefficient of the difference in the compliance percentage between the two types of debriefing was − 3.6% (95% CI − 13.77% to 6.47%)."
 

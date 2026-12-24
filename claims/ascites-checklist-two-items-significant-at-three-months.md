@@ -45,7 +45,7 @@ Item-level analysis of the ten-step technical grid at initial versus 3-month ass
 
 
 ## Related Claims
-- [Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10](simulation-ascites-puncture-three-month-skill-retention.md) — related
+- [Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group](simulation-ascites-puncture-three-month-skill-retention.md) — related
 - [Fine motor hand-function subtests correlate positively, though weakly, with specific basic nursing skills (nasogastric drug administration, blood collection, sterile glove wearing, subcutaneous injection) in first-year nursing students](hand-function-correlates-specific-nursing-skills-first-year.md) — related
 - [Third-year medical students' theoretical knowledge scores rose from pre-test to post-test after procedural simulation training of ascites puncture, in one uncontrolled pre-test/post-test study](simulation-ascites-puncture-improves-theoretical-knowledge.md) — related
 - [Medical technical skills did not improve significantly overall; only the provision of drugs improved statistically significantly](technical-skills-only-drug-provision-improved.md) — related

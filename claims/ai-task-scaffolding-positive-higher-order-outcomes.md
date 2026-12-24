@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
-description: AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
+title: "AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students"
+description: "AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students"
 id: ai-task-scaffolding-positive-higher-order-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
+# AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` AI task scaffolding has a significant positive direct effect on critical thinking (β = .185, p < .001) and technical problem-solving (β = .170, p < .001). [→ Davor I 2026](#davor-i-2026)
+`q2 i?` Students who reported more AI task scaffolding also rated their own critical thinking (β = .185, p < .001) and technical problem-solving (β = .170, p < .001) higher. [→ Davor I 2026](#davor-i-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Davor I, Larbi E and Boateng FO (2026). Artificial intelligence-supported learni
 
 `q2 · i?` · `associational · r2`
 
-Structural equation modeling of survey data from 533 Ghanaian university students estimated direct paths from AI task scaffolding to both outcomes; the study reports "a significant positive effect on critical thinking (β = .185, p < .001)" and on technical problem-solving (β = .170, p < .001).
+Structural equation modeling of one-time survey data from 533 Ghanaian university students, all of it self-reported, estimated direct paths from AI task scaffolding to both outcomes; the study reports "a significant positive effect on critical thinking (β = .185, p < .001)" and on technical problem-solving (β = .170, p < .001).
 
 > "AI task scaffolding exhibited a significant positive effect on critical thinking (β = .185, p < .001) and technical problem- solving (β = .170, p < .001)."
 

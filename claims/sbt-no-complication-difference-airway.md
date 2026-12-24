@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12871-017-0313-7"
     title: "Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7"
     author: Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Three studies reporting procedure-related complications found no statistically significant differences between SBT and NSBT groups; four studies reported no significant adverse effects in either group. [→ Sun Yanxia 2017](#sun-yanxia-2017)
+`q3 i?` Three studies reporting procedure-related complications found no statistically significant differences between SBT and NSBT groups; four studies reported no significant adverse effects in either group. [→ Sun Yanxia 2017](#sun-yanxia-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
 Narrative synthesis of complication outcomes across seven studies; pooling was deemed impossible due to heterogeneous reporting of outcomes and methods. Three studies reporting complications such as pain, bleeding and esophageal intubation found no statistically significant differences.
 

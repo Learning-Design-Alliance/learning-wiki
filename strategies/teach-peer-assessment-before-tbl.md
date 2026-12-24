@@ -40,7 +40,6 @@ Because satisfaction with peer evaluation was the lowest-rated attitude dimensio
 ## Claims
 
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](../claims/tbl-improves-teamwork-attitudes-except-peer-assessment.md) [+W]
-- [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](../claims/tbl-sai-positive-student-assessment.md) [+W]
 
 ## Related Strategies
 

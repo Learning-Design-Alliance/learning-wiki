@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests"
+title: "Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests"
 status: review
 generated:
   by: claude/unspecified
@@ -30,18 +30,18 @@ sources:
     rigour: 2
 ---
 
-# Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests
+# Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 review `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- title before 2026-10-14: Classroom Physical Activity Improves Attention -->
 
-Brief bouts of physical activity integrated into classroom instruction — movement breaks, active lessons, standing or walking tasks — produce short-term improvements in students' on-task behavior; the reviews below do not show consistent gains on [attention](../elements/attention.md) measured by cognitive tests.
+Brief bouts of physical activity integrated into classroom instruction — movement breaks, active lessons, standing or walking tasks — produce short-term improvements in students' on-task behavior; the reviews below give mixed results on [attention](../elements/attention.md) measured by cognitive tests.
 
 ## Subclaims
 
-`q3 i2` In primary-school children, classroom-based physical activity increased on-task and reduced off-task behaviour (SMD = 0.60, from 4 studies), but showed no significant effect on cognitive functions such as executive function (SMD = 0.33, CI crossing zero). [→ Watson et al. 2017](#watson-et-al-2017)
+`q3 i2` In primary-school children, classroom-based physical activity increased on-task and reduced off-task behaviour (SMD = 0.60, from 4 studies), but showed no significant effect on cognitive functions such as executive function (SMD = 0.33, CI crossing zero), although 3 of 4 studies of active breaks found an acute gain in selective attention. [→ Watson et al. 2017](#watson-et-al-2017)
 
 `q3 i?` Across 18 acute studies of movement breaks and physically active lessons, time on task improved after longer moderate-to-vigorous bouts (more than 10 minutes) or shorter, more intense 5-minute bouts in 9 of 11 interventions, while cognitive results were inconsistent: the one positive attention result (d2 test, d=0.16–0.29) came from a single study of 4 minutes of vigorous interval activity within a 10-minute session, while longer 10–12-minute moderate-to-vigorous bouts did not improve attention, and the authors found "no support for enhanced cognition or academic performance due to limited repeated studies". [→ Daly-Smith et al. 2018](#daly-smith-et-al-2018)
 
@@ -53,7 +53,7 @@ Watson, A., Timperio, A., Brown, H., Best, K., & Hesketh, K. D. (2017). Effect o
 
 `q3 · systematic review and meta-analysis` · `i2 · medium effect on classroom behaviour, SMD=0.60 (95% CI 0.20–1.00)` · `n=39 studies reviewed (16 meta-analysed; 4 in the classroom-behaviour pool)` · `quant-synthesis · r2`
 
-A systematic review of classroom-based physical activity interventions (active breaks and physically active lessons) in primary-school children. The pooled estimate from four studies found a medium positive effect on observed on-task and off-task behaviour. Most studies measuring behaviour (10 of 12) reported an acute gain, but the few with longer follow-up suggested it may fade. Too few studies measured chronic effects to separate acute from chronic results in the pooled estimate. Cognitive functions such as executive function showed no significant pooled effect, and the authors warn that high heterogeneity in interventions and outcomes rules out firm conclusions.
+A systematic review of classroom-based physical activity interventions (active breaks and physically active lessons) in primary-school children. The pooled estimate from four studies found a medium positive effect on observed on-task and off-task behaviour. Most studies measuring behaviour (10 of 12) reported an acute gain, but the few with longer follow-up suggested it may fade. Too few studies measured chronic effects to separate acute from chronic results in the pooled estimate. Cognitive functions such as executive function showed no significant pooled effect, although 3 of 4 studies of active breaks reported an acute gain in selective attention, and the authors warn that high heterogeneity in interventions and outcomes rules out firm conclusions.
 
 ### Daly-Smith et al. 2018
 
@@ -77,6 +77,7 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article's text and abstract disagree on two confidence intervals it prints (achievement lower bound -0.22 vs 0.22; physical activity -0.15 vs -1.15).
 
 **Scope and mechanism.** The claim concerns *acute* effects: a single bout of moderate physical activity transiently elevates arousal and executive attention, which can translate into more on-task behavior immediately afterward. This is distinct from claims about fitness or chronic exercise, and distinct from effects on memory consolidation — see [Acute exercise timing affects memory](acute-exercise-timing-memory.md) for how the timing of activity relative to learning changes the outcome.
 
@@ -128,7 +129,7 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [Fatigue depends on age, sex, lesson length and number, time of day, weekday, recesses, holidays, rest, sleep, nature of work, school program, and teacher personality (Offner's laws of fatigue)](laws-of-fatigue-school-conditions.md) — related
 - [Studies on the mental fatigue of school children assist in arranging the daily program, including order of subjects and recess periods](fatigue-studies-inform-daily-program.md) — related
 - [Low-intensity exercise during university class significantly increases students' vigour during the lesson](classroom-exercise-increases-vigour.md) — related
-- [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-commitment-behaviour-learning.md) — related
+- [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](gamified-exergaming-better-commitment-behaviour-learning.md) — related
 - [Effects of classroom physical activity breaks on academic performance in university students are mixed or inconclusive](pa-breaks-academic-performance-mixed.md) — related
 - [Behavioral engagement findings from classroom physical activity breaks are inconclusive](pa-breaks-behavioral-engagement-inconclusive.md) — related
 - [Evidence on selective attention from classroom physical activity breaks is inconclusive, with one study reporting a negative effect](pa-breaks-selective-attention-inconclusive.md) — related

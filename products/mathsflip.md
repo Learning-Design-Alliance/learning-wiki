@@ -24,8 +24,8 @@ MathsFlip is an online mathematics learning environment built on Microsoft Offic
 
 ### Claims
 
-- [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
-- [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](../claims/mathsflip-fidelity-observations-hots.md) [+W]
+- [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
+- [Observed lessons in four MathsFlip schools reflected a flipped learning approach, but the evaluators collected no objective fidelity data and could not say definitively how well it was implemented](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 
 ## Related Products and Programmes
 -

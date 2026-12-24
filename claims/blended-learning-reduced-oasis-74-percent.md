@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone"
-description: "Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone"
+title: "Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone"
+description: "Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone"
 id: blended-learning-reduced-oasis-74-percent
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1363-3"
     title: "Ali-Masri Hadil, Hassan Sahar, Fosse Erik, Zimmo Kaled M., Zimmo Mohammed, Ismail Khaled M. K., Vikanes Åse, Laine Katariina. (2018). Impact of electronic and blended learning programs for manual perineal support on incidence of obstetric anal sphincter injuries: a prospective interventional study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1363-3"
     author: Ali-Masri Hadil, Hassan Sahar, Fosse Erik, Zimmo Kaled M., Zimmo Mohammed, Ismail Khaled M. K., Vikanes Åse, Laine Katariina
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone
+# Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the blended learning method, OASIS incidence fell to 3.2% (aOR 0.29, CI 0.17–0.50, p < 0.001 versus baseline) and was significantly lower than in the e-learning-only phase (p = 0.003). [→ Ali-Masri Hadil 2018](#ali-masri-hadil-2018)
+`q1 i?` After the blended learning method, the incidence of obstetric anal sphincter injuries (OASIS) was 3.2%, against 12.2% at baseline (aOR 0.29, CI 0.17–0.50, p < 0.001 versus baseline) and was significantly lower than the 6.7% in the e-learning-only phase (p = 0.003). [→ Ali-Masri Hadil 2018](#ali-masri-hadil-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ali-Masri Hadil, Hassan Sahar, Fosse Erik, Zimmo Kaled M., Zimmo Mohammed, Ismail Khaled M. K., Vikanes Åse, Laine Katariina. (2018). Impact of electronic and blended learning programs for manual perineal support on incidence of obstetric anal sphincter injuries: a prospective interventional study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1363-3
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Phase-3 (n = 692) followed the blended learning package combining the animated video with structured face-to-face training. The comparison of phase-3 against phase-2 shows a "significant reduction in OASIS incidence by 52%"; against baseline the adjusted odds ratio was 0.29 (CI 0.17–0.50, p < 0.001).
+The study compared three consecutive phases in two Palestinian maternity units, with no concurrent control group: baseline (n = 376), after an e-learning video (n = 626) and phase-3. Phase-3 (n = 692) followed the blended learning package combining the animated video with structured face-to-face training. The comparison of phase-3 against phase-2 shows a "significant reduction in OASIS incidence by 52%"; against baseline the adjusted odds ratio was 0.29 (CI 0.17–0.50, p < 0.001).
 
 > "There was also a significant reduction in OASIS incidence by 52% from phase-2 to phase-3 (6.7% (42/626) to 3.2% (22/692), p = 0.003)."
 

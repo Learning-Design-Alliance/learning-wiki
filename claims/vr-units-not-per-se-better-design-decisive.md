@@ -49,5 +49,5 @@ Authors' interpretive conclusion from the field experiment, in which the VR unit
 - [VR and conventional teaching produce equivalent medium-term learning success after one month](vr-unit-equivalent-medium-term-learning-success.md) — a narrower finding that bears on this claim
 - [VR unit effectiveness differed by content type: tasks on linear measures were solved better by the experimental group and hollow-measure tasks by the control group](vr-linear-versus-hollow-measures-effectiveness.md) — a narrower finding that bears on this claim
 - [High authenticity simulations show higher effects than low authenticity simulations](high-authenticity-simulations-higher-effects.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related

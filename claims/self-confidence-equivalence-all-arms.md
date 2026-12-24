@@ -47,7 +47,7 @@ Secondary outcome from online questionnaires (6-point Likert scale) in the rando
 ## Related Claims
 - [Compression-rate performance is significantly equivalent across EM, EA, and no-instruction control arms after BLS training](cr-significant-equivalence-all-arms.md) — related
 - [Error Management framing during BLS training yields compression-depth performance statistically equivalent to Error Avoidance, with a trend toward EM superiority](em-framing-cd-equivalence-trend-superiority.md) — related
-- [Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors](em-not-detrimental-to-performance.md) — related
+- [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](em-not-detrimental-to-performance.md) — related
 - [Error Avoidance instructions produce compression-depth performance equivalent to receiving no error instructions at all](ea-control-cd-equivalence.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related

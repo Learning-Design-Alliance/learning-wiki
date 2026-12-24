@@ -41,7 +41,7 @@ The article proposes webinars as the dissemination vehicle for the IADT guidelin
 ## Claims
 
 - [No statistically significant difference in overall proportion of correct answers on dental trauma cases between control, webinar-only, and combined webinar-plus-in-person intervention groups of general dentists](../claims/no-significant-overall-difference-dental-trauma-cpd-groups.md) [~W]
-- [The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth](../claims/combined-intervention-better-crown-fracture-avulsion-cases.md) [+W]
+- [Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall](../claims/combined-intervention-better-crown-fracture-avulsion-cases.md) [+W]
 
 ## Related Strategies
 

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A comparative study cited by the authors found that a syllabus emphasizing constructivist process-learning and intersubjectivity outperformed a knowledge-based culture-as-information curriculum. [→ Murray 2001](#murray-2001)
+`q2 i?` A comparative study cited by the authors is said to suggest that a syllabus emphasizing constructivist process-learning and intersubjectivity would be more effective than a knowledge-based curriculum that treats culture as information. [→ Murray 2001](#murray-2001)
 
 ## Evidence
 

@@ -46,7 +46,7 @@ Thematic analysis of group interviews after the full module. The authors report 
 
 ## Related Claims
 - [Students' perceptions of the fairness of MMLA visualizations in an authentic nursing simulation deployment were mixed, hinging on accuracy and completeness of data representation](mmla-fairness-perceptions-mixed-accuracy.md) — related
-- [Technicians and collaborators disagree on whether technicians should perform roles in simulation scenarios](technician-role-scenario-disagreement.md) — related
+- [Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)](technician-role-scenario-disagreement.md) — related
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
 - [Students perceived the euthanasia simulation module as a substantial added value to their nursing education and future practice](simulation-module-added-value-nursing-education.md) — related
 - [Students propose varied timing for VR-based simulation—before, after, or both before and after clinical practice—with no consensus on a single best point](vr-simulation-timing-before-after-clinical-practice.md) — related

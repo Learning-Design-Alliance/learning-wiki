@@ -45,6 +45,5 @@ The introduction attributes to the final study by Lew and Schmidt a content anal
 
 
 ## Related Claims
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
 - [A special-issue study examined under which conditions students in PBL feel more autonomous and engage more cognitively](pbl-cognitive-engagement-autonomy-study.md) — related
 - [Situational cognitive engagement during the PBL day correlates significantly with end-of-semester course grades](engagement-correlates-with-grades.md) — related

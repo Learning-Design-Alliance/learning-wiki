@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity"
-description: "Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity"
+title: "Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity"
+description: "Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity"
 id: tutor-development-through-peer-tutoring
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2025.111"
     title: "Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111"
     author: Yoo Dong Mi, Cho A Ra, Kim Sun
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2025.111"
     title: "Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111"
     author: Yoo Dong Mi, Cho A Ra, Kim Sun
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity
+# Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Explaining study strategies to tutees promoted tutors' metacognitive development, and relational work fostered empathy and sensitivity to learner diversity. [→ Yoo Dong Mi 2026](#yoo-dong-mi-2026)
-`q2 i?` Several tutors identified parallels between tutoring and future clinical roles such as communication and behavior-change counseling, contributing to early professional identity formation. [→ Yoo Dong Mi 2026 (2)](#yoo-dong-mi-2026-2)
+`q1 i?` In interviews and reports, tutors' accounts linked explaining study strategies to metacognitive development, and relational work to empathy and sensitivity to learner diversity. [→ Yoo Dong Mi 2026](#yoo-dong-mi-2026)
+`q1 i?` Several tutors identified parallels between tutoring and future clinical roles such as communication and behavior-change counseling, contributing to early professional identity formation. [→ Yoo Dong Mi 2026 (2)](#yoo-dong-mi-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative thematic analysis of tutor interviews and activity reports in a structured near-peer tutoring program at a Korean medical school; the article reports that "Explaining study strategies promoted metacognitive development" and relational work fostered empathy.
 
@@ -54,7 +54,7 @@ Qualitative thematic analysis of tutor interviews and activity reports in a stru
 
 Yoo Dong Mi, Cho A Ra, Kim Sun. (2026). Enacted practices and developmental experiences of senior medical student tutors in a structured peer tutoring program. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.111
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 From the same interview-based thematic analysis of tutors' experiences and professional growth; tutors themselves drew parallels between tutoring and future clinical roles such as counseling and patient education.
 

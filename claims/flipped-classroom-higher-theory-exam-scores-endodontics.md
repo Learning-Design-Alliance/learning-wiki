@@ -42,7 +42,7 @@ Quasi-experimental comparison of two intact groups of sixteen third-year stomato
 > "In the final theory exam, students’ exam scores in the flipped classroom group increased from 7.0 ± 0.8 to 8.2 ± 0.7, with an average improvement of 17.1% (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints p = 0.009 for humanistic goals (t = 2.267); Table 2 and the results text print p = 0.038, which is closer to what the t value gives (about .03).
 
 ## Related Claims
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related

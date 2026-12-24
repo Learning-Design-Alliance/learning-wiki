@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1007/s40670-026-02638-2"
     title: "Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM. (2026). Can Generative Artificial Intelligence Reliably Score Open-Ended Question Assessments in Undergraduate Medical Education? Medical Science Educator 36:1539–1552. https://doi.org/10.1007/s40670-026-02638-2"
     author: Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 3
@@ -29,7 +29,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` After rubric refinement across iterations, weighted kappa between faculty and GPT-4 reached almost perfect agreement for questions 1A (kw=0.94) and 2A (kw=0.88) with the analytic rubric and question 2H (kw=0.89) with the holistic rubric. [→ Olvet DM 2026](#olvet-dm-2026)
+`q2 i?` After rubric refinement across iterations, with faculty scores found to be wrong also corrected, weighted kappa between faculty and GPT-4 reached almost perfect agreement for questions 1A (kw=0.94) and 2A (kw=0.88) with the analytic rubric and question 2H (kw=0.89) with the holistic rubric. [→ Olvet DM 2026](#olvet-dm-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM. (2026). Can Generative Artificial Intelligence Reliably Score Open-Ended Question Assessments in Undergraduate Medical Education? Medical Science Educator 36:1539–1552. https://doi.org/10.1007/s40670-026-02638-2
 
-`q3 · i?` · `design · r3`
+`q2 · i?` · `design · r3`
 
-Results of the three-iteration scoring study at ZSOM and UCSF, where faculty scores were compared to GPT-4 scores using Cohen's weighted kappa with quadratic weighting. The article reports "almost perfect agreement" for both analytic-rubric questions by iteration 3, with the printed kappas and percent agreement.
+Results of the three-iteration scoring study at ZSOM and UCSF, where faculty scores were compared to GPT-4 scores using Cohen's weighted kappa with quadratic weighting. The article reports "almost perfect agreement" for both analytic-rubric questions by iteration 3, with the printed kappas and percent agreement. Where review of a disagreement showed the faculty score was wrong, that score was changed for later iterations.
 
 > "After refining scoring rubrics, the IRR increased to almost perfect agreement for both questions on iteration 2 (question 1A: kw=0.88, 95% CI: 0.81–0.96, 83% agreement; question 2A: kw=0.85, 95% CI: 0.78–0.92, 68% agreement) and iteration 3 (question 1A: kw=0.94, 95% CI: 0.91–0.98, 86% agreement; question 2A: kw=0.88, 95% CI: 0.81–0.94, 74% agreement)."
 

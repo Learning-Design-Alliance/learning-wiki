@@ -45,6 +45,5 @@ Univariate comparison (t-test/Mann–Whitney as appropriate) of the primary outc
 
 
 ## Related Claims
-- [Second-year medical students who supplemented gross dissection with virtual dissection were over three times more likely to pass the post-dissection test than textbook controls (tendentially significant)](virtual-dissection-pass-likelihood-or-3-75.md) — related
-- [70% of virtual dissection students reported the tool was beneficial to learning and more engaging than textbooks, while still judging real dissection superior](virtual-dissection-student-perceptions-beneficial-engaging.md) — related
+- [In a small trial, second-year medical students who used virtual dissection before gross dissection did not score significantly higher on the post-dissection test than those who used textbooks](virtual-dissection-pass-likelihood-or-3-75.md) — related
 - [Virtual dissection showed tendential benefit on muscle listing and 2D/3D reporting of anatomical structures, but not on listing vessels, nerves and bones](virtual-dissection-2d-3d-reporting-tendential-benefit.md) — related

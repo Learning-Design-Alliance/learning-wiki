@@ -163,7 +163,7 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 
 - [Point values and point order altered item selection and recall: Easy First order produced higher recall, and points increased goal pursuit but appeared to hurt recall](../claims/point-values-order-alter-selection-recall.md) [~W]
 - [Cognitive challenge, incrementally increased as children gain competence, was a feature of all the most efficacious interventions](../claims/cognitive-challenge-high-efficacy-interventions.md) [+W]
-- [More extreme potential reward values are associated with reduced memory strength across learning conditions and choices](../claims/extreme-trial-values-reduce-memory.md) [~W]
+- [More extreme potential reward values are associated with reduced memory strength when learning conditions and choices are pooled](../claims/extreme-trial-values-reduce-memory.md) [~W]
 - [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](../claims/gbl-perceived-usability-declined-across-lessons.md) [~W]
 - [Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context](../claims/gamification-effectiveness-context-dependent-limitation.md) [~W]
 - [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](../claims/ciep-level-progression-outcomes-thirty-students.md) [+W]

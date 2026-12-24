@@ -45,7 +45,7 @@ Paired comparison of overall scores awarded to the same 42 portfolios under both
 
 
 ## Related Claims
-- [An analytic rubric yields higher inter-evaluator agreement than a numeric rating scale when assessing preclinical endodontic portfolios](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) — related
+- [Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) — related
 - [Portfolio presentation and content categories show the lowest inter-evaluator agreement regardless of assessment method](portfolio-content-presentation-lowest-agreement.md) — related
 - [Treatment difficulty and instrumentation technique did not influence evaluators' scores under either assessment method](difficulty-technique-no-influence-scores.md) — related
 - [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related

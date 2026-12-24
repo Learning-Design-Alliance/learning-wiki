@@ -51,7 +51,7 @@ Qualitative finding from the second DBR cycle, based on trainee interviews, ment
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Remote teaching achieves competency outcomes equivalent to traditional learning for basic surgical skills in most studies](rt-equivalent-to-tl-basic-surgical-skills.md) — related
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
-- [Real-time augmented reality speed overlays nearly doubled novice instrument velocity in bimanual carrying, with gains retained at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
+- [Novices' instrument velocity in bimanual carrying nearly doubled after training with real-time augmented reality speed overlays, and the gain was still present at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
 - [Skills requiring haptic awareness and manual dexterity struggle to build student confidence without in-person practice](haptic-skills-require-in-person-practice.md) — related
 - [Review-reported OST-HMD telementoring studies describe improved information exchange, fewer focus shifts, reduced placement error and improved trainee surgical confidence](telementoring-ost-hmd-reported-benefits.md) — related
 - [Tele-mentoring POCUS instruction matched in-person teaching and outperformed hands-on-free web-based training](tele-mentoring-pocus-instruction-comparable-in-person.md) — reports the opposite

@@ -41,7 +41,7 @@ The review describes a training concept called "GATE- gastroenterological educat
 
 ## Claims
 
-- [Virtual endoscopy simulator training is superior to no-simulator control for independent procedure completion in gastroscopy training of novices (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](../claims/simulator-training-improves-gastroscopy-independent-completion.md) [+W]
+- [In one small trial, novices trained on a virtual endoscopy simulator completed gastroscopy independently more often than controls (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](../claims/simulator-training-improves-gastroscopy-independent-completion.md) [+W]
 - [Feedback is necessary for performance improvement on virtual colonoscopy simulators; without feedback novices do not improve](../claims/no-feedback-no-learning-simulators.md) [+W]
 - [Simulator-based skills training improves performance in therapeutic endoscopic procedures (polypectomy, upper GI bleeding control, esophageal dilation)](../claims/simulator-training-improves-therapeutic-endoscopy-skills.md) [+W]
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](../claims/simulation-shortens-learning-curves.md) [+W]

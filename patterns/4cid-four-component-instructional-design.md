@@ -117,10 +117,10 @@ Every claim this page cited before the rewrite has been read against the model a
 - [In one trial, task-centered Entrepreneur course students analyzed a new business as well as completed business majors](../claims/entrepreneur-course-trial-matches-business-majors.md) [+W]
 - [Learning varied tasks of the same type enables transfer to unencountered tasks of that type](../claims/task-variety-enables-transfer-same-task-type.md) [+W]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 - [Four interrelated components are essential in blueprints for complex learning](../claims/four-components-essential-complex-learning-blueprints.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2002), which proposed "Training blueprint structure for complex learning with associated instructional methods".
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](../claims/real-life-tasks-high-intrinsic-load-need-management.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2005), which proposed "Use real-life tasks as the driving force for complex learning".
-- [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W] — attached 2026-11-07 from Meshel Alexander MD et al. (2023), which proposed "Escalating-complexity layering pattern: each simulation cycle adds team members and resources on top of the previous level".
+- [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W] — attached 2026-11-07 from Meshel Alexander MD et al. (2023), which proposed "Escalating-complexity layering pattern: each simulation cycle adds team members and resources on top of the previous level".
 - [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W] — attached 2026-12-01 from Drugova et al. (2023), which proposed "Authentic tasks as the core, grouped into task classes sequenced simple-to-complex with decreasing support"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
@@ -139,7 +139,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](../claims/four-cas-integrate-pedagogical-theories.md) [+W]
-- [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](../claims/cvs-level-difficulty-ordering.md) [+W]
+- [Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four](../claims/cvs-level-difficulty-ordering.md) [+W]
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](../claims/simulator-task-progression-low-to-high-fidelity.md) [+W]
 - [Students mostly start at the lowest complexity level and move to higher levels, but many still choose level 1 tasks in the second half of learning](../claims/lowest-level-first-then-increasing-complexity.md) [~W]
 - [Drawing support increased rather than decreased perceived difficulty, which the authors read as a hint of cognitive overload](../claims/drawing-support-increased-perceived-difficulty.md) [~W]
@@ -414,7 +414,7 @@ Its practical strength is that it balances authenticity with structured support.
 #### Contradicting
 
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 
 ## Design
 

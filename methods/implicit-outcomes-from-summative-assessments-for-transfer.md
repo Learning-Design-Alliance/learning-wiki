@@ -39,7 +39,6 @@ Because explicit learning outcomes are often sector-specific, non-standardized, 
 - comparing course-level learning outcomes for credit transfer and articulation
 
 ### Claims
-- [Framework Scoring High Consistency Physics](../claims/framework-scoring-high-consistency-physics.md) [+M]
 
 ## Related Principles
 - 

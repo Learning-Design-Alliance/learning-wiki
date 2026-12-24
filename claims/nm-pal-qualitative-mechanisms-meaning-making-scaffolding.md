@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10160-7"
     title: "Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu. (2026). Exploring core competence in first-year medical students through narrative medicine and peer-assisted learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10160-7"
     author: Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10160-7"
     title: "Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu. (2026). Exploring core competence in first-year medical students through narrative medicine and peer-assisted learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10160-7"
     author: Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students perceived narrative case materials as fostering motivation, clinical thinking, and a shift from viewing patients as 'cold cases' to 'real, living people'. [→ Lin Peixin 2026](#lin-peixin-2026)
-`q2 i?` Students described the peer-led environment as open and less stressful, enabling questions, immediate peer corrections, and skill practice. [→ Lin Peixin 2026 (2)](#lin-peixin-2026-2)
+`q1 i?` Students perceived narrative case materials as fostering motivation, clinical thinking, and a shift from viewing patients as 'cold cases' to 'real, living people'. [→ Lin Peixin 2026](#lin-peixin-2026)
+`q1 i?` Students described the peer-led environment as open and less stressful, enabling questions, immediate peer corrections, and skill practice, though some doubted the accuracy of senior students' knowledge or trusted the teacher more. [→ Lin Peixin 2026 (2)](#lin-peixin-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu. (2026). Exploring core competence in first-year medical students through narrative medicine and peer-assisted learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10160-7
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Hybrid thematic analysis of 14 in-depth interviews with purposively sampled experimental-group students; participants perceived narrative cases as supporting meaning-making and empathy awakening within the integrated model.
 
@@ -55,7 +55,7 @@ Hybrid thematic analysis of 14 in-depth interviews with purposively sampled expe
 
 Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Chen Tongtong, Liang Weiquan, Liang Suqiong, Liang Yuanke, Lu Yiwen, Lin Haoyu. (2026). Exploring core competence in first-year medical students through narrative medicine and peer-assisted learning: a mixed-methods study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10160-7
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 From the same 14-interview qualitative phase, students described a safety-participation-practice dynamic in which the relaxed peer-led space allowed asking questions and receiving immediate corrections without fear of mistakes.
 

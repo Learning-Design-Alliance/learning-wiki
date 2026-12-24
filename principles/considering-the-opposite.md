@@ -131,7 +131,7 @@ A better judgment on the prompted task, calibrated confidence, a written counter
 
 ## Claims
 
-- [Training did not reduce confirmation bias on in-context measurements embedded in the second murder case](../claims/no-cb-reduction-in-context.md) [-W]
+- [Bias training made no significant difference to confirmation bias within the second murder case, although it reduced it on a separate questionnaire](../claims/no-cb-reduction-in-context.md) [-W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — considering the opposite is a specific, high-leverage reflection prompt applied at the moment of judgment

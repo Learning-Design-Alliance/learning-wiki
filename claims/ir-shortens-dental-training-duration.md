@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry
-description: Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry
+title: "In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported"
+description: "In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported"
 id: ir-shortens-dental-training-duration
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09739-x"
     title: "Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x"
     author: Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry
+# In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Virtual drilling time decreased from 216 ± 107 to 150 ± 60 s while conventional method time reduced from 547 ± 73 to 424 ± 105 s, with virtual training achieving similar outcomes in less time. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
+`q3 i?` Virtual drilling time decreased from 216 ± 107 to 150 ± 60 s while conventional method time reduced from 547 ± 73 to 424 ± 105 s, with virtual training achieving similar outcomes in less time. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 Within the review's training-duration synthesis, Vincent et al.'s restorative dentistry study is reported with the printed times: virtual drilling "decreased from 216 ± 107 to 150 ± 60 s" while conventional time "reduced from 547 ± 73 to 424 ± 105 s". Only descriptive means are printed; no effect size.
 
@@ -47,7 +47,7 @@ Within the review's training-duration synthesis, Vincent et al.'s restorative de
 
 ## Related Claims
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — related
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](ir-reduces-procedural-time-dental.md) — related
 - [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related

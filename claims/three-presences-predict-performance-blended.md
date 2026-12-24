@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning
-description: Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning
+title: "Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher"
+description: "Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher"
 id: three-presences-predict-performance-blended
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41598-025-15947-0"
     title: "Li Xingqiao; Ye Yinghua. (2025). Mediating role of online academic emotions between online presence and learning performance in blended learning environments. Scientific Reports 15, 29875. https://doi.org/10.1038/s41598-025-15947-0"
     author: Li Xingqiao; Ye Yinghua
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning
+# Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Teaching presence, social presence, and cognitive presence are each significantly positively correlated with learning performance. [→ Li Xingqiao; Ye Yinghua 2025](#li-xingqiao-ye-yinghua-2025)
+`q2 i?` Teaching presence (r = 0.68), social presence (r = 0.70), and cognitive presence (r = 0.71) are each significantly positively correlated with self-rated learning performance. [→ Li Xingqiao; Ye Yinghua 2025](#li-xingqiao-ye-yinghua-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Li Xingqiao; Ye Yinghua. (2025). Mediating role of online academic emotions between online presence and learning performance in blended learning environments. Scientific Reports 15, 29875. https://doi.org/10.1038/s41598-025-15947-0
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Correlational results (Table 1) from the same 971-student survey; learning performance measured via communication ability, self-regulated learning, perseverance, and innovative thinking. All three presence dimensions were "significantly and positively correlated (p < 0.01) with learning performance". No standardised effect size is printed for this statement.
+Correlational results (Table 1) from the same 971-student survey; learning performance was the students' own rating of their communication ability, self-regulated learning, perseverance, and innovative thinking, not course grades. All three presence dimensions were "significantly and positively correlated (p < 0.01) with learning performance" (r = 0.68 to 0.71). The three presences were not tested together, and they correlate with each other at 0.86 to 0.95.
 
 > "In addition, teaching presence, social presence, and cognitive presence were all significantly and positively correlated (p < 0.01) with learning performance. Thus, Hypotheses H2a, H2b, and H2c were valid."
 

@@ -258,7 +258,7 @@ The article's central design recommendation is that practice should be built int
 ## Claims
 
 - [The finding that single-discipline course takers perform as well as peers despite instruction-assessment mismatch runs counter to prevailing alignment assumptions](../claims/alignment-assumption-complicated-by-growth-findings.md) [-W]
-- [Theory-based agents show significantly better Objective-Assessment alignment (d = 0.32), while Content-Activity alignment favors non-theory agents (d = -0.19)](../claims/objective-assessment-alignment-theory-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory aligned objectives and assessment better than non-theory agents (d = 0.32), while content-activity alignment slightly favored non-theory agents (d = -0.19)](../claims/objective-assessment-alignment-theory-advantage.md) [~W]
 - [The prespecified task–demand mapping produces the strongest within-teacher alignment of all six possible one-to-one assignments, supporting task-specific rather than arbitrary demand alignment](../claims/task-demand-mapping-specificity-ai-use.md) [+W]
 
 ## Examples

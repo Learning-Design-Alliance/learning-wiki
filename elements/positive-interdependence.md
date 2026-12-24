@@ -53,7 +53,7 @@ Positive interdependence is the mechanism through which cooperative structures o
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](../claims/kindergarten-triads-shared-computer-social-skills.md) [+W]
+- [Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads](../claims/kindergarten-triads-shared-computer-social-skills.md) [+W]
 - [Training teachers in cooperative learning led to more observed positive interdependence in their classrooms than in control schools](../claims/cooperative-learning-fidelity-positive-interdependence-observed.md) [+W]
 - [Structuring means interdependence via Jigsaw in Minecraft increased learning outcomes and invested mental effort but not perceived cognitive load](../claims/jigsaw-interdependence-mental-effort.md) [+W]
 

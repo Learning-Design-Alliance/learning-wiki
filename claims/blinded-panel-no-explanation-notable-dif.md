@@ -48,5 +48,5 @@ Expert review of the eight medium- or large-effect DIF questions by ten clinicia
 ## Related Claims
 - [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — related
 - [Most notable DIF concerned sex rather than ethnicity: white UK graduates were advantaged in both ethnicity cases, while female graduates tended to be advantaged in the sex cases](sex-vs-ethnicity-dif-direction-pattern.md) — related
-- [Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images](sensitivity-review-item-flaws-unclear-images.md) — related
+- [Expert review found that most exam items flagged for differential functioning by sex or race were poorly written or had unclear images](sensitivity-review-item-flaws-unclear-images.md) — related
 - [Group-level performance differences between white vs non-white and male vs female UK graduates cannot be explained by a subset of unfair questions](group-differences-not-explained-by-unfair-questions.md) — related

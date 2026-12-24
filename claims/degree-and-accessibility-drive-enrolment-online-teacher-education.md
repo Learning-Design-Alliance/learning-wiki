@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Obtaining a teaching degree and accessibility in time and place were the main factors motivating trainees to enrol in an online language teacher education programme
-description: Obtaining a teaching degree and accessibility in time and place were the main factors motivating trainees to enrol in an online language teacher education programme
+title: "Accessibility in time and place, and for half of those interviewed a teaching degree, motivated trainees to enrol in an online language teacher education programme"
+description: "Accessibility in time and place, and for half of those interviewed a teaching degree, motivated trainees to enrol in an online language teacher education programme"
 id: degree-and-accessibility-drive-enrolment-online-teacher-education
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Obtaining a teaching degree and accessibility in time and place were the main factors motivating trainees to enrol in an online language teacher education programme
+# Accessibility in time and place, and for half of those interviewed a teaching degree, motivated trainees to enrol in an online language teacher education programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Interviewees reported that obtaining a teaching degree and accessibility in time and place were the main motivations to enrol and stay on the course. [→ Banegas 2014](#banegas-2014)
+`q2 i?` All 24 interviewees named accessibility in time and place as a main motivation to enrol and stay on the course, and 12 said that obtaining a teaching degree was their major drive. [→ Banegas 2014](#banegas-2014)
 
 ## Evidence
 

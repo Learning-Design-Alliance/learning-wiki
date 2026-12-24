@@ -45,5 +45,5 @@ Interview study of three volunteering Water Module students interviewed at begin
 
 
 ## Related Claims
-- [First-year students in the integrative 'Water Module' course showed changes in all four Draw-an-Engineer-Test themes, unlike both control groups](water-module-changes-all-four-daet-themes.md) — a broader claim this one bears on
-- [Water Module students found the active, integrative teaching style stimulating for independent and critical thinking despite initial discomfort](water-module-active-learning-reception.md) — related
+- [Some of the eight students in an integrative engineering course changed their drawings of engineers on all four coded themes, which did not happen in two other self-selected courses](water-module-changes-all-four-daet-themes.md) — a broader claim this one bears on
+- [Three interviewed students said an active, integrative engineering course stimulated independent and critical thinking despite initial discomfort with the teaching style](water-module-active-learning-reception.md) — related

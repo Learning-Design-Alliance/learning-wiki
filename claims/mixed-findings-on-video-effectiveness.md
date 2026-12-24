@@ -45,5 +45,5 @@ The article notes that "some studies have shown mixed and contradictory findings
 
 
 ## Related Claims
-- [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — a narrower finding that bears on this claim
+- [A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did](instructional-video-clips-improve-macroeconomics-test-scores.md) — a narrower finding that bears on this claim
 - [Meta-reviews reach contradictory conclusions on whether AI reliance harms or helps critical thinking, with substantial design limitations limiting generalizability](contradictory-meta-reviews-ai-critical-thinking.md) — a broader claim this one bears on

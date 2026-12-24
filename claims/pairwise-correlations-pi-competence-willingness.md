@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated
-description: PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated
+title: "Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated"
+description: "Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated"
 id: pairwise-correlations-pi-competence-willingness
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated
+# Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
@@ -45,7 +45,6 @@ Pearson correlation analysis among the three measured constructs in the sample o
 
 
 ## Related Claims
-- [Nursing students report moderate scores for PI, educator competence perception, and willingness to engage in geriatric nursing](descriptive-scores-pi-gents-weans.md) — related
 - [Educator competence perception partially mediates the association between professional identity and willingness to engage in geriatric nursing](educator-competence-perception-partial-mediation.md) — related
 - [Among Chinese vocational nursing students, professional identity is positively associated with willingness to engage in geriatric nursing](pi-associated-with-geriatric-willingness.md) — a narrower finding that bears on this claim
 - [The three measurement instruments show acceptable reliability and validity in this sample](measurement-model-cfa-reliability-validity.md) — related

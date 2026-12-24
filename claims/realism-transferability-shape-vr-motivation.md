@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation"
-description: "Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation"
+title: "First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation"
+description: "First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation"
 id: realism-transferability-shape-vr-motivation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-08729-3"
     title: "Mosling Marte, Horn Julie, Xanthoulis Athanasios. (2026). Stepping into the virtual ward: a qualitative study on first-year residents' experiences with VR simulation. BMC Medical Education. https://doi.org/10.1186/s12909-026-08729-3"
     author: Mosling Marte, Horn Julie, Xanthoulis Athanasios
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation
+# First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants' engagement increased with the degree of realism in the simulation, and perceived transferability from VR simulation to clinical practice influenced its successful implementation and use. [→ Mosling Marte 2026](#mosling-marte-2026)
+`q1 i?` In interviews, residents described being more engaged when the simulation was realistic, and valued it more when what they practised could be transferred to everyday clinical work. [→ Mosling Marte 2026](#mosling-marte-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Mosling Marte, Horn Julie, Xanthoulis Athanasios. (2026). Stepping into the virtual ward: a qualitative study on first-year residents' experiences with VR simulation. BMC Medical Education. https://doi.org/10.1186/s12909-026-08729-3
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Authors' interpretive finding from the interview data (Theme 3, Recognizing one's reality in a virtual world). Residents valued cases whose diagnosis and treatment quality allowed transfer to everyday clinical work, emphasizing differences between Norwegian and British guidelines.
 
@@ -54,7 +54,7 @@ Authors' interpretive finding from the interview data (Theme 3, Recognizing one'
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — possibly the same claim (merge candidate)
 - [Participants described standardized clinical scenarios in VR as promoting objectivity and uniformity in clinical training and assessment](vr-standardized-scenarios-objectivity-uniformity.md) — related
 - [Participants rated the immersive VR hypothermia training very positively, with realism 8.87/10 and usefulness scores above 4.7/5](vr-als-training-positive-perception-ratings.md) — a narrower finding that bears on this claim
-- [Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs](senior-resident-engagement-declines-without-realism-yield.md) — related
+- [Neurosurgical experts and junior residents say senior residents disengage from simulation unless it is highly realistic and tailored to advanced learning needs](senior-resident-engagement-declines-without-realism-yield.md) — related
 - [Training did not enhance perceived preparedness for CB-EMS operations, and transferability of training content was ranked lower after training](preparedness-and-transfer-not-enhanced.md) — related
 - [All interns evaluated the patient experience simulation positively, citing realism and role modeling as strengths, and unanimously supported repeating it](interns-valued-simulation-realism-role-modeling.md) — related
 - [Debriefing and reflective learning were perceived to change mindsets and transfer to clinical practice, including new ward morning reports](debriefing-reflection-transfer-pph-training.md) — related

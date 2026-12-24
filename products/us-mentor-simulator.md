@@ -29,7 +29,7 @@ US Mentor® is a Simbionix® computer-based ultrasonography simulator for standa
 - [Hands-on lung POCUS proficiency improved from a pre-course median score of 0% to a post-course median of 67%](../claims/lus-hands-on-proficiency-gain.md) [+M]
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](../claims/fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) [+M]
 - [After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts](../claims/fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) [+M]
-- [After 12 hours of simulator-based training, novices complete all 23 second-trimester standard planes significantly faster than Ob/Gyn physicians](../claims/sim-ut-novices-faster-than-physicians-12-hours.md) [+M]
+- [After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator](../claims/sim-ut-novices-faster-than-physicians-12-hours.md) [+M]
 
 ## Related Products and Programmes
 -

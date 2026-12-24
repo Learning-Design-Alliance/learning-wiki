@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09526-8"
     title: "Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8"
     author: Wu Yaqiu, Cheng Meixiong
-    q: 3
+    q: 4
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across all five outcome domains, heterogeneity exceeded 90%, and most subgroup analyses by teaching format, learner group, and course type did not explain the variability. [→ Wu Yaqiu 2026](#wu-yaqiu-2026)
+`q4 i?` Across all five outcome domains, heterogeneity exceeded 90%, and most subgroup analyses by teaching format, learner group, and course type did not explain the variability. [→ Wu Yaqiu 2026](#wu-yaqiu-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8
 
-`q3 · i?` · `quant-synthesis · r2`
+`q4 · i?` · `quant-synthesis · r2`
 
 Synthesis-wide finding from the review's discussion: heterogeneity exceeded I² 90% across all five outcome domains, and prespecified subgroup analyses mostly failed to explain it; the authors list instructional design granularity, facilitation skills, implementation fidelity, assessment validity, and prior study habits as potential effect modifiers.
 
@@ -51,7 +51,7 @@ Synthesis-wide finding from the review's discussion: heterogeneity exceeded I² 
 - [Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect](flipped-classroom-self-directed-learning-ability.md) — a narrower finding that bears on this claim
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — a narrower finding that bears on this claim
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — a narrower finding that bears on this claim
-- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — a narrower finding that bears on this claim
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — a narrower finding that bears on this claim
 - [Subgroup factors (study quality, participant status, region, simulation technique) did not explain the heterogeneity in SBL effects](subgroups-did-not-explain-sbl-heterogeneity.md) — related
 - [The flipped classroom effect is robust to research design and controls for student and instructor equivalence](flipped-effect-robust-to-design-and-equivalence-controls.md) — related
 - [Effects of flipped language classrooms are heterogeneous across studies, with substantial between-study variability](flipped-language-classroom-effect-heterogeneity.md) — related

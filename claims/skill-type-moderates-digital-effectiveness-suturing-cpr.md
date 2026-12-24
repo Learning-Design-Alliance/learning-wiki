@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR"
-description: "Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR"
+title: "Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR"
+description: "Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR"
 id: skill-type-moderates-digital-effectiveness-suturing-cpr
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR
+# Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Virtual training in practical skills like suturing and knot-tying proved as effective as face-to-face training, while computer-based learning fell short in critical areas such as CPR training. [→ McGee RG 2024](#mcgee-rg-2024)
+`q3 i?` Live virtual classroom training in suturing and knot-tying gave the same proficiency as face-to-face training, while computer-based learning gave poorer results than both for suturing and less understanding of procedures than face-to-face training for CPR. [→ McGee RG 2024](#mcgee-rg-2024)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ McGee RG, Wark S, Mwangi F, Drovandi A, Alele F, Malau-Aduli BS, The ACHIEVE Col
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Narrative synthesis across included randomised trials (e.g. Nathan 2022; Cho 2022) reported in the discussion. The review reports comparable suturing outcomes for virtual versus face-to-face training, and computer-based CPR groups demonstrating less comprehensive understanding of procedures such as calling for assistance and defibrillator use.
+Narrative synthesis across included randomised trials (e.g. Nathan 2022; Cho 2022) reported in the discussion. The review reports comparable suturing outcomes for virtual classroom and face-to-face training, both superior to computer-based learning. In the one CPR trial (68 students), which used a non-interactive instructional video, all students passed the post-training assessment, with the computer-based group demonstrating less comprehensive understanding of procedures such as calling for assistance and defibrillator use.
 
 > "virtual training in practical skills like suturing and knot-tying proved to be as effective as face-to-face training, though computer-based learning fell short in critical areas such as CPR training."
 
@@ -47,8 +47,8 @@ Narrative synthesis across included randomised trials (e.g. Nathan 2022; Cho 202
 
 ## Related Claims
 - [Digital and virtual classroom suturing training can cost less than face-to-face training, with printed savings of 58.9% and 44.2%](digital-suturing-training-cost-savings.md) — related
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a broader claim this one bears on
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — a broader claim this one bears on
 - [Simulation-based training improves suturing, cutting, and cautery skills](simulation-training-improves-suturing-cutting-cautery.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — reports the opposite
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related

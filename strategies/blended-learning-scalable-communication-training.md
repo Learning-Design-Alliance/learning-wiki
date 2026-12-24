@@ -41,7 +41,7 @@ The article proposes blended learning as a response to the logistical challenges
 - [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](../claims/bbn-both-modalities-significant-prepost-gains.md) [+W]
 - [Sixth-year simulation students reported higher post-training knowledge, competence, and comfort than fifth-year lecture students](../claims/simulation-cohort-higher-post-training-scores.md) [+W]
 - [Sixth-year simulation students rated the training as more helpful and were more likely to recommend it to peers than fifth-year lecture students](../claims/simulation-higher-satisfaction-and-recommendation.md) [+W]
-- [Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training](../claims/simulation-larger-emotional-communication-gains.md) [+W]
+- [Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy](../claims/simulation-larger-emotional-communication-gains.md) [+W]
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](../claims/blended-learning-communication-course-feasibility-pilot.md) [+M]
 
 ## Related Strategies

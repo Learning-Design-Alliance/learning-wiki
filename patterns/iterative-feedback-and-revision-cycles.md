@@ -108,7 +108,7 @@ The pattern fits an artifact that can be improved in steps and judged against cr
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [The Exploit phase is expected to require at least three or more offering cycles of the same unit or course before feedback](../claims/genai-exploit-phase-three-cycles-timeline.md) [~W]
-- [Iterative revision of EPAs based on feedback was undertaken in two included studies.](../claims/iterative-revision-of-epas-from-feedback.md) [~M]
+- [Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them](../claims/iterative-revision-of-epas-from-feedback.md) [~M]
 - [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](../claims/judge-guided-regeneration-improves-feedback-quality.md) [~M]
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](../claims/ai-iteration-generation-selection-evaluation-revision.md) [~M]
 - [Pilot testing led to two design revisions: adding a post-RCDP debriefing and reordering cases to expose pulseless-patient treatment earlier](../claims/rcdp-acls-pilot-design-revisions.md) [~W]

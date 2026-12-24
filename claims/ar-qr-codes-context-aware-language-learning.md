@@ -66,7 +66,7 @@ The review reports Leonidis et al.'s (2012) claim that the SESIL ambient-intelli
 
 ## Related Claims
 - [GPS-supported mobile language learning outside the classroom lets students integrate classroom knowledge with authentic daily-life needs](gps-mobile-learning-integrates-classroom-and-daily-life.md) — related
-- [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
+- [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](sms-positive-attitudes-intercultural-awareness.md) — related
 - [Pico-projector interaction with maps improves task completion time, errors and satisfaction over smart phone screens](pico-projector-interaction-advantages-over-smartphone-screens.md) — related
 - [Game structures, role playing, and the physical environment are identified as factors shaping students' thinking in AR game play](ar-game-structure-role-environment-shape-thinking.md) — related
@@ -74,7 +74,7 @@ The review reports Leonidis et al.'s (2012) claim that the SESIL ambient-intelli
 - [The effect of mobile game-based learning on learners' engagement and achievement is still to be documented in research](mgb-engagement-achievement-undocumented.md) — related
 - [Students who used QR codes as augmented reality in their education performed at higher levels than students who did not](qr-code-ar-higher-student-performance-saudi.md) — related
 - [Students integrating QR-code AR into their learning reported no technical issues, attributed to alpha-generation technology familiarity](qr-code-ar-no-technical-issues-alpha-generation.md) — related
-- [Scaffolding in a handheld sensor-based vocabulary game significantly improved low-achieving EFL students' motivation and performance](scaffolding-sensor-vocabulary-game-improves-low-achievers.md) — related
+- [With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study](scaffolding-sensor-vocabulary-game-improves-low-achievers.md) — related
 - [Augmented reality can be implemented in education via three methods: marker position, geolocation, and QR-code](ar-three-implementation-methods-marker-geolocation-qr.md) — a broader claim this one bears on
 - [The article discusses advantages and disadvantages of using QR codes and their application in the learning process, based on summarizing existing research](qr-code-advantages-disadvantages-table.md) — related
 - [The authors conclude that mobile learning is accessible to pupils and students and that QR-code technologies have sufficient potential in physics teaching](qr-codes-sufficient-potential-physics-learning.md) — related

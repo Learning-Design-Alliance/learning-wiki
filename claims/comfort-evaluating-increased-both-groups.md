@@ -47,5 +47,5 @@ Within-group pre/post comparisons in the pilot RCT (traditional N=10, simulation
 ## Related Claims
 - [Only the simulation group showed a significant increase in self-reported comfort in managing shortness of breath in a pregnant patient](simulation-only-comfort-management-gain.md) — related
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
-- [Simulation-based training transferred to real clinical settings: the simulator group improved on assessments with pregnant volunteers from 53.5 ± 8.8 to 74.1 ± 12.0](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
+- [Residents trained only on a simulator scored higher when scanning real pregnant volunteers (53.5 to 74.1), a larger gain than residents trained on volunteers (53.3 to 62.9)](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related

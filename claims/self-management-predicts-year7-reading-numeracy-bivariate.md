@@ -46,6 +46,6 @@ Bivariate multi-level SEM (Model 1) of Year 6 MCS-SEL Self-Management predicting
 
 ## Related Claims
 - [Self-Awareness and Self-Management explain largely shared (overlapping) variance in Year 7 reading and numeracy](self-awareness-self-management-shared-variance.md) — related
-- [Self-Awareness and Self-Management remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — a broader claim this one bears on
+- [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — a broader claim this one bears on
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
-- [Social Awareness, Relationship Skills and Responsible Decision-Making show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
+- [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Making in Year 6 show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related

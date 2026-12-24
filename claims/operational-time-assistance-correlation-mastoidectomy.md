@@ -45,7 +45,7 @@ Exploratory correlational analysis (Table 4) of assistance needed, operational t
 
 
 ## Related Claims
-- [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
+- [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [Higher team anticipation correlates with shorter operative time, while more requests correlate with longer operative time in robotic surgery](anticipation-ratio-shorter-operative-time-ras.md) — related
 - [Beginner scopists have significantly longer operative times than expert scopists in laparoscopic liver resection](beginner-scopists-longer-operative-time-llr.md) — related
 - [VR anatomy training produces no significant differences from traditional training in operational time, self-assessment, expert-rated surgical outcome, or injuries in novices' first mastoidectomy](vr-training-no-difference-mastoidectomy-performance-outcomes.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-08649-2"
     title: "Wang Sixue, Yuan Yue, Zhou Chunyi, He Huijuan, Wang Yuncui. (2026). Postgraduate nursing students' experiences in a project-based learning model: a qualitative focus group study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08649-2"
     author: Wang Sixue, Yuan Yue, Zhou Chunyi, He Huijuan, Wang Yuncui
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors identify three core elements essential for effective PBL implementation in postgraduate nursing education. [→ Wang Sixue 2026](#wang-sixue-2026)
+`q1 i?` The authors identify three core elements essential for effective PBL implementation in postgraduate nursing education. [→ Wang Sixue 2026](#wang-sixue-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wang Sixue, Yuan Yue, Zhou Chunyi, He Huijuan, Wang Yuncui. (2026). Postgraduate nursing students' experiences in a project-based learning model: a qualitative focus group study. BMC Medical Education. https://doi.org/10.1186/s12909-026-08649-2
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Discussion-section synthesis of the qualitative findings from 21 postgraduate nursing students; the study "identified several core elements essential for effective PBL implementation", which the authors say aligns with previous literature and provides methodological guidance.
 

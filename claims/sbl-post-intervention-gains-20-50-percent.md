@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-06080-z"
     title: "Alharbi, A., Nurfianti, A., Mullen, R. F., McClure, J. D., & Miller, W. H. (2024). The effectiveness of simulation-based learning (SBL) on students’ knowledge and skills in nursing programs: a systematic review. BMC Medical Education, 24. https://doi.org/10.1186/s12909-024-06080-z"
     author: "Alharbi, A., Nurfianti, A., Mullen, R. F., McClure, J. D., & Miller, W. H."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The review identified a consistent increase across studies, with post-intervention scores 20–50% above pre-intervention scores. [→ Alharbi 2024](#alharbi-2024)
-`q2 i?` In Demirtas et al.'s CPR training study, the mean CPR skills score improved from 22.29 ± 5.07 to 32.51 ± 1.80, a 45.9% improvement (p < 0.001 reported in the study table). [→ Alharbi 2024 (2)](#alharbi-2024-2)
+`q1 i?` In Demirtas et al.'s CPR training study, the mean CPR skills score improved from 22.29 ± 5.07 to 32.51 ± 1.80, a 45.9% improvement (p < 0.001 reported in the study table). [→ Alharbi 2024 (2)](#alharbi-2024-2)
 
 ## Evidence
 
@@ -54,9 +54,9 @@ Narrative synthesis across the included pre/post studies. The review reports "an
 
 Alharbi, A., Nurfianti, A., Mullen, R. F., McClure, J. D., & Miller, W. H. (2024). The effectiveness of simulation-based learning (SBL) on students’ knowledge and skills in nursing programs: a systematic review. BMC Medical Education, 24. https://doi.org/10.1186/s12909-024-06080-z
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Quasi-experimental pre/post study of 89 fourth-year nursing students in Turkey using medium-fidelity CPR simulation. The review reports the printed means and the "45.9% improvement in CPR skills"; the study table reports p < 0.001 for the skills gain.
+Before-and-after study of one group of 89 fourth-year nursing students in Turkey, who had theoretical training and then practised on a medium-fidelity CPR model; there was no comparison group. The review reports the printed means and the "45.9% improvement in CPR skills"; the study table reports p < 0.001 for the skills gain.
 
 > "Additionally, the mean CPR skills score improved from 22.29 ± 5.07 pre-test to 32.51 ± 1.80 post-test, resulting in a 45.9% improvement in CPR skills."
 

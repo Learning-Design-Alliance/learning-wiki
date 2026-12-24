@@ -50,7 +50,7 @@ Paired-samples t-test on the control group's pre- and post-test speaking scores 
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — reports the opposite
 - [Pictorial aids improve intermediate EFL learners' speaking proficiency compared with traditional instruction](pictorial-aids-improve-efl-speaking-proficiency.md) — related
 - [Traditional Iranian speaking instruction produced no significant short-term or long-term speaking gains](traditional-speaking-instruction-no-gains.md) — related
-- [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
+- [Iranian intermediate EFL learners taught with tutored problem-based tasks scored higher on a speaking test than learners taught with objective-based tasks](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
 - [Second Life speaking activities increase EFL learners' speaking achievement](sl-speaking-activities-increase-achievement.md) — related
 - [The traditional instruction group showed only slight, statistically non-significant gains across all questionnaire domains](traditional-group-non-significant-gains.md) — related
 - [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](story-writing-least-effective-vocabulary-activity.md) — related

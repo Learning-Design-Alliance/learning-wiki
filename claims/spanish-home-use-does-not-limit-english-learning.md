@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end"
-description: "Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end"
+title: "Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year"
+description: "Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year"
 id: spanish-home-use-does-not-limit-english-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end
+# Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Rolla, A., & Mottesi, G. (2024). Bilingual Beginnings: Planning Kindergarten Ent
 
 `q2 · i?` · `review · r2`
 
-The brief reports, citing Hammer et al. (2020), aggregate results from three studies: children "who knew more Spanish when they entered the educational system were also more likely to have higher skills in English at the end of the school year." No effect sizes are printed.
+The brief reports, citing Hammer et al. (2020), aggregate results from three studies: children "who knew more Spanish when they entered the educational system were also more likely to have higher skills in English at the end of the school year." The brief takes this to mean that Spanish use at home did not limit learning English, but the result it cites is an association. No effect sizes are printed.
 
 > "Aggregate results from three studies found that young Spanish–English bilinguals who knew more Spanish when they entered the educational system were also more likely to have higher skills in English at the end of the school year— Spanish use at home in no way limited children’s abilities to learn English (Hammer et al., 2020)."
 

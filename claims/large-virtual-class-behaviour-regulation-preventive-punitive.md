@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-022-10151-7"
     title: "Inusah Salifu · Usman Kojo Abonyi. (2023). Managing large classes in virtual teaching: experiences of university teachers in Ghana during COVID-19. Education Tech Research Dev. https://doi.org/10.1007/s11423-022-10151-7"
     author: Inusah Salifu · Usman Kojo Abonyi
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers of large virtual classes in Ghana used preventive measures (setting participation rules at the outset) and punitive measures (muting disruptive learners' microphones or removing them from the virtual classroom) to regulate learner behaviour. [→ Inusah Salifu · Usman Kojo Abonyi 2023](#inusah-salifu-usman-kojo-abonyi-2023)
+`q1 i?` Teachers of large virtual classes in Ghana used preventive measures (setting participation rules at the outset) and punitive measures (muting disruptive learners' microphones or removing them from the virtual classroom) to regulate learner behaviour. [→ Inusah Salifu · Usman Kojo Abonyi 2023](#inusah-salifu-usman-kojo-abonyi-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Inusah Salifu · Usman Kojo Abonyi. (2023). Managing large classes in virtual teaching: experiences of university teachers in Ghana during COVID-19. Education Tech Research Dev. https://doi.org/10.1007/s11423-022-10151-7
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Interview data from twelve university teachers across four Ghanaian universities, analysed thematically under the theme managing learner behaviour. Participants reported setting rules beforehand, muting disruptive students' microphones, or temporarily or permanently removing them. One participant stated, "I set the rules with students before the lecture begins."
 

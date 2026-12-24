@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The tailored e-module significantly and durably changed experienced GPs’ perceptions of patients with sleep problems
-description: The tailored e-module significantly and durably changed experienced GPs’ perceptions of patients with sleep problems
+title: "GPs who completed a tailored e-module reported lasting changes in how they see patients with sleep problems, in a before-and-after study without a comparison group"
+description: "GPs who completed a tailored e-module reported lasting changes in how they see patients with sleep problems, in a before-and-after study without a comparison group"
 id: elearning-durable-change-gp-patient-perceptions
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1080/02813432.2019.1663591"
     title: "Creupelandt Hanne, Anthierens Sibyl, Habraken Hilde, Sirdifield Coral, Siriwardena Aloysius Niroshan, Christiaens Thierry. (2019). A tailored e-learning gives long-term changes in determinants of GPs’ benzodiazepines prescribing: a pretest-posttest study with self-report assessments. Scandinavian Journal of Primary Health Care. https://doi.org/10.1080/02813432.2019.1663591"
     author: Creupelandt Hanne, Anthierens Sibyl, Habraken Hilde, Sirdifield Coral, Siriwardena Aloysius Niroshan, Christiaens Thierry
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# The tailored e-module significantly and durably changed experienced GPs’ perceptions of patients with sleep problems
+# GPs who completed a tailored e-module reported lasting changes in how they see patients with sleep problems, in a before-and-after study without a comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Months after the module, GPs were less convinced that a drug prescription was needed to satisfy a patient and agreed less that motivating patients toward non-drug treatment was difficult. [→ Creupelandt Hanne 2019](#creupelandt-hanne-2019)
+`q1 i?` Months after the module, GPs reported being less convinced than before it that a drug prescription was needed to satisfy a patient and agreeing less that motivating patients toward non-drug treatment was difficult. [→ Creupelandt Hanne 2019](#creupelandt-hanne-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Creupelandt Hanne, Anthierens Sibyl, Habraken Hilde, Sirdifield Coral, Siriwardena Aloysius Niroshan, Christiaens Thierry. (2019). A tailored e-learning gives long-term changes in determinants of GPs’ benzodiazepines prescribing: a pretest-posttest study with self-report assessments. Scandinavian Journal of Primary Health Care. https://doi.org/10.1080/02813432.2019.1663591
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pretest-posttest self-report study of 244 GPs, long-term follow-up: "participants were less convinced that it took a drug prescription to satisfy a patient (Z = −2.919, p = .004)" and agreed less that motivating patients to choose a non-drug treatment was difficult.
+Pretest-posttest self-report study without a comparison group, covering the 244 GPs (34% of the 722 who started) who completed all three assessments. At long-term follow-up, "participants were less convinced that it took a drug prescription to satisfy a patient (Z = −2.919, p = .004)" and agreed less that motivating patients to choose a non-drug treatment was difficult.
 
 > "participants were less convinced that it took a drug prescription to satisfy a patient (Z = −2.919, p = .004) and they agreed less that it was difficult to motivate patients to choose a non-drug treatment (Z = −4.592, p < .001)."
 

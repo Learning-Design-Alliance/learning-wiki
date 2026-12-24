@@ -52,6 +52,6 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](vr-skills-versus-other-digital-education.md) — related
-- [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](empathy-effect-consistent-across-modalities.md) — related
+- [Clinical simulation (SMD 0.46), VR (SMD 0.47) and AR/MR (SMD 0.44) show similar pooled effects on mostly self-reported empathy in health care education, with no significant subgroup differences](empathy-effect-consistent-across-modalities.md) — related
 - [The in situ Coupling Index moderates technology effects: VR holds an advantage at low CI, while AR approaches or matches VR on higher-order outcomes as CI increases](coupling-index-moderates-vr-ar.md) — related
 - [Collaborative VR meta-analysis reports a positive effect on learning achievement (g = 0.50), but the intervention bundles collaboration with immersion](collaborative-vr-achievement-positive-g050.md) — related

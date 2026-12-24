@@ -22,7 +22,6 @@ A 14-item, five-point Likert self-report survey developed by Neeli et al. to mea
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Intervention-group students perceived a moderate level of effectiveness of the flipped teaching classroom, rating logical thinking and application of knowledge highest](../claims/flipped-teaching-moderate-perceived-effectiveness.md) [+M]
 
 ## Related Products and Programmes
 -

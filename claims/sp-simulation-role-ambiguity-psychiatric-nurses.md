@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/10783903261422688"
     title: "Kameg Brayden, Lepore Madeline, Matthews Emily, Mitchell Ann. (2026). Nursing Students' Perceptions of Small-Group Standardized Patient Simulations to Enhance Therapeutic Communication Skills. Journal of the American Psychiatric Nurses Association. https://doi.org/10.1177/10783903261422688"
     author: Kameg Brayden, Lepore Madeline, Matthews Emily, Mitchell Ann
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students struggled to differentiate the nurse's role in therapeutic communication from that of a therapist and noted time constraints limiting such interactions in practice. [→ Kameg Brayden 2026](#kameg-brayden-2026)
+`q1 i?` Students struggled to differentiate the nurse's role in therapeutic communication from that of a therapist and noted time constraints limiting such interactions in practice. [→ Kameg Brayden 2026](#kameg-brayden-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kameg Brayden, Lepore Madeline, Matthews Emily, Mitchell Ann. (2026). Nursing Students' Perceptions of Small-Group Standardized Patient Simulations to Enhance Therapeutic Communication Skills. Journal of the American Psychiatric Nurses Association. https://doi.org/10.1177/10783903261422688
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Focus-group theme from the same qualitative study of 47 students: participants reported feeling "very much like I was in the therapist role" and that workplace time constraints prevent sitting with a patient for 20 minutes.
+Focus-group theme from a qualitative study of 47 students in six groups: one student felt "very much like I was in the therapist role", and one said that at work there is no time to sit and talk with a patient for 20 minutes. Other students felt the simulation reinforced the importance of the nurse's role.
 
 > "students struggled to discern how the nurse's role in therapeutic communication differs from that of a therapist"
 

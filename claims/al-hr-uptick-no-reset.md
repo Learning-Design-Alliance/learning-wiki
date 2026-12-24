@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0225709"
     title: "Darnell, D. K., & Krieg, P. A. (2019). Student engagement, assessed using heart rate, shows no reset following active learning sessions in lectures. PLoS ONE 14(12): e0225709. https://doi.org/10.1371/journal.pone.0225709"
     author: "Darnell, D. K., & Krieg, P. A."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Average HR increased about 1.5 bpm during 22 AL events, but after the activity HR immediately returned to a level similar to or lower than before, showing no reset. [→ Darnell 2019](#darnell-2019)
+`q1 i?` Average HR increased about 1.5 bpm during 22 AL events, but after the activity HR immediately returned to a level similar to or lower than before, showing no reset. [→ Darnell 2019](#darnell-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Darnell, D. K., & Krieg, P. A. (2019). Student engagement, assessed using heart rate, shows no reset following active learning sessions in lectures. PLoS ONE 14(12): e0225709. https://doi.org/10.1371/journal.pone.0225709
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Averaged HR during 22 AL sessions from 13 classes, compared with four minutes before and after (Fig 4B); Two-Way Random Effects ANOVA, P<0.01 and P<0.001 indicated on the plot; no effect size printed.
 

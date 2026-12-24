@@ -94,7 +94,7 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 - [Most studies used online peer feedback to improve students' task performance](peer-feedback-function-task-performance-dominant.md) — related
 - [Students perceived the content checklist as a helpful instructional intervention for formulating peer feedback](content-checklist-perceived-helpful.md) — related
 - [Collaborative writing and rubric-guided peer feedback were experienced as meaningful learning experiences supporting engagement with persuasive essay writing](collaborative-writing-peer-feedback-meaningful.md) — related
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related
 - [Proportion of peer-evaluation comments compatible with the provided criteria increased moderately across the 11 TBL classes](criteria-compatible-comments-increase-over-course.md) — related
 - [Most written peer-evaluation comments for high achievers in TBL are positive, reasonable, and compatible with the provided criteria, but about one-fifth are not compatible](high-achiever-comments-mostly-compatible-criteria.md) — related
 - [Learners commenting on an online curriculum comment most on overall module quality (32.7% of comments), followed by module content (16.0%), with few comments on questions, length, or website function](learners-comment-most-on-quality-then-content.md) — related

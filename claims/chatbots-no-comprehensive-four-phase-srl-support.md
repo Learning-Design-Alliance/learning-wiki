@@ -45,6 +45,6 @@ Systematic review of 27 studies categorised against Winne and Hadwin's SRL phase
 
 
 ## Related Claims
-- [All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control](ai-tools-predominantly-influence-performance-phase.md) — related
+- [AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases](ai-tools-predominantly-influence-performance-phase.md) — related
 - [Only 3 of 14 AI applications in the reviewed studies provided comprehensive support across all three phases of Zimmerman's SRL model](ai-srl-few-apps-support-all-three-phases.md) — related
 - [Reviewed chatbots supported the cognitive SRL facets (conditions, operations, products) in all studies, with 16 supporting evaluations and 14 supporting standards](chatbots-srl-facet-coverage-cognitive-heavy.md) — related

@@ -16,7 +16,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     title: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote"
     author: "Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -37,8 +37,8 @@ sources:
 > **Currency** · newest study 1998 · checked against its sources 2026-10-18 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2001**: local conditions change quickly
 
 ## Subclaims
-`q3 i?` Both elementary and high school teachers reported more positive parent relationships in 1997 than 1994, with the largest gains at the high school level. [→ Roderick 1998](#roderick-1998)
-`q3 i?` Teacher-reported communication with parents increased in 24 of 39 high schools surveyed in both years. [→ Roderick 1998 (2)](#roderick-1998-2)
+`q2 i?` Both elementary and high school teachers reported more positive parent relationships in 1997 than 1994, with the largest gains at the high school level. [→ Roderick 1998](#roderick-1998)
+`q2 i?` Teacher-reported communication with parents increased in 24 of 39 high schools surveyed in both years. [→ Roderick 1998 (2)](#roderick-1998-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Comparison of Consortium teacher survey responses in 1994 and 1997 (Figure 9). Improvements were most marked at the high school level, narrowing the gap between eighth- and ninth-grade teachers' reports.
 
@@ -56,7 +56,7 @@ Comparison of Consortium teacher survey responses in 1994 and 1997 (Figure 9). I
 
 Roderick, M., Stone, S., with Arney, M., Chiong, J., DaCosta, K., & Waxman, E. (1998). Changing Standards, Changing Relationships: Building Family-School Relationships to Promote Achievement in High Schools. Consortium on Chicago School Research. https://ccsr.uchicago.edu/publications/changing-standards-changing-relationships-building-family-school-relationships-promote
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Longitudinal comparison of 39 high schools surveyed in both 1994 and 1997 (Figure 10). Communication scale scores rose in 24 schools, stayed flat in 3, and declined in 12; nearly half of declining schools were later reconstituted.
 

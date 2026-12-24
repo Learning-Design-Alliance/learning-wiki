@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)"
-description: "MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)"
+title: "Nursing students randomised to a flipped classroom rated their classroom environment more favourably overall than students taught by lecture (Pillai's Trace = 0.93)"
+description: "Nursing students randomised to a flipped classroom rated their classroom environment more favourably overall than students taught by lecture (Pillai's Trace = 0.93)"
 id: flipped-rct-cucei-manova-omnibus
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)
+# Nursing students randomised to a flipped classroom rated their classroom environment more favourably overall than students taught by lecture (Pillai's Trace = 0.93)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` A one-way MANOVA on the seven CUCEI subscales yielded a significant multivariate effect (Pillai's Trace = 0.93, F = 109.30, P < 0.001, partial eta squared = 0.93). [→ Yousefi Mahboubeh Sadat 2026](#yousefi-mahboubeh-sadat-2026)
+`q3 i3` A one-way MANOVA on students' self-reported ratings on the seven subscales of the College and University Classroom Environment Inventory (CUCEI) yielded a significant multivariate effect (Pillai's Trace = 0.93, F = 109.30, P < 0.001, partial eta squared = 0.93). [→ Yousefi Mahboubeh Sadat 2026](#yousefi-mahboubeh-sadat-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Yousefi Mahboubeh Sadat, Fooladzadeh Dehghan Mohsen, Ilkhani Mahnaz, Khajoei Rah
 
 `q3 · i3` · `causal · r2`
 
-Omnibus one-way MANOVA on all seven CUCEI subscales in the same RCT, conducted to control the familywise error rate across correlated outcomes. The article reports "partial eta squared = 0.93" and calls it a very large overall effect.
+Omnibus one-way MANOVA on all seven CUCEI subscales in the same RCT, conducted to control the familywise error rate across correlated outcomes. The article reports "partial eta squared = 0.93" and calls it a very large overall effect. The ratings are self-reports from students who knew which teaching method they had received, which the authors name as a high risk of response bias.
 
 > "The multivariate effect was statistically significant, Pillai’s Trace = 0.93, F = 109.30, p < 0.001, partial eta squared = 0.93, indicating a very large overall effect."
 
@@ -45,6 +45,6 @@ Omnibus one-way MANOVA on all seven CUCEI subscales in the same RCT, conducted t
 
 
 ## Related Claims
-- [Flipped classroom group scored significantly higher on Satisfaction, Involvement, Task Orientation, and Innovation, but not on Personalization, Student Cohesiveness, or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
+- [Nursing students in a flipped classroom rated Satisfaction, Involvement, Task Orientation and Innovation higher than lecture students did, but not Personalization, Student Cohesiveness or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
 - [Flipped classroom students report more positive perceptions of resources, effort, and overall learning environment on the AEEMI](flipped-classroom-positive-aeemi-perceptions.md) — related
 - [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related

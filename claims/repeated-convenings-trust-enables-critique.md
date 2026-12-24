@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans"
-description: "Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans"
+title: "District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans"
+description: "District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans"
 id: repeated-convenings-trust-enables-critique
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED616075"
     title: "Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075"
     author: Bugler, D.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans
+# District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Repeated contact among the same participants across convenings generated mutual understanding and freer critique exchange. [→ Bugler 2021](#bugler-2021)
+`q1 i?` Participants said that repeated contact with the same people across convenings built mutual understanding and trust and led to freer exchange of critiques. [→ Bugler 2021](#bugler-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interview participants in the three content-specific communities, each convened three times a year, described how repeated interaction built trust enabling candid critique between districts. Self-reported perceptions; no effect size.
 

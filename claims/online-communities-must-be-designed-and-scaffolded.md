@@ -53,7 +53,7 @@ Authors' interpretive conclusion (type e) from the case study, in the Emerging U
 | [Murphy 2009](https://doi.org/10.19173/irrodl.v10i3.579) | q2 · qualitative · r2 | i? | [Creating community and interacting with students online required deliberate, planned effor](online-community-requires-conscious-effort.md) (supports) |
 | [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) (supports) |
 | Technology and Family Literacy Case Study: SPICE 2012 | q1 · qualitative · r1 | i? | [SPICE learners report that the virtual Center reduced their rural isolation and made learn](spice-learners-report-reduced-isolation.md) (supports) |
-| [Jaeseok Yang 2013](https://doi.org/10.5539/elt.v6n7p19) | q2 · review · r2 | i? | [Microblogging and mobile blogging promote target-language interaction, cultural understand](microblogging-promotes-interaction-community-language-learners.md) (supports) |
+| [Jaeseok Yang 2013](https://doi.org/10.5539/elt.v6n7p19) | q2 · review · r2 | i? | [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -68,4 +68,4 @@ Authors' interpretive conclusion (type e) from the case study, in the Emerging U
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](online-community-requires-conscious-effort.md) — possibly the same claim (merge candidate)
 - [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) — a narrower finding that bears on this claim
 - [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
-- [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — a narrower finding that bears on this claim
+- [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — a narrower finding that bears on this claim

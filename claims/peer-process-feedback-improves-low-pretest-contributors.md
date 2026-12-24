@@ -67,5 +67,5 @@ Paired samples t-test within the low-score group (N = 24) in the same mixed-meth
 ## Related Claims
 - [The midterm peer feedback intervention produced no overall main effect of time on the quality of individual contributions](no-main-effect-time-contribution-quality.md) — related
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](student-perceptions-peer-feedback-awareness-limits.md) — related
-- [Interleaving disproportionately benefited students with below-average or up-to-0.96-SD-above-average midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
+- [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
 - [Students perceive that grading peers and reading peer feedback improved their own PBL performance](peera-perceived-performance-benefit.md) — related

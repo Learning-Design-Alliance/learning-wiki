@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Criterion-referenced test items should represent skills essential to learning to read and be arranged in the hierarchy used for teaching
-description: Criterion-referenced test items should represent skills essential to learning to read and be arranged in the hierarchy used for teaching
+title: "Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program"
+description: "Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program"
 id: criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1080/19388077409557262"
     title: "Pikulski, J. J. (1973). *Criterion referenced measures for clinical evaluations*. ERIC Document ED085660. https://eric.ed.gov/?id=ED085660 [doi:10.1080/19388077409557262](https://doi.org/10.1080/19388077409557262)"
     author: Pikulski, J. J.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: "?"
 ---
 
-# Criterion-referenced test items should represent skills essential to learning to read and be arranged in the hierarchy used for teaching
+# Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q2`
 > **Currency** · newest study 1973 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Criterion-referenced items should be representative of skills essential to learning to read and arranged in an established teaching hierarchy. [→ Pikulski 1973](#pikulski-1973)
+`q1 i?` Criterion-referenced items should be representative of skills essential to learning to read and arranged in an established hierarchy or, since no hierarchy of reading skills is well accepted, in the order the student's program teaches them. [→ Pikulski 1973](#pikulski-1973)
 
 ## Evidence
 
@@ -35,11 +35,11 @@ sources:
 
 Pikulski, J. J. (1973). *Criterion referenced measures for clinical evaluations*. ERIC Document ED085660. https://eric.ed.gov/?id=ED085660 [doi:10.1080/19388077409557262](https://doi.org/10.1080/19388077409557262)
 
-`q2 · i?` · `theoretical · r?`
+`q1 · i?` · `theoretical · r?`
 
 (ERIC records a journal version as Pikulski, J. J. (1974), Criterion referenced measures for clinical evaluations, *Reading World*, EJ109022. The citation this page carried before 2026-10-05, "Criterion Referenced Measurement in Reading. (1974). https://eric.ed.gov/", named no author and linked only ERIC's homepage; the quote below is verbatim in the abstract of ERIC record ED085660, the document this page was ingested from (sources/manifest.ndjson, eric-ed085660).)
 
-The article's design guidance states items "should be representative of skills that are essential to learning to read" and "arranged in an established hierarchy that would be used for teaching reading." This is the author's recommendation, not an empirical test.
+The article's design guidance states items "should be representative of skills that are essential to learning to read" and "arranged in an established hierarchy that would be used for teaching reading." The body of the paper adds that there is no well accepted hierarchy of reading skills, so the more reasonable approach is to follow the order in which skills appear in the student's program. This is the author's recommendation, not an empirical test.
 
 > "The items on a criterion referenced measurement should be representative of skills that are essential to learning to read. The items should be arranged in an established hierarchy that would be used for teaching reading."
 

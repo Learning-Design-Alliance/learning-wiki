@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-13-77"
     title: "Rohwer Anke, Young Taryn, van Schalkwyk Susan. (2013). Effective or just practical? An evaluation of an online postgraduate module on evidence-based medicine (EBM). BMC Medical Education. https://doi.org/10.1186/1472-6920-13-77"
     author: Rohwer Anke, Young Taryn, van Schalkwyk Susan
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The module's content and learning outcomes covered phrasing answerable questions, accessing the literature, critical appraisal, and application of results, but critical appraisal was limited to randomised controlled trials and guidelines. [→ Rohwer Anke 2013](#rohwer-anke-2013)
+`q1 i?` The module's content covered phrasing answerable questions, accessing the literature, critical appraisal, and application of results, but no learning outcomes were stated for accessing the literature or applying results, and critical appraisal was limited to randomised controlled trials and guidelines. [→ Rohwer Anke 2013](#rohwer-anke-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Rohwer Anke, Young Taryn, van Schalkwyk Susan. (2013). Effective or just practical? An evaluation of an online postgraduate module on evidence-based medicine (EBM). BMC Medical Education. https://doi.org/10.1186/1472-6920-13-77
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Document review comparing module learning outcomes, material, methods and assessments against five pre-specified EBM key competencies drawn from the CanMeds scholar domain. The review found coverage of "phrasing answerable questions; accessing the literature; critical appraisal" and application, though the audit competency was not addressed.
 
@@ -45,7 +45,7 @@ Document review comparing module learning outcomes, material, methods and assess
 
 
 ## Related Claims
-- [Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
+- [After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics](module-quiz-scores-weaker-on-appraisal-and-mesh.md) — related
 - [Tutors found explaining difficult EBM concepts and practical skills via the online platform challenging and saw a need for more advanced technology](tutors-found-explaining-concepts-online-challenging.md) — related
 - [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [Students were least confident in critically appraising studies even though the bulk of the module focused on critical appraisal](students-least-confident-critical-appraisal-despite-module-focus.md) — related

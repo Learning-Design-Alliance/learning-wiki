@@ -46,7 +46,7 @@ Thematic analysis of the end-of-program feedback questionnaire found "limited ti
 
 
 ## Related Claims
-- [Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
+- [In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
 - [Most residency programs offer district-based employment opportunities, but fewer than half of residents participate, mainly due to time and schedule conflicts](low-uptake-district-based-employment-residents.md) — related
 - [Residents perceived preceptorship positively, reporting more structured learning and gains in knowledge, skills, and motivation](preceptorship-positive-resident-perceptions-structured-learning.md) — related
 - [Structured preceptorship improved SCT clinical reasoning scores in only one of 14 pediatric topics (hematology & oncology)](preceptorship-sct-hematology-oncology-only-topic-improved.md) — related

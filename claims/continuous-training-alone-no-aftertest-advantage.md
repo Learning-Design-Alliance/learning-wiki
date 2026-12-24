@@ -47,4 +47,4 @@ After-test between-group comparisons for the three-group design. Printed composi
 ## Related Claims
 - [All groups of medical students significantly improved their basic open suturing composite scores between pre-test and after-test during their surgical rotation](all-groups-improve-suturing-composite-scores-over-rotation.md) — related
 - [At the after-test for knot tying by hand, the continuous training and self-assessment groups scored better than the clinical exposure group](knot-tying-aftertest-training-groups-better.md) — related
-- [The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks](self-assessment-group-smaller-improvement-delta.md) — related
+- [Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups](self-assessment-group-smaller-improvement-delta.md) — related

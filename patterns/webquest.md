@@ -104,7 +104,6 @@ This pattern is a unit-scale structure for guided, web-based inquiry on a topic 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [West et al. (2020) provide value-added guidance examples for each CoSIL phase, addressing three phases that lacked sufficient guidance examples](../claims/west-cosil-phase-guidance-examples.md) [~W]
 - [The negotiated open-inquiry definition supports two fundamentally different learning goals, scientific open inquiry and design open inquiry, and covers the elements of the curricular spiderweb](../claims/open-inquiry-definition-two-learning-goals.md) [~W]
 - [No existing framework in the reviewed literature combined all identified inquiry phases and sub-phases, prompting development of a synthesized framework](../claims/no-existing-framework-combining-all-inquiry-phases.md) [~M]
 - [ChatGPT applications in STEAM IBL cluster in the investigation, conceptualization and discussion phases, leaving orientation and conclusion largely unexplored](../claims/chatgpt-ibl-phase-coverage-imbalance.md) [~M]

@@ -47,7 +47,7 @@ Narrative synthesis within a PRISMA-based systematic review of PBL/CDIO program 
 ## Related Claims
 - [The CDIO approach is complementary to and extends PBL implementation in engineering programs](cdio-complementary-extends-pbl-implementation.md) — related
 - [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](pbl-process-evaluation-skills-benefits.md) — a narrower finding that bears on this claim
-- [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — possibly the same claim (merge candidate)
+- [In Chinese pharmacy trials, students' questionnaire answers favored PBL over conventional teaching for learning interest, independent analysis, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — possibly the same claim (merge candidate)
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — possibly the same claim (merge candidate)
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — a narrower finding that bears on this claim
 - [Students on the hybrid module reported that teamwork helped them solve the design problem and developed awareness of team roles](tdps-teamwork-outcomes-survey.md) — related

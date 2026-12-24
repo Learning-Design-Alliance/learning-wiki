@@ -47,6 +47,6 @@ Between-group ANCOVA of post-training DOPS for rubber dam isolation in the same 
 ## Related Claims
 - [Conventional PBL residents score higher in humanistic care during root canal treatment (p < 0.001, d = -0.82)](control-group-humanistic-care-rct-advantage.md) — related
 - [Improved PBL residents outperform conventional PBL residents in operational capability for complex root canal treatment (p = 0.027, d = 0.41)](improved-pbl-rct-operational-capability.md) — related
-- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related
 - [WBLP students report significantly better teacher–student interaction, patient–doctor communication, and humanistic care perceptions](wblp-better-interaction-communication-humanistic-care-ratings.md) — related

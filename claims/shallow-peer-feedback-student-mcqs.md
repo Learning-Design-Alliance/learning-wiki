@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity
-description: Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity
+title: "Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged"
+description: "Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged"
 id: shallow-peer-feedback-student-mcqs
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1312-1"
     title: "Grainger R, Dai W, Osborne E, Kenwright D. (2018). Medical students create multiple-choice questions for learning in pathology education: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1312-1"
     author: Grainger R, Dai W, Osborne E, Kenwright D.
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1312-1"
     title: "Grainger R, Dai W, Osborne E, Kenwright D. (2018). Medical students create multiple-choice questions for learning in pathology education: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1312-1"
     author: Grainger R, Dai W, Osborne E, Kenwright D.
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity
+# Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Only 36% of MCQs (320/885) received at least one comment, and of 843 comments, 59% (497/843) were level-one phrases such as "good question". [→ Grainger R 2018](#grainger-r-2018)
-`q3 i?` Students did not value peer learning: only 24% (15/62) agreed other students valued their contribution and 68% (42/62) reported not interacting with peers about their MCQs. [→ Grainger R 2018 (2)](#grainger-r-2018-2)
+`q1 i?` Only 36% of MCQs (320/885) received at least one comment, and of 843 comments, 59% (497/843) were level-one phrases such as "good question", while 34% (287/843) led to discussion or improvement. [→ Grainger R 2018](#grainger-r-2018)
+`q1 i?` Students did not value peer learning: only 24% (15/62) agreed other students valued their contribution and 68% (42/62) reported not interacting with peers about their MCQs. [→ Grainger R 2018 (2)](#grainger-r-2018-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Grainger R, Dai W, Osborne E, Kenwright D. (2018). Medical students create multiple-choice questions for learning in pathology education: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1312-1
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Analysis of comments on student MCQs in PeerWise using a three-level rubric. The authors report "Thirty-six percent of MCQs (320/885) received at least one comment" and that most comments were made by just 23 students who each submitted more than ten comments.
 
@@ -54,7 +54,7 @@ Analysis of comments on student MCQs in PeerWise using a three-level rubric. The
 
 Grainger R, Dai W, Osborne E, Kenwright D. (2018). Medical students create multiple-choice questions for learning in pathology education: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1312-1
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Survey items on the peer learning environment among 62 respondents, including the Constructivist Online Learning Environment Survey subscale (Cronbach's α = 0.908). The authors report "Only 24% (15/62) of students agreed that other students valued their contribution" and 68% reported no peer interaction.
 

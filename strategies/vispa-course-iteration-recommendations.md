@@ -39,7 +39,7 @@ Drawing on the survey finding that acceptance, working style and time needs vari
 ## Claims
 
 - [Students with substantial programming experience tended to work individually and spend less time on the exercises, while less experienced students tended to work in teams](../claims/programming-experience-individual-versus-team-work.md) [+W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 
 ## Related Strategies
 

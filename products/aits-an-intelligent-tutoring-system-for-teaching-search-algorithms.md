@@ -24,7 +24,7 @@ AITS is a web-based intelligent tutoring system developed by Grivokostopoulou et
 
 ### Claims
 
-- [AITS learning effectiveness evaluated via pre-test/post-test experimental/control group study showed very encouraging results](../claims/aits-learning-effectiveness-pre-post-study.md) [+W]
+- [Students who learned search algorithms with the AITS system scored higher on the post-test than the previous year's class taught in the traditional way (67.5 against 50.0)](../claims/aits-learning-effectiveness-pre-post-study.md) [+W]
 - [Automated assessment marks show very strong positive correlation with expert tutor marks on search algorithm exercises](../claims/automated-assessment-agrees-with-tutors-search-algorithms.md) [+W]
 
 ## Related Products and Programmes

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07271-y"
     title: "Zarabadipour Mahdieh, Gholizadeh Negar, Mirzadeh Monirsadat, Khorasani Erfan. (2025). Impact of educational intervention on dental students’ competence in managing injuries caused by sharp objects: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-025-07271-y"
     author: Zarabadipour Mahdieh, Gholizadeh Negar, Mirzadeh Monirsadat, Khorasani Erfan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the animated video intervention, dental students showed significant differences in immediate post-injury performance knowledge, knowledge about PEP, and needle covering (each P = 0.001). [→ Zarabadipour Mahdieh 2025](#zarabadipour-mahdieh-2025)
+`q1 i?` From before to after the animated video, the share of dental students answering correctly rose from 32.2% to 64.4% on immediate post-injury performance, from 40.2% to 92% on knowledge about PEP, and from 83.9% to 95.4% on needle covering (each P = 0.001). [→ Zarabadipour Mahdieh 2025](#zarabadipour-mahdieh-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Zarabadipour Mahdieh, Gholizadeh Negar, Mirzadeh Monirsadat, Khorasani Erfan. (2025). Impact of educational intervention on dental students’ competence in managing injuries caused by sharp objects: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-025-07271-y
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Quasi-experimental before-after study of 87 dental students at Qazvin University of Medical Sciences; a "significant difference was found in immediate post-injury performance knowledge (P = 0.001)" and the other listed knowledge items after the video. No effect size is printed for these contrasts.
 

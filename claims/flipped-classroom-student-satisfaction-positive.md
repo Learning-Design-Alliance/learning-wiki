@@ -48,7 +48,7 @@ Random-effects meta-analysis of eight studies (n = 1696) measuring student satis
 ## Related Claims
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — related
 - [The academic performance advantage of flipped classrooms persists when studies with imputed data are excluded (SMD = 0.54), at low certainty](flipped-classroom-performance-sensitivity-imputed-data.md) — related
-- [Students in the flipped algebra course showed significant increases in quality of reflections and satisfaction](flipped-algebra-reflection-satisfaction-gains.md) — related
+- [In one flipped algebra course, students' reflection journals improved over the semester, while their mid-term satisfaction was mixed](flipped-algebra-reflection-satisfaction-gains.md) — related
 - [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](flipped-classroom-higher-student-satisfaction-medical-education.md) — possibly the same claim (merge candidate)

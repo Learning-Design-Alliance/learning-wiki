@@ -46,11 +46,11 @@ Baseline comparison of the 68 students before internship on the self-learning ab
 
 
 ## Related Claims
-- [During the cardiac surgery internship, PBL-plus-Tencent-Conference teaching produced higher participation, teacher-student interaction and acceptance/understanding scores than traditional teaching, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
+- [During a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its participation, teacher-student interaction and understanding higher than a class taught traditionally, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [PBL plus Tencent Conference online teaching did not significantly differ from traditional teaching on the total cardiac surgery teaching questionnaire score, despite a descriptively higher PBL-group mean](pbl-online-no-total-score-difference.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Students in the WeChat-based PBL group reported more favorable perceptions of motivation, knowledge acquisition, communication, self-learning, clinical thinking, and problem-solving than traditional-teaching students](wechat-pbl-student-perceptions-favorable.md) — related
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
-- [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
+- [After a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its mastery of history taking and ancillary tests higher than a class taught traditionally, with no difference on overall satisfaction or the other mastery items](pbl-online-post-internship-skills.md) — related
 - [Students in the DMG-STEM PBL group report higher overall learning motivation than students in conventional STEM PBL](dmg-stem-pbl-higher-learning-motivation.md) — related

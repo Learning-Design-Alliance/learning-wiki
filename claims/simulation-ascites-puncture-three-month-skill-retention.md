@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10
-description: Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10
+title: "Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group"
+description: "Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group"
 id: simulation-ascites-puncture-three-month-skill-retention
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05063-4"
     title: "Hammami Aya, Ghali Hela, Elleuch Nour, Ben Saad Omar Khalil, Jaziri Hanen, Ksiaa Mehdi, Ali Habiba Sik. (2024). Enhancing proficiency in ascites puncture through procedural simulation: an audit type study investigating medium-term skill retention. BMC Medical Education. https://doi.org/10.1186/s12909-024-05063-4"
     author: Hammami Aya, Ghali Hela, Elleuch Nour, Ben Saad Omar Khalil, Jaziri Hanen, Ksiaa Mehdi, Ali Habiba Sik
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10
+# Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At a 3-month assessment on the same manikin with the same ten-step grid, technical skill scores were significantly higher than at the initial session. [→ Hammami Aya 2024](#hammami-aya-2024)
+`q1 i?` At a 3-month assessment on the same manikin with the same ten-step grid, technical skill scores were significantly higher than at the initial session. [→ Hammami Aya 2024](#hammami-aya-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Hammami Aya, Ghali Hela, Elleuch Nour, Ben Saad Omar Khalil, Jaziri Hanen, Ksiaa Mehdi, Ali Habiba Sik. (2024). Enhancing proficiency in ascites puncture through procedural simulation: an audit type study investigating medium-term skill retention. BMC Medical Education. https://doi.org/10.1186/s12909-024-05063-4
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Wilcoxon comparison of ten-step checklist scores for the same learners at the initial session and 3 months later; medians were "7 [6–8] /10 versus 8 [8–9] /10" with p < 0.001. No effect size is printed.
+Wilcoxon comparison of ten-step checklist scores for the same learners at the initial session and 3 months later; medians were "7 [6–8] /10 versus 8 [8–9] /10" with p < 0.001. Of the ten steps, only preparing the equipment and wearing sterile gloves improved significantly. There was no comparison group, and no effect size is printed.
 
 > "The median score for the initial assessment of technical skills at the end of the simulation session was 7 [6–8] /10 versus 8 [8–9] /10 at the 3-month assessment, with a statistically significant difference (p < 0.001)"
 

@@ -65,7 +65,7 @@ The review reports a study (Lobo et al.) integrating team competition into a sim
 
 ## Related Claims
 - [Mitral valve simulator performance scores increase with training level, from general surgery residents to cardiothoracic residents to attending surgeons](greenhouse-scores-increase-with-training-level.md) — related
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — related
 - [In a 39-session simulation curriculum, first-year cardiothoracic residents improved their aortic valve replacement skill scores from the first to the final session](feins-39-session-sbt-avr-likert-gains.md) — related
 - [The amount of patch-appliance time decrease was not correlated with attendee cardiothoracic surgery experience (p > 0.05)](time-decrease-not-correlated-with-experience.md) — related
 - [Junior cardiothoracic surgery residents significantly improved modified OSATS skill scores and anastomosis time on the low-cost simulator across all three anastomosis types](junior-residents-osats-improvement-low-cost-anastomosis-simulator.md) — related

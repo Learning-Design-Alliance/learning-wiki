@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.2196/70266"
     title: "Li Ting, Yan Jingxin, Gao Xin, Liu Hangyu, Li Jin, Shang Yuanting, Tang Xiaoyu. (2025). Using Virtual Reality to Enhance Surgical Skills and Engagement in Orthopedic Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/70266"
     author: Li Ting, Yan Jingxin, Gao Xin, Liu Hangyu, Li Jin, Shang Yuanting, Tang Xiaoyu
-    q: 2
-    i: "?"
+    q: 4
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` VR teaching demonstrated significantly higher clinical operation scores compared to traditional teaching methods (SMD=1.44, 95% CI 1.07-1.81; P<.001). [→ Li Ting 2025](#li-ting-2025)
+`q4 i3` VR teaching demonstrated significantly higher clinical operation scores compared to traditional teaching methods (SMD=1.44, 95% CI 1.07-1.81; P<.001). [→ Li Ting 2025](#li-ting-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Li Ting, Yan Jingxin, Gao Xin, Liu Hangyu, Li Jin, Shang Yuanting, Tang Xiaoyu. (2025). Using Virtual Reality to Enhance Surgical Skills and Engagement in Orthopedic Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/70266
 
-`q2 · i?` · `quant-synthesis · r3`
+`q4 · i3` · `quant-synthesis · r3`
 
 Meta-analysis pooling 15 RCTs (n=700) of VR versus traditional teaching; random-effects model applied because of significant heterogeneity (I2=78%). The pooled estimate favors VR for technical proficiency in clinical procedures; GRADE certainty was very low.
 
@@ -45,11 +45,11 @@ Meta-analysis pooling 15 RCTs (n=700) of VR versus traditional teaching; random-
 
 
 ## Related Claims
-- [VR-based teaching improves clinical understanding and clinical thinking ability more than traditional teaching](vr-clinical-understanding-thinking.md) — related
+- [VR-based teaching improves clinical understanding and clinical thinking ability more than traditional teaching in orthopedic education](vr-clinical-understanding-thinking.md) — related
 - [VR teaching yields significantly higher knowledge scores than traditional teaching in orthopedic education](vr-higher-knowledge-scores-orthopedics.md) — related
 - [VR teaching raises teaching interest and teaching satisfaction relative to traditional approaches](vr-teaching-interest-satisfaction.md) — related
-- [VR-based teaching yields significantly higher initiative ability than traditional teaching](vr-higher-initiative-ability.md) — related
-- [VR-based teaching yields significantly higher operative design scores than traditional teaching](vr-higher-operative-design-scores.md) — related
+- [VR-based teaching yields significantly higher initiative ability than traditional teaching in orthopedic education](vr-higher-initiative-ability.md) — related
+- [VR-based teaching yields significantly higher operative design scores than traditional teaching in orthopedic education](vr-higher-operative-design-scores.md) — related
 - [PBL teaching yields higher procedural skill and clinical skill scores than traditional teaching in orthopaedics education](pbl-higher-skill-scores-orthopaedics.md) — related
-- [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — related
+- [Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](vr-practical-skills-pooled-effect.md) — related
 - [VR is reported as more effective when applied as an alternative training method than traditional teaching methods in Türkiye](vr-more-effective-than-traditional-methods-turkiye.md) — related

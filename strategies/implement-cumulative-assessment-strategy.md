@@ -40,7 +40,7 @@ The authors conclude that schools can integrate evidence-based assessment princi
 ## Claims
 
 - [In a cumulative assessment program, initially low-scoring students' scores improved significantly more than initially high-scoring students' scores decreased between the first and second subtests in three of four modules](../claims/cumulative-assessment-low-scorers-improve-subtest-1-2.md) [+W]
-- [Effects of cumulative assessment between subtests two and three were inconsistent across modules: significant in two modules (one in the expected direction, one opposite) and non-significant in two modules](../claims/cumulative-assessment-subtest-2-3-inconsistent.md) [~W]
+- [In a cumulative assessment program, initially low scorers' gains relative to high scorers between subtests two and three were inconsistent: as expected in one module, the opposite in another, and not significant in two](../claims/cumulative-assessment-subtest-2-3-inconsistent.md) [~W]
 - [The authors suggest that perceived imminence, impact and workload of the third subtest may explain the inconsistent subtest 2–3 results](../claims/imminence-impact-workload-moderate-cumulative-assessment.md) [~W]
 
 ## Related Strategies

@@ -42,7 +42,7 @@ The authors propose hybrid feedback models enabling human–AI collaboration in 
 - [Business Writing students valued AI feedback for higher-order and sentence-level comments but found it sometimes too general, while appreciating peers' contextual knowledge](../claims/business-writing-students-value-ai-feedback-but-find-it-general.md) [+W]
 - [Students bound their reliance on AI feedback and advocate a hybrid model assigning AI broad language concerns and instructors individualized relational guidance](../claims/bounded-reliance-hybrid-feedback-preference.md) [+W]
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](../claims/both-feedback-types-perceived-positively.md) [+W]
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [-W]
+- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [-W]
 - [Students perceived instructor feedback as significantly more useful than AI-generated feedback, with no significant differences on fairness, developmental value or encouragement](../claims/instructor-feedback-perceived-more-useful-than-ai-feedback.md) [+W]
 
 ## Related Strategies

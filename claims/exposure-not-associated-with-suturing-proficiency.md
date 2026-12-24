@@ -71,7 +71,7 @@ Same correlation analysis (Table 2). Repetitions in Basic showed a near-zero, no
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
 - [Simulation-based training improves suturing, cutting, and cautery skills](simulation-training-improves-suturing-cutting-cautery.md) — related
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](vr-facial-wound-suture-score-improvement.md) — reports the opposite
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](vr-facial-wound-suture-score-improvement.md) — reports the opposite
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](vr-suture-practice-plateau.md) — related
 - [Basic operative laparoscopic skills do not correlate significantly with laparoscopic suturing performance before or after an advanced training course](no-correlation-basic-laparoscopic-skills-suturing.md) — related
 - [Number of self-guided practice sessions correlates significantly with total laparoscopic simulator performance score](practice-sessions-correlate-performance-score.md) — related

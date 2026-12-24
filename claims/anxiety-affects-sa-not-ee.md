@@ -49,7 +49,7 @@ Correlation analysis of 70 trainee doctors' scores against STAI Y-A anxiety foun
 
 ## Related Claims
 - [Negative emotions, most commonly stress, were inversely correlated with clinical performance in some simulated or educational acute care settings](negative-emotions-inversely-correlated-performance-simulated-acute-care.md) — a broader claim this one bears on
-- [Self-assessment and expert evaluation scores correlate strongly on a suture exercise](sa-ee-strong-correlation-suture.md) — related
+- [First-year surgical trainees' self-assessment and expert scores correlate strongly on a suture exercise, though trainees score themselves about 2 points lower on average](sa-ee-strong-correlation-suture.md) — related
 - [Trainee surgeons' self-assessment scores are lower than expert evaluation scores on a suture exercise](sa-lower-than-ee-suture-scores.md) — related
 - [Trainees who overestimated themselves were rated less competent by the expert](overestimators-rated-less-competent.md) — related
 - [The relationship between assessment stress or anxiety and performance is inconsistent across studies](assessment-stress-performance-relationship-inconsistent.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment
-description: LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment
+title: "Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners"
+description: "Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners"
 id: llm-virtual-patient-realistic-interviews
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2025.151"
     title: "Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung. (2026). Metaverse-based objective structured clinical examinations: an exploratory approach to advancing clinical competency assessment. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.151"
     author: Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment
+# Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Integration of LLMs into virtual patient scenarios enabled realistic, context-sensitive medical interviews facilitating interactive dialogue between examinees and simulated patients. [→ Huh Yeon-Ju 2026](#huh-yeon-ju-2026)
+`q1 i?` The developers report that integrating LLMs into virtual patient scenarios enabled realistic, context-sensitive medical interviews with interactive dialogue; feedback from learners or examinees was not collected. [→ Huh Yeon-Ju 2026](#huh-yeon-ju-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung. (2026). Metaverse-based objective structured clinical examinations: an exploratory approach to advancing clinical competency assessment. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.151
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Prototype development phase of a developmental research study. Authors report that LLM-based conversational AI with a RAG framework using a vector database supported dynamic history taking with avatar-based virtual patients, generating contextually appropriate responses in real time while preserving scenario fidelity through predefined expert-reviewed case data.
+Prototype development phase of a developmental research study. Authors report that LLM-based conversational AI with a RAG framework using a vector database supported dynamic history taking with avatar-based virtual patients, generating contextually appropriate responses in real time while preserving scenario fidelity through predefined expert-reviewed case data. Formal usability testing was deferred to later studies.
 
 > "Integration of LLMs into virtual patient scenarios enabled realistic, context-sensitive medical interviews, facilitating interactive dialogue between examinees and simulated patients."
 

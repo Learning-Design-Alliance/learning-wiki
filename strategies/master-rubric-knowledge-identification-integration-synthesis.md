@@ -44,7 +44,6 @@ To generalize rubrics beyond one subject, the authors built a master rubric asse
 - [Rubric-graded diagram quality increased with the number of MBCL studies in the Immunology class, culminating in complex synthesis diagrams](../claims/mbcl-diagram-grades-increase-over-semester.md) [+W]
 - [Rubric-graded PowerPoint team presentations in all three biology courses showed learning gains in knowledge integration and synthesis](../claims/mbcl-presentations-show-deep-learning-gains.md) [+W]
 - [Repeated MBCL table-building activities across a semester corresponded to an overall increase in rubric-graded table quality in the Immunology class](../claims/mbcl-table-grades-increase-over-semester.md) [+W]
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](../claims/framework-scoring-high-consistency-physics.md) [+W]
 
 ## Related Strategies
 

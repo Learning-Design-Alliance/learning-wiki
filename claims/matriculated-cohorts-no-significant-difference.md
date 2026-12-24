@@ -47,4 +47,4 @@ Chi-square test comparing racial/ethnic distributions of the two matriculating c
 ## Related Claims
 - [Holistic rubric ranking was associated with slightly higher mean GPAs in the interview-invited pool than vGRE ranking, an untested descriptive difference](hr-ranking-iti-mean-gpas-slightly-higher.md) — related
 - [Ranking qualified applicants by a race-neutral holistic review rubric showed no significant racial/ethnic difference between the interview-invited and waitlisted pools](hr-rubric-ranking-no-racial-ethnic-difference-iti-wli.md) — related
-- [Ranking qualified applicants by verbal GRE produced a statistically significant racial/ethnic imbalance, with White/non-Hispanic applicants overrepresented in the interview-invited pool](vgre-ranking-white-overrepresented-iti-pool.md) — related
+- [When one physical therapy programme ranked qualified applicants by verbal GRE, White/non-Hispanic applicants were overrepresented among those invited to interview; under a holistic rubric the next year there was no significant imbalance](vgre-ranking-white-overrepresented-iti-pool.md) — related

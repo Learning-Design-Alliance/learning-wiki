@@ -64,7 +64,7 @@ Multiple linear regression on experimental-group data predicting practical test 
 
 
 ## Related Claims
-- [Preclass 3D digital simulation before hands-on carving produces significantly higher practical carving test scores than traditional instruction alone in dental morphology courses](3d-simulation-preclass-improves-carving-test-scores.md) — related
+- [Dental technology students randomised to extra preclass 3D digital modelling before hands-on carving scored higher on a practical carving test than students given traditional instruction only](3d-simulation-preclass-improves-carving-test-scores.md) — related
 - [Regression analysis identifies interest, platform stability, and academic standardization of resources as significant positive predictors of student satisfaction, while convenience, operational flexibility, section organization, and resource richness are not significant](interest-stability-standardization-predict-satisfaction.md) — related
 - [Semester grades correlate strongly with practical carving test scores (r = 0.775)](semester-grades-practical-test-correlation.md) — related
 - [Students' general interest in a lesson's subject is positively associated with their ratings of teaching quality](student-general-interest-bias-teaching-ratings.md) — related

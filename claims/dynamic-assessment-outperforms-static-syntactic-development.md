@@ -43,7 +43,7 @@ Two-group experiment with 60 male Iranian college-preparatory learners (aged 17-
 > "Table 7 reveals through the application of t-test, with 58 degree of freedom at 0.01% of significance. And the mean of experimental group (17.73) was more than the mean of control group (13.83)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The tables are mislabelled and one is impossible as printed: Table 6 gives the control group a minimum of 19 and a maximum of 10, and the post-test t-test appears under the caption for the pilot statistics. The surviving claim already says so.
 
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it

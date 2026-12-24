@@ -51,8 +51,8 @@ Independent t test comparing the flipped classroom group with the traditional co
 
 ## Related Claims
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
-- [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](chained-sdl-then-am-indirect-effect.md) — related
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation](chained-sdl-then-am-indirect-effect.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
 - [A four-month flipped classroom significantly improved Chinese college students' total English learning motivation versus traditional teaching](flipped-classroom-raises-total-english-motivation.md) — a broader claim this one bears on
 - [Autonomous learning motivation and intrinsic motivation significantly predict English scores](autonomous-intrinsic-motivation-predict-english-scores.md) — related

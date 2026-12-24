@@ -23,8 +23,8 @@ A 30-item Likert-scale assessment developed by Aldighrir Wafa Mohammed to measur
 
 ### Claims
 
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](../claims/multigroup-cfa-gender-invariance-partial.md) [~W]
-- [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](../claims/reliability-validity-evidence-generative-ai-teacher-scale.md) [+W]
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](../claims/multigroup-cfa-gender-invariance-partial.md) [~W]
+- [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](../claims/reliability-validity-evidence-generative-ai-teacher-scale.md) [+W]
 
 ## Related Products and Programmes
 

@@ -64,7 +64,7 @@ Authors' discussion of the LC-CUSUM results from the same simulation study, stat
 
 
 ## Related Claims
-- [LC-CUSUM trajectories showed progressive skill acquisition in both groups, with descriptive trends toward earlier competency in the mikoto arm](mikoto-lc-cusum-learning-curves.md) — related
+- [Colonoscopy trainees with and without mikoto simulator training both progressed along their learning curves; the simulator arm appeared to progress earlier, but its post-training completion rate was not significantly higher](mikoto-lc-cusum-learning-curves.md) — related
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [Procedure duration does not differ significantly between neonatologists and medical students in simulated preterm airway endoscopy](no-duration-difference-experts-students-endoscopy.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related

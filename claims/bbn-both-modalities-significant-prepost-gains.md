@@ -46,7 +46,7 @@ Quasi-experimental pre-test/post-test study of 267 medical students (129 fifth-y
 
 ## Related Claims
 - [Residents report increased comfort delivering bad news for specific clinical scenarios after simulation training](simulation-training-increases-comfort-specific-obgyn-scenarios.md) — related
-- [Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training](simulation-larger-emotional-communication-gains.md) — related
+- [Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy](simulation-larger-emotional-communication-gains.md) — related
 - [A 3-hour simulation-based breaking bad news curriculum improves OB/GYN residents' self-perceived preparedness to deliver bad news](simulation-breaking-bad-news-improves-obgyn-resident-self-perceived-preparedness.md) — related
 - [Mean self-efficacy scores significantly increased for comfort managing emergencies, resource knowledge, resource utilization, communication, oversedation management, and LAST management](significant-self-efficacy-gains-six-domains-hysteroscopy-simulation.md) — related
 - [Sixth-year simulation students reported higher post-training knowledge, competence, and comfort than fifth-year lecture students](simulation-cohort-higher-post-training-scores.md) — a narrower finding that bears on this claim

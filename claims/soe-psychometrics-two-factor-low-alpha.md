@@ -46,6 +46,6 @@ Exploratory principal component analysis, separate for PTA and RMM; "2 Faktoren 
 
 
 ## Related Claims
-- [Examiner effects on total SOE scores were significant for pure tone audiometry (p = 0.001) but not for rhinomanometry (p = 0.078)](soe-examiner-effects-pta-significant.md) — related
+- [In a structured oral ENT examination without examiner calibration, total scores differed between examiners for pure tone audiometry (p = 0.001) but not significantly for rhinomanometry (p = 0.078)](soe-examiner-effects-pta-significant.md) — related
 - [Total SOE scores did not differ significantly between the 2023 and 2024 cohorts for either format](soe-no-cohort-difference-2023-2024.md) — related
 - [A structured oral examination for pure tone audiometry and rhinomanometry was feasible, with high mean total scores (25.20 and 24.84 of 27 points) in a medical cohort](soe-high-mean-scores-pta-rmm.md) — related

@@ -46,6 +46,6 @@ Quasi-experimental comparison of 22 control and 19 experimental SFL students tak
 
 ## Related Claims
 - [Experimental-group test-takers agree that embedded questions helped them complete the tasks](embedded-questions-perceived-helpfulness.md) — related
-- [Embedded questions focused on recognizing feelings and appearing at the end of videos were ranked significantly less helpful](non-focalised-feelings-questions-ranked-lower.md) — related
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](non-focalised-feelings-questions-ranked-lower.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Most learners report that visual input helps them understand speakers](visual-input-helps-comprehension-perceptions.md) — related

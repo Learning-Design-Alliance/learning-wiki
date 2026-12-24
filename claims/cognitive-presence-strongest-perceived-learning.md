@@ -46,7 +46,7 @@ Random-effects meta-analysis of ten studies correlating each CoI presence with p
 
 ## Related Claims
 - [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with satisfaction, and social presence moderately (r = .447), with no significant differences among the three](presences-correlations-satisfaction.md) — related
-- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related
+- [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](three-presences-predict-performance-blended.md) — related
 - [Cognitive presence (r = .250) and social presence (r = .199) show small correlations with actual learning, with no significant differences among the three presences](cognitive-social-presence-small-correlation-actual-learning.md) — related
 - [Prior meta-analyses found social presence related to satisfaction (r = .56) and perceived learning (r = .51), and teaching presence related to perceived learning (r = .602) and satisfaction (r = .59)](prior-meta-analyses-social-teaching-presence-outcomes.md) — related
 - [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — related

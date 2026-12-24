@@ -51,5 +51,5 @@ Feasibility analysis using module export data in the pilot RCT: mean active logi
 - [Middle school students used BrainPOP ESL far more than high school students and reported more positive experiences with the tool](brainpop-middle-school-more-engaged-than-high-school.md) — related
 - [Exploratory ITT analyses showed small to medium negative effect estimates favoring control on confidence, hope, self-stigma, and personal recovery](story-mine-negative-exploratory-effects.md) — related
 - [Excluding two participants in acute crisis reduced the negative effect estimates to very small or small](story-mine-sensitivity-crisis-exclusion.md) — related
-- [Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins](proactive-engagement-support-logins.md) — related
+- [In a video mentoring program for dialysis patients, sessions preceded by a staff walkthrough call ended in successful logins, with no comparison group](proactive-engagement-support-logins.md) — related
 - [Older adults logged into the platform significantly more often than young-old adults during the intervention week](epa-coach-usage-logins-older-adults.md) — related

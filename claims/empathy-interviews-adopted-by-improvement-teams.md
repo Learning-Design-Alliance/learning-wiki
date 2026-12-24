@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Empathy interviews became a widely adopted data-gathering technique for understanding stakeholder perspectives on problems
-description: Empathy interviews became a widely adopted data-gathering technique for understanding stakeholder perspectives on problems
+title: "Some district improvement teams took up empathy interviews as a regular way to learn how teachers and students see a problem"
+description: "Some district improvement teams took up empathy interviews as a regular way to learn how teachers and students see a problem"
 id: empathy-interviews-adopted-by-improvement-teams
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED616075"
     title: "Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075"
     author: Bugler, D.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Empathy interviews became a widely adopted data-gathering technique for understanding stakeholder perspectives on problems
+# Some district improvement teams took up empathy interviews as a regular way to learn how teachers and students see a problem
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` District teams reported that empathy interviews with teachers and students transformed how they gathered data about problems. [→ Bugler 2021](#bugler-2021)
+`q1 i?` For some districts, empathy interviews with teachers and other stakeholders transformed how staff approached understanding a problem. [→ Bugler 2021](#bugler-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Participants reported learning empathy interviews at an early convening and adopting them broadly, including during COVID to learn why students were not logging into class and why students earned Ds and Fs. Perceptions from interviews; no effect size.
+Teams learned empathy interviews at an early convening, and the brief gives examples of single districts using them, including during COVID to learn why students were not logging into class and why students earned Ds and Fs. Perceptions from interviews; no effect size.
 
 > ""Before, we had never even heard of empathy interviews," said one team member. "Now, empathy interviews are always something that comes up as a potential way to gather data.""
 

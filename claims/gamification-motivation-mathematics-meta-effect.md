@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)
-description: Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)
+title: "Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies"
+description: "Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies"
 id: gamification-motivation-mathematics-meta-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)
+# Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Across 11 studies with 29 effect sizes, gamified instruction significantly increased motivation relative to traditional instruction, g = .383, 95% CI [.11, .66], p = .0218. [→ Ratinho 2026](#ratinho-2026)
+`q3 i1` Across 11 studies with 29 effect sizes, motivation was significantly higher with gamified than with traditional instruction, g = .383, 95% CI [.11, .66], p = .0218. [→ Ratinho 2026](#ratinho-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ratinho, E., Figueiredo, M., Estêvão, D., Faísca, L., & Martins, C. (2026). G
 
 `q3 · i1` · `quant-synthesis · r2`
 
-Meta-analysis of 29 effect sizes from 11 studies using a three-level CHE model with RVE and CR2 adjustment, comparing gamified groups (n = 1262) with traditional method groups (n = 1013) in mathematics. The model "yielding a moderate effect of (g =.383" with a significant p = .0218. A positive effect size reflects greater motivation in the gamified group.
+Meta-analysis of 29 effect sizes from 11 studies using a three-level CHE model with RVE and CR2 adjustment, comparing gamified groups (n = 1262) with traditional method groups (n = 1013) in mathematics. The model "yielding a moderate effect of (g =.383" with a significant p = .0218. A positive effect size reflects greater motivation in the gamified group. The review reports that most of its studies used quasi-experimental designs, and only post-test scores were pooled.
 
 > "The estimated effect of gamification on students’ motivation was statistically significant, yielding a moderate effect of (g =.383, SE =.140, 95% CI [.11,.66], df = 9.41, p =.0218 ). This comparison involved gamified groups ( n = 1262) with traditional method groups ( n = 1013)"
 

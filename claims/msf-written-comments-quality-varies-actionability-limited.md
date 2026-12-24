@@ -64,7 +64,7 @@ Narrative review reporting Canavan et al's analysis of phrases in written MSF fe
 - [More specific and actionable (relevant) feedback is weakly negatively associated with quantitative ratings (β = −0.09)](feedback-relevance-negative-rating-association.md) — related
 - [Form nudges made narrative comments more balanced and more actionable](nudges-balance-actionable-comments.md) — a narrower finding that bears on this claim
 - [Performance on standardized academic metrics did not predict future need for remediation, while atypical workplace assessment characteristics such as ambiguous or negative comments did](academic-metrics-not-predict-remediation-need.md) — related
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — a narrower finding that bears on this claim
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — a narrower finding that bears on this claim
 - [Formal progress-reporting milestones showed limited value as feedback enactments in the studies examined](formal-progress-reporting-milestones-limited-feedback-value.md) — related
 - [Feedback in the same 28 registrars' e-portfolios was rated better than in their paper portfolios a year earlier on general behaviour, alignment with learning outcomes, less hearsay and acknowledgement, with no comparison group](eportfolio-feedback-quality-better-than-paper.md) — related
 - [Passive methods remain predominant in classrooms despite being considered less effective for learning](passive-methods-remain-predominant-classrooms.md) — related

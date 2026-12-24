@@ -45,5 +45,5 @@ Descriptive comparison of self-reported attention and participation items from t
 
 ## Related Claims
 - Secondary students perceive a technology-mediated Story-Based Learning session positively, with all SBL evaluation items above the scale midpoint — related
-- [Scaffolded ill-structured tasks elicit a higher proportion of solution-evaluation (P4) turns and a lower proportion of problem-solving (P3) turns than non-scaffolded tasks](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
+- [Engineering groups devoted a larger share of talk to evaluating solutions, and a smaller share to solving, on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
 - [In the P3 pharmacoeconomics cohort, virtual TBL students scored significantly higher than face-to-face TBL students on iRATs, tRATs, tAPPs, summative exams, and total course scores](p3-virtual-tbl-higher-all-assessments.md) — related

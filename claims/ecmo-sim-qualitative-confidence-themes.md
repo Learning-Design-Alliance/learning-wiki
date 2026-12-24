@@ -47,7 +47,7 @@ Qualitative arm: 4 focus groups conducted January–August 2022, including 2 tra
 ## Related Claims
 - [Descriptive pre/post survey results show trainees shifted toward agreement on ECMO knowledge and role items after team-based simulation training](ecmo-sim-descriptive-prepost-survey-shift.md) — related
 - [Peer evaluators could not assess training impact because trainee rotation gave them no recollection of working with trainees both before and after simulation](ecmo-sim-peer-evaluator-rotation-flaw.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Faculty focus groups identified perceived benefits in teamwork, time management, communication, critical thinking, active learning, and confidence, alongside drawbacks](faculty-focus-group-gamification-themes.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching](slpts-focus-group-three-themes.md) — related

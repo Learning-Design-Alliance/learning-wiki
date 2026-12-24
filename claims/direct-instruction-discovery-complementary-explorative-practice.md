@@ -48,7 +48,7 @@ In practice this means [structuring varied exercises so that repetitive practice
 
 ## Related Claims
 
-- [Empirical case of martial arts instruction grounds the argument that practice can support discovery](martial-arts-instruction-case-practice-discovery.md) — related
+- [In a taiji teaching case, directed repetition of a movement led up to a student's own discovery of the principle behind it](martial-arts-instruction-case-practice-discovery.md) — related
 - [Strong guidance and repetition may be needed to discover what cannot be told (Trninic's martial arts case)](repetition-guided-discovery-martial-arts-case.md) — possibly the same claim (merge candidate)
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related

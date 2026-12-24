@@ -109,7 +109,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences](../claims/greek-school-interdisciplinarity-gap.md) [~W]
 - [Students show consistent sub-level MSS assignments across Physics and Chemistry disciplinary scenarios, supporting MSS as a discipline-independent construct](../claims/mss-consistent-across-disciplinary-contexts.md) [~M]
 - [The universality of a single computational thinking framework is problematic when applying it to a different context](../claims/ct-framework-universality-problematic-across-contexts.md) [~W]
-- [First-semester students were highly satisfied with the clinical impulses and most supported maintaining and extending the concept](../claims/high-student-support-clinical-impulses.md) [+W] — attached 2026-12-17 from Steiner Robert-Patrick et al. (2026), which proposed "Introduce vertical integration gradually by incorporating clinical elements such as early clinical exposure into the preclinical curriculum".
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): builds instruction around a shared rich scenario; this pattern draws its scenarios from a partner discipline and extends the context to groups, labs and assessment.

@@ -48,5 +48,5 @@ Post-learning ANOVA of flow experience across the three groups found significant
 - [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](gaier-higher-achievement-lab-safety.md) — related
 - [The gamified AIER group showed higher learning motivation than the traditional instruction group](gaier-higher-motivation-lab-safety.md) — related
 - [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](gaier-unique-competition-feedback-emotion-behaviors.md) — related
-- [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
+- [Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
 - [Both robot-based groups showed stronger problem-solving tendency than the traditional instruction group](gaier-stronger-problem-solving-tendency.md) — related

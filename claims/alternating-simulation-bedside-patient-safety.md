@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety
-description: Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety
+title: "One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients"
+description: "One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients"
 id: alternating-simulation-bedside-patient-safety
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety
+# One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In the integrated mode, students performed less invasive physical examination items on real patients and practiced items patients may reject, such as palpation or percussion, on medical or virtual simulation systems. [→ Yang et al. 2018](#yang-et-al-2018)
+`q1 i?` In the integrated mode, students performed less harmful physical examination items on real patients and practiced items patients may reject, such as palpation or percussion, and invasive procedures, such as bone marrow aspiration, on simulators. [→ Yang et al. 2018](#yang-et-al-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jing Yang, Si-min Huang, Ze-jian Li, Lie Feng & Chun-ting Lu. (2018). Integratin
 
 `q1 · i?` · `causal · r1`
 
-Descriptive account of the observation group's teaching procedure: students take histories and perform cooperative PE items in the ward, then practice rejected or invasive items, such as bone marrow aspiration, on simulators with immediate graphic-analysis feedback.
+Descriptive account of the observation group's teaching procedure: students take histories and perform cooperative PE items in the ward, then practice rejected or invasive items, such as bone marrow aspiration, on simulators. The authors say this ensures patient safety, but they did not measure it.
 
 > "for those examinations that the patients may reject the demonstration or performance of, such as palpation or percussion of the lung, the heart, or abdomen, the students were directed to the clinical skills comprehensive training center to practice those items on the medical or virtual simulation teaching system"
 

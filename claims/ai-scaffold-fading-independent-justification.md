@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design
-description: Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design
+title: "Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away"
+description: "Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away"
 id: ai-scaffold-fading-independent-justification
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11858-026-01816-1"
     title: "Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders. (2026). How generative AI guided-professional development supports teachers' engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM–Mathematics Education. https://doi.org/10.1007/s11858-026-01816-1"
     author: Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design
+# Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Early modules provided explicit guidance while later modules asked teachers to justify and generalize without hints, which teachers experienced as a coach fading away. [→ Ali Bicer 2026](#ali-bicer-2026)
+`q1 i?` Early modules provided explicit guidance while later modules asked teachers to justify and generalize without hints, which teachers experienced as a coach fading away. [→ Ali Bicer 2026](#ali-bicer-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders. (2026). How generative AI guided-professional development supports teachers' engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM–Mathematics Education. https://doi.org/10.1007/s11858-026-01816-1
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interview data on the module progression; teachers described a "live progression" from guided prompts early to independent justification and generalization in later modules, supporting CK engagement.
+Interviews with eight Grade 5 and 6 teachers who completed all ten modules; independent performance was not tested. Teachers described a "live progression" from guided prompts early to independent justification and generalization in later modules, supporting CK engagement.
 
 > "Teacher F explained, "At the start, AI held my hand a bit, but by Module 8, it asked me to justify and generalize without hints. It was like having a coach fade away.""
 

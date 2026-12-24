@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Forgetting after repetitive practice is extremely rapid, appearing within roughly 3–5 minutes after training ends
-description: Forgetting after repetitive practice is extremely rapid, appearing within roughly 3–5 minutes after training ends
+title: "After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting"
+description: "After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting"
 id: rapid-forgetting-after-repetitive-practice
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-021-00109-4"
     title: "Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright. (2021). Improving online and offline gain from repetitive practice using anodal tDCS at dorsal premotor cortex. npj Science of Learning 6:31. https://doi.org/10.1038/s41539-021-00109-4"
     author: Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Forgetting after repetitive practice is extremely rapid, appearing within roughly 3–5 minutes after training ends
+# After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Performance (total time) deteriorated markedly in the RP-sham condition at the post-immediate test administered after approximately 3–5 min, suggesting very rapid forgetting following RP. [→ Taewon Kim 2021](#taewon-kim-2021)
+`q1 i?` Performance (total time) deteriorated markedly in the RP-sham condition at the post-immediate test administered after approximately 3–5 min, suggesting very rapid forgetting following RP. [→ Taewon Kim 2021](#taewon-kim-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Taewon Kim, John J. Buchanan, Jessica A. Bernard and David L. Wright. (2021). Improving online and offline gain from repetitive practice using anodal tDCS at dorsal premotor cortex. npj Science of Learning 6:31. https://doi.org/10.1038/s41539-021-00109-4
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Observational finding from the post-immediate test, which occurred after about 3–5 min used to remove tDCS electrodes and complete a questionnaire; the authors note a similar increase in total time across this interval in two other recent papers including the RP-S condition.
 

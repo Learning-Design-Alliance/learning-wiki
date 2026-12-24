@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1391-z"
     title: "Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z"
     author: Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Cronbach's alpha was 0.75 for the Fresno test, 0.63 for the Berlin test, and 0.13 for the ACE test in the same group at the same time point. [→ Buljan Ivan 2018](#buljan-ivan-2018)
+`q2 i?` Cronbach's alpha was 0.75 for the Fresno test, 0.63 for the Berlin test, and 0.13 for the ACE test in the same group at the same time point. [→ Buljan Ivan 2018](#buljan-ivan-2018)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Buljan Ivan, Jerončić Ana, Malički Mario, Marušić Matko, Marušić Ana. (2018). How to choose an evidence-based medicine knowledge test for medical students? Comparison of three knowledge measures. BMC Medical Education. https://doi.org/10.1186/s12909-018-1391-z
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Internal-consistency analysis of post-test scores in the EBM group; the authors note dichotomous items may underestimate alpha but the very low value points to heterogeneous items on the ACE scale.
 

@@ -66,9 +66,9 @@ Meta-analysis pooling 5 RCTs (n=190) on satisfaction with instructional content 
 ## Related Claims
 - [VR teaching yields significantly higher clinical operation scores than traditional teaching in orthopedic education](vr-higher-clinical-operation-scores.md) — related
 - [VR teaching yields significantly higher knowledge scores than traditional teaching in orthopedic education](vr-higher-knowledge-scores-orthopedics.md) — related
-- [VR-based teaching improves clinical understanding and clinical thinking ability more than traditional teaching](vr-clinical-understanding-thinking.md) — related
-- [VR-based teaching yields significantly higher operative design scores than traditional teaching](vr-higher-operative-design-scores.md) — related
-- [VR-based teaching yields significantly higher initiative ability than traditional teaching](vr-higher-initiative-ability.md) — related
+- [VR-based teaching improves clinical understanding and clinical thinking ability more than traditional teaching in orthopedic education](vr-clinical-understanding-thinking.md) — related
+- [VR-based teaching yields significantly higher operative design scores than traditional teaching in orthopedic education](vr-higher-operative-design-scores.md) — related
+- [VR-based teaching yields significantly higher initiative ability than traditional teaching in orthopedic education](vr-higher-initiative-ability.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [Student satisfaction with telemedicine ultrasound teaching is similar to traditional teaching, and distance formats are widely accepted by students](telemedicine-teaching-student-satisfaction-acceptance.md) — related

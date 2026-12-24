@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement
-description: Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement
+title: "Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement"
+description: "Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement"
 id: intrinsic-value-predicts-four-engagement-dimensions
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.1007/s41979-026-00193-4"
     title: "Gladstone, J. R., & Beymer, P. N. (2026). From Motivation to Engagement: Examining Situated Expectancy-Value Constructs in Relation to Undergraduate STEM Engagement. Journal for STEM Education Research. https://doi.org/10.1007/s41979-026-00193-4"
     author: "Gladstone, J. R., & Beymer, P. N."
-    q: 3
+    q: 2
     i: 3
     kind: associational
     rigour: 2
 ---
 
-# Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement
+# Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Intrinsic value significantly positively predicted behavioral (β = 0.24–0.29), emotional (β = 0.57–0.64), social (marginal), and agentic engagement (β = 0.31–0.38), and was the most consistent motivation predictor across models. [→ Gladstone 2026](#gladstone-2026)
-`q3 i?` Intrinsic value was not statistically significantly associated with cognitive engagement when controlling for other motivation variables. [→ Gladstone 2026](#gladstone-2026)
+`q2 i3` Intrinsic value significantly positively predicted behavioral (β = 0.24–0.29), emotional (β = 0.57–0.64), social (β = 0.17–0.19, p = .046–.076, so not significant in every model), and agentic engagement (β = 0.31–0.38), and was the most consistent motivation predictor across models. [→ Gladstone 2026](#gladstone-2026)
+`q2 i?` Intrinsic value was not statistically significantly associated with cognitive engagement when controlling for other motivation variables. [→ Gladstone 2026](#gladstone-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Gladstone, J. R., & Beymer, P. N. (2026). From Motivation to Engagement: Examining Situated Expectancy-Value Constructs in Relation to Undergraduate STEM Engagement. Journal for STEM Education Research. https://doi.org/10.1007/s41979-026-00193-4
 
-`q3 · i3` · `associational · r2`
+`q2 · i3` · `associational · r2`
 
-In the four path models (N = 247), intrinsic value predicted emotional engagement with the largest coefficients ("β = 0.57–0.64, p < .001"), plus behavioral, social and agentic engagement; the discussion reports intrinsic value was not significantly related to cognitive engagement.
+In the four path models (N = 247), intrinsic value predicted emotional engagement with the largest coefficients ("β = 0.57–0.64, p < .001"), plus behavioral and agentic engagement, with social engagement significant in only some models; all measures were self-reports; the discussion reports intrinsic value was not significantly related to cognitive engagement.
 
 > "Those who reported high intrinsic value also reported high behavioral (β = 0.24–0.29, p < .01), emotional (β = 0.57–0.64, p < .001), social (β = 0.17–0.19, p = .046 − .076) and agentic engagement (β = 0.31–0.38, p < .001)."
 

@@ -64,5 +64,5 @@ Lexical category analysis of the proof-reading task. Estimates for nouns and adj
 
 
 ## Related Claims
-- [Word difficulty varies: short familiar-format words are easiest and abstract words hardest](word-difficulty-varies-across-target-words.md) — related
+- [Difficult English nouns differed widely in how well seventh-graders learned them: a three-letter word with an easy meaning was learned best, and revelry and raffle least](word-difficulty-varies-across-target-words.md) — related
 - [Students were more overconfident about a proof-reading task on computer than on paper, but not about a cloze task](more-overconfidence-in-computer-proof-reading-than-paper.md) — related

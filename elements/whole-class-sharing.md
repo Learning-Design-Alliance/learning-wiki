@@ -56,7 +56,7 @@ Whole-class sharing supports learning by requiring learners to articulate and or
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Textual evidence for interpretive claims appeared in whole-class discussion but students struggled to reason about why evidence supported claims](../claims/evidence-in-discussion-but-reasoning-struggle.md) [-W]
-- [Student proportion of words spoken in whole-class talk increased in both dose groups after VSDR](../claims/vsdr-increased-student-talk-proportion.md) [+W]
+- [Students' share of words in whole-class talk was higher after VSDR in both dose groups, although high-dose students spoke fewer words in total](../claims/vsdr-increased-student-talk-proportion.md) [+W]
 
 ## Related Elements
 - [Peer Discussion](peer-discussion.md) — the small-group phase that generates the ideas sharing makes public

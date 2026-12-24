@@ -42,7 +42,6 @@ The article presents its curricular redesign as a transferable framework: pharma
 
 ### Claims
 - [Integrated Curriculum Higher Item Difficulty](../claims/integrated-curriculum-higher-item-difficulty.md) [+M]
-- [Gq Pharmacology Satisfaction Upward Trend](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+M]
 
 ## Patterns Used
 - [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): Distributing pharmacology content across organ-system courses over 15 months, integrated with other basic and clinical sciences and delivered through collaborative case-based sessions

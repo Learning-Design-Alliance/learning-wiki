@@ -43,7 +43,6 @@ Participants suggested integrating VEGA at the class level: "it can be integrate
 - [Students perceived VEGA's on-demand vignette generation as compensating for limited clinical practicum opportunities](../claims/vega-unlimited-vignettes-compensate-practicum.md) [+W]
 - [Preliminary survey found VEGA's cases, items, and feedback easy to understand, with all ratings between 3 and 4 on a 4-point scale](../claims/vega-preliminary-survey-comprehensibility.md) [+W]
 - [Nursing students rated VEGA's overall usability at 3.62 ± 1.04 on the MARS, with information the highest domain (4.25 ± 0.87) and engagement the lowest (3.40 ± 1.09)](../claims/vega-mars-usability-pilot.md) [+W]
-- [Expert review established content validity of VEGA's generated content, with I-CVIs of 0.83–1.00 and S-CVI/Ave of 0.96](../claims/vega-content-validity-cvi.md) [+W]
 
 ## Related Strategies
 - 

@@ -69,4 +69,4 @@ Interaction analysis for the additional-material outcome in the same trial. The 
 - [Lectures and small-group peer teaching did not augment ECG examination performance compared with self-directed learning](teaching-format-did-not-augment-examination-performance.md) — related
 - [Peer teaching and lectures increase learning effort: peer teaching more than quadruples the odds of over two hours weekly ECG self-study versus self-directed learning](teaching-intensity-increases-learning-effort.md) — related
 - [Summative examinations quadruple the odds of students spending more than two hours per week on voluntary ECG self-study](summative-assessment-increases-self-study-time.md) — related
-- [Summative examinations increase the odds of correctly identifying at least three of five ECG diagnoses about five-fold compared with formative examinations](summative-assessment-increases-ecg-diagnosis-odds.md) — related
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — related

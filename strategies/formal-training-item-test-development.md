@@ -38,8 +38,8 @@ The article recommends that test developers such as course directors and instruc
 
 ## Claims
 
-- [Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images](../claims/sensitivity-review-item-flaws-unclear-images.md) [+M]
-- [Statistically significant DIF appears in 20%, 15%, and 11% of items on anatomy, histology, and physiology preclinical exams respectively](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
+- [Expert review found that most exam items flagged for differential functioning by sex or race were poorly written or had unclear images](../claims/sensitivity-review-item-flaws-unclear-images.md) [+M]
+- [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items functioned differently by sex or race](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
 - [Race-related DIF favoring white students was found in all three courses, most frequently in histology (approximately 13% of items)](../claims/race-dif-favoring-white-students.md) [+M]
 - [Sex-related DIF favoring male students was found in all three courses, most frequently in anatomy (14% of items)](../claims/sex-dif-favoring-males-preclinical.md) [+M]
 - [The most frequent formal flaw was an unfocused stem (IWF 13, 31.13% of items), usually from indefinite-article wording, though instructors judged such items still usable](../claims/iwf13-unfocused-stem-indefinite-article.md) [+M]

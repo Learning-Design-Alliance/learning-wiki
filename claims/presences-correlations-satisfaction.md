@@ -47,7 +47,7 @@ Meta-analytic subgroup of ten studies correlating each presence with satisfactio
 ## Related Claims
 - [Cognitive presence is strongly correlated with perceived learning (r = .663), significantly more so than social presence (r = .432) and teaching presence (r = .392)](cognitive-presence-strongest-perceived-learning.md) — related
 - [Higher social presence is strongly positively correlated with e-learning satisfaction](social-presence-positive-e-learning-satisfaction.md) — related
-- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related
+- [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](three-presences-predict-performance-blended.md) — related
 - [Prior meta-analyses found social presence related to satisfaction (r = .56) and perceived learning (r = .51), and teaching presence related to perceived learning (r = .602) and satisfaction (r = .59)](prior-meta-analyses-social-teaching-presence-outcomes.md) — related
 - [Prior meta-analyses reported strong positive correlations of social presence and teaching presence with student satisfaction, and lower satisfaction in webinars than face-to-face courses](prior-presence-satisfaction-meta-analyses.md) — related
 - [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — related

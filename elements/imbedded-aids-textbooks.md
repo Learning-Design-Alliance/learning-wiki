@@ -41,8 +41,8 @@ A proposed major modification summarized as "to put a teacher in every textbook 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.](../claims/embedded-aids-are-acceptable-to-students-and-teachers.md) [+W]
-- [Textual material treated with embedded aids produced 10-15% higher reading comprehension scores than conventional text, statistically significant at the .01 level, in a science-material study with approximately 200 tenth graders across three schools.](../claims/embedded-aids-improve-reading-comprehension.md) [+W]
+- [Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas](../claims/embedded-aids-are-acceptable-to-students-and-teachers.md) [+W]
+- [Embedded text aids went with 10-15% higher comprehension scores in a chemistry-text study of about 200 tenth graders, but a larger social studies replication found no significant difference](../claims/embedded-aids-improve-reading-comprehension.md) [+W]
 
 ## Related Elements
 

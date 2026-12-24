@@ -67,6 +67,6 @@ The review reports a discourse-analytic study of student HCP and SP interactions
 ## Related Claims
 - [Evidence on simulated patients versus peer role play is mixed: equal competence in one randomised trial, higher skills and satisfaction for SPs in others](sp-versus-peer-role-play-mixed.md) — related
 - [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
-- [Recurring movements between professional (in-role) and educational (out-of-role) contexts during simulation are important for simulator training to fulfil its pedagogical potential](role-shifts-between-professional-and-educational-contexts.md) — related
+- [In maritime simulator training, instructors moved between in-role corrections and out-of-role explanations, which the authors conclude is important to its pedagogical value](role-shifts-between-professional-and-educational-contexts.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [The simulation-versus-real closed-loop communication gap suggests a Hawthorne effect, and real-life CLC may differ from textbook CLC](hawthorne-effect-clc-simulation-gap.md) — a narrower finding that bears on this claim

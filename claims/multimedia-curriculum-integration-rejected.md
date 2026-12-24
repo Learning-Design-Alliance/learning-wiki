@@ -45,5 +45,4 @@ Questionnaire data on the third research question, whether the application could
 
 
 ## Related Claims
-- [Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use](attitudes-after-one-supervised-use.md) — related
-- [The author reports clear evidence that multimedia application supported vocabulary acquisition development among Chinese EFL learners over one semester](multimedia-vocabulary-effectiveness-reported.md) — related
+- [Chinese college freshmen rated a multimedia vocabulary program favourably, but 80% did not agree to integrating it into their curriculum](attitudes-after-one-supervised-use.md) — related

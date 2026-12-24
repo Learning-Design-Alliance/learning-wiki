@@ -39,7 +39,7 @@ Because the study's experimental condition packaged AI feedback and VR contextua
 ## Claims
 
 - [An AI–VR enhanced flipped classroom improves English achievement in primary EFL learners more than a traditional video-based flipped classroom](../claims/ai-vr-flipped-classroom-achievement-gains.md) [~W]
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](../claims/vr-acupuncture-confounded-comparison.md) [~W]
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](../claims/vr-acupuncture-confounded-comparison.md) [~W]
 
 ## Related Strategies
 

@@ -24,7 +24,7 @@ A self-administered 53-item knowledge, attitudes, and practices questionnaire fo
 ### Claims
 
 - [Pre-hospital practitioners in Qatar correctly identified overt sepsis (79.2%) far more often than they correctly determined sepsis was absent in an ambiguous scenario (33.5%)](../claims/qatar-prehospital-sepsis-scenario-accuracy-overt-vs-absent.md) [+W]
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](../claims/confidence-competence-gap-sepsis-recognition.md) [+W]
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](../claims/confidence-competence-gap-sepsis-recognition.md) [+W]
 
 ## Related Products and Programmes
 -

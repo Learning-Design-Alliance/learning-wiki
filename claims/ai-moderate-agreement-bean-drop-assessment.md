@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI agreement with expert evaluators is moderate for the bean drop exercise, lower than for peg transfer
-description: AI agreement with expert evaluators is moderate for the bean drop exercise, lower than for peg transfer
+title: "AI agreement with expert evaluators on time-based pass/fail is moderate for the bean drop exercise, lower than for peg transfer"
+description: "AI agreement with expert evaluators on time-based pass/fail is moderate for the bean drop exercise, lower than for peg transfer"
 id: ai-moderate-agreement-bean-drop-assessment
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# AI agreement with expert evaluators is moderate for the bean drop exercise, lower than for peg transfer
+# AI agreement with expert evaluators on time-based pass/fail is moderate for the bean drop exercise, lower than for peg transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -39,7 +39,7 @@ Belmar Francisca, Gaete María Inés, Escalona Gabriel, Carnier Martín, Durán 
 
 `q2 · i?` · `design · r2`
 
-Agreement analysis on 64 randomly selected bean drop test videos not used in training, comparing AI pass/fail categorizations against expert evaluators using Cohen's Kappa. The study reports "a 79.69% agreement" and kappa 0.59.
+Agreement analysis on 64 randomly selected bean drop test videos not used in training, comparing AI pass/fail categorizations against expert evaluators using Cohen's Kappa. Pass or fail rested on completion time only (under 24 seconds); dropped objects were not counted because the algorithm labelled them unreliably. The study reports "a 79.69% agreement" and kappa 0.59.
 
 > "Meanwhile, for the bean drop, a 79.69% agreement with expert evaluators was observed, with a Cohen’s Kappa coefficient of 0.59, which means the algorithm has a moderate agreement with the current gold standard"
 
@@ -47,7 +47,7 @@ Agreement analysis on 64 randomly selected bean drop test videos not used in tra
 
 
 ## Related Claims
-- [An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos](ai-almost-perfect-agreement-peg-transfer-assessment.md) — related
+- [An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos](ai-almost-perfect-agreement-peg-transfer-assessment.md) — related
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
 - [NLP models in LA studies typically reach moderate agreement (mean Cohen's kappa 0.54) and mean accuracy 0.79, with deep learning models outperforming others in most studies from 2021 onward](nlp-la-performance-kappa-accuracy-benchmarks.md) — a broader claim this one bears on
 - [Flashcard G-coefficient indicated almost perfect agreement (91%) in the quiz group but only moderate agreement (47%) in the study-quiz group](flashcard-g-coefficient-agreement.md) — related

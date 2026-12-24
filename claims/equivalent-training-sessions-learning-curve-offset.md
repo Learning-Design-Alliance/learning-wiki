@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training
-description: A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training
+title: "A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups"
+description: "A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups"
 id: equivalent-training-sessions-learning-curve-offset
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training
+# A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,12 +37,12 @@ Cooper Natalia, Millela Ferdinando, Cant Iain, White Mark D., Meyer Georg. (2021
 
 `q2 · i?` · `causal · r2`
 
-Numerical curve-fitting and bootstrapping analysis (10000 resamples) of the real-task completion times, fitting exponential decay functions with shared parameters and per-group x-offsets. The article reports mean x-offsets of 1.10 (RO), 0.554 (NC) and 0.1735 (ATV) with 95% confidence intervals.
+Numerical curve-fitting and bootstrapping analysis (10000 resamples) of the real-task completion times, fitting exponential decay functions with shared parameters and per-group x-offsets. The article reports mean x-offsets of 1.10 (RO), 0.554 (NC) and 0.1735 (ATV) with 95% confidence intervals; the printed offsets for RO and NC differ by about 0.55, not the 0.37 the text states. In the mixed ANOVA on the same completion times, neither the main effect of training group (p = 0.284) nor the group-by-trial interaction (p = 0.081) was significant.
 
 > "The relative differences in the x0 parameter mean that conventional VR training (NC) is equivalent to 0.37 'training sessions' on a real tyre while the augmented (ATV) VR training provides gains that are equivalent to 0.93 real tyre changes (Fig 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Internal inconsistency: conventional VR is said to equal 0.37 real sessions, but the printed offsets (1.10 and 0.554) differ by 0.55. A Mann-Whitney test is reported as t(26).
 
 ## Related Claims
 - [The augmented-cues VR group made significantly fewer real-task error penalties than the conventional-cues VR group](atv-fewer-error-penalties-than-nc.md) — related

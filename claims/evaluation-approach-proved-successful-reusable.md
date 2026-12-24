@@ -45,4 +45,4 @@ Authors' assessment of their own case study, as stated in the abstract: the appr
 
 
 ## Related Claims
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](student-modules-online-use-cmooc-reuse.md) — related
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](student-modules-online-use-cmooc-reuse.md) — related

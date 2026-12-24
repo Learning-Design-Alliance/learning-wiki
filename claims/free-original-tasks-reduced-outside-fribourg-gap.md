@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Free additional original tasks of the type 'concentrated and careful work' in all languages further reduced the gap between German-speaking candidates and French-speaking candidates from outside Fribourg to 0.24"
-description: "Free additional original tasks of the type 'concentrated and careful work' in all languages further reduced the gap between German-speaking candidates and French-speaking candidates from outside Fribourg to 0.24"
+title: "After free additional original practice tasks were released in all test languages, the aptitude-test gap between German-speaking candidates and French-speaking candidates from outside Fribourg narrowed from 0.39 to 0.24"
+description: "After free additional original practice tasks were released in all test languages, the aptitude-test gap between German-speaking candidates and French-speaking candidates from outside Fribourg narrowed from 0.39 to 0.24"
 id: free-original-tasks-reduced-outside-fribourg-gap
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Free additional original tasks of the type 'concentrated and careful work' in all languages further reduced the gap between German-speaking candidates and French-speaking candidates from outside Fribourg to 0.24
+# After free additional original practice tasks were released in all test languages, the aptitude-test gap between German-speaking candidates and French-speaking candidates from outside Fribourg narrowed from 0.39 to 0.24
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After Intervention 2 (2023), the mean difference between German-speaking candidates and French-speaking candidates from outside Fribourg was further reduced to 0.24, and the Fribourg French group's difference was 0.03. [→ Klumb Petra L. 2024](#klumb-petra-l-2024)
+`q2 i?` After Intervention 2 (2023), the mean difference between German-speaking candidates and French-speaking candidates from outside Fribourg was 0.24, down from 0.39 the year before, and the Fribourg French group's difference was 0.03, down from 0.05. [→ Klumb Petra L. 2024](#klumb-petra-l-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Klumb Petra L., Spicher Benjamin. (2024). Test preparation breeds success: Two q
 
 `q2 · i?` · `causal · r2`
 
-Population-level interrupted time-series analysis of EMS z-scores across six cohorts. After the 2023 release of free additional original tasks in all languages, mean differences were "0.24 for fo, and 0.03 for ffr". These are mean differences in z-scores; the article prints no standardized effect size value for this contrast.
+Population-level interrupted time-series analysis of EMS z-scores across six cohorts. After the 2023 release of free additional original tasks in all languages, mean differences were "0.24 for fo, and 0.03 for ffr". The step rests on one cohort after the release (142 French-speaking candidates from outside Fribourg) and no group went without the tasks. These are mean differences in z-scores; the article prints no standardized effect size value for this contrast.
 
 > "After Intervention 2, scores of both French-speaking groups further converged with those of the German-speaking group. The mean differences were 0.24 for fo, and 0.03 for ffr."
 

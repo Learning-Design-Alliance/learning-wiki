@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios
-description: High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios
+title: "High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies"
+description: "High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies"
 id: hfs-teamwork-communication-narrative-synthesis
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios
+# High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review's narrative synthesis reports significantly improved team collaboration, communication and leadership, with higher teamwork scores among simulation-trained participants. [→ VJ Dhanya 2026](#vj-dhanya-2026)
+`q2 i?` The review's narrative synthesis reports better team collaboration, communication and leadership, with higher teamwork scores, among simulation-trained participants; the evidence was rated low certainty. [→ VJ Dhanya 2026](#vj-dhanya-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ VJ Dhanya, Das Sasmita, Choudhury Jasashree, Jena Sumitra, Iqbal Faiza, Saha Tap
 
 `q2 · i?` · `quant-synthesis · r3`
 
-Narrative synthesis in the review's Results section across included studies; the review reports "higher teamwork scores and more effective interprofessional interactions" among simulation-trained participants. No effect sizes were printed.
+Narrative synthesis in the review's Results section, citing two of the 23 included studies for this finding; the review's certainty table lists the teamwork evidence as non-randomised and mixed-methods studies and rates it low. The review reports "higher teamwork scores and more effective interprofessional interactions" among simulation-trained participants. No effect sizes were printed.
 
 > "High-fidelity simulation significantly improved team collaboration, communication, and leadership, with higher teamwork scores and more effective interprofessional interactions observed among simulation-trained participants"
 

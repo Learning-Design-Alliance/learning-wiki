@@ -41,7 +41,6 @@ A concrete activity recipe: place interprofessional teams in a realistic virtual
 ## Claims
 
 - [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](../claims/physical-roe-hazard-detection-under-half.md) [+W]
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](../claims/virtual-roe-prototype-pilot-positive-reception.md) [+W]
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](../claims/vr-communication-training-challenges-realism-urgency-language.md) [~W]
 
 ## Related Strategies

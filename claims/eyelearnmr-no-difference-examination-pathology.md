@@ -45,5 +45,5 @@ Null subgroup results from the Fisher exact test analysis in the same prospectiv
 
 
 ## Related Claims
-- [All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students](eyelearnmr-full-marks-technique-portion.md) — related
+- [All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students](eyelearnmr-full-marks-technique-portion.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related

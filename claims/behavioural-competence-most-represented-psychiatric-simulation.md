@@ -47,4 +47,4 @@ Narrative and interpretive synthesis of four included studies of simulation-base
 ## Related Claims
 - [Integrative competencies were rarely operationalised as explicit assessment constructs in the reviewed simulation-based psychiatry literature](integrative-competence-rarely-operationalised.md) — related
 - [Relational competencies show moderate visibility and are often assessed through global judgements rather than defined performance indicators](relational-competence-moderate-visibility-global-judgements.md) — related
-- [Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry](simulation-develops-clinical-skills-undergraduate-psychiatry.md) — a broader claim this one bears on
+- [A small review reports better interviewing and communication among medical students after psychiatry simulation, based on two non-randomised studies](simulation-develops-clinical-skills-undergraduate-psychiatry.md) — a broader claim this one bears on

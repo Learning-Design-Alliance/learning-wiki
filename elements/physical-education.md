@@ -59,7 +59,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](../claims/slalom-dribbling-improves-bm-and-bcon-equally.md) [+W]
 - [An external focus of attention (on movement effects rather than body movements) enhances motor performance and learning](../claims/external-focus-attention-enhances-motor-learning.md) [+W]
 - [A motor skill learned from one point of view is best performed when the viewpoint during performance is the same](../claims/same-viewpoint-performance-film-motor-skill.md) [~W]
-- [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](../claims/gamified-exergaming-better-commitment-behaviour-learning.md) [~W]
+- [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](../claims/gamified-exergaming-better-commitment-behaviour-learning.md) [~W]
 - [TGfU implementations in schools are typically short-term, which the review judges too short to achieve significant outcomes](../claims/tgfu-short-implementation-duration-limitation.md) [~W]
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](../claims/weight-teasing-pe-adolescent-girls-obesity.md) [~W]
 - [Motor and cognitive domains are the most frequent TGfU learning outcomes studied; the social domain is rare and often negative](../claims/tgfu-outcomes-motor-cognitive-dominant-social-rare.md) [~W]

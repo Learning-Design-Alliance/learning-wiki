@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A blended tutorial-plus-simulation induction outperforms a didactic lecture alone for on-call preparedness
-description: A blended tutorial-plus-simulation induction outperforms a didactic lecture alone for on-call preparedness
+title: "In one psychiatry on-call induction, junior doctors' self-rated confidence rose significantly after a virtual simulation that followed a didactic lecture"
+description: "In one psychiatry on-call induction, junior doctors' self-rated confidence rose significantly after a virtual simulation that followed a didactic lecture"
 id: blended-induction-superior-to-lecture-alone
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A blended tutorial-plus-simulation induction outperforms a didactic lecture alone for on-call preparedness
+# In one psychiatry on-call induction, junior doctors' self-rated confidence rose significantly after a virtual simulation that followed a didactic lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In one psychiatry on-call simulation programme, confidence improved significantly more with a didactic lecture followed by a 2-hour virtual simulation than with the lecture alone. [→ Sebastian P 2024](#sebastian-p-2024)
+`q2 i?` In one psychiatry on-call simulation programme, junior doctors' self-rated confidence was significantly higher after a 2-hour virtual simulation than just before it, when they had only had the didactic lecture. [→ Sebastian P 2024](#sebastian-p-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians
 
 `q2 · i?` · `review · r2`
 
-The review attributes this to Blamey et al.'s programme for incoming foundation doctors at a mental health trust, combining a didactic lecture on common pager requests with a 2-hour virtual on-call simulation. Comparison is pre/post confidence ratings, no effect size printed.
+The review attributes this to Blamey et al.'s programme for incoming foundation doctors at a mental health trust, combining a didactic lecture on common pager requests with a 2-hour virtual on-call simulation. The comparison is of self-reported confidence ratings taken immediately before and after the simulation; the review describes no separate lecture-only group, prints no effect size and reports no performance measure for this programme.
 
 > "Self-reported confidence ratings collected immediately prior to and following simulation demonstrated that the simulation improved trainee confidence significantly when compared to the didactic lecture."
 

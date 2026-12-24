@@ -62,4 +62,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related
 - [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
-- [Personalised video-assisted feedback improves selected simulation-based learning subdimensions: nursing process, patient safety and reflective behaviour](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related
+- [Midwifery students given personalised video-assisted feedback after simulation rated their learning higher on nursing process, patient safety and reflective behaviour than students who self-debriefed](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related

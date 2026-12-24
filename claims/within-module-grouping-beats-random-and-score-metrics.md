@@ -38,7 +38,7 @@ Lechuga, C. G., & Doroudi, S. (2023). Three Algorithms for Grouping Students: A 
 
 `q2 · i?` · `design · r2`
 
-Mock-grouping evaluation on real ALEKS data: Class 1 had 27 students grouped in size-5 groups at the start of each of 11 modules, compared against all possible random groups of size 5 and deterministic score-based groups. The article reports the within-module method "obtained more favorable measures than the random and score methods on each module on average" on three outer-fringe overlap metrics; no effect sizes are printed.
+Mock-grouping evaluation on real ALEKS data: at the start of each of 11 modules, the 27 students of Class 1 were sorted into five k-means clusters of varying size, compared against all possible random groups of size 5 and groups of 5 formed by course score. No groups were taught, so learning was not measured. The article reports the within-module method "obtained more favorable measures than the random and score methods on each module on average" on three outer-fringe overlap metrics; no effect sizes are printed.
 
 > "our results show that the within-module grouping method obtained more favorable measures than the random and score methods on each module on average"
 

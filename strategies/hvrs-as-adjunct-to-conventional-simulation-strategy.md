@@ -49,7 +49,7 @@ The article concludes that "HVRS should augment rather than replace conventional
 - [Students rated HVRS visual realism favourably but found its tactile feedback unrealistic, with 79% reporting deroofing felt different between the two simulation environments](../claims/hvrs-tactile-realism-perceptions.md) [~M]
 - [Dental students trained with HVRS reported higher agreement than mannequin-trained peers on items of visual realism, tissue differentiation, tactile feedback and fine motor skill improvement](../claims/hvrs-higher-perceived-realism-motor-skills.md) [+W]
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](../claims/ir-reduces-procedural-time-dental.md) [~M]
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](../claims/ir-improves-dental-knowledge-skill-scores.md) [~M]
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](../claims/ir-improves-dental-knowledge-skill-scores.md) [~M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

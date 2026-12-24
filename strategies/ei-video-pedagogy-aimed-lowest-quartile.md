@@ -39,7 +39,7 @@ Because evening EI is disproportionately used by students with weaker academic b
 ## Claims
 
 - [Evening EI services are used disproportionately by groups traditionally underrepresented in STEM and by cadets with below-average academic backgrounds](../claims/evening-ei-disproportionate-usage-weaker-backgrounds.md) [+W]
-- [Videos were especially beneficial for slower readers, with the largest studying-rate advantages at the lowest percentiles](../claims/videos-especially-beneficial-slower-readers.md) [+W]
+- [The studying-rate advantage of videos over illustrated texts was largest at the slow end: 37% at the 25th percentile and 3% at the 75th](../claims/videos-especially-beneficial-slower-readers.md) [+W]
 
 ## Related Strategies
 

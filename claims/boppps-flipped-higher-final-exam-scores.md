@@ -72,7 +72,7 @@ Descriptive distribution analysis of final grades across the 2021–2024 academi
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [The BOPPPS-Rain Classroom group showed markedly higher classroom participation than the traditional lecture group](boppps-rain-classroom-higher-class-participation.md) — related
 - [BOPPPS-CBL instruction produces significantly higher post-training total test scores than traditional lecture-based teaching in pediatric dentistry clerkship](boppps-cbl-higher-pt-test-total-scores.md) — related
-- [Experimental group achieved superior theoretical and practical assessment scores compared to control group](flipped-boppps-superior-final-assessment-scores.md) — related
+- [Surgical trainees taught with a flipped classroom plus BOPPPS earned higher theoretical and practical grades than an earlier cohort given traditional rotation training](flipped-boppps-superior-final-assessment-scores.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — a narrower finding that bears on this claim
 - [The “One Case to the End” model based on BOPPPS raises pediatric nursing students' academic performance compared with traditional teaching](one-case-boppps-improves-academic-performance.md) — related
 - [After the BOPPPS-PBL reform, the proportion of high-scoring students in the final evaluation significantly increased compared with the control group](boppps-pbl-high-scorer-proportion-increased.md) — related

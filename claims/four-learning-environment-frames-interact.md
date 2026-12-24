@@ -46,4 +46,4 @@ Theoretical synthesis section reporting Bransford et al.'s learning-science acco
 
 ## Related Claims
 - [The five essential supports reinforce each other and depend on a school environment infused with mutual trust](essential-supports-mutual-trust-reinforce-each-other.md) — a broader claim this one bears on
-- [The better the five foundations are integrated, the greater the probability of success in the designed setting](foundation-integration-predicts-environment-success.md) — a broader claim this one bears on
+- [Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated](foundation-integration-predicts-environment-success.md) — a broader claim this one bears on

@@ -46,10 +46,10 @@ Behavioral experiment in which 13 adult learners completed two individual projec
 
 ## Related Claims
 
-- [Adult learners using RTC showed a two-way BMO–BCC revision loop, a DEL–DCR interface cycle, and more OI interaction than in individual programming](rtc-behavior-patterns-two-way-loops.md)
+- [When 13 adults programmed together in a real-time shared editor, their logs showed revision and annotation patterns that were absent when they programmed alone](rtc-behavior-patterns-two-way-loops.md)
 - [Different group compositions adopted different collaboration strategies: homogeneous groups split interface and programming work, while the heterogeneous CS/non-CS pair showed the most divergent behavior patterns](grouping-type-different-collaboration-strategies.md)
-- [Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two](cpse-cs-major-groups-higher-collaborative.md) — related
+- [In a study of 13 adults, computer science majors grouped together rated their programming self-efficacy higher after collaborative programming than non-CS or mixed groups did](cpse-cs-major-groups-higher-collaborative.md) — related
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled: one study found individual work best, a meta-analysis found peer practice gave larger effects](individual-work-best-asr-pronunciation-training.md) — related
 - [Pre-service teachers' collaborative diagnostic accuracy does not per se exceed individual diagnostic accuracy, but collaboration support can significantly enhance the added value of collaborative diagnosis](collaboration-support-enhances-added-value-collaborative-diagnosis.md) — related
 - [In the collaborative MIT App Inventor study, significant interaction patterns signified coordination of behavior between team participants, and no lower self-efficacy emerged for non-CS-background participants](coordination-patterns-app-inventor-collaboration.md) — related
-- [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
+- [Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects](structured-dpp-no-completion-time-effect.md) — related

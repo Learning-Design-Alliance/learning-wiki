@@ -53,4 +53,4 @@ Metaregression moderator analysis of simulation type. Document-based simulations
 - [Virtual patients blended with traditional education show moderate positive skills effects, but the pooled interval crosses zero](vp-blended-skills-mixed.md) — related
 - [One RCT found AI-assisted simulation inferior to standardized patient simulation for breast self-examination skills](ai-simulation-inferior-bse-skills.md) — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
-- [Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching](hybrid-breast-exam-simulation-beats-tabletop-model.md) — a narrower finding that bears on this claim
+- [Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model](hybrid-breast-exam-simulation-beats-tabletop-model.md) — a narrower finding that bears on this claim

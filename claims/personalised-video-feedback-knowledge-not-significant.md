@@ -43,12 +43,12 @@ In the same parallel RCT (n = 58), between-group comparison of the Knowledge Ass
 > "post‐intervention theoretical knowledge scores were higher in the study group than in the control group (75.6 ± 7.6 vs. 71.7 ± 11.1); however, this difference was not statistically significant (t = 1.588, p = 0.118)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Communication sub-dimension is printed as U = 327.0, p = 0.57 in the text and U = 331.5, p = 0.164 in Table 3; both are non-significant. The abstract concludes that feedback improves knowledge, although the knowledge difference was not significant (p = 0.118).
 
 ## Related Claims
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [Personalised video-assisted feedback raises confidence in learning but not satisfaction with current learning](personalised-video-feedback-confidence-not-satisfaction-subdimension.md) — related
-- [Personalised video-assisted feedback improves selected simulation-based learning subdimensions: nursing process, patient safety and reflective behaviour](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related
+- [Midwifery students given personalised video-assisted feedback after simulation rated their learning higher on nursing process, patient safety and reflective behaviour than students who self-debriefed](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - [Scenario-based simulation ward rounds combined with video feedback improve teaching ward round assessment scores in gastroenterology residents](simulation-ward-rounds-video-feedback-improve-ward-round-performance.md) — related
 - [Structured PEARLS debriefing is associated with higher theoretical exam scores in surgical nursing simulation education](debriefing-higher-theoretical-exam-scores-surgical-nursing.md) — related

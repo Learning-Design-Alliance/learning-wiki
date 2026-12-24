@@ -22,7 +22,7 @@ A literature-informed, multidisciplinary-developed checklist and instructional v
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Checklist scores correlated positively with GRS but not with total procedure time](../claims/checklist-grs-correlation-afio.md) [+M]
+- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](../claims/checklist-grs-correlation-afio.md) [+M]
 - [No significant improvement in procedural checklist scores was observed](../claims/rcdp-simulation-no-checklist-score-improvement.md) [~M]
 
 ## Related Products and Programmes

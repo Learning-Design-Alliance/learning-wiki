@@ -37,7 +37,7 @@ Ratinho, E., Figueiredo, M., Estêvão, D., Faísca, L., & Martins, C. (2026). G
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Narrative synthesis of 45 quantitative studies (4,345 students, ages 13–38, 23 countries) comparing gamified and traditional mathematics instruction. The review reports "Only four studies reported negative effects", two in secondary and two in higher education, across general mathematics, calculus, and algebra.
+Narrative synthesis of 45 quantitative studies of gamified mathematics instruction (4,345 students, ages 13–38, 23 countries); 30 of them were left out of the meta-analysis because they had no control group. The review reports "Only four studies reported negative effects", two in secondary and two in higher education, across general mathematics, calculus, and algebra.
 
 > "Overall, the majority of the 45 studies included in this review reported positive effects of gamification on motivation and engagement in mathematics. Only four studies reported negative effects, relating to intrinsic/extrinsic motivation (Reyssier et al., 2022; Vandercruysse et al., 2015), self-efficacy (García-López et al., 2023),"
 
@@ -50,7 +50,7 @@ Narrative synthesis of 45 quantitative studies (4,345 students, ages 13–38, 23
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](extrinsic-rewards-deplete-intrinsic-motivation.md) — related
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — related
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — a broader claim this one bears on
 - [A majority of reviewed empirical studies report positive effects from gamification, but most quantitative studies found positive effects for only part of the tested relationships](gamification-majority-positive-partial-quantitative.md) — related
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — a narrower finding that bears on this claim

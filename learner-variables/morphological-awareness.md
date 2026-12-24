@@ -42,7 +42,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [Explicit correction did not produce evidence of learned morphological generalizations to novel stimuli in adult L2 learners](../claims/correction-no-learned-generalizations-novel-stimuli.md) [-M] — instruction changes it
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](../claims/emi-raises-efl-morphological-awareness.md) [+M] — instruction changes it
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](../claims/emi-raises-efl-morphological-awareness.md) [+M] — instruction changes it
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](../claims/syntax-outweighs-morphology-in-grammar-noticing.md) [+W] — instruction changes it
 - [Morphological awareness contributes to pseudoword reading and reading comprehension beyond phonological awareness](../claims/morphological-awareness-contributes-reading-development.md) [+M] — learners who differ on it differ in outcomes
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](../claims/morphological-instruction-improves-literacy.md) [~W] — instruction changes it

@@ -38,7 +38,7 @@ Wu Zongxi, Wang Mingyue, Luo Xueting, Liu Xiangqi, Yang Le, Gao Siyong, Zhang Si
 
 `q3 · i3` · `causal · r2`
 
-Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 8-week oral surgery rotation. End-of-rotation competence was assessed using a modified DOPS scale by two blinded examiners. The intervention group scored higher, with
+Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 8-week oral surgery rotation. End-of-rotation competence was assessed using a modified DOPS scale by two blinded examiners. The intervention group scored higher at the end of the rotation; no baseline skill test was reported, and the authors call the findings exploratory.
 
 > "The mean modified DOPS score was 94.60 ± 3.97 in the experimental group and 88.25 ± 6.41 in the control group. Welch's independent-samples t test showed a significant between-group difference, with a mean difference of 6.35 points (95% CI, 2.91-9.79; P < .001; Cohen's d = 1.19)"
 

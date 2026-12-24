@@ -38,7 +38,7 @@ Modeling feedback is the feedback type used in this study: it "involves the use 
 
 ## Claims
 
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
 - [Rewriting after noticing gaps and comparing to models produced modified output that solved more lexical gaps than grammatical problems](../claims/rewriting-solves-more-lexical-gaps.md) [+W]
 
 ## Related Elements

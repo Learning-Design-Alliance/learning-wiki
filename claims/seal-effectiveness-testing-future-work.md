@@ -46,4 +46,4 @@ Author statement in the Conclusion and Future Work section. It is a stated plan,
 
 ## Related Claims
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](student-modules-online-use-cmooc-reuse.md) — related
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](student-modules-online-use-cmooc-reuse.md) — related

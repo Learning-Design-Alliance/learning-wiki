@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking
-description: Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking
+title: "In cardiac electrophysiology and device training, comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking"
+description: "In cardiac electrophysiology and device training, comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking"
 id: simulation-skill-transfer-outcomes-lacking
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking
+# In cardiac electrophysiology and device training, comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`

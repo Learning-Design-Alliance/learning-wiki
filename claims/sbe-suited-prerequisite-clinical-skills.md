@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1093/ptj/pzaf102"
     title: "Mulhall Claire M, Eppich Walter, Schulmann Katharine, Condron Claire, McDonough Suzanne B, O’Shea Orlagh. (2025). “It’s Still Exposure Just in a Slightly Different Way”—Understanding the Contribution of Simulation to Developing Physical Therapist Skills in Ireland: An Interpretive Description Study. Physical Therapy. https://doi.org/10.1093/ptj/pzaf102"
     author: Mulhall Claire M, Eppich Walter, Schulmann Katharine, Condron Claire, McDonough Suzanne B, O’Shea Orlagh
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Educators judged specific skills (documentation, basic safety, manual handling, subjective assessment, MDT role) as better developed through SBE prior to placement, partly because busy clinical settings lack time for basics. [→ Mulhall Claire M 2025](#mulhall-claire-m-2025)
+`q1 i?` Educators judged specific skills (documentation, basic safety, manual handling, subjective assessment, MDT role) as better developed through SBE prior to placement, partly because busy clinical settings lack time for basics. [→ Mulhall Claire M 2025](#mulhall-claire-m-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Mulhall Claire M, Eppich Walter, Schulmann Katharine, Condron Claire, McDonough Suzanne B, O’Shea Orlagh. (2025). “It’s Still Exposure Just in a Slightly Different Way”—Understanding the Contribution of Simulation to Developing Physical Therapist Skills in Ireland: An Interpretive Description Study. Physical Therapy. https://doi.org/10.1093/ptj/pzaf102
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interview finding from the Priming for Clinical Environments theme: participants identified basic safety, manual handling equipment, and understanding the multidisciplinary team as beneficial SBE content because clinical educators lack time for basics. Documentation and subjective assessment structure were also named.
+Interviews with eight physical therapy clinical educators at five hospital sites in Ireland; students' skills were not measured. In the theme on priming for clinical environments, participants identified basic safety, manual handling equipment, and understanding the multidisciplinary team as beneficial SBE content because clinical educators lack time for basics. Documentation and subjective assessment structure were also named.
 
 > "Using SBE to practice “basic safety” (P03), “manual handling equipment” (P06) and understand “what the MDT [multidisciplinary team] do” were identified as beneficial as “educators don’t really have the time to be going back to basics."
 
@@ -51,5 +51,5 @@ Interview finding from the Priming for Clinical Environments theme: participants
 - [Clinical educators perceive simulation-based education as supporting physical therapist students' transition to practice through priming for clinical environments, enhancing feedback literacy, and tackling complexity of clinical practice.](sbe-three-pathways-transition-to-practice.md) — a broader claim this one bears on
 - [Subjective and objective assessment skills were the most coded learning gain from the simulation placement, with outcome-measure practice carried into clinical placements](sbl-assessment-skills-most-coded.md) — related
 - [Manual handling and hospital-equipment training during the simulation placement prepared students for neurological practice placements](sbl-generic-skills-manual-handling.md) — related
-- [Higher-level clinical reasoning, handling of lines and wires, and dealing with out-of-textbook situations could not be achieved with the e-learning module alone](elearning-alone-limits-reasoning-lines.md) — related
+- [Physiotherapy students and clinical experts reported that an e-learning module alone did not prepare students for higher-level clinical reasoning, handling lines and wires, or out-of-textbook situations in intensive care](elearning-alone-limits-reasoning-lines.md) — related
 - [Evidence indicates graduates are unprepared for multidisciplinary team-working](graduates-unprepared-multidisciplinary-teamworking.md) — related

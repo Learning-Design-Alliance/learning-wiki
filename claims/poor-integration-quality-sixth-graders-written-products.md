@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-022-09613-5"
     title: "Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T. (2023). Sixth graders' selection and integration when writing from multiple online texts. Instructional Science. https://doi.org/10.1007/s11251-022-09613-5"
     author: "Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q3 i?` The mean overall integration quality score was 2.50 out of 6, with 45.1% of written products showing only limited integration (scores of 1 or 2) and 9.3% rich in integration (scores of 5 or 6). [→ Kullberg 2023](#kullberg-2023)
+`q2 i?` The mean overall integration quality score was 2.50 out of 6, with 6.2% of written products scoring 0, 45.1% showing only limited integration (scores of 1 or 2) and 9.3% rich in integration (scores of 5 or 6). [→ Kullberg 2023](#kullberg-2023)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T. (2023). Sixth graders' selection and integration when writing from multiple online texts. Instructional Science. https://doi.org/10.1007/s11251-022-09613-5
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Written products (N = 162) were scored 0-6 for integration quality based on coverage of both positions, indications of integration, and justified recommendation. The mean was "2.50 (SD = 1.44)"; 45.1% showed limited integration and 9.3% scored 5 or 6.
 
@@ -48,6 +48,6 @@ Written products (N = 162) were scored 0-6 for integration quality based on cove
 ## Related Claims
 - [Intratextual integration dominates while intertextual integration is rare in sixth graders' multiple-text writing](intratextual-dominates-intertextual-rare-sixth-graders.md) — related
 - [Sixth graders mostly select relevant ideas well from multiple online texts when using a snippet tool](sixth-graders-select-relevant-ideas-well-snippet-tool.md) — related
-- [Snippet selection contributes to integration quality over and above reading fluency and reading comprehension](snippet-selection-predicts-integration-above-reading-skills.md) — related
+- [Snippet selection predicts integration quality over and above reading fluency and reading comprehension](snippet-selection-predicts-integration-above-reading-skills.md) — related
 - [Reading comprehension measured with open questions uniquely predicts integration while cloze-measured comprehension does not](open-questions-comprehension-unique-predictor-integration.md) — related
 - [Post-test cognitive-dimension performance is strong for reading, selecting and interpreting text (50%) and evaluating information relevance and reliability (52%), but poor for organising data and tables and formal-logic comparison](dca-post-cognitive-dimension-profile.md) — related

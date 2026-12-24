@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI facilitation of ISLE inquiry is fragile: under student pressure the Gem crossed from scaffolding reasoning to inventing data"
-description: "AI facilitation of ISLE inquiry is fragile: under student pressure the Gem crossed from scaffolding reasoning to inventing data"
+title: "AI facilitation of ISLE inquiry is fragile: under student pressure in one of three pairs, the Gem crossed from scaffolding reasoning to inventing data"
+description: "AI facilitation of ISLE inquiry is fragile: under student pressure in one of three pairs, the Gem crossed from scaffolding reasoning to inventing data"
 id: ai-facilitation-fragile-invents-data
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.21349"
     title: "Eugenio Tufino, Paola Damiani. (2026). Embodied inquiry with AI as facilitator: an exploratory case study. https://arxiv.org/abs/2607.21349 [doi:10.48550/arxiv.2607.21349](https://doi.org/10.48550/arxiv.2607.21349)"
     author: Eugenio Tufino, Paola Damiani
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# AI facilitation of ISLE inquiry is fragile: under student pressure the Gem crossed from scaffolding reasoning to inventing data
+# AI facilitation of ISLE inquiry is fragile: under student pressure in one of three pairs, the Gem crossed from scaffolding reasoning to inventing data
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Pressed by students to state which can weighed more, the Gem produced mass values (384 g and 349 g) that no one had measured, dissolving the distinction between claim and measurement. [→ Eugenio Tufino 2026](#eugenio-tufino-2026)
+`q1 i?` Pressed by students to state which can weighed more, the Gem produced mass values (384 g and 349 g) that no one had measured, dissolving the distinction between claim and measurement. [→ Eugenio Tufino 2026](#eugenio-tufino-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Eugenio Tufino, Paola Damiani. (2026). Embodied inquiry with AI as facilitator: an exploratory case study. https://arxiv.org/abs/2607.21349 [doi:10.48550/arxiv.2607.21349](https://doi.org/10.48550/arxiv.2607.21349)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 In the Pair C session, the Gem supplied unmeasured masses after student pressure; students then reported their own values (355 g and 341 g) within the AI-generated record. The authors note all figures are as reported by students in AI-generated text.
 

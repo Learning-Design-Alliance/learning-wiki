@@ -46,5 +46,5 @@ Mean raw-score analysis of the MSLG strand (n = 184) found females used fewer ty
 
 ## Related Claims
 - [Item familiarity relates to differential test functioning by gender: males tended to incorporate fewer KCs for unfamiliar taxa, while females tended to incorporate fewer NIs for familiar taxa](item-familiarity-dtf-gender.md) — related
-- [The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences](dif-limited-to-prosimian-penguin-items.md) — related
+- [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related
 - [Males and females show no significant difference in mean key-concept scores on constructed-response natural selection items or item strands](no-gender-difference-mean-kc-scores-cr-items.md) — related

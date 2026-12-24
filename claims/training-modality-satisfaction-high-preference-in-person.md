@@ -68,7 +68,7 @@ Questionnaire item on preferred training modality. Despite comparable satisfacti
 - [Digital laparoscopy training on a low-cost simulator produces no significant difference in overall task errors compared with in-person training in laparoscopic novices](digital-in-person-laparoscopy-training-equal-errors-novices.md) — related
 - [Most participants in both groups rated their randomized training tool as helpful and enjoyable, and three quarters wanted more digitalization in medical education](positive-subjective-ratings-both-training-tools.md) — related
 - [Self-rated cognitive workload is lower for digitally trained novices only during the Peg transfer task, with no differences on the other three tasks](digital-training-lower-nasa-tlx-peg-transfer-only.md) — related
-- [Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity](residents-rate-fix4life-good-face-validity.md) — related
+- [Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures](residents-rate-fix4life-good-face-validity.md) — related
 - [Most participants in both groups preferred the instruction-then-discovery sequence](students-prefer-instruction-first.md) — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
 - [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related

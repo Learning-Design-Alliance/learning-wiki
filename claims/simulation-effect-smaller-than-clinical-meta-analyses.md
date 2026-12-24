@@ -49,7 +49,7 @@ Authors' interpretation in the Discussion, not a tested result. They propose thr
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related
 - [The authors judge insufficient instructional intensity (dosage) as the primary factor behind the null result of learning strategies instruction in adult education](insufficient-dosage-primary-factor-null-strategy-outcome.md) — related
 - [Intervention dosage moderates child language outcomes: brief interventions under 60 minutes show no significant effect](book-sharing-dosage-moderates-language-outcomes.md) — related
-- [Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)](simulation-training-communication-skills-confidence.md) — related
+- [After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)](simulation-training-communication-skills-confidence.md) — related
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](simulation-training-improved-board-meeting-processes.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
 - [Meta-analyses establish a medium positive effect for simulation-based medical training compared with other forms of training](medium-positive-effect-simulation-based-medical-training.md) — related

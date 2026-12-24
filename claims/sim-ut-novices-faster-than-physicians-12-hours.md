@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After 12 hours of simulator-based training, novices complete all 23 second-trimester standard planes significantly faster than Ob/Gyn physicians
-description: After 12 hours of simulator-based training, novices complete all 23 second-trimester standard planes significantly faster than Ob/Gyn physicians
+title: "After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator"
+description: "After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator"
 id: sim-ut-novices-faster-than-physicians-12-hours
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# After 12 hours of simulator-based training, novices complete all 23 second-trimester standard planes significantly faster than Ob/Gyn physicians
+# After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,15 +38,15 @@ Freundt Paula, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Janzing Paul, von Ostrow
 
 `q2 · i?` · `causal · r1`
 
-Standardized hands-on simulator test in the prospective controlled trial: the novice trial group's TTC of 620±189 seconds beat the physician group's 1036±389 seconds, a result the authors call unexpected and a major significant finding.
+Standardized hands-on test on the simulator the novices had trained on, with 11 novices and 10 physicians who were not randomised: the novice trial group's TTC of 620±189 seconds beat the physician group's 1036±389 seconds, a result the authors call unexpected and a major significant finding.
 
 > "After six weeks of self-training, the trial group scored a significantly faster TTC than the reference group of physicians (620±189 vs. 1036±389 seconds, p<0.001) while the expert group remained significantly faster in its overall performance (443±243 seconds, p<0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives p = 0.011 for novices against physicians on total time; the results text gives p < 0.001.
 
 ## Related Claims
-- [After six weeks of simulator training, novices' speed no longer differs significantly from DEGUM experts for 20 of 23 standard planes, though experts remain faster overall](sim-ut-novices-approach-expert-speed-20-of-23-planes.md) — related
+- [After six weeks of ultrasound simulator training, novices' speed on the simulator no longer differed significantly from experts' for 20 of 23 standard planes, though experts remained faster overall](sim-ut-novices-approach-expert-speed-20-of-23-planes.md) — related
 - [After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) — related
 - [Ultrasound novices reach physician-level accuracy (RAI) in second-trimester standard plane acquisition after 8 hours of simulator-based training](sim-ut-novices-reach-physician-accuracy-8-hours.md) — related

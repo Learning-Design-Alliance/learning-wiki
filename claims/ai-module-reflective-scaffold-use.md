@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-supported module used mainly as a reflective comparison tool rather than an answer provider
-description: AI-supported module used mainly as a reflective comparison tool rather than an answer provider
+title: "In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis"
+description: "In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis"
 id: ai-module-reflective-scaffold-use
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09952-8"
     title: "İnan Onur; Akyüz Ali. (2026). Simulation- and AI-supported technical troubleshooting training for biomedical device technology students in intensive care equipment education. BMC Medical Education. https://doi.org/10.1186/s12909-026-09952-8"
     author: İnan Onur; Akyüz Ali
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# AI-supported module used mainly as a reflective comparison tool rather than an answer provider
+# In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` During the pilot, the AI-supported module was used mainly as a reflective support tool with which learners compared their fault hypotheses against structured feedback. [→ İnan Onur; Akyüz Ali 2026](#inan-onur-akyuz-ali-2026)
+`q1 i?` In a pilot with 20 second-year biomedical device students, instructor notes indicated that students generally opened the AI-supported module after stating a first fault hypothesis and compared the two, rather than using it as their first source of an answer. [→ İnan Onur; Akyüz Ali 2026](#inan-onur-akyuz-ali-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 İnan Onur; Akyüz Ali. (2026). Simulation- and AI-supported technical troubleshooting training for biomedical device technology students in intensive care equipment education. BMC Medical Education. https://doi.org/10.1186/s12909-026-09952-8
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Descriptive pilot observation from instructor notes, scenario responses and post-session feedback. The article reports the module "was used mainly as a reflective support tool" rather than a direct-answer source; no quantitative analysis of AI interactions was performed.
+Descriptive pilot of one supervised session of about 40 minutes with 20 students and no comparison group; the observation about AI use comes from instructor notes. The article reports the module "was used mainly as a reflective support tool" rather than a direct-answer source. The module was designed to work this way, AI interactions were not analysed quantitatively, and its effect on learning was not measured.
 
 > "The AI-supported module was used mainly as a reflective support tool, helping learners compare their technical fault hypotheses with structured feedback rather than providing direct answers."
 

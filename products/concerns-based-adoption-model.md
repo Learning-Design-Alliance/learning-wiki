@@ -37,7 +37,7 @@ CBAM is an implementation framework developed by researchers at the University o
 - Lou Dimension Existence Verified [+M]
 - Ndn Stages Correspond To Levels Of Use [+M]
 - [The LoU Interview shows high interrater reliability, and the rating procedure was streamlined over two years without loss of agreement](../claims/lou-interview-interrater-reliability-high.md) [+W]
-- [LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information](../claims/lou-interview-validated-against-ethnography.md) [+W]
+- [LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols](../claims/lou-interview-validated-against-ethnography.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -123,7 +123,7 @@ Levels of Use of the Innovation (LoU) is a generic implementation variable descr
 ### Claims
 
 - [The LoU Interview shows high interrater reliability, and the rating procedure was streamlined over two years without loss of agreement](../claims/lou-interview-interrater-reliability-high.md) [+W]
-- [LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information](../claims/lou-interview-validated-against-ethnography.md) [+W]
+- [LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols](../claims/lou-interview-validated-against-ethnography.md) [+W]
 
 ## Related Theories
 

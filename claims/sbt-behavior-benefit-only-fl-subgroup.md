@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12871-017-0313-7"
     title: "Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7"
     author: Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J.
-    q: 2
+    q: 4
     i: 2
     kind: quant-synthesis
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Subgroup analysis found the benefit of SBT was only seen in learner behavior performance for FL education (SMD 0.59, 95% CI 0.03 to 1.16), with no significant benefit for DL training. [→ Sun Yanxia 2017](#sun-yanxia-2017)
+`q4 i2` Subgroup analysis found the benefit of SBT was only seen in learner behavior performance for FL education (SMD 0.59, 95% CI 0.03 to 1.16), with no significant benefit for DL training (SMD 0.28, 95% CI −0.02 to 0.58). [→ Sun Yanxia 2017](#sun-yanxia-2017)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7
 
-`q2 · i2` · `quant-synthesis · r3`
+`q4 · i2` · `quant-synthesis · r3`
 
-Pre-specified subgroup analysis by airway management technique, restricted to FL and DL training where enough studies existed. The review reports the benefit "was only seen in learner behavior performance for FL education" with SMD = 0.59 (95% CI 0.03 to 1.16).
+Pre-specified subgroup analysis by airway management technique, restricted to FL and DL training where enough studies existed. The review reports the benefit "was only seen in learner behavior performance for FL education" with SMD = 0.59 (95% CI 0.03 to 1.16; 3 studies), against 0.28 (95% CI −0.02 to 0.58; 2 studies) for DL.
 
 > "The benefit of SBT was only seen in learner behavior performance for FL education. (SMD: 0.59, 95% CI: 0.03 to 1.16)."
 

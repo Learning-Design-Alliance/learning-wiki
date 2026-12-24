@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1111/tct.70157"
     title: "Wilesmith Sarah, Mandrusiak Allison, Lang Ray, Martin Romany, Lu Andric, Forbes Roma. (2025). Educational Interventions to Develop and Enhance Clinical Documentation Skills in Health Professional Students: A Systematic Review. The Clinical Teacher. https://doi.org/10.1111/tct.70157"
     author: Wilesmith Sarah, Mandrusiak Allison, Lang Ray, Martin Romany, Lu Andric, Forbes Roma
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` DeLeon et al. 2018 found significantly higher total raw scores for the intervention group using a HAPA feedback form versus unstructured instructor feedback (p = 0.02). [→ Wilesmith Sarah 2025](#wilesmith-sarah-2025)
+`q3 i?` DeLeon et al. 2018 found significantly higher total raw scores for the intervention group using a HAPA feedback form versus unstructured instructor feedback (p = 0.02). [→ Wilesmith Sarah 2025](#wilesmith-sarah-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wilesmith Sarah, Mandrusiak Allison, Lang Ray, Martin Romany, Lu Andric, Forbes Roma. (2025). Educational Interventions to Develop and Enhance Clinical Documentation Skills in Health Professional Students: A Systematic Review. The Clinical Teacher. https://doi.org/10.1111/tct.70157
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
-Review reports DeLeon et al. 2018 quasi-experimental comparison: "Significantly higher total raw score for intervention group compared with control group (p = 0.02). Scores and SDs not reported."
+The review lists DeLeon et al. 2018 as a parallel randomised controlled trial with medical students in a clerkship (20 control, 19 intervention). Both groups received verbal and written instructor feedback on two write-ups, with the HAPA form used only in the intervention group. The review reports: "Significantly higher total raw score for intervention group compared with control group (p = 0.02). Scores and SDs not reported."
 
 > "Significantly higher total raw score for intervention group compared with control group (p = 0.02). Scores and SDs not reported."
 

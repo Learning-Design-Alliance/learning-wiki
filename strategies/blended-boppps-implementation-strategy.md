@@ -45,7 +45,7 @@ The article recommends popularizing the online and offline blended BOPPPS teachi
 
 ## Claims
 
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](../claims/blended-boppps-favorable-subjective-outcomes.md) [+W]
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](../claims/blended-boppps-favorable-subjective-outcomes.md) [+W]
 - [Blended BOPPPS teaching is associated with higher medical theory knowledge scores than LBL](../claims/blended-boppps-higher-knowledge-scores.md) [+W]
 - [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](../claims/blended-boppps-higher-practice-scores.md) [+W]
 - [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](../claims/blended-boppps-higher-satisfaction.md) [+W]

@@ -64,5 +64,5 @@ The review's analysis of generalization evidence, identifying a single study wit
 
 ## Related Claims
 - [Most TCSM studies targeted students with disabilities aged 10–15 (17 of 22 male), mainly in special education classrooms, using the MotivAider in seven of nine studies](tcsm-descriptive-participant-setting-profile.md) — related
-- [Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related
+- [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related
 - [Tactile-cued self-monitoring interventions show moderate to strong effects, with calculated Phi effect sizes ranging from 0.18 to 0.89 across 34 phase comparisons](tcsm-moderate-strong-phi-effects.md) — related

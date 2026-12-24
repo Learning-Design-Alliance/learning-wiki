@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10362-0"
     title: "Bijl, A., Veldkamp, B. P., Wools, S., & de Klerk, S. (2024). Serious games in high-stakes assessment contexts: a systematic literature review into the game design principles for valid game-based performance assessment. Education Tech Research Dev, 72, 2041–2064. https://doi.org/10.1007/s11423-024-10362-0"
     author: "Bijl, A., Veldkamp, B. P., Wools, S., & de Klerk, S."
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All but two of the reviewed studies included game mechanics giving some freedom of gameplay, with multiple-option choices and interactive elements the most frequent across cognitive skills and knowledge. [→ Bijl 2024](#bijl-2024)
+`q3 i?` All but two of the reviewed studies included game mechanics giving some freedom of gameplay, with multiple-option choices and interactive elements the most frequent across cognitive skills and knowledge. [→ Bijl 2024](#bijl-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Bijl, A., Veldkamp, B. P., Wools, S., & de Klerk, S. (2024). Serious games in high-stakes assessment contexts: a systematic literature review into the game design principles for valid game-based performance assessment. Education Tech Research Dev, 72, 2041–2064. https://doi.org/10.1007/s11423-024-10362-0
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 The review's freedom-of-gameplay synthesis (Table 9) tallies mechanics per competency type, including choice between multiple options (n = 14 for both cognitive skills and knowledge), interactive elements, and free exploration. It states "all studies included in the review but two include game mechanics to give some freedom of gameplay".
 
@@ -46,7 +46,7 @@ The review's freedom-of-gameplay synthesis (Table 9) tallies mechanics per compe
 
 ## Related Claims
 - [Serious games can provide an authentic physical context and task for professional competencies, though a few successful games lacked an authentic physical context or an authentic task](serious-games-authentic-context-task.md) — related
-- [Serious games are frequently successful in teaching, training, or assessing professional competencies, with reported success rates of 84% for cognitive skills, 83% for knowledge, and 100% for motor skills](serious-games-successful-professional-competencies.md) — related
+- [Most studies in a systematic review of serious games for professional competencies reported success: 21 of 25 for cognitive skills, 30 of 36 for knowledge and 4 of 4 for motor skills](serious-games-successful-professional-competencies.md) — related
 - [Receptivity frequently intersects with freedom of action in tools affording learner creativity and exploration](receptivity-freedom-of-action-intersection.md) — a narrower finding that bears on this claim
 - [Songo gameplay develops computational thinking, including the culturally informed practice the review names songoputation](songo-computational-thinking-songoputation.md) — related
 - [Teachers tend to exert more control online while students are underprepared for autonomy, per cited literature](teacher-control-versus-student-autonomy-online.md) — related

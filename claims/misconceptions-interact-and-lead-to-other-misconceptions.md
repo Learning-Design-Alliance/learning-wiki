@@ -51,7 +51,7 @@ Authors' interpretive observation from the study data, presented as part of the 
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related
 - [Conceptual change instruction reduced specific air pressure misconceptions more than traditional instruction](conceptual-change-reduces-specific-air-pressure-misconceptions.md) — related
 - [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — related
-- [Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic](simulated-student-reasoning-pck-rehearsal.md) — related
+- [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure](conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest.md) — related
 - [The review reports that primary-school children commonly lack a spherical-Earth gravity model and associate gravity with the presence of air](children-gravity-air-alternative-conceptions-reported.md) — related
 - [The term microgravity, used without its exact meaning, can strengthen the misconception that gravity is small far from Earth, where it remains about 8.4 m/s² at 400 km](microgravity-term-strengthens-gravity-misconception.md) — a narrower finding that bears on this claim

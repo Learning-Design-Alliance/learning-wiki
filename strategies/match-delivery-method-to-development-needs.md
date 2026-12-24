@@ -43,7 +43,7 @@ The review recommends that "Community nurses should select training methods that
 ## Claims
 
 - [Community nurse training programs improve nurses' knowledge, with significantly different effect sizes across hybrid, online and onsite delivery subgroups](../claims/cntps-improve-nurse-knowledge-delivery-subgroups.md) [+W]
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](../claims/hybrid-training-larger-skill-effects-than-onsite.md) [+W]
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](../claims/hybrid-training-larger-skill-effects-than-onsite.md) [+W]
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](../claims/onsite-skill-effects-larger-immediate-post-intervention.md) [+W]
 
 ## Related Strategies

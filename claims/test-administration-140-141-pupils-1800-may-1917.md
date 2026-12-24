@@ -45,4 +45,3 @@ Tryout of the second edition with grade and high school pupils; the article repo
 
 
 ## Related Claims
-- [The test's exercises were validated by six expert judges who reached practical agreement after modification](six-judge-validity-agreement-test-exercises.md) — related

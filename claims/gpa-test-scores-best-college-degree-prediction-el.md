@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GPA combined with test scores was the best prediction of college degree attainment for all English Learner groups, but the test-score relationship partly reflects school composition
-description: GPA combined with test scores was the best prediction of college degree attainment for all English Learner groups, but the test-score relationship partly reflects school composition
+title: "Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school"
+description: "Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school"
 id: gpa-test-scores-best-college-degree-prediction-el
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# GPA combined with test scores was the best prediction of college degree attainment for all English Learner groups, but the test-score relationship partly reflects school composition
+# Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -37,7 +37,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` For all English Learner groups, the combination of GPA with test scores best predicted which students eventually attained a college degree. [→ Allensworth 2025](#allensworth-2025)
+`q2 i?` For all English Learner groups, ninth-grade GPA combined with standardized test scores was the best two-indicator prediction of which students eventually attained a college degree. [→ Allensworth 2025](#allensworth-2025)
 `q2 i?` The strength of the test-score relationship with college outcomes weakens when comparing students with different test scores within the same high school. [→ Allensworth 2025 (2)](#allensworth-2025-2)
 
 ## Evidence
@@ -48,7 +48,7 @@ Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying I
 
 `q2 · i?` · `associational · r2`
 
-Logistic regression models predicting degree completion for each English Learner subgroup, comparing McFadden pseudo-R2 across indicator models, found "The combination of GPA with test scores was the best prediction" of eventual college degree attainment for every group.
+Logistic regression models predicting degree completion for each English Learner subgroup, comparing McFadden pseudo-R2 across pairs of ninth-grade indicators, found that GPA with the standardized test score gave the best two-indicator prediction for every group (pseudo-R2 of 0.15 to 0.22). Adding all ninth-grade indicators improved the prediction by less than 0.02 for most groups, and adding background characteristics improved it for all.
 
 > "The combination of GPA with test scores was the best prediction of which students eventually attained a college degree for all English Learner groups."
 
@@ -58,11 +58,12 @@ Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying I
 
 `q2 · i?` · `associational · r2`
 
-A footnote to the degree-prediction finding cautions that the test-score relationship is partly compositional: high-scoring students concentrate at particular high schools, and the relationship weakens in within-school comparisons (Table 5).
+Models with school fixed effects show that differences between high schools account for part of the test-score relationship (Table 5). The coefficient for test scores fell by about half for former English Learners (0.655 to 0.325) and by less for late-arriving students (1.025 to 0.876), while the coefficients for GPA rose.
 
 > "But the strength of relationship of test scores with college outcomes partially results because students with high test score s are more likely to be at particular high schools and when you compare students with different test scores in the same high schoo ls the relationship weakens (see Table 5 in the study)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The two > quotations on the claim page ("The combination of GPA with test scores was the best prediction of which students..." and "But the strength of relationship of test scores...") do not occur in the July 2025 working paper; they appear to come from another summary of the study. The findings themselves are in the paper (Tables 4 and 5).
 
 ## Related Claims
 

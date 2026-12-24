@@ -223,7 +223,7 @@ Most children worldwide grow up bilingual or multilingual; the United States is 
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](../claims/heritage-language-preservation-supports-english-acquisition.md) [+W]
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](../claims/mother-tongue-preservation-predicts-l2-achievement.md) [+W]
 - [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](../claims/l1-maintenance-supports-l2-without-cost.md) [+W]
-- [Spanish use at home does not limit English learning: young Spanish–English bilinguals with more Spanish at school entry show higher English skills by year's end](../claims/spanish-home-use-does-not-limit-english-learning.md) [+W]
+- [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](../claims/spanish-home-use-does-not-limit-english-learning.md) [+W]
 - [Early-exit transitional bilingual programs that provide minimal early-grade English literacy and then transition students to all-English classrooms with no support are inappropriate](../claims/early-exit-transitional-transition-unsupported-inappropriate.md) [+W]
 - [Most LEAs planned English-only TK with home-language support or dual language programs, but 17% planned no language supports](../claims/tk-language-support-plans-vary.md) [+W]
 

@@ -66,7 +66,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [The review argues that the dominance of adaptive learning within AI integration undermines educational goals and limits student agency and creativity](../claims/adaptive-learning-dominance-limits-student-agency.md) [-W]
 - [AI is implemented in SRL research primarily as an intervention, most often through adaptive systems and personalization](../claims/ai-implemented-as-intervention-adaptive-systems-personalization.md) [~W]
 - [Teachers in the formative study agreed lesson plans need adjustment when student ability diverges, with STEM subjects more amenable to difficulty scaling than humanities subjects](../claims/stem-more-amenable-difficulty-scaling.md) [~W]
-- [A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention](../claims/woot-math-rct-adaptivity-significant-effects.md) [+W]
+- [Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention](../claims/woot-math-rct-adaptivity-significant-effects.md) [+W]
 - [Adaptive learning showed a statistically significant effect on learning skills but not on building factual knowledge in a meta-analysis of 21 Health & Welfare studies](../claims/adaptive-learning-effect-learning-skills-not-factual-knowledge.md) [~W]
 - [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
 - [Teaching efficiency is impossible without continuous adjustment of the work to pupils' advancing attainments](../claims/continuous-adjustment-attainments-teaching-efficiency.md) [+W]

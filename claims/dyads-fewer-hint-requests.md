@@ -65,7 +65,7 @@ Bottom-out hint requests per correct entry were higher for individuals ("M = .34
 
 ## Related Claims
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](joint-explanation-lower-bottom-out-hint-rate.md) — related
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — related
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — related
 - [Dyads completed more correct entries and solved more problems than individuals under a two-hour cap](dyads-more-correct-entries-problems.md) — related
 - [Dialog analysis suggests dyads remediated errors collaboratively and jointly interpreted top-level hints instead of requesting bottom-out hints](dyads-remediate-errors-in-dialog.md) — related
 - [Dyads show shorter correct-entry latencies than individuals during tutored physics problem solving](dyads-shorter-correct-entry-latencies.md) — related

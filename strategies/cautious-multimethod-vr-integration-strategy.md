@@ -44,7 +44,7 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [Nonimmersive VR simulation training produced no significant difference in theoretical test scores compared with conventional training](../claims/nivr-isolation-training-no-theoretical-score-difference.md) [~W]
 - [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](../claims/nivr-training-faster-total-task-completion.md) [+W]
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](../claims/ir-dental-equivalence-mixed-findings.md) [~W]
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](../claims/ir-shortens-dental-training-duration.md) [+W]
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](../claims/ir-shortens-dental-training-duration.md) [+W]
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](../claims/vr-anatomy-teaching-improves-test-scores.md) [+W]
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](../claims/stepan-vr-equal-knowledge-higher-motivation.md) [~W]
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]

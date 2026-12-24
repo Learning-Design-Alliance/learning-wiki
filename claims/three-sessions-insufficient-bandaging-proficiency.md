@@ -45,6 +45,6 @@ Study 2's post-test analysis of the 52 students showed that across both instruct
 
 
 ## Related Claims
-- [After three training sessions, implicit- and explicit-group students performed equally well on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
-- [In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer](implicit-group-consistency-pressure-range-study3.md) — related
+- [After three training sessions, implicit- and explicit-group nursing students did not differ significantly on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
+- [Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol](implicit-group-consistency-pressure-range-study3.md) — related
 - [During initial bandaging practice, novice students taught with minimal implicit instructions performed comparably to students taught with a detailed explicit protocol](implicit-instruction-comparable-practice-performance-bandaging.md) — related

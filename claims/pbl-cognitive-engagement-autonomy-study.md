@@ -47,6 +47,5 @@ The introduction attributes to the second study by Rotgans and Schmidt an empiri
 ## Related Claims
 - [Situational interest in a PBL session follows a U-shape: it rises after the problem is presented and falls as knowledge closes the gap (knowledge-deprivation hypothesis)](knowledge-deprivation-hypothesis-situational-interest-u-shape.md) — related
 - [Element-level PBL studies show that problem quality, group functioning and prior knowledge predict interest, and familiar, learning-aligned, critical-reasoning problems raise interest and autonomous motivation](element-level-pbl-studies-predictors-of-interest.md) — related
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
 - [A special-issue study correlated content-analyzed reflection-journal concept frequencies with PBL students' academic achievement](reflection-journal-concept-frequency-achievement-study.md) — related
 - [Students reported a higher level of self-confidence in autonomous learning after online PBL in 2019–2020](pbl-increased-self-confidence-autonomous-learning.md) — related

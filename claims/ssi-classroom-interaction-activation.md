@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/ies.v8n1p142"
     title: "Sally B. Gutierez. (2015). Integrating Socio-Scientific Issues to Enhance the Bioethical Decision-Making Skills of High School Students. International Education Studies, 8(1). https://doi.org/10.5539/ies.v8n1p142"
     author: Sally B. Gutierez
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students were initially slightly passive but openly communicated with the teacher as the intervention progressed, producing an active learning environment. [→ Sally B. Gutierez 2015](#sally-b-gutierez-2015)
+`q1 i?` Students were initially slightly passive but openly communicated with the teacher as the intervention progressed, which the author describes as an active learning environment. [→ Sally B. Gutierez 2015](#sally-b-gutierez-2015)
 
 ## Evidence
 
@@ -35,17 +35,17 @@ sources:
 
 Sally B. Gutierez. (2015). Integrating Socio-Scientific Issues to Enhance the Bioethical Decision-Making Skills of High School Students. International Education Studies, 8(1). https://doi.org/10.5539/ies.v8n1p142
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Classroom observation reported in the Results and Discussion section of the quasi-experiment: early sessions showed passive students, later sessions showed open communication attributed to teaching approaches allowing "maximum participation of the students in expressing their views".
+Informal classroom observation reported in the Results and Discussion section of the quasi-experiment, with no observation protocol, counts or comparison with the conventional class: early sessions showed passive students, later sessions showed open communication attributed to teaching approaches allowing "maximum participation of the students in expressing their views".
 
 > "During the early classroom sessions, it was observed that students were slightly passive but as the intervention went on, they openly communicated with their teacher leading to an active learning environment."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives 72 students, but the degrees of freedom (72 between groups; 35 and 37 within) imply 74. Table 3's rows are mislabelled: it prints both groups' pretest means in the SSI row and both posttest means in the conventional row.
 
 ## Related Claims
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — reports the opposite
 - [Student-related barriers including resistance to PBL, work overload, dominance by a few students, high expectations of tutors, and insufficient communication skills hinder PBL implementation at Debre Berhan University medical school](dbu-pbl-student-related-barriers.md) — related
 - [Before the intervention, the SSI and Conventional groups did not differ significantly on bioethical decision-making pretest scores](ssi-conventional-pretest-comparability.md) — related
-- [Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction](ssi-integration-improves-bioethical-decision-making.md) — related
+- [A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally](ssi-integration-improves-bioethical-decision-making.md) — related

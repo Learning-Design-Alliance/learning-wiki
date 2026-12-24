@@ -43,7 +43,7 @@ The article proposes a balanced model in which the TA remains an active, pedagog
 - [Ta Chatgpt Hybrid 16 Point Score Gain](../claims/ta-chatgpt-hybrid-16-point-score-gain.md) [+M]
 - [Chatgpt 4O O1 Complementary Roles](../claims/chatgpt-4o-o1-complementary-roles.md) [+M]
 - [Instructor roles shift from exclusive information source toward orchestrating and regulating AI-mediated learning activities](../claims/instructor-role-shift-orchestrating-genai.md) [+W]
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
 
 ## Related Designs
 

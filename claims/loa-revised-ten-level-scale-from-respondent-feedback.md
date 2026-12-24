@@ -47,4 +47,4 @@ Instrument-development response to pilot feedback: the most common respondent co
 
 ## Related Claims
 - [Self-reported average level of technology use rose across three administrations of the LoA survey, though not for every technology](loa-pilot-self-reported-increase-all-20-technologies.md) — related
-- [Presentation software adoption rose even though it was modeled by instructors rather than directly taught](loa-presentation-software-modeled-not-taught-gain.md) — related
+- [Graduate students in a blended education course reported higher adoption of presentation software afterwards, although instructors only modeled it and did not teach it directly](loa-presentation-software-modeled-not-taught-gain.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-013-9169-0"
     title: "Gerry Stahl. (2013). Learning across levels. Computer-Supported Collaborative Learning, 8, 1–12. https://doi.org/10.1007/s11412-013-9169-0"
     author: Gerry Stahl
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2013 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants solving a dynamic-geometry problem rely on two major resource categories — mathematical/tool-enabled and collaboration resources — and Öner proposes analyzing the coordination of these resources, which characterizes collaborative dynamic-geometry problem solving, as a way to understand productive math learning (a methodological proposal from a case analysis; no learning outcome was assessed). [→ Gerry Stahl 2013](#gerry-stahl-2013)
+`q1 i?` Participants solving a dynamic-geometry problem rely on two major resource categories — mathematical/tool-enabled and collaboration resources — and Öner proposes analyzing the coordination of these resources, which characterizes collaborative dynamic-geometry problem solving, as a way to understand productive math learning (a methodological proposal from a case analysis; no learning outcome was assessed). [→ Gerry Stahl 2013](#gerry-stahl-2013)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Gerry Stahl. (2013). Learning across levels. Computer-Supported Collaborative Learning, 8, 1–12. https://doi.org/10.1007/s11412-013-9169-0
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 Öner's case study of two students working face-to-face on a shared dynamic-geometry problem, analyzed via Laborde's spatio-graphical versus technical reflection distinction. The article reports she 'shows how interrelated these can be,' e.g. a self-repair utterance naming equilateral triangles spanning conversational, linguistic and mathematical levels.
 

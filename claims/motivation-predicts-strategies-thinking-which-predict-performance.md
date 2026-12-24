@@ -55,7 +55,7 @@ SEM results section for the 2456-student model. The results also state "Metacogn
 - [Metacognition is significantly and positively associated with EFL students' critical thinking skills (Model 2)](metacognition-positively-associated-critical-thinking.md) — related
 - [Self-efficacy directly predicts critical thinking among university students](self-efficacy-predicts-critical-thinking.md) — related
 - [Metacognition is significantly and positively related to EFL students' academic writing performance (Model 1)](metacognition-positively-related-efl-academic-writing.md) — related
-- [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
+- [AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [Metacognitive strategies directly and positively predict writing performance in both L1 and L2 task-situated writing](metacognitive-strategies-predict-l1-l2-writing-performance.md) — related
 - [Flipped learning has a positive effect on academic achievement, motivation, metacognitive awareness and related outcomes](flipped-learning-positive-outcomes.md) — related
 - [Learning attitude, metacognition, and critical thinking were strongly positively correlated among nursing students](attitude-metacognition-critical-thinking-correlated.md) — related

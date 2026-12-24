@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge
-description: Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge
+title: "Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores"
+description: "Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores"
 id: instructor-feedback-greater-lab-score-improvements-than-ai-feedback
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge
+# Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a randomised controlled trial, students who received instructor feedback improved their lab scores significantly more than students who received AI feedback, controlling for midterm scores (group coefficient −4.97, p = 0.04). [→ Er 2024](#er-2024)
+`q3 i?` In a randomised controlled trial, students who revised their lab exam submission using instructor feedback raised its score significantly more than students using ChatGPT feedback, controlling for midterm scores (group coefficient −4.97, p = 0.04). [→ Er 2024](#er-2024)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Er, Erkan; Akçapınar, Gökhan; Bayazıt, Alper; Noroozi, Omid; Banihashem, Sey
 
 `q3 · i?` · `causal · r1`
 
-Robust ANCOVA (OLS with HC3 robust standard errors) on 35 students (18 instructor, 17 AI) in a randomised controlled trial, with change in lab scores as dependent variable and midterm scores as covariate. The group coefficient was −4.97 (p = 0.04); the midterm covariate was not significant (0.01, p = 0.83).
+Robust ANCOVA (OLS with HC3 robust standard errors) on 35 students (18 instructor, 17 AI) in a randomised controlled trial; 54 were randomised and 19 did not attend the feedback session. The dependent variable was the change in score when students revised the same Java lab exam submission with the feedback in hand (mean gain 9.11 vs. 4 points out of 100), so later learning was not tested; midterm scores were the covariate. The group coefficient was −4.97 (p = 0.04); the midterm covariate was not significant (0.01, p = 0.83).
 
 > "Given the coefficient for the group variable (−4.97) and its statistical significance ( p = 0.04), students who received AI feedback had a significantly lower average change in scores compared to those who received instructor feedback after accounting for their midterm scores."
 

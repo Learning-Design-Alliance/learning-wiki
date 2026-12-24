@@ -70,5 +70,5 @@ In the consistently high complexity group no statistically significant correlati
 ## Related Claims
 - [Consistently high complexity raises meta-awareness in Round 1 but not in later rounds](complexity-meta-awareness-round-1.md) — related
 - [Constantly high complexity lowers reported intrinsic cognitive load and metacognitive strategy use compared with gradually increasing complexity](high-complexity-lowers-icl-and-metacognitive-strategy-use.md) — related
-- [Consistently high task complexity yields faster immediate problem-solving than gradually increasing complexity, with no post-test difference](high-complexity-faster-immediate-performance.md) — related
+- [Students who practised a problem at full complexity from the start solved it faster in the next round than students who built up to it, but not two days later](high-complexity-faster-immediate-performance.md) — related
 - [Both metacognitive awareness dimensions correlate positively with deep approach and organized studying and negatively with an unreflective approach](metacognitive-awareness-correlates-approaches-learning.md) — related

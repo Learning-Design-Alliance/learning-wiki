@@ -43,7 +43,7 @@ Quasi-experimental comparison of post-washout lecture quality ratings by 60 stud
 > "After the washout period, teaching faculty of control group scored 73 while the intervention group got 86 score with a significant difference of p = 0.001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives the control group's knowledge score after the second lecture as 73 in one comparison and 76 in another. This does not affect the lecture-quality claim.
 
 ## Related Claims
 - [Lecture quality scores rose from pre-test to post-test within the intervention group (65 to 86, p < 0.001) and rose without a significant change within the control group (67 to 73, ns)](within-group-lecture-quality-gain-intervention-only.md) — related

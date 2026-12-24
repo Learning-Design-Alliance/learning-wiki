@@ -26,7 +26,7 @@ ICU Simulator is a browser-based, client-side educational simulation platform de
 
 - [Ventilator waveform patterns distinguish resistive from elastic load faults](../claims/ventilator-waveform-resistive-elastic-distinction.md) [+W]
 - [Pilot students began shifting from output-oriented toward mechanism-based explanations](../claims/pilot-shift-toward-mechanism-based-explanations.md) [+W]
-- [AI-supported module used mainly as a reflective comparison tool rather than an answer provider](../claims/ai-module-reflective-scaffold-use.md) [+W]
+- [In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis](../claims/ai-module-reflective-scaffold-use.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -45,5 +45,5 @@ Cross-sectional comparison between medical schools with and without a national p
 
 
 ## Related Claims
-- [Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam](pbl-curriculum-higher-prescribing-exam-scores.md) — related
+- [Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences](pbl-curriculum-higher-prescribing-exam-scores.md) — related
 - [European medical students' prescribing knowledge and skills are inadequate on a standardized pan-European exam](medical-students-prescribing-competence-inadequate.md) — related

@@ -45,6 +45,6 @@ Self-rated confidence (modified Smith et al. 10-item, 7-point Likert scale) meas
 
 
 ## Related Claims
-- [Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
+- [Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
 - [Program outcomes replicate across samples: between-group differences between the 2008 and 2009 cohorts are statistically non-significant](program-outcomes-replicate-across-two-cohorts.md) — related
 - [Standardized-patient (ICSC) ratings of communication skills improve significantly for the 2009 cohort but not for the 2008 cohort](sp-icsc-ratings-improve-2009-not-2008.md) — related

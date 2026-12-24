@@ -166,7 +166,6 @@ The expectation should weaken if comparisons with comparable learners and materi
 
 - [A tracing strategy combining segmentation and prediction produced more efficient learning than a non-interactive instructional condition](../claims/tracing-strategy-segmentation-prediction-efficiency.md) [+W]
 - [Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased](../claims/pacing-control-video-model-understanding.md) [+W]
-- [Segmentation of instructional videos enhances learning outcomes](../claims/segmentation-enhances-video-learning.md) [+W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

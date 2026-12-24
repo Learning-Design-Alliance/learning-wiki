@@ -46,7 +46,7 @@ The review's narrative section on external factors attributes to Munafo et al. (
 
 ## Related Claims
 - [Higher-visuospatial-ability learners experienced lower motion sickness in Desktop-VR, with a tendency for an interaction with format](vsa-motion-sickness-desktop-vr.md) — a narrower finding that bears on this claim
-- [Reported barriers to the VR session include headset ergonomics and occasional motion sickness](vr-barriers-headset-ergonomics-motion-sickness.md) — a narrower finding that bears on this claim
+- [Medical students who answered a survey after a VR anatomy session named headset ergonomics and occasional motion sickness as drawbacks](vr-barriers-headset-ergonomics-motion-sickness.md) — a narrower finding that bears on this claim
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [Preliminary experimental evidence supports motor competence moderating the influence of cognitively enriched physical activity on cognitive outcomes, especially working memory and social-emotional skills](motor-competence-moderates-enriched-pa-effects.md) — related

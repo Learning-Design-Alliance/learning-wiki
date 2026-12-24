@@ -42,7 +42,7 @@ As future work, the authors propose obtaining clearer CT imaging of the mitral v
 
 - [CT scans confirmed the 3D-printed cardiac replica's structure and valve positions were nearly the same as a human heart](../claims/ct-verification-of-3d-printed-cardiac-replica-shape.md) [+W]
 - [Four weeks of minimally invasive mitral valve simulation training reduced task completion time and raised skills scores for both students and residents](../claims/jebran-mimv-simulator-time-and-skills-gains.md) [+W]
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](../claims/joyce-mvr-osats-improvement.md) [+W]
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](../claims/joyce-mvr-osats-improvement.md) [+W]
 
 ## Related Strategies
 

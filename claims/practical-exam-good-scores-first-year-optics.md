@@ -45,7 +45,7 @@ Descriptive report of the course's practical exam, in which assessment covers bo
 
 
 ## Related Claims
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [First-year nursing students in class groups trained on a teacher-made IV injection model improved as much as those trained on a commercial model, with no significant difference in post-practice scores](teacher-made-model-equals-commercial-model-iv-training.md) — related
 - [Teachers qualitatively observed better retained experimental skills two to three years after the experiment-centered course, compared with students from classical tracks](qualitative-long-term-retention-experimental-skills.md) — related

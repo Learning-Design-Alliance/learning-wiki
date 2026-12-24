@@ -49,7 +49,7 @@ The study examined style shifting in three past tense morphemes by 17 intermedia
 - [Past copula style shifting occurs only between planned speech and unplanned speech](past-copula-shifting-speech-conditions-only.md) — a narrower finding that bears on this claim
 - [Regular past tense accuracy is greatest in planned writing, intermediate in planned speech, and least in unplanned speech](regular-past-accuracy-planned-writing-highest.md) — a narrower finding that bears on this claim
 - [The three planning conditions produced different accuracy orders for regular and irregular past, questioning the stability of the natural order](condition-dependent-accuracy-orders-natural-order-unstable.md) — related
-- [Monitoring significantly improves a second language learner's accuracy on learnable rules (subject-verb agreement, regular past tense) in the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
+- [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
 - [Unpressured within-task planning improves accuracy only when attention is guided to form](unpressured-within-task-planning-form-focused-accuracy.md) — related
 - [X-Word Grammar students improved significantly more on subject-verb agreement, borderline on tense, and not significantly on aspect/verb forms](xword-significant-subject-verb-agreement-gain.md) — related
 - [Correlations among performance tasks are low and drop as tasks become more heterogeneous, in writing and hands-on science assessments](claim-low-cross-task-correlations-performance-assessments.md) — related

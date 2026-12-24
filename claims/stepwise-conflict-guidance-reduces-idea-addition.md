@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group"
-description: "Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group"
+title: "Designers given stepwise constructive-conflict guidance added fewer new ideas than those who self-reflected, while those working with an antagonistic AI agent differed significantly from neither group"
+description: "Designers given stepwise constructive-conflict guidance added fewer new ideas than those who self-reflected, while those working with an antagonistic AI agent differed significantly from neither group"
 id: stepwise-conflict-guidance-reduces-idea-addition
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group
+# Designers given stepwise constructive-conflict guidance added fewer new ideas than those who self-reflected, while those working with an antagonistic AI agent differed significantly from neither group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -67,7 +67,7 @@ Same idea-addition analysis: the agent condition's mean fell between the other g
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novice designers' design thinking relative to self-reflection](agent-enacted-conflict-shifts-design-thinking.md) — related
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](constructive-conflict-increases-idea-editing.md) — related
-- [Novice designers given stepwise constructive-conflict prompts or an antagonistic agent reported reconsidering what makes a design effective more than designers who reflected without support](constructive-conflict-guidance-increases-reconsideration.md) — related
+- [Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support](constructive-conflict-guidance-increases-reconsideration.md) — related
 - [Novice designers deleted ideas only when confronted with stakeholder friction; unsupported self-reflection produced no deletions](idea-deletion-requires-stakeholder-friction.md) — related
 - [The antagonistic agent surfaced a broader set of stakeholder concerns than novice designers reached on their own](antagonistic-agent-broadens-stakeholder-coverage.md) — related
 - [In a within-subjects lab study (n = 12), Glitter improved discussion engagement, sparked new ideas, supported reflection, and increased preparedness for in-class activities](glitter-lab-study-improves-pre-class-engagement.md) — related

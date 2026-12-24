@@ -159,7 +159,7 @@ This pattern is scoped to pairs and small groups where each member's individual 
 - [When supportive information was presented before the learning task clusters, online discussion led to better knowledge construction than personal discussion](../claims/online-discussion-better-than-personal-under-information-before.md) [~W]
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](../claims/wip-more-clarification-positioning-epistemic.md) [+W]
 - [An individual preparation phase yields significantly more types of cross-links in collaborative concept maps, with a large effect size](../claims/wip-significant-types-of-cross-links.md) [+W]
-- [Representational scripting produced no individual learning gains: overall post-test scores did not exceed pre-test scores](../claims/no-individual-learning-gains.md) [-W]
+- [Across four versions of representational scripting, students' overall knowledge post-test scores did not exceed their pre-test scores](../claims/no-individual-learning-gains.md) [-W]
 - [Collaborative learning has a large positive effect on academic success in Turkish language instruction (REM ES = 0.816)](../claims/collaborative-learning-large-effect-turkish.md) [~W]
 - [Collaboration is rarely explicitly designed or measured in virtual-laboratory physics studies despite group work being the norm](../claims/collaboration-rarely-designed-or-measured.md) [~W]
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](../claims/treatment-more-student-pair-collaboration.md) [+W]

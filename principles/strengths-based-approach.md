@@ -141,7 +141,7 @@ Claims in the wiki that bear on the page's premise, not used in the model above.
 - [Reading Failure Fixed Ability Attribution](../claims/reading-failure-fixed-ability-attribution.md) [+M]
 - [Trafficking Labels Shift Counselor Attitudes Toward Victimization](../claims/trafficking-labels-shift-counselor-attitudes-toward-victimization.md) [+M]
 - [Attitudes Demographics Predict Counselor Rape Myth Acceptance](../claims/attitudes-demographics-predict-counselor-rape-myth-acceptance.md) [+M]
-- [Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group](../claims/label-condition-moderates-empathy-predictors.md) [~W]
+- [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](../claims/label-condition-moderates-empathy-predictors.md) [~W]
 - [Unschooled illiterate adults living in print-rich environments have good knowledge of the pragmatic functions and uses of written language but cannot read environmental print out of context](../claims/illiterate-adults-know-functions-not-environmental-print.md) [+W] — attached 2026-10-17 from Kurvers et al. (2009), which proposed "Build adult literacy teaching on the print knowledge learners bring into the classroom".
 - [In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections](../claims/leveraging-biology-identity-engages-physics.md) [+W] — attached 2026-11-17 from Vashti Sawtelle et al. (2013), which proposed "Treat students' incoming expectations about a discipline as mutable and proactively work to reshape them through course design".
 
@@ -388,7 +388,7 @@ The principle holds that the language counselors use to describe clients shapes 
 
 - [Trafficking Labels Shift Counselor Attitudes Toward Victimization](../claims/trafficking-labels-shift-counselor-attitudes-toward-victimization.md) [+M]
 - [Attitudes Demographics Predict Counselor Rape Myth Acceptance](../claims/attitudes-demographics-predict-counselor-rape-myth-acceptance.md) [+M]
-- [Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group](../claims/label-condition-moderates-empathy-predictors.md) [~W]
+- [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](../claims/label-condition-moderates-empathy-predictors.md) [~W]
 
 ## Related Principles
 - 

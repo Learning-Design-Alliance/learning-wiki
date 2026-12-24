@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions
-description: Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions
+title: "Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones"
+description: "Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones"
 id: virtual-simulation-duration-over-30-minutes-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions
+# Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Sim Jia Jia Marcia, Rusli Khairul Dzakirin Bin, Seah Betsy, Levett-Jones Tracy, 
 
 `q3 · i3` · `quant-synthesis · r3`
 
-Subgroup analysis of skills demonstration outcomes comparing learning durations: studies over 30 minutes (four studies, n = 255, d = 2.82) versus 30 minutes or less (two studies, n = 189, d = 0.28). The subgroup difference was significant (p = .005) but with considerable heterogeneity (I² = 87.0%).
+Subgroup analysis of skills demonstration outcomes comparing learning durations: studies over 30 minutes (four studies, n = 255, d = 2.82) versus 30 minutes or less (two studies, n = 189, d = 0.28). The subgroup difference was significant (p = .005) but with considerable heterogeneity (I² = 87.0%). The same four and two trials also form the nonimmersive and immersive groups, so session length cannot be separated from immersion.
 
 > "virtual simulation had a greater effect in increasing skills performance scores, with significant subgroup differences of considerable heterogeneity (I 2 = 87.0%, p = .005), when the duration was more than 30 minutes (d = 2.82) and when using nonimmersive virtual simulation (d = 2.82)."
 
@@ -45,7 +45,7 @@ Subgroup analysis of skills demonstration outcomes comparing learning durations:
 
 
 ## Related Claims
-- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — related
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
 - [Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more](simulation-duration-under-800-minutes-larger-effects.md) — related

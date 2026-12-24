@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-06928-y"
     title: "Lin Wenxue, Yu Jian, Peng Xiaoping, Xia Jianfu, Huang Bingchen, Li Rizeng. (2025). Study on the application of progressive training method combined with imagery training method in laparoscopic suturing skills training for resident physicians. BMC Medical Education. https://doi.org/10.1186/s12909-025-06928-y"
     author: Lin Wenxue, Yu Jian, Peng Xiaoping, Xia Jianfu, Huang Bingchen, Li Rizeng
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the third test, the experimental group's operation error count and tissue-handling LS-CAT score were significantly better than the control group's, while total LS-CAT scores and suturing times showed no significant differences. [→ Lin Wenxue 2025](#lin-wenxue-2025)
+`q3 i?` In the third test, the experimental group's operation error count and tissue-handling LS-CAT score were significantly better than the control group's, while total LS-CAT scores and suturing times showed no significant differences. [→ Lin Wenxue 2025](#lin-wenxue-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin Wenxue, Yu Jian, Peng Xiaoping, Xia Jianfu, Huang Bingchen, Li Rizeng. (2025). Study on the application of progressive training method combined with imagery training method in laparoscopic suturing skills training for resident physicians. BMC Medical Education. https://doi.org/10.1186/s12909-025-06928-y
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Mann-Whitney U comparison after 300 min of training in the same RCT. Table 4 prints tissue handling 5.0 vs 6 (P = 0.042) and error count 1.0 vs 3.0 (P = 0.003); total score P = 0.21 and suturing time P = 0.174. No effect size printed.
 

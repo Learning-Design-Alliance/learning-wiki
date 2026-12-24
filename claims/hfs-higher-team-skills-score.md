@@ -42,7 +42,7 @@ Teamwork was rated during the seven-day simulation scenario test using the first
 > "In addition, the mean HFS group’s team skills score was significantly higher than mean IVC group’s score (11.5 ± 2.5 vs 8.4 ± 3.1; p < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: MCQ statistics are inconsistent: post-test 1 p is < 0.001 in the text and 0.160 in Table 1; delta-score 1 p is < 0.001 in the text and 0.012 in the table; the mean relative gains (82.4% vs 47.2%) do not fit the printed means (9.8 to 14.5 vs 8.8 to 13.9). The checklist and teamwork results are consistent.
 
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
@@ -51,4 +51,4 @@ Teamwork was rated during the seven-day simulation scenario test using the first
 - [Students trained by high-fidelity simulation scored higher on the acute asthma simulation scenario checklist clinical score than video-case-trained students](hfs-higher-checklist-clinical-score.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related
 - [Mayo High Performance Teamwork Scale responses shifted from a 71% presurvey average to a 95% postsurvey average of consistent teamwork behavior](mayo-teamwork-scale-71-to-95-shift.md) — related
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related

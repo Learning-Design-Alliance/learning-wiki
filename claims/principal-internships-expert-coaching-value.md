@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity"
-description: "Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity"
+title: "Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states"
+description: "Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states"
 id: principal-internships-expert-coaching-value
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity
+# Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

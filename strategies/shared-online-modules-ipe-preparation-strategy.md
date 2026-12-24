@@ -40,7 +40,7 @@ The article recommends that future iterations of the modules "may contain more c
 
 ## Claims
 
-- [Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items](../claims/module-quiz-scores-weaker-on-appraisal-and-mesh.md) [+W]
+- [After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics](../claims/module-quiz-scores-weaker-on-appraisal-and-mesh.md) [+W]
 
 ## Related Patterns
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1916-0216-43-7"
     title: "Mendez Adrian, Seikaly Hadi, Ansari Kal, Murphy Russell, Cote David. (2014). High definition video teaching module for learning neck dissection. Journal of Otolaryngology - Head & Neck Surgery. https://doi.org/10.1186/1916-0216-43-7"
     author: Mendez Adrian, Seikaly Hadi, Ansari Kal, Murphy Russell, Cote David
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After exposure to the HDVM, total surgical errors committed by residents during selective neck dissection fell from 91 to 41, a 55% decrease that was statistically significant. [→ Mendez Adrian 2014](#mendez-adrian-2014)
+`q1 i?` After exposure to the HDVM, total surgical errors committed by six residents during selective neck dissection fell from 91 to 41, a 55% decrease that was statistically significant. [→ Mendez Adrian 2014](#mendez-adrian-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mendez Adrian, Seikaly Hadi, Ansari Kal, Murphy Russell, Cote David. (2014). High definition video teaching module for learning neck dissection. Journal of Otolaryngology - Head & Neck Surgery. https://doi.org/10.1186/1916-0216-43-7
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Prospective single-group pre-post study at a tertiary care academic center in which otolaryngology residents each performed a selective neck dissection before and after HDVM exposure, with blinded OCHRA video scoring. Total errors fell from 91 to 41, "a 55% decrease in the number of errors committed pre-HDVM that was statistically significant".
+Prospective single-group pre-post study at a tertiary care academic center in which 6 otolaryngology residents each performed a selective neck dissection before and after HDVM exposure, with blinded OCHRA video scoring. Total errors fell from 91 to 41, "a 55% decrease in the number of errors committed pre-HDVM that was statistically significant".
 
 > "The total numbers of errors committed prior to exposure to the HDVM were 91. The total numbers of errors committed following exposure to the module were 41. This represented a 55% decrease in the number of errors committed pre-HDVM that was statistically significant"
 

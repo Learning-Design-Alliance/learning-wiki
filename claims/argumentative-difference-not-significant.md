@@ -45,5 +45,5 @@ Field-testing results for argumentative representation: experimental class 29.17
 
 
 ## Related Claims
-- [Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes](android-local-culture-media-improves-representation-competence.md) — reports the opposite
+- [Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class](android-local-culture-media-improves-representation-competence.md) — reports the opposite
 - [Experimental-class students showed higher diagrammatic representation gains than control-class students after using the Android media](diagrammatic-gain-higher-experimental-class.md) — related

@@ -53,7 +53,7 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [After hands-on use, 96% of students wanted AIDA in their studies, with the quiz function the most liked feature](aida-post-use-96-percent-quiz-most-liked.md) — related
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
 - [Learners using TMM showed positive engagement, motivated by the software's scoring feature](tmm-scoring-feature-drove-learner-engagement.md) — related
-- [PointSolutions wagering questions help keep poorly performing teams engaged in review games](wager-questions-engagement.md) — related
+- [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](wager-questions-engagement.md) — related
 - [Novice trainees rate PLAN A as engaging and helpful for understanding escalation rationale, though feedback was informal and not formally measured](plan-a-learner-engagement-feedback.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
 - [Most intervention students cited the new exercises as their most effective preparation for the phylogenetics lab, while 13% wanted more between-tree comparison practice](student-feedback-preparation-survey.md) — related

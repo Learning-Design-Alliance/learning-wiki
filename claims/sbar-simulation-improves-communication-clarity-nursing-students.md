@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies
-description: SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies
+title: "In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation"
+description: "In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation"
 id: sbar-simulation-improves-communication-clarity-nursing-students
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies
+# In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Six of the 12 included studies produced significant results in favor of SBAR-based simulation for communication clarity. [→ Yun Jungmi 2023](#yun-jungmi-2023)
+`q3 i?` Six of the 12 included studies produced significant results in favor of SBAR-based simulation for communication clarity; not all 12 measured it, and nine of the 12 were rated weak in quality. [→ Yun Jungmi 2023](#yun-jungmi-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Yun Jungmi, Lee Yun Ji, Kang Kyoungrim, Park Jongmin. (2023). Effectiveness of S
 
 `q3 · i?` · `review · r3`
 
-Systematic review following PRISMA with PROSPERO registration, analyzing 12 studies (3 RCTs, 9 quasi-experimental) using the framework approach with narrative summary. The review reports that "six out of 12 studies produced significant results in favor of SBAR-based simulation in terms of communication clarity."
+Systematic review following PRISMA with PROSPERO registration, analyzing 12 studies (3 RCTs, 9 quasi-experimental) using the framework approach with narrative summary; nine studies were rated weak in quality, three moderate and none strong. The review reports that "six out of 12 studies produced significant results in favor of SBAR-based simulation in terms of communication clarity."
 
 > "The results of six out of 12 studies produced significant results in favor of SBAR-based simulation in terms of communication clarity."
 

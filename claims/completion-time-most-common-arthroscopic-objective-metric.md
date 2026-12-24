@@ -45,7 +45,7 @@ Systematic review of 28 primary studies on arthroscopic training assessment. Fre
 
 
 ## Related Claims
-- [Most studies (60.7%) of arthroscopic skills training combined objective metrics with subjective assessment scales](combined-objective-subjective-assessment-majority-studies.md) — related
+- [In a review of 28 studies of arthroscopic training, about half combined objective metrics with subjective rating scales, and none compared the two](combined-objective-subjective-assessment-majority-studies.md) — related
 - [Objective metrics are used more frequently in simulated environments, while GRS and checklists are used with actual patients](context-preference-objective-simulated-subjective-patients.md) — related
 - [ASSET is the most commonly used global rating scale for arthroscopic skills assessment, used in 10 of the reviewed studies](asset-most-common-grs-arthroscopic-training.md) — related
 - [Completion time detects training gains only in less experienced trainees, per the review's account of Kim et al.](completion-time-significant-only-less-experienced-trainees.md) — a narrower finding that bears on this claim

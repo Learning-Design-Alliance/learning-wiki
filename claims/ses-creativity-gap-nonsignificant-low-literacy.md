@@ -47,5 +47,5 @@ Observational analysis (Study 1) conditioning the SES gap on ROAR-SRE reading pr
 ## Related Claims
 - [In the whole sample, the creativity gap across reading-ability levels (0.470 s.d.) exceeds the SES creativity gap by far](reading-ability-gap-exceeds-ses-gap.md) — related
 - [Standard creativity measures show a statistically significant SES gap among Brazilian 6-9th graders, with high-SES students scoring 0.154 s.d. higher than low-SES students](ses-gap-standard-creativity-measures-brazil.md) — related
-- [Experimentally removing reading requirements eliminates the SES gap in standard creativity measures: high-SES students outperform low-SES ones only when they read the prompts themselves](rct-reading-requirements-eliminate-ses-gap.md) — related
-- [In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts](pisa-items-ses-gap-reverses-without-reading.md) — related
+- [When enumerators read the prompts aloud, the SES gap in standard creativity measures was about half as large and no longer significant](rct-reading-requirements-eliminate-ses-gap.md) — related
+- [In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them](pisa-items-ses-gap-reverses-without-reading.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM agreement with human examiners is limited in fast mode and improves in reasoning or thinking modes
-description: LLM agreement with human examiners is limited in fast mode and improves in reasoning or thinking modes
+title: "LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested"
+description: "LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested"
 id: llm-fast-mode-limited-thinking-mode-better-agreement
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.3389/feduc.2026.1904452"
     title: "Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452"
     author: Brevik A, Jerpseth H and Lafontan SR
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# LLM agreement with human examiners is limited in fast mode and improves in reasoning or thinking modes
+# LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Fast-mode LLM grading showed low weighted kappas with humans (0.070–0.287); thinking mode raised agreement for ChatGPT (to 0.718), Kimi (0.571) and LeChat (0.186) but not for Gemini, which fell to 0.237. [→ Brevik A 2026](#brevik-a-2026)
+`q2 i?` Fast-mode LLM grading showed low weighted kappas with humans (0.070–0.287); thinking mode raised agreement for ChatGPT (to 0.718), Kimi (0.571) and LeChat (0.186) but not for Gemini, which fell to 0.237. [→ Brevik A 2026](#brevik-a-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Single-file comparison of four LLMs against human grades on 32 submissions. Table 1 shows fast-mode kappas of 0.269 (ChatGPT), 0.287 (Gemini), 0.070 (LeChat), 0.227 (Kimi); thinking mode raised them for ChatGPT (0.718), Kimi (0.571) and LeChat (0.186) but lowered Gemini's (0.237); Gemini Pro, tested only in thinking mode, reached 0.380. In thinking mode "the LLMs utilized more of the full grading scale".
 
@@ -49,7 +49,7 @@ Single-file comparison of four LLMs against human grades on 32 submissions. Tabl
 ## Related Claims
 - [ChatGPT in thinking mode shows the strongest agreement with human examiners on essay-style exam grading (weighted kappa 0.718)](chatgpt-thinking-mode-strongest-human-grading-agreement.md) — a narrower finding that bears on this claim
 - [Kimi shows reasonable but weaker agreement with human examiners than ChatGPT (weighted kappa 0.571)](kimi-reasonable-human-grading-agreement.md) — a narrower finding that bears on this claim
-- [LLMs use fewer extreme grades than human examiners, with grade-dependent opposing biases compressing grades toward the middle](llm-central-tendency-grade-compression.md) — related
+- [LLMs use fewer extreme grades than human examiners, and ChatGPT raised lower grades and lowered higher ones, compressing grades toward the middle](llm-central-tendency-grade-compression.md) — related
 - [Hint-based prompts raise ChatGPT scoring agreement with human experts to 98–100%, while no-hint prompts are unstable (Q2 precision 0.42)](hint-prompts-raise-llm-scoring-agreement.md) — related
 - [Prior non-LLM automated coding approaches yielded variable and often lower agreement with human coders on teacher knowledge measures, especially PCK](prior-automated-coding-variable-lower-agreement-pck.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related

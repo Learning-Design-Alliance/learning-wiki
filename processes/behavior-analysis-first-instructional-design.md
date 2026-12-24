@@ -54,7 +54,7 @@ Glaser's design orientation sets a task sequence: specify the terminal performan
 - [Latent profile analysis of pre-service teachers' CT skills identifies three profiles (Novice, Developing, Proficient), revealing heterogeneous, non-linear skill acquisition](../claims/three-ct-profiles-preservice-teachers-lpa.md) [+W]
 - [Advanced-placement students outperformed vocational-school students on most learner characteristics, with large effect sizes except interest](../claims/school-track-differences-learner-characteristics.md) [~W]
 - [Baseline reading and untaught Grade 2 vocabulary scores correlated moderately with near-, mid-, and far-transfer comprehension outcomes](../claims/baseline-reading-and-untaught-vocabulary-correlations-transfer.md) [~W]
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](../claims/prior-math-ability-mixed-moderator.md) [~W]
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](../claims/prior-math-ability-mixed-moderator.md) [~W]
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](../claims/mpk-influences-mlta.md) [+W]
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](../claims/pre-intervention-math-skill-no-moderation-first-grade-intervention.md) [-W]
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](../claims/pre-test-equivalent-departments.md) [+W]

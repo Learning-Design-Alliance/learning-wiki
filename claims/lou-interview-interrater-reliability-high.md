@@ -47,8 +47,7 @@ Second-year (Fall 1975-Spring 1976) rating procedure in which the interviewer's 
 
 
 ## Related Claims
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](framework-scoring-high-consistency-physics.md) — related
-- [LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information](lou-interview-validated-against-ethnography.md) — related
+- [LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols](lou-interview-validated-against-ethnography.md) — related
 - [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related

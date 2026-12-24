@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-024-09674-8"
     title: "Ashlyn Pierson, D. Teo Keifert, Bethany Daniel, Sarah Lee, Tessaly Jen, Adam Bell, Heather Johnson, Rachel Askew, Andrea Henrie. (2024). Designing to support equity-as-transformation perspectives for multilingual science learners. Instructional Science. https://doi.org/10.1007/s11251-024-09674-8"
     author: Ashlyn Pierson, D. Teo Keifert, Bethany Daniel, Sarah Lee, Tessaly Jen, Adam Bell, Heather Johnson, Rachel Askew, Andrea Henrie
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the first Summer PD 2 workshop, debrief reflections reified rather than rearticulated monolingual language ideologies, maintaining an equity-as-access framing despite the immersive French activity. [→ Ashlyn Pierson 2024](#ashlyn-pierson-2024)
+`q1 i?` In the first Summer PD 2 workshop, debrief reflections reified rather than rearticulated monolingual language ideologies, maintaining an equity-as-access framing despite the immersive French activity. [→ Ashlyn Pierson 2024](#ashlyn-pierson-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ashlyn Pierson, D. Teo Keifert, Bethany Daniel, Sarah Lee, Tessaly Jen, Adam Bell, Heather Johnson, Rachel Askew, Andrea Henrie. (2024). Designing to support equity-as-transformation perspectives for multilingual science learners. Instructional Science. https://doi.org/10.1007/s11251-024-09674-8
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Case-study analysis of the French storybook debrief from the second summer PD with Cohort 1. Teachers connected multimodal strategies to preparing for state English assessments; discussion of the term academic language led teachers to describe academic English as an essential goal, not critical reexamination.
 

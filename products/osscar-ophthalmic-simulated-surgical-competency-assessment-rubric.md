@@ -26,7 +26,7 @@ OSSCAR is a 16-step, three-level rubric adapted from the ICO-OSCAR for grading o
 - **Modified three-stage Dreyfus model of surgical skill acquisition underpinning the Sim-OSSCAR**: The rubric is anchored to the Dreyfus model of skills acquisition, in which surgeons progress from novice through advanced beginner to competence. The article states the OSCAR was "further adapted to a modified three-stage Dreyfus scale (novice, advanced beginner, competent)," excluding the proficient and expert stages because trainees were not expected to become experts during training. Competence means performing a task independently to an acceptable standard, though it might lack refinement. (Dean William H. FRCOphth et al. (2019))
 
 ### Claims
-- [Masked grading of simulation videos shows residents' surgical competency scores increased by 6.95 points after distance wet lab training](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+M]
+- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+M]
 
 ## Related Products and Programmes
 -

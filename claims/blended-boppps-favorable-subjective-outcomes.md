@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability
-description: Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability
+title: "Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes"
+description: "Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes"
 id: blended-boppps-favorable-subjective-outcomes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05917-x"
     title: "Li Shuze, Wei Wei, Li Xiaofeng, Ma Li, Li Qiujuan, Sun Xiance, Chen Xin. (2024). Impacts of blended learning with BOPPPS model on Chinese medical undergraduate students: a comprehensive systematic review and meta-analysis of 44 studies. BMC Medical Education. https://doi.org/10.1186/s12909-024-05917-x"
     author: Li Shuze, Wei Wei, Li Xiaofeng, Ma Li, Li Qiujuan, Sun Xiance, Chen Xin
-    q: 3
+    q: 4
     i: 2
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability
+# Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Questionnaire-based meta-analysis found positive associations for autonomous learning ability (SMD = 0.825), learning interest (SMD = 0.735), teamwork ability (SMD = 0.846), interpersonal skills (SMD = 0.851), problem-solving ability (SMD = 0.786), group interaction (SMD = 0.804), learning engagement (SMD = 0.747), and learning strategies (SMD = 0.524). [→ Li Shuze 2024](#li-shuze-2024)
+`q4 i2` Compared with lecture-based learning, pooled questionnaire ratings were higher under blended BOPPPS teaching for autonomous learning ability (SMD = 0.825), learning interest (SMD = 0.735), teamwork ability (SMD = 0.846), interpersonal skills (SMD = 0.851), problem-solving ability (SMD = 0.786), group interaction (SMD = 0.804), learning engagement (SMD = 0.747), and learning strategies (SMD = 0.524). [→ Li Shuze 2024](#li-shuze-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Li Shuze, Wei Wei, Li Xiaofeng, Ma Li, Li Qiujuan, Sun Xiance, Chen Xin. (2024). Impacts of blended learning with BOPPPS model on Chinese medical undergraduate students: a comprehensive systematic review and meta-analysis of 44 studies. BMC Medical Education. https://doi.org/10.1186/s12909-024-05917-x
 
-`q3 · i2` · `quant-synthesis · r2`
+`q4 · i2` · `quant-synthesis · r2`
 
-Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for autonomous learning ability and 4 studies (482 students) for learning interest, among other subjective outcomes. Pooled SMDs ranged from 0.524 to 0.851 across the eight abilities.
+Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for autonomous learning ability and 4 studies (482 students) for learning interest, among other subjective outcomes. Pooled SMDs ranged from 0.524 to 0.851 across the eight outcomes. These are students' own ratings, not tested skills, and several pooled results varied widely between studies (I² of 74% to 94% for five of the eight).
 
 > "autonomous learning ability (SMD = 0.825; 95% CI = 0.610–1.041; I2 = 81.9%; P < 0.001), learning interest (SMD = 0.735; 95% CI = 0.350–1.119; I2 = 74.1%; P = 0.009)"
 

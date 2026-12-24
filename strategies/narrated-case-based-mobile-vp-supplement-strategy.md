@@ -43,7 +43,6 @@ The article's first recommendation is that "Narrated case-based mobile virtual p
 - [Supplementing traditional instruction with a mobile virtual patient application produces a significant group-by-measurement interaction in physiotherapy students' achievement](../claims/mobile-vp-interaction-achievement-gains.md) [+W]
 - [Posttest achievement scores of the mobile-application group were significantly higher than the control group (t(50) = 4.09, p < .001, d = 1.135)](../claims/mobile-vp-posttest-ttest-difference.md) [+W]
 - [Students reported the application increased self-confidence before meeting real patients and supported case-solving ability](../claims/mobile-vp-qualitative-confidence-case-solving.md) [+W]
-- [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+W]
 - [Experimental-group students gained far more within-group achievement than control students (d = 1.215 vs d = .464)](../claims/mobile-vp-within-group-effect-sizes.md) [+W]
 
 ## Related Patterns

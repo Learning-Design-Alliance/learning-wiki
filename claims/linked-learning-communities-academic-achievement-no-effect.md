@@ -15,7 +15,7 @@ sources:
     title: "What Works Clearinghouse, U.S. Department of Education. (2014). Linked Learning Communities. WWC Intervention Report. https://ies.ed.gov/ncee/wwc/InterventionReport/630"
     author: What Works Clearinghouse, U.S. Department of Education
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 3
   - id: what-works-clearinghouse-2014-2
@@ -23,7 +23,7 @@ sources:
     title: "What Works Clearinghouse, U.S. Department of Education. (2014). Linked Learning Communities. WWC Intervention Report. https://ies.ed.gov/ncee/wwc/InterventionReport/630"
     author: What Works Clearinghouse, U.S. Department of Education
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 3
 ---
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the Kingsborough RCT, intervention students were more likely to earn a GPA of at least C (64% versus 59%), but the effect was only marginally significant and not substantively important. [→ What Works Clearinghouse 2014](#what-works-clearinghouse-2014)
-`q3 i?` In the Hillsborough RCT, no statistically significant difference emerged in the proportion earning at least a C in the program semester or the first semester postprogram. [→ What Works Clearinghouse 2014 (2)](#what-works-clearinghouse-2014-2)
+`q3 i0` In the Kingsborough RCT, intervention students were more likely to earn a GPA of at least C (64% versus 59%), but the effect was only marginally significant and not substantively important. [→ What Works Clearinghouse 2014](#what-works-clearinghouse-2014)
+`q3 i0` In the Hillsborough RCT, no statistically significant difference emerged in the proportion earning at least a C in the program semester or the first semester postprogram. [→ What Works Clearinghouse 2014 (2)](#what-works-clearinghouse-2014-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 What Works Clearinghouse, U.S. Department of Education. (2014). Linked Learning Communities. WWC Intervention Report. https://ies.ed.gov/ncee/wwc/InterventionReport/630
 
-`q3 · i?` · `causal · r3`
+`q3 · i0` · `causal · r3`
 
-Kingsborough Community College RCT (Sommo et al., 2012; 1,534 students) reporting proportion of students with GPA of at least C. Difference was "marginally statistically significant (p < .10)" only, with an average improvement index of +4 percentile points printed in Appendix Table A1.
+Kingsborough Community College RCT (Sommo et al., 2012; 1,534 students) reporting proportion of students with GPA of at least C. Difference was "marginally statistically significant (p < .10)" only, with an average improvement index of +4 percentile points printed in Appendix Table A1, from an effect size of 0.11.
 
 > "Intervention group students were more likely to have an overall average of at least a C than were comparison group students (64% versus 59%). This effect was marginally statistically significant (p < .10), but it was not large enough to be considered substantively important."
 
@@ -54,9 +54,9 @@ Kingsborough Community College RCT (Sommo et al., 2012; 1,534 students) reportin
 
 What Works Clearinghouse, U.S. Department of Education. (2014). Linked Learning Communities. WWC Intervention Report. https://ies.ed.gov/ncee/wwc/InterventionReport/630
 
-`q3 · i?` · `causal · r3`
+`q3 · i0` · `causal · r3`
 
-Hillsborough Community College RCT (Weiss et al., 2010; 1,071 students) comparing learning community and comparison students on GPA of at least C. Neither observed difference was significant or substantively important; Appendix Table A2 prints an improvement index of +1 for academic achievement.
+Hillsborough Community College RCT (Weiss et al., 2010; 1,071 students) comparing learning community and comparison students on GPA of at least C. Neither observed difference was significant or substantively important; Appendix Table A2 prints an improvement index of +1 for academic achievement, from effect sizes of 0.04 and -0.04.
 
 > "Weiss et al. (2010) reported no statistically significant difference in the proportion of students with an overall grade point average of at least a C either in the program semester (73% versus 72%) or in the first semester postprogram (65% versus 66%)."
 

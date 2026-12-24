@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end
-description: LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end
+title: "In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit"
+description: "In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit"
 id: lms-process-indicators-pilot
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://doi.org/10.1186/s40594-026-00630-1"
     title: "Bin Bakheet, T., Alamri, H., & Alshaya, F. (2026). Developing deep learning in science through an adaptive AI-based STEM instructional program: evidence from sixth-grade classrooms. International Journal of STEM Education. https://doi.org/10.1186/s40594-026-00630-1"
     author: "Bin Bakheet, T., Alamri, H., & Alshaya, F."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end
+# In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Bin Bakheet 2026: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` System-generated LMS logs for the experimental group captured interaction patterns, mastery progression, remediation cycles, and adaptive redirection across the intervention. [→ Bin Bakheet 2026](#bin-bakheet-2026)
+`q1 i?` LMS logs for the 15 students using the adaptive program showed 2–4 remediation cycles per student, 1.6–2.1 attempts per item, and 80–90% of students redirected at least once over eight weeks. [→ Bin Bakheet 2026](#bin-bakheet-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Bin Bakheet, T., Alamri, H., & Alshaya, F. (2026). Developing deep learning in science through an adaptive AI-based STEM instructional program: evidence from sixth-grade classrooms. International Journal of STEM Education. https://doi.org/10.1186/s40594-026-00630-1
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Descriptive log analysis of the experimental group (N = 15) over eight weeks, aggregating per-student values into group means with min–max ranges. Table 3 reports, for example, mastery achieved by end of unit in the 88–92% range and 2–4 remediation cycles per student; these are descriptive summaries with no effect sizes.
+Descriptive log analysis of the experimental group (N = 15) over eight weeks, aggregating per-student values into group means with min–max ranges. Table 3 reports 88–92% mastery per micro-lesson, 100% final unit mastery (60% without repeated remediation) and 2–4 remediation cycles per student. The authors note that the mastery system forces attainment; the control class has no comparable logs.
 
 > "These indicators capture learner interaction patterns, mastery progression, remediation cycles, and adaptive redirection mechanisms embedded within the instructional design. All indicators were computed using system-generated LMS log data for the experimental group (N = 15)."
 
@@ -47,7 +47,7 @@ Descriptive log analysis of the experimental group (N = 15) over eight weeks, ag
 
 
 ## Related Claims
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [LMS log analysis showed groups spent roughly 9 days to 2 weeks per module after M1, and completed implementation (M5) faster than expected](lms-module-timing-m5-faster.md) — related
 - [Instructor co-designed tagging transforms raw LMS log data into structured event data reflecting course design and temporal context](clickstream-tagging-transforms-logs-into-contextualized-events.md) — related
 - [Interaction volume during AI-supported practice sessions did not differ significantly across conditions, supporting comparability of practice exposure](practice-exposure-comparable-across-conditions.md) — related

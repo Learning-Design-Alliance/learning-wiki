@@ -49,6 +49,6 @@ Bootstrapping with 1000 samples in Study 1 (N = 152) for the CPT; both indirect 
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Actual effort is a significant positive predictor of test achievement across all three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
+- [Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
 - [Actual effort is a significantly stronger predictor of test achievement than actual interest in the CPT and the computer-based learning environment, but not in the MPT](actual-effort-stronger-than-actual-interest.md) — related
 - [Triggered interest predicts test achievement only when learners have prior experience with the task domain (CPT), not in the MPT or computer-based environment](triggered-interest-predicts-achievement-only-with-prior-experience.md) — related

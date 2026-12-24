@@ -50,5 +50,5 @@ Chi-square test of homogeneity on 408 qualified applicants in the 2021–2022 cy
 
 ## Related Claims
 - [Holistic rubric ranking was associated with slightly higher mean GPAs in the interview-invited pool than vGRE ranking, an untested descriptive difference](hr-ranking-iti-mean-gpas-slightly-higher.md) — related
-- [Ranking qualified applicants by verbal GRE produced a statistically significant racial/ethnic imbalance, with White/non-Hispanic applicants overrepresented in the interview-invited pool](vgre-ranking-white-overrepresented-iti-pool.md) — reports the opposite
+- [When one physical therapy programme ranked qualified applicants by verbal GRE, White/non-Hispanic applicants were overrepresented among those invited to interview; under a holistic rubric the next year there was no significant imbalance](vgre-ranking-white-overrepresented-iti-pool.md) — reports the opposite
 - [Racial/ethnic distributions of matriculating cohorts did not differ significantly between the vGRE-ranked and holistic-rubric-ranked cycles](matriculated-cohorts-no-significant-difference.md) — related

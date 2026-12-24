@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The experimental group outgained the control group by 25.5 percentage points across the five fluency items
-description: The experimental group outgained the control group by 25.5 percentage points across the five fluency items
+title: "After a month of cooperative learning, the experimental group scored 25.5 percentage points above the control group on five fluency items, having started 6.2 points ahead"
+description: "After a month of cooperative learning, the experimental group scored 25.5 percentage points above the control group on five fluency items, having started 6.2 points ahead"
 id: fluency-posttest-item-percentages-experimental-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The experimental group outgained the control group by 25.5 percentage points across the five fluency items
+# After a month of cooperative learning, the experimental group scored 25.5 percentage points above the control group on five fluency items, having started 6.2 points ahead
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the post-test item percentages, the experimental group reached 78.0% versus the control group's 52.50%, a 25.5% difference the article calls statistically significant. [→ Alrayah 2018](#alrayah-2018)
+`q2 i?` On the post-test item percentages, the experimental group reached 78.0% versus the control group's 52.50%, a 25.5-point difference the article calls statistically significant; at pre-test the figures were 54.5% and 48.30%. [→ Alrayah 2018](#alrayah-2018)
 
 ## Evidence
 

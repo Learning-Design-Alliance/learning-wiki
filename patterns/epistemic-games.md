@@ -138,11 +138,11 @@ This pattern is scoped to learning one profession's way of deciding through a gu
 
 ## Claims
 
-- [Students' spatial positions in the simulator display their understanding of bridge work roles, and instructors use these positions as a basis for embedded assessment and correction](../claims/spatial-positions-display-work-role-understanding.md) [+W]
+- [In one maritime simulator episode, the instructor read a student's position on the bridge as a sign of whether the team understood its work roles, and corrected it](../claims/spatial-positions-display-work-role-understanding.md) [+W]
 - [Role-playing in a ship simulator constitutes an activity context whose ephemeral resources can collapse](../claims/role-play-activity-context-simulator.md) [~W]
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](../claims/ar-game-features-scaffold-argumentation.md) [~W]
 - [Student argument quality in the game showed limits: one group discarded a hypothesis despite evidence still partially supporting it](../claims/mercury-case-hypothesis-discarding-limit.md) [~W]
-- [Technicians and collaborators disagree on whether technicians should perform roles in simulation scenarios](../claims/technician-role-scenario-disagreement.md) [~W]
+- [Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)](../claims/technician-role-scenario-disagreement.md) [~W]
 
 ## Related Patterns
 - [Evidence-Centered Design](../methods/evidence-centered-design.md) — the assessment-design method Rupp, Gushta, Mislevy and Shaffer (2010) worked out against epistemic games specifically, which is how a game about professional judgment yields anything scoreable

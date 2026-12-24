@@ -47,6 +47,6 @@ This is the authors' interpretive conclusion (discussion section) from the singl
 ## Related Claims
 - [Perceived ease of use and perceived usefulness both positively affect student satisfaction in blended medical imaging learning](peu-pu-positive-effect-satisfaction-blended-imaging.md) — a narrower finding that bears on this claim
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — a narrower finding that bears on this claim
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Student satisfaction has a dominant positive effect on medical imaging students' behavioral intention to use blended learning (PC = 0.937, f2 = 7.144)](satisfaction-dominant-driver-behavioral-intention-blended-imaging.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related

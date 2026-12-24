@@ -131,7 +131,7 @@ Performance on tasks matched to the whole, recall of details, delayed retention 
 ## Claims
 
 - [Global change instruction poses a distinctive challenge: learners must view global change holistically while analysing individual issues at local and regional levels](../claims/global-change-holistic-and-local-analysis-challenge.md) [~W]
-- [In a human experiment, verbatim facts are learned better from practice-only training while general skills are learned better from example-integrated training (cross-over content-treatment interaction)](../claims/crossover-content-treatment-interaction-facts-practice-skills-examples.md) [+M]
+- [In a human experiment, whether practice-only or example-integrated training gave larger gains depended on the content: practice-only did better for verbatim facts and example-integrated for general skills (cross-over interaction)](../claims/crossover-content-treatment-interaction-facts-practice-skills-examples.md) [+M]
 - [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](../claims/hierarchical-schema-instruction-transfer.md) [+W]
 - [A 1916 essay for teachers reported that most psychological investigations favoured reading a selection through as a whole over studying it part by part](../claims/whole-method-study-beats-part-method.md) [+W]
 

@@ -64,5 +64,5 @@ Additional item-level regression analysis between self-directed learning and the
 
 
 ## Related Claims
-- [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
+- [Medical students in blended PBL rated their self-efficacy higher than students in original PBL](bpbl-higher-self-efficacy-motivation.md) — related
 - [Technology acceptance of the LMS is directly and positively related to blended learning satisfaction among university students](tech-acceptance-direct-positive-learning-satisfaction.md) — related

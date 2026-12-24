@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1395-8"
     title: "Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo. (2018). The virtual patient as a learning tool: a mixed quantitative qualitative study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1395-8"
     author: Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative analysis found participants perceived a motivating and easy-to-use tool allowing mistakes with no consequences over real patient integrity, supporting logical and structured processes and review of information. [→ Isaza-Restrepo Andrés 2018](#isaza-restrepo-andres-2018)
+`q1 i?` Qualitative analysis found participants perceived a motivating and easy-to-use tool allowing mistakes with no consequences over real patient integrity, supporting logical and structured processes and review of information. [→ Isaza-Restrepo Andrés 2018](#isaza-restrepo-andres-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo. (2018). The virtual patient as a learning tool: a mixed quantitative qualitative study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1395-8
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Qualitative component using student focus groups, professor field journals, and ethnographic observation coded in Atlas.ti under four analytical categories. The use-of-the-tool category yielded advantages including "making mistakes with no consequences" and review and reassessment of information; disadvantages included monotony as a sole methodology and inability to replace real patient interaction.
 

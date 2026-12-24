@@ -67,7 +67,7 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](../claims/persistent-misconceptions-computer-based-ibl.md) [-W]
 - [Web-based collaborative inquiry produces a small but significant improvement in students' interest in science](../claims/small-significant-interest-gain-web-inquiry.md) [+W]
 - [Guidance increases the effectiveness of inquiry-based learning, and all six guidance types were equally effective](../claims/guidance-boosts-inquiry-half-sd.md) [+W]
-- [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](../claims/open-inquiry-science-literacy-skills.md) [+W]
+- [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](../claims/open-inquiry-science-literacy-skills.md) [+W]
 - [Video modeling conditions show stronger co-occurrence of self-regulation with scientific reasoning processes than unguided inquiry (ENA)](../claims/ena-stronger-reasoning-selfregulation-cooccurrence-vm.md) [~W]
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+W]
 - [The 5E learning model has a large positive effect on students' science process skills compared with traditional teaching](../claims/5e-model-large-effect-science-process-skills.md) [+W]

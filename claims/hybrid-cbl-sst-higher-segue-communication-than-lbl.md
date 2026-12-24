@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-08937-x"
     title: "Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu. (2026). Efficacy of a hybrid case-based learning and simulated clinical encounter model versus lecture-based learning in dental education. BMC Medical Education. https://doi.org/10.1186/s12909-026-08937-x"
     author: Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The hybrid group significantly outperformed the LBL group on total SEGUE communication score (17.80 ± 1.89 vs. 14.20 ± 2.18, P < 0.05), specifically in Eliciting information and Understanding the patient's perspective. [→ Rao Lijia 2026](#rao-lijia-2026)
+`q3 i?` The hybrid group significantly outperformed the LBL group on total SEGUE communication score (17.80 ± 1.89 vs. 14.20 ± 2.18, P < 0.05), specifically in Eliciting information and Understanding the patient's perspective. [→ Rao Lijia 2026](#rao-lijia-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu. (2026). Efficacy of a hybrid case-based learning and simulated clinical encounter model versus lecture-based learning in dental education. BMC Medical Education. https://doi.org/10.1186/s12909-026-08937-x
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-In the same randomized pilot (n = 20), communication was assessed with the SEGUE Framework by blinded assessors one week after the course. The hybrid group "significantly outperformed Group B" on total score and on the two named SEGUE domains. No effect size is printed.
+In the same randomized pilot (n = 20), communication was assessed with the SEGUE Framework by blinded assessors one week after the course. The hybrid group "significantly outperformed Group B" on total score and on the two named SEGUE domains. The hybrid group had practised communication with the same framework during the course, and the lecture group had not. No effect size is printed.
 
 > "Using the SEGUE Framework, Group A significantly outperformed Group B (Total Score: 17.80 ± 1.89 vs. 14.20 ± 2.18, P < 0.05). Specifically, Group A showed superior performance in “Eliciting information” and “Understanding the patient’s perspective” (P < 0.05)"
 
