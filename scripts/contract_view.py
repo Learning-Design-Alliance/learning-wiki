@@ -52,6 +52,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import simulator_line_lib  # noqa: E402
+
 WIKI_ROOT = Path(__file__).resolve().parent.parent
 CONTRACTS = WIKI_ROOT / "eval" / "contracts"
 FOLDER = {"principle": "principles", "pattern": "patterns", "element": "elements", "strategy": "strategies",
@@ -95,8 +98,9 @@ def page_path(view: str, root: Path = WIKI_ROOT) -> Path:
 
 def sections(text: str) -> dict:
     """{heading text: section body} for every ## and ### heading, comments removed (a link inside an
-    HTML comment counts for nothing)."""
-    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    HTML comment counts for nothing) and the simulator line left out, so no contract can quote a model's
+    prediction as its source."""
+    text = simulator_line_lib.strip(re.sub(r"<!--.*?-->", "", text, flags=re.S))
     out, cur, buf = {}, None, []
     for line in text.split("\n"):
         m = re.match(r"^#{2,3} (.+?)\s*$", line)

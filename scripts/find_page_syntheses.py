@@ -40,6 +40,7 @@ WIKI_ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(Path(__file__).parent))
 sys.path.insert(0, str(WIKI_ROOT))
 from find_missing_dois import fold, record_of, same_title, MAILTO  # noqa: E402
+import simulator_line_lib  # noqa: E402
 
 OUT = WIKI_ROOT / "eval" / "page-upgrade" / "syntheses.ndjson"
 MODEL = "openai/gpt-5.6-luna"
@@ -62,7 +63,7 @@ Return JSON:
 
 
 def page_text(key: str) -> str:
-    text = (WIKI_ROOT / f"{key}.md").read_text(encoding="utf-8")
+    text = simulator_line_lib.strip((WIKI_ROOT / f"{key}.md").read_text(encoding="utf-8"))
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     fm, _, body = text.partition("\n---\n")
     title = re.search(r"^title:\s*\"?(.*?)\"?\s*$", fm, re.M)
