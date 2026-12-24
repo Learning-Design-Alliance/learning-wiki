@@ -51,3 +51,6 @@ Ingested from eric-ed417613 (Following Native Language Acquisition.) via eval_ha
 
 ### 2026-11-05 · content · process:article-ingest
 Doroudi, Aleven & Brunskill (2019), Where's the reward? doi:10.1007/s40593-019-00187-x
+
+### 2026-12-24 · claim · process:article-ingest
+Cited the kindergarten length-measurement order trial and narrowed the 'no claim tests' sentences to what it covers. Sarama et al. (2021), Testing a theoretical assumption of a learning-trajectories approach, doi:10.1177/23328584211026657

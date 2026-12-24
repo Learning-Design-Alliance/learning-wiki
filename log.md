@@ -5,6 +5,15 @@ Format: `## [YYYY-MM-DD] <operation> | <page or batch> | <notes>`
 Operations: `ingest` · `edit` · `review` · `merge` · `deprecate` · `lint`
 This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved there by `okf_lib.rotate_log()` when the month turns. The log is not part of the docs site.
 ---
+
+## 2026-12-24
+
+* **Claim**: [claims/topic-order-no-final-exam-difference-intro-psych](claims/topic-order-no-final-exam-difference-intro-psych.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
+* **Claim**: [claims/building-blocks-outperformed-pre-k-mathematics-head-to-head](claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
+* **Claim**: [claims/no-direct-evidence-developmental-progression-versus-unguided](claims/no-direct-evidence-developmental-progression-versus-unguided.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
+* **Claim**: [theories/developmental-progressions-early-math](theories/developmental-progressions-early-math.md) — Linked the trial of trajectory order against its reverse. Sarama et al. (2021), Testing a theoretical assumption of a learning-trajectories approach, doi:10.1177/23328584211026657
+* **Claim**: [principles/sequencing](principles/sequencing.md) — Cited the kindergarten length-measurement order trial and narrowed the 'no claim tests' sentences to what it covers. Sarama et al. (2021), Testing a theoretical assumption of a learning-trajectories approach, doi:10.1177/23328584211026657
+* **Ingest**: [claims/trajectory-order-beats-reverse-order-length-kindergarten](claims/trajectory-order-beats-reverse-order-length-kindergarten.md) — Sarama et al. (2021), Testing a theoretical assumption of a learning-trajectories approach, doi:10.1177/23328584211026657
 ## 2026-12-23
 * **Ingest**: [strategies/future-evaluation-needs-strategy](strategies/future-evaluation-needs-strategy.md) — Ingested from pmc-13893073 (Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study.) via eval_harness.py + ingest_extractions.py
 * **Ingest**: claims/learning-occurrence-untested-simulated-only (removed) — Ingested from pmc-13893073 (Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study.) via eval_harness.py + ingest_extractions.py
