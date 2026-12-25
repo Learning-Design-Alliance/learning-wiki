@@ -37,7 +37,7 @@ Tamara van Gog & Liesbeth Kester & Kim Dirkx & Vincent Hoogerheide & Joris Boerb
 
 `q3 · i?` · `causal · r2`
 
-Experiment 3, a randomized 2x2 experiment with 129 Belgian university students who studied four examples before testing (isomorphic or identical problems) or restudying (isomorphic or identical examples). The delayed-test ANOVA "showed no main effect of testing/restudy,F(1,122)<1, p=0.37 7,ηp2=0.006"; the testing/restudy interaction with task format was also non-significant.
+Experiment 3, a randomized 2x2 experiment with 129 Belgian university students who studied four examples before testing (isomorphic or identical problems) or restudying (isomorphic or identical examples). The delayed-test ANOVA "showed no main effect of testing/restudy,F(1,122)<1, p=0.37 7,ηp2=0.006"; the testing/restudy interaction with task format was also non-significant. A week later the scores were 68.30% for testing and 59.66% for restudy with isomorphic tasks, and 52.93% and 51.70% with identical tasks. No feedback was given on the test problems.
 
 > "A 2×2 ANOV A on performance on the final delayed test showed no main effect of testing/restudy,F(1,122)<1, p=0.37 7,ηp2=0.006"
 

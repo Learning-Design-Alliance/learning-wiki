@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-24
 sources:
   - id: thomas-c-braas-2025
     resource: "https://doi.org/10.1007/s11251-025-09706-x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` VF-high did not differ significantly from PF on conceptual knowledge posttest scores (p =.193), with VF-high scoring slightly higher descriptively; equivalence was not tested. [→ Thomas C. Braas 2025](#thomas-c-braas-2025)
@@ -38,7 +37,7 @@ Thomas C. Braas, Christian Hartmann, Vincent Hoogerheide, Nikol Rummel, Tamara v
 
 `q3 · i?` · `causal · r2`
 
-In the same randomized four-condition experiment, Bonferroni-corrected post-hoc comparison of VF-high versus PF on conceptual knowledge was non-significant; the article reports "did not differ significantly from students who engaged in PF themselves" with d = 0.292 favoring VF-high descriptively. Equivalence was not tested, and the conceptual posttest had very low internal consistency (α = −0.001), so the authors advise caution.
+In the same randomized four-condition experiment, Bonferroni-corrected post-hoc comparison of VF-high versus PF on conceptual knowledge was non-significant; the article reports "did not differ significantly from students who engaged in PF themselves" with d = 0.292 favoring VF-high descriptively. Mean scores were 1.84 (VF-high) and 1.47 (PF) out of 7. Equivalence was not tested, and the conceptual posttest had very low internal consistency (α = −0.001), so the authors advise caution.
 
 > "students in the VF-high condition, who were presented with a high-diversity modeling example of the PF-generation process, did not differ significantly from students who engaged in PF themselves (p =.193, 95% CI [-0.79, 0.17], Cohen’s d = 0.292), and even outperformed PF in descriptive terms."
 

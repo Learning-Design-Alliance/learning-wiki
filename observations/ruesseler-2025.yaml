@@ -1,0 +1,630 @@
+# Ruesseler et al. (2025): online theory before simulation training against theory taught in the session.
+#
+# Planned time was the same for both groups; the time students spent on the modules was not measured. The text says
+# the flipped group did better in all but two item groups, but Table 3 shows the classic group ahead on one of them.
+
+schema_version: 2
+study:
+  key: ruesseler-2025
+  citation: Ruesseler, M., Britz, V., Herrmann-Werner, A., Festl-Wietek, T., Weckwerth, C., Bepler, L., Beaugé,
+    Y., & Sterz, J. (2025). A flipped classroom improves medical students’ skills how to manage medical emergencies—an
+    intervention-control study. BMC Medical Education, 25(1), 1362.
+  doi: 10.1186/s12909-025-07898-x
+  design:
+    family: quasi-experimental
+    design_detail: Students assigned to groups by the university’s student administration office, not at random;
+      earlier grades not recorded.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: flipped-classroom-higher-emergency-osce-total-score
+  bearing: supports
+  anchor: ruesseler-m-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 165
+    unit: participants
+  population:
+    description: Fifth-year medical students at Goethe University, Frankfurt, Germany (108 of 165 female).
+    age:
+      unit: years
+      mean: 25.4
+  context:
+    setting: One-week emergency medicine training, October 2020 to July 2021; hands-on groups of up to six
+  arms:
+  - id: flipped
+    description: Theory as online modules with videos, quizzes and cases, then the same hands-on simulation training.
+    size:
+      value: 79
+      unit: participants
+  - id: classic
+    description: Theory taught by instructors in the session, with the same hands-on simulation training.
+    size:
+      value: 86
+      unit: participants
+comparisons:
+- id: flipped-vs-classic
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: classic
+  description: Theory online beforehand against theory in the session, the same simulation training.
+observations:
+- id: ventricular-fibrillation-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: Ventricular fibrillation'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.01
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Ventricular fibrillation\tFlipped\t86.5 ± 10.2"
+  source_location: Table 3
+- id: ventricular-fibrillation-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: Ventricular fibrillation'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 86.5
+    unit: percent of possible points
+    sd: 10.2
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Ventricular fibrillation\tFlipped\t86.5 ± 10.2"
+  source_location: Table 3
+- id: ventricular-fibrillation-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: Ventricular fibrillation'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 73.5
+    unit: percent of possible points
+    sd: 13.7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t73.5 ± 13.7"
+  source_location: Table 3
+- id: basic-life-support-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: BLS AED'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.001
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "BLS AED\tFlipped\t86.5 ± 10.1"
+  source_location: Table 3
+- id: basic-life-support-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: BLS AED'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 86.5
+    unit: percent of possible points
+    sd: 10.1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "BLS AED\tFlipped\t86.5 ± 10.1"
+  source_location: Table 3
+- id: basic-life-support-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: BLS AED'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 79.9
+    unit: percent of possible points
+    sd: 10.2
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t79.9 ± 10.2"
+  source_location: Table 3
+- id: sepsis-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: Sepsis'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.001
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Sepsis\tFlipped\t86.3 ± 7.9"
+  source_location: Table 3
+- id: sepsis-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: Sepsis'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 86.3
+    unit: percent of possible points
+    sd: 7.9
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Sepsis\tFlipped\t86.3 ± 7.9"
+  source_location: Table 3
+- id: sepsis-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: Sepsis'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 68.7
+    unit: percent of possible points
+    sd: 13.0
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t68.7 ± 13.0"
+  source_location: Table 3
+- id: myocardial-infarction-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: Myocardial infarction'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.001
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Myocardial infarction\tFlipped\t77.7 ± 8.8"
+  source_location: Table 3
+- id: myocardial-infarction-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: Myocardial infarction'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 77.7
+    unit: percent of possible points
+    sd: 8.8
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Myocardial infarction\tFlipped\t77.7 ± 8.8"
+  source_location: Table 3
+- id: myocardial-infarction-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: Myocardial infarction'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 60.0
+    unit: percent of possible points
+    sd: 10.8
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t60.0 ± 10.8"
+  source_location: Table 3
+- id: asthma-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: Asthma'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.001
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Asthma\tFlipped\t84.7 ± 7.7"
+  source_location: Table 3
+- id: asthma-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: Asthma'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 84.7
+    unit: percent of possible points
+    sd: 7.7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Asthma\tFlipped\t84.7 ± 7.7"
+  source_location: Table 3
+- id: asthma-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: Asthma'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 67.6
+    unit: percent of possible points
+    sd: 11.1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t67.6 ± 11.1"
+  source_location: Table 3
+- id: stroke-station
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: flipped-vs-classic
+  outcome:
+    construct: 'Managing a simulated emergency: Stroke'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: other
+    model: Independent t-test
+    p_value: <.001
+    interpretation: Higher for the flipped group; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Stroke\tFlipped\t85.6 ± 8.2"
+  source_location: Table 3
+- id: stroke-mean-flipped
+  sample:
+    value: 79
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: 'Managing a simulated emergency: Stroke'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 85.6
+    unit: percent of possible points
+    sd: 8.2
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Stroke\tFlipped\t85.6 ± 8.2"
+  source_location: Table 3
+- id: stroke-mean-classic
+  sample:
+    value: 86
+    unit: participants
+  arm_ref: classic
+  outcome:
+    construct: 'Managing a simulated emergency: Stroke'
+    source_language: total score
+    measure: checklist rating at one station of a six-station practical exam (OSCE)
+    scale: percent of possible points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: last day of the training week
+  result:
+    measure_type: mean
+    estimate: 76.2
+    unit: percent of possible points
+    sd: 11.5
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Classic\t76.2 ± 11.5"
+  source_location: Table 3
+not_yet_extracted:
+- Item groups within each station (Table 3).

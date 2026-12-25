@@ -1,0 +1,151 @@
+# Higham et al. (2023), Experiment 2: recall against restudy, each with and without a memory rating.
+# 
+# Group means are only in a figure and were not read off. The paper says its t-tests are two-tailed, but p = 0.003 and
+# p = 0.062 for t(62) = 2.89 and 1.56 are one-tailed sizes; both are recorded as printed.
+
+schema_version: 2
+
+study:
+  key: higham-2023-exp2
+  citation: 'Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Hadwin, J. A. (2023).
+    Spaced Retrieval Practice: Can Restudying Trump Retrieval? Educational Psychology Review, 35, 98.'
+  doi: 10.1007/s10648-023-09809-2
+  design:
+    family: other
+    design_detail: 'Online experiment, 2 x 2 within participants: practice type by memory rating, pairs rotated
+      through conditions.'
+    preregistration:
+      status: preregistered
+      registry: OSF
+      source_quote: We investigated spaced retrieval and restudying in 3 preregistered, online experiments.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: memory-rating-reactivity-moderates-restudy-advantage
+  bearing: supports
+  anchor: higham-2023
+
+evidence_base:
+  unit: participants
+  size:
+    value: 63
+    unit: participants
+  population:
+    description: Native English speakers aged 18 to 60 with no Swahili or Arabic, recruited and paid through Prolific;
+      42 women.
+    age:
+      unit: years
+      mean: 32.3
+      sd: 9.89
+  context:
+    setting: Online, on a laptop or desktop computer, five sessions over nine days
+  arms:
+  - id: recall-with-rating
+    description: Swahili word shown, translation typed, then the correct pair shown for 2 seconds. Then a rating.
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: restudy-with-rating
+    description: The full pair shown again, for the same time as a recall trial. Then a rating.
+  - id: recall-no-rating
+    description: Swahili word shown, translation typed, then the correct pair shown for 2 seconds.
+    elements: *id001
+  - id: restudy-no-rating
+    description: The full pair shown again, for the same time as a recall trial.
+
+comparisons:
+- id: recall-vs-restudy-rating
+  kind: other
+  index_arm: recall-with-rating
+  reference_arm: restudy-with-rating
+  description: Recall against restudy when each trial ended with a rating.
+- id: recall-vs-restudy-no-rating
+  kind: other
+  index_arm: recall-no-rating
+  reference_arm: restudy-no-rating
+  description: Recall against restudy without ratings.
+
+observations:
+- id: with-rating
+  sample:
+    value: 63
+    unit: participants
+  comparison_ref: recall-vs-restudy-rating
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: &id002
+    label: about 2 days after the third of three practice sessions, themselves about 2 days apart
+    offset:
+      value: 2
+      unit: days
+      from: last practice session
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.36
+    statistic: t(62) = 2.89
+    p_value: '0.003'
+    interpretation: Restudy was higher.
+    note: dz, printed without a sign; it favours restudy, the reference arm.
+  moderators:
+    reported:
+    - variable: Memory rating after each trial
+      relationship: With a rating restudy was ahead; without one it was not
+      source_quote: there was a significant interaction, F(1, 62) = 12.58, p < 0.001
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(62) = 2.89, p = 0.003, dz = 0.36
+  source_location: Results (p. 25)
+- id: no-rating
+  sample:
+    value: 63
+    unit: participants
+  comparison_ref: recall-vs-restudy-no-rating
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.2
+    statistic: t(62) = 1.56
+    p_value: '0.062'
+    interpretation: Recall higher, not significant (alpha 0.025).
+    note: dz, favouring recall.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: descriptive (but not statistically significant) superiority for the retrieved pairs, t(62) = 1.56,
+    p = 0.062, dz = 0.20
+  source_location: Results (p. 25)
+
+not_yet_extracted:
+- Effect of the rating on restudied (dz = 0.33) and recalled (dz = 0.28) pairs.

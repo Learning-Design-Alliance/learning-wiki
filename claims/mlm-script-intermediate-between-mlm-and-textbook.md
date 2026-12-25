@@ -56,7 +56,7 @@ Stelzer, Gladding, Mestre, and Brookes. (2008). Comparing the efficacy of multim
 
 `q2 · i1` · `causal · r2`
 
-Table III of the Results section prints effect sizes and p-values for all pairwise comparisons; the MLM-script vs Textbook differences did not reach significance (p = 0.06 and p = 0.16), while MLM vs MLM-script did (p = 0.03 and p = 0.04).
+Table III of the Results section prints effect sizes and p-values for all pairwise comparisons; the MLM-script vs Textbook differences did not reach significance (p = 0.06 and p = 0.16), while MLM vs MLM-script did (p = 0.03 and p = 0.04). On the retention test about two weeks later the raw means were 69.7% (MLM), 65.1% (MLM-script) and 56.8% (Textbook).
 
 > "Table III shows the effect size S and the p-value for all possible comparisons of the three groups for both the Post-Lesson Assessments and the Retention Test. The p values were computing using ANCOVA with the physics 211 exam scores as the covariant."
 

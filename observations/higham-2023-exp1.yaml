@@ -1,0 +1,283 @@
+# Higham et al. (2023), Experiment 1: recall with feedback against restudy, with a memory rating at the end of every trial.
+# 
+# The covert-recall contrast was planned; the typed-recall contrast is labelled exploratory by the authors.
+
+schema_version: 2
+
+study:
+  key: higham-2023-exp1
+  citation: 'Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Hadwin, J. A. (2023).
+    Spaced Retrieval Practice: Can Restudying Trump Retrieval? Educational Psychology Review, 35, 98.'
+  doi: 10.1007/s10648-023-09809-2
+  design:
+    family: other
+    design_detail: Online experiment; practice type within participants, word pairs assigned at random, order and
+      share of typed trials between three randomly assigned groups.
+    preregistration:
+      status: preregistered
+      registry: OSF
+      source_quote: We investigated spaced retrieval and restudying in 3 preregistered, online experiments.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: restudy-beat-retrieval-with-memory-ratings-spaced-practice
+  bearing: supports
+  anchor: higham-2023
+- claim: covert-overt-retrieval-no-effect-spaced-practice
+  bearing: supports
+  anchor: higham-2023-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 259
+    unit: participants
+  additional_sizes:
+  - value: 389
+    unit: participants
+    note: took part in the first session
+  population:
+    description: Native English speakers aged 18 to 60 with no Swahili or Arabic, recruited and paid through Prolific;
+      154 women.
+    age:
+      unit: years
+      mean: 35.89
+      sd: 10.88
+  context:
+    setting: Online, on a laptop or desktop computer, five sessions over nine days
+  arms:
+  - id: typed-recall-with-rating
+    description: Swahili word shown, translation typed, then the correct pair shown for 2 seconds. Then rated how
+      surely the answer had been right.
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: silent-recall-with-rating
+    description: The same, with the translation only thought of.
+    elements: *id001
+  - id: restudy-with-rating
+    description: The full pair shown again, for the same time as a recall trial. Then rated whether they would have
+      remembered it.
+
+comparisons:
+- id: typed-vs-restudy
+  kind: other
+  index_arm: typed-recall-with-rating
+  reference_arm: restudy-with-rating
+  description: Typed recall against restudy, within participants.
+- id: silent-vs-restudy
+  kind: other
+  index_arm: silent-recall-with-rating
+  reference_arm: restudy-with-rating
+  description: Silent recall against restudy, within participants.
+- id: typed-vs-silent
+  kind: other
+  index_arm: typed-recall-with-rating
+  reference_arm: silent-recall-with-rating
+  description: Typed against silent recall, within participants.
+
+observations:
+- id: typed-vs-restudy
+  sample:
+    value: 259
+    unit: participants
+  comparison_ref: typed-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: &id002
+    label: about 2 days after the third of three practice sessions, themselves about 2 days apart
+    offset:
+      value: 2
+      unit: days
+      from: last practice session
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.41
+    statistic: t(258) = 6.61
+    p_value: < 0.001
+    descriptives: typed recall 0.65 (SD 0.26) vs restudy 0.74 (SD 0.26)
+    interpretation: Restudy was higher.
+    note: dz, printed without a sign; it favours restudy, the reference arm. Exploratory test.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: restudied pairs were also better recalled than overtly retrieved pairs, t(258) = 6.61, p < 0.001,
+    dz = 0.41
+  source_location: Hypothesis 1a (p. 18)
+- id: silent-vs-restudy
+  sample:
+    value: 259
+    unit: participants
+  comparison_ref: silent-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.49
+    statistic: t(258) = 7.86
+    p_value: < 0.001
+    descriptives: silent recall 0.63 (SD 0.30) vs restudy 0.74 (SD 0.26)
+    interpretation: Restudy was higher.
+    note: dz, printed without a sign; it favours restudy, the reference arm.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was a significant difference in the opposite direction, t(258) = 7.86, p < 0.001, dz = 0.49
+  source_location: Hypothesis 1a (p. 18)
+- id: typed-vs-silent
+  sample:
+    value: 259
+    unit: participants
+  comparison_ref: typed-vs-silent
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.09
+    statistic: t(258) = 1.42
+    p_value: '0.157'
+    descriptives: 0.65 (SD 0.26) vs 0.63 (SD 0.30)
+    note: dz
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(258) = 1.42, p = 0.157 dz = 0.09
+  source_location: Hypothesis 1a (p. 18)
+- id: mean-typed-recall-with-rating
+  sample:
+    value: 259
+    unit: participants
+  arm_ref: typed-recall-with-rating
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.65
+    sd: 0.26
+    unit: proportion correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: pairs overtly retrieved (M = 0.65, SD = 0.26)
+  source_location: p. 18
+- id: mean-silent-recall-with-rating
+  sample:
+    value: 259
+    unit: participants
+  arm_ref: silent-recall-with-rating
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.63
+    sd: 0.3
+    unit: proportion correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: pairs that were covertly retrieved (M = 0.63, SD = 0.30)
+  source_location: p. 18
+- id: mean-restudy-with-rating
+  sample:
+    value: 259
+    unit: participants
+  arm_ref: restudy-with-rating
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Recall of Swahili-English word pairs
+    source_language: final cued-recall accuracy
+    measure: typed English translation of each Swahili word
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.74
+    sd: 0.26
+    unit: proportion correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: restudied pairs (M = 0.74, SD = 0.26)
+  source_location: p. 18

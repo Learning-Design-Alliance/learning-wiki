@@ -1,0 +1,411 @@
+# Braas, Hartmann, Hoogerheide, Rummel & van Gog (2025): attempting a problem, watching varied or
+# similar failed attempts, or instruction first, on the concept of variance.
+# 
+# The conceptual posttest had Cronbach's alpha of -0.001. The paper calls p = .014 and p = .010 significant
+# although it states a corrected alpha of .008; both are recorded as printed. It says the posttest had six
+# items and then lists four conceptual and three procedural ones.
+
+schema_version: 2
+study:
+  key: braas-2025
+  citation: Braas, T. C., Hartmann, C., Hoogerheide, V., Rummel, N., & van Gog, T. (2025). When is observing failure
+    productive? Investigating the role of solution diversity in vicarious failure. Instructional Science, 53(6),
+    1715–1738.
+  doi: 10.1007/s11251-025-09706-x
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students were "quasi-randomly (i.e., matched on gender" assigned within each class to one of
+      four conditions; the abstract says randomly assigned. One 90-minute double period.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: attempting-variance-problem-first-no-clear-gain-over-instruction-first-dutch-secondary
+  bearing: supports
+  anchor: braas-et-al-2025
+- claim: vf-high-as-effective-as-pf
+  bearing: supports
+  anchor: thomas-c-braas-2025
+- claim: vf-high-outperforms-vf-low-and-di-conceptual
+  bearing: supports
+  anchor: thomas-c-braas-2025
+- claim: no-condition-effect-procedural-knowledge
+  bearing: supports
+  anchor: thomas-c-braas-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 152
+    unit: participants
+  additional_sizes:
+  - value: 167
+    unit: participants
+    note: before fifteen exclusions
+  - value: 1
+    unit: schools
+    note: the one participating school
+  population:
+    description: Third-year secondary students (compared by the authors to US ninth grade) in general secondary
+      or pre-university education; 54.6% female.
+    age_or_stage: third year of secondary school
+    age:
+      unit: years
+      mean: 14.55
+      sd: 0.6
+  context:
+    setting: Mathematics class in a double period with the teacher present; a 25-minute problem or observation phase
+      and a video lesson of about 14 minutes that built on typical wrong solutions
+    country: Netherlands
+  arms:
+  - id: productive-failure
+    description: Found as many ways as they could to pick the most consistent of three football players, before
+      the video lesson.
+    size:
+      value: 38
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors:
+      - principles/productive-failure
+    dose:
+      amount: 25
+      unit: minutes
+      detail: problem-solving phase
+  - id: watch-varied-failure
+    description: Watched a video of five failed solution attempts that together showed all four parts of the correct
+      solution, before the lesson.
+    size:
+      value: 40
+      unit: participants
+    elements:
+    - term: vicarious failure, high solution diversity
+      anchors: []
+    dose:
+      amount: 25
+      unit: minutes
+      detail: observation phase
+  - id: watch-similar-failure
+    description: Watched a video of five failed attempts that showed only two parts of the correct solution, before
+      the lesson.
+    size:
+      value: 35
+      unit: participants
+    elements:
+    - term: vicarious failure, low solution diversity
+      anchors: []
+    dose:
+      amount: 25
+      unit: minutes
+      detail: observation phase
+  - id: instruction-first
+    description: Had the video lesson first, then the same problem and further similar ones.
+    size:
+      value: 39
+      unit: participants
+    elements:
+    - term: direct instruction
+      anchors: []
+    dose:
+      amount: 25
+      unit: minutes
+      detail: problem-solving phase, after the lesson
+comparisons:
+- id: pf-vs-instruction-first
+  kind: between-groups
+  index_arm: productive-failure
+  reference_arm: instruction-first
+  description: Attempting before the lesson against the lesson first.
+- id: watch-varied-vs-pf
+  kind: between-groups
+  index_arm: watch-varied-failure
+  reference_arm: productive-failure
+  description: Watching varied failed attempts against attempting oneself, both before the lesson.
+- id: watch-varied-vs-instruction-first
+  kind: between-groups
+  index_arm: watch-varied-failure
+  reference_arm: instruction-first
+  description: Watching varied failed attempts before the lesson against the lesson first.
+- id: watch-varied-vs-similar
+  kind: between-groups
+  index_arm: watch-varied-failure
+  reference_arm: watch-similar-failure
+  description: Varied against similar failed attempts, both watched before the lesson.
+observations:
+- id: conceptual-pf-vs-instruction-first
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: pf-vs-instruction-first
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.294
+    p_value: '.170'
+    model: ANCOVA with pretest and mathematics grade as covariates, bootstrapped; Bonferroni-corrected post-hoc
+      test, corrected alpha .008
+    descriptives: 95% CI for the difference in points as printed [-0.21, 0.97]
+    interpretation: No significant difference; the attempting group was higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 152 is the whole four-group sample; Table 3 gives 37, 39, 34 and 36 students per group.
+  source_quote: (PF vs. DI, p =.170, 95% CI [-0.21, 0.97], Cohen’s d = 0.294)
+  source_location: Results, Conceptual knowledge
+- id: conceptual-watch-varied-vs-pf
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: watch-varied-vs-pf
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.292
+    p_value: '.193'
+    model: ANCOVA with pretest and mathematics grade as covariates, bootstrapped; Bonferroni-corrected post-hoc
+      test, corrected alpha .008
+    descriptives: 95% CI for the difference in points as printed [-0.79, 0.17]
+    interpretation: No significant difference; the watching group was higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 152 is the whole four-group sample; Table 3 gives 37, 39, 34 and 36 students per group.
+  source_quote: students who engaged in PF themselves (p =.193, 95% CI [-0.79, 0.17], Cohen’s d = 0.292)
+  source_location: Results, Conceptual knowledge
+- id: conceptual-watch-varied-vs-instruction-first
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: watch-varied-vs-instruction-first
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.648
+    p_value: '.010'
+    model: ANCOVA with pretest and mathematics grade as covariates, bootstrapped; Bonferroni-corrected post-hoc
+      test, corrected alpha .008
+    descriptives: 95% CI for the difference in points as printed [0.19, 1.26]
+    interpretation: The paper calls this significant; the printed p is above its corrected alpha.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 152 is the whole four-group sample; Table 3 gives 37, 39, 34 and 36 students per group.
+  source_quote: DI (p =.010, 95% CI [0.19, 1.26], Cohen’s d = 0.648)
+  source_location: Results, Conceptual knowledge
+- id: conceptual-watch-varied-vs-similar
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: watch-varied-vs-similar
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.644
+    p_value: '.014'
+    model: ANCOVA with pretest and mathematics grade as covariates, bootstrapped; Bonferroni-corrected post-hoc
+      test, corrected alpha .008
+    descriptives: 95% CI for the difference in points as printed [0.11, 1.18]
+    interpretation: The paper calls this significant; the printed p is above its corrected alpha.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 152 is the whole four-group sample; Table 3 gives 37, 39, 34 and 36 students per group.
+  source_quote: VF-low conditions (p =.014, 95% CI [0.11, 1.18], Cohen’s d = 0.644)
+  source_location: Results, Conceptual knowledge
+- id: mean-conceptual-productive-failure
+  sample:
+    value: 37
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: mean
+    estimate: 1.47
+    sd: 1.34
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: 'Conceptual and procedural knowledge: means (M) and standard deviations (SD)'
+  source_location: Table 3
+- id: mean-conceptual-watch-varied-failure
+  sample:
+    value: 39
+    unit: participants
+  arm_ref: watch-varied-failure
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: mean
+    estimate: 1.84
+    sd: 0.88
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: 'Conceptual and procedural knowledge: means (M) and standard deviations (SD)'
+  source_location: Table 3
+- id: mean-conceptual-watch-similar-failure
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: watch-similar-failure
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: mean
+    estimate: 1.25
+    sd: 1.17
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: 'Conceptual and procedural knowledge: means (M) and standard deviations (SD)'
+  source_location: Table 3
+- id: mean-conceptual-instruction-first
+  sample:
+    value: 36
+    unit: participants
+  arm_ref: instruction-first
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: correcting wrong solutions and matching parts of the formula to graphs'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same double class period, straight after the second learning phase
+  result:
+    measure_type: mean
+    estimate: 1.05
+    sd: 1.32
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: 'Conceptual and procedural knowledge: means (M) and standard deviations (SD)'
+  source_location: Table 3
+not_yet_extracted:
+- 'Procedural knowledge: no effect of condition, F(3, 148) = 1.987, p = .118, partial eta squared 0.039 (four-group
+  test).'
+- Correlations of the number and range of canonical components in students' attempts with conceptual scores (r =
+  .418 and .211).

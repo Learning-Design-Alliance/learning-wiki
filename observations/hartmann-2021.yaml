@@ -1,0 +1,335 @@
+# Hartmann, van Gog & Rummel (2021): trying a problem, watching another student try and fail, or looking at
+# that student's finished wrong solutions, all before the same lesson on variance.
+# 
+# There was no instruction-first group, so the study says nothing about problem before or after teaching.
+
+schema_version: 2
+study:
+  key: hartmann-2021
+  citation: Hartmann, C., van Gog, T., & Rummel, N. (2021). Preparatory effects of problem solving versus studying
+    examples prior to instruction. Instructional Science, 49(1), 1–21.
+  doi: 10.1007/s11251-020-09528-z
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students were randomly assigned within their classes to one of three conditions; 25 of 198 were
+      removed before analysis.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: vf-process-outperforms-pf-conceptual-knowledge
+  bearing: supports
+  anchor: christian-hartmann-2021
+- claim: no-condition-differences-procedural-knowledge
+  bearing: supports
+- claim: pf-vf-process-not-superior-to-vf-outcome
+  bearing: supports
+  anchor: christian-hartmann-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 173
+    unit: participants
+  additional_sizes:
+  - value: 198
+    unit: participants
+    note: randomised, before exclusions
+  - value: 5
+    unit: schools
+    note: secondary schools
+  - value: 9
+    unit: classes
+    note: classes in the five schools
+  population:
+    description: Secondary students in Germany, 87 female and 86 male.
+    age_or_stage: secondary school
+    age:
+      unit: years
+      mean: 16.06
+      sd: 0.77
+  context:
+    setting: Regular mathematics lessons; 45 minutes on tablets with headphones, then a lesson by the experimenter
+      that contrasted typical wrong solutions with the correct one
+    country: Germany
+  arms:
+  - id: productive-failure
+    description: Found as many solutions as they could to the problem of the most consistent football player.
+    size:
+      value: 55
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors:
+      - principles/productive-failure
+    dose:
+      amount: 45
+      unit: minutes
+      detail: problem-solving phase
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: watch-process
+    description: Watched and heard another student produce six solutions, none of them correct.
+    size:
+      value: 56
+      unit: participants
+    elements:
+    - term: vicarious failure, whole process
+      anchors: []
+    dose:
+      amount: 45
+      unit: minutes
+      detail: observation phase
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: view-outcome
+    description: Saw pictures of the same six finished solutions, without sound or process.
+    size:
+      value: 62
+      unit: participants
+    elements:
+    - term: vicarious failure, outcome only
+      anchors: []
+    dose:
+      amount: 45
+      unit: minutes
+      detail: observation phase
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: watch-process-vs-pf
+  kind: between-groups
+  index_arm: watch-process
+  reference_arm: productive-failure
+  description: Watching another student try and fail against trying oneself, both before the lesson.
+- id: pf-and-process-vs-outcome
+  kind: between-groups
+  index_arm:
+  - productive-failure
+  - watch-process
+  reference_arm: view-outcome
+  description: Trying or watching the process against seeing only the finished wrong solutions.
+- id: three-preparations
+  kind: between-groups
+  index_arm: watch-process
+  reference_arm:
+  - productive-failure
+  - view-outcome
+  description: All three preparations, compared in one overall test.
+observations:
+- id: conceptual-watch-vs-pf
+  sample:
+    value: 173
+    unit: participants
+  comparison_ref: watch-process-vs-pf
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: explaining graphs, finding errors in typical solutions and sorting data sets'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    p_value: '0.009'
+    statistic: F(1, 166) = 6.91
+    model: A priori contrast in an ANCOVA with mathematics grades and prior knowledge as covariates
+    interpretation: Watching scored higher.
+  moderators:
+    reported:
+    - variable: prior knowledge
+      relationship: The advantage of watching grew with prior knowledge and was significant only for students with
+        at least 4.52 of 10 points on the pre-test.
+      source_quote: there was only a significant difference between the VF-process and PF conditions for students
+        who had a certain amount of prior knowledge
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: was actually more effective for conceptual knowledge acquisition than PF, F(1, 166) = 6.91
+  source_location: Results, Conceptual knowledge
+- id: conceptual-vs-outcome
+  sample:
+    value: 173
+    unit: participants
+  comparison_ref: pf-and-process-vs-outcome
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: explaining graphs, finding errors in typical solutions and sorting data sets'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.01
+    p_value: '0.235'
+    statistic: F(1, 166) = 1.42
+    model: A priori contrast in the same ANCOVA
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the contrast showed no significant differences, F(1, 166) = 1.42, p = 0.235
+  source_location: Results, Conceptual knowledge
+- id: procedural-overall
+  sample:
+    value: 173
+    unit: participants
+  comparison_ref: three-preparations
+  outcome:
+    construct: Procedural knowledge of variance
+    source_language: procedural knowledge
+    measure: three items applying the mean absolute deviation
+    scale: 0 to 5 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.002
+    p_value: '0.863'
+    statistic: F(2, 168) = 0.15
+    model: ANCOVA with the same covariates; overall test of the three groups
+    interpretation: No significant difference among the three groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there were no significant differences among conditions with respect to procedural knowledge acquisition
+  source_location: Results, Procedural knowledge
+- id: mean-conceptual-productive-failure
+  sample:
+    value: 55
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: explaining graphs, finding errors in typical solutions and sorting data sets'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: mean
+    estimate: 2.24
+    sd: 1.35
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for post-test scores on knowledge acquisition
+  source_location: Table 2
+- id: mean-conceptual-watch-process
+  sample:
+    value: 56
+    unit: participants
+  arm_ref: watch-process
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: explaining graphs, finding errors in typical solutions and sorting data sets'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: mean
+    estimate: 3.03
+    sd: 1.47
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for post-test scores on knowledge acquisition
+  source_location: Table 2
+- id: mean-conceptual-view-outcome
+  sample:
+    value: 62
+    unit: participants
+  arm_ref: view-outcome
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: 'four items: explaining graphs, finding errors in typical solutions and sorting data sets'
+    scale: 0 to 7 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson, which came within one week of the problem or observation
+      phase
+  result:
+    measure_type: mean
+    estimate: 2.52
+    sd: 1.78
+    unit: points out of 7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for post-test scores on knowledge acquisition
+  source_location: Table 2
+not_yet_extracted:
+- Self-reported awareness of knowledge gaps, highest after trying oneself.
+- Number and quality of the attempting group's solutions and their correlations with scores.

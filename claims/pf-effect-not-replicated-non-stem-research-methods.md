@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-24
 sources:
   - id: valentina-nachtigall-katja-serova-nikol-rummel-2020
     resource: "https://doi.org/10.1007/s11251-020-09525-2"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Valentina Nachtigall · Katja Serova · Nikol Rummel 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -39,7 +38,7 @@ Valentina Nachtigall · Katja Serova · Nikol Rummel. (2020). When failure fails
 
 `q2 · i?` · `causal · r2`
 
-The authors' two quasi-experimental studies with 212 and 152 10th graders, conducted in an out-of-school lab, contrasted a PF condition (problem solving before instruction) with a DI condition (instruction before problem solving). The article states that "PF students did not outperform DI students", i.e. the PF effect was not replicated in this non-STEM domain. In study 1 DI students scored higher on the total posttest (M = 13.88 vs 10.97, F(1, 209) = 27.46, p < 0.001, ηp2 = 0.12); in study 2 there was no effect (F(1, 148) = 0.32, p = 0.57, ηp2 = 0.002). Whole classes were assigned to conditions (11 and 7 classes).
+The authors' two quasi-experimental studies with 212 and 152 10th graders, conducted in an out-of-school lab, contrasted a PF condition (problem solving before instruction) with a DI condition (instruction before problem solving). The article states that "PF students did not outperform DI students", i.e. the PF effect was not replicated in this non-STEM domain. In study 1 DI students scored higher on the total posttest (M = 13.88 vs 10.97, F(1, 209) = 27.46, p < 0.001, ηp2 = 0.12); in study 2 there was no effect (F(1, 148) = 0.32, p = 0.57, ηp2 = 0.002). The means in study 2 were 9.61 (PF) and 10.07 (DI) out of 21; those in study 1 are out of 25. Both posttests were taken the same day, after a one-hour break. Whole classes were assigned to conditions (11 and 7 classes).
 
 > "in the present two studies, PF students did not outperform DI students on learning social science research methods. Thus, the findings did not replicate the PF effect on learning in a non-STEM domain."
 

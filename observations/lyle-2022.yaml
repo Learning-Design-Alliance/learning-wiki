@@ -1,0 +1,208 @@
+# Lyle et al. (2022): three quiz questions on a calculus objective, spread over three quizzes or all on one.
+# 
+# In the spaced condition the last practice came up to four weeks later, so it was nearer the final test.
+
+schema_version: 2
+
+study:
+  key: lyle-2022
+  citation: Lyle, K. B., Bego, C. R., Ralston, P. A. S., & Immekus, J. C. (2022). Spaced Retrieval Practice Imposes
+    Desirable Difficulty in Calculus Learning. Educational Psychology Review, 34(3), 1799–1812.
+  doi: 10.1007/s10648-022-09677-2
+  design:
+    family: other
+    design_detail: Within-participants field experiment in one course. Students were randomly assigned to one of
+      two groups that swapped which objectives were spaced.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: spaced-retrieval-improves-retention
+  bearing: supports
+  anchor: lyle-et-al-2022
+- claim: spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall
+  bearing: supports
+  anchor: lyle-et-al-2022
+
+evidence_base:
+  unit: participants
+  size:
+    value: 180
+    unit: participants
+  additional_sizes:
+  - value: 235
+    unit: participants
+    note: enrolled; analysis kept those who completed every quiz and the test
+  population:
+    description: Engineering undergraduates in introductory calculus; 72.8% men, 76.7% White.
+    age: unreported
+  context:
+    setting: A one-semester calculus course at the University of Louisville, US, autumn 2020, partly online; quizzes
+      and test counted 7% of the grade, and answers could be reviewed after each quiz closed
+  arms:
+  - id: spaced
+    description: Three questions on an objective spread over three quizzes two weeks apart.
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 3
+      unit: questions per objective
+  - id: massed
+    description: All three questions on an objective on the first quiz after it was taught.
+    elements: *id001
+    dose:
+      amount: 3
+      unit: questions per objective
+
+comparisons:
+- id: spaced-vs-massed
+  kind: other
+  index_arm: spaced
+  reference_arm: massed
+  description: 'Within students: objectives practised spaced against objectives practised together.'
+
+observations:
+- id: final-test
+  sample:
+    value: 180
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of calculus objectives
+    source_language: criterial test
+    measure: 24 questions, one new variant for each objective
+    scale: proportion correct
+  time: &id002
+    label: last day of class, week 15; quizzes were in weeks 3 to 11
+    offset:
+      value: 4
+      unit: weeks
+      from: last quiz (approximately)
+  result:
+    measure_type: hedges_g
+    estimate: 0.32
+    statistic: t(179) = 4.64
+    p_value: < 0.001
+    descriptives: 0.77 (SD 0.17) vs 0.71 (SD 0.18)
+    note: Hedges' g_av, as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: This difference was statistically significant, t(179) = 4.64, p < 0.001, Hedges’ gav = 0.32.
+  source_location: Results, Criterial Test Performance (p. 1806)
+- id: mean-spaced
+  sample:
+    value: 180
+    unit: participants
+  arm_ref: spaced
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of calculus objectives
+    source_language: criterial test
+    measure: 24 questions, one new variant for each objective
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.77
+    sd: 0.17
+    unit: proportion correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean performance was higher on spaced objectives (M = 0.77, SD = 0.17) than massed objectives (M
+    = 0.71, SD = 0.18).
+  source_location: p. 1806
+- id: mean-massed
+  sample:
+    value: 180
+    unit: participants
+  arm_ref: massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of calculus objectives
+    source_language: criterial test
+    measure: 24 questions, one new variant for each objective
+    scale: proportion correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.71
+    sd: 0.18
+    unit: proportion correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean performance was higher on spaced objectives (M = 0.77, SD = 0.17) than massed objectives (M
+    = 0.71, SD = 0.18).
+  source_location: p. 1806
+- id: quiz-scores
+  sample:
+    value: 180
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Scores on the practice quizzes
+    source_language: quiz scores
+    measure: 72 practice questions
+    scale: proportion correct
+  time:
+    label: during the course, weeks 3 to 11
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.051
+    statistic: F(1, 179) = 9.64
+    p_value: '0.002'
+    descriptives: 0.78 (SD 0.13) spaced vs 0.81 (SD 0.13) massed
+    interpretation: Spacing lowered quiz scores.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: performance was overall worse when questions were spaced (M = 0.78, SD = 0.13) versus massed (M
+    = 0.81, SD = 0.13)
+  source_location: Results, Quiz Performance (p. 1805)

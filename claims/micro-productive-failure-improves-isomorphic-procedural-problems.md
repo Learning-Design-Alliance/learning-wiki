@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: esther-ziegler-2021
     resource: "https://doi.org/10.1007/s11251-021-09544-7"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` PS-I students outperformed I-PS students on the 24-item isomorphic problem-solving test after controlling for mathematics grade and reasoning ability (η2p = 0.06). [→ Esther Ziegler 2021](#esther-ziegler-2021)
@@ -47,7 +46,7 @@ Esther Ziegler, Dragan Trninic, Manu Kapur. (2021). Micro productive failure and
 
 `q3 · i2` · `causal · r2`
 
-Mixed-factorial ANCOVA on the 24-item isomorphic test (Cronbach's α = 0.89), with 41 PS-I and 40 I-PS sixth-graders and mathematics grade and reasoning ability as covariates; the article reports the condition main effect "F(1,72) = 4.35, p = 0.041, η2p = 0.06".
+Mixed-factorial ANCOVA on the 24-item isomorphic test (Cronbach's α = 0.89), with 41 PS-I and 40 I-PS sixth-graders and mathematics grade and reasoning ability as covariates; the article reports the condition main effect "F(1,72) = 4.35, p = 0.041, η2p = 0.06". The group means appear only in a chart. On the 15-item transfer test, with kinds of expression not practised, there was no main effect of condition (F(1,72) = 0.01, p = 0.936, η2p = 0.00).
 
 > "There was a main effect of condition on students' isomorphic problem solving in favor of the PS-I condition after controlling for mathematics grade and reasoning ability, F(1,72) = 4.35, p = 0.041, η2p = 0.06"
 

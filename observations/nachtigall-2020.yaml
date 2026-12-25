@@ -1,0 +1,399 @@
+# Nachtigall, Serova & Rummel (2020): problem solving before or after teaching, for social science research
+# methods, in two studies with different students.
+# 
+# Both studies are in this one record: evidence_base.size is study 1 and study 2 is in additional_sizes; arms
+# and observations name their study. Whole classes were assigned and students analysed one by one.
+
+schema_version: 2
+study:
+  key: nachtigall-2020
+  citation: 'Nachtigall, V., Serova, K., & Rummel, N. (2020). When failure fails to be productive: probing the effectiveness
+    of productive failure for learning beyond STEM domains. Instructional Science, 48(6), 651–697.'
+  doi: 10.1007/s11251-020-09525-2
+  design:
+    family: quasi-experimental
+    design_detail: 'The authors call both studies quasi-experimental. Whole classes were randomly assigned: eleven
+      in study 1 (six and five), seven in study 2 (three and four).'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: pf-effect-not-replicated-non-stem-research-methods
+  bearing: supports
+  anchor: valentina-nachtigall-katja-serova-nikol-rummel-2020
+evidence_base:
+  unit: participants
+  size:
+    value: 212
+    unit: participants
+  additional_sizes:
+  - value: 152
+    unit: participants
+    note: study 2, a separate sample; the size above is study 1
+  - value: 11
+    unit: classes
+    note: study 1, from eight schools
+  - value: 7
+    unit: classes
+    note: study 2, from six schools
+  allocation:
+    value: 11
+    unit: classes
+  population:
+    description: Tenth-graders in social or educational science classes, with little or no teaching on the topic
+      before; 62% girls in study 1 and 65% in study 2. Mean age in study 2 was 16.11 (SD 0.90).
+    age_or_stage: Grade 10
+    age:
+      unit: years
+      mean: 16.43
+      sd: 0.78
+      note: study 1
+  context:
+    setting: Whole classes visiting an out-of-school lab at a university for a day; the same experimenter taught
+      both conditions
+    country: Germany
+  arms:
+  - id: study1-problem-first
+    description: Study 1. Small groups found different ways to design a study that tests several teachers' ideas,
+      before a lesson comparing typical wrong solutions with the right one.
+    size:
+      value: 121
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors: &id001
+      - principles/productive-failure
+    dose:
+      amount: 45
+      unit: minutes
+      detail: problem-solving phase
+    delivery:
+      grouping: small-group
+      basis: stated
+  - id: study1-instruction-first
+    description: Study 1. The same lesson first, then small groups practised on the same problem and a similar one.
+    size:
+      value: 91
+      unit: participants
+    elements:
+    - term: direct instruction
+      anchors: []
+    dose:
+      amount: 45
+      unit: minutes
+      detail: problem-solving phase, after the lesson
+    delivery:
+      grouping: small-group
+      basis: stated
+  - id: study2-problem-first
+    description: Study 2. Small groups discussed what a correlational study could show, before the lesson, then
+      practised alone.
+    size:
+      value: 80
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors: *id001
+    dose:
+      amount: 35
+      unit: minutes
+      detail: problem-solving phase
+    delivery:
+      grouping: small-group
+      basis: stated
+  - id: study2-instruction-first
+    description: Study 2. The same lesson first, then the group problem, then practice alone.
+    size:
+      value: 72
+      unit: participants
+    elements:
+    - term: direct instruction
+      anchors: []
+    dose:
+      amount: 35
+      unit: minutes
+      detail: problem-solving phase, after the lesson
+    delivery:
+      grouping: small-group
+      basis: stated
+comparisons:
+- id: study1-problem-vs-instruction-first
+  kind: between-groups
+  index_arm: study1-problem-first
+  reference_arm: study1-instruction-first
+  description: 'Study 1: problem before the lesson against the lesson first.'
+- id: study2-problem-vs-instruction-first
+  kind: between-groups
+  index_arm: study2-problem-first
+  reference_arm: study2-instruction-first
+  description: 'Study 2: problem before the lesson against the lesson first.'
+observations:
+- id: study1-total
+  sample:
+    value: 212
+    unit: participants
+  comparison_ref: study1-problem-vs-instruction-first
+  outcome:
+    construct: Knowledge of how to design an experiment
+    source_language: total learning outcome
+    measure: eight posttest items on the principles of experimental design
+    scale: 0 to 25 points, weighted
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.12
+    p_value: <0.001
+    statistic: F(1, 209) = 27.46
+    model: ANCOVA with averaged school grades as covariate; students analysed, whole classes assigned
+    interpretation: Instruction first scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Contrary to our hypothesis, PF students did not outperform DI students (see Table 9).
+  source_location: Study 1, Results, Deep feature recognition and learning outcome; Table 9
+- id: study1-transfer
+  sample:
+    value: 212
+    unit: participants
+  comparison_ref: study1-problem-vs-instruction-first
+  outcome:
+    construct: Knowledge of how to design an experiment
+    source_language: application and transfer
+    measure: four posttest tasks applying the lesson in new contexts
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.13
+    p_value: <0.001
+    statistic: F(1, 210) = 31.11
+    model: ANCOVA with averaged school grades as covariate; students analysed, whole classes assigned
+    interpretation: Instruction first scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: PF students achieved a significantly lower score than DI students
+  source_location: Study 1, Results, Deep feature recognition and learning outcome; Table 9
+- id: study2-total
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: study2-problem-vs-instruction-first
+  outcome:
+    construct: Judging causal and correlational evidence
+    source_language: total learning outcome
+    measure: eight posttest items on interpreting correlational evidence
+    scale: 0 to 21 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.002
+    p_value: '0.57'
+    statistic: F(1, 148) = 0.32
+    model: ANCOVA with averaged school grades as covariate; students analysed, whole classes assigned
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: PF students did not outperform DI students on the total learning outcome (see Table 15).
+  source_location: Study 2, Results, Deep feature recognition and learning outcome; Table 15
+- id: study2-transfer
+  sample:
+    value: 152
+    unit: participants
+  comparison_ref: study2-problem-vs-instruction-first
+  outcome:
+    construct: Judging causal and correlational evidence
+    source_language: application and transfer
+    measure: three posttest tasks applying the lesson in new contexts
+    scale: 0 to 13 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.001
+    p_value: '0.77'
+    statistic: F(1, 149) = 0.09
+    model: ANCOVA with averaged school grades as covariate; students analysed, whole classes assigned
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: PF students did not differ significantly from DI students on the transfer scale
+  source_location: Study 2, Results, Deep feature recognition and learning outcome; Table 15
+- id: mean-study1-problem-first
+  sample:
+    value: 121
+    unit: participants
+  arm_ref: study1-problem-first
+  outcome:
+    construct: Knowledge of how to design an experiment
+    source_language: total learning outcome
+    measure: eight posttest items on the principles of experimental design
+    scale: 0 to 25 points, weighted
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: mean
+    estimate: 10.97
+    sd: 5.22
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for students’ posttest performance
+  source_location: Table 9
+- id: mean-study1-instruction-first
+  sample:
+    value: 91
+    unit: participants
+  arm_ref: study1-instruction-first
+  outcome:
+    construct: Knowledge of how to design an experiment
+    source_language: total learning outcome
+    measure: eight posttest items on the principles of experimental design
+    scale: 0 to 25 points, weighted
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: mean
+    estimate: 13.88
+    sd: 3.99
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for students’ posttest performance
+  source_location: Table 9
+- id: mean-study2-problem-first
+  sample:
+    value: 80
+    unit: participants
+  arm_ref: study2-problem-first
+  outcome:
+    construct: Judging causal and correlational evidence
+    source_language: total learning outcome
+    measure: eight posttest items on interpreting correlational evidence
+    scale: 0 to 21 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: mean
+    estimate: 9.61
+    sd: 3.62
+    unit: points out of 21
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for students’ posttest performance
+  source_location: Table 15
+- id: mean-study2-instruction-first
+  sample:
+    value: 72
+    unit: participants
+  arm_ref: study2-instruction-first
+  outcome:
+    construct: Judging causal and correlational evidence
+    source_language: total learning outcome
+    measure: eight posttest items on interpreting correlational evidence
+    scale: 0 to 21 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest the same day, after a one-hour break
+  result:
+    measure_type: mean
+    estimate: 10.07
+    sd: 3.87
+    unit: points out of 21
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for students’ posttest performance
+  source_location: Table 15
+not_yet_extracted:
+- Perceived competence after each learning phase (Tables 7 and 13) and the regressions on learning outcome (Tables
+  8 and 14).
+- The overview of eight earlier studies outside STEM.

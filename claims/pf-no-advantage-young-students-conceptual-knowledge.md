@@ -37,7 +37,7 @@ Claudia Mazziotti, Nikol Rummel, Anne Deiglmayr and Katharina Loibl. (2019). Pro
 
 `q2 · i?` · `causal · r2`
 
-Two-factor ANOVA in a quasi-experimental classroom study of 228 fifth graders learning equivalent fractions, with timing of instruction (PF vs. DI) and social form of learning as factors. The timing effect was nonsignificant, "ηp² = 0.005", with highly overlapping CIs; Hypothesis 1 was rejected.
+Two-factor ANOVA in a quasi-experimental classroom study of 228 fifth graders learning equivalent fractions, with timing of instruction (PF vs. DI) and social form of learning as factors. The timing effect was nonsignificant, "ηp² = 0.005", with highly overlapping CIs; Hypothesis 1 was rejected. Means out of 18 were 10.31 (PF) and 10.50 (DI) for students who worked in pairs, and 10.80 (PF) and 11.28 (DI) for those who worked alone. Nine whole classes were assigned to the four conditions, students were analysed one by one, and the posttest had low internal consistency (α = 0.54).
 
 > "No signi ﬁcant effects emerged, neither for the timing of instruction ( F[1, 224] = 1.01, p = 0.32, ηp² = 0.005, PF: 95% con ﬁdence interval (CI) [9.75, 11.5] and DI: 95% CI [9.78, 11.91])"
 

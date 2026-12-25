@@ -1,0 +1,173 @@
+# Jensen, Kummer & Godoy (2015): a flipped against a nonflipped biology section, both using active learning.
+#
+# Both sections used the same activities; what changed was which half the instructor led in class. Students who
+# failed the course (about 8% of each section) were left out of the analysis.
+
+schema_version: 2
+study:
+  key: jensen-2015
+  citation: Jensen, J. L., Kummer, T. A., & Godoy, P. D. d. M. (2015). Improvements from a flipped classroom may
+    simply be the fruits of active learning. CBE—Life Sciences Education, 14(1), ar5.
+  doi: 10.1187/cbe.14-08-0129
+  design:
+    family: quasi-experimental
+    design_detail: Two sections of one course, same instructor, room and time of day, back to back; sections not
+      randomised; pretests did not differ significantly.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: flipped-vs-nonflipped-final-exam-equivalent
+  bearing: supports
+  anchor: jensen-jamie-l-2015
+- claim: flipped-vs-nonflipped-unit-exams-equivalent
+  bearing: supports
+  anchor: jensen-jamie-l-2015
+- claim: active-learning-not-flipping-drives-gains
+  bearing: supports
+  anchor: jensen-jamie-l-2015
+evidence_base:
+  unit: participants
+  size:
+    value: 108
+    unit: participants
+  additional_sizes:
+  - value: 2
+    unit: classes
+    note: course sections compared
+  population:
+    description: Non-science majors, freshmen to seniors, at a large selective private university in the western
+      United States.
+    age: unreported
+  context:
+    setting: One-semester general education biology course, three 50-minute classes a week, 39 homework assignments
+      in each section
+  arms:
+  - id: flipped
+    description: Exploring and explaining done online alone before class, with preset feedback; class time for applying
+      ideas in groups with the instructor.
+    size:
+      value: 55
+      unit: participants
+  - id: nonflipped-active
+    description: Exploring and explaining done in groups in class with the instructor; applying done afterwards
+      as graded homework.
+    size:
+      value: 53
+      unit: participants
+comparisons:
+- id: flipped-vs-nonflipped
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: nonflipped-active
+  description: Same materials and activities, the instructor present for the second half or the first half.
+observations:
+- id: final-exam-total
+  sample:
+    value: 108
+    unit: participants
+  comparison_ref: flipped-vs-nonflipped
+  outcome:
+    construct: Biology course knowledge
+    source_language: final exam
+    measure: identical comprehensive final exam, 104 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: comprehensive final exam at the end of the semester
+  result:
+    measure_type: other
+    model: ANOVA; ANCOVA with reasoning and biology pretests gave p = 0.66
+    statistic: F(1, 106) = 0.37
+    p_value: '0.55'
+    interpretation: No significant difference; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Results indicated that students learning under both conditions performed equally (Mnonflipped =
+    66.6%, Mflipped = 67.9%
+  source_location: Results, Final Exam, Table 5
+- id: final-exam-mean-flipped
+  sample:
+    value: 55
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Biology course knowledge
+    source_language: final exam
+    measure: identical comprehensive final exam, 104 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: comprehensive final exam at the end of the semester
+  result:
+    measure_type: mean
+    estimate: 67.9
+    unit: percent correct
+    sd: 11.8
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: Results indicated that students learning under both conditions performed equally (Mnonflipped =
+    66.6%, Mflipped = 67.9%
+  source_location: Table 5
+- id: final-exam-mean-nonflipped
+  sample:
+    value: 53
+    unit: participants
+  arm_ref: nonflipped-active
+  outcome:
+    construct: Biology course knowledge
+    source_language: final exam
+    measure: identical comprehensive final exam, 104 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: comprehensive final exam at the end of the semester
+  result:
+    measure_type: mean
+    estimate: 66.6
+    unit: percent correct
+    sd: 11.3
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: Results indicated that students learning under both conditions performed equally (Mnonflipped =
+    66.6%, Mflipped = 67.9%
+  source_location: Table 5
+not_yet_extracted:
+- Three unit exams (Table 3), none different.
+- High-level and low-level final exam items (Table 5), neither different.
+- Gains in scientific reasoning (LCTSR) and attitudes.
+- Comparison with the previous semester’s less structured course.

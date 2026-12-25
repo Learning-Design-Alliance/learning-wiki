@@ -38,12 +38,13 @@ Cheng-Wen He, Logan Fiorella, Paula P. Lemons. (2025). Does Instruction-First or
 
 `q3 · i?` · `causal · r3`
 
-Randomized classroom experiment with 367 introductory biology students assigned to I-PS (n=183) or PS-I (n=184), analyzed with non-parametric Quade ANCOVA controlling for prior knowledge test score. The results indicated that "significantly outperformed the I-PS students" on near transfer, supporting the productive failure hypothesis.
+Randomized classroom experiment with 367 introductory biology students assigned to I-PS (n=183) or PS-I (n=184), analyzed with non-parametric Quade ANCOVA controlling for prior knowledge test score. The results indicated that "significantly outperformed the I-PS students" on near transfer, supporting the productive failure hypothesis. The effect was small (partial η² = .019). On the far-transfer problems the difference was not significant (PS-I M = 7.95, I-PS M = 6.40, p = .108).
 
 > "the PS-I students ( M=6 .34,SD = 4.21 ) significantly outperformed the I-PS students ( M=5 .07,SD = 3.76 ) on the near-transfer test, F(1,365) = 7.18 , p = .008"
 
 ## Discussion
 
+The order of the phases changed how long before the test the lesson came: the instruction-first group watched the videos on Day 2 of the study and the problem-first group on Days 4 and 5, with the test on Day 6.
 
 ## Related Claims
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — reports the opposite

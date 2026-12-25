@@ -38,7 +38,7 @@ Khodadadeh Alireza, Rivaz Mozhgan, Torabizadeh Camellia. (2025). The effects of 
 
 `q2 · i?` · `causal · r2`
 
-Bonferroni post hoc analysis of learning scores in the three-group quasi-experiment gave a mean difference of 0.63 between flipped classroom and lecture groups, and "no significant difference was detected between the FC and control groups".
+Bonferroni post hoc analysis of learning scores in the three-group quasi-experiment gave a mean difference of 0.63 between flipped classroom and lecture groups (means 12.23 and 11.73 of 20; Bonferroni p printed as 1.000), and "no significant difference was detected between the FC and control groups".
 
 > "However, no significant difference was detected between the FC and control groups (p > 0.05)."
 

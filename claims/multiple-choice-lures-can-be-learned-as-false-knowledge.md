@@ -59,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2025 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Roediger and Marsh (2005), that on a later cued recall test students tended to produce incorrect responses they had selected on the initial multiple-choice test. [→ Karpicke 2017](#karpicke-2017)
@@ -106,7 +106,7 @@ Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of te
 
 `q3 · experiment, tested and untested questions compared within children` · `i3 · large effect, d = 1.59 without feedback` · `n=14 second graders in the no-feedback group (36 in all)` · `causal · r2`
 
-Fourteen second graders answered a multiple-choice general knowledge test aloud with no feedback, then a short-answer test a few minutes later that warned against guessing. They gave multiple-choice lures on 18% of questions that had been on the first test and 3% of new questions. Across the 36 children in the study, including those given feedback, the first test also raised correct answers (59% against 25%). For hard questions without feedback, the rise in lure answers was larger than the rise in correct answers.
+Fourteen second graders answered a multiple-choice general knowledge test aloud with no feedback, then a short-answer test a few minutes later that warned against guessing. They gave multiple-choice lures on 18% of questions that had been on the first test and 3% of new questions. Across the 36 children in the study, including those given feedback, the first test also raised correct answers (59% against 25%; without feedback, 42% against 24%). For hard questions without feedback, the rise in lure answers was larger than the rise in correct answers.
 
 > "However, for hard questions prior multiple-choice testing yielded a larger increase in multiple-choice lure answers (+23%) than in correct answers (+16%)."
 

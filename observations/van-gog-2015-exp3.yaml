@@ -1,0 +1,253 @@
+# van Gog et al. (2015), Experiment 3: solving two problems or studying two more examples, after four worked examples.
+# 
+# No feedback on the problems. Arm sizes are as assigned; three students missed the delayed test and 126 were analysed.
+
+schema_version: 2
+
+study:
+  key: van-gog-2015-exp3
+  citation: van Gog, T., Kester, L., Dirkx, K., Hoogerheide, V., Boerboom, J., & Verkoeijen, P. P. J. L. (2015).
+    Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy.
+    Educational Psychology Review, 27, 265–289.
+  doi: 10.1007/s10648-015-9297-3
+  design:
+    family: randomized-controlled-trial
+    design_detail: 2 x 2 between-subjects experiment (testing or restudy; new or identical tasks), random assignment.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: exp3-no-testing-effect-after-four-examples
+  bearing: supports
+  anchor: tamara-van-gog-liesbeth-kester-kim-dirkx-vincent-hoogerheide-joris-boerboom-peter-p-j-l-verkoeijen-2015
+
+evidence_base:
+  unit: participants
+  size:
+    value: 126
+    unit: participants
+  additional_sizes:
+  - value: 129
+    unit: participants
+    note: assigned
+  population:
+    description: Dutch-speaking Belgian university students of pedagogical and educational sciences; 8 men, 121
+      women.
+    age:
+      unit: years
+      mean: 18.79
+      sd: 1.2
+  context:
+    setting: Group sessions at a Belgian university; electrical-circuit fault finding, new to the students
+  arms:
+  - id: test-new
+    description: After four examples, solved two new problems of the same kinds; no feedback.
+    size:
+      value: 29
+      unit: participants
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: test-identical
+    description: After four examples, solved the first and third again as problems; no feedback.
+    size:
+      value: 33
+      unit: participants
+    elements: *id001
+  - id: restudy-new
+    description: After four examples, studied two new examples.
+    size:
+      value: 34
+      unit: participants
+  - id: restudy-identical
+    description: After four examples, studied the first and third again.
+    size:
+      value: 33
+      unit: participants
+
+comparisons:
+- id: testing-vs-restudy
+  kind: between-groups
+  index_arm:
+  - test-new
+  - test-identical
+  reference_arm:
+  - restudy-new
+  - restudy-identical
+  description: Solving problems against studying more examples.
+
+observations:
+- id: testing-vs-restudy
+  sample:
+    value: 126
+    unit: participants
+  comparison_ref: testing-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving circuit fault-finding problems
+    source_language: final delayed test performance
+    measure: two new fault-finding problems
+    scale: percent of points
+  time: &id002
+    label: test one week later
+    offset:
+      value: 1
+      unit: weeks
+      from: learning session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.006
+    statistic: F(1,122) < 1
+    p_value: '0.377'
+    model: 2 x 2 ANOVA
+    descriptives: 'new tasks: testing 68.30 (SD 30.28), restudy 59.66 (SD 30.02); identical tasks: 52.93 (SD 32.92),
+      51.70 (SD 31.22)'
+    interpretation: No significant difference; no interaction (p = 0.506).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: showed no main effect of testing/restudy, F(1,122)<1, p=0.377
+  source_location: Experiment 3, Final Test Performance (p. 278)
+- id: mean-test-new
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: test-new
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving circuit fault-finding problems
+    source_language: final delayed test performance
+    measure: two new fault-finding problems
+    scale: percent of points
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 68.3
+    sd: 30.28
+    unit: percent of points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean (SD) performance and mental effort scores in experiment 3
+  source_location: Table 3 (p. 278)
+- id: mean-test-identical
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: test-identical
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving circuit fault-finding problems
+    source_language: final delayed test performance
+    measure: two new fault-finding problems
+    scale: percent of points
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 52.93
+    sd: 32.92
+    unit: percent of points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean (SD) performance and mental effort scores in experiment 3
+  source_location: Table 3 (p. 278)
+- id: mean-restudy-new
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: restudy-new
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving circuit fault-finding problems
+    source_language: final delayed test performance
+    measure: two new fault-finding problems
+    scale: percent of points
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 59.66
+    sd: 30.02
+    unit: percent of points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean (SD) performance and mental effort scores in experiment 3
+  source_location: Table 3 (p. 278)
+- id: mean-restudy-identical
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: restudy-identical
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving circuit fault-finding problems
+    source_language: final delayed test performance
+    measure: two new fault-finding problems
+    scale: percent of points
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 51.7
+    sd: 31.22
+    unit: percent of points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Mean (SD) performance and mental effort scores in experiment 3
+  source_location: Table 3 (p. 278)
+
+not_yet_extracted:
+- Mental effort during practice and test.

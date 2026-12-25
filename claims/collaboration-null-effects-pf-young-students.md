@@ -46,7 +46,7 @@ Claudia Mazziotti, Nikol Rummel, Anne Deiglmayr and Katharina Loibl. (2019). Pro
 
 `q2 · i?` · `causal · r2`
 
-A-priori contrast comparing PF-Coll to PF-Ind on the conceptual knowledge posttest in the 228-student quasi-experiment. The contrast was nonsignificant with "ηp² = 0.005"; Hypothesis 2 was rejected.
+A-priori contrast comparing PF-Coll to PF-Ind on the conceptual knowledge posttest in the 228-student quasi-experiment. The contrast was nonsignificant with "ηp² = 0.005"; Hypothesis 2 was rejected. The means were 10.31 (pairs) and 10.80 (alone) out of 18.
 
 > "there was no signi ﬁcant bene ﬁt of working collabora- tively as compared with working individually during the problem- solving phase of PF ( F[1, 224] = 1.16, p = 0.28, ηp² = 0.005, PF-Coll: 95% CI [9.75, 10.89] and PF-Ind: 95% CI [10.11, 11.50])"
 

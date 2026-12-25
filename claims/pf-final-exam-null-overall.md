@@ -37,7 +37,7 @@ Sunita G. Chowrira, Karen M. Smith, Patrick J. Dubois and Ido Roll. (2019). DIY 
 
 `q3 · i?` · `causal · r2`
 
-Same regression approach applied to final-exam condition-topic scores; "condition effects were much smaller and failed to reach statistical signiﬁcance" (b = 0.78, p = 0.668). No effect size printed.
+Same regression approach applied to final-exam condition-topic scores; "condition effects were much smaller and failed to reach statistical signiﬁcance" (b = 0.78, p = 0.668). No effect size printed. Before adjustment the mean final-exam scores on these topics were 74.31 (PF) and 66.09 (AL) out of 100, but the PF section also scored higher on the other final-exam topics (71.78 and 64.15), which the model adjusts for.
 
 > "A similar analysis was conducted for the ﬁnal exam, but condition effects were much smaller and failed to reach statistical signiﬁcance, with the difference in topic grades (on the ﬁnal exam, controlled for non-topic scores on the ﬁnal) being b = 0.78, 95% CI [−2.80, 4.36], t(567) = 0.43, p = 0.668."
 

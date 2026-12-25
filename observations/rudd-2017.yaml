@@ -1,0 +1,171 @@
+# Rudd, Villaneuva Aguilera, Elliott & Chambers (2017): MathsFlip, a trial in 24 English primary schools.
+#
+# An evaluation report with no DOI. The raw means are higher for MathsFlip pupils; the effect size uses means
+# adjusted for the matched pairs and Key Stage 1 score. The report gives the minimum detectable effect as 0.37
+# in its summary and 0.38 at analysis in Table 3.
+
+schema_version: 2
+study:
+  key: rudd-2017
+  citation: 'Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning.
+    Evaluation report and executive summary. Education Endowment Foundation.'
+  design:
+    family: cluster-randomized-controlled-trial
+    design_detail: 24 schools matched in 12 pairs on earlier attainment and disadvantage, one of each pair drawn
+      at random for MathsFlip; intention-to-treat analysis.
+    preregistration:
+      status: preregistered
+      registry: ISRCTN
+      id: '20851469'
+      source_quote: This trial was registered at ISRCTN, number 20851469.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: mathsflip-no-significant-ks2-maths-impact
+  bearing: supports
+  anchor: rudd-2017
+evidence_base:
+  unit: participants
+  size:
+    value: 1129
+    unit: participants
+  allocation:
+    value: 24
+    unit: schools
+  population:
+    description: Pupils in Years 5 and 6 of primary schools in the West Midlands of England chosen for low earlier
+      attainment and high deprivation.
+    age: unreported
+  context:
+    setting: Whole classes over about a year (April 2014 to April 2015); laptops lent to schools; school clubs for
+      pupils without internet at home
+  arms:
+  - id: mathsflip
+    description: Core maths content learned online before the lesson, at home or in a school club; class time for
+      problem-solving and group activities; teachers trained and supported.
+    size:
+      value: 542
+      unit: participants
+    allocation:
+      value: 12
+      unit: schools
+  - id: usual
+    description: Maths lessons as usual; the programme offered after the trial.
+    size:
+      value: 587
+      unit: participants
+    allocation:
+      value: 12
+      unit: schools
+comparisons:
+- id: mathsflip-vs-usual
+  kind: between-groups
+  index_arm: mathsflip
+  reference_arm: usual
+  description: Schools using MathsFlip against schools teaching as usual.
+observations:
+- id: ks2-maths
+  sample:
+    value: 1129
+    unit: participants
+  comparison_ref: mathsflip-vs-usual
+  outcome:
+    construct: Primary mathematics attainment
+    source_language: pupils’ KS2 maths fine grade scores
+    measure: national Key Stage 2 mathematics tests
+    scale: fine grade score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: national tests in summer 2015, after the programme year
+  result:
+    measure_type: hedges_g
+    estimate: 0.09
+    ci_lower: -0.28
+    ci_upper: 0.46
+    interval_type: confidence
+    model: 'Three-level model: pupils in schools in matched pairs, adjusting for Key Stage 1 maths'
+    p_value: '0.62'
+    interpretation: No reliable difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The MathsFlip approach had little impact on the mathematics achievement of pupils at the end of
+    KS2.
+  source_location: Outcomes and analysis, Table 4 (p. 18)
+- id: ks2-maths-mean-mathsflip
+  sample:
+    value: 542
+    unit: participants
+  arm_ref: mathsflip
+  outcome:
+    construct: Primary mathematics attainment
+    source_language: pupils’ KS2 maths fine grade scores
+    measure: national Key Stage 2 mathematics tests
+    scale: fine grade score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: national tests in summer 2015
+  result:
+    measure_type: mean
+    estimate: 29.1
+    unit: fine grade points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: 29.10 (28.63; 29.56)
+  source_location: Table 4 (p. 18)
+- id: ks2-maths-mean-usual
+  sample:
+    value: 587
+    unit: participants
+  arm_ref: usual
+  outcome:
+    construct: Primary mathematics attainment
+    source_language: pupils’ KS2 maths fine grade scores
+    measure: national Key Stage 2 mathematics tests
+    scale: fine grade score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: national tests in summer 2015
+  result:
+    measure_type: mean
+    estimate: 28.68
+    unit: fine grade points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: 28.68 (28.26; 29.09)
+  source_location: Table 4 (p. 18)
+not_yet_extracted:
+- Reading, writing and average point score (Table 4), none significant.
+- Subgroups by gender, free school meals and earlier attainment (Table 5), none significant.

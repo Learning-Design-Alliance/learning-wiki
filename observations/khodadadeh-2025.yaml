@@ -1,0 +1,378 @@
+# Khodadadeh, Rivaz & Torabizadeh (2025): flipped classroom, jigsaw and lecture in one nursing course.
+#
+# One semester's cohort had each method, so method and cohort cannot be told apart. As printed: groups of 35, 43 and
+# 34 add to 112 against a stated 111; the flipped-lecture difference is 0.63 where the means give 0.50; Levene's F of
+# 4.02 is given p = 0.21. None changes which comparison was significant.
+
+schema_version: 2
+study:
+  key: khodadadeh-2025
+  citation: 'Khodadadeh, A., Rivaz, M., & Torabizadeh, C. (2025). The effects of flipped classroom and jigsaw teaching
+    strategies on learning, retention of course content, and satisfaction among nursing students: a quasi-experimental
+    study. BMC Medical Education, 25(1), 1118.'
+  doi: 10.1186/s12909-025-07662-1
+  design:
+    family: quasi-experimental
+    design_detail: Three semester cohorts, each allotted at random to one method; test after teaching only; analysed
+      as individuals.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: fc-vs-lbt-no-learning-difference
+  bearing: supports
+  anchor: khodadadeh-alireza-2025
+- claim: jigsaw-higher-learning-scores-than-fc-and-lbt
+  bearing: supports
+  anchor: khodadadeh-alireza-2025
+- claim: no-retention-difference-three-methods
+  bearing: supports
+  anchor: khodadadeh-alireza-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 111
+    unit: participants
+  population:
+    description: Nursing students at Shiraz University of Medical Sciences, Iran; mean ages 21.96 (flipped), 20.73
+      (jigsaw) and 19.96 (lecture).
+  context:
+    setting: Medical-surgical nursing 1 (gastroenterology), four sessions, one instructor, 2023 to 2024
+  arms:
+  - id: flipped
+    description: Slides with narration online a week before; in class a short quiz, five cases in groups and questions
+      written for a partner.
+    size:
+      value: 35
+      unit: participants
+  - id: jigsaw
+    description: No preparation; each member studied one part in class, discussed it with others who had it, then
+      taught the home group.
+    size:
+      value: 43
+      unit: participants
+  - id: lecture
+    description: Lecture with slides.
+    size:
+      value: 34
+      unit: participants
+comparisons:
+- id: flipped-vs-jigsaw
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: jigsaw
+  description: Flipped cohort against jigsaw cohort.
+- id: flipped-vs-lecture
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: lecture
+  description: Flipped cohort against lecture cohort.
+- id: flipped-vs-jigsaw-and-lecture
+  kind: between-groups
+  index_arm: flipped
+  reference_arm:
+  - jigsaw
+  - lecture
+  description: Three-group test; the paper prints no pairwise tests of retention.
+observations:
+- id: learning-flipped-vs-jigsaw
+  sample:
+    value: 78
+    unit: participants
+  comparison_ref: flipped-vs-jigsaw
+  outcome:
+    construct: Medical-surgical nursing knowledge
+    source_language: learning
+    measure: 20-item multiple-choice test
+    scale: 0 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after the fourth and last session
+  result:
+    measure_type: other
+    model: Bonferroni post hoc test
+    p_value: '0.045'
+    interpretation: Jigsaw higher; the mean difference is printed as 1.76 with jigsaw first.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "Jigsaw vs. Flipped classroom\t1.76\t0.71\t0.045"
+  source_location: Table 3
+- id: learning-flipped-vs-lecture
+  sample:
+    value: 69
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Medical-surgical nursing knowledge
+    source_language: learning
+    measure: 20-item multiple-choice test
+    scale: 0 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after the fourth and last session
+  result:
+    measure_type: mean_difference
+    estimate: 0.63
+    unit: points of 20
+    model: Bonferroni post hoc test
+    p_value: '1.000'
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The printed difference does not match the printed means (12.23 and 11.73).
+  source_quote: "Flipped classroom vs. control\t0.63\t0.74\t1.000"
+  source_location: Table 3
+- id: retention-three-groups
+  sample:
+    value: 111
+    unit: participants
+  comparison_ref: flipped-vs-jigsaw-and-lecture
+  outcome:
+    construct: Retained nursing knowledge
+    source_language: retention of course content
+    measure: the same 20-item test, given without warning
+    scale: 0 to 20
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: six weeks after the last session
+    offset:
+      value: 6
+      unit: weeks
+      from: last session
+  result:
+    measure_type: eta_squared
+    estimate: 0.02
+    model: One-way ANOVA
+    statistic: F = 1.11
+    p_value: '0.33'
+    interpretation: No significant difference among the three groups; observed power 0.2.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "Retention\t11.03 ± 1.72\t10.76 ± 2.84\t10.03 ± 3.10\t1.11\t0.02\t0.33\t0.2"
+  source_location: Table 2
+- id: learning-mean-flipped
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Medical-surgical nursing knowledge
+    source_language: learning
+    measure: 20-item multiple-choice test
+    scale: 0 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after the fourth and last session
+  result:
+    measure_type: mean
+    estimate: 12.23
+    unit: points of 20
+    sd: 3.19
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Learning\t12.23 ± 3.19\t14.00 ± 2.54\t11.73 ± 1.62\t5.73\t0.09\t0.004\t0.83"
+  source_location: Table 2
+- id: learning-mean-jigsaw
+  sample:
+    value: 43
+    unit: participants
+  arm_ref: jigsaw
+  outcome:
+    construct: Medical-surgical nursing knowledge
+    source_language: learning
+    measure: 20-item multiple-choice test
+    scale: 0 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after the fourth and last session
+  result:
+    measure_type: mean
+    estimate: 14.0
+    unit: points of 20
+    sd: 2.54
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Learning\t12.23 ± 3.19\t14.00 ± 2.54\t11.73 ± 1.62\t5.73\t0.09\t0.004\t0.83"
+  source_location: Table 2
+- id: learning-mean-lecture
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: lecture
+  outcome:
+    construct: Medical-surgical nursing knowledge
+    source_language: learning
+    measure: 20-item multiple-choice test
+    scale: 0 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after the fourth and last session
+  result:
+    measure_type: mean
+    estimate: 11.73
+    unit: points of 20
+    sd: 1.62
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Learning\t12.23 ± 3.19\t14.00 ± 2.54\t11.73 ± 1.62\t5.73\t0.09\t0.004\t0.83"
+  source_location: Table 2
+- id: retention-mean-flipped
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Retained nursing knowledge
+    source_language: retention of course content
+    measure: the same 20-item test, given without warning
+    scale: 0 to 20
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: six weeks after the last session
+  result:
+    measure_type: mean
+    estimate: 11.03
+    unit: points of 20
+    sd: 1.72
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Retention\t11.03 ± 1.72\t10.76 ± 2.84\t10.03 ± 3.10\t1.11\t0.02\t0.33\t0.2"
+  source_location: Table 2
+- id: retention-mean-jigsaw
+  sample:
+    value: 43
+    unit: participants
+  arm_ref: jigsaw
+  outcome:
+    construct: Retained nursing knowledge
+    source_language: retention of course content
+    measure: the same 20-item test, given without warning
+    scale: 0 to 20
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: six weeks after the last session
+  result:
+    measure_type: mean
+    estimate: 10.76
+    unit: points of 20
+    sd: 2.84
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Retention\t11.03 ± 1.72\t10.76 ± 2.84\t10.03 ± 3.10\t1.11\t0.02\t0.33\t0.2"
+  source_location: Table 2
+- id: retention-mean-lecture
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: lecture
+  outcome:
+    construct: Retained nursing knowledge
+    source_language: retention of course content
+    measure: the same 20-item test, given without warning
+    scale: 0 to 20
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: six weeks after the last session
+  result:
+    measure_type: mean
+    estimate: 10.03
+    unit: points of 20
+    sd: 3.1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: "Retention\t11.03 ± 1.72\t10.76 ± 2.84\t10.03 ± 3.10\t1.11\t0.02\t0.33\t0.2"
+  source_location: Table 2
+not_yet_extracted:
+- Satisfaction items for the flipped and jigsaw groups (Table 4).

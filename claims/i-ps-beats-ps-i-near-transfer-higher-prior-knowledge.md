@@ -38,12 +38,13 @@ Cheng-Wen He, Logan Fiorella, Paula P. Lemons. (2025). Does Instruction-First or
 
 `q3 · i?` · `causal · r2`
 
-Randomized classroom experiment with 138 biochemistry students assigned to I-PS (n=64) or PS-I (n=74), analyzed with ANCOVA controlling for prior knowledge test score. The results indicated that I-PS students "significantly outperformed the PS-I students" on near transfer, supporting the cognitive load hypothesis.
+Randomized classroom experiment with 138 biochemistry students assigned to I-PS (n=64) or PS-I (n=74), analyzed with ANCOVA controlling for prior knowledge test score. The results indicated that I-PS students "significantly outperformed the PS-I students" on near transfer, supporting the cognitive load hypothesis. The effect was small (partial η² = .033).
 
 > "the I-PS students ( M = 10.72,SD = 5.34 ) significantly outperformed the PS-I students ( M=9 .47,SD = 4.88 ) on the near-transfer test, F(1,136) = 4.51 , p = .036"
 
 ## Discussion
 
+The paper reports no significant difference on far transfer (I-PS M = 12.67, PS-I M = 11.25), but prints F(1, 136) = 4.14 with p = .44; the two do not fit together, since an F of that size on those degrees of freedom gives a p below .05.
 
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
