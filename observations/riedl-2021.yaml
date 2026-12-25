@@ -1,0 +1,235 @@
+# Riedl, Yeung & Burke (2021): flipped against lecture-based biology sections at a US community college.
+#
+# The final exam test uses sections as the unit (df = 1, 31). The authors taught in the study and the lead author wrote
+# the common questions. Group sizes are 378 and 410 in the text and 379 and 412 in some tables.
+
+schema_version: 2
+study:
+  key: riedl-2021
+  citation: Riedl, A., Yeung, F., & Burke, T. (2021). Implementation of a flipped active-learning approach in a
+    community college general biology course improves student performance in subsequent biology courses and increases
+    graduation rate. CBE—Life Sciences Education, 20(2), ar30.
+  doi: 10.1187/cbe.20-07-0156
+  design:
+    family: quasi-experimental
+    design_detail: 33 sections; one instructor in each time slot was asked to flip; students enrolled without knowing
+      the format. Not randomised.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: flipped-higher-common-final-exam
+  bearing: supports
+  anchor: riedl-ann-2021
+- claim: pass-rates-not-different-flipped
+  bearing: supports
+  anchor: riedl-ann-2021
+- claim: flipped-higher-three-year-graduation-rate
+  bearing: supports
+  anchor: riedl-ann-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 788
+    unit: participants
+  additional_sizes:
+  - value: 33
+    unit: classes
+    note: sections, 16 flipped and 17 not, taught by 16 instructors
+  population:
+    description: Students in a first-semester biology course for science majors at a suburban US community college;
+      63% first-generation students.
+    age: unreported
+  context:
+    setting: 15-week course, 6 hours a week, sections of about 24, autumn 2013 and spring 2014
+  arms:
+  - id: flipped
+    description: Interactive online module and homework before class, a quiz alone and in a group, then group activities.
+    size:
+      value: 378
+      unit: participants
+  - id: lecture
+    description: Mostly lecture with slides; reading before class suggested and the same online homework system
+      after class.
+    size:
+      value: 410
+      unit: participants
+comparisons:
+- id: flipped-vs-lecture
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: lecture
+  description: Flipped sections against sections taught as usual, mostly by lecture.
+observations:
+- id: final-exam
+  sample:
+    value: 788
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: General biology knowledge
+    source_language: common comprehensive final exam questions
+    measure: 50 common multiple-choice questions in the final exam
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final exam at the end of the semester
+  result:
+    measure_type: other
+    model: Analysis of variance
+    statistic: F(1, 31) = 23.748
+    p_value: '0.00003'
+    interpretation: Higher in flipped sections; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance on the common comprehensive final exam questions was significantly higher for the flipped
+    sections compared with non-flipped sections, F(1, 31) = 23.748, p = 0.00003
+  source_location: Results, Pass Rates and Exam Performance
+- id: final-exam-mean-flipped
+  sample:
+    value: 378
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: General biology knowledge
+    source_language: common comprehensive final exam questions
+    measure: 50 common multiple-choice questions in the final exam
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final exam at the end of the semester
+  result:
+    measure_type: mean
+    estimate: 70.4
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: students from flipped sections averaged 35.2 correct out of 50 (70.4%), while students from non-flipped
+    sections averaged 30.1 correct out of 50 (60.2%)
+  source_location: Results
+- id: final-exam-mean-lecture
+  sample:
+    value: 410
+    unit: participants
+  arm_ref: lecture
+  outcome:
+    construct: General biology knowledge
+    source_language: common comprehensive final exam questions
+    measure: 50 common multiple-choice questions in the final exam
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final exam at the end of the semester
+  result:
+    measure_type: mean
+    estimate: 60.2
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: students from flipped sections averaged 35.2 correct out of 50 (70.4%), while students from non-flipped
+    sections averaged 30.1 correct out of 50 (60.2%)
+  source_location: Results
+- id: pass-rate
+  sample:
+    value: 788
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Passing the course
+    source_language: pass rates
+    measure: course grade of C or better, from the registrar
+    scale: percent of students
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the course
+  result:
+    measure_type: other
+    model: z-test for two proportions
+    statistic: 63.5% against 60.2%
+    p_value: '0.170'
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 63.5% of students from flipped sections passed the course with an “A”, “B”, or “C” grade, compared
+    with 60.2% of students from non-flipped sections (p = 0.170
+  source_location: Results; Supplemental Table S2
+- id: graduation-three-years
+  sample:
+    value: 788
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Graduation
+    source_language: 3-year graduation rates
+    measure: associate’s degree earned within three years of the course, from the registrar
+    scale: percent of students
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: three years after the course
+  result:
+    measure_type: other
+    model: z-test for two proportions
+    statistic: 31% against 21%
+    p_value: '0.00067'
+    interpretation: Higher for students from flipped sections; sections were not randomised.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the 31% three-year graduation rate for students who participated in flipped sections was significantly
+    higher than the 21% three-year graduation rate for students who participated in non-flipped sections (p = 0.00067)
+  source_location: Results, Graduation Rate; Figure 5
+not_yet_extracted:
+- Common questions on five unit exams (Figure 1).
+- Grades and pass rates in later biology courses (Figures 3 and 4).
+- Four- and five-year graduation (Supplemental Table S6) and graduation by course grade (Supplemental Figure S3).

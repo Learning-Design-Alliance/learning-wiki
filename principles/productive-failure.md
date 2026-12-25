@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 82 claims (31 for, 41 mixed, 10 against) · 64 studies (40 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 25 of 64 report an effect size · 69 claims rest on one study
+> **Evidence** · 88 claims (32 for, 44 mixed, 12 against) · 65 studies (41 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 25 of 65 report an effect size · 75 claims rest on one study
 
 ## Conditional relationship
 
@@ -94,6 +94,47 @@ The relationship is conditional on five things, each from the evidence below:
 - **How long the intervention runs.** In the meta-regression, the fidelity benefit tended to shrink for interventions spanning only a few hours (a marginal interaction, p = .055); longer interventions also had higher fidelity.
 
 How this sits beside its neighbours: [Guided Discovery Learning](inquiry-based-learning.md) and the evidence against minimal guidance concern learning *without* the instruction that follows; productive failure always ends with full instruction, and the question is only its order. [Worked Examples](worked-examples.md) and [Cognitive Load Management](cognitive-load-management.md) argue for teaching first, especially for novices learning procedures; the evidence here agrees for procedural outcomes and for young learners, and differs for conceptual outcomes in learners old enough to generate solutions. [Pretesting](pretesting.md) is a smaller cousin: an attempt before study, without the generation of methods.
+
+## Compared with
+
+Having students try a problem before they are taught can raise their scores, but in these ten studies it did so only for some learners and some tests. Against teaching first, it helped in introductory university biology and in sixth-grade algebra, while biochemistry students, and tenth-graders learning to design experiments, did better when taught first. Against studying a worked example it helped only students identified as gifted, and trying in groups showed no clear advantage over trying alone. The studies do not settle which learners gain, or how long a gain lasts: only two tested students a week or more after the lessons, and in one of those the gain was no longer clear by the final exam.
+
+This is a selection of published trials the wiki has read in full, not a full review; Kapur's (2014) trials, cited below, are not here because their full text was not to hand. "No clear difference" means the test was not significant, not that the two were equal. Each row gives the effect size the paper prints or, without one, the p value. Scores are in the order the two designs are named. Each study link gives its other outcomes and cautions.
+
+### Against teaching first
+
+| What was compared | Study, learners, when tested | Which did better |
+|---|---|---|
+| **Problem first**, then teaching, against teaching with questions, then the problem | [Chowrira 2019](../claims/pf-beats-al-midterm-biology.md) [+M] · Canadian university biology, mostly first and second year; midterm, several weeks later | **Problem first.** 74% to 68%; 4.8 points ahead after allowing for earlier grades (effect size 0.32) |
+| The same two designs | [Chowrira 2019](../claims/pf-final-exam-null-overall.md) [~W] · The same students; final exam | **No clear difference.** 74% to 66%, but only 0.8 points ahead after allowing for their other scores (p = .668) |
+| **Problem first**, then a video lesson, against the lesson first | [He 2025, experiment 1](../claims/ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) [+M] · US introductory biology students; end of a six-day study | **Problem first, on similar problems.** 6.3 to 5.1 points (partial η² = .019); no clear difference on less similar ones |
+| **Problem first**, then a video lesson, against the lesson first | [He 2025, experiment 2](../claims/i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) [-M] · US biochemistry students, who knew more at the start; end of the study | **Lesson first, on similar problems.** 9.5 to 10.7 points (partial η² = .033); the paper reports no clear difference on less similar ones |
+| **Problem first**, then a video lesson, against the lesson first | [Braas 2025](../claims/attempting-variance-problem-first-no-clear-gain-over-instruction-first-dutch-secondary.md) [~M] · Dutch secondary school maths, about 14 to 15; same session | **No clear difference.** 1.47 to 1.05 of 7 on understanding (d = 0.29, p = .170) |
+| **Problem first**, in small groups, against teaching first | [Nachtigall 2020, study 1](../claims/pf-effect-not-replicated-non-stem-research-methods.md) [-W] · German grade 10, designing experiments; same day | **Teaching first.** 11.0 to 13.9 of 25 (partial η² = .12) |
+| **Problem first**, in small groups, against teaching first | [Nachtigall 2020, study 2](../claims/pf-effect-not-replicated-non-stem-research-methods.md) [~W] · German grade 10, telling cause from correlation; same day | **No clear difference.** 9.6 to 10.1 of 21 (partial η² = .002) |
+| **Problem first** against teaching first | [Mazziotti 2019](../claims/pf-no-advantage-young-students-conceptual-knowledge.md) [~M] · German grade 5 fractions, 10 to 12; soon after the lessons | **No clear difference.** 10.3 to 10.5 of 18 for those in pairs, 10.8 to 11.3 for those alone (partial η² = .005) |
+| **A 2 to 3 minute try before each step** against the same problems after it | [Ziegler 2021](../claims/micro-productive-failure-improves-isomorphic-procedural-problems.md) [+M] · Swiss grade 6, first algebra lessons, about 12; one day and one week later | **Trying first, on problems like those taught.** Partial η² = .06 (scores shown only in a chart); no clear difference on new kinds of problem |
+
+### Against studying a worked example first
+
+| What was compared | Study, learners, when tested | Which did better |
+|---|---|---|
+| **Inventing an answer first** against studying the worked answer, both before the lesson | [Glogger-Frey 2022](../claims/worked-example-preparation-higher-transfer-than-inventing.md) [-M] · 45 German trainee teachers, about 22; same session | **Worked example, on new cases.** 2.5 to 3.5 on a scale of 1 to 6 (d = 1.24) |
+| **Inventing an answer first** against studying the worked answer, both before the lesson | [Lim 2023](../claims/giftedness-instruction-interaction-significant.md) [~M] · Australian grade 7, half identified as gifted; after the lesson, gap not stated | **Inventing, for one group.** On a new topic, gifted students 3.7 to 1.5 of 9 (partial η² = .098); others 1.3 to 1.4, no clear difference |
+
+### Against watching someone else try
+
+| What was compared | Study, learners, when tested | Which did better |
+|---|---|---|
+| **Trying the problem yourself** against a video of another student trying and failing | [Hartmann 2021](../claims/vf-process-outperforms-pf-conceptual-knowledge.md) [~M] · German secondary school maths, about 16; straight after the lesson | **Watching.** 2.2 to 3.0 of 7 on understanding (partial η² = .04); clear only for students who already knew more |
+| **Trying the problem yourself** against a video of varied failed attempts | [Braas 2025](../claims/vf-high-as-effective-as-pf.md) [~W] · The same Dutch study; same session | **No clear difference.** 1.47 to 1.84 of 7 on understanding (d = 0.29, p = .193) |
+
+### In groups or alone
+
+| What was compared | Study, learners, when tested | Which did better |
+|---|---|---|
+| **Trying the problem in threes** against trying it alone, before the lesson | [Brand 2023](../claims/pf-collaborative-individual-no-conceptual-knowledge-difference.md) [~M] · German grade 10 maths, about 16; straight after the lesson | **No clear difference.** 6.35 to 5.30 of 13.5, but the groups knew more at the start (p = .241 after allowing for that) |
+| **Trying the problem in pairs** against trying it alone, before the lesson | [Mazziotti 2019](../claims/collaboration-null-effects-pf-young-students.md) [~M] · The same grade 5 study; soon after the lessons | **No clear difference.** 10.3 to 10.8 of 18 (partial η² = .005) |
 
 ## Default design, while the dose is untested
 

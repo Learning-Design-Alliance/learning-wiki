@@ -37,7 +37,7 @@ Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or 
 
 `q3 · i1` · `causal · r3`
 
-Planned contrast within the ANCOVA on inference-based questions in the high-difficult text condition, testing explaining (weighted 1, 1) against retrieval practice (weighted −2). The article reports "students who generated explanations (oral and written form) outperformed students who simply retrieved the learning material" with d = 0.36.
+Planned contrast within the ANCOVA on inference-based questions in the high-difficult text condition, testing explaining (weighted 1, 1) against retrieval practice (weighted −2). The article reports "students who generated explanations (oral and written form) outperformed students who simply retrieved the learning material" with d = 0.36. The scores, out of 6, were 2.28 for retrieval, 2.50 for written and 2.89 for oral explaining, on a test in the same session. The p value is one-tailed: the paper tested its directed hypotheses that way.
 
 > "The contrast analyses revealed that students who generated explanations (oral and written form) outperformed students who simply retrieved the learning material, t(111) = 1.90, p = .030, d = 0.36 (see Table 1)."
 

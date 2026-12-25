@@ -37,7 +37,7 @@ Julie Buhl-Wiggers, Lisbeth la Cour, and Annemette Leonhardt Kjærgaard. (2023).
 
 `q3 · i0` · `causal · r2`
 
-RCT estimate of the total effect of the flipped-classroom intervention on the standardized final exam grade, with instructor fixed effects and pre-treatment covariates. Treatment students "on average, scored 0.102 SDs (p = 0.140) higher in the final exam than the control group", an effect that "does not differ significantly from zero for a two-sided test".
+RCT estimate of the total effect of the flipped-classroom intervention on the standardized final exam grade, with instructor fixed effects and pre-treatment covariates. Treatment students "on average, scored 0.102 SDs (p = 0.140) higher in the final exam than the control group", an effect that "does not differ significantly from zero for a two-sided test". The analysis covers 415 first-year students at a Danish business school (223 flipped, 192 control) in 14 weekly tutorial classes; both groups attended the same large lectures. Group means are not printed.
 
 > "Table 2 shows that students in the treatment group, on average, scored 0.102 SDs (p = 0.140) higher in the final exam than the control group. However, the effect does not differ significantly from zero for a two-sided test."
 

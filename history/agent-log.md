@@ -5,6 +5,12 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-25 · "Compared with" on retrieval practice, productive failure and flipped learning
+
+- Three more pages now show, study by study, which of two designs did better, for whom and when it was tested (maintainer approved, 2026-12-24; method in `eval/compared-with/`): 51 rows from 30 studies. One agent wrote each section and another
+  checked it against the articles before opening the page; the checkers found no wrong score or winner, and added three results the writers had left out.
+- 29 study records and one claim are new. Another 36 claims gained printed scores or cautions, and markers on null results that read `[-W]` are now `[~W]`. Every new DOI was checked for title and first author.
+
 ## 2026-12-24 · A change to a shared script or stylesheet reaches readers with the deploy
 
 - The section bar was live but missing for the maintainer on the wiki: browsers keep `lda-bar.js` and the other shared files for four hours, so a returning reader ran the old one. Every link to a shared file now ends in

@@ -37,7 +37,7 @@ Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsF
 
 `q4 · i0` · `causal · r2`
 
-Trial with 24 primary schools in the West Midlands of England, matched in pairs and randomly assigned: 12 used MathsFlip, in which pupils learned core maths content online before class, for a year across Years 5 and 6, and 12 taught maths as usual. The difference on national Key Stage 2 maths scores, the primary outcome, was g = 0.09 (95% CI -0.28 to 0.46, p = 0.62) for 1,129 pupils (542 MathsFlip, 587 control), adjusting for Key Stage 1 maths. With 24 schools the trial could detect only effects of about 0.37 or more, so a smaller effect is not ruled out.
+Trial with 24 primary schools in the West Midlands of England, matched in pairs and randomly assigned: 12 used MathsFlip, in which pupils learned core maths content online before class, for a year across Years 5 and 6, and 12 taught maths as usual. The difference on national Key Stage 2 maths scores, the primary outcome, was g = 0.09 (95% CI -0.28 to 0.46, p = 0.62) for 1,129 pupils (542 MathsFlip, 587 control), adjusting for Key Stage 1 maths; the raw means were 29.10 and 28.68. With 24 schools the trial could detect only effects of about 0.37 or more, so a smaller effect is not ruled out.
 
 > "The MathsFlip approach had little impact on the mathematics achievement of pupils at the end of KS2. It had more impact on the secondary outcomes, controlling for their KS1 scores (see Table 4), particularly on reading and writing."
 

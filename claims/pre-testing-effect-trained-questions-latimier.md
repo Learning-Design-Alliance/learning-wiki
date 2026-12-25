@@ -37,7 +37,7 @@ Latimier, A., Riegert, A., Peyre, H., Ly, S. T., Casati, R. & Ramus, F. (2019). 
 
 `q3 · i1` · `causal · r2`
 
-In the same 285-participant three-condition online experiment, the quiz-reading group outperformed the reading-reading group on trained questions; Table 4 reports "d = 0.35 [0.07, 0.64]", p = 0.013.
+In the same 285-participant three-condition online experiment, the quiz-reading group outperformed the reading-reading group on trained questions; Table 4 reports "d = 0.35 [0.07, 0.64]", p = 0.013 (59.51% against 52.87%). On questions that had not been quizzed the scores were 37.14% and 37.29% (d = −0.01, p = 0.95). People were allocated in turn, not at random, and the quiz group spent about twice as long in training.
 
 > "Regarding the pre-testing effect, we found a smaller but signiﬁcant effect on trained questions ( d = 0.35) but not on untrained questions ( d = −0.01)."
 

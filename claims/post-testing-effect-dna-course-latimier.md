@@ -9,7 +9,6 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-23
 sources:
   - id: latimier-2019
     resource: "https://doi.org/10.1038/s41539-019-0053-1"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Reading then quizzing yielded significantly better final performance on trained questions than reading twice (post-testing effect, d = 0.74). [→ Latimier 2019](#latimier-2019)
+`q3 i2` Reading then quizzing yielded significantly better final performance on trained questions than reading twice (post-testing effect, d = 0.74), and a smaller gain on questions not quizzed (d = 0.36). [→ Latimier 2019](#latimier-2019)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Latimier, A., Riegert, A., Peyre, H., Ly, S. T., Casati, R. & Ramus, F. (2019). 
 
 `q3 · i2` · `causal · r2`
 
-Preregistered online between-subjects experiment (285 adults, three conditions, final test ~7 days later). Planned t-test comparison of reading-quiz vs. reading-reading on trained questions gave "d = 0.74 [0.44, 1.04]" with p < 0.0001 (Table 4).
+Preregistered online between-subjects experiment (285 adults, three conditions, final test ~7 days later). Planned t-test comparison of reading-quiz vs. reading-reading on trained questions gave "d = 0.74 [0.44, 1.04]" with p < 0.0001 (Table 4): 66.15% against 52.87%. On questions that had not been quizzed the scores were 42.76% and 37.29% (d = 0.36, p = 0.028). People were allocated in turn, not at random. The group that read twice spent about half as long in training (about 15 minutes against 30); the paper reports the same results with training time as a covariate.
 
 > "Trained questions d = 0.74 [0.44, 1.04] d = 0.34 [0.05, 0.63] d = 0.35 [0.07, 0.64] p < 0.0001"
 

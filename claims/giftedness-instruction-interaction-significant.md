@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-24
 sources:
   - id: lim-2023
     resource: "https://doi.org/10.1007/s11251-023-09616-w"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The multivariate ANOVA found a significant interaction between giftedness and instruction (invention-first vs example-first), Wilks' λ = .923, F (5, 186) = 3.12, p = .010, η2 p = .077, a medium multivariate effect size; by outcome, it was significant for far transfer and calculation but not near transfer. [→ Lim 2023](#lim-2023)
@@ -38,7 +37,7 @@ Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and
 
 `q3 · i2` · `causal · r?`
 
-Experiment with 199 seventh graders, randomly allocated to invention-first or example-first instruction with high- or low-contrast materials and compared by whether they were identified as gifted. The article prints a significant interaction between giftedness and instruction with the printed effect size η2 p = .077, along with Wilks' λ = .923, F (5, 186) = 3.12, p = .010. Gifted students scored higher after inventing first than after an example first on far transfer (means 3.74 and 1.48) and calculation (1.54 and 1.10); non-gifted students showed no significant difference on either.
+Experiment with 199 seventh graders, randomly allocated to invention-first or example-first instruction with high- or low-contrast materials and compared by whether they were identified as gifted. The article prints a significant interaction between giftedness and instruction with the printed effect size η2 p = .077, along with Wilks' λ = .923, F (5, 186) = 3.12, p = .010. Gifted students scored higher after inventing first than after an example first on far transfer (means 3.74 and 1.48) and calculation (1.54 and 1.10); non-gifted students showed no significant difference on either. Far transfer was scored from 0 to 9; in the separate analysis of the gifted students the effect of instruction on it was F(1, 98) = 10.31, p = .002, η2 p = .098, and the non-gifted means were 1.32 after inventing and 1.40 after an example.
 
 > "and a sig- nificant interaction between giftedness and instruction (Wilks' λ = .923, F (5, 186) = 3.12, p = .010, η2 p = .077)"
 

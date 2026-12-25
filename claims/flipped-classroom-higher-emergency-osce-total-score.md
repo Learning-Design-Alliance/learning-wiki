@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-24
 sources:
   - id: ruesseler-m-2025
     resource: "https://doi.org/10.1186/s12909-025-07898-x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants in the flipped classroom training scored significantly higher in the total score at each of the six Emergency Case OSCE stations than the classic classroom control group. [→ Ruesseler M. 2025](#ruesseler-m-2025)
@@ -38,7 +37,7 @@ Ruesseler M., Britz V., Herrmann-Werner A., Festl-Wietek T., Weckwerth C., Beple
 
 `q2 · i?` · `causal · r2`
 
-Prospective intervention-control study in which 165 fifth-year students (79 flipped, 86 classic) completed a formative OSCE of six emergency case stations; t-tests for independent samples showed the flipped group "scored significantly (p < 0.001) higher in the total score". Groups were allotted by the student administration office, not at random, and prior academic performance was not recorded. No effect size is printed.
+Prospective intervention-control study in which 165 fifth-year students (79 flipped, 86 classic) completed a formative OSCE of six emergency case stations; t-tests for independent samples showed the flipped group "scored significantly (p < 0.001) higher in the total score". Groups were allotted by the student administration office, not at random, and prior academic performance was not recorded. No effect size is printed. Station scores ran from 77.7% against 60.0% (myocardial infarction) to 86.5% against 79.9% (basic life support). Planned teaching time was the same in both groups, but the time students spent on the online modules was not measured.
 
 > "The results of the t-test for independent groups showed, that participants of the flipped classroom training scored significantly (p < 0.001) higher in the total score at all six Emergency Case OSCE stations (Fig. 1)."
 

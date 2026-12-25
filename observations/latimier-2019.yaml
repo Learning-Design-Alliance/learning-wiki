@@ -1,0 +1,419 @@
+# Latimier et al. (2019): a multiple-choice quiz after reading, before reading, or no quiz (reading twice).
+# 
+# People were allocated in turn by order of registration, not at random, so `family: other`. The two quiz groups
+# spent far longer in training than the group that read twice (about 30 against 15 minutes as planned).
+
+schema_version: 2
+
+study:
+  key: latimier-2019
+  citation: Latimier, A., Riegert, A., Peyre, H., Ly, S. T., Casati, R., & Ramus, F. (2019). Does pre-testing promote
+    better retention than post-testing? npj Science of Learning, 4, 15.
+  doi: 10.1038/s41539-019-0053-1
+  design:
+    family: other
+    design_detail: Online experiment with three between-participants learning conditions. "participants were allocated
+      alternatingly to one of the three conditions based on order of registration".
+    preregistration:
+      status: preregistered
+      registry: AsPredicted
+      id: wg7nj6
+      source_quote: The preregistration for this experiment can be accessed at http://aspredicted.org/
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: post-testing-effect-dna-course-latimier
+  bearing: supports
+  anchor: latimier-2019
+- claim: quiz-position-post-beats-pre-latimier
+  bearing: supports
+  anchor: latimier-2019
+- claim: pre-testing-effect-trained-questions-latimier
+  bearing: supports
+  anchor: latimier-2019
+
+evidence_base:
+  unit: participants
+  size:
+    value: 285
+    unit: participants
+  additional_sizes:
+  - value: 334
+    unit: participants
+    note: recruited; 44 dropped out before the final test and 5 were excluded
+  population:
+    description: Native French-speaking adults recruited and paid through an online work platform; most knew little
+      about DNA; 115 men and 170 women.
+    age:
+      unit: years
+      mean: 36.1
+      sd: 9.7
+  context:
+    setting: Online learning platform, from home or office; a seven-module text course on DNA from the French grade
+      12 science curriculum
+  arms:
+  - id: reading-quiz
+    description: Each module read, then its multiple-choice quiz with explained feedback after every answer.
+    size:
+      value: 95
+      unit: participants
+    elements:
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 38
+      unit: quiz questions
+      detail: about 30 minutes in all
+  - id: quiz-reading
+    description: The same quiz with feedback first, then the module text.
+    size:
+      value: 95
+      unit: participants
+    dose:
+      amount: 38
+      unit: quiz questions
+      detail: about 30 minutes in all
+  - id: reading-reading
+    description: All seven modules read, then read again; no quiz.
+    size:
+      value: 95
+      unit: participants
+    dose:
+      amount: 2
+      unit: readings
+      detail: about 15 minutes in all
+
+comparisons:
+- id: quiz-after-vs-rereading
+  kind: between-groups
+  index_arm: reading-quiz
+  reference_arm: reading-reading
+  description: Quiz after reading against reading twice.
+- id: quiz-after-vs-quiz-before
+  kind: between-groups
+  index_arm: reading-quiz
+  reference_arm: quiz-reading
+  description: Quiz after reading against the same quiz before reading.
+- id: quiz-before-vs-rereading
+  kind: between-groups
+  index_arm: quiz-reading
+  reference_arm: reading-reading
+  description: Quiz before reading against reading twice.
+
+observations:
+- id: quiz-after-vs-rereading-trained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-after-vs-rereading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: &id001
+    label: online test 7 days after the learning phase
+    offset:
+      value: 7
+      unit: days
+      from: learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.74
+    ci_lower: 0.44
+    ci_upper: 1.04
+    interval_type: confidence
+    p_value: < 0.0001
+    model: planned t-test
+    descriptives: 66.15% (SD 19.94) vs 52.87% (SD 17.94)
+    note: Training time differed; the paper reports the same result with time as a covariate.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Trained questions d = 0.74 [0.44, 1.04]
+  source_location: Tables 3 and 4 (p. 3)
+- id: quiz-after-vs-rereading-untrained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-after-vs-rereading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Answers to unquizzed questions on the same course
+    source_language: untrained questions (new and generalisation)
+    measure: 10 new and 11 generalisation multiple-choice questions
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    ci_lower: 0.07
+    ci_upper: 0.66
+    interval_type: confidence
+    p_value: '0.028'
+    model: planned t-test
+    descriptives: 42.76% (SD 18.61) vs 37.29% (SD 15.2)
+    note: The Discussion prints d = 0.32 for this contrast; the table prints 0.36, and 0.32 for quiz after against
+      quiz before.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Untrained questions (total) d = 0.36 [0.07, 0.66]
+  source_location: Tables 3 and 4 (p. 3)
+- id: quiz-after-vs-before-trained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-after-vs-quiz-before
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.34
+    ci_lower: 0.05
+    ci_upper: 0.63
+    interval_type: confidence
+    p_value: '0.019'
+    model: planned t-test
+    descriptives: 66.15% (SD 19.94) vs 59.51% (SD 18.79)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: retention was signiﬁcantly higher for the reading-quiz group compared with the quiz-reading group
+  source_location: Tables 3 and 4 (p. 3)
+- id: quiz-after-vs-before-untrained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-after-vs-quiz-before
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Answers to unquizzed questions on the same course
+    source_language: untrained questions (new and generalisation)
+    measure: 10 new and 11 generalisation multiple-choice questions
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.32
+    ci_lower: 0.03
+    ci_upper: 0.61
+    interval_type: confidence
+    p_value: '0.027'
+    model: planned t-test
+    descriptives: 42.76% (SD 18.61) vs 37.14% (SD 16.08)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: d = 0.32 [0.03, 0.61]
+  source_location: Tables 3 and 4 (p. 3)
+- id: quiz-before-vs-rereading-trained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-before-vs-rereading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    ci_lower: 0.07
+    ci_upper: 0.64
+    interval_type: confidence
+    p_value: '0.013'
+    model: planned t-test
+    descriptives: 59.51% (SD 18.79) vs 52.87% (SD 17.94)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: d = 0.35 [0.07, 0.64]
+  source_location: Tables 3 and 4 (p. 3)
+- id: quiz-before-vs-rereading-untrained
+  sample:
+    value: 190
+    unit: participants
+  comparison_ref: quiz-before-vs-rereading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Answers to unquizzed questions on the same course
+    source_language: untrained questions (new and generalisation)
+    measure: 10 new and 11 generalisation multiple-choice questions
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: -0.01
+    ci_lower: -0.29
+    ci_upper: 0.27
+    interval_type: confidence
+    p_value: '0.95'
+    model: planned t-test
+    descriptives: 37.14% (SD 16.08) vs 37.29% (SD 15.2)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: d = −0.01 [−0.29, 0.27]
+  source_location: Tables 3 and 4 (p. 3)
+- id: mean-trained-reading-quiz
+  sample:
+    value: 95
+    unit: participants
+  arm_ref: reading-quiz
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 66.15
+    sd: 19.94
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Final performance for each learning condition
+  source_location: Table 3 (p. 3)
+- id: mean-trained-quiz-reading
+  sample:
+    value: 95
+    unit: participants
+  arm_ref: quiz-reading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 59.51
+    sd: 18.79
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Final performance for each learning condition
+  source_location: Table 3 (p. 3)
+- id: mean-trained-reading-reading
+  sample:
+    value: 95
+    unit: participants
+  arm_ref: reading-reading
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of quizzed facts about DNA
+    source_language: trained questions
+    measure: 26 multiple-choice questions drawn from the training quizzes
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 52.87
+    sd: 17.94
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Final performance for each learning condition
+  source_location: Table 3 (p. 3)
+
+not_yet_extracted:
+- New and generalisation questions separately (Table 4).
+- Training time (Table 2).

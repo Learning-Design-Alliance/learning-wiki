@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-24
 sources:
   - id: lindquist-2024
     resource: "https://doi.org/10.1007/s11251-024-09680-w"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Lindquist 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -69,7 +68,7 @@ Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Te
 
 `q3 · randomised field experiment` · `i? · no effect size reported` · `n=92 students in the short-answer analysis, 91 in the multiple-choice analysis` · `causal · r2`
 
-In seven sessions of a university psychology lecture, students spent the last 10 minutes reviewing eight points by answering short-answer questions, answering multiple-choice questions, or reading summary statements, assigned at random each time. They got no feedback. Unannounced tests followed 1, 12 and 23 weeks after the last session. Short-answer questions beat rereading only for the content students found easiest to recall during practice (46 to 81% correct; one-tailed p = 0.032), not for medium or hard content. Multiple-choice questions showed no benefit. Each point was quizzed once, so this is not a spaced series of quizzes like the one in the precalculus study.
+In seven sessions of a university psychology lecture, students spent the last 10 minutes reviewing eight points by answering short-answer questions, answering multiple-choice questions, or reading summary statements, assigned at random each time. They got no feedback. Unannounced tests followed 1, 12 and 23 weeks after the last session. Short-answer questions beat rereading only for the content students found easiest to recall during practice (46 to 81% correct; one-tailed p = 0.032), not for medium or hard content. Multiple-choice questions showed no benefit (β = −0.42, p = 0.078, leaning towards rereading). The paper prints no scores by condition. Each point was quizzed once, so this is not a spaced series of quizzes like the one in the precalculus study.
 
 > "Planned contrasts revealed a testing effect only for items with high retrievability (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed) or low retrievability (z = −0.66, p = 0.746, one-tailed)"
 

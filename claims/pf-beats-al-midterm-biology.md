@@ -38,7 +38,7 @@ Sunita G. Chowrira, Karen M. Smith, Patrick J. Dubois and Ido Roll. (2019). DIY 
 
 `q3 · i1` · `causal · r2`
 
-Linear regression predicting Midterm 2 condition-topic scores (0–100) for 295 PF and 279 AL students, controlling for Midterm 1, gender, year, program, and other-item scores; "the resulting coef ﬁcient for the PF condition was signi ﬁcant, b = 4.78" with effect size 0.32.
+Linear regression predicting Midterm 2 condition-topic scores (0–100) for 295 PF and 279 AL students, controlling for Midterm 1, gender, year, program, and other-item scores; "the resulting coef ﬁcient for the PF condition was signi ﬁcant, b = 4.78" with effect size 0.32. Before adjustment the mean midterm scores on the two topics were 73.97 (PF) and 67.96 (AL) out of 100. The midterm came several weeks after the lessons. The two sections had different instructors and students chose their section, so the adjusted figure is the one to read.
 
 > "For Midterm 2, (following the implementation of PF) the resulting coef ﬁcient for the PF condition was signi ﬁcant, b = 4.78, 95% CI [2.19, 7.36], t (567) = 3.63, p < 0.001, with an effect size of 0.32"
 

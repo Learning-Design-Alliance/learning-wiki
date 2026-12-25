@@ -1,0 +1,244 @@
+# Stelzer, Gladding, Mestre & Brookes (2008): multimedia modules, their script on paper, or a textbook.
+#
+# Read from the arXiv preprint. It compares ways of preparing, in paid sessions, not a flipped with an unflipped
+# course. 63 volunteers were randomised and 45 finished; only finishers are analysed.
+
+schema_version: 2
+study:
+  key: stelzer-2008
+  citation: Stelzer, T., Gladding, G., Mestre, J., & Brookes, D. T. (2008). Comparing the efficacy of multimedia
+    modules with traditional textbooks for learning introductory physics content. arXiv:0806.0405.
+  doi: 10.48550/arxiv.0806.0405
+  design:
+    family: randomized-controlled-trial
+    design_detail: Volunteers randomised to three groups; 45 of 63 completed all sessions.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-preprint-fulltext
+  verification: unverified
+appears_in:
+- claim: mlm-retention-advantage-two-weeks
+  bearing: supports
+  anchor: stelzer-2008
+- claim: mlm-script-intermediate-between-mlm-and-textbook
+  bearing: supports
+  anchor: stelzer-2008
+evidence_base:
+  unit: participants
+  size:
+    value: 45
+    unit: participants
+  additional_sizes:
+  - value: 63
+    unit: participants
+    note: randomised
+  population:
+    description: Students in a calculus-based mechanics course at the University of Illinois who had not yet taken
+      electricity and magnetism; paid volunteers.
+    age: unreported
+  context:
+    setting: Four units in two 90-minute sessions in one week, then a retention test
+  arms:
+  - id: modules
+    description: Narrated animations with questions that had to be answered to go on; about 17 minutes a unit.
+    size:
+      value: 16
+      unit: participants
+  - id: script
+    description: The words of the same narration on paper with still pictures.
+    size:
+      value: 13
+      unit: participants
+  - id: textbook
+    description: Edited textbook sections on the same topics with matched worked examples.
+    size:
+      value: 16
+      unit: participants
+comparisons:
+- id: modules-vs-textbook
+  kind: between-groups
+  index_arm: modules
+  reference_arm: textbook
+  description: Multimedia modules against textbook sections.
+- id: modules-vs-script
+  kind: between-groups
+  index_arm: modules
+  reference_arm: script
+  description: Multimedia modules against their script on paper.
+observations:
+- id: retention-modules-vs-textbook
+  sample:
+    value: 32
+    unit: participants
+  comparison_ref: modules-vs-textbook
+  outcome:
+    construct: Electricity and magnetism concepts, retained
+    source_language: retention test
+    measure: 32 multiple-choice questions, nearly all repeated or close variants of the post-lesson ones
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about two weeks after the lessons
+    offset:
+      value: 2
+      unit: weeks
+      from: the lessons
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.67
+    model: ANCOVA with mechanics course exam scores as covariate
+    p_value: < 0.01
+    interpretation: Higher for the modules; the text rounds the adjusted effect size to 0.7.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Textbook S = 0.74, p < 0.01 S = 0.36 p = 0.06 S = 0.67, p < 0.01 S = 0.31, p = 0.16
+  source_location: Table III
+- id: retention-modules-vs-script
+  sample:
+    value: 29
+    unit: participants
+  comparison_ref: modules-vs-script
+  outcome:
+    construct: Electricity and magnetism concepts, retained
+    source_language: retention test
+    measure: 32 multiple-choice questions, nearly all repeated or close variants of the post-lesson ones
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about two weeks after the lessons
+    offset:
+      value: 2
+      unit: weeks
+      from: the lessons
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.45
+    model: ANCOVA with mechanics course exam scores as covariate
+    p_value: '0.04'
+    interpretation: Higher for the modules.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: MLM-script S = 0.46, p = 0.03 S = 0.45, p = 0.04
+  source_location: Table III
+- id: retention-mean-modules
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: modules
+  outcome:
+    construct: Electricity and magnetism concepts, retained
+    source_language: retention test
+    measure: 32 multiple-choice questions, nearly all repeated or close variants of the post-lesson ones
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about two weeks after the lessons
+  result:
+    measure_type: mean
+    estimate: 69.7
+    unit: percent correct
+    note: The table prints an uncertainty, not named as an SD or a standard error; it is not recorded as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: MLM (n = 16) 78.5 ± 3.1 74.7 ± 2.6 74.7 69.7 ± 4.0 69.8
+  source_location: Table II
+- id: retention-mean-textbook
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: textbook
+  outcome:
+    construct: Electricity and magnetism concepts, retained
+    source_language: retention test
+    measure: 32 multiple-choice questions, nearly all repeated or close variants of the post-lesson ones
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about two weeks after the lessons
+  result:
+    measure_type: mean
+    estimate: 56.8
+    unit: percent correct
+    note: The table prints an uncertainty, not named as an SD or a standard error; it is not recorded as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: Textbook (n = 16) 76.9 ± 2.3 63.2 ± 3.1 65.2 56.8 ± 4.1 58.1
+  source_location: Table II
+- id: retention-mean-script
+  sample:
+    value: 13
+    unit: participants
+  arm_ref: script
+  outcome:
+    construct: Electricity and magnetism concepts, retained
+    source_language: retention test
+    measure: 32 multiple-choice questions, nearly all repeated or close variants of the post-lesson ones
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about two weeks after the lessons
+  result:
+    measure_type: mean
+    estimate: 65.1
+    unit: percent correct
+    note: The table prints an uncertainty, not named as an SD or a standard error; it is not recorded as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: MLM-script (n = 13) 81.4 ± 3.3 71.7 ± 3.0 69.7 65.1 ± 3.7 63.0
+  source_location: Table II
+not_yet_extracted:
+- 'Tests straight after each lesson (43 questions): modules against textbook S = 0.74.'
+- Script against textbook (retention S = 0.31, p = 0.16).
+- Survey of textbook use and preference.

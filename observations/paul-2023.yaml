@@ -1,0 +1,207 @@
+# Paul et al. (2023; online 2022): flipped classroom against online-only teaching of clinical reasoning.
+#
+# Blocks of students were randomised. The flipped group scored higher on the five-question baseline test (28.2
+# against 21.5 of a scale the paper gives as 30; p = 0.002), so the unadjusted comparisons do not start level.
+
+schema_version: 2
+study:
+  key: paul-2023
+  citation: Paul, A., Leung, D., Salas, R. M. E., Cruz, T. E., Abras, C., Saylor, D., Gugliucciello, V., Nunn, J.,
+    Gamaldo, C. E., & Strowd, R. E. (2023). Comparative effectiveness study of flipped classroom versus online-only
+    instruction of clinical reasoning for medical students. Medical Education Online, 28(1), 2142358.
+  doi: 10.1080/10872981.2022.2142358
+  design:
+    family: randomized-controlled-trial
+    design_detail: Clerkship groups randomised within five rotation blocks over one year; results analysed by student.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: flipped-vs-online-only-no-knowledge-difference
+  bearing: supports
+  anchor: paul-ashley-2023
+- claim: osce-retention-no-group-difference
+  bearing: supports
+  anchor: paul-ashley-2023
+evidence_base:
+  unit: participants
+  size:
+    value: 104
+    unit: participants
+  population:
+    description: Second- to fourth-year medical students on a required neurology clerkship at Johns Hopkins, United
+      States.
+    age:
+      unit: years
+      mean: 26.6
+      sd: 2.8
+  context:
+    setting: Three required hours added to bedside teaching in a four-week clerkship, 2014-15
+  arms:
+  - id: flipped
+    description: Two videos before class, then two 60-minute small-group case discussions led by an instructor.
+    size:
+      value: 49
+      unit: participants
+  - id: online-only
+    description: 'The same videos, then two online activities: writing up a case and reviewing a classmate’s, with
+      instructor feedback.'
+    size:
+      value: 55
+      unit: participants
+comparisons:
+- id: flipped-vs-online
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: online-only
+  description: The same curriculum and required time, discussed in person or online.
+observations:
+- id: nbme-exam
+  sample:
+    value: 104
+    unit: participants
+  comparison_ref: flipped-vs-online
+  outcome:
+    construct: Neurology knowledge
+    source_language: NBME exam
+    measure: National Board of Medical Examiners neurology shelf exam
+    scale: exam score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the four-week clerkship
+  result:
+    measure_type: cohens_d
+    estimate: 0.18
+    ci_lower: -0.21
+    ci_upper: 0.56
+    interval_type: confidence
+    model: Unpaired t-test; adjusted for baseline, online-only was 2.3 points higher (p = 0.07)
+    p_value: '0.37'
+    interpretation: No significant difference; the online group was the higher, and the paper prints d without a
+      sign.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '79.2 ± 6.8 for the online-only, and 78.1 ± 6.3 for the flipped group (p = 0.37; effect size, d
+    = 0.18, 95% CI: −0.21, 0.56)'
+  source_location: Results; Table 2
+- id: nbme-mean-flipped
+  sample:
+    value: 49
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Neurology knowledge
+    source_language: NBME exam
+    measure: National Board of Medical Examiners neurology shelf exam
+    scale: exam score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the four-week clerkship
+  result:
+    measure_type: mean
+    estimate: 78.1
+    unit: exam points
+    sd: 6.3
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: '79.2 ± 6.8 for the online-only, and 78.1 ± 6.3 for the flipped group (p = 0.37; effect size, d
+    = 0.18, 95% CI: −0.21, 0.56)'
+  source_location: Results; Table 2
+- id: nbme-mean-online
+  sample:
+    value: 55
+    unit: participants
+  arm_ref: online-only
+  outcome:
+    construct: Neurology knowledge
+    source_language: NBME exam
+    measure: National Board of Medical Examiners neurology shelf exam
+    scale: exam score
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the four-week clerkship
+  result:
+    measure_type: mean
+    estimate: 79.2
+    unit: exam points
+    sd: 6.8
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: '79.2 ± 6.8 for the online-only, and 78.1 ± 6.3 for the flipped group (p = 0.37; effect size, d
+    = 0.18, 95% CI: −0.21, 0.56)'
+  source_location: Results; Table 2
+- id: osce-one-year
+  sample:
+    value: 104
+    unit: participants
+  comparison_ref: flipped-vs-online
+  outcome:
+    construct: Clinical reasoning a year later
+    source_language: Long-term retention of clinical reasoning skills
+    measure: neurology station of an in-person practical exam (OSCE)
+    scale: station score; maximum not stated
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: about one year after the clerkship
+    offset:
+      value: 1
+      unit: years
+      from: clerkship completion
+  result:
+    measure_type: other
+    statistic: 7.8 against 8.1
+    p_value: '0.28'
+    interpretation: No significant difference; no effect size or SD printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number tested a year later is not stated; 104 is the number enrolled.
+  source_quote: Long-term retention of clinical reasoning skills as assessed by OSCE scores did not differ by group
+    (7.8 for flipped vs. 8.1 online-only, p = 0.28)
+  source_location: Results
+not_yet_extracted:
+- Study-specific clinical reasoning exam (206 against 211, p = 0.32).
+- 'Faculty ratings: neurologic examination and housestaff potential favoured the flipped group.'
+- Optional cases completed and hours spent, both higher online-only.

@@ -43,6 +43,8 @@ Prospective randomized controlled trial: 42 second-year Doctor of Physical Thera
 
 ## Discussion
 
+The paper prints two spreads for the same exam averages: 17 points in its text, 6 and 5.4 points in its Table 3.
+
 ## Related Claims
 
 - [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it

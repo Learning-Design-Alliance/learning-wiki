@@ -46,7 +46,7 @@ Paul Ashley, Leung Doris, Salas Rachel Marie E, Cruz Tiana E, Abras Chadia, Sayl
 
 `q3 · i?` · `causal · r2`
 
-Randomized comparative effectiveness study of 104 students (49 flipped, 55 online-only); multivariable linear regression adjusted for baseline clinical reasoning exam score. The adjusted model showed the online-only group scored "2.3 points higher" but this was not statistically significant (p = 0.07).
+Randomized comparative effectiveness study of 104 students (49 flipped, 55 online-only); multivariable linear regression adjusted for baseline clinical reasoning exam score. Raw NBME means were 78.1 flipped and 79.2 online-only (p = 0.37, d = 0.18). The adjusted model showed the online-only group scored "2.3 points higher" but this was not statistically significant (p = 0.07).
 
 > "In this adjusted model, mean NBME exam scores were 2.3 points higher (95% CI −0.4, 4.8) in the online-only group, though this was not a statistically greater score (p = 0.07; η2 = 0.09, 95% CI 0.007, 0.199; Table 3)."
 

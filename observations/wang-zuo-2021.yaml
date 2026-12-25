@@ -1,0 +1,302 @@
+# Wang, Kohno, Fueki et al. (2021): flipped against lecture sessions in a dental course in Tokyo, over three years.
+#
+# The key carries the first author's given name because wang-2021 is another paper. The p value for the individual
+# test is < .001 in the text and 0.001 in Table 1; the abstract and Table 2 give the adjusted analysis.
+
+schema_version: 2
+study:
+  key: wang-zuo-2021
+  citation: 'Wang, Z., Kohno, E. Y., Fueki, K., Ueno, T., Inamochi, Y., Takada, K., & Wakabayashi, N. (2021). Multilevel
+    factor analysis of flipped classroom in dental education: A 3-year randomized controlled trial. PLoS ONE, 16(9),
+    e0257208.'
+  doi: 10.1371/journal.pone.0257208
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students randomised individually, by year, to flipped or lecture sessions; assessor blind; intention
+      to treat (seven flipped students moved to lectures).
+    preregistration:
+      status: preregistered
+      registry: UMIN Clinical Trials Registry
+      id: UMIN000028111
+      source_quote: registered in the UMIN Clinical Trials Registry (www.umin.ac.jp/) (UMIN000028111, registered
+        in 01/ 09/ 2017)
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: flipped-classroom-higher-irat-scores-dental-rct
+  bearing: supports
+  anchor: wang-z-2021
+- claim: online-accesses-predict-irat-not-instructional-style
+  bearing: supports
+  anchor: wang-z-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 137
+    unit: participants
+  population:
+    description: Fourth-year students of a six-year dental degree at Tokyo Medical and Dental University, 2017 to
+      2019.
+    age: unreported
+  context:
+    setting: Introductory removable prosthodontics, nine 3-hour sessions in nine weeks; three teachers rotated between
+      groups at random
+  arms:
+  - id: flipped
+    description: 40-minute narrated video and text before each session; in class, eight to ten quiz questions in
+      small groups, the teacher facilitating.
+    size:
+      value: 70
+      unit: participants
+  - id: lecture
+    description: The same text beforehand but no video; a 3-hour lecture with the same slides, no quizzes.
+    size:
+      value: 67
+      unit: participants
+comparisons:
+- id: flipped-vs-lecture
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: lecture
+  description: Flipped against lecture sessions on the same content.
+observations:
+- id: individual-test
+  sample:
+    value: 137
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Prosthodontics knowledge, individual test
+    source_language: 'individual readiness assurance test: IRAT'
+    measure: 27 multiple-choice questions, 40 minutes, closed book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+    offset:
+      value: 1
+      unit: weeks
+      from: last session
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.58
+    model: Independent t-test; Table 1 calls the figure "Effect Size" without naming it
+    p_value: '0.001'
+    interpretation: Higher for the flipped group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: IRAT(individual readiness assurance test) 36.1 (15.8) 46.1 (18.3) 0.58 0.001
+  source_location: Table 1
+- id: individual-test-adjusted
+  sample:
+    value: 137
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Prosthodontics knowledge, individual test
+    source_language: 'individual readiness assurance test: IRAT'
+    measure: 27 multiple-choice questions, 40 minutes, closed book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+  result:
+    measure_type: regression_coefficient
+    estimate: 4.25
+    unit: points of 100
+    ci_lower: -0.45
+    ci_upper: 8.96
+    interval_type: confidence
+    model: Multilevel linear regression, academic year as random effect
+    p_value: '0.076'
+    interpretation: Not significant once log-ins to the materials and attendance are allowed for; log-ins predicted
+      scores.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 'Instructional type (ref: Lecture) 4.25 (-0.45, 8.96) 0.15 0.076'
+  source_location: Table 2
+- id: team-test
+  sample:
+    value: 137
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Prosthodontics knowledge, team test
+    source_language: 'team readiness assurance test: TRAT'
+    measure: the same 27 questions answered by teams of 4-6, open book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session, straight after the individual test
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.28
+    model: Independent t-test
+    p_value: '0.102'
+    interpretation: No significant difference by t-test; with adjustment the flipped style was associated with 4.61
+      points more (p = 0.001).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: TRAT (team readiness assurance test) 71.6 (15.7) 76.0 (15.3) 0.28 0.102
+  source_location: Table 1
+- id: individual-test-mean-flipped
+  sample:
+    value: 70
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Prosthodontics knowledge, individual test
+    source_language: 'individual readiness assurance test: IRAT'
+    measure: 27 multiple-choice questions, 40 minutes, closed book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+  result:
+    measure_type: mean
+    estimate: 46.1
+    unit: points of 100
+    sd: 18.3
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: IRAT(individual readiness assurance test) 36.1 (15.8) 46.1 (18.3) 0.58 0.001
+  source_location: Table 1
+- id: individual-test-mean-lecture
+  sample:
+    value: 67
+    unit: participants
+  arm_ref: lecture
+  outcome:
+    construct: Prosthodontics knowledge, individual test
+    source_language: 'individual readiness assurance test: IRAT'
+    measure: 27 multiple-choice questions, 40 minutes, closed book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+  result:
+    measure_type: mean
+    estimate: 36.1
+    unit: points of 100
+    sd: 15.8
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: IRAT(individual readiness assurance test) 36.1 (15.8) 46.1 (18.3) 0.58 0.001
+  source_location: Table 1
+- id: team-test-mean-flipped
+  sample:
+    value: 70
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Prosthodontics knowledge, team test
+    source_language: 'team readiness assurance test: TRAT'
+    measure: the same 27 questions answered by teams of 4-6, open book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+  result:
+    measure_type: mean
+    estimate: 76.0
+    unit: points of 100
+    sd: 15.3
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: TRAT (team readiness assurance test) 71.6 (15.7) 76.0 (15.3) 0.28 0.102
+  source_location: Table 1
+- id: team-test-mean-lecture
+  sample:
+    value: 67
+    unit: participants
+  arm_ref: lecture
+  outcome:
+    construct: Prosthodontics knowledge, team test
+    source_language: 'team readiness assurance test: TRAT'
+    measure: the same 27 questions answered by teams of 4-6, open book
+    scale: 0 to 100, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: one week after the last session
+  result:
+    measure_type: mean
+    estimate: 71.6
+    unit: points of 100
+    sd: 15.7
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: TRAT (team readiness assurance test) 71.6 (15.7) 76.0 (15.3) 0.28 0.102
+  source_location: Table 1
+not_yet_extracted:
+- Number of log-ins (22.2 against 11.1) and attendance (86% against 85%), Table 1.

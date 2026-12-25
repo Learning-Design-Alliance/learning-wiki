@@ -46,7 +46,7 @@ Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Had
 
 `q3 · i2` · `causal · r3`
 
-Planned Holm-corrected t-test in Experiment 1 (n = 259 after exclusions) comparing final cued recall of restudied versus covertly retrieved pairs. The printed effect size was dz = 0.49, favoring restudy, whose mean was "M = 0.74, SD = 0.26".
+Planned Holm-corrected t-test in Experiment 1 (n = 259 after exclusions) comparing final cued recall of restudied versus covertly retrieved pairs. The printed effect size was dz = 0.49, favoring restudy, whose mean was "M = 0.74, SD = 0.26" against 0.63 for covert retrieval.
 
 > "Nor were covertly retrieved pairs better recalled than restudied pairs (M = 0.74, SD = 0.26). In fact, a t-test showed that there was a significant difference in the opposite direction, t(258) = 7.86, p < 0.001, dz = 0.49"
 
@@ -56,7 +56,7 @@ Higham, P. A., Fastrich, G. M., Potts, R., Murayama, K., Pickering, J. S., & Had
 
 `q3 · i2` · `causal · r3`
 
-Exploratory corrected t-test in the same Experiment 1 sample (n = 259), with printed effect size dz = 0.41, showing "restudied pairs were also better recalled than overtly retrieved pairs". Restudy superiority held for both retrieval formats.
+Exploratory corrected t-test in the same Experiment 1 sample (n = 259), with printed effect size dz = 0.41, showing "restudied pairs were also better recalled than overtly retrieved pairs". The means were 0.74 and 0.65. Restudy superiority held for both retrieval formats.
 
 > "An additional exploratory sequentially rejective Bonferroni corrected t-test showed that restudied pairs were also better recalled than overtly retrieved pairs, t(258) = 6.61, p < 0.001, dz = 0.41"
 

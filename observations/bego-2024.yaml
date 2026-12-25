@@ -1,0 +1,421 @@
+# Bego et al. (2024): the spaced quiz design of Lyle et al. (2022) in eight other introductory courses.
+# 
+# The pooled figures are the paper's own single-paper meta-analyses of its courses. The nine-course figure adds the
+# calculus course recorded in lyle-2022, so the two records overlap there.
+
+schema_version: 2
+
+study:
+  key: bego-2024
+  citation: 'Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt,
+    L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L. (2024). Single-paper meta-analyses of the effects
+    of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty? International
+    Journal of STEM Education, 11(1), 9.'
+  doi: 10.1186/s40594-024-00468-5
+  design:
+    family: other
+    design_detail: Within-subjects field experiments in eight courses. In each, students were randomly assigned
+      to one of two groups that swapped which objectives were spaced.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: spaced-retrieval-improves-retention
+  bearing: qualifies
+  anchor: bego-et-al-2024
+- claim: spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall
+  bearing: qualifies
+  anchor: bego-et-al-2024
+
+evidence_base:
+  unit: participants
+  size:
+    value: 578
+    unit: participants
+  additional_sizes:
+  - value: 910
+    unit: participants
+    note: enrolled; 332 excluded for technical problems or missing quizzes or tests
+  - value: 8
+    unit: classes
+    note: courses
+  population:
+    description: Undergraduates in eight introductory courses in biology, chemistry, physics, engineering, statistics
+      and psychology.
+    age: unreported
+  context:
+    setting: One-semester courses at the University of Louisville, US, autumn 2020, partly online; mostly multiple-choice
+      questions, and feedback said only right or wrong
+  arms:
+  - id: spaced
+    description: Three questions on an objective spread over three quizzes two weeks apart.
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 3
+      unit: questions per objective
+  - id: massed
+    description: All three questions on an objective on the first quiz after it was taught.
+    elements: *id001
+    dose:
+      amount: 3
+      unit: questions per objective
+
+comparisons:
+- id: spaced-vs-massed
+  kind: other
+  index_arm: spaced
+  reference_arm: massed
+  description: 'Within students: objectives practised spaced against objectives practised together.'
+
+observations:
+- id: pooled-eight-courses
+  sample:
+    value: 578
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: &id002
+    label: last day of class, 30 or 34 days after the fifth quiz
+    offset:
+      value: 30
+      unit: days
+      from: fifth quiz window (30 or 34 by course)
+  result:
+    measure_type: mean_difference
+    estimate: 1.5
+    unit: percentage points
+    ci_lower: -0.18
+    ci_upper: 3.26
+    interval_type: confidence
+    standard_error: 0.91
+    k:
+      value: 8
+      unit: classes
+    model: single-paper meta-analysis, full dataset
+    heterogeneity:
+      statistic: I2
+      value: 87.7
+      unit: percent
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: revealed a mean improvement of 1.50% (SE = 0.91%), with a 95% confidence interval of − 0.18 to 3.26%,
+    which indicated that the effect was not significant.
+  source_location: Meta-analyses 1–4 (p. 11)
+- id: pooled-nine-courses
+  sample:
+    value: 758
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: mean_difference
+    estimate: 2.06
+    unit: percentage points
+    ci_lower: 0.16
+    ci_upper: 3.97
+    interval_type: confidence
+    k:
+      value: 9
+      unit: classes
+    model: single-paper meta-analysis, full dataset, with the calculus course of Lyle et al. (2022)
+    heterogeneity:
+      statistic: I2
+      value: 89.2
+      unit: percent
+    note: Sample is the 578 here and the 180 of the calculus course.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: estimated the overall mean difference to be 2.06%, 95% CI (0.16%, 3.97%)
+  source_location: Meta-analyses 1–4 (p. 12)
+- id: chemical-engineering-thermodynamics
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: -0.17
+    statistic: t = -1.11
+    p_value: '0.274'
+    descriptives: spaced 75.99 (SD 15.75) vs massed 78.77 (SD 13.3)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: chemistry-for-health-professionals
+  sample:
+    value: 112
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: 0.17
+    statistic: t = 1.81
+    p_value: '0.073'
+    descriptives: spaced 85.77 (SD 13.27) vs massed 82.67 (SD 14.65)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: diversity-of-life
+  sample:
+    value: 51
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: 0.23
+    statistic: t = 1.66
+    p_value: '0.103'
+    descriptives: spaced 75.98 (SD 17.21) vs massed 71.73 (SD 15.28)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: fundamentals-of-physics
+  sample:
+    value: 106
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: -0.12
+    statistic: t = -1.21
+    p_value: '0.229'
+    descriptives: spaced 76.1 (SD 18.9) vs massed 77.75 (SD 17.01)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: general-chemistry
+  sample:
+    value: 61
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: 0.25
+    statistic: t = 1.98
+    p_value: '0.052'
+    descriptives: spaced 84.64 (SD 10.42) vs massed 81.11 (SD 10.42)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: research-methods-psychology
+  sample:
+    value: 30
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: 0.08
+    statistic: t = 0.47
+    p_value: '0.641'
+    descriptives: spaced 88.89 (SD 13.37) vs massed 87.78 (SD 14.96)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: statistics-for-psychology
+  sample:
+    value: 74
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: 0.11
+    statistic: t = 0.93
+    p_value: '0.357'
+    descriptives: spaced 72.8 (SD 18.9) vs massed 70.95 (SD 16.82)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+- id: unity-of-life
+  sample:
+    value: 102
+    unit: participants
+  comparison_ref: spaced-vs-massed
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of course objectives
+    source_language: criterial test
+    measure: 24 questions, one for each objective
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: hedges_g
+    estimate: -0.03
+    statistic: t = -0.34
+    p_value: '0.735'
+    descriptives: spaced 78.79 (SD 17.04) vs massed 78.76 (SD 16.62)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Criterial test performance (percent correct) with results of statistical comparisons (full dataset)
+  source_location: Table 5 (p. 10)
+
+not_yet_extracted:
+- 'Filtered dataset: Table 7 and meta-analyses 2 and 4.'
+- 'Quiz scores by course: Table 4.'

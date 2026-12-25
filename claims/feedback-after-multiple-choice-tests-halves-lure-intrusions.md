@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-24
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2008) and Butler et al. (2007), that feedback cut lure intrusions from 20% to roughly 10%, and immediate and delayed feedback were equally effective. [→ Karpicke 2017](#karpicke-2017)
@@ -68,7 +67,7 @@ Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of te
 
 `q3 · experiment, feedback varied between children` · `i3 · large effect, partial eta squared = .37 for the feedback by testing interaction` · `n=36 second graders` · `causal · r2`
 
-Second graders answered a multiple-choice general knowledge test aloud. Fourteen got no feedback and 22 were told the correct answer straight after each question. On a short-answer test a few minutes later, children without feedback gave multiple-choice lures on 18% of tested questions, against 3% of new questions. With feedback the rates were 5% and 4%. The study did not test delayed feedback.
+Second graders answered a multiple-choice general knowledge test aloud. Fourteen got no feedback and 22 were told the correct answer straight after each question. On a short-answer test a few minutes later, children without feedback gave multiple-choice lures on 18% of tested questions, against 3% of new questions. With feedback the rates were 5% and 4%. Feedback also raised the gain in right answers: 70% of tested against 25% of new questions with feedback, 42% against 24% without (partial eta squared = .46 for the interaction). The article does not say that children were assigned to feedback at random. The study did not test delayed feedback.
 
 > "Critically, this negative testing effect was limited to the control no-feedback condition, where participants answered 18% of previously tested items with multiple-choice lures, as compared to only 3% of new questions, t(13) = 4.47, SED = .04, d = 1.59."
 

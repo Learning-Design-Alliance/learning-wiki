@@ -1,0 +1,225 @@
+# Ziegler, Trninic & Kapur (2021): a try of 2 to 3 minutes at each new kind of algebra problem before its
+# worked-example lesson, against the same problems straight after it.
+# 
+# Group means on the posttests are shown only in a chart and are not recorded.
+
+schema_version: 2
+study:
+  key: ziegler-2021
+  citation: Ziegler, E., Trninic, D., & Kapur, M. (2021). Micro productive failure and the acquisition of algebraic
+    procedural knowledge. Instructional Science, 49(3), 313–336.
+  doi: 10.1007/s11251-021-09544-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: '"randomly matched to one of two conditions within their classes" after accounting for mathematics
+      and German grades; the article does not use the term randomised controlled trial.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: micro-productive-failure-improves-isomorphic-procedural-problems
+  bearing: supports
+  anchor: esther-ziegler-2021
+- claim: micro-productive-failure-improves-isomorphic-procedural-problems
+  bearing: supports
+  anchor: esther-ziegler-2021-2
+- claim: micro-pf-no-conceptual-explanation-effect
+  bearing: supports
+evidence_base:
+  unit: participants
+  size:
+    value: 81
+    unit: participants
+  population:
+    description: Volunteer sixth-graders from urban and suburban public schools, 50.6% female, with no formal algebra
+      teaching before. Mean age 12.42 (SD 0.49) in one group and 12.58 (SD 0.50) in the other; no pooled figure
+      is printed.
+    age_or_stage: Grade 6
+  context:
+    setting: Self-study packets in groups of 10 to 14 in school classrooms; six units over three 90-minute sessions
+    country: Switzerland
+  arms:
+  - id: try-first
+    description: Spent 2 to 3 minutes trying four problems of each new kind before its worksheet of worked examples, own examples and
+      practice.
+    size:
+      value: 41
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors:
+      - principles/productive-failure
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: try-after
+    description: Solved the same four problems after the worksheet, as extra practice.
+    size:
+      value: 40
+      unit: participants
+    elements:
+    - term: worked examples before problem solving
+      anchors:
+      - elements/worked-examples
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: try-first-vs-try-after
+  kind: between-groups
+  index_arm: try-first
+  reference_arm: try-after
+  description: The same problems before each worksheet against after it.
+observations:
+- id: isomorphic
+  sample:
+    value: 81
+    unit: participants
+  comparison_ref: try-first-vs-try-after
+  outcome:
+    construct: Simplifying algebraic expressions of the kind taught
+    source_language: isomorphic problem solving
+    measure: 24 mixed addition and multiplication problems
+    scale: percentage correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttests one day and one week after the last lesson, analysed together
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.06
+    p_value: '0.041'
+    statistic: F(1,72) = 4.35
+    model: Mixed ANCOVA (condition x time) with mathematics grade and reasoning ability as covariates
+    interpretation: Trying first scored higher, with no interaction with time.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Group means appear only in Figure 3. The error degrees of freedom (72) show that some of
+    the 81 students are missing from the analysis.
+  source_quote: There was a main effect of condition on students’ isomorphic problem solving in favor of the PS-I
+    condition
+  source_location: Results, Effect of condition on the posttest outcome measures
+- id: transfer
+  sample:
+    value: 81
+    unit: participants
+  comparison_ref: try-first-vs-try-after
+  outcome:
+    construct: Simplifying new kinds of algebraic expression
+    source_language: transfer
+    measure: 15 problems with principles not practised in the lessons
+    scale: percentage correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttests one day and one week after the last lesson, analysed together
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    p_value: '0.936'
+    statistic: F(1,72) = 0.01
+    model: Mixed ANCOVA (condition x time) with mathematics grade and reasoning ability as covariates
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Group means appear only in Figure 3. The error degrees of freedom (72) show that some of
+    the 81 students are missing from the analysis.
+  source_quote: There was no main effect of condition on transfer after controlling for mathematics grade and reasoning
+    ability
+  source_location: Results, Effect of condition on the posttest outcome measures
+- id: conceptual-explanation
+  sample:
+    value: 81
+    unit: participants
+  comparison_ref: try-first-vs-try-after
+  outcome:
+    construct: Explaining algebraic addition and multiplication
+    source_language: conceptual explanation
+    measure: two written explanations scored for the features they mention
+    scale: points, scored for features of addition and of multiplication
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttests one day and one week after the last lesson, analysed together
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.01
+    p_value: '0.558'
+    statistic: F(1,72) = 0.35
+    model: Mixed ANCOVA (condition x time) with mathematics grade and reasoning ability as covariates
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Group means appear only in Figure 3. The error degrees of freedom (72) show that some of
+    the 81 students are missing from the analysis.
+  source_quote: There was no main effect of condition on conceptual explanation after controlling for mathematics
+    grade and reasoning ability
+  source_location: Results, Effect of condition on the posttest outcome measures
+- id: conceptual-explanation-by-time
+  sample:
+    value: 81
+    unit: participants
+  comparison_ref: try-first-vs-try-after
+  outcome:
+    construct: Explaining algebraic addition and multiplication
+    source_language: conceptual explanation
+    measure: two written explanations scored for the features they mention
+    scale: points, scored for features of addition and of multiplication
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttests one day and one week after the last lesson, analysed together
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.06
+    p_value: '0.038'
+    statistic: F(1,72) = 4.46
+    model: Mixed ANCOVA (condition x time) with mathematics grade and reasoning ability as covariates
+    interpretation: 'The effect changed with time: teaching first was higher at one day and lower at one week, neither
+      difference significant (d = 0.22 and 0.23).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Group means appear only in Figure 3. The error degrees of freedom (72) show that some of
+    the 81 students are missing from the analysis. This is the condition x time interaction, not the main effect.
+  source_quote: However, there was an interaction of condition x time, F(1,72) = 4.46, p = 0.038
+  source_location: Results, Effect of condition on the posttest outcome measures
+not_yet_extracted:
+- 'Measures taken during the lessons (Figure 2): initial problems, example generation, practice problems and immediate
+  learning tests.'

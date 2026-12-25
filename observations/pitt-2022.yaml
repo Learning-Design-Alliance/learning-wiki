@@ -1,0 +1,164 @@
+# Pitt & Huebner (2022), Study 1: a flipped against a lecture section given the same review questions.
+#
+# The text prints SDs of 17 for the exam average, Table 3 prints 6 and 5.4 for the same means. The table's are
+# recorded. Study 2 (cohorts of 2018 and 2020) is not recorded here.
+
+schema_version: 2
+study:
+  key: pitt-2022
+  citation: 'Pitt, J., & Huebner, B. (2022). Dependence of learning outcomes in flipped and lecture classrooms on
+    review questions: A randomized controlled trial and observational study. PLoS ONE, 17(12), e0279296.'
+  doi: 10.1371/journal.pone.0279296
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students randomised one to one to two sections of one course by random number generator.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: rct-equivalent-review-flipped-lecture-similar-exam-averages
+  bearing: supports
+  anchor: pitt-j-2022
+evidence_base:
+  unit: participants
+  size:
+    value: 42
+    unit: participants
+  population:
+    description: Second-year Doctor of Physical Therapy students at the University of Evansville, United States
+      (10 male, 32 female).
+    age:
+      unit: years
+      mean: 23.53
+      sd: 1.26
+  context:
+    setting: One-semester neurobiology class, autumn 2019; both sections shared a weekly lab
+  arms:
+  - id: flipped
+    description: Reading, lecture recording and a true/false quiz before class; class time for the review questions
+      in small groups; the same quiz after class.
+    size:
+      value: 21
+      unit: participants
+  - id: lecture-with-review
+    description: Reading and the same quiz before class; a lecture with two breaks for review questions in small
+      groups; the same quiz after class. The lecture recording was also open to them.
+    size:
+      value: 21
+      unit: participants
+comparisons:
+- id: flipped-vs-lecture
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: lecture-with-review
+  description: Flipped against lecture section, the same review questions in both.
+observations:
+- id: exam-average
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: flipped-vs-lecture
+  outcome:
+    construct: Neurobiology knowledge
+    source_language: Average exam scores
+    measure: mean of four unit exams of 40-45 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: four unit exams across the semester
+  result:
+    measure_type: other
+    model: Welch two-sample t-test
+    p_value: '0.64'
+    interpretation: No significant difference; no effect size printed. Adjusted for age, sex, earlier grades and
+      pretest the difference was also not significant (p = 0.341).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Average exam scores were similar in both sections (lecture = 76.7 ± 17%, flipped 77.5 ± 17%, p =
+    0.64)
+  source_location: Results, Study 1; Table 3
+- id: exam-average-flipped
+  sample:
+    value: 21
+    unit: participants
+  arm_ref: flipped
+  outcome:
+    construct: Neurobiology knowledge
+    source_language: Average exam scores
+    measure: mean of four unit exams of 40-45 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: four unit exams across the semester
+  result:
+    measure_type: mean
+    estimate: 77.5
+    unit: percent correct
+    sd: 5.4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: Average exam scores were similar in both sections (lecture = 76.7 ± 17%, flipped 77.5 ± 17%, p =
+    0.64)
+  source_location: Table 3
+- id: exam-average-lecture
+  sample:
+    value: 21
+    unit: participants
+  arm_ref: lecture-with-review
+  outcome:
+    construct: Neurobiology knowledge
+    source_language: Average exam scores
+    measure: mean of four unit exams of 40-45 multiple-choice questions
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: four unit exams across the semester
+  result:
+    measure_type: mean
+    estimate: 76.7
+    unit: percent correct
+    sd: 6
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean, from the table named; the quote is the table's or sentence's own wording.
+  source_quote: Average exam scores were similar in both sections (lecture = 76.7 ± 17%, flipped 77.5 ± 17%, p =
+    0.64)
+  source_location: Table 3
+not_yet_extracted:
+- Exam 1 alone favoured the flipped section (87.1 against 80.6, p = 0.0025); exams 2 to 4 did not differ.
+- Reviewed against unreviewed exam questions (a within-student contrast).
+- Student ratings.
+- 'Study 2: retrospective comparison of cohorts.'

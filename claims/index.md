@@ -2,7 +2,7 @@
 
 Empirical claims with evidence ratings, sources, and competing views.
 
-**106975 entries** · 0 stable · 106975 in review · 0 drafts
+**106976 entries** · 0 stable · 106976 in review · 0 drafts
 
 ---
 
@@ -10876,6 +10876,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Attempt aggregation and the rank-based constraint each reduce fluctuations in discovered student knowledge states](grate-aggregation-smooths-knowledge-fluctuations.md) - Attempt aggregation and the rank-based constraint each reduce fluctuations in discovered student knowledge states
 * [Attempted recall during vocabulary study showed no demonstrable superiority over mere reading and re-reading in adult learners](recall-no-superiority-vocabulary-learning-thorndike.md) - Attempted recall during vocabulary study showed no demonstrable superiority over mere reading and re-reading in adult learners
 * [Attempting a new exercise on average increases estimated student ability during formative assessment](attempting-exercise-increases-estimated-ability.md) - Attempting a new exercise on average increases estimated student ability during formative assessment
+* [Attempting a problem before instruction gave Dutch secondary students no statistically clear gain in conceptual knowledge of variance over instruction first](attempting-variance-problem-first-no-clear-gain-over-instruction-first-dutch-secondary.md) - Attempting a problem before instruction gave Dutch secondary students no statistically clear gain in conceptual knowledge of variance over instruction first
 * [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md)
 * [Attempting to answer pretest questions produces better retention than memorizing the same questions without attempting answers](attempting-answers-beats-memorizing-questions.md) - Attempting to answer pretest questions produces better retention than memorizing the same questions without attempting answers
 * [Attempts at shared attention accompany supportive instruction among experienced teachers but non-supportive instruction among student teachers](shared-attention-group-difference-target.md) - Attempts at shared attention accompany supportive instruction among experienced teachers but non-supportive instruction among student teachers

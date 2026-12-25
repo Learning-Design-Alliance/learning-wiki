@@ -11,7 +11,9 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: wang-z-2021
-    title: Wang Z 2021
+    resource: "https://doi.org/10.1371/journal.pone.0257208"
+    title: "Wang Z, Kohno EY, Fueki K, Ueno T, Inamochi Y, Takada K, Wakabayashi N. (2021). Multilevel factor analysis of flipped classroom in dental education: A 3-year randomized controlled trial. PLoS ONE 16(9): e0257208. https://doi.org/10.1371/journal.pone.0257208"
+    author: Wang Z, Kohno EY, Fueki K, Ueno T, Inamochi Y, Takada K, Wakabayashi N.
     q: 3
     i: 2
     kind: causal
@@ -31,11 +33,11 @@ sources:
 
 ### Wang Z 2021
 
-Wang Z, Kohno EY, Fueki K, Ueno T, Inamochi Y, Takada K, Wakabayashi N. (2021) Multilevel factor analysis of flipped classroom in dental education: A 3-year randomized controlled trial. PLoS ONE 16(9): e0257208. https://doi.org/10.1371/journal.pone.0257208
+Wang Z, Kohno EY, Fueki K, Ueno T, Inamochi Y, Takada K, Wakabayashi N. (2021). Multilevel factor analysis of flipped classroom in dental education: A 3-year randomized controlled trial. PLoS ONE 16(9): e0257208. https://doi.org/10.1371/journal.pone.0257208
 
 `q3 · i2` · `causal · r2`
 
-Test-score comparison in a 3-year randomized controlled trial comparing flipped and lecture formats in an introductory prosthodontics course; an independent t-test found higher IRAT scores in the flipped group, with "effect size [ES] 0.58, p < .001".
+Test-score comparison in a 3-year randomized controlled trial comparing flipped and lecture formats in an introductory prosthodontics course; an independent t-test found higher IRAT scores in the flipped group, with "effect size [ES] 0.58, p < .001" (46.1 against 36.1 of 100; 70 flipped and 67 lecture students, tested one week after the last session). The flipped group logged in to the materials twice as often (22.2 against 11.1 times). Once log-ins and attendance were allowed for, the difference was no longer significant (4.25 points, 95% CI -0.45 to 8.96, p = 0.076). On the team test that followed, the scores were 76.0 against 71.6 (p = 0.102); with the same allowance the flipped group was 4.61 points higher (95% CI 1.96 to 7.27, p = 0.001).
 
 > "The average IRAT score was significantly higher (t-test) in the flipped than in the lecture group (Table 1, effect size [ES] 0.58, p < .001)."
 

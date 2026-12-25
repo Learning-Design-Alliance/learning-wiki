@@ -1,0 +1,197 @@
+# Brand, Hartmann, Loibl & Rummel (2023): trying a problem in groups of three or alone, both before the same
+# lesson on variance.
+# 
+# The article prints the direct effect twice with different figures (Table 2: c' = 0.37; text: c' = 4.71); only
+# the total effect, which agrees in both places, is recorded.
+
+schema_version: 2
+study:
+  key: brand-2023
+  citation: Brand, C., Hartmann, C., Loibl, K., & Rummel, N. (2023). Do students learn more from failing alone or
+    in groups? Insights into the effects of collaborative versus individual problem solving in productive failure.
+    Instructional Science, 51(6), 953–976.
+  doi: 10.1007/s11251-023-09619-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: Each student within a class was randomly assigned, about two to groups of three for each one
+      working alone; standard errors corrected for clustering in groups.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: pf-collaborative-individual-no-conceptual-knowledge-difference
+  bearing: supports
+  anchor: charleen-brand-2023
+evidence_base:
+  unit: participants
+  size:
+    value: 137
+    unit: participants
+  additional_sizes:
+  - value: 162
+    unit: participants
+    note: randomised, before 25 were removed for missing a phase
+  - value: 2
+    unit: schools
+    note: secondary schools, nine classes
+  population:
+    description: Tenth-graders in a densely populated area of Germany, 93 female and 44 male.
+    age_or_stage: Grade 10
+    age:
+      unit: years
+      mean: 16.16
+  context:
+    setting: Secondary schools; 45 minutes on the problem and a 45-minute lesson that used typical student errors
+      to explain the correct solution
+    country: Germany
+  arms:
+  - id: groups-of-three
+    description: Found as many solutions as they could in groups of three, before the lesson.
+    size:
+      value: 87
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors: &id001
+      - principles/productive-failure
+    dose:
+      amount: 45
+      unit: minutes
+      detail: problem-solving phase
+    delivery:
+      grouping: small-group
+      basis: stated
+  - id: alone
+    description: The same problem, tried alone before the lesson.
+    size:
+      value: 50
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors: *id001
+    dose:
+      amount: 45
+      unit: minutes
+      detail: problem-solving phase
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: groups-vs-alone
+  kind: between-groups
+  index_arm: groups-of-three
+  reference_arm: alone
+  description: Trying the problem in threes against alone, both before the lesson.
+observations:
+- id: conceptual-total-effect
+  sample:
+    value: 135
+    unit: participants
+  comparison_ref: groups-vs-alone
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: eight mathematical tasks
+    scale: 0 to 13.5 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson that followed the problem phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.57
+    unit: points
+    standard_error: 0.48
+    ci_lower: -0.39
+    ci_upper: 1.53
+    interval_type: confidence
+    p_value: 0.241 (1.00 after Holm-Bonferroni correction)
+    statistic: t = 1.17
+    model: Total effect in a mediation model with prior knowledge, mathematics grade and mathematical self-concept
+      as covariates
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The groups knew more at the start (p = 0.023); the model adjusts for it.
+  source_quote: the total effect of the conditions on conceptual knowledge was not statistically significant, c
+    = 0.57, SE = 0.48, t = 1.17, p = 0.241
+  source_location: Results, Hypothesis 1; Table 2
+- id: mean-groups-of-three
+  sample:
+    value: 87
+    unit: participants
+  arm_ref: groups-of-three
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: eight mathematical tasks
+    scale: 0 to 13.5 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson that followed the problem phase
+  result:
+    measure_type: mean
+    estimate: 6.35
+    sd: 3.19
+    unit: points out of 13.5
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for all variables
+  source_location: Table 1
+- id: mean-alone
+  sample:
+    value: 50
+    unit: participants
+  arm_ref: alone
+  outcome:
+    construct: Conceptual knowledge of variance
+    source_language: conceptual knowledge
+    measure: eight mathematical tasks
+    scale: 0 to 13.5 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test straight after the 45-minute lesson that followed the problem phase
+  result:
+    measure_type: mean
+    estimate: 5.3
+    sd: 2.97
+    unit: points out of 13.5
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Descriptive statistics for all variables
+  source_location: Table 1
+not_yet_extracted:
+- Mediation through number and quality of solutions, awareness of knowledge gaps and curiosity (Table 2), none significant.

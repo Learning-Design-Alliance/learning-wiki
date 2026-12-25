@@ -37,7 +37,7 @@ van Wijk EV, de Jonge M, van Blankenstein FM, Janse RJ, Langers AMJ. (2024). The
 
 `q3 · i1` · `causal · r2`
 
-Randomized within-subjects experiment in the 2024 SELF course at Leiden University Medical Center with 45 students practicing with both VSAQs and MCQs without feedback. The ANOVA found "no significant main effect of question format in practice tests on the final test score" (η2 = 0.02).
+Randomized within-subjects experiment in the 2024 SELF course at Leiden University Medical Center with 45 students practicing with both VSAQs and MCQs without feedback. The ANOVA found "no significant main effect of question format in practice tests on the final test score" (η2 = 0.02): 51.2% right for content practised with VSAQs and 57.1% with MCQs, three to six weeks after practice.
 
 > "The 2 × 2 (question format practice test × question format final test) repeated measures ANOVA showed no significant main effect of question format in practice tests on the final test score (F(1,44) = 3.23, p = 0.08, η2 = 0.02)."
 

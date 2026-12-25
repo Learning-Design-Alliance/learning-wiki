@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-05
 sources:
   - id: charleen-brand-2023
     resource: "https://doi.org/10.1007/s11251-023-09619-7"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Tenth-grade students in the collaborative PF condition did not outperform individually working students on the conceptual knowledge post-test; the total effect of condition was not statistically significant. [→ Charleen Brand 2023](#charleen-brand-2023)
@@ -38,7 +37,7 @@ Charleen Brand, Christian Hartmann, Katharina Loibl, Nikol Rummel. (2023). Do st
 
 `q3 · i?` · `causal · r2`
 
-Randomized experiment with 137 tenth-grade students (PF COLL n = 87 analysed, of 105 initially assigned to 35 groups of three; PF IND n = 50) in the traditional variance PF setting. The mediation analysis found "both conditions did not differ in conceptual knowledge acquisition" (total effect c = 0.57, p = 0.241).
+Randomized experiment with 137 tenth-grade students (PF COLL n = 87 analysed, of 105 initially assigned to 35 groups of three; PF IND n = 50) in the traditional variance PF setting. The mediation analysis found "both conditions did not differ in conceptual knowledge acquisition" (total effect c = 0.57, p = 0.241). Mean post-test scores were 6.35 (groups of three) and 5.30 (alone) out of 13.5; the groups also knew more at the start (p = 0.023), which the model adjusts for.
 
 > "the total effect of the conditions on conceptual knowledge was not statistically significant, c = 0.57, SE = 0.48, t = 1.17, p = 0.241, p’ = 1.00, 95% CI [− 0.39, 1.53]. That is, both conditions did not differ in conceptual knowledge acquisition"
 

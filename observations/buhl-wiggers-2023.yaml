@@ -1,0 +1,150 @@
+# Buhl-Wiggers, la Cour & Kjærgaard (2023): flipped against usual tutorial classes in first-year macroeconomics.
+#
+# The tutorial classes were flipped, not the large lectures, which both groups attended. No group means are printed.
+
+schema_version: 2
+study:
+  key: buhl-wiggers-2023
+  citation: 'Buhl-Wiggers, J., la Cour, L., & Kjærgaard, A. L. (2023). Insights from a randomized controlled trial
+    of flipped classroom on academic achievement: the challenge of student resistance. International Journal of
+    Educational Technology in Higher Education, 20(1), 41.'
+  doi: 10.1186/s41239-023-00413-6
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students randomised, stratified by gender, age and high-school location, to a condition and then
+      to one of 14 tutorial classes (7 a condition); each instructor taught one class of each. 596 enrolled, 415
+      analysed.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: fc-rct-null-achievement-effect-macroeconomics
+  bearing: supports
+  anchor: julie-buhl-wiggers-2023
+- claim: fc-attendance-mediation-direct-effect-0-163-sd
+  bearing: supports
+  anchor: null
+evidence_base:
+  unit: participants
+  size:
+    value: 415
+    unit: participants
+  additional_sizes:
+  - value: 14
+    unit: classes
+    note: tutorial classes, seven a condition
+  - value: 596
+    unit: participants
+    note: enrolled; 46 dropped out, 11 controls with access to the online materials and 146 who missed the ordinary
+      exam were removed (the four figures do not add up as printed)
+  population:
+    description: First-year undergraduates at a Danish business school, 38% female; mean high-school GPA 9.0, above
+      the national average.
+    age:
+      unit: years
+      mean: 21.749
+      sd: 1.69
+  context:
+    setting: 13-week second-semester macroeconomics course, 2017; weekly tutorial classes of about 40 beside large
+      lectures
+  arms:
+  - id: flipped
+    description: Group work in class on the weekly problem set with the instructor helping; before class, optional
+      extra exercises with feedback online; videos of the solutions.
+    size:
+      value: 223
+      unit: participants
+  - id: usual
+    description: Problem set solved alone before class, the instructor showing the solutions in class; the same
+      extra exercises as a PDF without feedback.
+    size:
+      value: 192
+      unit: participants
+comparisons:
+- id: flipped-vs-usual
+  kind: between-groups
+  index_arm: flipped
+  reference_arm: usual
+  description: Flipped tutorial classes against usual tutorial classes, same course and instructors.
+observations:
+- id: final-exam-total-effect
+  sample:
+    value: 415
+    unit: participants
+  comparison_ref: flipped-vs-usual
+  outcome:
+    construct: Macroeconomics course grade
+    source_language: academic achievement
+    measure: 4-hour written closed-book exam
+    scale: 7-point national grade scale, standardised on the control group
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: ordinary exam at the end of the course
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.102
+    unit: control-group standard deviations
+    standard_error: 0.069
+    model: OLS with instructor fixed effects, demographics and earlier grades; robust standard errors
+    statistic: t = 1.48
+    p_value: = 0.140
+    interpretation: No significant difference (two-sided).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: students in the treatment group, on average, scored 0.102 SDs (p = 0.140) higher in the final exam
+    than the control group
+  source_location: Results, Table 2 (p. 10)
+- id: final-exam-attendance-held-constant
+  sample:
+    value: 415
+    unit: participants
+  comparison_ref: flipped-vs-usual
+  outcome:
+    construct: Macroeconomics course grade
+    source_language: academic achievement
+    measure: 4-hour written closed-book exam
+    scale: 7-point national grade scale, standardised on the control group
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: ordinary exam at the end of the course
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.163
+    unit: control-group standard deviations
+    standard_error: 0.072
+    model: Direct effect from a mediation model with attendance as mediator
+    statistic: t = 2.275
+    p_value: = 0.023
+    interpretation: Higher for flipped students once attendance is held constant; the authors read this as an association,
+      not a causal effect.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: to the direct effect, which equals 0.163 SDs (p = 0.023), the size increases by over 50%
+  source_location: Results, Table 3 (p. 11)
+not_yet_extracted:
+- Counts of student interactions from class recordings (Table 4).
+- Use of the online exercises and videos by the flipped group (Table 5).
+- Interview and survey themes on resistance.

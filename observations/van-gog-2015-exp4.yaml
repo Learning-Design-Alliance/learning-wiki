@@ -1,0 +1,171 @@
+# van Gog et al. (2015), Experiment 4: solving problems or studying more examples after four video examples, vocational students.
+
+schema_version: 2
+
+study:
+  key: van-gog-2015-exp4
+  citation: van Gog, T., Kester, L., Dirkx, K., Hoogerheide, V., Boerboom, J., & Verkoeijen, P. P. J. L. (2015).
+    Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy.
+    Educational Psychology Review, 27, 265–289.
+  doi: 10.1007/s10648-015-9297-3
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students in four existing classes were randomly assigned, within each class, to testing or restudy.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: exp4-no-testing-effect-vocational-probability
+  bearing: supports
+  anchor: tamara-van-gog-liesbeth-kester-kim-dirkx-vincent-hoogerheide-joris-boerboom-peter-p-j-l-verkoeijen-2015
+
+evidence_base:
+  unit: participants
+  size:
+    value: 57
+    unit: participants
+  additional_sizes:
+  - value: 75
+    unit: participants
+    note: enrolled; those absent from either session were left out
+  population:
+    description: First-year teaching-assistant students in Dutch vocational education, new to probability calculation.
+    age:
+      unit: years
+      mean: 17.46
+      sd: 1.32
+  context:
+    setting: Four classes at a Dutch vocational school; materials designed with their mathematics teacher
+  arms:
+  - id: testing
+    description: After four examples on video, solved two problems on paper; no feedback.
+    size:
+      value: 30
+      unit: participants
+    elements:
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: restudy
+    description: After the same video, studied two more worked examples on paper.
+    size:
+      value: 27
+      unit: participants
+
+comparisons:
+- id: testing-vs-restudy
+  kind: between-groups
+  index_arm: testing
+  reference_arm: restudy
+  description: Solving problems against studying more examples.
+
+observations:
+- id: testing-vs-restudy
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: testing-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving probability problems
+    source_language: final test performance
+    measure: eight probability problems with two events
+    scale: percent correct
+  time: &id001
+    label: test one week later
+    offset:
+      value: 1
+      unit: weeks
+      from: learning session
+  result:
+    measure_type: cohens_d
+    estimate: 0.341
+    statistic: t(55) = 1.282
+    p_value: '0.205'
+    descriptives: 50.00% (SD 35.51) vs 38.43% (SD 32.32)
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: There was no significant difference between the restudy (M=38.43 %, SD=32.32) and test (M=50.00
+    %, SD=35.51) condition in final test performance, t(55)= 1.282, p=0.205, Cohen’s d=0.341.
+  source_location: Experiment 4, Final Test Performance (p. 281)
+- id: mean-testing
+  sample:
+    value: 30
+    unit: participants
+  arm_ref: testing
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving probability problems
+    source_language: final test performance
+    measure: eight probability problems with two events
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 50.0
+    sd: 35.51
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: There was no significant difference between the restudy (M=38.43 %, SD=32.32) and test (M=50.00
+    %, SD=35.51) condition in final test performance, t(55)= 1.282, p=0.205, Cohen’s d=0.341.
+  source_location: p. 281
+- id: mean-restudy
+  sample:
+    value: 27
+    unit: participants
+  arm_ref: restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Solving probability problems
+    source_language: final test performance
+    measure: eight probability problems with two events
+    scale: percent correct
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 38.43
+    sd: 32.32
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: There was no significant difference between the restudy (M=38.43 %, SD=32.32) and test (M=50.00
+    %, SD=35.51) condition in final test performance, t(55)= 1.282, p=0.205, Cohen’s d=0.341.
+  source_location: p. 281

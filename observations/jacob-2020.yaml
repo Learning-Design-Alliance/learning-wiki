@@ -1,0 +1,354 @@
+# Jacob, Lachner & Scheiter (2020): recalling a text against explaining it in writing or aloud, for an easier and a harder text.
+# 
+# Read from the authors' accepted manuscript. The planned contrasts were tested one-tailed, so p = .030 for explaining
+# against recall is a one-tailed value. The retrieval group was told only to retrieve the information of the text.
+
+schema_version: 2
+
+study:
+  key: jacob-2020
+  citation: Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or in written form? Text
+    complexity matters. Learning and Instruction, 68, 101344.
+  doi: 10.1016/j.learninstruc.2020.101344
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Laboratory experiment, 2 x 3 mixed design: learning activity between students (random assignment),
+      text difficulty within students.'
+    preregistration:
+      status: preregistered
+      registry: AsPredicted
+      source_quote: We stated the following hypotheses (which were preregistered on As.Predicted
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+- claim: explaining-outperforms-retrieval-high-difficult-text
+  bearing: supports
+  anchor: jacob-2019
+- claim: low-difficult-text-no-modality-differences
+  bearing: supports
+  anchor: jacob-2019
+
+evidence_base:
+  unit: participants
+  size:
+    value: 115
+    unit: participants
+  additional_sizes:
+  - value: 119
+    unit: participants
+    note: took part; four excluded
+  population:
+    description: Students of a German university, not in biology, on average in their fifth semester; 77% women.
+    age:
+      unit: years
+      mean: 25
+      sd: 7.76
+  context:
+    setting: Laboratory sessions at a German university, self-paced on laptops, about 90 minutes; no feedback on
+      the activity
+  arms:
+  - id: recall
+    description: Asked to retrieve the information of the text, without the text.
+    size:
+      value: 36
+      unit: participants
+    elements:
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: written-explanation
+    description: Wrote an explanation for an absent person who knew nothing of the topic.
+    size:
+      value: 39
+      unit: participants
+  - id: oral-explanation
+    description: Recorded a spoken explanation for the same absent person.
+    size:
+      value: 40
+      unit: participants
+
+comparisons:
+- id: explaining-vs-recall
+  kind: between-groups
+  index_arm:
+  - written-explanation
+  - oral-explanation
+  reference_arm: recall
+  description: Explaining, written and spoken together, against recall (planned contrast 1, 1, -2).
+- id: all-three
+  kind: between-groups
+  index_arm:
+  - recall
+  reference_arm:
+  - written-explanation
+  - oral-explanation
+  description: The three activities compared together (main effect of learning activity).
+
+observations:
+- id: explaining-vs-recall-inference-hard
+  sample:
+    value: 115
+    unit: participants
+  comparison_ref: explaining-vs-recall
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: &id001
+    label: test straight after the learning activity, same session
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    statistic: t(111) = 1.90
+    p_value: .030 (one-tailed)
+    model: planned contrast within an ANCOVA with prior knowledge as covariate
+    descriptives: 'harder text: recall 2.28 (SD 1.08), written 2.50 (SD 1.17), spoken 2.89 (SD 1.25)'
+  moderators:
+    reported:
+    - variable: Text difficulty
+      relationship: Learning activity mattered for inference questions on the harder text only
+      source_quote: we found a significant interaction between learning activity and text difficulty
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: students who generated explanations (oral and written form) outperformed students who simply retrieved
+    the learning material, t(111) =
+  source_location: Section 3.2 and Table 1
+- id: activity-text-based
+  sample:
+    value: 115
+    unit: participants
+  comparison_ref: all-three
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Knowledge of a biology text
+    source_language: text-based questions
+    measure: six open questions on basic content of the text
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.007
+    statistic: F(1, 111) = 0.78 (degrees of freedom as printed)
+    p_value: '.459'
+    descriptives: 'easier text: recall 4.21 (SD 1.28), written 4.01 (SD 1.22), spoken 4.34 (SD 1.14); harder text:
+      3.39 (SD 1.10), 3.15 (SD 1.13), 3.30 (SD 1.28)'
+    model: mixed ANCOVA over both texts
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: There was no main effect of learning activity, F(1, 111) = 0.78, p = .459
+  source_location: Section 3.2 and Table 1
+- id: mean-inference-hard-recall
+  sample:
+    value: 36
+    unit: participants
+  arm_ref: recall
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 2.28
+    sd: 1.08
+    unit: points out of 6 (harder text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+- id: mean-inference-hard-written-explanation
+  sample:
+    value: 39
+    unit: participants
+  arm_ref: written-explanation
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 2.5
+    sd: 1.17
+    unit: points out of 6 (harder text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+- id: mean-inference-hard-oral-explanation
+  sample:
+    value: 40
+    unit: participants
+  arm_ref: oral-explanation
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 2.89
+    sd: 1.25
+    unit: points out of 6 (harder text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+- id: mean-inference-easy-recall
+  sample:
+    value: 36
+    unit: participants
+  arm_ref: recall
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 3.28
+    sd: 1.03
+    unit: points out of 6 (easier text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+- id: mean-inference-easy-written-explanation
+  sample:
+    value: 39
+    unit: participants
+  arm_ref: written-explanation
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 2.79
+    sd: 1.12
+    unit: points out of 6 (easier text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+- id: mean-inference-easy-oral-explanation
+  sample:
+    value: 40
+    unit: participants
+  arm_ref: oral-explanation
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Understanding of a biology text
+    source_language: inference-based questions
+    measure: six open questions needing information to be combined
+    scale: 0 to 6 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 3.05
+    sd: 1.21
+    unit: points out of 6 (easier text)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: Means and Standard Deviations for all Measurements
+  source_location: Table 1
+
+not_yet_extracted:
+- Oral against written explaining on the harder text (t(111) = 1.81, one-tailed p = .037, d = 0.32).
+- Mental effort, difficulty and judgement accuracy.

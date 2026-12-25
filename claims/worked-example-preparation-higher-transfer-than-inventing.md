@@ -37,7 +37,7 @@ Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-
 
 `q3 · i3` · `causal · r2`
 
-Lab experiment with 45 pre-service teachers randomly assigned to inventing (n = 22) or worked example (n = 23), followed by a five-task transfer posttest on assessing elaboration strategies in new learning-journal extracts; Table 2 reports d = 1.24 and BF+0 = 313.490 for the "worked example condition outperformed the inventing condition in transfer".
+Lab experiment with 45 pre-service teachers randomly assigned to inventing (n = 22) or worked example (n = 23), followed by a five-task transfer posttest on assessing elaboration strategies in new learning-journal extracts; Table 2 reports d = 1.24 and BF+0 = 313.490 for the "worked example condition outperformed the inventing condition in transfer". Mean transfer scores were 3.48 (worked example) and 2.54 (inventing) on a scale from 1 to 6, on a test taken straight after the learning phase.
 
 > "the Bayes factor indicates very strong evidence for the hypothesis that the worked example condition outperformed the inventing condition in transfer."
 

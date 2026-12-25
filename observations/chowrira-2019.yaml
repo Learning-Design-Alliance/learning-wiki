@@ -1,0 +1,331 @@
+# Chowrira, Smith, Dubois & Roll (2019): productive failure against active learning for two topics of a
+# first-year university biology course.
+# 
+# Two course sections, one per condition, with different instructors; students chose their section. The
+# productive-failure section also did better on exam items the study did not touch, so the adjusted
+# coefficients, not the raw means, carry the comparison.
+
+schema_version: 2
+study:
+  key: chowrira-2019
+  citation: 'Chowrira, S. G., Smith, K. M., Dubois, P. J., & Roll, I. (2019). DIY productive failure: boosting performance
+    in a large undergraduate biology course. npj Science of Learning, 4, 1.'
+  doi: 10.1038/s41539-019-0040-6
+  design:
+    family: quasi-experimental
+    design_detail: Two sections of one course, one section per condition, compared by linear regression adjusting
+      for Midterm 1, gender, university year, science programme and exam items on topics taught the same way in
+      both sections.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: pf-beats-al-midterm-biology
+  bearing: supports
+  anchor: sunita-g-chowrira-2019
+- claim: pf-final-exam-null-overall
+  bearing: supports
+  anchor: sunita-g-chowrira-2019
+- claim: pf-largest-gain-low-achievers-midterm
+  bearing: supports
+  anchor: sunita-g-chowrira-2019
+evidence_base:
+  unit: participants
+  size:
+    value: 574
+    unit: participants
+  additional_sizes:
+  - value: 2
+    unit: classes
+    note: course sections, one per condition
+  population:
+    description: Students in a large introductory cell biology course; 96% in their first or second year of university,
+      32% self-identified as male.
+    age_or_stage: undergraduate
+    age: unreported
+  context:
+    setting: Regular classes and exams of a large-enrolment course at the University of British Columbia; both sections
+      had the same pre-reading
+    country: Canada
+  arms:
+  - id: productive-failure
+    description: Groups of 2 to 4 worked on a hard problem for about 25 minutes, then got feedback built on their
+      answers and a walkthrough by the instructor.
+    size:
+      value: 295
+      unit: participants
+    elements:
+    - term: problem solving before instruction
+      anchors:
+      - principles/productive-failure
+    dose:
+      amount: 25
+      unit: minutes
+      detail: approximate length of the problem-solving phase in a class; two topics
+    delivery:
+      grouping: small-group
+      basis: stated
+  - id: active-learning
+    description: The instructor introduced the concept and an example with clicker questions and discussion for
+      about 25 to 30 minutes, then groups solved similar problems with feedback.
+    size:
+      value: 279
+      unit: participants
+    elements:
+    - term: instruction before problem solving, with clicker questions
+      anchors: []
+    delivery:
+      grouping: mixed
+      basis: stated
+comparisons:
+- id: pf-vs-al
+  kind: between-groups
+  index_arm: productive-failure
+  reference_arm: active-learning
+  description: Problem before teaching against interactive teaching before the problem, on the same two topics.
+observations:
+- id: midterm-adjusted
+  sample:
+    value: 574
+    unit: participants
+  comparison_ref: pf-vs-al
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: ten multiple-choice midterm items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: &id001
+    label: Midterm 2, several weeks after the lessons and after practice open to everyone
+  result:
+    measure_type: regression_coefficient
+    estimate: 4.78
+    unit: percentage points
+    ci_lower: 2.19
+    ci_upper: 7.36
+    interval_type: confidence
+    p_value: <0.001
+    statistic: t(567) = 3.63
+    model: Linear regression with six predictors
+    note: The paper also prints an effect size of 0.32, 95% CI [0.15, 0.49], the coefficient divided by the residual
+      standard error.
+    interpretation: The productive-failure section scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: with an effect size of 0.32, 95% CI [0.15, 0.49] (derived by dividing the coefficient by the residual
+    standard error)
+  source_location: Results, Effects of condition on learning
+- id: final-adjusted
+  sample:
+    value: 574
+    unit: participants
+  comparison_ref: pf-vs-al
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: five multiple-choice final exam items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: &id002
+    label: final exam of the course
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.78
+    unit: percentage points
+    ci_lower: -2.8
+    ci_upper: 4.36
+    interval_type: confidence
+    p_value: '0.668'
+    statistic: t(567) = 0.43
+    model: The same regression, adjusting for other final exam items
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: condition effects were much smaller and failed to reach statistical significance
+  source_location: Results, Effects of condition on learning
+- id: midterm-low-achievers
+  sample:
+    value: 194
+    unit: participants
+  comparison_ref: pf-vs-al
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: ten multiple-choice midterm items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 8.28
+    unit: percentage points
+    ci_lower: 3.68
+    ci_upper: 12.89
+    interval_type: confidence
+    p_value: <0.001
+    statistic: t(187) = 3.55
+    model: The same regression within the third of students who scored 75% or lower on Midterm 1
+    interpretation: The advantage was largest for low-achieving students.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: For Low-achieving students, the effect of PF is the largest.
+  source_location: Results, Condition effects by student ability; Table 2
+- id: mean-midterm-pf
+  sample:
+    value: 295
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: ten multiple-choice midterm items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 73.97
+    sd: 19.35
+    unit: points out of 100, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Raw exam scores, by condition, showing mean (standard deviation)
+  source_location: Table 1
+- id: mean-midterm-al
+  sample:
+    value: 279
+    unit: participants
+  arm_ref: active-learning
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: ten multiple-choice midterm items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 67.96
+    sd: 19.81
+    unit: points out of 100, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Raw exam scores, by condition, showing mean (standard deviation)
+  source_location: Table 1
+- id: mean-final-pf
+  sample:
+    value: 295
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: five multiple-choice final exam items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 74.31
+    sd: 25.13
+    unit: points out of 100, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Raw exam scores, by condition, showing mean (standard deviation)
+  source_location: Table 1
+- id: mean-final-al
+  sample:
+    value: 279
+    unit: participants
+  arm_ref: active-learning
+  outcome:
+    construct: Conceptual knowledge of DNA replication and of transcription and translation
+    source_language: performance on topics where teaching approach varied
+    measure: five multiple-choice final exam items on the two topics
+    scale: 0 to 100
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 66.09
+    sd: 28.11
+    unit: points out of 100, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Raw exam scores, by condition, showing mean (standard deviation)
+  source_location: Table 1
+not_yet_extracted:
+- Midterm and final exam coefficients for the middle and top thirds (Tables 2 and 3), none significant on its own.
+- 'Item reliabilities: alpha 0.574 (midterm) and 0.555 (final).'

@@ -1,0 +1,182 @@
+# van Wijk et al. (2024): very short written answers against multiple choice as practice after lectures, no answers given.
+# 
+# The figures printed as SDs beside the means (2.2 and 2.3) are the size of standard errors; they are kept in
+# `descriptives` as printed and not recorded as SDs.
+
+schema_version: 2
+
+study:
+  key: van-wijk-2024
+  citation: 'van Wijk, E. V., de Jonge, M., van Blankenstein, F. M., Janse, R. J., & Langers, A. M. J. (2024). The
+    battle of question formats: a comparative study of retrieval practice using very short answer questions and
+    multiple choice questions. BMC Medical Education, 24, 1547.'
+  doi: 10.1186/s12909-024-06538-0
+  design:
+    family: other
+    design_detail: 'Randomised within-subjects experiment in a real course: students were randomised to one of two
+      orders and practised one lecture of each class in each format.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: no-practice-format-effect-on-retention-vsaq-mcq
+  bearing: supports
+  anchor: van-wijk-ev-2024
+- claim: less-initial-retrieval-support-produces-better-retention
+  bearing: contradicts
+  anchor: van-wijk-et-al-2024
+
+evidence_base:
+  unit: participants
+  size:
+    value: 45
+    unit: participants
+  additional_sizes:
+  - value: 62
+    unit: participants
+    note: enrolled in the course
+  population:
+    description: Bachelor and master students, 71.1% in medicine, taking an optional lifestyle course.
+    age:
+      unit: years
+      median: 21
+  context:
+    setting: Weekly two-hour evening lectures at Leiden University Medical Center, the Netherlands, in person or
+      online
+  arms:
+  - id: very-short-answer
+    description: Four questions a lecture answered in up to four words, straight after class; no answers given.
+    elements: &id001
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 16
+      unit: questions
+  - id: multiple-choice
+    description: The same questions with four options; no answers given.
+    elements: *id001
+    dose:
+      amount: 16
+      unit: questions
+
+comparisons:
+- id: short-answer-vs-multiple-choice
+  kind: other
+  index_arm: very-short-answer
+  reference_arm: multiple-choice
+  description: 'Within students: content practised by very short answer against content practised by multiple choice.'
+
+observations:
+- id: format-main-effect
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: short-answer-vs-multiple-choice
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of lecture content
+    source_language: final test score
+    measure: the 32 practice questions, half in each format
+    scale: percent correct
+  time: &id002
+    label: test in the last class, 3 to 6 weeks after each practice test
+    offset:
+      value: 3
+      unit: weeks
+      from: last of four practice tests (six weeks from the first)
+  result:
+    measure_type: eta_squared
+    estimate: 0.02
+    statistic: F(1,44) = 3.23
+    p_value: '0.08'
+    model: 2 x 2 repeated measures ANOVA (practice format by final test format)
+    descriptives: very short answer 51.2% (2.3), multiple choice 57.1% (2.2), spread as printed
+    interpretation: No significant difference; the higher score was for multiple choice.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The mean proportion of correctly answered questions on the final test was similar for the content
+    practiced with MCQs (M (SD) 57.1% (2.2)) and VSAQs (51.2% (2.3)).
+  source_location: Results, Effect of question format on final retention test performance
+- id: mean-very-short-answer
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: very-short-answer
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of lecture content
+    source_language: final test score
+    measure: the 32 practice questions, half in each format
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 51.2
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: The mean proportion of correctly answered questions on the final test was similar for the content
+    practiced with MCQs (M (SD) 57.1% (2.2)) and VSAQs (51.2% (2.3)).
+  source_location: Results
+- id: mean-multiple-choice
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: multiple-choice
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Retention of lecture content
+    source_language: final test score
+    measure: the 32 practice questions, half in each format
+    scale: percent correct
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 57.1
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: The mean proportion of correctly answered questions on the final test was similar for the content
+    practiced with MCQs (M (SD) 57.1% (2.2)) and VSAQs (51.2% (2.3)).
+  source_location: Results
+
+not_yet_extracted:
+- 'Practice scores: 73.9% right in multiple choice, 58.6% in very short answer.'
+- Practice format by final format interaction (p = 0.69).

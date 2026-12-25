@@ -8,10 +8,10 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 106,975, from 27,148 sources |
+| Claims | 106,976, from 27,148 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 10,437 claims (10%) |
-| Claims citing at least one DOI | 98,626 claims (92%) |
+| Every evidence entry compared with its source by the faithfulness judge | 10,425 claims (10%) |
+| Claims citing at least one DOI | 98,627 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 26,294 of 27,148 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 98,626 of 106,975 claims (92%) cite a DOI; 8,076 claims removed for having none.
+**Coverage.** 98,627 of 106,976 claims (92%) cite a DOI; 8,076 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 10,437 claims (10%) have had every evidence entry compared with its source and passed; 703 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 10,425 claims (10%) have had every evidence entry compared with its source and passed; 703 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 130,868 evidence entries; 19,989 rest on a printed effect size and 110,911 report none (`i?`); 123,585 carry a rigour rating.
+**Coverage.** 130,869 evidence entries; 19,991 rest on a printed effect size and 110,910 report none (`i?`); 123,586 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -118,7 +118,7 @@ A principle or pattern page meets it when all of this holds today: its evidence 
 | Lacking | Pages |
 |---|---|
 | A general claim not fully compared with its sources | 249 |
-| A general claim not read back since it last changed | 91 |
+| A general claim not read back since it last changed | 92 |
 | A general claim whose title failed the read-back | 47 |
 
 Pages that meet it: [analog enactment game](patterns/analog-enactment-game.md), [belief reframing intervention](patterns/belief-reframing-intervention.md), [boppps](patterns/boppps.md), [case to authentic practice progression](patterns/case-to-authentic-practice-progression.md), [content and language integrated learning](patterns/content-and-language-integrated-learning.md), [content pedagogy practice integration](patterns/content-pedagogy-practice-integration.md), [cross disciplinary contextualization](patterns/cross-disciplinary-contextualization.md), [design based learning](patterns/design-based-learning.md), [educational escape room](patterns/educational-escape-room.md), [embodied concept enactment](patterns/embodied-concept-enactment.md), [error embedded simulation](patterns/error-embedded-simulation.md), [evidence informed inquiry cycle](patterns/evidence-informed-inquiry-cycle.md), [gamified team competition](patterns/gamified-team-competition.md), [generate compare revise cycles](patterns/generate-compare-revise-cycles.md), [guided inquiry tutorial cycle](patterns/guided-inquiry-tutorial-cycle.md), [linked course learning community](patterns/linked-course-learning-community.md), [mentored small group research projects](patterns/mentored-small-group-research-projects.md), [multi tier prevention with progress monitoring](patterns/multi-tier-prevention-with-progress-monitoring.md), [narrative based learning](patterns/narrative-based-learning.md), [part based decomposition of complex terms](patterns/part-based-decomposition-of-complex-terms.md), [professional vision development through video analysis](patterns/professional-vision-development-through-video-analysis.md), [real time data representation](patterns/real-time-data-representation.md), [season format with persisting teams and culminating event](patterns/season-format-with-persisting-teams-and-culminating-event.md), [socratic tutoring dialogue](patterns/socratic-tutoring-dialogue.md), [station rotation cycle](patterns/station-rotation-cycle.md), [stress inoculation training](patterns/stress-inoculation-training.md), [structured ai prompting cycle](patterns/structured-ai-prompting-cycle.md), [structured creative drama session cycle](patterns/structured-creative-drama-session-cycle.md), [time bounded collaborative project sprint](patterns/time-bounded-collaborative-project-sprint.md), [train the trainer cascade](patterns/train-the-trainer-cascade.md), [workshop model](patterns/workshop-model.md), [developing your cultural awareness](principles/developing-your-cultural-awareness.md), [educational readiness](principles/educational-readiness.md), [flexible grouping](principles/flexible-grouping.md), [gamification](principles/gamification.md), [instructor accessibility](principles/instructor-accessibility.md), [link programs to workforce entry](principles/link-programs-to-workforce-entry.md), [match interventions to stages of concern](principles/match-interventions-to-stages-of-concern.md), [mindfulness activities](principles/mindfulness-activities.md), [universal early literacy screening thrice yearly](principles/universal-early-literacy-screening-thrice-yearly.md), [user centered design for learning](principles/user-centered-design-for-learning.md), [video replay analysis](principles/video-replay-analysis.md).

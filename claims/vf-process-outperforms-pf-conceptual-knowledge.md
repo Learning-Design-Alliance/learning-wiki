@@ -38,7 +38,7 @@ Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of
 
 `q3 · i2` · `causal · r2`
 
-Randomized experiment with N = 173 secondary students assigned to PF, VF-process, or VF-outcome; the ANCOVA contrast on conceptual knowledge post-test scores, controlling for mathematical ability and prior knowledge, showed VF-process "was actually more effective for conceptual knowledge acquisition than PF" (F(1, 166) = 6.91, p = 0.009, ηp2 = 0.04). Because of an interaction with prior knowledge, the difference reached significance only for the 58.56% of these students who scored at least 4.52 of 10 points on the prior knowledge pre-test.
+Randomized experiment with N = 173 secondary students assigned to PF, VF-process, or VF-outcome; the ANCOVA contrast on conceptual knowledge post-test scores, controlling for mathematical ability and prior knowledge, showed VF-process "was actually more effective for conceptual knowledge acquisition than PF" (F(1, 166) = 6.91, p = 0.009, ηp2 = 0.04). Mean scores were 3.03 (VF-process) and 2.24 (PF) out of 7. Because of an interaction with prior knowledge, the difference reached significance only for the 58.56% of these students who scored at least 4.52 of 10 points on the prior knowledge pre-test.
 
 > "was actually more effective for conceptual knowledge acquisition than PF, F(1, 166) = 6.91, p = 0.009, ηp 2 = 0.04"
 

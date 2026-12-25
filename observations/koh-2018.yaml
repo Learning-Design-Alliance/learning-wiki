@@ -1,0 +1,358 @@
+# Koh, Lee & Lim (2018): recalling a lesson, teaching it from memory, teaching it from a script, or arithmetic.
+
+schema_version: 2
+
+study:
+  key: koh-2018
+  citation: 'Koh, A. W. L., Lee, S. C., & Lim, S. W. H. (2018). The learning benefits of teaching: A retrieval practice
+    hypothesis. Applied Cognitive Psychology, 32, 401–410.'
+  doi: 10.1002/acp.3410
+  design:
+    family: randomized-controlled-trial
+    design_detail: Laboratory experiment; each participant randomly assigned to one of four groups of 31.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: teaching-comparable-to-retrieval-practice-delayed-test
+  bearing: supports
+  anchor: koh-2018
+- claim: teaching-with-retrieval-outperformed-scripted-teaching
+  bearing: supports
+  anchor: koh-2018
+- claim: teaching-and-retrieval-practice-outperformed-control
+  bearing: supports
+  anchor: koh-2018
+
+evidence_base:
+  unit: participants
+  size:
+    value: 124
+    unit: participants
+  population:
+    description: Undergraduates of the National University of Singapore who were not physics majors and had taken
+      no course on the Doppler effect.
+    age:
+      unit: years
+      min: 19
+      max: 25
+      mean: 21.7
+      sd: 1.63
+  context:
+    setting: Individual laboratory sessions in Singapore. Everyone first had 10 minutes to study a 585-word illustrated
+      lesson, expecting to teach it.
+  arms:
+  - id: free-recall
+    description: Five minutes writing down everything remembered from the lesson; no feedback.
+    size:
+      value: 31
+      unit: participants
+    elements:
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: teaching-from-memory
+    description: Five minutes teaching the lesson on video without notes.
+    size:
+      value: 31
+      unit: participants
+  - id: teaching-from-script
+    description: Five minutes teaching on video by reading a script aloud.
+    size:
+      value: 31
+      unit: participants
+  - id: arithmetic
+    description: Five minutes of arithmetic problems.
+    size:
+      value: 31
+      unit: participants
+
+comparisons:
+- id: recall-vs-teaching-from-memory
+  kind: between-groups
+  index_arm: free-recall
+  reference_arm: teaching-from-memory
+  description: Written recall against teaching from memory.
+- id: recall-vs-teaching-from-script
+  kind: between-groups
+  index_arm: free-recall
+  reference_arm: teaching-from-script
+  description: Written recall against teaching by reading a script.
+- id: recall-vs-arithmetic
+  kind: between-groups
+  index_arm: free-recall
+  reference_arm: arithmetic
+  description: Written recall against an unrelated task.
+- id: memory-vs-script
+  kind: between-groups
+  index_arm: teaching-from-memory
+  reference_arm: teaching-from-script
+  description: Teaching from memory against reading a script.
+
+observations:
+- id: recall-vs-teaching
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: recall-vs-teaching-from-memory
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: &id001
+    label: test one week after the learning session
+    offset:
+      value: 1
+      unit: weeks
+      from: learning session
+  result:
+    measure_type: cohens_d
+    estimate: 0.095
+    statistic: t(60) = 0.370
+    p_value: '0.713'
+    descriptives: M = 13.6 (SD 2.80) vs 13.3 (SD 2.69)
+    note: d is recorded as printed; index arm higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the performance of participants across the teaching (with the two deviant learners, M = 13.3, SD
+    = 2.69, vs. without them, M = 13.3, SD = 2.78) and retrieval practice (M = 13.6, SD = 2.80) groups was comparable
+  source_location: Results, Main analyses (p. 405)
+- id: recall-vs-script
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: recall-vs-teaching-from-script
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.653
+    statistic: t(55.9) = 2.57
+    p_value: '.013'
+    descriptives: M = 13.6 (SD 2.80) vs 11.5 (SD 3.70)
+    note: d is recorded as printed; index arm higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(55.9) = 2.57, p = .013, d = 0.653
+  source_location: Results, Main analyses (p. 405)
+- id: recall-vs-control
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: recall-vs-arithmetic
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.912
+    statistic: t(60) = −3.59
+    p_value: '.001'
+    descriptives: M = 13.6 (SD 2.80) vs 10.9 (SD 3.07)
+    note: d is recorded as printed; index arm higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(60) = −3.59, p = .001, d = 0.912
+  source_location: Results, Main analyses (p. 405)
+- id: teaching-vs-script
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: memory-vs-script
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.583
+    statistic: t(54.8) = 2.30
+    p_value: '.026'
+    descriptives: M = 13.3 (SD 2.69) vs 11.5 (SD 3.70)
+    note: d is recorded as printed; index arm higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(54.8) = 2.30, p = .026, d = 0.583
+  source_location: Results, Main analyses (p. 405)
+- id: mean-free-recall
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: free-recall
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 13.6
+    sd: 2.8
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: the retrieval practice group (M = 13.6, SD = 2.80)
+  source_location: Results, Main analyses (p. 405)
+- id: mean-teaching-from-memory
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: teaching-from-memory
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 13.3
+    sd: 2.69
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: the performance of participants across the teaching (with the two deviant learners, M = 13.3, SD
+    = 2.69, vs. without them, M = 13.3, SD = 2.78) and retrieval practice (M = 13.6, SD = 2.80) groups was comparable
+  source_location: Results, Main analyses (p. 405)
+- id: mean-teaching-from-script
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: teaching-from-script
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 11.5
+    sd: 3.7
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: participants in the TnRP group (M = 11.5, SD = 3.70)
+  source_location: Results, Main analyses (p. 405)
+- id: mean-arithmetic
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: arithmetic
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Explaining how the Doppler effect works
+    source_language: final comprehension test
+    measure: six free-response questions on recall and application
+    scale: 0 to 25 points
+  time: *id001
+  result:
+    measure_type: mean
+    estimate: 10.9
+    sd: 3.07
+    unit: points out of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote points to where it is printed.
+  source_quote: the control group (M = 10.9, SD = 3.07)
+  source_location: Results, Main analyses (p. 405)

@@ -37,7 +37,7 @@ Latimier, A., Riegert, A., Peyre, H., Ly, S. T., Casati, R. & Ramus, F. (2019). 
 
 `q3 · i1` · `causal · r2`
 
-Direct comparison of the two quiz conditions in the 285-participant experiment: Table 4 reports reading-quiz vs. quiz-reading on trained questions "d = 0.34 [0.05, 0.63]", p = 0.019, and on new questions d = 0.35, p = 0.017.
+Direct comparison of the two quiz conditions in the 285-participant experiment: Table 4 reports reading-quiz vs. quiz-reading on trained questions "d = 0.34 [0.05, 0.63]", p = 0.019 (66.15% against 59.51%), and on new questions d = 0.35, p = 0.017. Over all unquizzed questions the scores were 42.76% and 37.14% (d = 0.32, p = 0.027). People were allocated in turn, not at random.
 
 > "planned t-test comparisons showed a post-testing effect, a pre-testing effect, and most interestingly, a position effect: retention was signiﬁcantly higher for the reading-quiz group compared with the quiz-reading group"
 

@@ -1,0 +1,347 @@
+# Mazziotti, Rummel, Deiglmayr & Loibl (2019): problem solving before or after teaching, in pairs or alone,
+# for fifth-graders learning equivalent fractions.
+# 
+# Nine whole classes were assigned to four conditions and students were analysed one by one. The posttest had
+# low internal consistency (alpha 0.54). The paper prints no mean for the two conditions pooled over pairs and
+# alone, only confidence intervals; the four group means are recorded.
+
+schema_version: 2
+study:
+  key: mazziotti-2019
+  citation: Mazziotti, C., Rummel, N., Deiglmayr, A., & Loibl, K. (2019). Probing boundary conditions of Productive
+    Failure and analyzing the role of young students’ collaboration. npj Science of Learning, 4, 2.
+  doi: 10.1038/s41539-019-0041-5
+  design:
+    family: quasi-experimental
+    design_detail: 'Called quasi-experimental by the authors. Nine classes from three schools were randomly assigned
+      to conditions in a 2 x 2 design: problem first or instruction first, in pairs or alone.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: pf-no-advantage-young-students-conceptual-knowledge
+  bearing: supports
+  anchor: claudia-mazziotti-2019
+- claim: collaboration-null-effects-pf-young-students
+  bearing: supports
+  anchor: claudia-mazziotti-2019
+evidence_base:
+  unit: participants
+  size:
+    value: 228
+    unit: participants
+  additional_sizes:
+  - value: 3
+    unit: schools
+    note: the nine classes came from three schools
+  allocation:
+    value: 9
+    unit: classes
+  population:
+    description: German fifth-graders aged 10 to 12, with no formal teaching on the topic before.
+    age_or_stage: Grade 5
+    age:
+      unit: years
+      min: 10
+      max: 12
+  context:
+    setting: Regular mathematics lessons; about 30 minutes of problem solving and 45 minutes of teaching that compared
+      typical student solutions with the correct one, in every condition
+    country: Germany
+  arms:
+  - id: pf-pairs
+    description: Pairs tried to solve a pizza-sharing problem in as many ways as they could, before the lesson.
+    size:
+      value: 74
+      unit: participants
+    allocation:
+      value: 3
+      unit: classes
+    elements:
+    - term: problem solving before instruction
+      anchors: &id001
+      - principles/productive-failure
+    dose:
+      amount: 30
+      unit: minutes
+      detail: approximate length of the problem-solving phase
+    delivery:
+      grouping: pair
+      basis: stated
+  - id: pf-alone
+    description: The same problem, tried alone before the lesson.
+    size:
+      value: 49
+      unit: participants
+    allocation:
+      value: 2
+      unit: classes
+    elements:
+    - term: problem solving before instruction
+      anchors: *id001
+    dose:
+      amount: 30
+      unit: minutes
+      detail: approximate length of the problem-solving phase
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: di-pairs
+    description: The lesson first, then a similar problem in pairs.
+    size:
+      value: 57
+      unit: participants
+    allocation:
+      value: 2
+      unit: classes
+    elements:
+    - term: direct instruction
+      anchors: []
+    dose:
+      amount: 30
+      unit: minutes
+      detail: approximate length of the problem-solving phase
+    delivery:
+      grouping: pair
+      basis: stated
+  - id: di-alone
+    description: The lesson first, then a similar problem alone.
+    size:
+      value: 48
+      unit: participants
+    allocation:
+      value: 2
+      unit: classes
+    elements:
+    - term: direct instruction
+      anchors: []
+    dose:
+      amount: 30
+      unit: minutes
+      detail: approximate length of the problem-solving phase
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: problem-first-vs-instruction-first
+  kind: between-groups
+  index_arm:
+  - pf-pairs
+  - pf-alone
+  reference_arm:
+  - di-pairs
+  - di-alone
+  description: Problem before the lesson against the lesson first, over pairs and alone.
+- id: pf-pairs-vs-alone
+  kind: between-groups
+  index_arm: pf-pairs
+  reference_arm: pf-alone
+  description: Trying the problem in pairs against alone, both before the lesson.
+observations:
+- id: conceptual-timing
+  sample:
+    value: 228
+    unit: participants
+  comparison_ref: problem-first-vs-instruction-first
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.005
+    p_value: '0.32'
+    statistic: F(1, 224) = 1.01
+    model: Two-factor ANOVA (timing of instruction x social form)
+    descriptives: 'Printed 95% CIs: problem first [9.75, 11.5], instruction first [9.78, 11.91]'
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: neither for the timing of instruction (F[1, 224] = 1.01, p = 0.32, ηp² = 0.005
+  source_location: Results; Table 1
+- id: conceptual-pairs-vs-alone
+  sample:
+    value: 123
+    unit: participants
+  comparison_ref: pf-pairs-vs-alone
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.005
+    p_value: '0.28'
+    statistic: F(1, 224) = 1.16
+    model: A priori contrast in the same ANOVA
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 123 is the sum of the two group sizes in Table 1; the contrast uses the error term of all
+    228 students.
+  source_quote: there was no significant benefit of working collaboratively as compared with working individually
+    during the problem-solving phase of PF
+  source_location: Results; Table 1
+- id: mean-pf-pairs
+  sample:
+    value: 74
+    unit: participants
+  arm_ref: pf-pairs
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: mean
+    estimate: 10.31
+    sd: 2.45
+    unit: points out of 18
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Prerequisite prior knowledge at pretest and target conceptual knowledge at posttest
+  source_location: Table 1
+- id: mean-pf-alone
+  sample:
+    value: 49
+    unit: participants
+  arm_ref: pf-alone
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: mean
+    estimate: 10.8
+    sd: 2.41
+    unit: points out of 18
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Prerequisite prior knowledge at pretest and target conceptual knowledge at posttest
+  source_location: Table 1
+- id: mean-di-pairs
+  sample:
+    value: 57
+    unit: participants
+  arm_ref: di-pairs
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: mean
+    estimate: 10.5
+    sd: 2.73
+    unit: points out of 18
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Prerequisite prior knowledge at pretest and target conceptual knowledge at posttest
+  source_location: Table 1
+- id: mean-di-alone
+  sample:
+    value: 48
+    unit: participants
+  arm_ref: di-alone
+  outcome:
+    construct: Conceptual knowledge of fraction equivalence
+    source_language: conceptual knowledge
+    measure: 'six items: one multiple-choice item with a drawing and five story problems with explanations'
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after both learning phases; the article gives no gap
+  result:
+    measure_type: mean
+    estimate: 11.28
+    sd: 2.15
+    unit: points out of 18
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: Prerequisite prior knowledge at pretest and target conceptual knowledge at posttest
+  source_location: Table 1
+not_yet_extracted:
+- 'Social form over both timings: F(1, 224) = 3.36, p = 0.06, partial eta squared 0.016; interaction not significant.'
+- Number of solution ideas, pairs against alone (Table 2), not significant.
+- Coding of the pairs' talk and its correlations with ideas and scores (Table 3).

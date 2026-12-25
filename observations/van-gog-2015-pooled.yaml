@@ -1,0 +1,146 @@
+# van Gog et al. (2015): the paper's own pooling of its eight delayed comparisons of testing with restudy.
+# 
+# It overlaps with van-gog-2015-exp3 and van-gog-2015-exp4, which are three of the eight comparisons. Never add them together.
+
+schema_version: 2
+
+study:
+  key: van-gog-2015-pooled
+  citation: van Gog, T., Kester, L., Dirkx, K., Hoogerheide, V., Boerboom, J., & Verkoeijen, P. P. J. L. (2015).
+    Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy.
+    Educational Psychology Review, 27, 265–289.
+  doi: 10.1007/s10648-015-9297-3
+  design:
+    family: other
+    design_detail: Small random-effects meta-analysis, by the authors, of the eight comparisons in their own four
+      experiments (recall condition of Experiment 1 left out).
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: small-scale-meta-analysis-testing-restudy-imprecise
+  bearing: supports
+  anchor: tamara-van-gog-liesbeth-kester-kim-dirkx-vincent-hoogerheide-joris-boerboom-peter-p-j-l-verkoeijen-2015
+
+evidence_base:
+  unit: participants
+  size:
+    value: 353
+    unit: participants
+  additional_sizes:
+  - value: 8
+    unit: comparisons
+    note: from four experiments
+  population:
+    description: Dutch and Belgian university students, and Dutch vocational students in Experiment 4.
+  context:
+    setting: Four experiments on learning to solve problems from worked examples
+  arms:
+  - id: testing
+    description: Solving problems after studying worked examples, without feedback.
+    size:
+      value: 173
+      unit: participants
+    elements:
+    - term: retrieval practice
+      anchors:
+      - elements/retrieval-practice
+  - id: restudy
+    description: Studying worked examples only.
+    size:
+      value: 180
+      unit: participants
+
+comparisons:
+- id: testing-vs-restudy
+  kind: between-groups
+  index_arm: testing
+  reference_arm: restudy
+  description: Testing against restudy, pooled over eight comparisons.
+
+observations:
+- id: pooled-difference
+  sample:
+    value: 353
+    unit: participants
+  comparison_ref: testing-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Problem solving after a delay
+    source_language: final delayed test performance
+    measure: each experiment’s delayed test
+    scale: percent of points
+  time: &id001
+    label: test one week later
+    offset:
+      value: 1
+      unit: weeks
+      from: learning session
+  result:
+    measure_type: mean_difference
+    estimate: 5.836
+    unit: percentage points
+    ci_lower: -0.619
+    ci_upper: 12.292
+    interval_type: confidence
+    p_value: '0.076'
+    k:
+      value: 8
+      unit: comparisons
+    heterogeneity:
+      statistic: Q
+      value: 2.393
+      interpretation: p = 0.935
+    note: The paper also prints d = 0.19.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: mean testing–restudy difference=5.836, 95 % CI [−0.619; 12.292], d=0.19
+  source_location: Small-scale Meta-analysis (p. 282)
+- id: pooled-d
+  sample:
+    value: 353
+    unit: participants
+  comparison_ref: testing-vs-restudy
+  outcome:
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    construct: Problem solving after a delay
+    source_language: final delayed test performance
+    measure: each experiment’s delayed test
+    scale: percent of points
+  time: *id001
+  result:
+    measure_type: cohens_d
+    estimate: 0.19
+    p_value: '0.076'
+    k:
+      value: 8
+      unit: comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: d=0.19, but this difference was not statistically significant (p=0.076) in a two-tailed test
+  source_location: Small-scale Meta-analysis (p. 282)
