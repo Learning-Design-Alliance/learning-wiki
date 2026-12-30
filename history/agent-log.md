@@ -5,6 +5,11 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-30 · Figures a model read out of published articles have a basis in the research layer
+
+- A release may now declare an analysis with `ai_processing: true` when its inputs are results of groups taken from published articles (maintainer approved, 2026-12-30). Nobody's data is processed, so there is nobody to disclose it to, and the check had no way to say so.
+- It is narrow: declared on the dataset, never the protocol; `aggregate` only; no result of a single person; a column naming each row's article and one naming its page or table; and a sentence saying that a model read them. One table of learners' records among the inputs brings the ordinary rule back. `research/SCHEMA.md`, "Figures read out of published articles"; `scripts/test_published_group_results.py` breaks each condition in turn, in CI.
+
 ## 2026-12-25 · "Compared with" on retrieval practice, productive failure and flipped learning
 
 - Three more pages now show, study by study, which of two designs did better, for whom and when it was tested (maintainer approved, 2026-12-24; method in `eval/compared-with/`): 51 rows from 30 studies. One agent wrote each section and another

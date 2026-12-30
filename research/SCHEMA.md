@@ -512,6 +512,11 @@ datasets:
     identifiability:           # required
     access:                    # required — raw | derived | published
     derived_from: [dataset ids]
+    published_group_results:   # only for figures read out of published articles
+      individual_records: false
+      article_column:          # the column naming each row's article
+      place_column:            # the column naming its page, table or figure
+      ai_reading:              # that a model read the articles, and how it was checked
 
 analyses:
   - id: title:
@@ -683,6 +688,31 @@ other basis is — it names an instrument nothing reads, which is how a record
 starts looking more governed than it is. So `lazuli-platform-telemetry`, which collects
 `pseudonymised` data, **cannot reach this path however its consent block is
 written** — and check 3 independently refuses any release naming it.
+
+### Figures read out of published articles
+
+A model that reads published articles and writes down their results for groups
+(means, effect sizes, counts) has processed no participant's data. There is nobody
+whose disclosure could be at issue, and check 2 lets such an analysis pass
+(maintainer, 2026-12-30). The dataset says so itself:
+
+```yaml
+identifiability: aggregate
+published_group_results:
+  individual_records: false
+  article_column: doi
+  place_column: table_or_page
+  ai_reading: >-
+    An AI session read the articles and copied these figures; a second session
+    read a third of them again.
+```
+
+It holds only when every input of the analysis is such a table, or has no
+participants at all. It belongs to one dataset and changes nothing about the
+protocol, so learners' records in the same release stay under the ordinary rule. A
+study that reports each participant (a single-case design) does not qualify. The
+check reads what the release declares: that every row really names its article
+and place is for whoever audits the release.
 
 ### One value, several instruments
 
