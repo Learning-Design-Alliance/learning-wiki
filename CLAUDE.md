@@ -77,6 +77,9 @@ work is done, not that the check is broken.
   instruments"), mutation list — now six, all of which must break the benchmark
   release — in the fixture header at
   `research/protocols/example-open-corpus-secondary-use/1.0.0.yaml`.
+- **`published_group_results` on a dataset is the only other relaxation of the AI-processing check, and stays as
+  narrow as it is** (maintainer, 2026-12-30): results of groups from published articles, each row with its article and
+  place, and the release says a model read them. Never results of single persons, never on a protocol.
 - **`scripts/find_title_duplicates.py` lists only pairs no judge has decided** (2026-10-20). A pair
   two models judged different (`eval/duplicates/<kind>.ndjson`, `eval/claim-merges/decisions.ndjson`, both committed)
   is not listed again; `--include-judged` shows them. Every batch judges its new pairs, so the

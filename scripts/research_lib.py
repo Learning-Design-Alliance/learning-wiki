@@ -229,6 +229,23 @@ PROCESSING_BASES = {
 # written — which is the property to preserve if this is ever changed again.
 LICENCE_IDENTIFIABILITY = {"deidentified", "aggregate"}
 
+# PUBLISHED GROUP RESULTS: a table of figures taken from published articles
+# (a mean, an effect size, a count for a group), read out by a model. Approved
+# by the maintainer on 2026-12-30. There is nobody to disclose anything to: the
+# articles are public and give results for groups. The exception belongs to ONE
+# DATASET, never to a protocol, so it cannot spread to a release's other data,
+# and all of these are required together:
+#
+#   1. `identifiability: aggregate`. Never a record of one person, which rules
+#      out single-case studies that report each participant.
+#   2. `individual_records: false`, said outright.
+#   3. `article_column` and `place_column`: the columns holding, for every row,
+#      the article and the page, table or figure the figure came from.
+#   4. `ai_reading`: a sentence in the release saying that a model read the
+#      articles, and how its reading was checked or that it was not.
+PUBLISHED_RESULTS_KEYS = {"individual_records", "article_column", "place_column",
+                          "ai_reading"}
+
 #: `additional_bases` accepts one value the top-level `basis` does not. A
 #: protocol covering simulated participants governs a source with no instrument
 #: at all, and `not-established` would be wrong — nothing is unestablished,
@@ -1451,6 +1468,33 @@ def validate_release(rec, rid, version) -> list:
     return issues
 
 
+def _published_results_problems(d) -> list[str]:
+    """What keeps a dataset from being published group results ([] when it is).
+
+    See PUBLISHED_RESULTS_KEYS. Read twice: to report a block that is wrong,
+    and to decide whether an analysis may rest on it."""
+    block = d.get("published_group_results") if isinstance(d, dict) else None
+    if not isinstance(block, dict):
+        return ["must be a mapping with individual_records, article_column, "
+                "place_column and ai_reading"]
+    out = []
+    if d.get("identifiability") != "aggregate":
+        out.append(f"the dataset's identifiability is {d.get('identifiability')!r}; only "
+                   f"'aggregate' (results of groups) can be published group results")
+    if block.get("individual_records") is not False:
+        out.append("individual_records must be false: a table holding a result of one "
+                   "person needs the ordinary basis for AI processing")
+    for f in ("article_column", "place_column", "ai_reading"):
+        if not isinstance(block.get(f), str) or not block[f].strip():
+            out.append(f"{f} is required")
+    if block.get("article_column") and block.get("article_column") == block.get("place_column"):
+        out.append("article_column and place_column name the same column; every row "
+                   "needs both the article and the place in it")
+    for f in sorted(set(block) - PUBLISHED_RESULTS_KEYS, key=str):
+        out.append(f"unknown field {f!r}")
+    return out
+
+
 def _validate_datasets(datasets, key, issues):
     """Identifiers, metadata and hashes — never the data.
 
@@ -1485,6 +1529,9 @@ def _validate_datasets(datasets, key, issues):
         _enum(issues, w, d.get("identifiability"), IDENTIFIABILITY,
               "identifiability", required=True)
         _enum(issues, w, d.get("access"), set(ACCESS_CLASSES), "access", required=True)
+        if "published_group_results" in d:
+            for problem in _published_results_problems(d):
+                _err(issues, f"{w}.published_group_results", problem)
         loc = d.get("location")
         if not isinstance(loc, dict):
             _err(issues, w, "location: {kind, ref} is required — where this actually is")
@@ -1997,7 +2044,12 @@ def check_release_against_protocol(rel, rel_key, protocol, issues):
         if consent.get("ai_processing_disclosed") is True or licence_basis:
             continue
         inputs = [by_id.get(x) for x in (a.get("inputs") or [])]
-        if inputs and all(isinstance(d, dict) and d.get("identifiability") == "not-applicable"
+        # A FOURTH CASE: figures for groups, taken from published articles. See
+        # PUBLISHED_RESULTS_KEYS. Every input has to be one of the two kinds: one
+        # table of learners' records among them and the ordinary rule applies.
+        if inputs and all(isinstance(d, dict)
+                          and (d.get("identifiability") == "not-applicable"
+                               or not _published_results_problems(d))
                           for d in inputs):
             continue
         if consent.get("basis") in INSTRUMENT_BASES:
