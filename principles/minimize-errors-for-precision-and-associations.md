@@ -18,7 +18,7 @@ sources:
 # Teach response precision and new associations with minimal errors, using mediators and stimulus fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (11 for, 11 mixed) · 40 studies (20 causal, 9 review, 5 quant-synthesis, 5 theoretical, 1 associational), `q1`–`q4` · 14 of 40 report an effect size · 13 claims rest on one study
+> **Evidence** · 23 claims (11 for, 12 mixed) · 41 studies (21 causal, 9 review, 5 quant-synthesis, 5 theoretical, 1 associational), `q1`–`q4` · 14 of 41 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,7 @@ End-of-practice accuracy, unaided performance at a delay, transfer to new items 
 - [Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors](../claims/response-errors-not-needed-procedural-learning.md) [+W]
 - [Learning from failures is much weaker than learning from successes for LCM items](../claims/weak-failure-learning-lcm.md) [+W]
 - [Imagery instructions selectively increase the effectiveness of imaginal mediators but not of other mediator types](../claims/imagery-instructions-selectively-increase-imaginal-effectiveness.md) [~W]
+- [Children who collapsed after failure kept up their math performance once they were taught to blame lack of effort, while children given only success did not](../claims/teaching-children-to-credit-effort-stops-collapse-after-failure.md) [~M] — children trained without failure still fell apart when they met it
 
 ## Related Principles
 - [Guided Practice](guided-practice.md): the practice phase after a model, for structured tasks generally

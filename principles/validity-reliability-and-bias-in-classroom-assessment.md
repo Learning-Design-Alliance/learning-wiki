@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 659 claims (330 for, 295 mixed, 34 against) · 470 studies (153 associational, 106 design, 87 causal, 60 review, 37 theoretical, 21 quant-synthesis, 6 qualitative), `q1`–`q4` · 52 of 470 report an effect size · 643 claims rest on one study
+> **Evidence** · 667 claims (337 for, 296 mixed, 34 against) · 476 studies (154 associational, 106 design, 90 causal, 61 review, 38 theoretical, 21 quant-synthesis, 6 qualitative), `q1`–`q4` · 53 of 476 report an effect size · 651 claims rest on one study
 
 ## Conditional relationship
 
@@ -747,6 +747,14 @@ Content validity, construct validity, criterion validity, consistency across occ
 - [In a between-candidates OSCE study, tablet-based ratings produced higher average total scores than scan-sheet ratings](../claims/tablet-higher-scores-between-candidates-osce.md) [~W]
 - [Unproctored online exams show greater dispersion of results than proctored online exams](../claims/unproctored-online-exams-greater-dispersion.md) [~W]
 - [HFPS performance-assessment tools whose scores were compared only with paper-and-pencil test scores fared poorly in validity, while comparisons including both higher-level cognitive and technical skills showed improved agreement](../claims/pencil-paper-comparisons-hfps-fare-poorly.md) [~W]
+- [Students who are not motivated to try on a low-stakes test score substantially lower, so the score may understate what they know](../claims/low-motivation-low-stakes-tests-substantially-lowers-scores.md) [+M] — a low score on a test that does not count may be low effort
+- [Students score 0.41 to 0.50 standard deviations higher on state tests when the result counts for them than comparable students do when it does not](../claims/accountability-tests-higher-scores-when-stakes-for-student.md) [+M] — comparable students score lower when nothing rides on the result
+- [In Israeli middle schools and in PISA 2015, engagement with the test can account for more than half of the score gap that low-stakes tests show between majority and minority groups](../claims/test-engagement-explains-over-half-of-low-stakes-gap-israel.md) [+M] — check engagement before comparing groups on a test that does not count
+- [A passing score supports a decision only if it matches the performance standard it stands for and that standard is reasonable for the decision](../claims/passing-score-needs-link-to-standard-and-reasonable-standard.md) [+W] — applies to mastery thresholds as well as exams
+- [Engineering students decide about cheating on homework and on exams differently, and what predicts exam cheating explains much less of homework cheating](../claims/homework-and-exam-cheating-have-different-predictors.md) [+M] — homework and exams need different safeguards
+- [Engineering students who hold that cheating is wrong whatever the circumstances cheat less on exams and homework, and those who would cheat to relieve stress cheat more on both](../claims/belief-cheating-always-wrong-predicts-less-cheating.md) [~M] — conviction and stress go with cheating of both kinds; the survey cannot say which comes first
+- [Physics students who copy online homework fall behind over the semester on exam problems of the same analytic kind, but not on conceptual tests](../claims/copying-homework-goes-with-exam-decline-on-analytic-problems.md) [+M] — a homework score can hide a missing skill
+- [After a physics course changed its format and teaching to discourage copying, copied online homework fell from about 11% of problems to under 3% and fewer students failed](../claims/course-changes-cut-homework-copying-from-11-to-3-percent.md) [+W] — copying fell after a redesign; no comparison group is reported
 
 ## Related Principles
 - [Criterion- and Norm-Referenced Testing](criterion-and-norm-referenced-testing.md) — validity and reliability apply to standardized as well as teacher-made assessments, with additional considerations

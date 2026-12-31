@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 132 claims (63 for, 60 mixed, 9 against) · 128 studies (47 causal, 16 review, 16 associational, 15 quant-synthesis, 15 theoretical, 13 qualitative, 6 design), `q1`–`q4` · 32 of 128 report an effect size · 120 claims rest on one study
+> **Evidence** · 134 claims (64 for, 61 mixed, 9 against) · 130 studies (48 causal, 16 review, 16 associational, 15 quant-synthesis, 15 theoretical, 14 qualitative, 6 design), `q1`–`q4` · 32 of 130 report an effect size · 122 claims rest on one study
 
 ## Conditional relationship
 
@@ -237,6 +237,8 @@ Group performance during the task, individual understanding straight after it, d
 - [A collaboration script increases references to CRM heuristics in collaborative elaboration during simulation-based training](../claims/collaboration-script-increases-collaborative-crm-content.md) [+W]
 - [In the procedural instructional condition, neither collaborative nor individual students showed learning gains, and no gain difference emerged between conditions](../claims/procedural-condition-no-learning-gains.md) [-W]
 - [A collaboration script during observational phases of simulation-based training increases medical students' individual elaboration of CRM heuristics](../claims/collaboration-script-increases-individual-crm-elaboration.md) [+W]
+- [One round of group discussion was enough to improve people's own later numerical estimates, and going on meeting as a group added no reliable further gain](../claims/one-group-discussion-enough-for-lasting-gain-in-individual-estimates.md) [+M]
+- [In one episode of a problem-based medical tutorial, a student's two explanations of a case were each kept or dropped through the group's talk, by silence, laughter, questions and evidence, not by a ruling from the tutor](../claims/pbl-group-decides-a-students-theory-through-talk.md) [~W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — structured talk is one of the main mechanisms through which collaborative learning produces understanding

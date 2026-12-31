@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (129 show a difference, 70 mixed, 36 no difference) · 108 studies (42 associational, 36 causal, 14 review, 11 quant-synthesis, 4 theoretical, 1 qualitative), `q1`–`q4` · 38 of 108 report an effect size · 231 claims rest on one study
+> **Evidence** · 237 claims (130 show a difference, 71 mixed, 36 no difference) · 110 studies (43 associational, 37 causal, 14 review, 11 quant-synthesis, 4 theoretical, 1 qualitative), `q1`–`q4` · 38 of 110 report an effect size · 233 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -270,6 +270,8 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [A brief web message about underestimating how hard goals are went with less self-reported interest-based studying only among undergraduates low in both prior grades and mastery goals, not among the mastery-oriented students it was meant for](../claims/gd-three-way-interaction-low-mastery.md) [~W] — an instructional effect differs with it
 - [Approaches-only and combined conditions did not significantly affect pre-service teachers' intended mastery or performance approaches to instruction](../claims/approaches-intervention-no-effect-instructional-approaches.md) [-M] — measured as an outcome of the instruction studied
 - [Congruent-worlds (Type I) students include both high achievers and low achievers whose modest goals are supported across worlds](../claims/congruent-worlds-include-low-achievers.md) [~M] — learners who differ on it differ in outcomes
+- [When one goal is framed as avoiding a loss and another as earning a gain, progress on the loss-framed goal steers people's time more](../claims/loss-framed-goal-draws-more-time-than-gain-framed-goal.md) [~M] — framing, not the learner's own orientation
+- [In Korean high school girls, explanations for success and failure and task value are specific to a subject, while performance goals carry over strongly from one subject to another](../claims/some-motivational-beliefs-carry-across-subjects-more-than-others.md) [+M] — performance goals carry across subjects
 
 ## Related Learner Variables
 

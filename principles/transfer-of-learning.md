@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (32 for, 16 mixed, 1 against) · 64 studies (30 causal, 14 review, 9 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 17 of 64 report an effect size · 41 claims rest on one study
+> **Evidence** · 51 claims (32 for, 18 mixed, 1 against) · 66 studies (32 causal, 14 review, 9 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 17 of 66 report an effect size · 43 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,6 +167,8 @@ Recall of the taught items, near transfer, far transfer, delayed transfer and us
 - [Near-transfer effects on tasks similar or identical to trained tasks are large and maintained at follow-up, but smaller with treated controls](../claims/wm-training-near-transfer-large-maintained.md) [+W]
 - [Novices rarely spontaneously compare cases that lack surface similarity, even when the cases are presented in immediate succession](../claims/novices-rarely-spontaneously-compare.md) [+W]
 - [The size of near-transfer effects is a function of transfer distance: nearest-transfer effects exceed less-near-transfer effects](../claims/wm-training-transfer-distance-moderates-near-transfer.md) [~W]
+- [Learning foreign-language word pairs in one direction carried over only partly to the other direction, whichever came first](../claims/learning-word-translations-in-one-direction-partly-carries-to-the-other.md) [~M]
+- [Quizzing college students on textbook definitions improved their recall of the definitions two days later, but helped them apply the ideas to new cases only sometimes](../claims/quizzing-textbook-definitions-helped-definitions-more-than-new-applications.md) [~M]
 
 ## Related Principles
 - [Experiential Learning](experiential-learning.md)

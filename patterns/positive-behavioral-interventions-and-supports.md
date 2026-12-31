@@ -15,7 +15,7 @@ grain_size: program, school
 # Positive Behavioral Interventions And Supports
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 53 claims (37 for, 13 mixed, 3 against) · 39 studies (21 causal, 7 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 11 of 39 report an effect size · 46 claims rest on one study
+> **Evidence** · 53 claims (37 for, 13 mixed, 3 against) · 40 studies (21 causal, 8 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 46 claims rest on one study
 
 ## Description and scope
 

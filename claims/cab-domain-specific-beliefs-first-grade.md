@@ -18,16 +18,26 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: eccles-1993
+    resource: "https://doi.org/10.2307/1131221"
+    title: "Eccles, J., Wigfield, A., Harold, R. D., & Blumenfeld, P. (1993). Age and gender differences in children's self- and task perceptions during elementary school. *Child Development, 64*(3), 830–847. [doi:10.2307/1131221](https://doi.org/10.2307/1131221)"
+    author: "Eccles, J., Wigfield, A., Harold, R. D., & Blumenfeld, P."
+    q: 2
+    i: "?"
+    n: 865
+    kind: associational
+    rigour: "?"
 ---
 
 # Children's ability self-concepts and subjective task values are domain-specific and differentiated from first grade, with gender differences in math fading over time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 2 studies · 1 review `r2`, 1 associational `r?` · `q2`–`q3` · n=865
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the CAB cohort-sequential study, children's SCAs and STVs were differentiated from each other and formed distinct factors in each domain from first grade, becoming more strongly differentiated with age; math gender differences disappeared over time. [→ Jacquelynne S. Eccles · Allan Wigfield 2024](#jacquelynne-s-eccles-allan-wigfield-2024)
+`q2 i?` In the original survey, even first graders held different beliefs about each activity, and competence beliefs were distinct from values. [→ Eccles 1993](#eccles-1993)
 
 ## Evidence
 
@@ -40,6 +50,16 @@ Jacquelynne S. Eccles · Allan Wigfield. (2024). The Development, Testing, and R
 The Childhood and Beyond cohort-sequential study measured children yearly from first, second, and fourth grades into adulthood (sample 95% white). Children had no general cross-domain belief; anxieties did not differentiate by domain, and math gender differences disappeared over time.
 
 > "The key findings of this study were (1) children's SCAs and STVs were differentiated from each other in the first grade and become more strongly differentiated with age (Eccles et al., 1993); (2) children's SCAs and STVs formed distinct factors in each domain."
+
+### Eccles 1993
+
+Eccles, J., Wigfield, A., Harold, R. D., & Blumenfeld, P. (1993). Age and gender differences in children's self- and task perceptions during elementary school. *Child Development, 64*(3), 830–847. [doi:10.2307/1131221](https://doi.org/10.2307/1131221)
+
+`q2 · questionnaire survey of three grades at one time` · `i? · no effect size in what was read` · `n=865` · `associational · r?`
+
+Read from the published abstract, not the full text. This is the first report of the study the review above describes. 865 first, second and fourth graders (ages 7 to 10) rated their competence in, and valuing of, math, reading, sports and instrumental music. Factor analyses showed that even the first graders had different beliefs about different activities, and that beliefs about competence and about value were separate. Boys had more positive competence beliefs in mathematics.
+
+> "Factor analyses showed that even the first graders had differentiated self-beliefs for the various activities."
 
 ## Discussion
 

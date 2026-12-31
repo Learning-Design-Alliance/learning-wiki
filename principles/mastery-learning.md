@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 55 claims (27 for, 25 mixed, 3 against) · 55 studies (24 causal, 9 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 55 report an effect size · 43 claims rest on one study
+> **Evidence** · 57 claims (28 for, 26 mixed, 3 against) · 56 studies (25 causal, 9 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 56 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -138,6 +138,8 @@ Unit-check success, course-examination performance, delayed retention, transfer 
 - [Seventh graders required to restudy missed quiz items reach higher chapter scores than classmates who are quizzed without feedback or restudy](../claims/mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) [+W]
 - [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](../claims/mastery-learning-more-items-per-hour-sailing-seventh-grade.md) [+W]
 - [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](../claims/mastery-learning-retention-decline-circle-geometry.md) [~M]
+- [In a programmed lesson on adding integers, four or five times as many practice problems and fuller step-by-step guidance made no difference to adding integers or to new problems, and helped only together on the harder task of building the definition](../claims/more-examples-and-guidance-mattered-little-beside-component-skills.md) [~M]
+- [After a four-day programmed lesson on adding integers, seventh graders' earlier mathematics grades hardly predicted their scores, while the number of component skills they had mastered did](../claims/after-a-programmed-lesson-grades-no-longer-predicted-success.md) [+W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md)

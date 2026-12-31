@@ -90,6 +90,28 @@ History, political theory and a critical reading of educational writing. Tuck an
 
 - A faculty renames its 'decolonized syllabus' project 'reading-list revision', and opens a separate conversation with the local Nation about use of campus land
 
+## Works named and not summarized
+
+The wiki links to these works and has taken nothing from them, because the communities concerned have not been asked.
+
+- [Decolonizing Methodologies](decolonizing-methodologies-smith.md)
+- [Red Pedagogy](red-pedagogy-grande.md)
+- [Indigenous Knowledge Systems and Alaska Native Ways of Knowing](indigenous-knowledge-systems-alaska-native-ways-of-knowing.md)
+- [Toward a Tribal Critical Race Theory in Education](tribal-critical-race-theory-brayboy.md)
+- [Culturally Responsive Schooling for Indigenous Youth](culturally-responsive-schooling-indigenous-youth-review.md)
+- [Power and Place: Indian Education in America](power-and-place-indian-education-in-america.md)
+- [Indian Subjects: Hemispheric Perspectives on the History of Indigenous Education](indian-subjects-hemispheric-perspectives.md)
+- [Postsecondary Education for American Indian and Alaska Natives](postsecondary-education-american-indian-alaska-natives.md)
+- [Indigenous Knowledges and the Story of the Bean](indigenous-knowledges-story-of-the-bean.md)
+- [Indigenous Storywork](indigenous-storywork-archibald.md)
+- [Look to the Mountain: An Ecology of Indigenous Education](look-to-the-mountain-cajete.md)
+- [They Called It Prairie Light: The Story of Chilocco Indian School](they-called-it-prairie-light-lomawaima.md)
+- [Critical Culturally Sustaining/Revitalizing Pedagogy and Indigenous Education Sovereignty](critical-culturally-sustaining-revitalizing-pedagogy.md)
+- [Braiding Sweetgrass](braiding-sweetgrass-kimmerer.md)
+- [Handbook of Critical and Indigenous Methodologies](handbook-of-critical-and-indigenous-methodologies.md)
+- [Jagged Worldviews Colliding](jagged-worldviews-colliding-little-bear.md)
+- [The Problem of Indian Administration](problem-of-indian-administration-meriam-report.md)
+
 ## Key Sources
 - Tuck, E., & Yang, K. W. (2012). Decolonization is not a metaphor. *Decolonization: Indigeneity, Education & Society, 1*(1), 1-40. [jps.library.utoronto.ca](https://jps.library.utoronto.ca/index.php/des/article/view/18630) (abstract read)
 - Wolfe, P. (2006). Settler colonialism and the elimination of the native. *Journal of Genocide Research, 8*(4), 387-409. [doi:10.1080/14623520601056240](https://doi.org/10.1080/14623520601056240) (publisher's extract read)

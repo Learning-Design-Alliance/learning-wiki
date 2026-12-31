@@ -730,3 +730,9 @@ def link_needs_angle_brackets(dest: str) -> bool:
     """A destination containing parens must use the <...> form (or be
     percent-encoded) to survive markdown parsing."""
     return ("(" in dest or ")" in dest) and not dest.startswith("<")
+
+
+def is_named_only(text: str) -> bool:
+    """A page that names a work and links to it, and says the wiki takes nothing from it (`named_only: true`; maintainer,
+    2026-12-31: works of Indigenous knowledge). No tool may link claims to it, summarise it or offer it as guidance."""
+    return bool(re.search(r"^named_only: true$", text.split("\n---", 1)[0], re.M))

@@ -68,7 +68,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 80 claims (49 for, 30 mixed, 1 against) · 85 studies (50 causal, 14 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 19 of 85 report an effect size · 66 claims rest on one study
+> **Evidence** · 85 claims (52 for, 31 mixed, 2 against) · 91 studies (55 causal, 14 review, 11 theoretical, 4 quant-synthesis, 4 associational, 2 design, 1 qualitative), `q1`–`q4` · 19 of 91 report an effect size · 70 claims rest on one study
 
 ## Conditional relationship
 
@@ -257,6 +257,11 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [Step-by-step teaching improves work attitude, team spirit and analytical ability, but not expression or communication skills, in postgraduate reproductive ultrasound trainees](../claims/sbs-mixed-effects-clinical-competence-subdomains.md) [~W]
 - [The second series of the DL-first group had significantly shorter mean intubation time than the first series of the VL-first group, but the first series of the DL-first group did not differ from the second series of the VL-first group](../claims/dl-first-second-series-faster-than-vl-first-first-series.md) [~W]
 - [The first skip problem gave novice programmers the most difficulty in Experiment 1, where task order was fixed; with order varied in Experiment 2, no task was harder than another](../claims/skip-eject-dimension-novice-difficulty.md) [+W]
+- [Pass-fail patterns on subordinate learning-set tasks conform to the predicted hierarchical relationships among learning sets](../claims/learning-set-pass-fail-patterns-hierarchical.md) [+W]
+- [Sixth graders learned to simplify algebraic expressions better, and kept it better, when multiplying terms was taught before adding them than when it was taught in the usual order](../claims/multiplying-before-adding-algebraic-terms-improved-learning.md) [+M]
+- [Whether preschoolers were taught letter names or letter sounds first made no overall difference to what they learned; sounds first did better only in the simplest kind of lesson](../claims/letter-sounds-first-or-names-first-made-no-overall-difference.md) [~M]
+- [Learners of English as a second language used new sentence structures more accurately when these were taught in the order learners usually acquire them than when they were taught in the reverse order](../claims/teaching-english-syntax-in-developmental-order-gave-higher-accuracy.md) [+M]
+- [Learning an easy way of doing a computer editing task first made it harder to pick up a more efficient way later: it helped weak performers but left fewer high performers](../claims/easy-method-first-hinders-learning-a-better-one.md) [-M]
 
 ## Related Principles
 

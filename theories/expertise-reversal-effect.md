@@ -13,7 +13,7 @@ generated:
 # Expertise Reversal Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 28 claims (21 for, 5 mixed, 2 against) · 30 studies (15 causal, 9 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 7 of 30 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (21 for, 5 mixed, 3 against) · 31 studies (16 causal, 9 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 7 of 31 report an effect size · 25 claims rest on one study
 
 ## Description
 The expertise reversal effect is the idea that instructional guidance that helps novices can become redundant or counterproductive as learner expertise increases.
@@ -48,6 +48,7 @@ The expertise reversal effect is the idea that instructional guidance that helps
 - [In one pre-post study with no comparison group, the gap between students with low and high pre-test scores narrowed from pre-test to post-test, and the two groups no longer differed at a three-week delay test](../claims/worked-example-larger-effect-low-ability-students.md) [+W] — attached 2026-12-24 from Adeniji et al. (2023), which proposed "Expertise reversal effect: instructional guidance that helps novices becomes less effective and eventually counterproductive as learners gain expertise".
 - [Propositional knowledge showed a prior knowledge main effect but no instructional method × prior knowledge interaction](../claims/no-expertise-reversal-propositional-knowledge.md) [-W]
 - [In Experiment 1, no significant three-way interaction among instruction, phase, and element interactivity was obtained, with a negligible effect size and low statistical power.](../claims/exp1-null-three-way-interaction.md) [~W]
+- [Third graders who knew little multiplication did better after working out answers than after reading them from a calculator, and the advantage shrank as prior knowledge rose](../claims/generating-multiplication-answers-helped-low-knowledge-third-graders.md) [-W]
 
 ## The evidence by question
 - *For whom: does support that helps novices stop helping as task-specific expertise grows?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [+S]

@@ -19,7 +19,7 @@ sources:
 # Free-Choice Learning Environment Design
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (9 for, 11 mixed, 1 against) · 23 studies (7 causal, 6 review, 4 theoretical, 3 qualitative, 2 quant-synthesis, 1 design), `q1`–`q4` · 3 of 23 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (9 for, 11 mixed, 1 against) · 24 studies (7 causal, 6 review, 4 theoretical, 3 quant-synthesis, 3 qualitative, 1 design), `q1`–`q4` · 3 of 24 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

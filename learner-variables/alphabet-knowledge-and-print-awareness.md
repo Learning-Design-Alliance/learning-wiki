@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 110 claims (64 show a difference, 20 mixed, 26 no difference) · 67 studies (45 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 33 of 67 report an effect size · 107 claims rest on one study
+> **Evidence** · 112 claims (65 show a difference, 21 mixed, 26 no difference) · 68 studies (46 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 34 of 68 report an effect size · 109 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -150,6 +150,8 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [In a study of a six-week cursive letter programme, handwriting, tapping and control groups did not differ significantly over time in phonological awareness, capital letter knowledge, letter writing or fine motor skills](../claims/cursive-letter-programme-no-effect-phonological-awareness-writing-motor.md) [-W] — measured as an outcome of the instruction studied
 - [Portuguese preschoolers in a six-week cursive letter programme gained more cursive letter knowledge than children in their usual kindergarten routine](../claims/cursive-letter-programme-preschool-letter-knowledge-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Preschoolers in a six-week cursive letter programme gained more in concepts about print than children in their usual kindergarten routine](../claims/cursive-letter-programme-preschool-print-concepts-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Native English-speaking preschoolers learned letter names and sounds better from plain practice linking each letter to its label than from lessons that spent part of the time on writing the letter or watching the mouth; for children learning English as a second language no difference was found among the three](../claims/plain-letter-label-practice-beat-added-writing-or-mouth-cues-native-english-preschoolers.md) [+M]
+- [Whether preschoolers were taught letter names or letter sounds first made no overall difference to what they learned; sounds first did better only in the simplest kind of lesson](../claims/letter-sounds-first-or-names-first-made-no-overall-difference.md) [~M]
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

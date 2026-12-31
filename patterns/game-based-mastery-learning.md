@@ -16,7 +16,7 @@ grain_size: lesson
 # Game-Based Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (19 for, 15 mixed, 1 against) · 47 studies (20 causal, 12 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 2 design), `q1`–`q4` · 10 of 47 report an effect size · 25 claims rest on one study
+> **Evidence** · 35 claims (19 for, 15 mixed, 1 against) · 48 studies (20 causal, 12 review, 9 quant-synthesis, 3 theoretical, 2 qualitative, 2 design), `q1`–`q4` · 10 of 48 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

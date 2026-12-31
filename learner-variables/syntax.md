@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 109 claims (74 show a difference, 15 mixed, 20 no difference) · 85 studies (54 causal, 10 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 9 of 85 report an effect size · 106 claims rest on one study
+> **Evidence** · 110 claims (75 show a difference, 15 mixed, 20 no difference) · 86 studies (55 causal, 10 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 9 of 86 report an effect size · 107 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -146,6 +146,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [First graders with developmental language disorder spoke in slightly longer sentences when paired with a typically developing classmate](../claims/dld-children-longer-sentences-in-mixed-pairs.md) [+M] — measured as an outcome of the instruction studied
 - [Seventh-grade students in Iraq taught an Arabic grammar unit with a computerized program scored higher on a grammar test than non-randomised classmates taught the usual way](../claims/computerized-program-arabic-grammar-achievement-iraq.md) [+W] — measured as an outcome of the instruction studied
 - [Mere exposure to exemplars of a synthetic grammar makes learners sensitive to its constraints without being told the stimuli are rule-governed](../claims/implicit-grammar-structure-exploitation.md) [+M] — measured as an outcome of the instruction studied
+- [Learners of English as a second language used new sentence structures more accurately when these were taught in the order learners usually acquire them than when they were taught in the reverse order](../claims/teaching-english-syntax-in-developmental-order-gave-higher-accuracy.md) [+M]
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

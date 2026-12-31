@@ -13,7 +13,7 @@ generated:
 # Algebraic Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 140 claims (91 show a difference, 32 mixed, 17 no difference) · 98 studies (60 causal, 12 qualitative, 11 associational, 6 theoretical, 5 review, 2 design, 1 quant-synthesis), `q1`–`q4` · 26 of 98 report an effect size · 134 claims rest on one study
+> **Evidence** · 142 claims (93 show a difference, 32 mixed, 17 no difference) · 99 studies (61 causal, 12 qualitative, 11 associational, 6 theoretical, 5 review, 2 design, 1 quant-synthesis), `q1`–`q4` · 26 of 99 report an effect size · 136 claims rest on one study
 
 ## Description
 Algebraic thinking is the ability to generalise, represent, justify and reason with abstract mathematical structures and relationships: noticing that a pattern holds for all numbers, writing it with symbols, and arguing why it holds. The Learner Variability Navigator stresses that it is not only a secondary-school subject: in the primary grades it deepens understanding of arithmetic, for example by making the properties of operations explicit, and it helps students connect separate parts of their early mathematics. It is assessed with written early-algebra assessments and with researcher-designed measures that separate conceptual knowledge, procedural knowledge and flexibility in solving equations.
@@ -177,6 +177,8 @@ LVN follows it from grade 3 to grade 10. It links forward to [geometric reasonin
 - [The Grade 3 treatment advantage in algebra performance was maintained through Grade 5, with no significant difference in growth rate during Grades 4–5](../claims/early-algebra-advantage-maintained-grades-4-5.md) [+M] — measured as an outcome of the instruction studied
 - [The treatment effect on Grade 3 performance growth was attenuated by school SES, with students in low-SES treatment schools growing at a significantly slower rate than higher-SES treatment schools](../claims/early-algebra-ses-attenuates-treatment-effect.md) [~M] — measured as an outcome of the instruction studied
 - [Treatment students improved at a significantly faster rate than control students in use of structural (algebraic) strategies during Grade 3](../claims/early-algebra-structural-strategy-growth.md) [+M] — measured as an outcome of the instruction studied
+- [Sixth graders learned to simplify algebraic expressions better, and kept it better, when multiplying terms was taught before adding them than when it was taught in the usual order](../claims/multiplying-before-adding-algebraic-terms-improved-learning.md) [+M]
+- [Introducing addition and multiplication of algebraic terms together, side by side, gave sixth graders stronger and more stable gains than teaching either one first](../claims/contrasting-adding-and-multiplying-terms-from-the-start-gave-best-gains.md) [+M]
 
 ## Measures
 - **Early algebra assessment** (Blanton et al., 2015): Written assessment to measure students' understanding of core algebraic concepts and practices.

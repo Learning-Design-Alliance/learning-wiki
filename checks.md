@@ -8,15 +8,15 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 107,011, from 27,269 sources |
+| Claims | 107,082, from 27,324 sources |
 | Reviewed by a person | 0 |
 | Every evidence entry compared with its source by the faithfulness judge | 10,425 claims (10%) |
-| Claims citing at least one DOI | 98,653 claims (92%) |
-| Sources whose citations went through the Crossref identity gate | 26,294 of 27,269 |
+| Claims citing at least one DOI | 98,723 claims (92%) |
+| Sources whose citations went through the Crossref identity gate | 26,294 of 27,324 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
-| Claims past their recheck year (fast-ageing kinds only) | 7,821 of 17,493 with one |
+| Claims past their recheck year (fast-ageing kinds only) | 7,825 of 17,497 with one |
 | Claims removed by a check, all time | 24,257 |
 
 ## The checks, in the order a claim meets them
@@ -27,7 +27,7 @@ Each source is screened against the published [inclusion criteria](https://githu
 
 **Cannot catch.** A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.
 
-**Coverage.** 32,595 sources reviewed: 27,269 ingested, 5,326 refused (out-of-scope 4,611, no-ingestable-content 360, validation-error 273, already-covered 33, uncoded 22, opinion-piece 20, parse-error 4, no-contributions-extracted 3).
+**Coverage.** 32,650 sources reviewed: 27,324 ingested, 5,326 refused (out-of-scope 4,611, no-ingestable-content 360, validation-error 273, already-covered 33, uncoded 22, opinion-piece 20, parse-error 4, no-contributions-extracted 3).
 
 ### 2. Extraction and structural validation
 
@@ -43,7 +43,7 @@ Every DOI written on a page is resolved against Crossref (DataCite after a Cross
 
 **Cannot catch.** A citation with no DOI and no registry record; a correct citation to a study that is itself wrong.
 
-**Coverage.** 26,294 of 27,269 ingested sources passed the gate with the registry reachable; 693 DOIs removed as the wrong paper, 136 flagged for a person; 3 book citations verified by a person.
+**Coverage.** 26,294 of 27,324 ingested sources passed the gate with the registry reachable; 693 DOIs removed as the wrong paper, 136 flagged for a person; 3 book citations verified by a person.
 
 ### 4. A verifiable source for every claim
 
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 98,653 of 107,011 claims (92%) cite a DOI; 8,076 claims removed for having none.
+**Coverage.** 98,723 of 107,082 claims (92%) cite a DOI; 8,076 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 130,909 evidence entries; 19,991 rest on a printed effect size and 110,950 report none (`i?`); 123,611 carry a rigour rating.
+**Coverage.** 130,991 evidence entries; 19,998 rest on a printed effect size and 111,025 report none (`i?`); 123,641 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 17,493 claims carry a recheck year; 7,821 are past it.
+**Coverage.** 17,497 claims carry a recheck year; 7,825 are past it.
 
 ### 11. Structure
 
@@ -118,7 +118,7 @@ A principle or pattern page meets it when all of this holds today: its evidence 
 | Lacking | Pages |
 |---|---|
 | A general claim not fully compared with its sources | 249 |
-| A general claim not read back since it last changed | 92 |
+| A general claim not read back since it last changed | 97 |
 | A general claim whose title failed the read-back | 47 |
 
 Pages that meet it: [analog enactment game](patterns/analog-enactment-game.md), [belief reframing intervention](patterns/belief-reframing-intervention.md), [boppps](patterns/boppps.md), [case to authentic practice progression](patterns/case-to-authentic-practice-progression.md), [content and language integrated learning](patterns/content-and-language-integrated-learning.md), [content pedagogy practice integration](patterns/content-pedagogy-practice-integration.md), [cross disciplinary contextualization](patterns/cross-disciplinary-contextualization.md), [design based learning](patterns/design-based-learning.md), [educational escape room](patterns/educational-escape-room.md), [embodied concept enactment](patterns/embodied-concept-enactment.md), [error embedded simulation](patterns/error-embedded-simulation.md), [evidence informed inquiry cycle](patterns/evidence-informed-inquiry-cycle.md), [gamified team competition](patterns/gamified-team-competition.md), [generate compare revise cycles](patterns/generate-compare-revise-cycles.md), [guided inquiry tutorial cycle](patterns/guided-inquiry-tutorial-cycle.md), [linked course learning community](patterns/linked-course-learning-community.md), [mentored small group research projects](patterns/mentored-small-group-research-projects.md), [multi tier prevention with progress monitoring](patterns/multi-tier-prevention-with-progress-monitoring.md), [narrative based learning](patterns/narrative-based-learning.md), [part based decomposition of complex terms](patterns/part-based-decomposition-of-complex-terms.md), [professional vision development through video analysis](patterns/professional-vision-development-through-video-analysis.md), [real time data representation](patterns/real-time-data-representation.md), [season format with persisting teams and culminating event](patterns/season-format-with-persisting-teams-and-culminating-event.md), [socratic tutoring dialogue](patterns/socratic-tutoring-dialogue.md), [station rotation cycle](patterns/station-rotation-cycle.md), [stress inoculation training](patterns/stress-inoculation-training.md), [structured ai prompting cycle](patterns/structured-ai-prompting-cycle.md), [structured creative drama session cycle](patterns/structured-creative-drama-session-cycle.md), [time bounded collaborative project sprint](patterns/time-bounded-collaborative-project-sprint.md), [train the trainer cascade](patterns/train-the-trainer-cascade.md), [workshop model](patterns/workshop-model.md), [developing your cultural awareness](principles/developing-your-cultural-awareness.md), [educational readiness](principles/educational-readiness.md), [flexible grouping](principles/flexible-grouping.md), [gamification](principles/gamification.md), [instructor accessibility](principles/instructor-accessibility.md), [link programs to workforce entry](principles/link-programs-to-workforce-entry.md), [match interventions to stages of concern](principles/match-interventions-to-stages-of-concern.md), [mindfulness activities](principles/mindfulness-activities.md), [universal early literacy screening thrice yearly](principles/universal-early-literacy-screening-thrice-yearly.md), [user centered design for learning](principles/user-centered-design-for-learning.md), [video replay analysis](principles/video-replay-analysis.md).

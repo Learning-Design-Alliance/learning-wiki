@@ -25,6 +25,26 @@ sources:
     resource: "https://doi.org/10.3102/0013189X018001032"
     title: "Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42"
     author: "Brown, J. S., Collins, A., & Duguid, P"
+  - id: greeno-1997
+    resource: "https://doi.org/10.3102/0013189X026001005"
+    title: "Greeno, J. G. (1997). On claims that answer the wrong questions. *Educational Researcher, 26*(1), 5-17."
+    author: "Greeno, J. G."
+  - id: vera-simon-1993
+    resource: "https://doi.org/10.1207/s15516709cog1701_2"
+    title: "Vera, A. H., & Simon, H. A. (1993). Situated action: A symbolic interpretation. *Cognitive Science, 17*(1), 7-48."
+    author: "Vera, A. H., & Simon, H. A."
+  - id: greeno-moore-1993
+    resource: "https://doi.org/10.1207/s15516709cog1701_3"
+    title: "Greeno, J. G., & Moore, J. L. (1993). Situativity and symbols: Response to Vera and Simon. *Cognitive Science, 17*(1), 49-59."
+    author: "Greeno, J. G., & Moore, J. L."
+  - id: vera-simon-1993-reply
+    resource: "https://doi.org/10.1207/s15516709cog1701_6"
+    title: "Vera, A. H., & Simon, H. A. (1993). Situated action: Reply to reviewers. *Cognitive Science, 17*(1), 77-86."
+    author: "Vera, A. H., & Simon, H. A."
+  - id: clancey-1993
+    resource: "https://doi.org/10.1207/s15516709cog1701_7"
+    title: "Clancey, W. J. (1993). Situated action: A neuropsychological interpretation. Response to Vera and Simon. *Cognitive Science, 17*(1), 87-116."
+    author: "Clancey, W. J."
 moved_from: [principle/situated-learning]
 ---
 
@@ -53,7 +73,34 @@ The authors call their paper "consciously speculative". It puts together researc
 
 ## Objections and limits
 - Anderson, Reder and Simon (1996) take up four claims they find in the situated learning literature: that action is grounded in the concrete situation, that knowledge does not transfer between tasks, that training by abstraction is of little use, and that instruction must take place in complex social settings. They evaluate each critically, mainly for mathematics. Only the ERIC summary was read. Gilbert (1999), citing them and Nardi, sums up the criticism: the theory overestimates how specific knowledge is to its setting, does not account for people's ability to transfer from one context to another, and does not consider lasting structures and their design.
+- Greeno (1997) answers Anderson, Reder and Simon, and calls the four claims wrongly "imputed" to the situated view. In his account the two sides begin from different questions. The cognitive view starts from the individual mind and adds context as further parts. The situative view starts from people interacting with one another and with things, and works towards what each person knows. He says their evidence fits either starting point, so it cannot settle the matter. What can is which view gives a better single account of activity, and which is more useful to teaching. He favours the situative one, and thinks "the best strategy for the field is for both perspectives to be developed energetically." Only the abstract was read.
 - The authors name a hard problem themselves: how to tell what teaching should make explicit and what it should leave implicit. They add that many exceptional teachers may have solved it on their own.
+
+### The debate over situated action
+A related argument ran in one issue of *Cognitive Science* in 1993. "Situated action" was a wider label than this page's subject. It covered Suchman on plans, Winograd and Flores on computers, Lave on everyday mathematics and Greeno on mental models. The question was whether thinking in the midst of activity can be explained as the handling of symbols in the mind.
+
+**Vera and Simon: it can.** They argue that situated action is real and that symbol systems already account for it.
+
+- *Symbols are not the same as words, or as conscious thought.* A symbol is any pattern that stands for something. A driver who rounds a bend without thinking about the wheel is still taking in a coded picture of the road and sending out a coded response. Not being aware of the steps says nothing about what they are.
+- *Seeing what a thing is for takes work inside the head.* A road looks "drivable" at once only because of a long chain of coding that has been learned. The ease is the result.
+- *Plans guide action without fixing it.* A canoeist's plan for a rapid is a rough route. Avoiding a rock comes first, and the canoeist then returns to the route.
+- *School knowledge that fails outside school is an old problem.* They accept that it matters and call it "the classical and well-known problem of transfer of learning". They hold that it "has nothing to do with the adequacy of symbolic systems as theories of intelligent action".
+
+They close the gap from their own side too: symbolic theory "has never disagreed" that behaviour depends on more than plans in the head.
+
+**Greeno and Moore: only partly.** Their paper was not read beyond its opening. As Vera and Simon quote them, they hold that "cognitive activities should be understood primarily as interactions between agents and physical systems and with other people". By Vera and Simon's account of them, they say thinking has both symbolic and non-symbolic sides, and that people perceive directly what a thing offers them. Vera and Simon reply that they "can only endorse" the first point, that simulations had been doing this for 36 years, and that the second kind of perceiving is symbolic as well.
+
+**Clancey: the word "symbol" is being used for two things.** One is a mark that a person makes, reads and reinterprets, such as a map or a sentence. The other is whatever goes on in the brain. Treating them as alike is, he says, a "category error".
+
+- Symbolic models are useful descriptions of patterns in what people do, and good tools for teaching. They are not the mechanism that produces the behaviour.
+- He rejects the charge that the situated view finds plans and representations irrelevant. It studies "how they are created and used" as people act.
+- Learning goes on in every act of perceiving and doing. It is not a separate step of storing facts or rules.
+- To call the school problem "transfer" already assumes that knowledge is a thing carried from place to place. What he wants studied is how people come to see a situation as a problem at all.
+- He adds that situated cognition is "not in itself a prescription for learning". It says what learning always is, not how to teach.
+
+Vera and Simon wrote a further reply to Clancey, which could not be read, so their answer to him is missing here. So are the replies to them by Suchman and by Agre in the same issue.
+
+**What this leaves for a designer.** The dispute is about what the mind is, and neither side offers an experiment on teaching. On whether people learn best from real situations or classroom ones, Vera and Simon say "The correct answer is probably 'sometimes,'" and that finding out when is work still to be done. Clancey reports no study that would settle it. So neither paper can be cited to show that authentic tasks teach better, or that they do not. That rests on the studies listed under Claims.
 
 ## Implications
 - Ask of each task: who, outside school, does this, and would they recognise it? If only students do it, change it.
@@ -126,6 +173,11 @@ The authors call their paper "consciously speculative". It puts together researc
 - Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42. [doi:10.3102/0013189X018001032](https://doi.org/10.3102/0013189X018001032) (full text read, in the longer 1988 technical report, ERIC ED342357)
 - Lave, J., & Wenger, E. (1991). *Situated learning: Legitimate peripheral participation*. Cambridge University Press. [doi:10.1017/cbo9780511815355](https://doi.org/10.1017/cbo9780511815355) (publisher's summary read)
 - Anderson, J. R., Reder, L. M., & Simon, H. A. (1996). Situated learning and education. *Educational Researcher, 25*(4), 5-11. [doi:10.3102/0013189X025004005](https://doi.org/10.3102/0013189X025004005) (ERIC summary read)
+- Greeno, J. G. (1997). On claims that answer the wrong questions. *Educational Researcher, 26*(1), 5-17. [doi:10.3102/0013189X026001005](https://doi.org/10.3102/0013189X026001005) (abstract read)
+- Vera, A. H., & Simon, H. A. (1993). Situated action: A symbolic interpretation. *Cognitive Science, 17*(1), 7-48. [doi:10.1207/s15516709cog1701_2](https://doi.org/10.1207/s15516709cog1701_2) (full text opened; read except for its accounts of particular computer programs)
+- Greeno, J. G., & Moore, J. L. (1993). Situativity and symbols: Response to Vera and Simon. *Cognitive Science, 17*(1), 49-59. [doi:10.1207/s15516709cog1701_3](https://doi.org/10.1207/s15516709cog1701_3) (only its opening read; its position is given as Vera and Simon quote it)
+- Vera, A. H., & Simon, H. A. (1993). Situated action: Reply to reviewers. *Cognitive Science, 17*(1), 77-86. [doi:10.1207/s15516709cog1701_6](https://doi.org/10.1207/s15516709cog1701_6) (opening paragraphs read)
+- Clancey, W. J. (1993). Situated action: A neuropsychological interpretation. Response to Vera and Simon. *Cognitive Science, 17*(1), 87-116. [doi:10.1207/s15516709cog1701_7](https://doi.org/10.1207/s15516709cog1701_7) (full text read)
 - Gilbert, L. S. (1999). Where is my brain? Distributed cognition, activity theory, and cognitive tools. *Proceedings of the AECT National Convention*. [ERIC ED436153](https://eric.ed.gov/?id=ED436153) (full text opened; the section on theories read)
 
 <!-- merged 2026-10-05 from principles/situated-learning ("Situated Learning"), misfiled as a principle and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.

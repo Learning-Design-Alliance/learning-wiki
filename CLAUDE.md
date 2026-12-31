@@ -544,7 +544,8 @@ waves 1–7 in `eval/page-triage/`):
   Which page survives is the maintainer's call when it is not obvious.
 
 - **A theory page made from a founding work states the argument whole** (2026-12-31): the authors' steps in their own terms, then `## What it rests on` and `## Objections and limits` (only criticism that was read), and each Key Sources line says whether
-  the full text or a summary was read. It is not graded as a trial and is not evidence that a method works. **Works of Indigenous knowledge on the maintainer's reading list are held**: do not ingest them until the maintainer decides whom to ask.
+  the full text or a summary was read. It is not graded as a trial and is not evidence that a method works. **Works of Indigenous knowledge on the maintainer's reading list are named and linked, not summarized** (maintainer, 2026-12-31): each has a theory page with `named_only: true` that says nothing is taken from it and why.
+  Never add a claim, summary or advice to one, and never ingest the work; `okf_lib.is_named_only()` keeps the linker off them.
 
 **Citations:**
 

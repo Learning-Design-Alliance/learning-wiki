@@ -44,6 +44,8 @@ Two closely related but distinct topics — **executive function** (the self-reg
 ### Criticisms
 Information processing models are often criticized as overly linear and serial, in tension with evidence that some processing is parallel rather than strictly sequential. The model's rehearsal-dependent account of encoding struggles to explain single-exposure or emotionally charged (e.g., traumatic) memories, which can be strongly encoded without repetition. The computer-processing metaphor at the theory's core is imperfect and can obscure rather than illuminate certain phenomena, and the theory has little to say about the "hardware" changes underlying cognitive development itself (e.g., the emergence of abstract, formal-operational thought — see [Stages of Cognitive Development](stages-of-cognitive-development.md)), or about how environment, culture, and individual differences shape processing. It also generally does not account for the effect of emotional state on processing and recall.
 
+Whether thinking during everyday activity is the handling of symbols at all was argued out in 1993 between Vera and Simon, who defended that view, and Greeno, Moore and Clancey. Both sides are set out at [Situated Learning](situated-learning.md).
+
 ## Implications
 
 ### Context

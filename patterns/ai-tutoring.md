@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 511 claims (226 for, 224 mixed, 61 against) · 374 studies (183 causal, 60 review, 43 design, 27 theoretical, 24 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 103 of 374 report an effect size · 484 claims rest on one study
+> **Evidence** · 514 claims (228 for, 225 mixed, 61 against) · 376 studies (183 causal, 60 review, 43 design, 27 theoretical, 24 quant-synthesis, 20 associational, 19 qualitative), `q1`–`q4` · 103 of 376 report an effect size · 487 claims rest on one study
 
 ## Description and scope
 
@@ -511,6 +511,9 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [Negative affect toward received feedback did not differ significantly between the AI-assisted and self-generated feedback groups](../claims/no-significant-affect-difference-ai-peer-feedback.md) [~W]
 - [A higher proportion of taught features is learned when teaching via natural language compared to sentence-selection](../claims/nl-higher-proportion-taught-features-learned.md) [~W]
 - [Exploratory: RL-timed access reduces task errors and time per question relative to full withholding, but not after controlling for gender](../claims/rl-vs-never-errors-time-exploratory.md) [~W]
+- [High school students said a teacher gave better help than an intelligent tutoring program, yet preferred classes with the tutor, partly because help there was more private](../claims/students-prefer-computer-tutor-though-teacher-help-is-better.md) [+M] — valued as an addition to the teacher, and for private help
+- [With an intelligent tutoring program in class, teachers gave more individual help and students had more control over it, a change the program's developers had not planned](../claims/computer-tutor-frees-teacher-for-individual-help.md) [+M] — plan what the teacher does while the tutor runs
+- [Bringing an intelligent tutor into geometry classes unexpectedly changed how much students competed and how teachers graded](../claims/ai-tutor-changed-competition-and-grading-in-geometry-class.md) [~M] — grading and competition shift too
 
 ## Examples
 - [ChatGPT as a virtual laboratory assistant in a sociotechnical system](../designs/sts-theory-chatgpt-virtual-laboratory-assistant.md) — ChatGPT answers lab questions beside human TAs, not in their place

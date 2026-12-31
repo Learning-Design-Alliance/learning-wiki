@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 182 claims (78 for, 94 mixed, 10 against) · 136 studies (49 causal, 45 quant-synthesis, 15 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 43 of 136 report an effect size · 161 claims rest on one study
+> **Evidence** · 183 claims (79 for, 94 mixed, 10 against) · 137 studies (49 causal, 45 quant-synthesis, 15 review, 11 associational, 9 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 43 of 137 report an effect size · 162 claims rest on one study
 
 ## Conditional relationship
 
@@ -284,6 +284,7 @@ At the curriculum level, the expectation of a small and variable average should 
 - [PBL-SP students invest more preclass preparation time and search materials more often than LBL-SP students](../claims/pbl-sp-greater-preclass-preparation-effort.md) [~W]
 - [Single-course implementations of problem-driven learning show larger motivation effects than curriculum-wide implementations](../claims/single-course-larger-effect-than-curriculum.md) [~W]
 - [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](../claims/pbl-sophomore-grade-best-performance.md) [~W]
+- [In one episode of a problem-based medical tutorial, a student's two explanations of a case were each kept or dropped through the group's talk, by silence, laughter, questions and evidence, not by a ruling from the tutor](../claims/pbl-group-decides-a-students-theory-through-talk.md) [+W]
 
 ## Related Principles
 - [Inquiry-based Learning](inquiry-based-learning.md) — PBL is one inquiry form centered on authentic problems.

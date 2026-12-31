@@ -45,6 +45,7 @@ First-order CFA results for the middle school sample report median cross-domain 
 
 
 ## Related Claims
+- [In Korean high school girls, explanations for success and failure and task value are specific to a subject, while performance goals carry over strongly from one subject to another](some-motivational-beliefs-carry-across-subjects-more-than-others.md) — the same pattern in another sample by the same author
 - [High school students' academic motivation is more differentiated across subjects than middle school students'](motivation-differentiation-increases-with-age.md) — related
 - [Self-efficacy, task-value, and achievement goal orientations are subject-specific among middle and high school students](subject-specificity-academic-motivation-bong-2000.md) — related
 - [Performance-avoidance goals relate positively to adaptive motivation in middle school but are largely unrelated in high school](performance-avoidance-goal-age-difference.md) — related

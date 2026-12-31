@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 163 claims (75 for, 83 mixed, 5 against) · 169 studies (112 causal, 21 quant-synthesis, 21 review, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 63 of 169 report an effect size · 129 claims rest on one study
+> **Evidence** · 164 claims (75 for, 84 mixed, 5 against) · 170 studies (113 causal, 21 quant-synthesis, 21 review, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 63 of 170 report an effect size · 130 claims rest on one study
 
 ## Conditional relationship
 
@@ -248,6 +248,7 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](../claims/modality-effect-system-paced-not-self-paced-70-comparisons.md) [~W]
 - [Visuals improved fourth graders' scores on the understanding-the-problem step](../claims/visuals-improve-understanding-the-problem-step.md) [+W]
 - [Multimedia initial instruction, but not multimedia feedback, increases students' spontaneous diagram generation across learning phases](../claims/multimedia-instruction-increases-spontaneous-drawings.md) [+W]
+- [For learners of English who heard short stories twice, captions helped listening and vocabulary, but showing them on the first or on the second listening made no difference, at either proficiency level](../claims/captions-on-first-or-second-listening-made-no-difference.md) [~M]
 
 ## Related Principles
 - [Modality Principle](modality.md)

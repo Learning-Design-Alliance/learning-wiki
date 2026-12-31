@@ -18,7 +18,7 @@ sources:
 # Keep the learner in control of the information flow with on-demand tools and supports
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 41 studies (22 causal, 7 quant-synthesis, 4 review, 3 design, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q3` · 10 of 41 report an effect size · 20 claims rest on one study
+> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 42 studies (22 causal, 7 quant-synthesis, 5 review, 3 design, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q3` · 10 of 42 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

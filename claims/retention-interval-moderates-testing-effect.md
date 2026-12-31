@@ -19,16 +19,26 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: toppino-cohen-2009
+    resource: "https://doi.org/10.1027/1618-3169.56.4.252"
+    title: "Toppino, T. C., & Cohen, M. S. (2009). The testing effect and the retention interval. *Experimental Psychology, 56*(4), 252-257. [doi:10.1027/1618-3169.56.4.252](https://doi.org/10.1027/1618-3169.56.4.252)"
+    author: "Toppino, T. C., & Cohen, M. S."
+    q: 3
+    i: "?"
+    n: not given in the abstract
+    kind: causal
+    rigour: "?"
 ---
 
 # Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r3` · `q3` · n=not given in the abstract
+> **Currency** · newest study 2014 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Rowland's meta-analysis, testing effects were larger with retention intervals of at least 1 day (g = 0.69) than under 1 day (g = 0.41), but still reliable at short intervals; individual studies at intervals of minutes range from reliable effects to null or reversed ones. [→ Rowland 2014](#rowland-2014)
+`q3 i?` Two experiments that removed or reduced differences between the study and test conditions of earlier work still found that testing beats further study only after a longer interval. [→ Toppino & Cohen 2009](#toppino-cohen-2009)
 
 ## Evidence
 
@@ -41,6 +51,16 @@ Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta
 Meta-analytic review of testing versus restudy (159 effect sizes from 61 studies). Its introduction summarises the literature: there is substantial agreement that testing effects emerge after days or weeks, many researchers have seen smaller, null or reversed effects at intervals of minutes, and numerous other studies show reliable effects at those intervals, so the form of the interaction "has not been firmly established". The meta-analysis's own categorical moderator analysis found larger effects at intervals of at least 1 day (g = 0.69, CI [0.56, 0.81]) than under 1 day (g = 0.41, CI [0.31, 0.51]), and the authors conclude that "testing reliably benefits retention compared with restudy even at short intervals." No single magnitude for the moderation itself is printed, so `i?`.
 
 > "many researchers have observed that testing effects are of lesser magnitude, null, or even reverse to restudy advantages, at short retention intervals on the order of minutes"
+
+### Toppino & Cohen 2009
+
+Toppino, T. C., & Cohen, M. S. (2009). The testing effect and the retention interval. *Experimental Psychology, 56*(4), 252-257. [doi:10.1027/1618-3169.56.4.252](https://doi.org/10.1027/1618-3169.56.4.252)
+
+`q3 · two laboratory experiments` · `i? · no effect size reported` · `n=not given in the abstract` · `causal · r?`
+
+Read from the published abstract, not the full text. The authors argued that earlier reports of the pattern could be explained by other differences between the study and test conditions. They “eliminated or minimized” these and still found the interaction with retention interval. The abstract gives no figures or intervals.
+
+> "In two experiments, we eliminated or minimized the confounds that rendered the previous findings equivocal and still obtained the critical interaction."
 
 ## Studies bearing on this claim
 

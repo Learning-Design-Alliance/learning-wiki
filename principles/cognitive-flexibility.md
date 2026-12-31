@@ -43,7 +43,7 @@ sources:
 # Cognitive Flexibility
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (17 for, 14 mixed, 2 against) · 42 studies (15 causal, 7 qualitative, 6 theoretical, 5 quant-synthesis, 5 review, 3 design, 1 associational), `q1`–`q4` · 8 of 42 report an effect size · 25 claims rest on one study
+> **Evidence** · 34 claims (17 for, 15 mixed, 2 against) · 43 studies (16 causal, 7 qualitative, 6 theoretical, 5 quant-synthesis, 5 review, 3 design, 1 associational), `q1`–`q4` · 8 of 43 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 
@@ -180,6 +180,7 @@ Noticing that a case differs, saying what changes, choosing an appropriate metho
 - [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](../claims/walking-disrupts-misconceptions-which-resurface.md) [~W]
 - [The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations](../claims/multi-representational-learning-integration-failure.md) [~W]
 - [Students require prompting to connect information across multiple representations and do not do so spontaneously](../claims/students-need-prompting-connect-mers.md) [+W]
+- [Learning an easy way of doing a computer editing task first made it harder to pick up a more efficient way later: it helped weak performers but left fewer high performers](../claims/easy-method-first-hinders-learning-a-better-one.md) [~W]
 
 ## Related Principles
 - [Constructivist Learning](cognitive-activation.md) — cognitive flexibility assumes knowledge is actively reorganized, not merely stored

@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 382 claims (194 for, 170 mixed, 18 against) · 286 studies (97 causal, 83 associational, 35 review, 25 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 71 of 286 report an effect size · 357 claims rest on one study
+> **Evidence** · 383 claims (195 for, 170 mixed, 18 against) · 288 studies (97 causal, 84 associational, 36 review, 25 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 71 of 288 report an effect size · 357 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -429,6 +429,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [The SRL–achievement association gradually declined from 1998 to 2016, while the moderating effect of the proportion of female was not found](../claims/srl-publication-year-decline-gender-null.md) [~W]
 - [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](../claims/extrinsic-motives-negative-predictors.md) [-W]
 - [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](../claims/negative-deactivating-emotions-uniformly-negative-linkages.md) [~W]
+- [Homework copying rises as the deadline nears and later in the assignment and the semester, and is traced by the authors to starting late more than to low ability](../claims/homework-copying-follows-late-starts-and-deadlines.md) [+M] — poor time management comes before the copying
 
 ## The evidence by question
 

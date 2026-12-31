@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 213 claims (102 for, 98 mixed, 13 against) · 125 studies (81 causal, 18 review, 9 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 54 of 125 report an effect size · 189 claims rest on one study
+> **Evidence** · 216 claims (102 for, 101 mixed, 13 against) · 129 studies (85 causal, 18 review, 9 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 54 of 129 report an effect size · 191 claims rest on one study
 
 ## Conditional relationship
 
@@ -391,6 +391,9 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Activation during unsuccessful retrieval did not predict later recall, but re-study following an error showed subsequent-memory effects including caudate and putamen](../claims/restudy-after-error-predicts-later-recall.md) [~W]
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](../claims/test-condition-interaction-mixed-across-experiments.md) [~W]
 - [In the two-time testing condition, the STT retrieval-practice group did not significantly differ from the SRR restudy group on the delayed final test](../claims/two-time-retrieval-no-benefit-over-restudy-l2-vocabulary.md) [-W]
+- [Trying to recall an answer helped learning about equally whether the attempt succeeded or failed, as long as the answer was then shown](../claims/trying-to-recall-helps-whether-or-not-it-succeeds-if-answer-follows.md) [~M]
+- [Learning foreign-language word pairs in one direction carried over only partly to the other direction, whichever came first](../claims/learning-word-translations-in-one-direction-partly-carries-to-the-other.md) [~M]
+- [Quizzing college students on textbook definitions improved their recall of the definitions two days later, but helped them apply the ideas to new cases only sometimes](../claims/quizzing-textbook-definitions-helped-definitions-more-than-new-applications.md) [~M]
 
 ## Related Principles
 - [Pretesting (Prequestions Before Study)](pretesting.md)

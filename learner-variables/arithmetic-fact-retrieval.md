@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 71 claims (47 show a difference, 11 mixed, 13 no difference) · 38 studies (23 causal, 13 associational, 2 review), `q2`–`q3` · 13 of 38 report an effect size · 68 claims rest on one study
+> **Evidence** · 72 claims (48 show a difference, 11 mixed, 13 no difference) · 39 studies (24 causal, 13 associational, 2 review), `q2`–`q3` · 13 of 39 report an effect size · 69 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -108,6 +108,7 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [TA children's advantage in correct retrieval of simple addition facts widened across grades, and an LA advantage over MLD emerged from third grade](../claims/retrieval-gap-widening-mld-la.md) [+W] — measured as an outcome of the instruction studied
 - [Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention](../claims/calculation-intervention-improves-calculation-fluency-comorbid.md) [+M] — measured as an outcome of the instruction studied
 - [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](../claims/arts-outperforms-standard-instruction-multiplication.md) [+W] — measured as an outcome of the instruction studied
+- [Third graders who knew little multiplication did better after working out answers than after reading them from a calculator, and the advantage shrank as prior knowledge rose](../claims/generating-multiplication-answers-helped-low-knowledge-third-graders.md) [+M]
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

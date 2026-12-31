@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (58 for, 47 mixed, 5 against) · 112 studies (44 causal, 27 review, 16 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 112 report an effect size · 98 claims rest on one study
+> **Evidence** · 111 claims (59 for, 47 mixed, 5 against) · 113 studies (45 causal, 27 review, 16 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 113 report an effect size · 99 claims rest on one study
 
 ## Conditional relationship
 
@@ -235,6 +235,7 @@ Within-system performance, aligned achievement, standardised achievement, delaye
 - [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](../claims/adaptive-paths-outperform-diverse-needs-liu.md) [+W]
 - [A meta-analysis found that Intelligent Tutoring Systems outperformed, in aggregate, the other modes of instruction they were compared against, though publication bias may partly explain this](../claims/its-meta-analysis-outperformed-other-instruction-modes.md) [~M]
 - [Personalized adaptive learning faces limitations including programming and content-preparation challenges, restricted student control, and the need for high learner self-regulation](../claims/adaptive-learning-limitations-control-self-regulation.md) [~W]
+- [High school students learning to analyse electrical circuits did better on retention and transfer when worked steps were withdrawn only after a correct attempt than when they were withdrawn on a fixed schedule, in no more time](../claims/adaptive-fading-beat-fixed-fading-electrical-circuits-high-school.md) [+M]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — adaptation is the primary mechanism for keeping intrinsic load matched to learner expertise over time

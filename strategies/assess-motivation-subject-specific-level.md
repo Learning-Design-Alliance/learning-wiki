@@ -17,7 +17,7 @@ sources:
 # Assess task-value and task goals at the level of specific school subjects, especially for late adolescents
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 associational), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 associational, 1 review), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Based on the finding that task-value and task goal perceptions were too weakly correlated across subjects to support hierarchical representation, the article recommends domain-specific measurement. It states that "assessing these constructs beyond the level of specific school subjects may be highly inappropriate at least for late adolescents". Researchers and designers should therefore measure these motivation constructs separately for each academic domain rather than relying on a single general score.

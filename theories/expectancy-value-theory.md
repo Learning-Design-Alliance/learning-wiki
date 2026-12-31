@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 92 claims (59 for, 31 mixed, 2 against) · 64 studies (29 causal, 19 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 21 of 64 report an effect size · 90 claims rest on one study
+> **Evidence** · 94 claims (61 for, 31 mixed, 2 against) · 66 studies (29 causal, 21 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 21 of 66 report an effect size · 91 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -151,6 +151,8 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Utility-value essays contained more personal, social, and cognitively engaged language than control essays, with FG-URM students' UV essays especially high in social and family words](../claims/uv-essays-personal-social-cognitive-liwc-content.md) [+W]
 - [Achievement boredom is negatively related to students' subjective control and subjective value in demanding academic settings](../claims/control-value-negatively-predict-achievement-boredom.md) [+W]
 - [Among students without reading difficulties, higher attainment value is related to more negative emotions during a challenging reading task, with no such relation for Mild or Severe RD students](../claims/no-rd-attainment-value-negative-emotions-challenging-task.md) [-W]
+- [First graders see themselves as more competent in math, reading and music, and value these more, than second and fourth graders do](../claims/first-graders-rate-competence-value-higher-than-older-children.md) [+M] — both parts, expectancy and value, are lower in older children
+- [People who put a result down to ability or the task expect the same result next time; people who put it down to effort or luck expect it less](../claims/ability-attributions-carry-expectations-forward-effort-luck-do-not.md) [+M] — where expectancies come from
 
 ## Related Theories
 

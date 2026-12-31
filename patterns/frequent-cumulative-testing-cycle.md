@@ -14,7 +14,7 @@ grain_size: course
 # Frequent Cumulative Testing Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (21 for, 12 mixed, 3 against) · 35 studies (17 causal, 5 review, 4 quant-synthesis, 3 qualitative, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 35 report an effect size · 31 claims rest on one study
+> **Evidence** · 36 claims (21 for, 12 mixed, 3 against) · 36 studies (18 causal, 5 review, 4 quant-synthesis, 3 qualitative, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 36 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

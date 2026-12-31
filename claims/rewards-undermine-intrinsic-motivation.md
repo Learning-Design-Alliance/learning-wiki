@@ -55,12 +55,20 @@ sources:
     n: large (aggregated across studies)
     kind: review
     rigour: 2
+  - id: cameron-2001
+    resource: "https://doi.org/10.1007/BF03392017"
+    title: "Cameron, J., Banko, K. M., & Pierce, W. D. (2001). Pervasive negative effects of rewards on intrinsic motivation: The myth continues. *The Behavior Analyst, 24*(1), 1–44. [doi:10.1007/BF03392017](https://doi.org/10.1007/BF03392017)"
+    author: "Cameron, J., Banko, K. M., & Pierce, W. D."
+    q: 4
+    i: "?"
+    kind: quant-synthesis
+    rigour: "?"
 ---
 
 # Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 5 studies · 2 quant-synthesis `r2`, 2 review `r2`, 1 causal `r?` · `q3`–`q4` · `i1` small
+> **Evidence** · 6 studies · 3 quant-synthesis `r2`, 2 review `r2`, 1 causal `r?` · `q3`–`q4` · `i1` small
 > **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Rewards Undermine Intrinsic Motivation -->
 
@@ -77,6 +85,8 @@ Extrinsic rewards — particularly tangible, expected rewards offered contingent
 `q4 i?` The effect is substantially weaker or absent when pay is a flat, hourly rate rather than tied piecemeal to output, and when the task itself is well-defined with a clear standard for high-quality performance. [→ Cameron and Pierce 1994](#cameron-pierce-1994)
 
 `q3 i?` A synthesis of the reward/intrinsic-motivation literature confirms the undermining effect occurs often enough that extrinsic rewards for already-interesting tasks need to be used selectively and thoughtfully, rather than never or always. [→ Deci Koestner and Ryan 2001](#deci-koestner-and-ryan-2001)
+
+`q4 i?` A later meta-analysis by critics of the effect finds harm only for tangible, expected rewards loosely tied to performance on high-interest tasks, and gains from praise. [→ Cameron 2001](#cameron-2001)
 
 ## Evidence
 
@@ -129,6 +139,16 @@ Deci, E. L., Koestner, R., & Ryan, R. M. (2001). Extrinsic Rewards and Intrinsic
 `q3 · review of a meta-analysis (Deci, Koestner & Ryan, 1999) · i? · the abstract prints no effect size; the full text may · n=large (aggregated across studies)` · `review · r2`
 
 Responding directly to Cameron and Pierce's (1994) conclusion that the undermining effect was minimal, this article reviews the results of the authors' 1999 meta-analysis, which it says showed Cameron and Pierce's analysis was seriously flawed and that tangible rewards do have a substantial undermining effect, supporting cognitive evaluation theory. It discusses what that means for rewards in classrooms: they should be used selectively and thoughtfully, not treated as a costless motivational tool.
+
+### Cameron 2001
+
+Cameron, J., Banko, K. M., & Pierce, W. D. (2001). Pervasive negative effects of rewards on intrinsic motivation: The myth continues. *The Behavior Analyst, 24*(1), 1–44. [doi:10.1007/BF03392017](https://doi.org/10.1007/BF03392017)
+
+`q4 · meta-analysis` · `i? · no effect size in what was read` · `quant-synthesis · r?`
+
+Read from the published abstract, not the full text. Cameron, Banko and Pierce ran a new meta-analysis to settle the disagreement between the two earlier ones. They agree with this claim in one case: on tasks people already found interesting, rewards that were tangible, promised beforehand and loosely tied to performance lowered motivation, and praise raised it. They disagree about the rest: rewards for dull tasks raised later free choice, and rewards tied to the level of performance did no harm (see [rewards on low-interest tasks](rewards-raise-free-choice-on-low-interest-tasks.md) and [performance-linked rewards](performance-linked-rewards-do-not-lower-intrinsic-motivation.md)). The abstract gives no effect sizes.
+
+> "Negative effects are found on high-interest tasks when the rewards are tangible, expected (offered beforehand), and loosely tied to level of performance."
 
 ## Studies bearing on this claim
 

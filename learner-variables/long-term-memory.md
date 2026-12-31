@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 370 claims (214 show a difference, 91 mixed, 65 no difference) · 257 studies (151 causal, 51 review, 20 quant-synthesis, 16 theoretical, 12 associational, 5 design, 2 qualitative), `q1`–`q4` · 79 of 257 report an effect size · 353 claims rest on one study
+> **Evidence** · 373 claims (217 show a difference, 91 mixed, 65 no difference) · 260 studies (151 causal, 53 review, 20 quant-synthesis, 16 theoretical, 13 associational, 5 design, 2 qualitative), `q1`–`q4` · 79 of 260 report an effect size · 356 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -405,6 +405,9 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores](../claims/ai-tools-short-term-memory-limited-communication.md) [+M] — measured as an outcome of the instruction studied
 - [Immersive involvement directly predicts perceived knowledge retention in AI-driven VR learning](../claims/immersive-involvement-direct-retention-ai-vr.md) [+M] — measured as an outcome of the instruction studied
 - [Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session](../claims/dropping-items-after-one-delayed-recall-57-percent-later-recall.md) [+M] — measured as an outcome of the instruction studied
+- [College students kept a great deal of what a course had taught them 4 and 11 months later, and those who had learned more did not forget at a different rate](../claims/college-course-knowledge-kept-4-and-11-months-no-difference-by-original-level.md) [+W]
+- [More study of word lists, word pairs or sentences raised how much people recalled but not how fast they forgot it over five days, as a later paper reports of a 1983 study](../claims/initial-learning-raises-recall-not-forgetting-rate.md) [+W]
+- [Health professionals' advanced life support knowledge and skills fade within about six months to a year of a course, well before the usual two-year refresher, and skills fade faster than knowledge](../claims/advanced-life-support-skills-fade-within-a-year-faster-than-knowledge.md) [+M]
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

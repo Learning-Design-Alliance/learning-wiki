@@ -27,17 +27,27 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: aleven-et-al-2003
+    resource: "https://doi.org/10.3102/00346543073003277"
+    title: "Aleven, V., Stahl, E., Schworm, S., Fischer, F., & Wallace, R. (2003). Help seeking and help design in interactive learning environments. *Review of Educational Research, 73*(3), 277-320. [doi:10.3102/00346543073003277](https://doi.org/10.3102/00346543073003277)"
+    author: "Aleven, V., Stahl, E., Schworm, S., Fischer, F., & Wallace, R."
+    q: 2
+    i: "?"
+    n: not given in the abstract
+    kind: review
+    rigour: "?"
 ---
 
 # Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 review `r3` · `q2` · n=not given in the abstract
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Log data showed students clicked through hint levels rapidly to reach bottom-out hints, viewing most pre-bottom-out hint levels for under 1 second. [→ Aleven 2016](#aleven-2016)
 `q2 i?` Help frequency correlated negatively with pre/post-test learning gains, attributed partly to a selection effect. [→ Aleven 2016 (2)](#aleven-2016-2)
+`q2 i?` An earlier review of on-demand help in learning software reaches the same view: effective use of help goes with better learning, but learners do not use help well. [→ Aleven et al. 2003](#aleven-et-al-2003)
 
 ## Evidence
 
@@ -60,6 +70,16 @@ Aleven, V., Roll, I., McLaren, B. M., & Koedinger, K. R. (2016). Help Helps, But
 The same log-data study found raw frequency of on-demand help use correlated negatively with pre/post-test gains measured outside the tutor; the authors attribute this partly to a selection effect, since hint requests signal struggle.
 
 > "Further, we found a negative correlation between the frequency with which students used the tutor ’s on-demand help and their learning gains, the latter measured outside the tutor by pre-test/post-test scores."
+
+### Aleven et al. 2003
+
+Aleven, V., Stahl, E., Schworm, S., Fischer, F., & Wallace, R. (2003). Help seeking and help design in interactive learning environments. *Review of Educational Research, 73*(3), 277-320. [doi:10.3102/00346543073003277](https://doi.org/10.3102/00346543073003277)
+
+`q2 · selective narrative review` · `i? · no effect size reported` · `n=not given in the abstract` · `review · r?`
+
+Read from the published abstract, not the full text. The review covers studies of on-demand help in interactive learning environments and asks why it is used poorly. It points to the interplay of a learner's metacognitive skill and knowledge with many features of the system, and gives no pooled figure.
+
+> "although effective help-seeking behavior in ILEs is related to better learning outcomes, learners are not using help facilities effectively"
 
 ## Studies bearing on this claim
 

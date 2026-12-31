@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 326 claims (195 show a difference, 71 mixed, 60 no difference) · 240 studies (125 associational, 68 causal, 19 review, 17 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 33 of 240 report an effect size · 324 claims rest on one study
+> **Evidence** · 327 claims (195 show a difference, 72 mixed, 60 no difference) · 241 studies (126 associational, 68 causal, 19 review, 17 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 33 of 241 report an effect size · 325 claims rest on one study
 
 ## How to read this page
 
@@ -363,6 +363,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [MMA improved some outcomes for some student subgroups but neither narrowed nor widened gaps by race/ethnicity, Pell status or gender](../claims/mma-subgroup-gaps-unchanged.md) [-M] — an instructional effect differs by group
 - [Students in the lowest-SES (100% free/reduced-price lunch) treatment schools improved significantly faster than their control peers, outperforming them by 9.2% at the end of Grade 3](../claims/early-algebra-low-ses-schools-benefit.md) [+M] — an instructional effect differs by group
 - [The treatment effect on Grade 3 performance growth was attenuated by school SES, with students in low-SES treatment schools growing at a significantly slower rate than higher-SES treatment schools](../claims/early-algebra-ses-attenuates-treatment-effect.md) [+M] — an instructional effect differs by group
+- [A re-examination of the talk young children hear at home did not find the “word gap” by family income reported by Hart and Risley, and the gap disappeared when talk was counted more broadly](../claims/word-gap-not-found-in-reexamination-and-vanishes-with-wider-counts.md) [~W]
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

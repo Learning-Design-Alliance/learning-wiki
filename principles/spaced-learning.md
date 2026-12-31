@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 146 claims (85 for, 54 mixed, 7 against) · 107 studies (68 causal, 16 review, 13 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 34 of 107 report an effect size · 129 claims rest on one study
+> **Evidence** · 148 claims (85 for, 55 mixed, 8 against) · 109 studies (69 causal, 17 review, 13 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 34 of 109 report an effect size · 131 claims rest on one study
 
 ## Description
 
@@ -397,6 +397,8 @@ Spacing works because the partial forgetting that occurs between sessions makes 
 - [Spacing Improves Retention](../claims/spaced-practice-improves-retention.md) [+S] — distributed practice rated among the highest-utility techniques by Dunlosky et al. (2013)
 - [Spaced Retrieval Outperforms Restudy](../claims/spaced-retrieval-improves-retention.md) [+M] — a spaced *retest* is far more powerful than a spaced *reread*
 - [Interleaving Improves Retention](../claims/interleaving-improves-inductive-learning.md) [+M] — shuffling problem types across sessions, the mathematics case ([Rohrer & Taylor, 2007](https://doi.org/10.1007/s11251-007-9015-8))
+- [Health professionals' advanced life support knowledge and skills fade within about six months to a year of a course, well before the usual two-year refresher, and skills fade faster than knowledge](../claims/advanced-life-support-skills-fade-within-a-year-faster-than-knowledge.md) [~W]
+- [Reviewing textbook ideas in two sessions two days apart did no better than reviewing them twice in one session, on definitions or on new applications, two days later](../claims/spacing-textbook-reviews-two-days-apart-gave-no-gain.md) [-M]
 
 ## Related Principles
 - [Retrieval Practice](retrieval-practice.md) — spaced retrieval is the most powerful combination; spacing without retrieval (e.g., spaced rereading) forfeits most of the benefit

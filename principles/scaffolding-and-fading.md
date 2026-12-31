@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (27 for, 27 mixed, 2 against) · 64 studies (29 causal, 13 review, 8 theoretical, 5 qualitative, 4 quant-synthesis, 4 associational, 1 design), `q1`–`q4` · 12 of 64 report an effect size · 44 claims rest on one study
+> **Evidence** · 57 claims (28 for, 27 mixed, 2 against) · 65 studies (30 causal, 13 review, 8 theoretical, 5 qualitative, 4 quant-synthesis, 4 associational, 1 design), `q1`–`q4` · 12 of 65 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -169,6 +169,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [~M]
 - [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-immediate-transfer-advantage.md) [+W]
 - [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](../claims/fading-conditions-similar-worked-step-counts.md) [~W]
+- [High school students learning to analyse electrical circuits did better on retention and transfer when worked steps were withdrawn only after a correct attempt than when they were withdrawn on a fixed schedule, in no more time](../claims/adaptive-fading-beat-fixed-fading-electrical-circuits-high-school.md) [+M]
 
 ## Related Principles
 - [Concreteness Fading](concreteness-fading.md)

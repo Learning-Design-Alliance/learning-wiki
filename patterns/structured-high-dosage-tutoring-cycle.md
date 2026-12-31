@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured High-Dosage Tutoring Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (12 for, 18 mixed, 3 against) · 28 studies (11 causal, 7 quant-synthesis, 5 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 6 of 28 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (14 for, 18 mixed, 3 against) · 29 studies (12 causal, 7 quant-synthesis, 5 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 7 of 29 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -121,6 +121,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](../claims/double-dose-time-not-increase-adequate-response.md) [-W]
 - [The scripted tutoring protocols prove transportable across sites, with high implementation fidelity at the distal site](../claims/tutoring-protocols-transportable-across-sites.md) [~W]
 - [The number of training sessions did not predict or moderate reading gains](../claims/training-sessions-not-predicting-reading-gains.md) [-W]
+- [Hiring young women from the community to teach basic skills to children who had fallen behind raised average scores in Indian city schools by 0.28 standard deviations](../claims/community-tutors-for-lagging-children-raise-scores-india.md) [+M] — basic skills taught to children who lag, by hired community tutors
+- [When lagging children were taken out for remedial teaching, the classmates left behind in smaller classes did not gain](../claims/smaller-classes-without-remedial-teaching-no-gain-india.md) [+M] — the gain came from the teaching, not from the smaller class
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): explicit teaching of a skill in a planned sequence, usually to a class. This pattern adds a recurring one-to-one schedule and session-by-session targeting from performance data.

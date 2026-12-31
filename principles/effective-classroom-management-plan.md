@@ -23,7 +23,7 @@ sources:
 # Effective Classroom Management Plan Criteria
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 49 studies (16 causal, 16 quant-synthesis, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 16 of 49 report an effect size · 30 claims rest on one study
+> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 50 studies (17 quant-synthesis, 16 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 16 of 50 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 

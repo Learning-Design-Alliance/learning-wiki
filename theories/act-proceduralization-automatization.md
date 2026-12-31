@@ -17,7 +17,7 @@ sources:
 # ACT* (Adaptive Control of Thought): automatization as proceduralization of declarative knowledge through practice
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 against) · 4 studies (3 causal, 1 review), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Anderson's ACT* model, described in the review as the most widely accepted theory of how automaticity is brought about, holds that knowledge starts as explicit declarative information, "knowledge that," which is turned into specialized procedural rules, "knowledge how," through analogy with examples and general behavioural rules. This transformation is called proceduralization; forms produced by controlled processing become automatic through practice and repetition, are stored in long-term memory, and require little attention control. Learning thus involves a shift from controlled to automatic processing, releasing controlled processes for higher levels of processing.
@@ -42,6 +42,8 @@ Anderson's ACT* model, described in the review as the most widely accepted theor
 - [Attention plays a major role in L2 learning because a task-relevant knowledge base is built in memory through attention](../claims/attention-builds-task-relevant-knowledge-base.md) [+W]
 - [Automatization of L2 skills requires extensive practice in a consistent environment, not repetition of grammar rules as in traditional exercises](../claims/automatization-requires-practice-consistent-environment.md) [+W]
 - [Practice of grammar rules improves only the practiced skill, showing skill specificity of L2 automatization](../claims/skill-specificity-l2-grammar-practice.md) [+W]
+- [Adults who practised controlling a simulated system got much better at it but no better at answering questions about how it works](../claims/practice-improves-system-control-not-ability-to-answer-questions-about-it.md) [-W]
+- [Learners' control of a simulated system jumped long before they could give advice that helped anyone else: only advice recorded after about 570 trials improved a newcomer's performance](../claims/people-control-a-system-long-before-they-can-tell-others-how.md) [-W]
 
 ## Related Theories
 
