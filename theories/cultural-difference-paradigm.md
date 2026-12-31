@@ -41,8 +41,9 @@ The review traces this paradigm to Cole and Bruner (1971) building on Labov's fi
 
 ## Related Theories
 
+- [Home and School Ways with Words](home-and-school-ways-with-words.md): an ethnography of two communities and the school
 - [Contextual Systems Model (CSM): child/family and school/schooling as interrelated systems](contextual-systems-model-csm.md)
-- [Deficit paradigm: minority underachievement explained by deficits the child brings to school](deficit-paradigm-minority-underachievement.md)
+- [Deficit Thinking](deficit-paradigm-minority-underachievement.md)
 - [Holistic paradigm: underachievement as a multi-factor, multi-level phenomenon](holistic-paradigm-underachievement.md)
 - [Reyes and Stanic's five-aspect model of differences in mathematics achievement](reyes-stanic-five-aspect-model.md)
 

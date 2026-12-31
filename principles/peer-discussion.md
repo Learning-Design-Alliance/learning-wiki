@@ -131,6 +131,8 @@ An immediate isomorphic-question gain, delayed retention, transfer to an unfamil
 - [Communities of Practice](communities-of-practice.md) — recurring peer discussion helps sustain shared practice and meaning-making.
 - [Perspective Seeking/Multiple Perspectives](cognitive-flexibility.md) — discussion is a core mechanism for surfacing alternative views.
 - [Building Empathy](building-empathy.md) — structured peer talk can deepen understanding of others' experience and reasoning.
+- [Turn-taking in conversation and in classrooms](../theories/turn-taking-conversation-and-classroom.md)
+- [Exploratory talk and interthinking](../theories/exploratory-talk-interthinking.md)
 
 ## Examples
 

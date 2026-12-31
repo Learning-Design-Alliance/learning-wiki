@@ -42,6 +42,7 @@ In educational settings, Existentialists focus on giving students personal choic
 - [Realism (Educational Philosophy)](realism-educational-philosophy.md) — the other dualist tradition Existentialism rejects
 - [Taxonomy of four general philosophies organized by the three basic philosophical questions](general-philosophies-taxonomy-apps.md)
 - [Traditional versus modern philosophies distinguished by who determines ends and means](traditional-modern-philosophies-ends-means.md)
+- [Discontinuous education: crisis and new beginning (Bollnow)](discontinuous-education-bollnow.md)
 
 ## Examples
 - A classroom structure that lets students choose their own topics, evaluation criteria, or project direction as a matter of principle, not just as a motivational device

@@ -147,6 +147,8 @@ The expectation should weaken if comparisons of facilitated, structured discussi
 Analysis of a case, attitudes toward a group, willingness to raise race later, professional conduct, and learners' own sense of whether the discussion helped them are separate outcomes, and the present evidence settles none of them for discussion of race.
 
 ## Related Principles
+- [Anti-Oppressive Education](../theories/anti-oppressive-education.md)
+- [Critical Race Theory in Education](../theories/critical-race-theory-in-education.md) and [Counter-Storytelling](../theories/counter-storytelling.md): theories that inform what such a discussion can be about
 - [Developing Your Cultural Awareness](developing-your-cultural-awareness.md) — instructors need reflective preparation before facilitating race-conscious dialogue well.
 - [Building Empathy](building-empathy.md) — discussion about race often requires careful perspective-taking without demanding agreement.
 - [Perspective Seeking/Multiple Perspectives](cognitive-flexibility.md) — structured comparison of perspectives can deepen racial and social analysis.

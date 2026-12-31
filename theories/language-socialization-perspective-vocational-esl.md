@@ -47,6 +47,7 @@ The article interprets participants' learning through a language socialization l
 - [Sociocultural theory as the lens through which SLA views learners and learning](sociocultural-theory-lens-sla-learners.md)
 - [Vygotsky's sociocultural theory: development is historically situated, culturally determined, and proceeds through internalization of social interaction](vygotsky-sociocultural-theory-overview.md)
 - [Sociocultural Theory](sociocultural-theory.md)
+- [Language socialization](language-socialization.md)
 
 ## Examples
 

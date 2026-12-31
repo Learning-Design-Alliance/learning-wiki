@@ -61,6 +61,8 @@ Translanguaging reframes home languages as an asset rather than a deficit, which
 
 ## Related Strategies
 
+- [Dynamic Bilingualism and Translanguaging](../theories/dynamic-bilingualism-and-translanguaging.md): the theory behind the strategy
+- [Raciolinguistic Ideologies](../theories/raciolinguistic-ideologies.md): how listeners judge racialized speakers
 - [Activating background knowledge](activate_background_knowledge.md) — translanguaging is the primary vehicle for activating knowledge encoded in the home language
 - [Accessible syntax](accessible_syntax.md) — complements translanguaging by lowering the linguistic barrier of English input
 - [Address mother tongue interference](address_mother_tongue_interference.md) — the deficit-framed counterpart; translanguaging reframes the same phenomenon as repertoire use

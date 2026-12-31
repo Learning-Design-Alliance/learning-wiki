@@ -127,6 +127,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md): a general design for expert guidance of learners, where this pattern is organised around a community issue and ends in action.
 - [Emergent Curriculum](emergent-curriculum.md): takes direction from learners' interests as they arise, where this pattern fixes a six-phase research cycle ending in action.
 - [Fostering Communities of Learning (FCL)](fostering-communities-of-learning-fcl.md): builds a community of learners around shared research and sharing, where this pattern centres on an issue in learners' own setting and on advocating for change.
+- [Participatory research: knowledge made with people, for change](../theories/participatory-research-knowledge-and-action.md)
 
 ## Examples
 - [OMP-based preceptor education program (PEP) developed through participatory action research](../designs/omp-based-pep-par-program.md)

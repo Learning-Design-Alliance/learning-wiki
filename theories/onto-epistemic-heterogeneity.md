@@ -7,8 +7,12 @@ canonical: true
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-08-29
+  at: 2026-12-31
 sources:
+  - id: bang-medin-2010
+    resource: "https://doi.org/10.1002/sce.20392"
+    title: "Bang, M., & Medin, D. (2010). Cultural processes in science education: Supporting the navigation of multiple epistemologies. *Science Education, 94*(6), 1008-1026."
+    author: "Bang, M., & Medin, D."
   - id: higgs-kaimana-isero-2026
     resource: "https://doi.org/10.1080/10508406.2026.2686084"
     title: "Higgs, J. M., Kaimana, M., & Isero, M. (2026). Leveraging Onto-Epistemic Heterogeneity for \"Outward\" Exploration: Cultivating Critical AI Awareness in the ELA Classroom. Journal of the Learning Sciences."
@@ -22,6 +26,8 @@ sources:
 
 ## Description
 Onto-epistemic heterogeneity (OEH) proposes that ontology (who learners are, their identities and lived histories) and epistemology (how learners come to know) are inseparable, and that liberatory instruction must treat learners' diverse identities, experiences, and cultural backgrounds as legitimate sources of disciplinary knowledge rather than a motivational bridge to be set aside once "real" academic content begins. It departs from equity approaches that simply widen access to a discipline treated as settled and value-neutral. The framework is operationalized through three sensibilities: **multiplicity** (knowledge is plural and situated, not singular or objective, and whose knowledge is valued reflects power dynamics), **horizontality** (learners draw on multiple activity systems — home, school, community — as equally legitimate resources for disciplinary learning, rather than ranking academic knowledge above everyday knowledge), and **dialogicality** (meaning is made discursively, through language that is never neutral but shaped by interaction among different social voices).
+
+**An earlier, related argument.** Bang and Medin (2010) object to efforts at diversity in science that "assume that science and science learning are acultural". From work with urban and rural Native American communities, they propose a change of aim: science education should stop trying to have students adopt one epistemology and should support "students' navigation of multiple epistemologies". They summarise evidence on community-based science education in support; only the abstract was read, so that evidence is not reported here.
 
 ## Implications
 
@@ -45,6 +51,7 @@ Onto-epistemic heterogeneity (OEH) proposes that ontology (who learners are, the
 
 ## Related Theories
 
+- [Epistemologies of the South](epistemologies-of-the-south.md)
 - [Situated Learning](situated-learning.md) — both treat knowledge as inseparable from the social and cultural context of the knower
 - [Constructivism](constructivism.md) — extends constructivist meaning-making by treating identity and cultural positioning, not just prior knowledge, as constitutive of what is learned
 - [Cultural-Historical Activity Theory](cultural-historical-activity-theory.md) — both frameworks treat participants' distinct histories and ways of knowing as shaping the object of learning, rather than as noise to be normalized away
@@ -59,6 +66,7 @@ Onto-epistemic heterogeneity (OEH) proposes that ontology (who learners are, the
 - [Three design heuristics for leveraging stimming pedagogically: offer stim affordances, legitimize stims as discursive resource, and leverage stims as epistemic actions](../strategies/stimming-design-heuristics.md)
 
 ## Key Sources
+- Bang, M., & Medin, D. (2010). Cultural processes in science education: Supporting the navigation of multiple epistemologies. *Science Education, 94*(6), 1008-1026. [doi:10.1002/sce.20392](https://doi.org/10.1002/sce.20392) (abstract read)
 - Higgs, J. M., Kaimana, M., & Isero, M. (2026). Leveraging Onto-Epistemic Heterogeneity for "Outward" Exploration: Cultivating Critical AI Awareness in the ELA Classroom. *Journal of the Learning Sciences*. [https://doi.org/10.1080/10508406.2026.2686084](https://doi.org/10.1080/10508406.2026.2686084)
 - Warren, B., Vossoughi, S., Rosebery, A., Bang, M., & Taylor, E. V. (2020). Multiple ways of knowing: Re-imagining disciplinary learning. In N. S. Nasir, C. D. Lee, R. Pea, & M. McKinney de Royston (Eds.), *Handbook of the cultural foundations of learning* (pp. 277-293). Routledge.
 - Vossoughi, S., Marin, A., & Bang, M. (2023). Toward just and sustainable futures: Human learning and relationality within socio-ecological systems. *Review of Research in Education, 47*(1), 218-273.

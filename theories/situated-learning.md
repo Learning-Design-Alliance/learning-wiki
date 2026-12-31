@@ -2,13 +2,25 @@
 type: theory
 id: situated-learning
 title: Situated Learning
-description: Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used.
+description: "Brown, Collins and Duguid's argument that knowledge is partly a product of the activity, context and culture in which it is learned and used, so that school tasks cut off from real practice teach something different from what they claim to teach."
 canonical: true
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-08-29
+  at: 2026-12-31
 sources:
+  - id: lave-wenger-1991
+    resource: "https://doi.org/10.1017/cbo9780511815355"
+    title: "Lave, J., & Wenger, E. (1991). *Situated learning: Legitimate peripheral participation*. Cambridge University Press."
+    author: "Lave, J., & Wenger, E."
+  - id: anderson-1996
+    resource: "https://doi.org/10.3102/0013189X025004005"
+    title: "Anderson, J. R., Reder, L. M., & Simon, H. A. (1996). Situated learning and education. *Educational Researcher, 25*(4), 5-11."
+    author: "Anderson, J. R., Reder, L. M., & Simon, H. A."
+  - id: gilbert-1999
+    resource: "https://eric.ed.gov/?id=ED436153"
+    title: "Gilbert, L. S. (1999). Where is my brain? Distributed cognition, activity theory, and cognitive tools. *Proceedings of the AECT National Convention*."
+    author: "Gilbert, L. S."
   - id: brown-1989
     resource: "https://doi.org/10.3102/0013189X018001032"
     title: "Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42"
@@ -22,12 +34,32 @@ moved_from: [principle/situated-learning]
 > **Evidence** · 37 claims (29 for, 6 mixed, 2 against) · 37 studies (13 qualitative, 10 causal, 5 review, 3 design, 2 quant-synthesis, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 37 report an effect size · 33 claims rest on one study
 
 ## Description
-Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used. Learning is strengthened when it happens through participation in authentic practices rather than only through abstract decontextualized instruction.
+Brown, Collins and Duguid (1989) attack an assumption that much schooling makes without saying so: that knowing can be separated from doing. On that view knowledge is a self-contained substance, abstracted from situations so that it can be taught in a classroom and used anywhere. Their answer is that knowledge is *situated*. It is "in part a product of the activity, context, and culture in which it is developed".
 
-## Core Idea
-- Cognition is shaped by activity, tools, roles, and communities, not just by the individual mind in isolation.
+They argue it in steps.
+
+- **Words.** Outside school a 17-year-old has learned about 5,000 words a year by listening, talking and reading. Taught from dictionary definitions, students write sentences such as "Mrs. Morrow stimulated the soup." Words get part of their meaning from use, and the authors say the same is true of concepts.
+- **Tools.** Concepts are like tools. A person can own one and be unable to use it. Learning to use it means learning how a community uses it, as carpenters and cabinet makers use the same chisel differently.
+- **Enculturation.** So learning a subject means entering its culture. Students, though, meet mostly the culture of school. School tasks are credited to mathematicians or historians but are "ersatz activity", and success at them may have little bearing on anything else.
+
+What follows for teaching is **authentic activity**, "the ordinary activity of the practitioners in a culture". They stress that this is not only expert work at the front of a field. Simple tasks count when they belong to the practice. The method they propose is [cognitive apprenticeship](cognitive-apprenticeship.md), and they show it in two mathematics classrooms, Schoenfeld's and Lampert's.
+
+They do not say that knowledge can never be general. Generality, in their account, comes from use in many situations: it is "not abstract, but situated across multiple contexts."
+
+Lave and Wenger use the same words, *situated learning*, for a different argument, about newcomers becoming members of a community. That is described at [legitimate peripheral participation](legitimate-peripheral-participation.md). This page is about knowledge and what teaching does to it.
+
+## What it rests on
+The authors call their paper "consciously speculative". It puts together research by others: studies of vocabulary learning, Lave's observations of shoppers, dieters and tailors, Scribner's of dairy loaders and Hutchins's of navigation teams. The two classrooms are described as examples. The paper reports no comparison of taught groups, and the authors say a full theory of situated cognition is still to be written.
+
+## Objections and limits
+- Anderson, Reder and Simon (1996) take up four claims they find in the situated learning literature: that action is grounded in the concrete situation, that knowledge does not transfer between tasks, that training by abstraction is of little use, and that instruction must take place in complex social settings. They evaluate each critically, mainly for mathematics. Only the ERIC summary was read. Gilbert (1999), citing them and Nardi, sums up the criticism: the theory overestimates how specific knowledge is to its setting, does not account for people's ability to transfer from one context to another, and does not consider lasting structures and their design.
+- The authors name a hard problem themselves: how to tell what teaching should make explicit and what it should leave implicit. They add that many exceptional teachers may have solved it on their own.
 
 ## Implications
+- Ask of each task: who, outside school, does this, and would they recognise it? If only students do it, change it.
+- Start from what learners can already do in familiar settings, then bring in the standard method as one more useful way (Lampert's order with multiplication).
+- Work on problems whose answers the teacher does not hold ready, so that students see how someone in the field thinks.
+- Use an idea in several different situations before treating it as learned.
 - Supports authentic tasks, apprenticeship, communities of practice, and scenario-based learning.
 - Qualifies theories that treat learning only as internal information processing.
 
@@ -76,12 +108,13 @@ Situated learning holds that knowledge is inseparable from the social, material,
 ## Related Theories
 
 - [Constructivism](constructivism.md)
+- [Cognition in everyday practice](cognition-in-everyday-practice.md) — the studies of shoppers and dieters this account draws on
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md)
 - [Boundary Crossing Learning](boundary-crossing-learning.md) — extends situated learning to the specific interpretive work required when a learner moves between two distinct authentic practices, not just into one
 - [Sociocultural Theory](sociocultural-theory.md) — shares the view that knowledge and cognition are inseparable from social and cultural context
 - [Connectivism](connectivism.md) — also locates learning outside the individual mind, but in digital networks rather than embodied social practice
 - [Situated cognition: context, authenticity, and activity as key dimensions](situated-cognition-context-authenticity-activity.md)
-- [Situated Learning theory (legitimate peripheral participation in communities of practice)](situated-learning-theory-review-account.md)
+- [Situated Learning theory (legitimate peripheral participation in communities of practice)](legitimate-peripheral-participation.md)
 - [Sociocultural theory as the lens through which SLA views learners and learning](sociocultural-theory-lens-sla-learners.md)
 
 ## Examples
@@ -90,9 +123,10 @@ Situated learning holds that knowledge is inseparable from the social, material,
 - [Situational training game design pattern: authentic scenarios plus progressive challenge and real-time feedback](../designs/situational-training-game-design-pattern.md)
 
 ## Key Sources
-- Lave, J., & Wenger, E. (1991). *Situated learning: Legitimate peripheral participation*. Cambridge University Press. [doi:10.1017/cbo9780511815355](https://doi.org/10.1017/cbo9780511815355)
-- Lave, J., & Wenger, E. (1991). *Situated learning*. Cambridge University Press. [doi:10.1017/cbo9780511815355](https://doi.org/10.1017/cbo9780511815355)
-- Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42. [https://doi.org/10.3102/0013189X018001032](https://doi.org/10.3102/0013189X018001032)
+- Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42. [doi:10.3102/0013189X018001032](https://doi.org/10.3102/0013189X018001032) (full text read, in the longer 1988 technical report, ERIC ED342357)
+- Lave, J., & Wenger, E. (1991). *Situated learning: Legitimate peripheral participation*. Cambridge University Press. [doi:10.1017/cbo9780511815355](https://doi.org/10.1017/cbo9780511815355) (publisher's summary read)
+- Anderson, J. R., Reder, L. M., & Simon, H. A. (1996). Situated learning and education. *Educational Researcher, 25*(4), 5-11. [doi:10.3102/0013189X025004005](https://doi.org/10.3102/0013189X025004005) (ERIC summary read)
+- Gilbert, L. S. (1999). Where is my brain? Distributed cognition, activity theory, and cognitive tools. *Proceedings of the AECT National Convention*. [ERIC ED436153](https://eric.ed.gov/?id=ED436153) (full text opened; the section on theories read)
 
 <!-- merged 2026-10-05 from principles/situated-learning ("Situated Learning"), misfiled as a principle and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 
@@ -158,4 +192,12 @@ Situated learning is strongest where knowledge is inseparable from the settings,
 ## Key Sources
 - Lave, J., & Wenger, E. (1991). *Situated learning*. Cambridge University Press. [doi:10.1017/cbo9780511815355](https://doi.org/10.1017/cbo9780511815355)
 - Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. *Educational Researcher, 18*(1), 32-42. [https://doi.org/10.3102/0013189X018001032](https://doi.org/10.3102/0013189X018001032)
+-->
+
+<!-- deprecated 2026-12-31: description replaced from the founding article
+## Description
+Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used. Learning is strengthened when it happens through participation in authentic practices rather than only through abstract decontextualized instruction.
+
+## Core Idea
+- Cognition is shaped by activity, tools, roles, and communities, not just by the individual mind in isolation.
 -->

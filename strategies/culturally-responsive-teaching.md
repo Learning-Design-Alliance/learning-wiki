@@ -13,14 +13,14 @@ generated:
 # Culturally Responsive Teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 14 studies (8 causal, 3 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
+> **Evidence** · 6 claims (6 for) · 13 studies (9 causal, 2 quant-synthesis, 2 review), `q2`–`q4` · 2 of 13 report an effect size · 2 claims rest on one study
 
 ## Description
 Culturally responsive teaching (CRT) engages students in the learning process, both cognitively and emotionally, through an understanding of how their identity and perspective are shaped by their culture and community experiences. It encompasses race, language, gender, and ability, and uses this knowledge to promote equity, reduce bias, and foster a sense of belonging for each student. In practice, instructors learn about students' cultural frameworks, examine their own implicit bias, and design learning experiences that connect new content to students' existing knowledge and communities.
 
 ## Design Implications
 
-CRT treats students' cultural knowledge as an instructional asset rather than a deficit, activating it as prior knowledge on which new learning is built [Activating prior knowledge improves learning.](../claims/activation-improves-learning.md) [+M]. Belonging is not a soft add-on: students' sense of belonging and perceptions of fairness predict engagement and persistence, particularly for students from historically marginalized groups [Autonomy-supportive teaching fosters intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M]. CRT also functions as a lens for auditing curriculum and interaction patterns — identifying where implicit bias shows up in examples, participation structures, and assessment.
+CRT treats students' cultural knowledge as an instructional asset rather than a deficit, activating it as prior knowledge on which new learning is built [Activating prior knowledge improves learning.](../claims/activation-improves-learning.md) [+M]. Belonging is not a soft add-on: first-year students' [sense of belonging predicts their intentions to persist](../claims/sense-of-belonging-predicts-persistence-intentions.md) [+M], and [teachers' provision of opportunities to belong predicts Black and Latine students' engagement](../claims/opportunities-to-belong-predict-engagement.md) [+M]. CRT also functions as a lens for auditing curriculum and interaction patterns — identifying where implicit bias shows up in examples, participation structures, and assessment.
 
 ### Context
 #### Requirements
@@ -80,6 +80,7 @@ CRT treats students' cultural knowledge as an instructional asset rather than a 
 
 ## Related Strategies
 
+- [Culturally Responsive Teaching (theory)](../theories/culturally-responsive-teaching.md): Gay's argument for it
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — CRT extends activation to cultural and community knowledge as the bridge to new content
 - [Community-Based Learning](../principles/community-based-learning.md) — situates instruction in students' communities, enacting the asset-based stance directly
 - [Building Empathy](../principles/building-empathy.md) — the intergroup-attitude work that supports inclusive classrooms

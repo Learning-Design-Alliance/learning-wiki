@@ -45,6 +45,7 @@ Cognitive apprenticeship is the theory that complex thinking is learned through 
 
 ## Related Theories
 
+- [Craft apprenticeship and bodily learning](craft-apprenticeship-bodily-learning.md) — the craft model this method adapts, where much is never put into words
 - [Situated Learning](situated-learning.md)
 - [Cognitive Load Theory](cognitive-load-theory.md)
 - [Sociocultural Theory](sociocultural-theory.md) — operationalizes the Zone of Proximal Development and scaffolding via modeling, coaching, and fading

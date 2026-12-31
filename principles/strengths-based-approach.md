@@ -170,6 +170,7 @@ Teacher expectations, recognized competence in a familiar form, self-efficacy, p
 
 ## Related Principles
 
+- [Community Cultural Wealth](../theories/community-cultural-wealth.md): a critical race account of strengths schools fail to see
 - [Learner Choice](autonomy.md) — strengths-based design often creates multiple legitimate pathways into a task.
 - [Foster Growth Mindset](motivation.md) — asset framing helps learners interpret challenge as workable rather than identity-defining.
 - [Developing Your Cultural Awareness](developing-your-cultural-awareness.md) — instructors need cultural awareness to recognize strengths accurately.

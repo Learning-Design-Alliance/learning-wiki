@@ -41,6 +41,7 @@ The article presents critical pedagogy, developed from Freire, Gramsci, Apple, G
 
 ## Related Theories
 
+- [Critical Pedagogy](critical-pedagogy.md): Freire's argument and its critics
 - [Giroux's critical pedagogy is a program of rhetorical education in which pedagogy is a form of cultural production](critical-pedagogy-as-rhetorical-education.md)
 
 ## Examples

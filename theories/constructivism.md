@@ -7,18 +7,59 @@ canonical: true
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-08-29
+  at: 2026-12-31
+sources:
+  - id: phillips-1995
+    resource: "https://doi.org/10.3102/0013189x024007005"
+    title: "Phillips, D. C. (1995). The good, the bad, and the ugly: The many faces of constructivism. *Educational Researcher, 24*(7), 5-12."
+    author: "Phillips, D. C."
+  - id: phillips-2000
+    resource: "https://eric.ed.gov/?id=ED458689"
+    title: "Phillips, D. C. (Ed.). (2000). *Constructivism in education: Opinions and second opinions on controversial issues* (99th Yearbook of the National Society for the Study of Education)."
+    author: "Phillips, D. C. (Ed.)"
+  - id: steffe-gale-2012
+    resource: "https://doi.org/10.4324/9780203052600"
+    title: "Steffe, L. P., & Gale, J. (Eds.). (2012). *Constructivism in education*. Routledge."
+    author: "Steffe, L. P., & Gale, J. (Eds.)"
+  - id: tobin-2012
+    resource: "https://doi.org/10.4324/9780203053409"
+    title: "Tobin, K. G. (Ed.). (2012). *The practice of constructivism in science education*. Routledge. (First published 1993)"
+    author: "Tobin, K. G. (Ed.)"
+  - id: boudourides-2003
+    resource: "https://doi.org/10.21432/t2989z"
+    title: "Boudourides, M. A. (2003). Constructivism, education, science, and technology. *Canadian Journal of Learning and Technology, 29*(3)."
+    author: "Boudourides, M. A."
+  - id: garbett-2011
+    resource: "https://doi.org/10.14221/ajte.2011v36n6.5"
+    title: "Garbett, D. (2011). Constructivism deconstructed in science teacher education. *Australian Journal of Teacher Education, 36*(6), 36-49."
+    author: "Garbett, D."
+  - id: cohen-1990
+    resource: "https://doi.org/10.3102/01623737012003311"
+    title: "Cohen, D. K. (1990). A revolution in one classroom: The case of Mrs. Oublier. *Educational Evaluation and Policy Analysis, 12*(3), 311-329."
+    author: "Cohen, D. K."
 ---
 
 # Constructivism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 46 claims (24 for, 20 mixed, 2 against) · 45 studies (17 causal, 8 quant-synthesis, 7 theoretical, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 45 report an effect size · 41 claims rest on one study
+> **Evidence** · 49 claims (24 for, 23 mixed, 2 against) · 48 studies (17 causal, 8 quant-synthesis, 8 theoretical, 5 associational, 4 review, 3 qualitative, 3 design), `q1`–`q4` · 7 of 48 report an effect size · 44 claims rest on one study
 
 ## Description
 Constructivism is the broad view that learners actively build understanding by connecting new experiences and information to what they already know. Rather than treating knowledge as something transmitted whole from teacher to learner, constructivist perspectives emphasize interpretation, prior knowledge, social interaction, and meaning-making.
 
 In instruction, constructivism is less a single method than a family resemblance across approaches that value active engagement, explanation, inquiry, collaboration, and reflection. It is often contrasted with highly transmissive teaching, but in practice many effective designs mix constructivist processes with explicit modeling, sequencing, and feedback.
+
+**The several constructivisms.** Phillips (1995) opens his review by saying that constructivism has become "something akin to a secular religion", with "many sects-each of which harbors some distrust of its rivals". He sorts the writers along three dimensions and judges the good and the bad in them. Later surveys give the main lines. In *personal* constructivism, traced to Piaget and pressed further by von Glasersfeld, the individual does the constructing. In *social* constructivism, traced to Vygotsky, a group does. *Radical* constructivism adds that knowledge cannot be a picture of a world outside experience; it is what works within experience. *Sociological* constructivism is about something else again: how the public knowledge of a science is made (Boudourides, 2003). Grandy makes the point that the two kinds of claim can be held apart: one is about how people learn, the other about reality (see the claim below).
+
+**A theory of learning, not a method.** The collections make the same point. The summary of Tobin's volume on science education says that viewing constructivism "as a method that can be used in a classroom" weakens it, because it is a way of thinking about education. Garbett (2011) traces what happens otherwise. In her own science methods course, constructivism had shrunk to a routine of diagnose, engage and evaluate.
+
+## What it rests on
+Constructivism as a family rests on theories of knowledge and development, and each branch has its own support. Piaget's and Vygotsky's work is described on their own pages. The works added here are reviews, debates and collections (Phillips, 1995, 2000; Steffe & Gale, 2012; Tobin, 2012), and most were read only in summary. Studies that compare "constructivist" with "traditional" teaching test particular lessons, not the theory; those studies are listed under Claims.
+
+## Objections and limits
+- **About knowledge.** Phillips's 2000 yearbook includes a critique of radical social constructivism by Slezak and an essay on the "seductive illusions" of von Glasersfeld and Gergen. Only their titles and the editor's summary were read.
+- **About content.** Garbett (2011) reports Matthews's charge that constructivism devalued scientific knowledge, which became "whatever makes sense to you". She also cites Kirschner, Sweller and Clark (2006) for the finding that minimal guidance is "significantly less effective and efficient" than guidance designed to support learning. Her reply is that constructivism never prescribed one technique, and that teachers need more subject knowledge to teach this way.
+- **About putting it into practice.** Cohen (1990) watched a teacher who believed a new mathematics policy had transformed her teaching and saw new activities carried out in a traditional way (linked below).
 
 ## Implications
 
@@ -84,6 +125,10 @@ In instruction, constructivism is less a single method than a family resemblance
 - [Lesson subject significantly moderates the effect of constructivism on attitudes: positive for science and technology and other subjects, not significant for mathematics](../claims/lesson-subject-moderates-constructivism-attitude-effect.md) [~W]
 - [Across 53 comparisons from Turkey, students taught with constructivist approaches scored higher on achievement than students taught traditionally (average effect 1.156), but results varied widely and doctoral theses showed no reliable difference](../claims/constructivist-approach-overall-effect-achievement.md) [+W]
 
+- [One second-grade teacher in California believed a new mathematics policy had transformed her teaching, but observation showed new activities carried out in a largely traditional way](../claims/teacher-believed-math-teaching-transformed-observation-mixed.md) [~W]
+- [Cognitive constructivism has strong empirical support and suggests new directions for science education, and must be distinguished from metaphysical constructivism](../claims/grandy-cognitive-vs-metaphysical-constructivism.md) [~W]
+- [Criticism that minimally guided instruction yields poorer outcomes than direct instruction applies only if those strategies are taken as the sole constructivist arrangements](../claims/minimally-guided-criticism-limited-scope.md) [~W]
+
 ## The evidence by question
 - *Should novices be left to discover the target content without support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
 - *Which kind of activity: manipulating material, generating beyond it, or building on a partner's ideas?* [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [+M]
@@ -128,6 +173,13 @@ In instruction, constructivism is less a single method than a family resemblance
 - [Inquiry-based learning as a constructivist, student-centered method in which students identify and investigate their own problems](../designs/ibl-student-centered-question-driven.md)
 
 ## Key Sources
+- Phillips, D. C. (1995). The good, the bad, and the ugly: The many faces of constructivism. *Educational Researcher, 24*(7), 5-12. [doi:10.3102/0013189x024007005](https://doi.org/10.3102/0013189x024007005) (opening of the article and ERIC summary read)
+- Phillips, D. C. (Ed.). (2000). *Constructivism in education: Opinions and second opinions on controversial issues* (99th Yearbook of the National Society for the Study of Education). [ERIC ED458689](https://eric.ed.gov/?id=ED458689) (ERIC summary read)
+- Steffe, L. P., & Gale, J. (Eds.). (2012). *Constructivism in education*. Routledge. [doi:10.4324/9780203052600](https://doi.org/10.4324/9780203052600) (publisher's summary read)
+- Tobin, K. G. (Ed.). (2012). *The practice of constructivism in science education*. Routledge. (First published 1993) [doi:10.4324/9780203053409](https://doi.org/10.4324/9780203053409) (publisher's summary read)
+- Boudourides, M. A. (2003). Constructivism, education, science, and technology. *Canadian Journal of Learning and Technology, 29*(3). [doi:10.21432/t2989z](https://doi.org/10.21432/t2989z) (full text opened; the first half read)
+- Garbett, D. (2011). Constructivism deconstructed in science teacher education. *Australian Journal of Teacher Education, 36*(6), 36-49. [doi:10.14221/ajte.2011v36n6.5](https://doi.org/10.14221/ajte.2011v36n6.5) (full text opened; the introduction and literature review read)
+- Cohen, D. K. (1990). A revolution in one classroom: The case of Mrs. Oublier. *Educational Evaluation and Policy Analysis, 12*(3), 311-329. [doi:10.3102/01623737012003311](https://doi.org/10.3102/01623737012003311) (abstract and ERIC summary read)
 - Piaget, J. (1970). *Science of education and the psychology of the child*. Viking.
 - Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes*. Harvard University Press.
 - Bransford, J. D., Brown, A. L., & Cocking, R. R. (Eds.). (2000). *How people learn*. National Academy Press. [doi:10.17226/9853](https://doi.org/10.17226/9853)

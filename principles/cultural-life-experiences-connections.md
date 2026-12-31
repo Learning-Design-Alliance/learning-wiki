@@ -243,6 +243,7 @@ The present evidence establishes no dose, no sequence, no effect on achievement 
 
 ## Related Principles
 
+- [Culturally Relevant Pedagogy](../theories/culturally-relevant-pedagogy.md) and [Culturally Responsive Teaching](../theories/culturally-responsive-teaching.md): the theories behind much of this practice
 - [Building Empathy](building-empathy.md) — cultural connection often depends on taking learners' lived realities seriously.
 - [Developing Your Cultural Awareness](developing-your-cultural-awareness.md) — instructors need awareness of their own assumptions to make meaningful connections well.
 - [Strengths-Based Approach](strengths-based-approach.md) — this principle treats learner background as an asset rather than a deficit.

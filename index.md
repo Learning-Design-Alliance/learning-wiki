@@ -48,13 +48,13 @@ The practices a design process is made of — analysis, elicitation, mapping and
 ### [Research Methods](research-methods/index.md) (1932)
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-### [Theories](theories/index.md) (1368)
+### [Theories](theories/index.md) (1426)
 Explanatory frameworks that ground principles and claims.
 
 ### [Learner Variables](learner-variables/index.md) (75)
 Canonical learner characteristics claims report findings about — one page per variable, so the same concept does not fragment across differently-worded tags.
 
-### [Claims](claims/index.md) (106976)
+### [Claims](claims/index.md) (107011)
 Empirical claims with evidence ratings, sources, and competing views.
 
 ---

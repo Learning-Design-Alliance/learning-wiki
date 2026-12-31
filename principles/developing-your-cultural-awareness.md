@@ -153,6 +153,7 @@ A changed scenario response, a changed tally, a changed learner experience and a
 
 ## Related Principles
 
+- [Multicultural Education](../theories/multicultural-education.md): the wider reform this awareness belongs to
 - [Cultural & Life Experiences Connections](cultural-life-experiences-connections.md) — cultural awareness helps instructors connect content to learner experience without stereotyping.
 - [Building Empathy](building-empathy.md) — empathy supports more careful interpretation of learner experience and perspective.
 - [Discussing Race](discussing-race.md) — race-conscious dialogue requires instructor reflection and cultural awareness to be facilitative rather than harmful.

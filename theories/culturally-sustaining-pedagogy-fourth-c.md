@@ -43,6 +43,7 @@ The presentation adds culturally sustaining pedagogy (citing Paris, 2012; [Paris
 
 ## Related Theories
 
+- [Culturally Sustaining Pedagogy](culturally-sustaining-pedagogy.md): the theory this project draws on
 - [Three-stage model of developing district computational thinking pathways: Getting Started, Getting Going, Getting Better](ct-pathway-development-stages.md)
 - [Tools, Themes, and Competencies framework for organizing a CT/CS pathway](tools-themes-competencies-framework.md)
 - [Critical Speculative Design Pedagogy](critical-speculative-design-pedagogy.md)
