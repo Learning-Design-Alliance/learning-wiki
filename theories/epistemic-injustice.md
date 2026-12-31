@@ -43,6 +43,8 @@ Epistemic injustice (Fricker, 2007) names two specific ways people can be wronge
 
 ## Related Theories
 
+- [Epistemologies of the South](epistemologies-of-the-south.md): justice among knowledges
+- [Situated Knowledges and Standpoint](situated-knowledges-and-standpoint.md)
 - [Onto-Epistemic Heterogeneity](onto-epistemic-heterogeneity.md) — both treat marginalized learners' lived experience as a constitutive epistemic resource rather than supplementary; onto-epistemic heterogeneity focuses on disciplinary learning generally, while epistemic injustice specifically names the credibility and interpretive-resource harms that occur when that experience is dismissed
 - [Funds of Knowledge](funds-of-knowledge.md) — shares the commitment to treating household/community knowledge as a legitimate resource, though funds of knowledge is more operational (specific elicitable practices) while epistemic injustice names the harm of not doing so
 - [Cultural-Historical Activity Theory](cultural-historical-activity-theory.md) — both attend to whose knowledge counts and how institutional or dominant framings can narrow or suppress other participants' meaning-making

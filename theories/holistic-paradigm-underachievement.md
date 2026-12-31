@@ -43,7 +43,7 @@ The review proposes the Holistic paradigm as a third approach that, despite diff
 
 - [Contextual Systems Model (CSM): child/family and school/schooling as interrelated systems](contextual-systems-model-csm.md)
 - [Cultural Difference paradigm: underachievement explained by mismatch between school and students' cultures](cultural-difference-paradigm.md)
-- [Deficit paradigm: minority underachievement explained by deficits the child brings to school](deficit-paradigm-minority-underachievement.md)
+- [Deficit Thinking](deficit-paradigm-minority-underachievement.md)
 
 ## Examples
 

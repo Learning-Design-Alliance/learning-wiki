@@ -71,6 +71,7 @@ Eliciting thinking converts passive reception into generative processing; verbal
 - [Questioning](../strategies/questioning.md) — the primary prompt mechanism for elicitation
 - [Check-ins](../principles/check-ins.md) — lightweight, frequent elicitation of student state and understanding
 - [Nine talk moves addressing four goals for productive discussion](nine-talk-moves-four-goals.md)
+- [The structure of classroom lessons (initiation, reply, evaluation)](../theories/classroom-lesson-structure-ire.md)
 
 ## Patterns That Use This Element
 - [Cognitively Guided Instruction (CGI) for Math](../principles/responsive-teaching.md) — teachers elicit children's informal solution strategies and build instruction on them

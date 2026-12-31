@@ -43,7 +43,7 @@ Pianta and Walsh's (1996) Contextual Systems Model, presented in the review as a
 
 - [Holistic paradigm: underachievement as a multi-factor, multi-level phenomenon](holistic-paradigm-underachievement.md)
 - [Bioecological Model of Human Development](bioecological-model-of-human-development.md)
-- [Deficit paradigm: minority underachievement explained by deficits the child brings to school](deficit-paradigm-minority-underachievement.md)
+- [Deficit Thinking](deficit-paradigm-minority-underachievement.md)
 - [Cultural Difference paradigm: underachievement explained by mismatch between school and students' cultures](cultural-difference-paradigm.md)
 - [Reyes and Stanic's five-aspect model of differences in mathematics achievement](reyes-stanic-five-aspect-model.md)
 

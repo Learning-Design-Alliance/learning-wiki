@@ -160,6 +160,7 @@ Comprehension of new texts, the practised disciplinary thinking skill, disciplin
 - [Epistemic Cognition](epistemic-cognition.md) — the standards for judging a kind of evidence, in any domain; this page applies them to a discipline's own texts
 - [Evaluating Sources](evaluating-sources.md) — lateral reading of unfamiliar web sources, a civic practice distinct from sourcing a discipline's documents
 - [Cognitive Apprenticeship pattern](../patterns/cognitive-apprenticeship.md) — modelling, coaching and fading inside authentic work, the hand-over this page uses
+- [Discourses with a capital D (Gee)](../theories/discourses-big-d-gee.md)
 
 ## Examples
 

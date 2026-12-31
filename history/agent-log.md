@@ -10,6 +10,17 @@ at the top, under this paragraph.
 - A release may now declare an analysis with `ai_processing: true` when its inputs are results of groups taken from published articles (maintainer approved, 2026-12-30). Nobody's data is processed, so there is nobody to disclose it to, and the check had no way to say so.
 - It is narrow: declared on the dataset, never the protocol; `aggregate` only; no result of a single person; a column naming each row's article and one naming its page or table; and a sentence saying that a model read them. One table of learners' records among the inputs brings the ordinary rule back. `research/SCHEMA.md`, "Figures read out of published articles"; `scripts/test_published_group_results.py` breaks each condition in turn, in CI.
 
+## 2026-12-31 · Founding works of fourteen research traditions, as theory pages
+
+- **The gap** (maintainer's reading list, 228 works that at least two scholars of a tradition name; an audit of theoretical perspectives found the wiki leaning away from them): six of the 228 were cited anywhere. The Critical Pedagogy page rested on a
+  content-site article, and there was no page on culturally relevant pedagogy, critical race theory, feminist or queer pedagogy, disability studies, or the structure of classroom talk.
+- **What was made:** 58 theory pages, one per idea and not one per work, about 18 rewritten or extended, and 35 claims. 121 of the 211 works tried are taken in, 22 are named as another source describes them, 68 are left out (nothing readable, a research handbook, or
+  no account of learning). Each page sets out the argument whole, then `## What it rests on` and `## Objections and limits`, so a theory is neither graded as a weak trial nor offered as proof that a method works.
+- **Most were read only in a publisher's or ERIC summary**, and each Key Sources line says which. Twelve were read in full text, the long books in part.
+- **A second agent tested every page against its sources:** about 900 statements, about 155 wrong and fixed. The commonest: a warning with no source, an author's point sharpened or turned round, the favourable half of a finding left out, one invented quotation.
+- **Held for the maintainer:** the fifteen works on Indigenous education, Smith's *Decolonizing Methodologies* and Grande's *Red Pedagogy*. Published principles (CARE, OCAP) ask that such knowledge not be taken without asking. No page draws on them; do not ingest them until the maintainer decides.
+- `situated-learning-theory-review-account` is now `legitimate-peripheral-participation` (old name kept as an alias).
+
 ## 2026-12-25 · "Compared with" on retrieval practice, productive failure and flipped learning
 
 - Three more pages now show, study by study, which of two designs did better, for whom and when it was tested (maintainer approved, 2026-12-24; method in `eval/compared-with/`): 51 rows from 30 studies. One agent wrote each section and another

@@ -43,6 +43,7 @@ The article applies Ricoeur's hermeneutical arc to film experience as a movement
 ## Related Theories
 
 - [Bildung as self-formation through encounter with the world and return to oneself](bildung-self-formation-return-to-self.md)
+- [Hermeneutic understanding (Gadamer)](hermeneutic-understanding-gadamer.md)
 
 ## Examples
 

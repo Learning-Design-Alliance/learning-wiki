@@ -57,6 +57,8 @@ A related, complementary construct is the **boundary object** (Star & Griesemer,
 - [Open source code fragments function as boundary objects between designers' and visitors' figured worlds](../claims/code-as-boundary-object-designer-visitor-figured-worlds.md) [+W] — attached 2026-11-17 from Pratim Sengupta et al. (2016), which proposed "Figured worlds and boundary work/play as a framework for public STEM learning".
 
 ## Related Theories
+
+- [Figured worlds](figured-worlds-identity-agency.md)
 - [Cultural-Historical Activity Theory](cultural-historical-activity-theory.md) — CHAT's boundary object concept is one of the sources boundary crossing draws on; CHAT emphasizes activity-system structure, while boundary crossing foregrounds the interpretive mechanisms (identification/coordination/reflection/transformation) of the crossing itself
 - [Ecological Paradigm of Interdisciplinary Learning](ecological-paradigm-of-interdisciplinary-learning.md) — boundary crossing gives a fine-grained account of the interpersonal/institutional mechanisms behind that paradigm's content and organization dilemmas
 - [Knowledge Objects and Knowledge Practices](knowledge-objects-and-knowledge-practices.md) — a related but distinct object-centered lens: knowledge objects foreground how an object is collaboratively built and evolves, while boundary objects foreground how one object serves multiple practices at once

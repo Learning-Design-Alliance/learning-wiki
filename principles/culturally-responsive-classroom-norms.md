@@ -155,6 +155,8 @@ Response quality during questioning, accuracy of the teacher's judgement, partic
 - [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](../claims/wait-time-increases-participation.md) [+W]
 
 ## Related Principles
+- [The Culture of Power](../theories/culture-of-power.md): why the classroom's conventions should be taught explicitly
+- [Home and School Ways with Words](../theories/home-and-school-ways-with-words.md): where differing norms of talk come from
 - [Social Interdependence](social-interdependence.md) — cooperative-learning structures directly serve students whose cultural background favors an interdependent self-concept
 - [Cultural & Life Experiences Connections](cultural-life-experiences-connections.md) — owns learners' own experience as the content and context of tasks; this page owns the interaction and management norms tasks are run under
 - [Peer Discussion](peer-discussion.md) — what discussing an answer with peers before a revote does, when pair talk is used as a lower-exposure response mode

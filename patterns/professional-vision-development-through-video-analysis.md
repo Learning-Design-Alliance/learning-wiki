@@ -130,6 +130,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Case-Based Learning](case-based-learning.md): learners reason through cases toward decisions; here the cases are video, the target is what is noticed, and diagnosis and principle-building are scaffolded in sequence.
 - [Professional Development](professional-development.md): a broad pattern for in-service learning; this unit could sit inside it, but it fixes a specific video-analysis sequence.
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a general act–reflect–generalise–try loop; this pattern puts the reflection and generalisation on recorded events and applies them to the learner's own recorded practice.
+- [Professional vision (Goodwin)](../theories/professional-vision.md)
 
 ## Examples
 - [1-hour faculty development workshop and six-item utility grading rubric](../designs/one-hour-narrative-evaluation-workshop-rubric.md)

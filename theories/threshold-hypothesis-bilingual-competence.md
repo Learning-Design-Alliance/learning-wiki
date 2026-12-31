@@ -47,6 +47,7 @@ The threshold hypothesis holds that there are threshold levels of linguistic com
 
 ## Related Theories
 
+- [Additive and Subtractive Bilingualism](additive-and-subtractive-bilingualism.md): the distinction and the 1962 study behind this debate
 - [Linguistic Threshold Hypothesis versus Linguistic Interdependence Hypothesis for ELL reading comprehension](linguistic-threshold-vs-interdependence-hypotheses.md)
 - [Cummins' theoretical framework relating language proficiency to academic achievement via threshold and interdependence hypotheses](cummins-framework-language-proficiency-academic-achievement.md)
 

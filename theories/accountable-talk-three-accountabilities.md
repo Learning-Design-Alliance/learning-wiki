@@ -43,7 +43,11 @@ The primer describes accountable talk (attributed to Resnick et al., 2018) as a 
 
 ## Related Theories
 
+- [Productive disciplinary engagement](productive-disciplinary-engagement.md) — adds who owns the problem to who must be answered
+- [Talking science and appropriating scientific discourse](talking-science-appropriating-discourse.md)
 - [Three-phase framework of teacher roles in collaborative learning: before, during, and after](three-phase-teacher-roles-before-during-after-collaboration.md)
+- [Dialogic teaching and dialogic pedagogy](dialogic-teaching-versus-conversation.md)
+- [Exploratory talk and interthinking](exploratory-talk-interthinking.md)
 
 ## Examples
 

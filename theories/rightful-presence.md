@@ -40,6 +40,8 @@ Rightful presence (Calabrese Barton & Tan) describes legitimate membership in a 
 
 ## Related Theories
 
+- [Black Feminist Thought in Education](black-feminist-thought-in-education.md)
+- [Disability Studies in Education](disability-studies-in-education.md)
 - [Self-Determination Theory](self-determination-theory.md) — rightful presence's emphasis on authored, non-conditional belonging overlaps with self-determination theory's relatedness and autonomy conditions
 - [Person-Centered Psychology](person-centered-psychology.md) — both frameworks hold that unconditional acceptance (not acceptance contingent on conforming) is what allows genuine engagement and vulnerability
 - [Inclusion versus rightful presence: a four-dimension contrast (rights, time, burden, culture)](inclusion-versus-rightful-presence-contrast.md)

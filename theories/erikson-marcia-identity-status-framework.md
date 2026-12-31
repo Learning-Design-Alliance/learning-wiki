@@ -39,6 +39,7 @@ The paper organizes its study around Erikson's lifespan psychosocial development
 ### Claims
 
 ## Related Theories
+- [Adolescence, culture and education for choice (Mead)](education-for-choice-mead.md)
 - 
 
 ## Examples

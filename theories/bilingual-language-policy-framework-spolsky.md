@@ -45,7 +45,7 @@ The article builds a conceptual framework for researching language policy on bil
 - [Bilingual language policy implementation in Indonesian higher education is categorized as the preservation of local and national identity](../claims/bilingual-policy-preserves-local-national-identity-indonesia.md) [+W]
 
 ## Related Theories
-- 
+- [Linguistic Human Rights in Education](linguistic-human-rights-in-education.md): the case for mother-tongue teaching as a right
 
 ## Examples
 

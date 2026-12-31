@@ -48,6 +48,7 @@ The article introduces Bildung (self-cultivation, self-realization) as "a powerf
 ## Related Theories
 
 - [Bildung as self-formation through encounter with the world and return to oneself](bildung-self-formation-return-to-self.md)
+- [Didaktik and restrained teaching](didaktik-restrained-teaching.md)
 
 ## Examples
 -

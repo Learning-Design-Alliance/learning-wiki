@@ -44,6 +44,7 @@ The essay describes Goffman's method of inquiry, "serious ethnography" or ethnom
 
 - [Goffman Dramaturgical Front Back Self Model](goffman-dramaturgical-front-back-self-model.md)
 - [Symbolic interactionism: individuals and society as inseparable, held together by changing shared symbols](symbolic-interactionism-shared-symbols-framework.md)
+- [Turn-taking in conversation and in classrooms](turn-taking-conversation-and-classroom.md)
 
 ## Examples
 

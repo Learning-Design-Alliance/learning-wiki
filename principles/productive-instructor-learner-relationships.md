@@ -177,6 +177,8 @@ A good reported relationship, participation, persistence, openness to opposing a
 - [Culturally Responsive Classroom Norms](culturally-responsive-classroom-norms.md) — the interaction norms the relationship sits inside.
 - [NBPTS Five Core Propositions for Accomplished Teaching](../theories/nbpts-five-core-propositions.md) — a complementary, standards-body framework covering overlapping ground (commitment to students, equitable treatment) from a top-down direction
 - [Set a High Bar for Each Student](../strategies/set_a_high_bar_for_each_student.md) — operationalizes characteristic 3 (Hold High Expectations)
+- [Subtractive schooling and the politics of caring](../theories/subtractive-schooling-politics-of-caring.md)
+- [Pedagogical tact and lived experience](../theories/pedagogical-tact-lived-experience.md)
 
 ## Examples
 -

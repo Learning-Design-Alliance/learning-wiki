@@ -201,6 +201,7 @@ Participation, willingness to speak, the reasoning in talk, written explanation,
 - [Peer Discussion](peer-discussion.md) — the narrower vote–discuss–revote relationship on conceptual questions.
 - [Collaborative Learning](collaborative-learning.md) — joint work in general.
 - [Process-Based Writing](process-based-writing.md) — writing as a skill to be learned, where this page uses writing to learn content.
+- [Dialogic teaching and dialogic pedagogy](../theories/dialogic-teaching-versus-conversation.md)
 
 ## Examples
 

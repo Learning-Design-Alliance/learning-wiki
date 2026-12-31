@@ -45,6 +45,8 @@ The article presents Bildung, rooted in Von Humboldt and extended by Gadamer, as
 
 - [Ricoeur's hermeneutical arc as a three-step model of film interpretation](ricoeur-hermeneutical-arc-film-interpretation.md)
 - [Bildung as a theoretical framework for open education](bildung-framework-open-education.md)
+- [Hermeneutic understanding (Gadamer)](hermeneutic-understanding-gadamer.md)
+- [Didaktik and restrained teaching](didaktik-restrained-teaching.md)
 
 ## Examples
 

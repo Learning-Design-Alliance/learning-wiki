@@ -41,6 +41,7 @@ The article frames disciplinary identity, or "connection to a particular academi
 
 ## Related Theories
 
+- [Figured worlds](figured-worlds-identity-agency.md)
 - [Onto-Epistemic Heterogeneity](onto-epistemic-heterogeneity.md)
 
 ## Examples

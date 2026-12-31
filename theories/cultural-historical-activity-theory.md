@@ -7,8 +7,16 @@ canonical: true
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-08-29
+  at: 2026-12-31
 sources:
+  - id: engestrom-1987
+    resource: "https://doi.org/10.1017/cbo9781139814744"
+    title: "Engeström, Y. (2014). *Learning by expanding: An activity-theoretical approach to developmental research* (2nd ed.). Cambridge University Press. (First edition 1987, Orienta-Konsultit)"
+    author: "Engeström, Y."
+  - id: engestrom-2001
+    resource: "https://doi.org/10.1080/13639080020028747"
+    title: "Engeström, Y. (2001). Expansive learning at work: Toward an activity theoretical reconceptualization. *Journal of Education and Work, 14*(1), 133-156."
+    author: "Engeström, Y."
   - id: engestrom-kayhko-2021
     resource: "https://doi.org/10.1080/10508406.2021.1908296"
     title: "Engeström, R., & Käyhkö, L. (2021). A critical search for the learning object across school and out-of-school contexts: A case of entrepreneurship education. Journal of the Learning Sciences, 30(3), 401-432."
@@ -26,6 +34,8 @@ sources:
 
 ## Description
 Cultural-historical activity theory (CHAT) holds that human thinking and learning cannot be separated from the culturally mediated activity in which they occur. Building on Vygotsky's insight that action is mediated rather than a direct stimulus-response link, CHAT analyzes learning through activity systems: a subject pursuing an object (a motive) using tools, within a community governed by rules and a division of labor. Object formation is treated as a joint, evolving achievement of participants rather than a fixed target defined in advance — the same activity can shift meaning as different groups (e.g., students, teachers, outside partners) bring different histories and interests to it. Two concepts extend the framework for settings that cross institutional boundaries: a **boundary object** is something plastic enough to adapt to each group's local needs yet stable enough to hold a shared identity across groups, and **dialogicality** describes how meaning is made by encounters between old (there-and-then) and new (here-and-now) meanings carried into the activity by different participants.
+
+**Three generations.** Engeström tells the history of the theory in three steps. Vygotsky gave the idea of mediation: people act on the world through cultural tools. But his unit was still the individual. Leont'ev separated a person's action from the collective activity it serves, using the example of a hunt in which one person drives the game and another kills it. Engeström then drew the whole activity system. The third generation takes at least two interacting systems as its smallest unit and has to deal with "dialogue, multiple perspectives and voices" (Engeström, 1999 introduction to *Learning by Expanding*). He names contradictions within activity as the driving force of change, and credits Michael Cole with showing that earlier work was insensitive to cultural diversity. The learning side of the theory has its own page: [expansive learning](expansive-learning-seven-actions-cycle.md).
 
 **Expansive learning, and its collective vs. system-level distinction.** Fourth-generation CHAT (Engeström) treats expansive learning as the production of "new material objects, practices and patterns of activity" in response to a systemic **contradiction** — opposing forces materialized in the activity's own practices, not mere individual friction. A **double-bind** (Bateson; Engeström & Sannino) is a specific, acute form of systemic contradiction in which participants face "pressing, equally incompatible, and unacceptable alternatives" — for example, having to choose between attending a participatory process that feels tokenistic or not participating at all. Meléndez (2021) refines expansive learning into two distinct, separable levels: **collective-level learning** — qualitative change in a group's agency to engage in a practice (e.g., participants shifting from passive attendance to actively voicing demands) — and **system-level learning** — change in practices mediated through new artifacts, roles, or activity structures that outlasts and generalizes beyond the original group (e.g., a new committee structure later adopted elsewhere). The key finding motivating this split is that expansive learning can occur at the collective level without ever materializing at the system level — resolving a double-bind durably requires deliberately introducing new mediating artifacts and roles, not just expanding who is present.
 
@@ -68,6 +78,8 @@ Cultural-historical activity theory (CHAT) holds that human thinking and learnin
 
 ## Related Theories
 
+- [Expansive learning](expansive-learning-seven-actions-cycle.md) — how activity systems learn what is not yet known
+- [Mediated action and the cultural mind](mediated-action-and-voice.md) — takes a person acting with a tool as its unit, not a whole system
 - [Situated Learning](situated-learning.md) — shares the premise that cognition is inseparable from social and material context
 - [Constructivism](constructivism.md) — CHAT extends constructivist ideas to joint, historically situated activity rather than individual meaning-making
 - [Onto-Epistemic Heterogeneity](onto-epistemic-heterogeneity.md) — both frameworks treat participants' distinct histories and ways of knowing as constitutive of what gets learned, not as noise to be normalized away
@@ -90,6 +102,7 @@ Cultural-historical activity theory (CHAT) holds that human thinking and learnin
 ## Key Sources
 - Meléndez, J. W. (2021). Latino immigrants in civil society: Addressing the double-bind of participation for expansive learning in participatory budgeting. *Journal of the Learning Sciences, 30*(1), 76-102. [https://doi.org/10.1080/10508406.2020.1807349](https://doi.org/10.1080/10508406.2020.1807349)
 - Engeström, R., & Käyhkö, L. (2021). A critical search for the learning object across school and out-of-school contexts: A case of entrepreneurship education. *Journal of the Learning Sciences, 30*(3), 401-432. [https://doi.org/10.1080/10508406.2021.1908296](https://doi.org/10.1080/10508406.2021.1908296)
-- Engeström, Y. (2015). *Learning by expanding: An activity-theoretical approach to developmental research* (2nd ed.). Cambridge University Press.
+- Engeström, Y. (2014). *Learning by expanding: An activity-theoretical approach to developmental research* (2nd ed.). Cambridge University Press. (First edition 1987, Orienta-Konsultit) [doi:10.1017/cbo9781139814744](https://doi.org/10.1017/cbo9781139814744) (first edition of 1987 with its 1999 introduction: full text opened; introduction and parts of chapters 2 and 3 read)
+- Engeström, Y. (2001). Expansive learning at work: Toward an activity theoretical reconceptualization. *Journal of Education and Work, 14*(1), 133-156. [doi:10.1080/13639080020028747](https://doi.org/10.1080/13639080020028747) (abstract read)
 - Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes*. Harvard University Press.
 - Akkerman, S., & Bakker, A. (2011). Boundary crossing and boundary objects. *Review of Educational Research, 81*(2), 132-169. [https://doi.org/10.3102/0034654311404435](https://doi.org/10.3102/0034654311404435)

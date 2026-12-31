@@ -44,7 +44,9 @@ The article discusses learning styles theory as its theoretical framework for ex
 - [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
 
 ## Related Theories
-- 
+
+- [Cultural repertoires of practice](cultural-repertoires-of-practice.md) — argues against treating ways of learning as fixed traits of a person or group
+
 
 ## Examples
 
