@@ -13,7 +13,7 @@ generated:
 # Attribution Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 15 claims (12 for, 3 mixed) · 13 studies (5 causal, 3 review, 3 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 13 report an effect size · 14 claims rest on one study
+> **Evidence** · 22 claims (19 for, 3 mixed) · 18 studies (7 causal, 4 qualitative, 3 review, 3 associational, 1 quant-synthesis), `q1`–`q3` · 3 of 18 report an effect size · 21 claims rest on one study
 
 ## Description
 Attribution Theory (Weiner, 1986) holds that people try to explain the causes of their own successes and failures — attributing an outcome to ability, effort, luck, task difficulty, mood, fatigue, and so on — and that it is the *perceived* cause, whether or not it is the actual cause, that drives subsequent motivation and behavior ([Park, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_and_instructional_design)). Weiner (2010) classifies these attributions along three independent dimensions:
@@ -67,9 +67,17 @@ Effort-based attributions are only convincing under three conditions: tasks pitc
 - [Low academic achievement with external attribution tendency positively moderates the effect of negative life events on externalizing problem behaviors](../claims/low-achievement-external-attribution-moderates-externalizing.md) [+W] — attached 2026-11-22 from Yi Da et al. (2025), which proposed "Integrated stress-cognition-behavior-outcome model combining ABC theory, problem behavior theory, and attribution theory"; tests this page's relationship.
 - [The self-serving attributional bias is large and pervasive in the general population (random-effects d = 0.96 across 503 effect sizes)](../claims/self-serving-attributional-bias-large-pervasive.md) [+W] — attached 2026-11-24 from Amy H. Mezulis et al. (2004), which proposed "Self-serving attributional bias defined via three attribution dimensions (internality, stability, globality)".
 - [Asian samples show a significantly smaller self-serving attributional bias (d = 0.30) than U.S. (d = 1.05) or Western (d = 0.70) samples](../claims/asian-samples-smaller-self-serving-bias.md) [~W]
+- [Children who collapsed after failure kept up their math performance once they were taught to blame lack of effort, while children given only success did not](../claims/teaching-children-to-credit-effort-stops-collapse-after-failure.md) [+M] — changing the explanation for failure changed the response to it
+- [Children whose teachers see them give up after failure take less responsibility for how they do and give effort less weight than persistent classmates, and are more test anxious](../claims/helpless-children-credit-effort-less-than-persistent-peers.md) [+M] — effort, more than ability, separated the two groups
+- [People who put a result down to ability or the task expect the same result next time; people who put it down to effort or luck expect it less](../claims/ability-attributions-carry-expectations-forward-effort-luck-do-not.md) [+M] — the stability of the cause carries into what is expected next
+- [Elementary school children give different reasons for success and failure in a school test, an art project, football and catching frogs](../claims/children-explain-success-differently-by-situation.md) [+W] — attributions depend on the situation
+- [In Korean high school girls, explanations for success and failure and task value are specific to a subject, while performance goals carry over strongly from one subject to another](../claims/some-motivational-beliefs-carry-across-subjects-more-than-others.md) [+M] — attributions are specific to a subject
+- [After negative feedback, people who believe intelligence can grow are more likely to put the result down to effort than people who believe it is fixed](../claims/incremental-theorists-credit-effort-after-negative-feedback.md) [+M] — what a learner believes about ability shapes the cause they name
+- [People led to see intelligence as something that can grow are more likely to take remedial action after an unsatisfactory result, and crediting effort explains why](../claims/inducing-growth-view-raises-remedial-action-through-effort-attribution.md) [+M] — effort attribution is the step between belief and action
 
 ## Related Theories
 
+- [Learned Helplessness](learned-helplessness.md) — what follows when a learner comes to expect that nothing they do changes the result
 - [Self-Efficacy Theory](self-efficacy-theory.md) — both concern learners' beliefs about the causes of their own performance; sustained internal-stable-uncontrollable failure attributions are a direct pathway to the learned helplessness that self-efficacy theory also describes
 - [Self-Determination Theory](self-determination-theory.md) — controllable attributions support the sense of autonomy and competence SDT identifies as basic psychological needs
 - [Expectancy-Value Theory](expectancy-value-theory.md) — the stability dimension of an attribution directly shapes a learner's expectancy for future success, the central construct of expectancy-value theory

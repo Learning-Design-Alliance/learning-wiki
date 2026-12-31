@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 271 claims (185 show a difference, 60 mixed, 26 no difference) · 139 studies (69 associational, 40 causal, 15 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 139 report an effect size · 268 claims rest on one study
+> **Evidence** · 276 claims (187 show a difference, 62 mixed, 27 no difference) · 142 studies (72 associational, 40 causal, 15 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 37 of 142 report an effect size · 272 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -306,6 +306,11 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Students perceive themselves as similar to their slightly more capable comparison targets, evidencing cognitive upward assimilation](../claims/perceived-similarity-upward-targets.md) [+M] — measured as an outcome of the instruction studied
 - [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](../claims/ampps-11-math-self-concept-unchanged.md) [-M] — measured as an outcome of the instruction studied
 - [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](../claims/vr-bess-confidence-competence-mismatch.md) [~M] — measured as an outcome of the instruction studied
+- [First graders see themselves as more competent in math, reading and music, and value these more, than second and fourth graders do](../claims/first-graders-rate-competence-value-higher-than-older-children.md) [+M] — younger children are more positive
+- [In first, second and fourth grade, boys report more positive competence beliefs in math and sports, and girls in reading and music](../claims/elementary-boys-girls-differ-competence-beliefs-by-activity.md) [~M] — the direction depends on the activity
+- [When students feel they understood a lesson they think themselves better at the subject, and in mathematics a higher self-rating in turn goes with following the next lesson slightly better](../claims/lesson-understanding-and-self-concept-raise-each-other.md) [+M] — moves from lesson to lesson, and with felt understanding
+- [How strongly a student's math self-concept and lesson understanding feed each other does not depend on gender, reasoning ability or math grades](../claims/lesson-self-concept-loop-same-across-gender-reasoning-grades.md) [-M] — none of the three characteristics changed the relation
+- [In one small study, seeing classmates do well went with lower self-concept in an English speaking class but not in a reading-focused English class](../claims/peers-doing-well-lowers-self-concept-in-speaking-class-not-reading-class.md) [~W] — depends on how visible classmates' performance is
 
 ## Related Learner Variables
 

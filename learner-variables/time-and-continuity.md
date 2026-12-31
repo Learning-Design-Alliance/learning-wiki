@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 311 claims (195 show a difference, 76 mixed, 40 no difference) · 267 studies (120 causal, 65 associational, 25 review, 22 quant-synthesis, 16 design, 11 qualitative, 8 theoretical), `q1`–`q4` · 52 of 267 report an effect size · 305 claims rest on one study
+> **Evidence** · 315 claims (197 show a difference, 78 mixed, 40 no difference) · 270 studies (122 causal, 66 associational, 25 review, 22 quant-synthesis, 16 design, 11 qualitative, 8 theoretical), `q1`–`q4` · 54 of 270 report an effect size · 309 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -347,6 +347,10 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Presence, gaming experience and task time show no significant correlation with vocabulary scores in a VR language task](../claims/presence-gaming-task-time-unrelated-to-vr-vocabulary.md) [-M] — learners who differ on it differ in outcomes
 - [School-level absenteeism was lower in schools randomly assigned to the Positive Action program than in control schools in both Hawai'i and Chicago](../claims/positive-action-reduces-absenteeism.md) [+W] — measured as an outcome of the instruction studied
 - [Students who attended a voluntary summer mathematics program two years running scored higher on the grade 8 state algebra test than students who never attended, in a comparison with only 27 attenders](../claims/jemp-two-summer-longitudinal-advantage.md) [+W] — learners who differ on it differ in outcomes
+- [Working 10 fewer hours a week during the school year would raise twelfth graders' math scores by about 0.2 standard deviations, by an estimate that uses state child labor laws](../claims/ten-fewer-work-hours-raises-grade-12-math-0-2-sd.md) [+M] — hours at work are hours a learner does not have
+- [Twelfth graders' math scores fall steadily with weekly work hours from 1 to 33, with no sign that harm begins only after 20 hours](../claims/no-safe-hours-threshold-school-year-work-math.md) [~M] — the cost grows with hours; no clear safe limit
+- [Homework copying rises as the deadline nears and later in the assignment and the semester, and is traced by the authors to starting late more than to low ability](../claims/homework-copying-follows-late-starts-and-deadlines.md) [+M] — learners who differ on it differ in outcomes
+- [Two hours a week of shared computer time with math games raised Indian fourth graders' math scores by 0.47 standard deviations, and most of the gain faded within a year](../claims/shared-computer-math-games-raise-scores-then-fade-india.md) [~M] — most of the gain was gone a year later
 
 ## The evidence by question
 

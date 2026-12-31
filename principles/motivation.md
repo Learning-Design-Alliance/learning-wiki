@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 215 claims (132 for, 78 mixed, 5 against) · 183 studies (66 causal, 39 associational, 36 review, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 42 of 183 report an effect size · 196 claims rest on one study
+> **Evidence** · 216 claims (132 for, 79 mixed, 5 against) · 184 studies (66 causal, 39 associational, 36 review, 15 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 42 of 184 report an effect size · 197 claims rest on one study
 
 ## Conditional relationship
 
@@ -355,6 +355,7 @@ Starting, effort, voluntary persistence, enjoyment, reported motivation and lear
 - [High social position feedback prevents the negative pre-to-post development of task self-concept observed under low social position feedback](../claims/social-position-effect-self-concept-development.md) [~W]
 - [Among students with low performance expectations, self-first variety (a self-focused essay followed by other-focused letters) produced higher grades than other-first variety](../claims/uv-self-first-variety-low-expectations.md) [~W]
 - [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](../claims/uv-intervention-most-effective-helping-motives.md) [~W]
+- [Rewarding people for a task they find dull increases how much they later choose to do it](../claims/rewards-raise-free-choice-on-low-interest-tasks.md) [~M] — a case where a reward may help
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — one route to stronger ownership and autonomy

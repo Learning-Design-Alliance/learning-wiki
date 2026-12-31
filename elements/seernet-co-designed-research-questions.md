@@ -17,7 +17,7 @@ sources:
 # Co-designed future-oriented research questions on personalization, learning environments, engagement metrics, and reward systems
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (2 for) · 7 studies (4 review, 2 quant-synthesis, 1 causal), `q2`–`q4` · 1 of 7 report an effect size
+> **Evidence** · 2 claims (2 for) · 8 studies (4 review, 3 quant-synthesis, 1 causal), `q2`–`q4` · 1 of 8 report an effect size
 
 ## Description
 The presentation lists examples of co-designed research questions, including "How does personalizing learning by providing leveled readings and resources affect the learning process of acquiring new concepts?", questions on effects of learning environments, modalities, or instructional design components, on providing engagement metrics to students, and on what reward system a platform should implement to support persistence, good study habits, and grit. The team notes these future-oriented questions are thematically current.

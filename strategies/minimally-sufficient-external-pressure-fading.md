@@ -17,7 +17,7 @@ sources:
 # Use minimally sufficient external pressure and gradually fade extrinsic constraints
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 8 studies (3 review, 2 quant-synthesis, 2 theoretical, 1 causal), `q1`–`q4` · 1 of 8 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 9 studies (3 quant-synthesis, 3 review, 2 theoretical, 1 causal), `q1`–`q4` · 1 of 9 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends calibrating external pressure to what engagement requires: for activities of initial intrinsic interest, seek "the use of the "minimally sufficient" external pressure required to produce task engagement"; for low-interest activities, apply the contingencies needed and then adopt a "fading" strategy in which "initially necessary extrinsic constraints may be gradually withdrawn as the student gains greater ability and self-confidence at the activity." It also advises embedding constraints in the activity itself to reduce their salience.

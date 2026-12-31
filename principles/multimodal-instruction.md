@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 87 claims (50 for, 33 mixed, 4 against) · 77 studies (46 causal, 13 review, 9 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 18 of 77 report an effect size · 79 claims rest on one study
+> **Evidence** · 88 claims (50 for, 33 mixed, 5 against) · 78 studies (47 causal, 13 review, 9 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 19 of 78 report an effect size · 80 claims rest on one study
 
 ## Conditional relationship
 
@@ -214,6 +214,7 @@ A learner's preference for a mode, immediate comprehension, the ability to trans
 - [Three months of daily computer-based MSL training in L3 English produced significant pre-post gains for the Test Dyslexic group on L2 and L3 rapid naming and L3 receptive vocabulary tasks, while control groups did not improve](../claims/cls-training-gains-dyslexic-experimental.md) [~W]
 - [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](../claims/active-integration-improves-learning-exp2.md) [+W]
 - [A combined visual-motor-articulatory-auditory spelling method with teacher-directed attention produces better spelling than a predominantly visual silent method in young low-ability boys](../claims/combined-multisensory-spelling-method-superior-visual-silent-young-boys.md) [~W]
+- [Native English-speaking preschoolers learned letter names and sounds better from plain practice linking each letter to its label than from lessons that spent part of the time on writing the letter or watching the mouth; for children learning English as a second language no difference was found among the three](../claims/plain-letter-label-practice-beat-added-writing-or-mouth-cues-native-english-preschoolers.md) [-M]
 
 ## Related Principles
 - [Creating Visual Representations](dual-coding.md) — multimodal instruction often incorporates learner-generated visuals and explanations.

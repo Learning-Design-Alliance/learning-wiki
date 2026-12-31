@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 224 claims (163 for, 53 mixed, 8 against) · 144 studies (56 associational, 39 causal, 16 review, 12 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 39 of 144 report an effect size · 216 claims rest on one study
+> **Evidence** · 226 claims (163 for, 54 mixed, 9 against) · 145 studies (56 associational, 39 causal, 16 review, 13 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 39 of 145 report an effect size · 218 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -280,6 +280,8 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [One significant cross-lagged path from competence beliefs to intrinsic motivation emerged in Dataset 1 RI-CLPM (t1–t2)](../claims/single-significant-cross-lagged-path-competence-beliefs-intrinsic-motivation.md) [+W]
 - [Choice increased task engagement and end-of-semester interest, and task engagement mediated the effect of choice on course performance](../claims/uv-choice-engagement-mediation.md) [+W]
 - [Teachers' self-determination does not predict students' self-determination or corresponding motivational regulations](../claims/teacher-sdi-no-student-sdi-link.md) [~W]
+- [Rewarding people for a task they find dull increases how much they later choose to do it](../claims/rewards-raise-free-choice-on-low-interest-tasks.md) [~M] — holds for tasks with little interest to begin with
+- [In a meta-analysis by critics of the undermining effect, rewards tied to how well people do leave intrinsic motivation higher or unchanged](../claims/performance-linked-rewards-do-not-lower-intrinsic-motivation.md) [-M] — disputes the claim that tangible rewards undermine motivation in general
 
 ## The evidence by question
 

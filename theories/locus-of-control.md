@@ -13,7 +13,7 @@ generated:
 # Locus of Control
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 5 studies (4 associational, 1 causal), `q2`–`q3` · 3 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (7 for, 2 mixed) · 7 studies (5 associational, 2 causal), `q2`–`q3` · 3 of 7 report an effect size · 9 claims rest on one study
 
 ## Description
 Julian Rotter (1966) proposed locus of control as a cognitive factor shaping behavior and personality, distinct from [Self-Efficacy Theory](self-efficacy-theory.md): self-efficacy is a belief about one's own *ability* to perform a specific task, while locus of control is a broader belief about *who or what controls outcomes* in one's life generally. People with an **internal locus of control** ("internals") tend to believe their outcomes are the direct result of their own effort; people with an **external locus of control** ("externals") tend to believe their outcomes are controlled by other people, luck, or chance. Rotter framed the two orientations as ends of a continuum rather than a strict dichotomy.
@@ -45,9 +45,12 @@ A student who does poorly on a test after skipping study time illustrates the co
 - [Under a flipped learning strategy, university students with internal locus of control reported significantly higher self-regulated learning than students with external locus of control](../claims/flipped-srl-internal-outperforms-external.md) [+W] — attached 2026-12-06 from Al Mulhim (2021), which proposed "Locus of control as a learning style distinguishing internally and externally controlled learners".
 - [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](../claims/flipped-retention-internal-outperforms-external.md) [+W] — attached 2026-12-06 from Al Mulhim (2021), which proposed "Locus of control as a learning style distinguishing internally and externally controlled learners".
 - [More external locus of control goes with lower achievement among 15-year-olds in regular high school, with no reliable association detected among court-placed delinquent peers, and with lower vocabulary-test IQ in both groups](../claims/achievement-locus-correlation-only-normal-adolescents.md) [+W]
+- [A little uncontrollable failure improves later performance in students who expect to be in control and harms those who do not; a lot of it harms both, and the first group more](../claims/brief-failure-spurs-internals-long-failure-impairs-all.md) [~M] — internals react first with effort, then with the larger drop
+- [Children whose teachers see them give up after failure take less responsibility for how they do and give effort less weight than persistent classmates, and are more test anxious](../claims/helpless-children-credit-effort-less-than-persistent-peers.md) [+M]
 
 ## Related Theories
 
+- [Learned Helplessness](learned-helplessness.md) — what follows when a learner comes to expect that nothing they do changes the result
 - [Self-Efficacy Theory](self-efficacy-theory.md) — self-efficacy is task-specific competence belief; locus of control is a broader, more stable belief about the general controllability of outcomes
 - [Attribution Theory](attribution-theory.md) — locus (internal vs. external) is one of attribution theory's own core dimensions, applied there to explanations for specific past outcomes rather than a generalized trait
 - [Expectancy-Value Theory](expectancy-value-theory.md) — internal locus of control has been linked to higher expectancy for success and task value in online learning contexts (Joo, Lim, & Kim, 2013)

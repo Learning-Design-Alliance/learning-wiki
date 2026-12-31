@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 105 claims (64 for, 38 mixed, 3 against) · 118 studies (68 causal, 19 review, 15 quant-synthesis, 7 theoretical, 5 associational, 3 design, 1 qualitative), `q1`–`q4` · 22 of 118 report an effect size · 91 claims rest on one study
+> **Evidence** · 110 claims (67 for, 40 mixed, 3 against) · 121 studies (70 causal, 20 review, 15 quant-synthesis, 7 theoretical, 5 associational, 3 design, 1 qualitative), `q1`–`q4` · 22 of 121 report an effect size · 96 claims rest on one study
 
 ## Conditional relationship
 
@@ -230,6 +230,11 @@ Accuracy with help, unaided accuracy, speed, delayed retention, choice among pro
 - [The proficiency-based training program is resistant to skills decay over 3-5 weeks for both training approaches](../claims/proficiency-based-training-resistant-skills-decay.md) [~W]
 - [Training on identical 3D-printed models produced faster early skill acquisition with a learning-curve plateau around procedure five, while varied models showed slower improvement without a clear plateau.](../claims/identical-models-faster-early-acquisition-plateau.md) [~W]
 - [No between-group difference in thyroid examination performance after video access, with both groups performing at a uniformly high standard](../claims/no-video-effect-thyroid-examination.md) [~W]
+- [Adults who practised controlling a simulated system got much better at it but no better at answering questions about how it works](../claims/practice-improves-system-control-not-ability-to-answer-questions-about-it.md) [+M]
+- [Telling adults how a simulated system works improved their answers about it but not their control of it, unless they also gave a reason aloud for each move](../claims/verbal-instruction-raises-answers-not-control-unless-learners-think-aloud.md) [~M]
+- [Memorising past cases, learning one simple rule, studying guidelines and reading an expert's notes each raised novices' control of a simulated system, by about the same amount and well short of skilled performance](../claims/four-unlike-kinds-of-instruction-raised-control-equally.md) [+M]
+- [Learners' control of a simulated system jumped long before they could give advice that helped anyone else: only advice recorded after about 570 trials improved a newcomer's performance](../claims/people-control-a-system-long-before-they-can-tell-others-how.md) [+M]
+- [Health professionals' advanced life support knowledge and skills fade within about six months to a year of a course, well before the usual two-year refresher, and skills fade faster than knowledge](../claims/advanced-life-support-skills-fade-within-a-year-faster-than-knowledge.md) [~M]
 
 ## Related Principles
 - [Explicit Instruction](direct-instruction.md) — often supplies the visible model and sequence that procedural learning needs

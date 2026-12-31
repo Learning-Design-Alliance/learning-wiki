@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 280 claims (199 show a difference, 43 mixed, 38 no difference) · 200 studies (131 causal, 34 associational, 16 quant-synthesis, 14 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 65 of 200 report an effect size · 269 claims rest on one study
+> **Evidence** · 282 claims (200 show a difference, 44 mixed, 38 no difference) · 202 studies (133 causal, 34 associational, 16 quant-synthesis, 14 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 65 of 202 report an effect size · 271 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -321,6 +321,8 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [University classes assigned weekly online flashcard study gained far more on a vocabulary size test over a year than non-equivalent classes assigned one graded reader a week](../claims/word-engine-vst-gains-ancova.md) [+W] — measured as an outcome of the instruction studied
 - [One struggling second grader scored higher in decoding, word knowledge, and reading comprehension on the GMRT-4 after 12 weeks of Read Like Me tutoring, six of them alongside school](../claims/read-like-me-gmrt-gains.md) [+W] — measured as an outcome of the instruction studied
 - [Students in Word Generation schools learned more target academic words than students in comparison schools, with an average effect size of 0.49](../claims/word-generation-vocabulary-effect-0-49.md) [+M] — measured as an outcome of the instruction studied
+- [Learning foreign-language word pairs in one direction carried over only partly to the other direction, whichever came first](../claims/learning-word-translations-in-one-direction-partly-carries-to-the-other.md) [~M]
+- [For learners of English who heard short stories twice, captions helped listening and vocabulary, but showing them on the first or on the second listening made no difference, at either proficiency level](../claims/captions-on-first-or-second-listening-made-no-difference.md) [+M]
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

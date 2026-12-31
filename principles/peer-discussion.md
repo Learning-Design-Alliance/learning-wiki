@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (17 for, 21 mixed, 1 against) · 54 studies (24 causal, 11 quant-synthesis, 10 review, 4 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 14 of 54 report an effect size · 25 claims rest on one study
+> **Evidence** · 40 claims (18 for, 21 mixed, 1 against) · 55 studies (25 causal, 11 quant-synthesis, 10 review, 4 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 14 of 55 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,6 +125,7 @@ An immediate isomorphic-question gain, delayed retention, transfer to an unfamil
 - [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](../claims/pi-peer-discussion-more-than-copying.md) [~M]
 - [Posttest conservation change after a single dyadic discussion is modest, with better performance on the discussed problem than on the second trial](../claims/modest-posttest-change-single-dyadic-discussion.md) [~W]
 - [Peer discussion after individual work and hints increased scientifically correct isobaric-process explanations from 52% to 80%](../claims/peer-discussion-isobaric-explanations-52-to-80.md) [~W]
+- [One round of group discussion was enough to improve people's own later numerical estimates, and going on meeting as a group added no reliable further gain](../claims/one-group-discussion-enough-for-lasting-gain-in-individual-estimates.md) [+M]
 
 ## Related Principles
 - [Peer Feedback/Peer Review](peer-learning.md) — feedback is one specific form of peer discussion centered on improvement of work.

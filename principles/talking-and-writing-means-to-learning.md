@@ -36,7 +36,7 @@ sources:
 # Treat talking and writing as means to learning through dialogue-based, student-centered instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 63 claims (43 for, 20 mixed) · 49 studies (23 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 1 design), `q1`–`q4` · 11 of 49 report an effect size · 58 claims rest on one study
+> **Evidence** · 64 claims (44 for, 20 mixed) · 50 studies (24 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 1 design), `q1`–`q4` · 11 of 50 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 
@@ -194,6 +194,7 @@ Participation, willingness to speak, the reasoning in talk, written explanation,
 - [Intermediate EFL learners who made class magazines or wall newspapers scored higher in reading comprehension than learners taught with communicative language teaching, with no reliable difference between the two projects](../claims/tukey-both-project-groups-beat-control.md) [~W]
 - [Among pupils eligible for free school meals, Dialogic Teaching showed a small gain in maths and no reliable difference in English or science](../claims/dialogic-teaching-fsm-two-months-all-subjects.md) [~W]
 - [Sentence-level improvement from oral sentence generation training was significant only for fifth graders, not 10th graders](../claims/sentence-level-gains-fifth-graders-only.md) [~W]
+- [Undergraduates who paused after every ten trials to record advice for a partner controlled a simulated system somewhat better than those who only practised](../claims/advising-an-unseen-partner-improved-own-control.md) [+W]
 
 ## Related Principles
 - [Adjust delivery to students' proficiency so language input is comprehensible during communicative reading activities](accessible-vocabulary-syntax.md)

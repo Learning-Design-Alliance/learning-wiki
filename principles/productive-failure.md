@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 88 claims (32 for, 44 mixed, 12 against) · 65 studies (41 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 25 of 65 report an effect size · 75 claims rest on one study
+> **Evidence** · 89 claims (32 for, 45 mixed, 12 against) · 66 studies (42 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 25 of 66 report an effect size · 76 claims rest on one study
 
 ## Conditional relationship
 
@@ -291,6 +291,7 @@ The expectation should weaken if new comparisons with comparable learners, holdi
 - [No significant differences in problem-solving solution quality across scaffolding conditions, with untested descriptive attempt-1 trends favoring Productive Failure and Success-driven over Failure-driven](../claims/no-significant-solution-quality-differences.md) [~W]
 - [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](../claims/attributes-no-interaction-with-sequence.md) [~W]
 - [Unscaffolded Productive Failure yielded higher attempt-2 solution quantity than both scaffolded conditions, and success-driven scaffolding yielded higher quantity than failure-driven scaffolding](../claims/productive-failure-highest-attempt2-solution-quantity.md) [~W]
+- [College students given four unsolvable problems did worse on later solvable anagrams, but students given three did not differ reliably from controls](../claims/four-insoluble-problems-but-not-three-impair-anagrams.md) [~M] — in the laboratory, a run of problems with no usable feedback hurt later work
 
 ## Related Principles
 - [Pretesting (Prequestions Before Study)](pretesting.md)

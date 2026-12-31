@@ -17,7 +17,7 @@ sources:
 # Design assessment as information, not reward and punishment, and provide an engaging curriculum with choice and community
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 7 studies (4 review, 2 quant-synthesis, 1 causal), `q1`–`q4` · 1 of 7 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 8 studies (4 review, 3 quant-synthesis, 1 causal), `q1`–`q4` · 1 of 8 report an effect size · 4 claims rest on one study
 
 ## Description
 The digest recommends assessment practices that help students "experience success and failure not as reward and punishment, but as information," thereby avoiding the detrimental effects of grading. More broadly, it concludes children become enthusiastic lifelong learners when provided an engaging curriculum, a safe caring community in which to discover and create, and significant choice about what, how, and why they learn.

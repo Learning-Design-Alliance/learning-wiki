@@ -42,7 +42,7 @@ sources:
 # Prompted Self-Explanation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 90 claims (50 for, 31 mixed, 9 against) · 57 studies (39 causal, 10 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 23 of 57 report an effect size · 83 claims rest on one study
+> **Evidence** · 92 claims (52 for, 31 mixed, 9 against) · 59 studies (41 causal, 10 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 23 of 59 report an effect size · 85 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,6 +125,8 @@ These probes can shift confidence among explanations; a single response does not
 - [Across all post-test open-ended transfer explanations combined, the open-ended condition shows a marginally significant advantage over control (β=+7.3%, p=.057, d=0.38).](../claims/combined-open-ended-transfer-explanation-marginal-advantage.md) [~W]
 - [No condition differences at posttest on problem-solving skills practiced in the tutor](../claims/no-condition-differences-practiced-skills-posttest.md) [-W]
 - [Peer instruction improves student scores and comprehension compared with traditional lecture and with self-explanation](../claims/peer-instruction-improves-scores-comprehension.md) [-W]
+- [Telling adults how a simulated system works improved their answers about it but not their control of it, unless they also gave a reason aloud for each move](../claims/verbal-instruction-raises-answers-not-control-unless-learners-think-aloud.md) [+M]
+- [Undergraduates who paused after every ten trials to record advice for a partner controlled a simulated system somewhat better than those who only practised](../claims/advising-an-unseen-partner-improved-own-control.md) [+W]
 
 ## Related Principles
 

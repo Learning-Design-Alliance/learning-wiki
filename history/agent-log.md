@@ -10,6 +10,13 @@ at the top, under this paragraph.
 - A release may now declare an analysis with `ai_processing: true` when its inputs are results of groups taken from published articles (maintainer approved, 2026-12-30). Nobody's data is processed, so there is nobody to disclose it to, and the check had no way to say so.
 - It is narrow: declared on the dataset, never the protocol; `aggregate` only; no result of a single person; a column naming each row's article and one naming its page or table; and a sentence saying that a model read them. One table of learners' records among the inputs brings the ordinary rule back. `research/SCHEMA.md`, "Figures read out of published articles"; `scripts/test_published_group_results.py` breaks each condition in turn, in CI.
 
+## 2026-12-31 · Sixty references the maintainer supplied, and a page for each work held back
+
+- **References:** 60 the maintainer had given another session and the wiki lacked, on motivation, helplessness, test effort, copying, memory, worked examples, order of teaching and situated action. 55 are in: 71 new claims, evidence on 8 existing ones, and the page
+  `theories/learned-helplessness`. Five are left out (four could not be read; one is measurement mathematics). Most were read only in their abstracts, and each entry says so. A second agent tested about 500 statements; about 46 said too much or had a detail wrong, and are fixed.
+- `theories/situated-learning` now sets out the 1993 debate between Vera and Simon, Greeno and Moore, and Clancey, for both sides.
+- **The 17 works held back have a page each** (maintainer: "You could make a page with a link and a simple statement saying as much on each page"), marked `named_only: true`: the work, a link, and that nothing is taken from it and why. The linker leaves them alone.
+
 ## 2026-12-31 · Founding works of fourteen research traditions, as theory pages
 
 - **The gap** (maintainer's reading list, 228 works that at least two scholars of a tradition name; an audit of theoretical perspectives found the wiki leaning away from them): six of the 228 were cited anywhere. The Critical Pedagogy page rested on a

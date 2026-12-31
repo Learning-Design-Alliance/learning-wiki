@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 326 claims (229 show a difference, 58 mixed, 39 no difference) · 250 studies (104 causal, 54 associational, 46 review, 19 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 53 of 250 report an effect size · 312 claims rest on one study
+> **Evidence** · 327 claims (230 show a difference, 58 mixed, 39 no difference) · 251 studies (104 causal, 55 associational, 46 review, 19 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 53 of 251 report an effect size · 313 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -364,6 +364,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Elite athletes trained in combined breathing control and self-talk rated their concentration, confidence and goal setting higher than control athletes one week before competition](../claims/breathing-self-talk-athletes-self-rated-concentration-confidence-goal-setting.md) [+M] — measured as an outcome of the instruction studied
 - [In college student-athletes, attention training and cognitive restructuring showed gains by week four, while goal setting and emotional regulation took until week six](../claims/attention-training-cognitive-restructuring-gains-by-week-four-athletes.md) [+M] — measured as an outcome of the instruction studied
 - [Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores](../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) [+M] — measured as an outcome of the instruction studied
+- [Homework copying rises as the deadline nears and later in the assignment and the semester, and is traced by the authors to starting late more than to low ability](../claims/homework-copying-follows-late-starts-and-deadlines.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

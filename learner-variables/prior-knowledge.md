@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 367 claims (219 show a difference, 96 mixed, 52 no difference) · 301 studies (114 causal, 60 associational, 43 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 52 of 301 report an effect size · 343 claims rest on one study
+> **Evidence** · 371 claims (221 show a difference, 98 mixed, 52 no difference) · 305 studies (116 causal, 61 associational, 44 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 53 of 305 report an effect size · 347 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -407,6 +407,10 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [The gain in self-reported feeling of learning from a large-group interactive session does not differ detectably by prior achievement](../claims/feeling-of-learning-gain-interactive-session-not-moderated-prior-achievement.md) [-M] — an instructional effect differs with it
 - [The test-score benefit of a large-group interactive session over lecture is larger for medical students in the lower half of prior achievement](../claims/large-group-interactive-benefit-larger-lower-prior-achievement-medical.md) [+M] — an instructional effect differs with it
 - [Structured adaptations to a Tier 1 content literacy intervention slightly improved third graders' science reading comprehension and science background knowledge relative to the core treatment](../claims/structured-adaptations-improve-science-comprehension-background-knowledge.md) [+M] — measured as an outcome of the instruction studied
+- [Hiring young women from the community to teach basic skills to children who had fallen behind raised average scores in Indian city schools by 0.28 standard deviations](../claims/community-tutors-for-lagging-children-raise-scores-india.md) [+M] — an instructional effect differs with it
+- [After a four-day programmed lesson on adding integers, seventh graders' earlier mathematics grades hardly predicted their scores, while the number of component skills they had mastered did](../claims/after-a-programmed-lesson-grades-no-longer-predicted-success.md) [~W]
+- [Third graders who knew little multiplication did better after working out answers than after reading them from a calculator, and the advantage shrank as prior knowledge rose](../claims/generating-multiplication-answers-helped-low-knowledge-third-graders.md) [~M]
+- [Health professionals with more clinical experience tend to keep advanced life support knowledge and skills longer after a course](../claims/clinical-experience-goes-with-slower-loss-of-life-support-skills.md) [+W]
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M]

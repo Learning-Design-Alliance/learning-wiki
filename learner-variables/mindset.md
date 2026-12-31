@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 154 claims (89 show a difference, 50 mixed, 15 no difference) · 70 studies (33 associational, 20 causal, 7 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 25 of 70 report an effect size · 151 claims rest on one study
+> **Evidence** · 156 claims (91 show a difference, 50 mixed, 15 no difference) · 71 studies (33 associational, 21 causal, 7 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 25 of 71 report an effect size · 153 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -185,6 +185,8 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Growth mindset was indirectly associated with lower exam cheating through the mindset meaning system](../claims/mindset-meaning-system-indirect-pathway-cheating.md) [+M] — learners who differ on it differ in outcomes
 - [Growth mindset was not directly associated with self-reported exam cheating in a cross-sectional survey](../claims/no-direct-growth-mindset-cheating-association.md) [-M] — learners who differ on it differ in outcomes
 - [The single-session intervention significantly increased growth mindset levels compared with the active control](../claims/brief-online-intervention-increases-growth-mindset-chinese-students.md) [+M] — measured as an outcome of the instruction studied
+- [After negative feedback, people who believe intelligence can grow are more likely to put the result down to effort than people who believe it is fixed](../claims/incremental-theorists-credit-effort-after-negative-feedback.md) [+M] — learners who differ on it differ in outcomes
+- [People led to see intelligence as something that can grow are more likely to take remedial action after an unsatisfactory result, and crediting effort explains why](../claims/inducing-growth-view-raises-remedial-action-through-effort-attribution.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

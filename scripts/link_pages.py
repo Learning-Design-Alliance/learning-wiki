@@ -83,11 +83,13 @@ SYSTEM = "You organise a learning-design wiki. Reply with one JSON object and no
 def all_pages() -> dict:
     """Every content page the linker may read or write. Simulator hypotheses (hypothesis_lib)
     are left out on both ends: a model's prediction must not collect claims as evidence or be
-    offered to other pages as an established principle."""
+    offered to other pages as an established principle. Works named and not summarised
+    (okf_lib.is_named_only) are left out too: nothing is taken from them."""
     return {f"{f}/{p.stem}": p for f in okf_lib.CONTENT_FOLDERS
             for p in (WIKI_ROOT / f).glob("*.md")
             if p.stem != "index" and not (f == hypothesis_lib.FOLDER and
-                                          hypothesis_lib.is_hypothesis(p.read_text(encoding="utf-8")))}
+                                          hypothesis_lib.is_hypothesis(p.read_text(encoding="utf-8")))
+            and not (f == "theories" and okf_lib.is_named_only(p.read_text(encoding="utf-8")))}
 
 
 def link_graph(pages: dict) -> dict:

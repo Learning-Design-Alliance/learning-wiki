@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 352 claims (244 show a difference, 75 mixed, 33 no difference) · 225 studies (80 associational, 76 causal, 21 review, 18 qualitative, 16 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 56 of 225 report an effect size · 348 claims rest on one study
+> **Evidence** · 354 claims (245 show a difference, 76 mixed, 33 no difference) · 226 studies (81 associational, 76 causal, 21 review, 18 qualitative, 16 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 56 of 226 report an effect size · 350 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -387,6 +387,8 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Emotional validation may suit shame and sadness better than fear and anxiety, where exposure may help more](../claims/emotional-validation-fit-depends-on-emotion.md) [~W] — an instructional effect differs with it
 - [Using an AI tutor in algebra shows no significant difference in eighth graders' self-reported pride, anger or shame once multiple tests are corrected](../claims/flexi-ai-algebra-no-difference-pride-anger-shame-grade-8.md) [-M] — measured as an outcome of the instruction studied
 - [Young adults rate seated immersive VR memory tasks as mentally demanding but low in frustration](../claims/seated-vr-memory-tasks-rated-mentally-demanding-but-not-frustrating.md) [+W] — measured as an outcome of the instruction studied
+- [In second and fourth grade, anxiety goes with lower achievement in both mathematics and the native language, but enjoyment goes with higher achievement only in mathematics](../claims/elementary-anxiety-both-subjects-enjoyment-only-math-achievement.md) [~M] — anxiety in both subjects, enjoyment in one
+- [Second graders report more enjoyment and less boredom and anxiety in mathematics and native language lessons than fourth graders](../claims/second-graders-more-enjoyment-less-boredom-anxiety-than-fourth.md) [+M] — less favourable in the higher grade
 
 ## Related Learner Variables
 

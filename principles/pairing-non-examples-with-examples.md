@@ -22,7 +22,7 @@ sources:
 # Pairing Non-examples with Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (7 for, 9 mixed) · 40 studies (23 causal, 9 review, 5 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 14 of 40 report an effect size · 7 claims rest on one study
+> **Evidence** · 17 claims (8 for, 9 mixed) · 41 studies (24 causal, 9 review, 5 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 14 of 41 report an effect size · 8 claims rest on one study
 
 ## Conditional relationship
 
@@ -139,6 +139,7 @@ Classification of labelled pairs, classification of new unlabelled cases, explan
 
 - [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](../claims/errex-negative-knowledge-advantage.md) [+W]
 - [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](../claims/prior-knowledge-moderates-errex-effectiveness.md) [~W]
+- [Introducing addition and multiplication of algebraic terms together, side by side, gave sixth graders stronger and more stable gains than teaching either one first](../claims/contrasting-adding-and-multiplying-terms-from-the-start-gave-best-gains.md) [+W]
 
 ## Related Principles
 - [Error Analysis](error-analysis.md) — pairing examples with non-examples is one concrete way to analyze and correct misconceptions.

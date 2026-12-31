@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 199 claims (125 for, 67 mixed, 7 against) · 132 studies (80 causal, 23 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 39 of 132 report an effect size · 189 claims rest on one study
+> **Evidence** · 201 claims (127 for, 67 mixed, 7 against) · 134 studies (81 causal, 23 quant-synthesis, 12 associational, 7 review, 5 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 40 of 134 report an effect size · 191 claims rest on one study
 
 ## Description and scope
 
@@ -306,6 +306,8 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Student satisfaction does not differ overall between flipped and online-only instruction, but in-class-preferring students are less satisfied with online-only instruction](../claims/satisfaction-no-difference-except-in-class-learners.md) [~W]
 - [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](../claims/distributed-cai-benefit-only-blended.md) [+W]
 - [Long-term retention of clinical reasoning skills, measured by OSCE approximately one year after clerkship, does not differ between flipped and online-only groups](../claims/osce-retention-no-group-difference.md) [~W]
+- [Two hours a week of shared computer time with math games raised Indian fourth graders' math scores by 0.47 standard deviations, and most of the gain faded within a year](../claims/shared-computer-math-games-raise-scores-then-fade-india.md) [+M] — practice on shared computers beside ordinary lessons
+- [With an intelligent tutoring program in class, teachers gave more individual help and students had more control over it, a change the program's developers had not planned](../claims/computer-tutor-frees-teacher-for-individual-help.md) [+M] — the teacher's role shifts to individual help
 
 ## Examples
 

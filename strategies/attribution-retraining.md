@@ -12,7 +12,7 @@ generated:
 # Attribution Retraining
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Attribution retraining is a strategy grounded in Weiner's attribution theory: learners who attribute failure to stable, uncontrollable causes ("I'm just not a math person") disengage, while those who attribute it to unstable, controllable causes ("I didn't use the right strategy") persist. The strategy uses structured feedback, guided discussion, and reflection to shift attributions toward effort, strategy use, and task conditions. It is typically delivered after failure or difficulty experiences, when attributions are most salient and malleable.
@@ -42,6 +42,8 @@ Attribution retraining targets the motivational antecedents of persistence rathe
 
 ### Target Learners
 - Students with learned helplessness patterns — those who give up quickly after failure and attribute it to low ability [~M]
+- In one small experiment with 12 children aged 8 to 13: [Children who collapsed after failure kept up their math performance once they were taught to blame lack of effort, while children given only success did not](../claims/teaching-children-to-credit-effort-stops-collapse-after-failure.md) [+M]
+- [Children whose teachers see them give up after failure take less responsibility for how they do and give effort less weight than persistent classmates, and are more test anxious](../claims/helpless-children-credit-effort-less-than-persistent-peers.md) [+M]
 - Struggling learners in early failure-prone stages (first-year courses, gatekeeper subjects) before attributions harden
 - Less effective for high-achieving students who already hold mastery-oriented attributions; ceiling effects are common [~W]
 

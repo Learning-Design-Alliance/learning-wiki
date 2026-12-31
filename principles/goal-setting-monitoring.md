@@ -26,7 +26,7 @@ sources:
 # Goal Setting & Monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (16 for, 7 mixed, 2 against) · 26 studies (8 causal, 8 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 26 report an effect size · 17 claims rest on one study
+> **Evidence** · 27 claims (17 for, 8 mixed, 2 against) · 27 studies (9 causal, 8 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 27 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,6 +140,8 @@ Effects on effort, persistence, completion, on-task behaviour, self-efficacy, im
 - [Harder goals produce higher task performance, with a corrected effect size of d = 0.5813 across 70 studies](../claims/goal-difficulty-performance-d-0-5813.md) [+W]
 - [Study type, setting, education, feedback, and incentives do not moderate the goal difficulty-performance relationship](../claims/no-moderators-of-goal-difficulty-performance.md) [~W]
 - [Specific hard goals produce higher task performance than general goals, with a corrected effect size of d = 0.4441 across 49 studies](../claims/goal-specificity-difficulty-performance-d-0-4441.md) [+M]
+- [People working on two goals give more time to the one further from completion, but if only one is rewarded, their time follows progress on that one](../claims/time-goes-to-goal-furthest-behind-unless-only-one-is-rewarded.md) [+M] — distance from a goal steers time; a reward on one goal overrides it
+- [When one goal is framed as avoiding a loss and another as earning a gain, progress on the loss-framed goal steers people's time more](../claims/loss-framed-goal-draws-more-time-than-gain-framed-goal.md) [~M] — a goal with a penalty attached can pull time from the others
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — goals provide the structure that can be scaffolded and then faded.

@@ -28,7 +28,7 @@ sources:
 # Fostering Creative Thinking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (19 for, 10 mixed, 2 against) · 32 studies (13 causal, 7 review, 4 theoretical, 3 design, 2 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 32 report an effect size · 26 claims rest on one study
+> **Evidence** · 31 claims (19 for, 10 mixed, 2 against) · 33 studies (13 causal, 7 review, 4 theoretical, 3 quant-synthesis, 3 design, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 33 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 

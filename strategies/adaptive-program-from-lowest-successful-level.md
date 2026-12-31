@@ -17,7 +17,7 @@ sources:
 # Begin an adaptive learning program at each learner's lowest successful learning-set level and proceed level by level to the final task
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Implementable procedure the article actually used: test the learner down a knowledge hierarchy until the first success, then administer a program from that point whose frames (a) ensure high recallability of demonstrated learning sets, (b) make possible identifications of expected performance and new stimuli, and (c) guide thinking toward hypotheses associating subordinate sets with each new task. After each instructional segment the identical previously failed test item is re-presented; if passed, five additional items of the same sort are given before moving to a coordinate or higher-level task, continuing to the final task.

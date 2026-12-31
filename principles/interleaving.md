@@ -55,7 +55,7 @@ sources:
 # Interleaving
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 86 claims (40 for, 42 mixed, 4 against) · 59 studies (36 causal, 11 review, 6 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 32 of 59 report an effect size · 79 claims rest on one study
+> **Evidence** · 87 claims (41 for, 42 mixed, 4 against) · 60 studies (37 causal, 11 review, 6 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 32 of 60 report an effect size · 80 claims rest on one study
 
 ## Conditional relationship
 
@@ -224,6 +224,7 @@ The expectation should weaken if comparisons with comparable learners find no ad
 - [The remote-practice advantage appears for difficult (spheroid) but not easy (wedge) problems, moderating the interleaving effect](../claims/problem-difficulty-moderates-remote-advantage.md) [~W]
 - [Interleaving task types yields more efficient representational knowledge than interleaving representations](../claims/int-types-representational-efficiency-advantage.md) [~W]
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](../claims/prior-knowledge-moderates-sequencing-benefit.md) [~W]
+- [Introducing addition and multiplication of algebraic terms together, side by side, gave sixth graders stronger and more stable gains than teaching either one first](../claims/contrasting-adding-and-multiplying-terms-from-the-start-gave-best-gains.md) [+W]
 
 ## Related Principles
 - [Spaced Learning](spaced-learning.md) — when practice of the same thing recurs; usually confounded with interleaving

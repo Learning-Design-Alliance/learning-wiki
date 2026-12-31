@@ -28,7 +28,7 @@ sources:
 # Competency-Based Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 85 claims (45 for, 39 mixed, 1 against) · 86 studies (22 causal, 18 design, 14 review, 14 associational, 10 theoretical, 5 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 86 report an effect size · 77 claims rest on one study
+> **Evidence** · 86 claims (46 for, 39 mixed, 1 against) · 87 studies (22 causal, 18 design, 14 review, 14 associational, 11 theoretical, 5 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 87 report an effect size · 78 claims rest on one study
 
 ## Conditional relationship
 
@@ -191,6 +191,7 @@ A score on a rubric, agreement between assessors, a threshold's defensibility, l
 - [No reliable and valid summative toolbox covering all patient safety domains at all four Miller levels can yet be constructed, but many tools are useful for formative feedback](../claims/no-summative-toolbox-yet-formative-feedback-possible.md) [~W]
 - [Blinded dual-rater scoring shows near-perfect interobserver agreement (ICC 0.98 for total PS, 0.99 for GRS)](../claims/otoskills-high-interobserver-agreement.md) [+W]
 - [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](../claims/strong-inter-rater-reliability-blinded-shoulder-assessment.md) [+W]
+- [A passing score supports a decision only if it matches the performance standard it stands for and that standard is reasonable for the decision](../claims/passing-score-needs-link-to-standard-and-reasonable-standard.md) [+W] — what a mastery cut has to show
 
 ## Related Principles
 - [Mastery Learning](mastery-learning.md) — the progression rule that learners advance on demonstrated mastery rather than schedule

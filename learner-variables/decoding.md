@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (147 show a difference, 41 mixed, 39 no difference) · 151 studies (73 causal, 33 associational, 25 quant-synthesis, 15 review, 3 design, 2 theoretical), `q1`–`q4` · 55 of 151 report an effect size · 219 claims rest on one study
+> **Evidence** · 228 claims (148 show a difference, 41 mixed, 39 no difference) · 152 studies (74 causal, 33 associational, 25 quant-synthesis, 15 review, 3 design, 2 theoretical), `q1`–`q4` · 55 of 152 report an effect size · 219 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -268,6 +268,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Italian high school students given a 20-hour English phonics course reduced their pronunciation errors when reading aloud more than students given exam practice, mainly on digraphs](../claims/phonics-prosody-course-improves-l2-pronunciation.md) [+W] — measured as an outcome of the instruction studied
 - [One struggling second grader scored higher in decoding, word knowledge, and reading comprehension on the GMRT-4 after 12 weeks of Read Like Me tutoring, six of them alongside school](../claims/read-like-me-gmrt-gains.md) [+W] — measured as an outcome of the instruction studied
 - [Within the GL group, game progress (highest stream reached) correlated positively with in-game assessment gains and pseudoword reading gains](../claims/gl-game-progress-correlates-with-gains.md) [+M] — measured as an outcome of the instruction studied
+- [In children with dyslexia, sight word training did more for reading irregular words, phonics training did more for reading made-up words, and the two helped general reading about equally](../claims/sight-word-and-phonics-training-each-improve-their-own-skill-in-dyslexia.md) [+M]
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

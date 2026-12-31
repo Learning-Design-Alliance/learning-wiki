@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 127 claims (71 for, 49 mixed, 7 against) · 101 studies (57 causal, 18 review, 17 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 32 of 101 report an effect size · 118 claims rest on one study
+> **Evidence** · 128 claims (71 for, 50 mixed, 7 against) · 102 studies (57 causal, 18 quant-synthesis, 18 review, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 32 of 102 report an effect size · 119 claims rest on one study
 
 ## Conditional relationship
 
@@ -295,6 +295,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](../claims/no-irat-ae-difference-grat-format.md) [-W]
 - [Instructor-rated proficiency was higher in the stamp-game group for Neonatal Resuscitation Training but not for Teaching Rounds](../claims/proficiency-gain-resuscitation-not-teaching-rounds.md) [~M]
 - [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](../claims/likert-post-session-gamified-higher-cns.md) [+W]
+- [In a meta-analysis by critics of the undermining effect, rewards tied to how well people do leave intrinsic motivation higher or unchanged](../claims/performance-linked-rewards-do-not-lower-intrinsic-motivation.md) [~M] — what the reward is tied to matters
 
 ## Related Principles
 - [Autonomy](autonomy.md) — gamification works when it expands meaningful choice, not when it controls learners through rewards

@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (27 for, 11 mixed, 7 against) · 61 studies (18 causal, 16 review, 15 quant-synthesis, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 19 of 61 report an effect size · 33 claims rest on one study
+> **Evidence** · 47 claims (28 for, 12 mixed, 7 against) · 63 studies (20 causal, 16 review, 15 quant-synthesis, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 19 of 63 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -182,6 +182,8 @@ Decoding taught words, decoding new words, spelling, fluency, comprehension and 
 - [Fresh Start pupils gained more in reading than control pupils over 22 weeks (effect size 0.24), but the groups were unequal at the start and the result is tentative](../claims/fresh-start-22-week-effect-024.md) [~W]
 - [No reliable effect of Units of Sound on reading or spelling was detected for pupils eligible for free school meals (reading −0.21, interval includes zero)](../claims/units-of-sound-fsm-subgroup-more-negative.md) [-W]
 - [No reliable difference in reading or spelling was detected between struggling Year 7 readers given Units of Sound and those given usual support, in a trial that lost 46% of its pupils](../claims/units-of-sound-no-reliable-difference-reading-spelling.md) [-W]
+- [Whether preschoolers were taught letter names or letter sounds first made no overall difference to what they learned; sounds first did better only in the simplest kind of lesson](../claims/letter-sounds-first-or-names-first-made-no-overall-difference.md) [~M]
+- [In children with dyslexia, sight word training did more for reading irregular words, phonics training did more for reading made-up words, and the two helped general reading about equally](../claims/sight-word-and-phonics-training-each-improve-their-own-skill-in-dyslexia.md) [+M]
 
 ## Related Principles
 - [Chunking](chunking.md) — phonics scope-and-sequence works by introducing grapheme–phoneme correspondences in small, cumulative sets
