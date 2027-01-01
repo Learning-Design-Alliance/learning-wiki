@@ -16,7 +16,7 @@ This wiki is written by language models, from published research, and checked by
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
-| Claims past their recheck year (fast-ageing kinds only) | 7,825 of 17,497 with one |
+| Claims past their recheck year (fast-ageing kinds only) | 8,731 of 17,497 with one |
 | Claims removed by a check, all time | 24,257 |
 
 ## The checks, in the order a claim meets them
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 17,497 claims carry a recheck year; 7,825 are past it.
+**Coverage.** 17,497 claims carry a recheck year; 8,731 are past it.
 
 ### 11. Structure
 

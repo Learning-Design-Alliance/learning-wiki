@@ -4,7 +4,7 @@ title: Social-emotional learning benefits persist at follow-up
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2027-01-01
 id: sel-benefits-persist-follow-up
 aliases: [sel-long-term-sustained-effects]
 evidence_strength:
@@ -86,7 +86,7 @@ The report's section on longer-term effects describes the Taylor et al. extensio
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do the gains from an SEL programme last after it ends?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (6 causal, 2 quant-synthesis, 2 review), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do the gains from an SEL programme last after it ends?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 quant-synthesis, 2 review), `q2`–`q4`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -98,7 +98,6 @@ The report's section on longer-term effects describes the Taylor et al. extensio
 | [Lamboy 2022](https://doi.org/10.3390/ijerph192416641) | q3 · review · r1 | i? | [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear grea](sel-self-regulation-effects-greater-at-later-evaluation.md) (supports) |
 | [Madeline B. Harms and Sherona D. Garrett-Ruffin 2023](https://doi.org/10.1038/s41539-023-00199-2) | q2 · causal · r? | i? | [SEL (PATHS) behavior improvements in low-income kindergartners persisted a year post-progr](paths-sustained-benefits-low-hrv.md) (qualifies) |
 | [Jiameng Li 2025](https://doi.org/10.3390/bs15101352) | q2 · causal · r1 | i? | [A 16-week school SEL programme in rural China is followed by a larger rise in self-reporte](rural-china-sel-program-short-term-self-esteem-gain-fades.md) (counts against) |
-| [Van De Sande MC 2022](https://doi.org/10.3389/feduc.2021.744388) | q3 · causal · r1 | i? | [At follow-up the intervention group showed significant negative effects on self-management](s4l-negative-effects-t2-three-outcomes.md) (counts against) |
 | [Watts 2023](https://doi.org/10.1037/dev0001561) | q3 · causal · r2 | i? | [The CSRP preschool intervention showed little evidence of lasting impacts on late-adolesce](csrp-null-late-adolescent-impacts.md) (counts against) |
 <!-- synthesis:end -->
 
@@ -177,7 +176,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Greater belonging is consistently associated with more positive psychosocial outcomes](belonging-associated-positive-psychosocial-outcomes.md) — related
 - [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — reports the opposite
 - [Effects of PSC programs persist between six months and four years after the intervention ends](psc-program-effects-persist-long-term.md) — a narrower finding that bears on this claim
-- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health after the basic module (T1) or at the end of the programme (T2) in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — related
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related
 - [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)

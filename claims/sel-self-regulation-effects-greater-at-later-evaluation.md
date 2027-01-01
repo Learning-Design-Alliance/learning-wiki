@@ -49,5 +49,5 @@ Systematic review of 40 studies of 32 programs for middle- and high-school stude
 
 ## Related Claims
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
-- [At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
-- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — related
+- [At the end of the programme (T2) the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health after the basic module (T1) or at the end of the programme (T2) in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — related
