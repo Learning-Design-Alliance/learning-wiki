@@ -1,12 +1,12 @@
 ---
 type: claim
-title: At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
-description: At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
+title: At the end of the programme (T2) the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
+description: At the end of the programme (T2) the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
 id: s4l-negative-effects-t2-three-outcomes
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-12-10
+  by: claude/unspecified
+  at: 2027-01-01
 evidence_strength: moderate
 newest_evidence: 2022
 sources:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
+# At the end of the programme (T2) the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -35,7 +35,7 @@ Van De Sande MC, Fekkes M, Diekstra RF, Gravesteijn C, Reis R and Kocken PL (202
 
 `q3 · i?` · `causal · r1`
 
-Multi-level regression analyses at T2 in the quasi-experimental study found "significant negative effects were found on three outcome measures". The article reports control-group self-ratings on these outcomes improved between T0 and T2 while intervention-group ratings decreased or increased less. No effect sizes are printed for these three overall effects.
+Multi-level regression analyses at T2 in the quasi-experimental study found "significant negative effects were found on three outcome measures". The article reports control-group self-ratings on these outcomes improved between T0 and T2 while intervention-group ratings decreased or increased less. No effect sizes are printed for these three overall effects. T2 was measured after the last lesson of the internship module, the second and last part of the programme; the study has no later measurement.
 
 > "At T2, significant negative effects were found on three outcome measures: self-management, social awareness, and relationship skills (see Table 3)."
 
@@ -46,8 +46,7 @@ Multi-level regression analyses at T2 in the quasi-experimental study found "sig
 
 ## Related Claims
 
-- [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [Non-western students exposed to the complete program including the internship module showed significant decreases in social awareness and relationship skills](s4l-full-program-dose-negative-non-western.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
-- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a broader claim this one bears on
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health after the basic module (T1) or at the end of the programme (T2) in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a broader claim this one bears on
 - [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related

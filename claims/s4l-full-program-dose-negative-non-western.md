@@ -46,6 +46,6 @@ Additional dose-response analyses within the intervention group at T2 found nega
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
+- [At the end of the programme (T2) the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
 - [Program implementation was incomplete, with experiential learning exercises frequently omitted](s4l-implementation-fidelity-incomplete.md) — related
 - [Students taught by professional trainers showed significant positive effects on self-management and internship preparation, unlike students taught by regular classroom teachers](s4l-professional-trainer-positive-effects.md) — related
